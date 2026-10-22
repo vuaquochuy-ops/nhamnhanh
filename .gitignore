@@ -1,0 +1,15 @@
+# Hub context and game are separate repositories if versioned later.
+game/
+work/
+data/raw/
+*.sqlite
+*.sqlite-*
+*.sqlite.gz
+*.db
+.analytics.local.json
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+.DS_Store

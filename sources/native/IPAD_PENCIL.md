@@ -1,0 +1,45 @@
+# Apple Pencil input · 19/10/2026
+
+## Current revision: beside-equation input v2
+
+Source `943d59d` compiled and signed successfully as **1.0.0 (10)**, EAS `5e6dfd76-b642-423d-a497-5bec6f5fd96b`. The unique submission `9e637494-7c41-47ca-a8ec-13f8b54bf079` uploaded successfully. Apple confirms `VALID`, `IN_BETA_TESTING`, not expired: available for internal TestFlight updates. The final submission list contains exactly one build10 submission, FINISHED. Do not resubmit this binary. Integrated validation passed65 regression suites, app/server TypeScript, Swift syntax and the actual Swift numeric-policy check. iOS/web exports passed. UI fixtures using actual native screen components and a mocked Pencil renderer/model/account passed five iPad sizes, stable placement across equation lengths, English labels and speed feedback. These fixtures do not measure actual Pencil rendering, recognition accuracy or latency.
+
+The owner tested build8 on a physical iPad and supplied screenshots of short wrong answers remaining pending and unreadable ink requiring manual clearing. The approved v2 keeps input beside the equation in portrait and landscape; the writing start remains fixed as question length changes. The cluster is capped at900pt and raised in the available board area; ink width increases from4 to7.5pt. Ground-smash decoration is clipped below the speed lane so it cannot cover active ink. Keypad and multiplayer layouts retain their existing behavior.
+
+Expected answers of1–2 digits retain the previous minimum-length rule and240ms pen-up pause. For expected answers of3 or more digits, a450ms pen-up pause completes any numeric string, including a shorter wrong answer such as85 for39×4. Both the component and useGame share this completion rule. No transcription correction, answer matching, padding or truncation is introduced. New strokes cancel pending recognition; recognition and game deadlines continue using actual elapsed time.
+
+For an empty or nonnumeric top transcription, native code verifies that the drawing is still current, clears it, and emits unreadable in one main-thread operation. The message invites rewriting immediately. JS does not send a second clear, which could otherwise erase a new stroke. Native recognition/model failures retain ink and suggest retry/keypad; they are not treated as bad handwriting. Unreadable events do not submit an answer or apply a score penalty. Manual clear remains available.
+
+This revision integrates the bilingual app through d96a343 / TestFlight9, including the localized Pencil accessibility label and new status translations. Earlier build8 release records below are historical. The current chat owns this new release and must inspect EAS/Apple before sending its unique new build.
+
+Live Apple verification on 19/10/2026 via `eas submit:status`: build **1.0.0 (8)** is `VALID`, `IN_BETA_TESTING`, and not expired. It is available for internal testing; install and validate handwriting on a physical iPad next. Earlier pending-processing notes below are historical. No new upload is needed for the duplicate email.
+
+Correction: both chats submitted the same build 8 binary using submissions `1dc92f75-4161-48de-9f9c-86f78cb51e4e` and `53cdb216-90b9-4548-9a46-b90b7e2a8f52`. The owner's Apple email reports ITMS-90189 (duplicate build 8). EAS upload success does not establish Apple acceptance or tester availability. Inspect the existing build 8 in App Store Connect; do not resubmit or increment solely for this duplicate email. The “Viết ipad” chat owns release operations; the refine chat stops submissions.
+
+## Integrated TestFlight build 8
+
+Source `5bf94f3` includes the completed native UI/audio/effect refinements through `4546607`, tower t4 and Pencil input; 61 regression suites passed. EAS build `1bf76aad-84b9-4e44-a372-fbb16447a5b3`, version **1.0.0 (8)**, finished successfully. Submission `1dc92f75-4161-48de-9f9c-86f78cb51e4e` successfully uploaded this binary to App Store Connect on 19/10/2026. Apple processing is pending; availability and hardware behavior are not yet confirmed. Build 7 was an earlier compile check without the final refinements. No App Review submission or web/server deployment was performed.
+
+The owner approved implementing the reviewed handwriting prototype in the existing iPad app. This is an input method for solo Sprint, Blitz and Tower; the generators, rules, timers, scoring, mastery, replay and existing audio/feedback are retained. Multiplayer continues using keys in this release.
+
+## Use
+
+On iPad, tap **Đổi cách nhập** under the play button, choose **Apple Pencil**, and wait for model preparation before starting a run. The setting is remembered locally. Apple Pencil draws in a fixed area beside the equation. After the last stroke, the device recognizes the drawing using the240/450ms completion policy above. **Xóa nét** clears the current drawing. **Dùng bàn phím** returns to keys immediately within the current run, with no restart or clock pause. Non-iPad platforms, old binaries without the module, and unprepared direct entries retain keys. An asynchronous preference/model load never switches input during an active run.
+
+## Native implementation
+
+`modules/nham-pencil` is a local Expo module autolinked into iOS. It uses PKCanvasView with `.pencilOnly`, no scrolling, no tool picker and a fixed ink style. GoogleMLKit/DigitalInkRecognition 8.0.0 reads actual stroke coordinates and timing on device. The en-US model downloads on first preparation; a downloaded model works offline. This avoids requiring the newer iPadOS 27 recognizer. The module receives no expected answer, question text, seed or scoring information. Only the first-ranked transcription is used; letters are never rewritten as digits or searched against the correct answer.
+
+Native and JS guard question version, drawing revision, explicit clear epoch, disabled state, background and unmount. Resize/rotation invalidates the drawing. Only digit strings are accepted; short strings remain pending for1–2 digit questions, while questions expecting3+ digits use the end-of-writing pause. Long strings are submitted in full and can be wrong, never truncated to a correct prefix. The atomic submission uses the existing useGame evaluation path, including its deadline checks and penalties. Recognition completion time is the actual submission time, with no backdating or added grace period. First input is recorded at actual writing start. Drawings and handwriting text are not added to telemetry or logged; normal answer logs/replay are unchanged.
+
+## Integration and checks
+
+Work is isolated in branch `codex/ipad-pencil`, checkout `/Users/danghuy/Documents/Codex/2026-10-19/em/work/nham-pencil`. It merges released t4/tower measurement and the completed native UI refinements through `4546607`, with integration source `5bf94f3`. The original native checkout is not edited. Future changes in the other chat must be merged after they are committed; do not replace its working tree or switch its branch.
+
+`node server/penciltest.cjs` exercises the actual hook and component for atomic answers, penalties, timing, partial/invalid text, stale/duplicate results, clear, background, disabled state and unmount. Tower screen QA and existing keypad tests remain applicable. `TEST_PORT` gives the full regression runner a separate temporary server port for concurrent chats. Expo autolinking identifies NhamPencil; TypeScript, Swift syntax parsing and Expo iOS export do not replace a signed native compile or iPad validation.
+
+Before treating this as verified on hardware, compile the native module with EAS/Xcode, install on a physical iPad with Apple Pencil, and test many handwriting styles including multi-stroke 4/7 and 1–4 digit answers, wrong answers, palm contact, fast strokes, clear while recognition is pending, background, deadlines and switching to keys. Measure actual end-of-stroke-to-feedback p50/p95 and mistaken submissions. There is no claim yet about recognition accuracy or latency on real iPad hardware.
+
+The EAS production profile targets the existing `@huyinin219/nham-nhanh` project and App Store Connect `6823474910`. A new signed binary is required. `.easignore` excludes dependencies, generated native output, work files, analytics config, databases and signing material, and retains the local module's iOS source. The owner explicitly approved uploading source to Expo EAS and the resulting binary to App Store Connect/TestFlight after the first automatic approval review requested destination approval. Build and upload status must be recorded from actual EAS results.
+
+Build **1.0.0 (8)** `1bf76aad-84b9-4e44-a372-fbb16447a5b3` finished and signed successfully19/10/2026. Submission `53cdb216-90b9-4548-9a46-b90b7e2a8f52` confirms upload to App Store Connect; Apple processing is pending, availability to install is not yet confirmed. All61 regression suites and app/server TypeScript passed on the integrated source. This establishes a real native compile, not handwriting accuracy or latency on physical iPad. Build7 finished but was superseded without submission.

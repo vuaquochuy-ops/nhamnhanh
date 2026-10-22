@@ -1,0 +1,689 @@
+{
+  "package": "nham-practice-staging-input",
+  "date": "2026-10-22",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "entry": "00-START-HERE.md",
+  "status": "documentation_and_design_handoff_only",
+  "repo_snapshot": {
+    "path": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web",
+    "branch": "codex/practice-v7",
+    "head": "e5b0981f3eb37c8e9b0ba918ec1041fc40aa32b8",
+    "remote_freshness_verified": false
+  },
+  "precedence": [
+    "01-LATEST-DECISIONS.md",
+    "02-FREE-PRACTICE.md",
+    "specs/",
+    "ui/ (visual truth; fixtures are illustrative)",
+    "references/",
+    "repo-reference/ (existing code docs, not latest product rules)"
+  ],
+  "files": [
+    {
+      "path": "00-START-HERE.md",
+      "bytes": 8236,
+      "sha256": "37a1469e0531d4f6dfce4ded614725d3456261e5ce4dc194bd49d904962f996d",
+      "source": "Consolidated from this conversation for this handoff"
+    },
+    {
+      "path": "01-LATEST-DECISIONS.md",
+      "bytes": 7303,
+      "sha256": "f94050323ab6a411182712f44886384ec64f59afaa7645b677de1c7ed472a073",
+      "source": "Consolidated from this conversation for this handoff"
+    },
+    {
+      "path": "02-FREE-PRACTICE.md",
+      "bytes": 8562,
+      "sha256": "8666b57e7b7545575155ddee41be514cdff80d918c53b8e98b48d6e79f676382",
+      "source": "Consolidated from this conversation for this handoff"
+    },
+    {
+      "path": "03-IMPLEMENTATION-AND-STAGING.md",
+      "bytes": 10106,
+      "sha256": "ca7a30c23d980f2ccc837e279e8ee3e6f34795cde429239c34d477bef9b10857",
+      "source": "Consolidated from this conversation for this handoff"
+    },
+    {
+      "path": "VERIFY.md",
+      "bytes": 1677,
+      "sha256": "04500514055e523980649c0c0752580fdee9ef19fb3314b47a3d92a186295976",
+      "source": "Consolidated from this conversation for this handoff"
+    },
+    {
+      "path": "benchmarks/percentage-practice-benchmark-check-2026-10-21.json",
+      "bytes": 716,
+      "sha256": "8a832f3c1c35e82837e8e0694e249710c89bd4f534966162f8d9be50a12321a9",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/outputs/percentage-practice-benchmark-check-2026-10-21.json"
+    },
+    {
+      "path": "benchmarks/speed-benchmark-snapshots.json",
+      "bytes": 1799,
+      "sha256": "c290495071a889506742f088bb515762812fb35813346db3b8f27febea7bef84",
+      "source": "Consolidated from this conversation for this handoff"
+    },
+    {
+      "path": "references/PRACTICE-MECHANICS-HANDOFF-2026-10-22.md",
+      "bytes": 35162,
+      "sha256": "ac4e5bcd0e41212f6cf4ea894af7fe3f546bf6afb9b93652982b7cb9cbadcb8c",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/work/PRACTICE-MECHANICS-HANDOFF-2026-10-22.md"
+    },
+    {
+      "path": "references/UI-CONTINUATION-earlier.md",
+      "bytes": 6361,
+      "sha256": "a67fa22bfb05224827327a26f3a310c8383a3352b6daf846d09a04b96e5e81ab",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/work/UI-CONTINUATION.md"
+    },
+    {
+      "path": "references/approved-selection-reference.png",
+      "bytes": 1434342,
+      "sha256": "df5268daf4a165abef27f4b1579324e8ebe713c209367a8d7887038b43778bcb",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/outputs/ui-selected/approved-selection-reference.png"
+    },
+    {
+      "path": "references/ui/figma-practice-entry-review/HANDOFF.md",
+      "bytes": 20097,
+      "sha256": "d1ae3465a12f9e1fb2abde0c2893acb3d4b2c10418d9bcc2e60c1e708aaf7b37",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/work/figma-practice-entry-review/HANDOFF.md"
+    },
+    {
+      "path": "references/ui/free-pass-clarity/design-qa.md",
+      "bytes": 6853,
+      "sha256": "76c0e1f3bdbbb477882ce2e9ed509637590e577812a4e17bb883b7fc9d31c040",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/work/free-pass-clarity/design-qa.md"
+    },
+    {
+      "path": "references/ui/speed-contract-22oct/USER-RULE.md",
+      "bytes": 1516,
+      "sha256": "51fc77366fa8abc939bbd5f3447c13d600970d7cb705d9f39852839345b0119e",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/work/speed-contract-22oct/USER-RULE.md"
+    },
+    {
+      "path": "references/ui/speed-contract-22oct/design-qa.md",
+      "bytes": 2421,
+      "sha256": "56a4bb279204a660c4dd10bd74d052760a4ebcf19d2e68c68a933534808bd9f2",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/work/speed-contract-22oct/design-qa.md"
+    },
+    {
+      "path": "repo-reference/docs/ACCOUNT_CONNECTION.md",
+      "bytes": 4890,
+      "sha256": "a72979702019ca433b3ee3adb07de3b72167a34934f62bc8839e7ca2784c44ac",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/docs/ACCOUNT_CONNECTION.md"
+    },
+    {
+      "path": "repo-reference/docs/OPERATIONS.md",
+      "bytes": 7999,
+      "sha256": "85921460800160818276d2751e774202e64bcb4266f469a739c74ad06782fa47",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/docs/OPERATIONS.md"
+    },
+    {
+      "path": "repo-reference/docs/PRACTICE.md",
+      "bytes": 20717,
+      "sha256": "6b1ee82505d000af5d11d72cc5e7e3b75565884ba632bb9a820394adfd5cbeb3",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/docs/PRACTICE.md"
+    },
+    {
+      "path": "repo-reference/docs/PRACTICE_TRACKING.md",
+      "bytes": 7484,
+      "sha256": "2218f482b18ba4ea91850ee28f186c4b4cbe04067757eeb7d51b01c18b96429a",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/docs/PRACTICE_TRACKING.md"
+    },
+    {
+      "path": "repo-reference/docs/SPRINT_MASTERY.md",
+      "bytes": 6921,
+      "sha256": "b0dd4c6cdf04877dc804782bb5c162d1744aaeb8404da78fd1d240282d2ffba6",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/docs/SPRINT_MASTERY.md"
+    },
+    {
+      "path": "repo-reference/docs/TOWER.md",
+      "bytes": 12974,
+      "sha256": "841faa9118faca6776da438bb5e71cf0079f577399a2314c479787cf76a2d5cf",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/docs/TOWER.md"
+    },
+    {
+      "path": "repo-reference/package.json",
+      "bytes": 954,
+      "sha256": "457051b91acfa1e9b8fbac49a284ecbd4876a83cb408c5ae9566b78077af238a",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/package.json"
+    },
+    {
+      "path": "repo-reference/railway.json",
+      "bytes": 239,
+      "sha256": "eee8cff0ee2491e7d2c64eb3f5149453356f8970e7c1e78204dc5cba41105d21",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/railway.json"
+    },
+    {
+      "path": "repo-reference/server/package.json",
+      "bytes": 4409,
+      "sha256": "a35d2e518b8242d4d9e6c461c0144d3857f8713ba6d0a3277a54235844b19d3d",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/server/package.json"
+    },
+    {
+      "path": "repo-reference/vercel.json",
+      "bytes": 882,
+      "sha256": "99aa9783bfe96a0a72a2d14636cc627f7d8da3a5d92e57b0678643032c6ad0d3",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype/work/nham-practice-web/vercel.json"
+    },
+    {
+      "path": "specs/percentage-practice-path-spec-2026-10-21.md",
+      "bytes": 32138,
+      "sha256": "0d4eac81aac378432ae77e0d8e6c934d421ef0d88eded9b44ef255640410dd39",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/outputs/percentage-practice-path-spec-2026-10-21.md"
+    },
+    {
+      "path": "specs/sprint-all-paths-review-2026-10-21.md",
+      "bytes": 59460,
+      "sha256": "5a7cec80a5a4fba985a763c401c88f3a517545afd6dc4d026c393f37cbdadf0b",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/outputs/sprint-all-paths-review-2026-10-21.md"
+    },
+    {
+      "path": "specs/sprint-practice-direction-spec-2026-10-21.md",
+      "bytes": 32239,
+      "sha256": "c438bfb9da600e9ea49d5b9145aabeb447ec9871b66cfc47225162a8f932fa0c",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/outputs/sprint-practice-direction-spec-2026-10-21.md"
+    },
+    {
+      "path": "specs/sprint-practice-learning-path-proposal-2026-10-21.md",
+      "bytes": 28382,
+      "sha256": "ba54a0ccb153f534f096b82818a84d40335d73c2e6c5b6bc7b66239e749b9bd9",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/outputs/sprint-practice-learning-path-proposal-2026-10-21.md"
+    },
+    {
+      "path": "specs/sprint-practice-question-generation-spec-2026-10-21.md",
+      "bytes": 77985,
+      "sha256": "89dee8e76d4d4e04667b282c1efb88ac95583568168e5a5595ade6e91f76308c",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design/outputs/sprint-practice-question-generation-spec-2026-10-21.md"
+    },
+    {
+      "path": "ui/nham-free-practice-approved-brief.md",
+      "bytes": 10424,
+      "sha256": "97d42b900cf9a097d006b98ddaa5a40fff87b3476b545f839663e196a592f0bb",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-approved-brief.md"
+    },
+    {
+      "path": "ui/nham-free-practice-content-fixture.json",
+      "bytes": 46639,
+      "sha256": "67269c59cb1551626a4706610abb9b50ef1270ba070d293bb01a953a5c0d4469",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-content-fixture.json"
+    },
+    {
+      "path": "ui/nham-free-practice-integration-review.html",
+      "bytes": 40138,
+      "sha256": "e90274be5a40e3f5e3ca2eb750bfe284dbeffe15578eef95d22e67ec512fb4fc",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-integration-review.html"
+    },
+    {
+      "path": "ui/nham-free-practice-refined-handoff.fig",
+      "bytes": 1830158,
+      "sha256": "2fa43f94488ae43912bd137028913d49a0a84f695308bc10303fa968e551de48",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-refined-handoff.fig"
+    },
+    {
+      "path": "ui/nham-free-practice-refined-handoff.zip",
+      "bytes": 6465834,
+      "sha256": "0a5e4496593c5fa7756e871af70b382e1815f12ee50f356c095ae3b08b709f81",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-refined-handoff.zip"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-S4-complete.png",
+      "bytes": 29307,
+      "sha256": "e3aad1223ff32417d996835b4ffef86f5b1732ecec5a8516550ed25e99868318",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-S4-complete.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-S4-correct-3.png",
+      "bytes": 39523,
+      "sha256": "b2feaed0edea0dd42ea9ef137c9876fbaf9b792188aa9bde91c89a4f0cefc3fc",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-S4-correct-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-S4-help-3.png",
+      "bytes": 43479,
+      "sha256": "b24f25640fca2e531f10e8549f46de86e4024e266d0486e33ee462f9a32b815e",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-S4-help-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-S4-help.png",
+      "bytes": 41970,
+      "sha256": "cf9e083b594dcc45fe3ff06d208daa8e4368a66194bd0941a2a0991fccd084d0",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-S4-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-S4-pause-3.png",
+      "bytes": 40313,
+      "sha256": "051b73050912c93e2f70b6cc5d533e0512492f4747c0cf88cf9bc4c3c951727b",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-S4-pause-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-S4-play.png",
+      "bytes": 38868,
+      "sha256": "f7a7c0385891cc923d367be434473ca3e1e2c2474c7eafe4de511fbaa38b9d5b",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-S4-play.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-S4-step-3.png",
+      "bytes": 39170,
+      "sha256": "b51bb8974df6f8401c766c8aa8d0ee4c704372d89302a1a688955a746b91a3ce",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-S4-step-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-guide-error.png",
+      "bytes": 40733,
+      "sha256": "bbeea144a44adf75d8d626723360fae437636ac64f495ee461f5c785bd34b63e",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-guide-error.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-guide1.png",
+      "bytes": 37290,
+      "sha256": "2c7b6b036da3c44a4ce215654146693f42e00028560c4d505e02544790555786",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-guide1.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-guide2.png",
+      "bytes": 34473,
+      "sha256": "6eccadc6859f21fb5346e0efc1c1ed788d679054abff871da9339b695c9b1128",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-guide2.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-history.png",
+      "bytes": 45785,
+      "sha256": "fe4240e5b5b72ee6bf549c474094dc2c58229f322d0effd9470b2c76bdaa1860",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-history.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-learn-picker.png",
+      "bytes": 45355,
+      "sha256": "cfe1b2e2dba863928c2f83fb814bfe867a1b3007c0ab2578dfae1f3754757d98",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-learn-picker.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-learn-prep.png",
+      "bytes": 57730,
+      "sha256": "0ae8d07c4b1bcf0172adbb108627ddaaeeb81f2d7f970dc250149b2e25a672f8",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-learn-prep.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-mixed-complete.png",
+      "bytes": 30016,
+      "sha256": "784e71d5cdd940676f594412d593c6cbea3a9666d0f60e3c515dc87d4cd1aeb3",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-mixed-complete.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-mixed-fail.png",
+      "bytes": 30065,
+      "sha256": "bcfa9bbff0858fdaa7adc5e7440e97f46bf0bdaf6802b8bfe123a9050a51cd27",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-mixed-fail.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-mixed-help.png",
+      "bytes": 40714,
+      "sha256": "cd686e10474849731673b5382cfa589ad523a5e60d1b0c8cae86e97d0da896ac",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-mixed-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-mixed-play.png",
+      "bytes": 38561,
+      "sha256": "610708c279c7e57e40f4c6dd04db51930c2af805086a3b089d814276926bd2d5",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-mixed-play.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-pool-empty.png",
+      "bytes": 32347,
+      "sha256": "d742fe082c4a7a68ce5eb2453d21b8ef24876fbfaac1321339da80a271d12ebe",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-pool-empty.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-retry-help.png",
+      "bytes": 42179,
+      "sha256": "3931710fc43210187849999494c7d472e56a2a56f3cc5ec2b840f3e557250af0",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-retry-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-retry.png",
+      "bytes": 38588,
+      "sha256": "f70d62c191b1ea0c164846ab81a88c8d6ea10a8eea80a8d2fc71f54e0e1b00f3",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-retry.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-setup.png",
+      "bytes": 29943,
+      "sha256": "eb53ff62bc750a9240524085bc6147197a7b798cbaaee823f02261912796e765",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-setup.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-accuracy.png",
+      "bytes": 34744,
+      "sha256": "3c0cd198f847775240e054cb8e493e5ae83305e1deede74329a1b53ce50d88ad",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-accuracy.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-help.png",
+      "bytes": 43698,
+      "sha256": "1b017bc9ef8c33a3ff0321581c76516ec8f0802adbec14b925891a93d16c8d76",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-long-help.png",
+      "bytes": 43698,
+      "sha256": "1b017bc9ef8c33a3ff0321581c76516ec8f0802adbec14b925891a93d16c8d76",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-long-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-long-question.png",
+      "bytes": 42168,
+      "sha256": "489437ba7838ff7e9397105788478fc06b00177370e45e84257651e4b4f92af5",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-long-question.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-pass.png",
+      "bytes": 32334,
+      "sha256": "20f2eaa85dbde65f7d24b84f73df216e932f9c60545b8ff08b728a2fe5d2cfa0",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-pass.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-play.png",
+      "bytes": 42079,
+      "sha256": "0963286081273c5b6d7eee0a4ac5a66c0d66bfb258ff96e0446be066265bc338",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-play.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-prep.png",
+      "bytes": 34598,
+      "sha256": "ca5a7eedf12e7bf6ed577d0af96203b60dfd7d4e522e4b508e62c9a211ebf435",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-prep.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-ready-help.png",
+      "bytes": 32723,
+      "sha256": "11e7d93ba27b703ace2167153b98c4379b49e0f2e32289350912e8cc5466231b",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-ready-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-slow.png",
+      "bytes": 34712,
+      "sha256": "98f5d759de3fba0ac0a43420eda3f7e55f3e6b1d5b94dec73384e7d86664aef8",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-slow.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-start-help.png",
+      "bytes": 43583,
+      "sha256": "bb8f3f183e10c5f7664473e1e18cbeeb22b5566a12f90aa07bdac0cebc133d8b",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-start-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-start.png",
+      "bytes": 41961,
+      "sha256": "464c944f9588b49d4dd6d255a31f5aa30aef1aafcd8b1e3cd2f0a716bbde80f8",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-start.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-timing.png",
+      "bytes": 35639,
+      "sha256": "4b78f397838e88b320c0b51ae3929ceeceb55f19aa83a4de35b0c64d1e765d2e",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-timing.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-speed-unavailable.png",
+      "bytes": 27158,
+      "sha256": "848cf2974bdc3acb0ad6fb9b32b8f1667236b84c7aeaa97b13cd6cea0a0267c7",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-speed-unavailable.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-wrong-paused.png",
+      "bytes": 40331,
+      "sha256": "22ef6d754adcb3188555ff44e71e1a2fec189f4f9d592632fc32f4ee48b1f6fc",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-wrong-paused.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-P2-wrong.png",
+      "bytes": 41644,
+      "sha256": "5707627ad1a6083a6ea43e2c5e5ff88248ffc5ebb587a7f6d2cbefaec59c9adf",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-P2-wrong.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/desktop-catalog.png",
+      "bytes": 51959,
+      "sha256": "7cbad71fa55edf4924fb625acf765ae2a0548997072e354af2b9004459c6108e",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/desktop-catalog.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-S4-complete.png",
+      "bytes": 23403,
+      "sha256": "7c4b15d6dc8efe144842740d0a91f7b4f6f82d18298ee5adf73b35f47f4a931c",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-S4-complete.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-S4-correct-3.png",
+      "bytes": 40164,
+      "sha256": "a7606d637a685d3b4cbf57b2d0ed422177172dd1e69f6d99ae5f33dc61c2396b",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-S4-correct-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-S4-help-3.png",
+      "bytes": 45909,
+      "sha256": "e11227ffe1dbb5214f82789fbe060455a5ad338894805b2407131c32b51f87a8",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-S4-help-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-S4-help.png",
+      "bytes": 45303,
+      "sha256": "7026ab90e0b221c8898ecb6022816c1e830df3a3c76049748d9d2b59aae53059",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-S4-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-S4-pause-3.png",
+      "bytes": 42562,
+      "sha256": "3ca5c4dd923ab848785c9b9d38879fdf1a35439237aa45eb06ad5a40f3447a52",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-S4-pause-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-S4-play.png",
+      "bytes": 41114,
+      "sha256": "15be7a0d77c3b95647d0e0689bac8e04821e2224060555f75e1b40387904a8f2",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-S4-play.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-S4-step-3.png",
+      "bytes": 41015,
+      "sha256": "f943fa17b687c62c3685cf4157cdd45b3ae37bec4e0f8203adf2d2cba692de65",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-S4-step-3.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-guide-error.png",
+      "bytes": 40774,
+      "sha256": "25368c99ac28dd6f4e9f28d8a679c5f2681e08675ec51ff037d56e5501dffec1",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-guide-error.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-guide1.png",
+      "bytes": 38141,
+      "sha256": "2ed685df9d7b5eed015942201518e42459db457efd9d05a8acce10447b10a91a",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-guide1.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-guide2.png",
+      "bytes": 37838,
+      "sha256": "7c63d8c6361e1e7b2409561bf3b9a184f94a7869f09a1eda88bf73d98bffb13f",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-guide2.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-history.png",
+      "bytes": 50704,
+      "sha256": "c8386e25e4fd9c21a984712c31594b36c51cca0e8d94274963d0fb6b58f27352",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-history.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-learn-picker.png",
+      "bytes": 49591,
+      "sha256": "d07cb08aa051afb49d0e5e2bdd8f02bf86a2ed0eab0c55acf7f6b8fdce7da62d",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-learn-picker.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-learn-prep.png",
+      "bytes": 38923,
+      "sha256": "f6401d739cba4b6bdcfbd845c019f654c6fdd9a663cbc5aa5e441e5f8886bfa6",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-learn-prep.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-mixed-complete.png",
+      "bytes": 24399,
+      "sha256": "160453c6f69a551cf5f7b209838c826e58670528ec9bd2dfec75a907f0b21228",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-mixed-complete.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-mixed-fail.png",
+      "bytes": 24286,
+      "sha256": "30bf5c337f7c275a196f331addbbeda8958ea413e6e7f0b39fcd626e6f4a1076",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-mixed-fail.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-mixed-help.png",
+      "bytes": 42058,
+      "sha256": "68fe42ac9952380d90d6f777441ea164d6ec638c85e08824e12fd4255718869a",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-mixed-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-mixed-play.png",
+      "bytes": 40801,
+      "sha256": "b2b39c7e17fec14fe7fc03f0f104415211f5317fe25106c8c7b5c454e294ef51",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-mixed-play.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-pool-empty.png",
+      "bytes": 28324,
+      "sha256": "a1cdb32c1025bb1e694a79dcd08f00c84166e2fb2f7dcb639c4738bb32eed814",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-pool-empty.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-retry-help.png",
+      "bytes": 44900,
+      "sha256": "eb977e5dc8305fe48ee2dc32fe18f4e18e57ea0513999e76925fa241fed33b69",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-retry-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-retry.png",
+      "bytes": 40689,
+      "sha256": "7081d9396d7aabf3010bf32b60afeaa634f5f3e39e9e29d41d3dff9e438204e3",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-retry.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-setup.png",
+      "bytes": 24010,
+      "sha256": "037500daa5b2ea86b0faf9ecd1fd3ada5a091d15700865a8818410c7a9ed2a51",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-setup.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-accuracy.png",
+      "bytes": 29311,
+      "sha256": "e9239d8907bb0b9044d81dd2d292b2fcc859a49b64facf94b89a44c9f02fa2e2",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-accuracy.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-help.png",
+      "bytes": 43388,
+      "sha256": "9bfcafe223d845cb8de6e4ea6e1cf5b16f41a93eaa33683ca2135e5f634c2534",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-long-help.png",
+      "bytes": 43388,
+      "sha256": "9bfcafe223d845cb8de6e4ea6e1cf5b16f41a93eaa33683ca2135e5f634c2534",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-long-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-long-question.png",
+      "bytes": 44767,
+      "sha256": "d9a48dab5edb94342c02fbac4e099a4a4f741327edc4fa6db02f40ec2b320842",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-long-question.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-pass.png",
+      "bytes": 26952,
+      "sha256": "3383b6c0675030b813129a12bb6d18477828807caf510b6b96512afca7535a5f",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-pass.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-play.png",
+      "bytes": 44679,
+      "sha256": "b3bd49667dc974c3912ffffedccb34ce8a0a5b6716a70f6b97cdb869ccc21816",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-play.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-prep.png",
+      "bytes": 30172,
+      "sha256": "4f6b6697ca56e578af3f2d4998be8876df5d968d0b0e7b833985f3e5b510adf8",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-prep.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-ready-help.png",
+      "bytes": 28704,
+      "sha256": "444d05c8c33cd44da6d38c1b3cb4573ccada44dece7d3d10df7ebff1ae3952dc",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-ready-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-slow.png",
+      "bytes": 29127,
+      "sha256": "6e5e678dd01f8b1de10a7998ef8b32f8cf0119d6aa07a8c74ecfe5e27b056569",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-slow.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-start-help.png",
+      "bytes": 43315,
+      "sha256": "1f828a8bf15291e5db8e56c393378f33a57365b3463a9ac630fde4adba6066ba",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-start-help.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-start.png",
+      "bytes": 44557,
+      "sha256": "777236665070d295274d3b601ae2119cb7237dd267e9ee2a1fdc182200ec344b",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-start.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-timing.png",
+      "bytes": 30457,
+      "sha256": "85e68bbb1d1e6dde87c587f8c74f0fc5a2336c74db6067fc88b63cef3aebe8c6",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-timing.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-speed-unavailable.png",
+      "bytes": 22434,
+      "sha256": "db1ad376785141bd6886c2804427bec2b43af544c81e768e32f7ae11ee3ac3c3",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-speed-unavailable.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-wrong-paused.png",
+      "bytes": 32095,
+      "sha256": "958a6854552b1588af8d6b480429fd5ac47436987d9460a2ef5d64ea8110ace6",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-wrong-paused.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-P2-wrong.png",
+      "bytes": 34093,
+      "sha256": "a7361fd5a6514c14936e41dbf176a3f620f33b1cb2c28d2e990f230c02d924ec",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-P2-wrong.png"
+    },
+    {
+      "path": "ui/nham-free-practice-renders/mobile-catalog.png",
+      "bytes": 40434,
+      "sha256": "d98bee689a59efeb76b75210382d2440335ab262e84591677d7e6174359aaf46",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-renders/mobile-catalog.png"
+    },
+    {
+      "path": "ui/nham-free-practice-shared-flow.html",
+      "bytes": 40138,
+      "sha256": "e90274be5a40e3f5e3ca2eb750bfe284dbeffe15578eef95d22e67ec512fb4fc",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-shared-flow.html"
+    },
+    {
+      "path": "ui/nham-free-practice-ui-contract.ts",
+      "bytes": 5470,
+      "sha256": "dc80f4c50966efff94641d0be55428873bd34fc51e2cffb3ea8cd86228c1911a",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-free-practice-ui-contract.ts"
+    },
+    {
+      "path": "ui/nham-practice-staging-handoff.md",
+      "bytes": 20130,
+      "sha256": "e0a0a8d085115e731b549e7072a5953ab017cc835d6ed475721b7de9f1b8717c",
+      "source": "/Users/danghuy/Documents/Codex/2026-10-22/em/outputs/nham-practice-staging-handoff.md"
+    }
+  ]
+}

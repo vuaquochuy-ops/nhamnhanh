@@ -1,0 +1,35 @@
+{
+  "snapshotAtVN": "2026-10-21T12:45:19+07:00",
+  "lastReceivedAtVN": "2026-10-21T12:45:18+07:00",
+  "tier": 4,
+  "version": "sprint-mastery-v3",
+  "peer_runs": 18,
+  "peer_profiles": 9,
+  "timing_unknown_runs": 0,
+  "benchmarks": {
+    "P2": {
+      "profiles": 9,
+      "questions": 36,
+      "B_sec": 3.3375000000000004,
+      "quality": "provisional"
+    },
+    "75": {
+      "profiles": 1,
+      "questions": 1,
+      "B_sec": 7.805,
+      "quality": "insufficient"
+    },
+    "25": {
+      "profiles": 1,
+      "questions": 2,
+      "B_sec": 1.8025,
+      "quality": "insufficient"
+    },
+    "20": {
+      "profiles": 1,
+      "questions": 1,
+      "B_sec": 2.424,
+      "quality": "insufficient"
+    }
+  }
+}
