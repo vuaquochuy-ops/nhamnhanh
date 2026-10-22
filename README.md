@@ -38,7 +38,7 @@ Mở chat mới trong Project và giao việc cụ thể. Ví dụ:
 ## Phạm vi đã gom
 
 - 34 chat liên quan được lập chỉ mục, đọc các lượt gần nhất của 33 chat nguồn.
-- 112 file tham chiếu được lưu kèm SHA-256 và vị trí gốc.
+- 113 file tham chiếu được lưu kèm SHA-256 và vị trí gốc.
 - 1.276 file được lập chỉ mục; đây là danh mục vị trí, không phải 1.276 file đều được đọc.
 - Clone GitHub `main` tại `a681f7c`; các remote refs native và staging cũng có trong clone.
 - Chưa đọc toàn bộ lịch sử từng chat, toàn bộ Google Sheets hoặc mọi file thiết kế gốc. Độ phủ chi tiết ở Sources.

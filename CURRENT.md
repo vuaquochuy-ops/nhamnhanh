@@ -17,7 +17,7 @@ Hoàn thiện vòng chơi → nhận ra trở ngại → luyện đúng phần c
 | Native/iOS | Nguồn chat phát hành báo build 17 hợp lệ, thử nội bộ; chưa gửi App Store. Huy muốn hoàn thiện web rồi gom một đợt app/TestFlight. | docs/engineering/releases.md |
 | Growth | Đã có Google Sheet kế hoạch 10K với hai tab. Mốc 31/10; số liệu lịch sử có thời điểm riêng. | docs/growth/README.md |
 | Railway report | Chat vận hành báo REPORT_HEAP_MB=2048 đã lưu, redeploy bị chặn lúc kiểm tra; chưa có bằng chứng mức mới đã chạy. | docs/engineering/releases.md |
-| Gom context | Code, 112 snapshot và inventory đã có; Project trong sidebar và chuyển chat còn cần hoàn tất. | REVIEW.md |
+| Gom context | Code, 113 snapshot và inventory đã có; Project trong sidebar và chuyển chat còn cần hoàn tất. | REVIEW.md |
 
 ## Trọng điểm để tránh dùng nhầm nguồn
 

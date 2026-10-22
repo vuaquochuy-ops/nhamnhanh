@@ -2,7 +2,7 @@
 
 Hoàn tất kiểm tra lúc 00:04 ngày 23/10/2026, giờ Việt Nam. Nội dung nguồn được tổng hợp tới 22/10/2026.
 
-- 112 file snapshot khớp toàn bộ SHA-256 trong sources/MANIFEST.json.
+- 113 file snapshot khớp toàn bộ SHA-256 trong sources/MANIFEST.json, gồm ảnh CTA effect bổ sung từ Downloads.
 - Các link nội bộ trong tài liệu mới soạn đều có đích tồn tại.
 - Tất cả JSON trong hub parse được.
 - 74 trạng thái trong flow UI đều có ảnh được tham chiếu.

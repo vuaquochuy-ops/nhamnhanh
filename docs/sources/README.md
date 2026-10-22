@@ -1,6 +1,6 @@
 # Nguồn, độ phủ và thứ tự ưu tiên
 
-Lần gom: 22/10/2026. [MANIFEST](../../sources/MANIFEST.json) lưu provenance/hash của 112 snapshot; [file-inventory.json](file-inventory.json) có 1.276 đường dẫn; [threads.json](threads.json) có 34 chat.
+Lần gom: 22/10/2026. [MANIFEST](../../sources/MANIFEST.json) lưu provenance/hash của 113 snapshot; [file-inventory.json](file-inventory.json) có 1.276 đường dẫn; [threads.json](threads.json) có 34 chat.
 
 ## Phân lớp nguồn
 
