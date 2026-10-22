@@ -18,6 +18,10 @@ Clone tập trung tại game/ có working tree sạch, nhánh main, HEAD a681f7c
 
 Clone tập trung không hợp nhất các nhánh, không sửa checkout cũ và không đổi quy trình auto-deploy. Các thay đổi chưa push ở checkout khác không tự nằm trong clone mới; tra inventory/chat phụ trách trước vòng tích hợp.
 
+### Checkout app ngày 23/10
+
+game-ios/ là clone local riêng từ /Users/danghuy/Documents/Codex/2026-10-19/en/work/nham-native-complete (2916751), trên nhánh codex/app-store-web-parity-20261023; source tích hợp 31cd18d. Dùng checkout này để tiếp tục app trước luyện theo quyết định Huy mới. Repo app và hub tách nhau; game-ios/ được bỏ qua trong Git hub. Remote origin là GitHub game hiện có; source mới hiện commit local, chưa push. Bản web game/main và checkout native cũ vẫn giữ nguyên. Xem releases.md cho lỗi hạn mức build; không đồng nhất source đã commit với binary đã phát hành.
+
 ## Kiến trúc đầu mối
 
 - Expo 57 / React Native / React Native Web / TypeScript; web và iOS dùng nền code chung.

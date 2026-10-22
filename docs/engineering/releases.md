@@ -1,5 +1,19 @@
 # Trạng thái môi trường và phát hành
 
+## Cập nhật app 23/10/2026
+
+Huy chốt phát hành app theo web đã ổn định trước, luyện tập lên sau; xem [quyết định](../decisions/2026-10-23-app-before-practice.md).
+
+Source app mới ở game-ios/, nhánh codex/app-store-web-parity-20261023, commit 31cd18d. Nền local build 17 được xác minh ở 2916751/binary source 2ec1ca8, thay vì chỉ dùng remote native-parity 64610c8 cũ. Ghép sửa phiên/kết nối/display cache từ bb8b6f8/ac41f57/387c193 và góp ý sau A từ a681f7c; giữ các sửa native/âm/nhạc/Pencil. Cả luyện v1 trên main và luyện mới staging đều để đợt sau.
+
+Đã qua 80 suite riêng biệt (79 full runner và một test API bổ sung), TypeScript app/server, iOS Hermes export, Swift Pencil và 20.000 thao tác feedback native. Chưa QA máy thật với source mới.
+
+Lượt tạo binary đã upload source và tăng remote build number 17→18, sau đó Expo từ chối vì hết hạn mức iOS Free đến 1/11/2026. Không có build ID mới, không có submission. Build list kiểm tra lại vẫn mới nhất là 17, EAS 10fabeda-e081-4b96-9b29-afb8cfe7f30f FINISHED. Không tự retry/tăng tiếp số build; không nâng gói tính phí. Máy local chưa có Xcode/iPhoneOS SDK nên chưa build thay thế được.
+
+Apple API kiểm tra mới: draft 1.0 PREPARE_FOR_SUBMISSION, chưa chọn build/review detail, en-US chưa có description và có 0 screenshots. App Privacy đã được Huy xác nhận Publish ở chat cũ; không hỏi lại. Đã soạn copy Việt/Anh tại game-ios/docs/APP_STORE_LISTING_DRAFT.md. Còn ảnh app thật, review contact/demo và xác minh giá/vùng; các endpoint pricing/availability trả 404 không chứng minh giá/vùng cụ thể. Chưa sửa metadata, upload TestFlight mới hoặc gửi App Review.
+
+Điểm tiếp tục: Huy quyết định thêm lượt build Expo/chờ reset hoặc chuẩn bị Xcode; sau đó kiểm tra build/submission đang có trước khi tạo đúng một binary từ source đã chốt. Tiếp tục theo game-ios/docs/APP_STORE_WEB_PARITY.md.
+
 Mốc tài liệu: 22/10/2026. Những trạng thái hạ tầng dưới đây được dẫn từ nguồn cuối đã đọc; cần kiểm tra live trước hành động phát hành.
 
 | Môi trường | Địa chỉ/trạng thái | Nguồn |

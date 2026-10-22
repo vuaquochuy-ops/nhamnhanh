@@ -8,6 +8,6 @@ Vòng lặp luyện tập được nêu trong bàn giao cơ chế: muốn chinh 
 
 Insight định tính được nguồn bàn giao ghi lại: có người dùng game để kích thích não/thay lướt mạng xã hội; có người ở lại vì muốn lên bậc 5, vướng phần trăm; có người đến từ thử thách bạn bè. Đây là các quan sát phỏng vấn được tóm tắt, chưa đại diện cho toàn bộ tập người chơi.
 
-Ưu tiên hiện tại: hoàn thiện cơ chế và bản luyện trên web/staging, sau đó gom cập nhật app thành một đợt; song song thực hiện kế hoạch phân phối 10K. Mục tiêu doanh thu 500 triệu/tháng đã được thảo luận, mô hình thực thi/ads vẫn cần kiểm chứng.
+Ưu tiên cập nhật 23/10: hoàn thiện app theo những phần web đã chốt để phát hành App Store trước; phần luyện tập đang hoàn thiện lên ở đợt sau. Xem [quyết định](../decisions/2026-10-23-app-before-practice.md). Song song thực hiện kế hoạch phân phối 10K. Mục tiêu doanh thu 500 triệu/tháng đã được thảo luận, mô hình thực thi/ads vẫn cần kiểm chứng.
 
 Nguồn: [bàn giao cơ chế](../../sources/mechanics/PRACTICE-MECHANICS-HANDOFF-2026-10-22.md), [roadmap](../../ROADMAP.md), chat phát hành và growth trong [chỉ mục](../sources/threads.json).

@@ -6,6 +6,8 @@ Cập nhật tổ chức 23/10/2026: Project **Nhẩm nhanh** đã gắn đúng 
 
 ## Mục tiêu đang diễn ra
 
+Cập nhật ưu tiên 23/10: Huy chốt đưa các phần web đã ổn định vào app để phát hành App Store trước; luyện tập lên sau. Source tích hợp local 31cd18d tại game-ios/, nhánh codex/app-store-web-parity-20261023, nền build 17; 80 suite, TypeScript, iOS export và Swift policy qua. Expo chặn tạo binary vì hết lượt iOS Free đến 1/11; đã tăng remote số 18 nhưng chưa tạo build/submission mới. Máy chưa có Xcode/iOS SDK. Chờ Huy chọn năng lực build; xem docs/engineering/releases.md và docs/decisions/2026-10-23-app-before-practice.md.
+
 Hoàn thiện vòng chơi → nhận ra trở ngại → luyện đúng phần cần cải thiện → trở lại chinh phục. Đồng thời phát triển phân phối tới mục tiêu 10K cuối tháng và chuẩn bị đợt cập nhật app chung.
 
 ## Các luồng đang làm
@@ -16,7 +18,7 @@ Hoàn thiện vòng chơi → nhận ra trở ngại → luyện đúng phần c
 | Cơ chế Nước Rút và luyện tự do | Rule, path/nội dung, P2/C8 và UI đã có bộ bàn giao. | docs/product/practice.md |
 | Practice staging | Nhánh codex/practice-staging-20261022, commit 393ff8b, checkout sạch. Có engine/backend và kết quả 19 nhóm test theo báo cáo nguồn. Chưa có URL public. | sources/staging/STATUS-2026-10-22.md |
 | Cơ chế Leo Tháp/Cháy Não/Tổng hợp | Chat cơ chế đang tiếp tục sau bộ bàn giao Nước Rút. Đề xuất Cháy Não ở các lượt mới nhất chưa chốt đầy đủ. | docs/product/open-mechanics.md |
-| Native/iOS | Nguồn chat phát hành báo build 17 hợp lệ, thử nội bộ; chưa gửi App Store. Huy muốn hoàn thiện web rồi gom một đợt app/TestFlight. | docs/engineering/releases.md |
+| Native/iOS | Build 17 là bản mới nhất trên EAS. Source mới 31cd18d đã ghép web ổn định, hoãn luyện; kiểm thử qua. Tạo binary bị chặn do hết lượt Expo iOS Free; chưa upload mới/App Review. | docs/engineering/releases.md |
 | Growth | Đã có Google Sheet kế hoạch 10K với hai tab. Mốc 31/10; số liệu lịch sử có thời điểm riêng. | docs/growth/README.md |
 | Railway report | Chat vận hành báo REPORT_HEAP_MB=2048 đã lưu, redeploy bị chặn lúc kiểm tra; chưa có bằng chứng mức mới đã chạy. | docs/engineering/releases.md |
 | Gom context | Code, 113 snapshot và inventory đã có; Project đã tạo đúng thư mục, 31 chat xác nhận chuyển, còn các ngoại lệ được ghi riêng. | MIGRATION.md |

@@ -6,6 +6,7 @@ Quyết định được gom ở đây để truy vết; chi tiết rule chỉ c
 
 | Ngày | Trạng thái | Quyết định | Nguồn |
 | --- | --- | --- | --- |
+| 23/10 | Đã chốt | Cập nhật app theo web đã chốt và phát hành trước; luyện tập lên sau | [Quyết định](2026-10-23-app-before-practice.md), Huy trong chat hiện tại |
 | 22/10 | Đã chốt theo nguồn | Free practice tự chọn, không log/M/probe chọn đường; completion vẫn cần bằng chứng | sources/practice-approved/01-LATEST-DECISIONS.md |
 | 22/10 | Đã chốt theo nguồn | C8 8/7, blueprint 1–2–1–4; P2 giữ 12/11 | Cùng nguồn |
 | 22/10 | Đã chốt theo nguồn | M guided Sprint có từ log; phân biệt B thô và T thực thi | Cùng nguồn |
