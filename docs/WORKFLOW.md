@@ -11,3 +11,5 @@
 Chủ sở hữu thông tin: CURRENT giữ trạng thái, product giữ rule, engineering giữ code/release, analytics giữ định nghĩa/giới hạn, growth Sheet giữ tiến độ thực thi, decisions giữ lý do thay đổi.
 
 Khi mở riêng thư mục game/, nó không tự mang thư mục context cha theo mọi cấu hình app. Ưu tiên mở Project tại thư mục nham-nhanh và đọc AGENTS.md gốc trước.
+
+Các chat đã chuyển vào Project vẫn giữ cwd/checkout cũ. Khi tiếp tục chúng, chỉ rõ đường dẫn hub `/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/AGENTS.md` và CURRENT.md; không mặc định chỉ đổi nhóm sidebar là chat cũ tự đọc chỉ dẫn mới.

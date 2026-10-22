@@ -2,6 +2,8 @@
 
 Mốc tổng hợp: 22/10/2026, Asia/Ho_Chi_Minh. Đây là trạng thái từ code và các nguồn được dẫn, không phải dashboard live.
 
+Cập nhật tổ chức 23/10/2026: Project **Nhẩm nhanh** đã gắn đúng thư mục hub; xác nhận 31 chat đã chuyển. Chat đang hoạt động có lệnh chuyển được nhận nhưng metadata còn chờ; hai chat nguồn cũ cần thao tác sidebar của Huy. Xem MIGRATION.md. Các trạng thái sản phẩm bên dưới vẫn là mốc nguồn 22/10.
+
 ## Mục tiêu đang diễn ra
 
 Hoàn thiện vòng chơi → nhận ra trở ngại → luyện đúng phần cần cải thiện → trở lại chinh phục. Đồng thời phát triển phân phối tới mục tiêu 10K cuối tháng và chuẩn bị đợt cập nhật app chung.
@@ -17,7 +19,7 @@ Hoàn thiện vòng chơi → nhận ra trở ngại → luyện đúng phần c
 | Native/iOS | Nguồn chat phát hành báo build 17 hợp lệ, thử nội bộ; chưa gửi App Store. Huy muốn hoàn thiện web rồi gom một đợt app/TestFlight. | docs/engineering/releases.md |
 | Growth | Đã có Google Sheet kế hoạch 10K với hai tab. Mốc 31/10; số liệu lịch sử có thời điểm riêng. | docs/growth/README.md |
 | Railway report | Chat vận hành báo REPORT_HEAP_MB=2048 đã lưu, redeploy bị chặn lúc kiểm tra; chưa có bằng chứng mức mới đã chạy. | docs/engineering/releases.md |
-| Gom context | Code, 113 snapshot và inventory đã có; Project trong sidebar và chuyển chat còn cần hoàn tất. | REVIEW.md |
+| Gom context | Code, 113 snapshot và inventory đã có; Project đã tạo đúng thư mục, 31 chat xác nhận chuyển, còn các ngoại lệ được ghi riêng. | MIGRATION.md |
 
 ## Trọng điểm để tránh dùng nhầm nguồn
 

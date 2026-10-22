@@ -1,6 +1,6 @@
 # Nhẩm Nhanh — nơi làm việc chung
 
-Cập nhật: 22/10/2026, giờ Việt Nam. Chủ dự án: Huy.
+Cập nhật tổ chức Project: 23/10/2026, giờ Việt Nam. Mốc tổng hợp nội dung nguồn: 22/10/2026. Chủ dự án: Huy.
 
 Bắt đầu ở [CURRENT.md](CURRENT.md). File đó cho biết việc đang làm, trạng thái triển khai và tài liệu cần đọc. [REVIEW.md](REVIEW.md) tập hợp những điểm cần Huy review.
 
@@ -27,9 +27,11 @@ Thư mục này đã gom mã nguồn GitHub vào `game/`, giữ các bản tài 
 
 ## Bắt đầu sử dụng trong app
 
-Thêm chính thư mục chứa file này thành Project mới tên **Nhẩm Nhanh** trong sidebar Codex. Khi chọn thư mục, chọn thư mục cha chứa `AGENTS.md` và `game/`, để các chat đọc được cả context lẫn code.
+Huy đã tạo Project **Nhẩm nhanh**, gắn đúng thư mục chứa file này. Project ID: `c2b1ea3d-63c7-428d-9657-c4caecbf685c`.
 
-Công cụ trong lượt migration này chưa tạo được Project: không có API tạo Project và Computer Use từ chối điều khiển app Codex. 34 chat đã được lập danh sách tại [threads.json](docs/sources/threads.json), chưa di chuyển. Sau khi Project xuất hiện trong danh sách app, có thể tiếp tục chuyển các chat vào bằng công cụ có sẵn.
+Đã xác nhận 31/34 chat trong danh mục nằm trong Project. Lệnh chuyển chat đang làm việc đã được app nhận nhưng metadata danh sách còn chưa cập nhật. Hai chat cũ cần người dùng kéo vào Project để xác nhận thư mục nguồn. Chi tiết ở [MIGRATION.md](MIGRATION.md) và [threads.json](docs/sources/threads.json).
+
+Chat cũ giữ nguyên thư mục làm việc đã ghi; việc đổi Project không tự đổi checkout. Nếu tiếp tục chat cũ, yêu cầu đọc AGENTS.md và CURRENT.md tại thư mục hub này. Chat mới nên mở ngay trong Project để bắt đầu ở thư mục chung.
 
 Mở chat mới trong Project và giao việc cụ thể. Ví dụ:
 

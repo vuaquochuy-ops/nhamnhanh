@@ -2,11 +2,11 @@
 
 Lần gom này đã xác định được nguồn cho nhiều phần; không cần chốt lại P2/C8 hoặc thiết kế đã duyệt.
 
-## Việc cần làm để dùng Project
+## Project đã dùng được; còn vài chat cần thao tác tay
 
-Thêm thư mục đang chứa README.md này thành Project **Nhẩm Nhanh** trong sidebar Codex. Chọn thư mục cha chứa AGENTS.md và game/. Công cụ không có API tạo Project; Computer Use trả về “Computer Use is not allowed to use the app 'com.openai.codex' for safety reasons.”
+Ngày 23/10, Huy đã tạo Project **Nhẩm nhanh** và công cụ xác nhận đúng thư mục. Đã xác nhận 31 chat chuyển thành công. Hai chat **Plan game distribution and testing** và **Respond to greeting** cần Huy kéo vào Project trong sidebar, vì app yêu cầu xác nhận thêm thư mục nguồn. Chat đang làm việc được app nhận lệnh chuyển nhưng danh sách chưa cập nhật. Xem [MIGRATION.md](MIGRATION.md) để hoàn tất.
 
-Sau khi Project tồn tại, báo trong chat này để chuyển các chat liên quan theo docs/sources/threads.json. Hiện chưa có chat nào được chuyển; các thư mục cũ vẫn nguyên vẹn.
+Project đã dùng được cho chat mới. Các thư mục/checkout cũ vẫn giữ nguyên.
 
 ## Nội dung cần review khi tiếp tục đúng luồng
 
