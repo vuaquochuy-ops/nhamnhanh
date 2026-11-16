@@ -122,6 +122,18 @@ Mục tiêu: hết ván chỉ cho thấy **được mấy điểm**, rồi đưa
 - Nút cố định dưới: "Chơi lại màn N". Máy tính: "Xem lại" ở cột trái, màn xem lại thế chỗ cột bản đồ, Esc quay lại.
 - Dữ liệu: `replay` của `hoc_hanh_attempts` (§6.4) cho lượt có điểm cao nhất và lượt gần nhất của mỗi màn; lượt hủy (ẩn app) không có.
 
+### 4.6 Web trên điện thoại (< 1024px)
+Đợt 1 lên staging là **web**, và phần lớn người chơi web dùng điện thoại, nên đây là bố cục chính. Giống app điện thoại (mẫu `ui.html`, `lop1-3-huong.html`, `chuyen-man.html`), thêm các điểm riêng của trình duyệt:
+1. **Bề rộng:** đúng bố cục ở 360, 375, 390, 414px màn dọc; không cuộn ngang. Màn ngang dùng cách game đang làm.
+2. **Chiều cao:** lấy chiều cao thật của cửa sổ (thanh địa chỉ Safari/Chrome co giãn) như màn chơi web hiện tại; khi đang chơi, bàn phím số luôn nằm gọn trong màn, trang không cuộn, không bị thanh dưới của trình duyệt che.
+3. **Nhập số:** luôn dùng **bàn phím số của game** (`NumPad`), không bật bàn phím hệ thống — kể cả ở "Xem cách làm" tự điền (mẫu `ui.html` dùng ô nhập trình duyệt cho nhanh; bản thật thay bằng bàn phím của game).
+4. **Cỡ chữ câu hỏi:** web co theo bề rộng như hiện tại (tối đa 64px); câu dài nhất mỗi nấc (§5.4) không tràn ở 360px, dòng nhãn nhỏ không xuống dòng làm đẩy bàn phím.
+5. **Ẩn tab / chuyển app / khoá máy** giữa lượt (`visibilitychange`, `pagehide`, giống `useGame.ts` hiện có): hủy lượt như §3.4; quay lại thấy dòng nhẹ "Lượt vừa rồi đã dừng vì bạn rời màn hình" + Chơi lại.
+6. **Âm thanh / rung:** trình duyệt chỉ phát tiếng sau lần chạm đầu (nút Chơi đã là lần chạm); rung không có trên Safari iPhone thì bỏ qua lặng lẽ; theo cài đặt âm thanh hiện có.
+7. **Trình duyệt trong app** (Messenger, Zalo, Facebook, Threads): chơi được như khách; dùng luồng mở Safari/Chrome và nhắc đăng nhập giữ tiến độ đang có của game (`docs/INAPP_BROWSER_ESCAPE.md`), không làm luồng mới.
+8. **Mạng chập chờn:** kết quả chưa gửi được lưu tạm trong máy (theo `ticketId`) để tải lại trang vẫn gửi tiếp; "Đang lưu…" như §4.1.
+9. **Nhẹ máy:** chỉ dựng chi tiết chặng đang học + chặng kế (như mẫu), tải phần Học Hành khi mở (không làm Home chậm hơn); hiệu ứng sau ván mượt trên máy tầm trung.
+
 ## 5. Bộ sinh câu
 
 ### 5.1 Nguyên tắc chung
