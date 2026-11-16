@@ -1,6 +1,6 @@
 # Học Hành: đợt 1 lên staging (16/11/2026)
 
-> Trạng thái: **đã deploy staging `6b2eb97`** (push 16:57:18 VN, bundle khớp lúc 16:58:36 VN). **Chưa production, chưa native, chưa máy thật.** Production chỉ khi Huy thử staging và duyệt.
+> Trạng thái: **đã deploy staging `b819d91`** (lần 1 `6b2eb97` push 16:57:18 VN, khớp 16:58:36; lần 2 đồng bộ 39 ví dụ Xem cách làm đã duyệt, push 17:07:04, khớp bundle `index-c87701cb…` lúc 17:08:33 VN). **Chưa production, chưa native, chưa máy thật.** Production chỉ khi Huy thử staging và duyệt.
 
 Thử tại [staging.nhamnhanh.com](https://staging.nhamnhanh.com) → ô **Học Hành** trên Home (hoặc mục Học Hành trên thanh menu máy tính).
 
@@ -10,9 +10,9 @@ Codex bắt đầu theo [PROMPT](PROMPT.md) rồi dừng vì hết credit. Claud
 
 | Mục | Giá trị |
 |---|---|
-| Nhánh tính năng | `codex/hoc-hanh-20261116` · commit **`80f6aed`** · nền `origin/main` `4c97068` |
+| Nhánh tính năng | `codex/hoc-hanh-20261116` · **`80f6aed`** + **`581208c`** (đồng bộ ví dụ đã duyệt) · nền `origin/main` `4c97068` |
 | Worktree tính năng | `~/.codex/worktrees/hoc-hanh-20261116/game` |
-| Nhánh port staging | `codex/hoc-hanh-staging-20261116` · commit **`6b2eb97`** · nền staging `462b434` |
+| Nhánh port staging | `codex/hoc-hanh-staging-20261116` · **`6b2eb97`** + **`b819d91`** · nền staging `462b434` |
 | Worktree port | `~/.codex/worktrees/hoc-hanh-staging-20261116/game` |
 | Staging trước khi port | `462b434` (gồm Đấu hạng 1.1, 2 commit giao diện Đấu hạng và Home sắp lại có khe Học Hành) |
 | Main / production | Không đổi, vẫn `4c97068`. Không native, không TestFlight. |
@@ -79,7 +79,7 @@ Trên staging thật (tài khoản QA có sẵn "QA Domain 1107"): Home điện 
 ## Chờ Huy
 
 1. **X8.2** "√100 + 10² − 100" co còn 38,2pt trên iPhone 375 (thấp hơn bậc 40pt khoảng 4,5%). Nấc này không có trong danh sách co nhẹ của spec §5.4. Test tạm cho phép; cần Huy chọn giữ nguyên hay thu hẹp phạm vi số.
-2. 39 ví dụ "Xem cách làm" của 12 dạng mới vẫn là Draft, cần duyệt trước production.
+2. ~~39 ví dụ "Xem cách làm"~~: Huy đã duyệt 16/11; staging `b819d91` dùng bản đã duyệt (chỉ đổi trường trạng thái, nội dung không đổi).
 3. Số câu thật từng nấc ở [`pool-sizes.json`](pool-sizes.json) để Claude chỉnh `poolEstimate` trong config.
 4. Thử staging trên máy thật rồi mới quyết production (gom vào đợt đẩy production một lần/ngày).
 
