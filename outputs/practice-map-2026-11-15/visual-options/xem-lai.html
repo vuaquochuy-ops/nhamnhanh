@@ -1,0 +1,177 @@
+<title>Xem lại lượt Học Hành</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: hai điện thoại: trái là thẻ màn đã chơi trên bản đồ (lối vào), phải là màn xem lại lượt chơi; cột ghi chú bên dưới. Giao diện sáng duy nhất (giấy vở). */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3;
+  --ink:#1C2A4A; --inkSoft:#5B6B8C; --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF; --page:#E3E9F1; --lock:#E4EAF2; --lockLine:#9AA8C0;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font-family:var(--font);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font-size:28px;font-weight:900;letter-spacing:-.02em;margin:0 0 6px}
+h1 mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit;padding:0 2px}
+.lead{color:var(--inkSoft);font-size:15px;line-height:1.55;margin:0 0 22px;max-width:76ch}
+.lead b{color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:flex-start}
+.col{display:flex;flex-direction:column;gap:10px;width:375px;max-width:100%}
+.cap{display:flex;gap:10px;align-items:baseline}
+.cap b{font-size:18px;font-weight:900;background:var(--ink);color:var(--white);border-radius:8px;padding:0 8px;line-height:28px}
+.cap span{font-size:17px;font-weight:900}
+.phone{position:relative;width:375px;max-width:100%;height:780px;border-radius:36px;border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink),0 18px 40px rgba(28,42,74,.18);overflow:hidden;
+  background-color:var(--paper);background-image:linear-gradient(var(--gridMajor) 1px,transparent 1px),linear-gradient(90deg,var(--gridMajor) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+button{font-family:var(--font)}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+/* ---- điện thoại 1: thẻ màn đã chơi ---- */
+.dim{position:absolute;inset:0;background:rgba(28,42,74,.35)}
+.lv{position:absolute;width:236px;min-height:62px;margin-top:-34px;border-radius:14px;border:2.5px solid var(--ink);background:var(--white);display:flex;align-items:center;box-shadow:3px 4px 0 var(--ink)}
+.lv .n{width:46px;flex:none;align-self:stretch;display:grid;place-items:center;border-right:2px solid var(--ink);font-size:16px;font-weight:900}
+.lv .t{flex:1;display:flex;align-items:center;gap:6px;padding:0 10px}
+.lv .ex{display:flex;flex-direction:column;flex:1;padding:7px 0}
+.lv .ex b{font-size:20px;font-weight:900}
+.lv .ex small{font-size:11px;font-weight:800;color:var(--inkSoft)}
+.lv .sc{color:var(--red);font-style:italic;font-weight:800;font-size:15px;transform:rotate(-5deg);border-bottom:2px solid var(--red);line-height:1}
+.lv.cur{background:var(--hl)}
+.lv.sel{box-shadow:0 0 0 4px var(--white),0 0 0 6.5px var(--ink)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-top:2px solid var(--ink);border-radius:22px 22px 0 0;padding:18px 18px 22px}
+.tg{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:800;background:var(--paper);border-radius:7px;padding:3px 9px}
+.tg svg{width:12px;height:12px}
+.sheet .exb{display:flex;align-items:baseline;gap:10px;margin:10px 0 2px}
+.sheet .exb b{font-size:36px;font-weight:900}
+.sheet .exb span{font-size:13px;font-weight:800;color:var(--inkSoft)}
+.sheet h3{margin:0 0 10px;font-size:17px;font-weight:900}
+.best{display:flex;align-items:center;gap:12px;border:2px solid var(--ink);border-radius:14px;padding:10px 12px;background:var(--paper);margin-bottom:12px}
+.best .big{font-size:34px;font-weight:900;font-style:italic;color:var(--red);line-height:1;transform:rotate(-5deg)}
+.best .big small{font-size:16px;color:var(--inkSoft);font-style:normal}
+.best .info{flex:1;font-size:13px;font-weight:700;color:var(--inkSoft);line-height:1.4}
+.best .info b{color:var(--ink)}
+.minibar{display:grid;grid-template-columns:repeat(20,1fr);gap:2px;margin-top:5px}
+.minibar i{height:8px;border-radius:2px}
+.cta{display:block;width:100%;height:54px;border-radius:14px;border:2px solid var(--ink);background:var(--hl);font:900 18px var(--font);color:var(--ink);box-shadow:0 4px 0 var(--ink);cursor:pointer}
+.sec{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:46px;border-radius:14px;border:2px solid var(--ink);background:var(--white);font:800 15px var(--font);color:var(--ink);box-shadow:0 3px 0 var(--ink);cursor:pointer;margin-top:10px}
+.sec.hot{background:var(--white);outline:3px solid var(--hl);outline-offset:2px}
+.two{display:flex;gap:10px}.two .sec{flex:1}
+
+/* ---- điện thoại 2: xem lại ---- */
+.rv{position:absolute;inset:0;display:flex;flex-direction:column}
+.rhead{flex:none;background:var(--paper);border-bottom:2px solid var(--ink);padding:14px 16px 12px}
+.rtop{display:flex;align-items:center;gap:8px}
+.rtop .back{width:30px;height:30px;border:0;background:none;padding:0;cursor:pointer}
+.rtop .back svg{width:24px;height:24px}
+.rtop h2{margin:0;font-size:20px;font-weight:900;flex:1}
+.rtop small{font-size:12.5px;font-weight:800;color:var(--inkSoft)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px;background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:3px}
+.tabs button{border:0;border-radius:9px;padding:7px 4px;font-size:13px;font-weight:800;background:none;color:var(--inkSoft);cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.rbody{flex:1;overflow:auto;padding:14px 16px 16px;scrollbar-width:none}
+.sum{display:flex;align-items:center;gap:14px;background:var(--white);border:2.5px solid var(--ink);border-radius:16px;box-shadow:3px 4px 0 var(--ink);padding:12px 14px}
+.sum .big{font-size:52px;font-weight:900;font-style:italic;color:var(--red);line-height:1;transform:rotate(-6deg);font-variant-numeric:tabular-nums}
+.sum .big small{font-size:20px;color:var(--inkSoft);font-style:normal}
+.sum .meta{flex:1;font-size:12.5px;font-weight:700;color:var(--inkSoft);line-height:1.45}
+.sum .meta b{color:var(--ink);font-size:14px}
+.stamp{display:inline-block;border:2.5px solid var(--tick);color:var(--tick);border-radius:7px;padding:1px 7px;font-size:12px;font-weight:900;letter-spacing:.06em;transform:rotate(-6deg);margin-left:4px}
+.track{position:relative;margin:16px 0 4px}
+.cells{display:grid;grid-template-columns:repeat(20,1fr);gap:3px}
+.cells i{height:18px;border-radius:4px;border:1.5px solid var(--ink);background:var(--white)}
+.cells i.ok{background:var(--tick);border-color:var(--tick)}
+.cells i.slow{background:var(--hl);border-color:#C9A800}
+.cells i.bad{background:var(--red);border-color:var(--red)}
+.marks{position:relative;height:16px;font-size:11px;font-weight:900;color:var(--inkSoft);margin-top:3px}
+.marks span{position:absolute;transform:translateX(-50%)}
+.counts{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0}
+.counts span{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;border-radius:999px;padding:3px 10px;border:1.5px solid var(--ink);background:var(--white)}
+.counts i{width:10px;height:10px;border-radius:3px}
+.tip{margin:12px 0 0;background:var(--hl);border:2px solid var(--ink);border-radius:12px;padding:9px 12px;font-size:13.5px;font-weight:800;line-height:1.4}
+.lhead{display:flex;justify-content:space-between;align-items:center;margin:16px 0 6px}
+.lhead h4{margin:0;font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--inkSoft)}
+.lhead button{border:1.5px solid var(--ink);background:var(--white);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;cursor:pointer;color:var(--ink)}
+.q{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:8px 10px;margin-bottom:6px}
+.q .no{font-size:12px;font-weight:900;color:var(--inkSoft);text-align:center}
+.q .e{font-size:18px;font-weight:900;font-variant-numeric:tabular-nums}
+.q .e .ans{color:var(--tick)}
+.q .note{font-size:12px;font-weight:700;color:var(--inkSoft);margin-top:1px}
+.q .note b{color:var(--red)}
+.q .r{text-align:right;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;min-width:74px}
+.q .tbar{height:6px;border-radius:3px;background:var(--grid);margin-top:4px;position:relative;overflow:hidden}
+.q .tbar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.tier{display:inline-block;font-size:10.5px;font-weight:900;border-radius:5px;padding:1px 6px;margin-bottom:2px}
+.q.bad{border-color:var(--red);background:#FFF6F5}
+.q.slow{border-color:#C9A800;background:#FFFBE3}
+.rfoot{flex:none;background:var(--white);border-top:2px solid var(--ink);padding:12px 16px 18px}
+
+.notes{max-width:1100px;margin:30px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.notes div{background:var(--white);border:2px solid var(--ink);border-radius:14px;box-shadow:3px 4px 0 var(--ink);padding:14px 16px}
+.notes h3{margin:0 0 6px;font-size:15px;font-weight:900}
+.notes p{margin:0;font-size:14px;line-height:1.5;color:var(--inkSoft)}
+.notes b{color:var(--ink)}
+</style>
+
+<div class="wrap">
+  <h1>Xem lại <mark>một màn đã chơi</mark></h1>
+  <p class="lead">Màn điểm sau ván chỉ có con số. Ai muốn biết vì sao mất điểm thì <b>bấm vào thẻ màn đã chơi trên bản đồ → “Xem lại”</b>. Màn xem lại cho thấy lượt tốt nhất hoặc lượt gần nhất: thanh 20 ô như lúc chơi, câu nào chậm, câu nào sai, và một câu gợi ý cần làm gì để lên 10. Bấm thử các nút trong máy bên phải.</p>
+  <div class="row">
+    <div class="col"><div class="cap"><b>1</b><span>Thẻ màn đã chơi (lối vào)</span></div><div class="phone" id="p1"></div></div>
+    <div class="col"><div class="cap"><b>2</b><span>Xem lại lượt chơi</span></div><div class="phone" id="p2"></div></div>
+  </div>
+  <div class="notes">
+    <div><h3>Ba loại câu</h3><p><b>Xanh:</b> đúng và kịp giờ (được tính). <b>Vàng:</b> đúng nhưng chậm hơn mốc (không tính). <b>Đỏ:</b> sai, bỏ qua hoặc hết giờ. Mỗi câu ghi thời gian so với mốc và mức tốc độ như lúc chơi (Thần đồng, Cấp 3, Cấp 2, NGU).</p></div>
+    <div><h3>Mặc định chỉ hiện câu mất điểm</h3><p>Danh sách mở sẵn các câu vàng và đỏ, xếp theo thứ tự trong lượt; bấm “Xem cả 20 câu” để mở hết. Câu sai ghi đáp án đã gõ và đáp án đúng.</p></div>
+    <div><h3>Lượt nào được lưu</h3><p>Lưu <b>lượt có điểm cao nhất</b> và <b>lượt gần nhất</b> của mỗi màn (cả lượt chưa đạt). Lượt bị hủy do ẩn app không có. Khách cũng xem được; đăng nhập thì gộp như tiến độ.</p></div>
+    <div><h3>Trên máy tính</h3><p>Nút “Xem lại” nằm ở cột trái dưới nút Chơi lại; màn xem lại mở thế chỗ cột bản đồ (cột trái giữ nguyên), Esc để quay lại bản đồ.</p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+const BOLT='<svg viewBox="0 0 12 12"><path d="M7 .5L1.8 7h3.6l-.8 4.5 5.6-6.9H6.6z" fill="#1C2A4A"/></svg>';
+const TICK='<svg width="17" height="15" viewBox="0 0 18 16" fill="none" stroke="#1E8C6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M2.5 8.5l4.2 4 9-10"/></svg>';
+const EYE='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+const MOC=1.9, fs=v=>String(v).replace(".",",");
+// hai lượt mẫu của màn 17 · Tốc độ · Chia bảng 2–5 (mốc 1,9 s/câu)
+const mk=(spec)=>spec.map(([a,b,ans,t],k)=>{const right=a/b;const st=ans===null?"bad":ans!==right?"bad":t>MOC?"slow":"ok";return {k:k+1,a,b,ans,right,t,st}});
+const BEST=mk([[35,5,7,1.2],[24,4,6,1.0],[18,3,6,1.3],[40,5,8,1.1],[27,3,9,2.4],[16,2,8,0.9],[45,5,9,1.4],[32,4,8,1.2],[21,3,7,1.6],[14,2,7,0.8],[30,5,6,1.0],[36,4,9,1.5],[12,3,4,1.1],[20,5,4,0.9],[28,4,7,1.8],[18,2,9,1.0],[24,3,8,1.3],[25,5,5,0.7],[16,4,4,1.2],[27,3,8,1.9]]);
+const LAST=mk([[40,5,8,1.3],[28,4,7,1.7],[21,3,7,2.2],[35,5,7,1.1],[18,2,9,1.0],[32,4,7,1.4],[24,3,8,1.9],[45,5,9,1.2],[16,4,4,1.0],[27,3,9,2.1],[20,5,4,0.9],[36,4,9,1.6],[14,2,7,0.8],[30,5,6,1.1],[12,3,null,1.9],[24,4,6,1.3],[25,5,5,0.8],[18,3,6,1.5],[16,2,8,1.1],[32,4,8,2.6]]);
+const scoreOf=L=>{const ok=L.filter(q=>q.st==="ok").length;return Math.floor(ok/20*20)/2};
+const COL={ok:"#1E8C6E",slow:"#FFE45C",bad:"#D6362F"};
+const tier=t=>{const r=t/MOC;return r<=.35?["Thần đồng","#1E8C6E","#fff"]:r<=.6?["Cấp 3","#DDF2EA","#1C2A4A"]:r<=1?["Cấp 2","#EEF2F7","#1C2A4A"]:["NGU","#D6362F","#fff"]};
+
+/* ---- điện thoại 1 ---- */
+const card=(n,ex,kd,st,sc)=>`<div class="lv ${st}${n===17?" sel":""}" style="left:${[26,74,122,74][n%4]}px;top:${{15:640,16:536,17:432,18:328,19:224}[n]}px"><span class="n">${n}</span><span class="t"><span class="ex"><b>${ex}</b><small>${kd}</small></span>${sc?TICK+`<span class="sc">${sc}</span>`:""}</span></div>`;
+const bestSc=scoreOf(BEST);
+document.getElementById("p1").innerHTML=card(19,"47 × 100","Thành thạo","lock")+card(18,"90 − 40","Tốc độ","cur")+card(17,"35 : 5","Tốc độ","done",fs(bestSc)+"/10")+card(16,"90 − 40","Thành thạo","done","9/10")+card(15,"35 : 5","Thành thạo","done","10/10")+
+ `<div class="dim"></div><div class="sheet"><span class="tg">${BOLT}Màn 17 · Lớp 2 · Tốc độ</span><div class="exb"><b>35 : 5</b><span>câu ví dụ</span></div><h3>Chia bảng 2–5</h3>
+  <div class="best"><span class="big">${fs(bestSc)}<small>/10</small></span><div class="info"><b>Điểm cao nhất</b> · 3 lượt đã chơi<div class="minibar">${BEST.map(q=>`<i style="background:${COL[q.st]}"></i>`).join("")}</div></div></div>
+  <button class="cta">Chơi lại màn 17</button><div class="two"><button class="sec hot" id="open">${EYE}Xem lại</button><button class="sec">Xem cách làm</button></div></div>`;
+
+/* ---- điện thoại 2 ---- */
+let TAB="best", ALL=false;
+function render(){
+  const L=TAB==="best"?BEST:LAST, sc=scoreOf(L), ok=L.filter(q=>q.st==="ok").length, slow=L.filter(q=>q.st==="slow"), bad=L.filter(q=>q.st==="bad");
+  const pass=ok>=16, toTen=20-ok;
+  const cells=L.map(q=>`<i class="${q.st}" title="Câu ${q.k}"></i>`).join("");
+  const tip=!pass?`Thiếu <b>${16-ok} câu</b> nữa là đạt (cần 16/20). Lượt này có ${slow.length} câu đúng nhưng chậm: nhanh hơn một chút là gần đủ.`:toTen===0?"Tuyệt đối 20/20. Không còn gì để nâng.":`Lên 10 cần cả 20 câu được tính: ${slow.length?`làm nhanh hơn ở <b>${slow.length} câu chậm</b>`:""}${slow.length&&bad.length?" và ":""}${bad.length?`làm đúng <b>${bad.length} câu sai</b>`:""}.`;
+  const rows=L.filter(q=>ALL||q.st!=="ok").map(q=>{const [tn,tb,tc]=tier(q.t);const w=Math.min(100,q.t/(MOC*1.6)*100);
+    const note=q.st==="bad"?(q.ans===null?"Hết giờ, chưa trả lời":`Bạn gõ <b>${q.ans}</b> · đúng là ${q.right}`):q.st==="slow"?`Đúng nhưng chậm hơn mốc ${fs(MOC)} s`:"Đúng và kịp giờ";
+    return `<div class="q ${q.st}"><span class="no">${q.k}</span><div><div class="e">${q.a} : ${q.b} = <span class="ans">${q.right}</span></div><div class="note">${note}</div><div class="tbar"><i style="width:${w}%;background:${COL[q.st]}"></i></div></div><div class="r"><span class="tier" style="background:${tb};color:${tc}">${tn}</span><br>${fs(q.t)} s</div></div>`}).join("");
+  document.getElementById("p2").innerHTML=`<div class="rv"><div class="rhead"><div class="rtop"><button class="back" aria-label="Quay lại"><svg viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><h2>Màn 17 · 35 : 5</h2><small>Tốc độ · mốc ${fs(MOC)} s/câu</small></div>
+    <div class="tabs"><button data-t="best" aria-pressed="${TAB==="best"}">Tốt nhất · ${fs(scoreOf(BEST))}</button><button data-t="last" aria-pressed="${TAB==="last"}">Gần nhất · ${scoreOf(LAST)>=8?fs(scoreOf(LAST)):"chưa đạt"}</button></div></div>
+   <div class="rbody">
+    <div class="sum"><span class="big">${pass?fs(sc):"–"}<small>/10</small></span><div class="meta"><b>${ok}/20 câu được tính</b>${pass?'<span class="stamp">ĐẠT</span>':'<span class="stamp" style="border-color:#D6362F;color:#D6362F">CHƯA ĐẠT</span>'}<br>${TAB==="best"?"Hôm qua, 20:14":"Hôm nay, 08:02"} · ${fs(Math.round(L.reduce((a,q)=>a+q.t,0)*10)/10)} s cả lượt</div></div>
+    <div class="track"><div class="cells">${cells}</div><div class="marks"><span style="left:77.5%">8 đạt</span><span style="left:87.5%">9</span><span style="left:97.5%">10</span></div></div>
+    <div class="counts"><span><i style="background:#1E8C6E"></i>${ok} đúng kịp giờ</span><span><i style="background:#FFE45C;border:1px solid #C9A800"></i>${slow.length} đúng chậm</span><span><i style="background:#D6362F"></i>${bad.length} sai</span></div>
+    <div class="tip">${tip}</div>
+    <div class="lhead"><h4>${ALL?"Cả 20 câu":`Câu mất điểm (${slow.length+bad.length})`}</h4><button id="all">${ALL?"Chỉ câu mất điểm":"Xem cả 20 câu"}</button></div>
+    ${rows||'<p style="color:#5B6B8C;font-weight:700">Không có câu nào mất điểm.</p>'}
+   </div>
+   <div class="rfoot"><button class="cta">Chơi lại màn 17</button></div></div>`;
+  document.querySelectorAll("#p2 .tabs button").forEach(b=>b.onclick=()=>{TAB=b.dataset.t;render()});
+  document.getElementById("all").onclick=()=>{ALL=!ALL;render()};
+}
+render();
+document.getElementById("open").onclick=()=>{TAB="best";ALL=false;render();document.getElementById("p2").animate([{transform:"translateX(30px)",opacity:.4},{transform:"none",opacity:1}],{duration:280,easing:"ease-out"})};
+})();
+</script>

@@ -1,0 +1,358 @@
+<title>Học Hành</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Bố cục: một cột kiểu điện thoại trên giấy ô ly; bản đồ bậc thang thẻ → thẻ màn → màn chơi kiểu Nước Rút → kết quả.
+   Giữ nhận diện đã duyệt: giấy ô ly 24px, mực, bút đỏ, dạ quang, xanh đạt, font hệ thống. Cố ý chỉ một giao diện sáng (giấy vở). */
+:root {
+  --paper: #FBFCFE;
+  --grid: #E3EAF5;
+  --ink: #1C2A4A;
+  --ink-soft: #5B6B8C;
+  --line: #C6D3E3;
+  --red: #D23B2E;
+  --red-soft: #FBE4E1;
+  --hi: #FFF06A;
+  --ok: #1E8A4C;
+  --ok-soft: #E2F4E9;
+  --lock: #EEF1F6;
+  --card: #FFFFFF;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+html, body { height: 100%; }
+body {
+  background: var(--paper);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--ink);
+  font-family: var(--font);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.app { max-width: 440px; margin: 0 auto; padding-block: 16px 40px; }
+button { font-family: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--hi); outline-offset: 2px; }
+.note { font-size: 12px; color: var(--ink-soft); line-height: 1.45; }
+
+/* Đầu bản đồ */
+.top { display: grid; gap: 10px; background: var(--card); border: 2px solid var(--ink); border-radius: 14px; padding: 14px 16px; box-shadow: 4px 4px 0 var(--ink); }
+.top h1 { margin: 0; font-size: 22px; letter-spacing: -.01em; }
+.top .goal { font-size: 14px; }
+.top .goal b { background: linear-gradient(transparent 55%, var(--hi) 55%); }
+.bar { height: 8px; border-radius: 99px; background: var(--lock); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--ink); border-radius: 99px; }
+.tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.chip { font-size: 12px; border: 1.5px solid var(--line); background: var(--card); border-radius: 99px; padding: 5px 10px; }
+.chip[aria-pressed="true"] { border-color: var(--ink); background: var(--hi); }
+
+/* Bản đồ bậc thang thẻ */
+.map { display: grid; gap: 22px; margin-top: 24px; position: relative; }
+.grade-label { justify-self: center; font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; background: var(--ink); color: #fff; padding: 6px 12px; border-radius: 99px; }
+.award { justify-self: center; font-size: 13px; border: 2px dashed var(--red); color: var(--red); padding: 8px 14px; border-radius: 10px; background: var(--card); }
+.award.got { border-style: solid; background: var(--red-soft); }
+.lv { position: relative; width: 78%; display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 10px; text-align: left;
+  background: var(--card); border: 2px solid var(--ink); border-radius: 12px; padding: 10px 12px; box-shadow: 3px 3px 0 var(--ink); }
+.lv:nth-of-type(odd) { justify-self: start; } .lv:nth-of-type(even) { justify-self: end; }
+.lv .no { font-size: 13px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.lv .ex { font-size: 20px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lv .kind { font-size: 12px; color: var(--ink-soft); margin-top: 2px; }
+.lv .score { font-size: 26px; font-weight: 800; color: var(--red); font-style: italic; transform: rotate(-6deg); font-variant-numeric: tabular-nums; }
+.lv .tick { color: var(--ok); font-weight: 800; font-size: 13px; }
+.lv.exam { border-color: var(--red); box-shadow: 3px 3px 0 var(--red); }
+.lv.exam .ex { font-size: 16px; }
+.lv.cur { background: var(--hi); transform: scale(1.04); }
+.lv.cur::after { content: "Tiếp theo"; position: absolute; top: -11px; right: 12px; font-size: 11px; font-weight: 700; background: var(--ink); color: #fff; padding: 2px 8px; border-radius: 99px; }
+.lv.locked { background: var(--lock); border-color: var(--line); box-shadow: none; color: var(--ink-soft); }
+.lv.locked .ex { font-weight: 600; }
+
+/* Tờ thẻ màn */
+.sheet-bg { position: fixed; inset: 0; background: rgba(28,42,74,.35); display: grid; align-items: end; justify-items: center; z-index: 20; }
+.sheet { width: 100%; max-width: 440px; background: var(--card); border-top: 2px solid var(--ink); border-radius: 18px 18px 0 0; padding: 18px 20px calc(20px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 12px; max-height: 88vh; overflow: auto; }
+.sheet h2 { margin: 0; font-size: 20px; }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.fact { border: 1.5px solid var(--line); border-radius: 10px; padding: 8px; text-align: center; }
+.fact b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+.fact span { font-size: 11px; color: var(--ink-soft); }
+.howto { background: var(--paper); border: 1.5px dashed var(--ink-soft); border-radius: 10px; padding: 10px 12px; font-size: 14px; line-height: 1.5; }
+.btn { border: 2px solid var(--ink); background: var(--ink); color: #fff; font-weight: 700; font-size: 16px; padding: 12px 16px; border-radius: 12px; }
+.btn.ghost { background: var(--card); color: var(--ink); }
+.row { display: flex; gap: 10px; } .row .btn { flex: 1; }
+
+/* Màn chơi */
+.play { display: grid; gap: 14px; }
+.hud { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; }
+.icon-btn { border: 2px solid var(--ink); background: var(--card); border-radius: 10px; padding: 8px 10px; font-weight: 700; font-size: 14px; }
+.replay { border: 2px solid var(--ink); background: var(--card); border-radius: 10px; padding: 8px 12px; font-weight: 700; font-size: 14px; white-space: nowrap; transition: background .2s, color .2s; }
+.replay.failed { background: var(--red); border-color: var(--red); color: #fff; }
+.clock { text-align: center; font-variant-numeric: tabular-nums; }
+.clock .t { font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
+.clock .m { font-size: 12px; color: var(--ink-soft); }
+.tbar { height: 10px; border-radius: 99px; background: var(--lock); overflow: hidden; border: 1.5px solid var(--line); }
+.tbar i { display: block; height: 100%; background: var(--ink); }
+.count { display: flex; justify-content: space-between; font-size: 14px; font-variant-numeric: tabular-nums; }
+.count b { font-size: 16px; }
+.qbox { position: relative; background: var(--card); border: 2px solid var(--ink); border-radius: 16px; box-shadow: 4px 4px 0 var(--ink); padding: 26px 12px 18px; text-align: center; min-height: 150px; display: grid; align-content: center; gap: 10px; }
+.q { font-size: clamp(30px, 10vw, 42px); font-weight: 800; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.ans { font-size: 32px; font-weight: 700; min-height: 40px; font-variant-numeric: tabular-nums; border-bottom: 3px solid var(--ink); justify-self: center; min-width: 96px; padding: 0 8px; }
+.qbox.right .ans { color: var(--ok); border-color: var(--ok); }
+.qbox.wrong .ans { color: var(--red); border-color: var(--red); text-decoration: line-through; }
+.fb { position: absolute; top: 8px; right: 12px; font-weight: 800; font-size: 15px; color: var(--red); }
+.fb.ok { color: var(--ok); }
+.correct-ans { font-size: 14px; color: var(--red); min-height: 18px; }
+.pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.pad button { border: 2px solid var(--ink); background: var(--card); border-radius: 12px; font-size: 24px; font-weight: 700; padding: 12px 0; box-shadow: 2px 2px 0 var(--ink); touch-action: manipulation; }
+.pad button:active { transform: translate(2px, 2px); box-shadow: none; }
+.pad .skip { font-size: 15px; color: var(--ink-soft); }
+.count3 { font-size: 96px; font-weight: 800; text-align: center; padding: 60px 0; }
+
+/* Kết quả */
+.result { display: grid; gap: 14px; text-align: center; background: var(--card); border: 2px solid var(--ink); border-radius: 16px; box-shadow: 4px 4px 0 var(--ink); padding: 22px 18px; }
+.big { font-size: 84px; font-weight: 800; color: var(--red); font-style: italic; line-height: 1; transform: rotate(-5deg); }
+.stamp { justify-self: center; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; border: 3px solid var(--ok); color: var(--ok); padding: 4px 14px; border-radius: 8px; transform: rotate(-3deg); }
+.stamp.no { border-color: var(--red); color: var(--red); }
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; text-align: left; }
+.stats div { border: 1.5px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 13px; color: var(--ink-soft); }
+.stats b { display: block; color: var(--ink); font-size: 18px; font-variant-numeric: tabular-nums; }
+.legend { margin-top: 28px; background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; }
+.legend h3 { margin: 0; font-size: 14px; }
+.legend ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.5; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="app" id="app"></div>
+
+<script>
+// ---------- Cấu hình màn Lớp 1–2 (trích hoc-hanh-config.json, bản Draft 16/11) ----------
+const LEVELS = [
+ {no:1,g:1,kind:'thanh_thao',nac:'C1.1',m:48},{no:2,g:1,kind:'thanh_thao',nac:'M1.1',m:54},
+ {no:3,g:1,kind:'toc_do',nac:'C1.1',m:24},{no:4,g:1,kind:'toc_do',nac:'M1.1',m:27},
+ {no:5,g:1,kind:'thanh_thao',nac:'A_BU.1',m:43},{no:6,g:1,kind:'toc_do',nac:'A_BU.1',m:27},
+ {no:7,g:1,kind:'giua_ky',m:25,slots:{'C1.1':6,'M1.1':7,'A_BU.1':7}},
+ {no:8,g:1,kind:'thanh_thao',nac:'A_TRON.1',m:46},{no:9,g:1,kind:'thanh_thao',nac:'C1.2',m:65},
+ {no:10,g:1,kind:'toc_do',nac:'A_TRON.1',m:29},{no:11,g:1,kind:'toc_do',nac:'C1.2',m:33},
+ {no:12,g:1,kind:'thanh_thao',nac:'M1.2',m:66},{no:13,g:1,kind:'toc_do',nac:'M1.2',m:33},
+ {no:14,g:1,kind:'cuoi_ky',m:27,slots:{'C1.1':3,'M1.1':3,'A_BU.1':3,'A_TRON.1':3,'C1.2':4,'M1.2':4}},
+ {no:15,g:2,kind:'thanh_thao',nac:'D1',m:49},{no:16,g:2,kind:'thanh_thao',nac:'A_TRON.2',m:50},
+ {no:17,g:2,kind:'toc_do',nac:'D1',m:31},{no:18,g:2,kind:'toc_do',nac:'A_TRON.2',m:32},
+ {no:19,g:2,kind:'thanh_thao',nac:'A_10.1',m:51},{no:20,g:2,kind:'toc_do',nac:'A_10.1',m:33},
+ {no:21,g:2,kind:'giua_ky',m:30,slots:{'D1':6,'A_TRON.2':7,'A_10.1':7}},
+ {no:22,g:2,kind:'thanh_thao',nac:'A_BU.2',m:51},{no:23,g:2,kind:'thanh_thao',nac:'A_DOI.1',m:55},
+ {no:24,g:2,kind:'toc_do',nac:'A_BU.2',m:33},{no:25,g:2,kind:'toc_do',nac:'A_DOI.1',m:35},
+ {no:26,g:2,kind:'thanh_thao',nac:'A_TRON.3',m:58},{no:27,g:2,kind:'toc_do',nac:'A_TRON.3',m:37},
+ {no:28,g:2,kind:'cuoi_ky',m:32,slots:{'D1':3,'A_TRON.2':3,'A_10.1':3,'A_BU.2':3,'A_DOI.1':4,'A_TRON.3':4}},
+];
+const KIND = {thanh_thao:'Thành thạo', toc_do:'Tốc độ', giua_ky:'Kiểm tra · Giữa kỳ', cuoi_ky:'Kiểm tra · Cuối kỳ'};
+
+// ---------- Bộ sinh câu: liệt kê toàn bộ kho, factKey coi đổi chỗ cộng/nhân là một ----------
+const R = (a, b) => { const o = []; for (let i = a; i <= b; i++) o.push(i); return o; };
+const NAC = {
+  'C1.1': {name:'Cộng 1 chữ số, tổng không quá 10', ex:'4 + 5', how:'Đếm tiếp từ số lớn hơn. 3 + 6: đứng ở 6, đếm thêm 3 → 9.',
+    pool(){ const o=[]; for(const a of R(1,9)) for(const b of R(a,9)) if(a+b<=10) o.push({k:`${a}+${b}`,sw:[a,b],op:'+',ans:a+b}); return o; }},
+  'C1.2': {name:'Cộng 1 chữ số qua 10', ex:'8 + 7', how:'Làm đầy một chục trước. 8 + 7: lấy 2 từ 7 để 8 thành 10, còn 5 → 15.',
+    pool(){ const o=[]; for(const a of R(2,9)) for(const b of R(a,9)) if(a+b>=11) o.push({k:`${a}+${b}`,sw:[a,b],op:'+',ans:a+b}); return o; }},
+  'M1.1': {name:'Bảng nhân 2 và 3', ex:'3 × 7', how:'3 × 7 là 3 nhóm 7. Nhớ 2 × 7 = 14 rồi cộng thêm một nhóm 7 → 21.',
+    pool(){ const s=new Map(); for(const a of [2,3]) for(const b of R(2,9)){ const x=Math.min(a,b),y=Math.max(a,b); s.set(`${x}x${y}`,{k:`${x}x${y}`,sw:[a,b],op:'×',ans:a*b}); } return [...s.values()]; }},
+  'M1.2': {name:'Bảng nhân 4 và 5', ex:'4 × 8', how:'× 4 là nhân đôi hai lần: 4 × 8 → 16 → 32. × 5 là một nửa của × 10: 5 × 8 = 80 : 2 = 40.',
+    pool(){ const s=new Map(); for(const a of [4,5]) for(const b of R(2,9)){ const x=Math.min(a,b),y=Math.max(a,b); s.set(`${x}x${y}`,{k:`${x}x${y}`,sw:[a,b],op:'×',ans:a*b}); } return [...s.values()]; }},
+  'A_BU.1': {name:'Bù 10', ex:'10 − 7 hoặc 3 + ? = 10', how:'Thuộc các cặp cộng ra 10: 1–9, 2–8, 3–7, 4–6, 5–5.',
+    pool(){ return R(1,9).map(a=>({k:`bu10-${a}`,text:()=>Math.random()<.5?`10 − ${a}`:`${a} + ? = 10`,ans:10-a})); }},
+  'A_TRON.1': {name:'Cộng hai số tròn chục', ex:'40 + 30', how:'Bỏ số 0 đi, tính số nhỏ, rồi gắn số 0 lại. 40 + 30: 4 + 3 = 7 → 70.',
+    pool(){ const o=[]; for(const a of R(1,9)) for(const b of R(a,9)) if(a+b<=10) o.push({k:`${a}0+${b}0`,sw:[a*10,b*10],op:'+',ans:(a+b)*10}); return o; }},
+  'A_TRON.2': {name:'Trừ hai số tròn chục', ex:'90 − 40', how:'Bỏ số 0 đi: 9 − 4 = 5 → 50.',
+    pool(){ const o=[]; for(const a of R(2,9)) for(const b of R(1,a-1)) o.push({k:`${a}0-${b}0`,text:`${a*10} − ${b*10}`,ans:(a-b)*10}); return o; }},
+  'A_TRON.3': {name:'Cộng, trừ số tròn trăm', ex:'300 + 500 hoặc 800 − 300', how:'Bỏ hai số 0: 8 − 3 = 5 → 500. 300 + 500: 3 + 5 = 8 → 800.',
+    pool(){ const o=[]; for(const a of R(1,9)) for(const b of R(a,9)) if(a+b<=10) o.push({k:`${a}00+${b}00`,sw:[a*100,b*100],op:'+',ans:(a+b)*100});
+      for(const a of R(2,9)) for(const b of R(1,a-1)) o.push({k:`${a}00-${b}00`,text:`${a*100} − ${b*100}`,ans:(a-b)*100}); return o; }},
+  'D1': {name:'Chia bảng 2–5', ex:'35 : 5', how:'Nghĩ ngược về bảng nhân: 35 : 5 là "5 nhân mấy bằng 35?" → 7.',
+    pool(){ const o=[]; for(const k of R(2,5)) for(const q of R(2,9)) o.push({k:`${k*q}:${k}`,text:`${k*q} : ${k}`,ans:q}); return o; }},
+  'A_10.1': {name:'Nhân với 10, 100, 1000', ex:'47 × 100', how:'Nhân 10, 100, 1000 là thêm 1, 2, 3 số 0 vào sau. 47 × 100 = 4700.',
+    pool(){ const o=[]; for(const n of R(2,99)) for(const m of [10,100,1000]) o.push({k:`${n}x${m}`,text:`${n} × ${m}`,ans:n*m}); return o; }},
+  'A_BU.2': {name:'Bù 100 với số tròn chục', ex:'100 − 30', how:'Hàng chục cộng lại ra 10: 100 − 30 → 3 cần thêm 7 → 70.',
+    pool(){ return R(1,9).map(a=>({k:`bu100-${a}0`,text:`100 − ${a*10}`,ans:100-a*10})); }},
+  'A_DOI.1': {name:'Nhân đôi số 2 chữ số, không nhớ', ex:'2 × 34', how:'Nhân đôi chục và đơn vị riêng: 2 × 34 → 60 và 8 → 68.',
+    pool(){ const o=[]; for(const t of R(1,4)) for(const u of R(1,4)) { const n=t*10+u; o.push({k:`2x${n}`,text:Math.random()<.5?`2 × ${n}`:`${n} × 2`,ans:2*n}); } return o; }},
+};
+for (const id in NAC) NAC[id].items = NAC[id].pool();
+const qText = it => typeof it.text === 'function' ? it.text() : it.text ?? (Math.random() < .5 ? `${it.sw[0]} ${it.op} ${it.sw[1]}` : `${it.sw[1]} ${it.op} ${it.sw[0]}`);
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// ---------- Tiến độ (chỉ trong trình duyệt này) ----------
+let S = { best: {}, open: 1, unlockAll: false, fails: {} };
+try { const s = JSON.parse(localStorage.getItem('hochanh-proto') || 'null'); if (s) S = Object.assign(S, s); } catch (e) {}
+const save = () => { try { localStorage.setItem('hochanh-proto', JSON.stringify(S)); } catch (e) {} };
+
+const app = document.getElementById('app');
+const fmt = s => s.toFixed(1).replace('.', ',');
+const isOpen = no => S.unlockAll || no <= S.open;
+const scoreOf = (T, M) => Math.min(10, 8 + 0.5 * Math.floor((1 - T / M) / 0.05 + 1e-9));
+const fmtScore = x => String(x).replace('.', ',');
+
+// ---------- Bản đồ ----------
+function renderMap() {
+  const g = (LEVELS.find(l => l.no === S.open) || LEVELS[LEVELS.length - 1]).g;
+  const inG = LEVELS.filter(l => l.g === g), left = inG.filter(l => !S.best[l.no]).length;
+  const pct = Math.round(100 * (inG.length - left) / inG.length);
+  let h = `<header class="top"><h1>Học Hành · Lớp ${g}</h1>
+    <div class="goal">${left ? `Còn <b>${left} màn</b> nữa là nhận giấy khen Lớp ${g}` : `Đã nhận giấy khen Lớp ${g}`}</div>
+    <div class="bar" aria-label="Tiến độ lớp ${g}"><i style="width:${pct}%"></i></div>
+    <div class="tools"><button class="chip" id="t-unlock" aria-pressed="${S.unlockAll}">Mở hết màn để thử</button>
+    <button class="chip" id="t-reset">Xoá tiến độ</button></div>
+    <div class="note">Prototype cơ chế: câu hỏi thật của Lớp 1–2, mốc giây bản Draft. Tiến độ chỉ lưu trên trình duyệt này.</div></header>
+    <div class="map">`;
+  for (const gr of [1, 2]) {
+    h += `<div class="grade-label">Lớp ${gr}</div>`;
+    for (const l of LEVELS.filter(x => x.g === gr)) {
+      const n = NAC[l.nac], exam = !l.nac, open = isOpen(l.no), best = S.best[l.no];
+      const cls = ['lv', exam ? 'exam' : '', !open ? 'locked' : '', open && !best && l.no === S.open ? 'cur' : ''].join(' ');
+      h += `<button class="${cls}" data-no="${l.no}" ${open ? '' : 'aria-disabled="true"'}>
+        <span class="no">${l.no}</span>
+        <span style="min-width:0"><div class="ex">${exam ? KIND[l.kind] : n.ex.split(' hoặc ')[0]}</div>
+        <div class="kind">${exam ? `Lớp ${gr} · ${Object.keys(l.slots).length} nấc` : KIND[l.kind]}${open ? '' : ' · 🔒'}</div></span>
+        ${best ? `<span style="text-align:center"><div class="score">${fmtScore(best)}</div><div class="tick">✓</div></span>` : '<span></span>'}</button>`;
+    }
+    const done = LEVELS.filter(x => x.g === gr).every(x => S.best[x.no]);
+    h += `<div class="award ${done ? 'got' : ''}">${done ? '🎖️ Đã nhận' : 'Giấy khen'} Lớp ${gr}</div>`;
+  }
+  h += `</div><section class="legend"><h3>Luật đang thử (bản 16/11)</h3><ul>
+    <li>Mọi màn chơi như Nước Rút: làm đến khi đủ 20 câu đúng (nấc ít câu thì đủ số câu có).</li>
+    <li>Sai +2 giây, bỏ câu +3 giây.</li>
+    <li>Về đích không quá mốc là đạt. Đúng mốc = 8 điểm, mỗi 5% nhanh hơn +0,5, nhanh hơn 20% = 10.</li>
+    <li>Quá mốc không dừng, không báo. Chỉ nút Chơi lại đổi thành "Đã trượt · Chơi lại".</li>
+    <li>Thành thạo có mốc rộng, Tốc độ chặt hơn, kiểm tra chặt nhất.</li></ul></section>`;
+  app.innerHTML = h;
+  app.querySelectorAll('.lv').forEach(b => b.onclick = () => { const no = +b.dataset.no; if (isOpen(no)) openSheet(no); });
+  document.getElementById('t-unlock').onclick = () => { S.unlockAll = !S.unlockAll; save(); renderMap(); };
+  document.getElementById('t-reset').onclick = () => { S = { best: {}, open: 1, unlockAll: false, fails: {} }; save(); renderMap(); };
+  const cur = app.querySelector('.lv.cur'); if (cur) cur.scrollIntoView({ block: 'center' });
+}
+
+// ---------- Thẻ màn ----------
+function levelInfo(l) {
+  if (l.nac) { const need = Math.min(20, NAC[l.nac].items.length); return { need, M: Math.ceil(l.m * need / 20) }; }
+  return { need: 20, M: l.m };
+}
+function openSheet(no) {
+  const l = LEVELS.find(x => x.no === no), n = NAC[l.nac], { need, M } = levelInfo(l), best = S.best[no];
+  const nudge = (S.fails[no] || 0) >= 2;
+  const bg = document.createElement('div'); bg.className = 'sheet-bg';
+  bg.innerHTML = `<div class="sheet" role="dialog" aria-label="Màn ${no}">
+    <div class="note">Màn ${no} · Lớp ${l.g} · ${KIND[l.kind]}</div>
+    <h2>${n ? n.name : `${KIND[l.kind]} Lớp ${l.g}`}</h2>
+    ${n ? `<div class="note">Ví dụ: <b style="color:var(--ink)">${n.ex}</b></div>` : `<div class="note">Trộn: ${Object.entries(l.slots).map(([k, c]) => `${NAC[k].ex.split(' hoặc ')[0]} (${c} câu)`).join(', ')}</div>`}
+    <div class="facts"><div class="fact"><b>${need}</b><span>câu đúng</span></div><div class="fact"><b>${M}s</b><span>mốc</span></div><div class="fact"><b>${best ? fmtScore(best) : '–'}</b><span>điểm cao nhất</span></div></div>
+    ${n ? `<details ${nudge ? 'open' : ''}><summary style="cursor:pointer;font-weight:700">${nudge ? 'Xem cách làm nhé?' : 'Xem cách làm'}</summary><div class="howto" style="margin-top:8px">${n.how}</div></details>` : ''}
+    <div class="row"><button class="btn ghost" id="s-close">Để sau</button><button class="btn" id="s-play">Chơi</button></div></div>`;
+  document.body.appendChild(bg);
+  const close = () => bg.remove();
+  bg.onclick = e => { if (e.target === bg) close(); };
+  bg.querySelector('#s-close').onclick = close;
+  bg.querySelector('#s-play').onclick = () => { close(); startLevel(no); };
+}
+
+// ---------- Màn chơi ----------
+let G = null;
+function buildQueues(l) {
+  const slots = l.nac ? { [l.nac]: Math.min(20, NAC[l.nac].items.length) } : l.slots;
+  const q = {}; for (const id in slots) q[id] = shuffle(NAC[id].items).map(it => ({ id, it }));
+  return { slots, q };
+}
+function nextQ() {
+  // màn trộn: rải theo số ô còn thiếu của từng nấc; màn đơn: một nấc
+  const want = Object.keys(G.slots).filter(id => G.got[id] < G.slots[id]);
+  const id = want[Math.floor(Math.random() * want.length)];
+  let item = G.q[id].shift();
+  if (!item) { const back = G.retry[id] || []; item = back.shift(); }
+  return item;
+}
+function startLevel(no) {
+  const l = LEVELS.find(x => x.no === no), { need, M } = levelInfo(l), { slots, q } = buildQueues(l);
+  G = { l, need, M, slots, q, got: Object.fromEntries(Object.keys(slots).map(k => [k, 0])), retry: {}, correct: 0, wrong: 0, skip: 0,
+        pen: 0, t0: 0, cur: null, input: '', lock: false, raf: 0, flagged: false };
+  app.innerHTML = `<div class="count3" id="c3">3</div>`;
+  let c = 3; const tick = () => { c--; const el = document.getElementById('c3'); if (!el) return; if (c > 0) { el.textContent = c; setTimeout(tick, 650); } else play(); };
+  setTimeout(tick, 650);
+}
+function play() {
+  app.innerHTML = `<div class="play">
+    <div class="hud"><button class="icon-btn" id="p-exit" aria-label="Thoát">✕</button>
+      <div class="clock"><div class="t" id="p-t">0,0s</div><div class="m">mốc ${G.M}s</div></div>
+      <button class="replay" id="p-replay">↻ Chơi lại</button></div>
+    <div class="tbar"><i id="p-bar" style="width:0%"></i></div>
+    <div class="count"><span>Đúng <b id="p-ok">0</b>/${G.need}</span><span id="p-pen" class="note">Sai 0 · Bỏ 0</span></div>
+    <div class="qbox" id="p-box"><span class="fb" id="p-fb"></span><div class="q" id="p-q"></div><div class="ans" id="p-ans">&nbsp;</div><div class="correct-ans" id="p-ca"></div></div>
+    <div class="pad" id="p-pad">${[1,2,3,4,5,6,7,8,9].map(d => `<button data-d="${d}">${d}</button>`).join('')}
+      <button class="skip" data-act="skip">Bỏ +3s</button><button data-d="0">0</button><button data-act="del" aria-label="Xoá">⌫</button></div></div>`;
+  document.getElementById('p-exit').onclick = () => { stop(); failCount(); renderMap(); };
+  document.getElementById('p-replay').onclick = () => { stop(); if (G.flagged) failCount(); startLevel(G.l.no); };
+  document.getElementById('p-pad').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.d) key(b.dataset.d); else if (b.dataset.act === 'del') key('del'); else key('skip'); };
+  G.t0 = performance.now(); show(nextQ()); loop();
+}
+const T = () => (performance.now() - G.t0) / 1000 + G.pen;
+function loop() {
+  const t = T();
+  const el = document.getElementById('p-t'); if (!el) return;
+  el.textContent = fmt(t) + 's';
+  document.getElementById('p-bar').style.width = Math.min(100, 100 * t / G.M) + '%';
+  if (!G.flagged && t > G.M) { G.flagged = true; const r = document.getElementById('p-replay'); r.classList.add('failed'); r.textContent = 'Đã trượt · Chơi lại'; }
+  G.raf = requestAnimationFrame(loop);
+}
+function stop() { cancelAnimationFrame(G.raf); document.onkeydown = null; }
+function failCount() { S.fails[G.l.no] = (S.fails[G.l.no] || 0) + 1; save(); }
+function show(item) {
+  G.cur = item; G.input = ''; G.lock = false;
+  const box = document.getElementById('p-box'); box.className = 'qbox';
+  document.getElementById('p-q').textContent = qText(item.it);
+  document.getElementById('p-ans').innerHTML = '&nbsp;';
+  document.getElementById('p-ca').textContent = ''; document.getElementById('p-fb').textContent = '';
+}
+function key(k) {
+  if (G.lock) return;
+  if (k === 'del') { G.input = G.input.slice(0, -1); }
+  else if (k === 'skip') { return judge('skip'); }
+  else if (G.input.length < 6) { G.input += k; }
+  document.getElementById('p-ans').textContent = G.input || ' ';
+  const a = String(G.cur.it.ans);
+  if (G.input.length >= a.length) judge(G.input === a ? 'ok' : 'wrong');
+}
+function judge(r) {
+  G.lock = true;
+  const box = document.getElementById('p-box'), fb = document.getElementById('p-fb'), id = G.cur.id;
+  if (r === 'ok') { G.correct++; G.got[id]++; box.classList.add('right'); fb.className = 'fb ok'; fb.textContent = '✓'; }
+  else {
+    if (r === 'wrong') { G.wrong++; G.pen += 2; fb.textContent = '+2s'; box.classList.add('wrong'); }
+    else { G.skip++; G.pen += 3; fb.textContent = '+3s'; }
+    fb.className = 'fb'; document.getElementById('p-ca').textContent = `Đáp án: ${G.cur.it.ans}`;
+    (G.retry[id] = G.retry[id] || []).push(G.cur);
+  }
+  document.getElementById('p-ok').textContent = G.correct;
+  document.getElementById('p-pen').textContent = `Sai ${G.wrong} · Bỏ ${G.skip}`;
+  if (G.correct >= G.need) { const t = T(); stop(); return setTimeout(() => finish(t), 250); }
+  setTimeout(() => show(nextQ()), r === 'ok' ? 180 : 700);
+}
+document.addEventListener('keydown', e => {
+  if (!G || !document.getElementById('p-pad')) return;
+  if (/^[0-9]$/.test(e.key)) key(e.key); else if (e.key === 'Backspace') key('del');
+});
+
+// ---------- Kết quả ----------
+function finish(t) {
+  const { l, M } = G, pass = t <= M, sc = pass ? scoreOf(t, M) : null, prev = S.best[l.no];
+  if (pass) { S.best[l.no] = Math.max(prev || 0, sc); S.fails[l.no] = 0; if (l.no === S.open && S.open < LEVELS.length) S.open++; else if (l.no === S.open) S.open = LEVELS.length + 1; }
+  else failCount();
+  save();
+  const pctFaster = Math.round(100 * (1 - t / M));
+  app.innerHTML = `<div class="result">
+    <div class="note">Màn ${l.no} · Lớp ${l.g} · ${KIND[l.kind]}</div>
+    ${pass ? `<div class="big">${fmtScore(sc)}</div><div class="stamp">Đạt</div>` : `<div class="stamp no">Chưa đạt</div><div class="note">Thiếu ${fmt(t - M)} giây so với mốc</div>`}
+    <div class="stats"><div><b>${fmt(t)}s</b>thời gian (gồm phạt)</div><div><b>${M}s</b>mốc màn</div>
+      <div><b>${G.wrong} · ${G.skip}</b>sai · bỏ</div><div><b>${pass ? (pctFaster > 0 ? pctFaster + '% nhanh hơn' : 'đúng mốc') : '–'}</b>so với mốc</div></div>
+    ${pass && prev && prev >= sc ? `<div class="note">Điểm cao nhất vẫn là ${fmtScore(prev)}.</div>` : ''}
+    <div class="row"><button class="btn ghost" id="r-map">Bản đồ</button>
+      ${pass && l.no < LEVELS.length ? `<button class="btn" id="r-next">Màn ${l.no + 1}</button>` : `<button class="btn" id="r-again">Chơi lại</button>`}</div>
+    <div class="note">Bản thật: kết quả, dấu Đạt và mở màn kế chờ server xác nhận.</div></div>`;
+  document.getElementById('r-map').onclick = renderMap;
+  const nx = document.getElementById('r-next'); if (nx) nx.onclick = () => openSheet(l.no + 1);
+  const ag = document.getElementById('r-again'); if (ag) ag.onclick = () => startLevel(l.no);
+}
+renderMap();
+</script>

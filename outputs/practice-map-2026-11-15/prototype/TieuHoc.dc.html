@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mẫu nền Tiểu học</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.wrap{width:390px;height:1800px;position:relative;overflow:hidden;background:#EEF2F7;font-family:-apple-system,"SF Pro Text","SF Pro Display",system-ui,"Segoe UI",Roboto,sans-serif}
+.wrap svg{display:block}
+.hand{font-family:"Patrick Hand","Comic Sans MS",cursive}
+</style>
+</helmet>
+<div class="wrap">
+<svg width="390" height="1800" viewBox="0 0 390 1800" role="img" aria-label="Mẫu bản đồ chặng Lớp 1 vẽ như trang vở ô ly: nét mực xanh, bút đỏ chấm điểm, bút dạ quang">
+<defs>
+<pattern id="minor" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" fill="none" stroke="#DCE4EE" stroke-width="1"></path></pattern>
+<pattern id="major" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0 H0 V120" fill="none" stroke="#C6D3E3" stroke-width="1.2"></path></pattern>
+</defs>
+
+<!-- Trang vở ô ly: ô 24px, đường đậm mỗi 5 ô, lề đỏ -->
+<rect width="390" height="1800" fill="#EEF2F7"></rect>
+<rect width="390" height="1800" fill="url(#minor)"></rect>
+<rect width="390" height="1800" fill="url(#major)"></rect>
+<path d="M44 0 V1800 M48 0 V1800" stroke="#D6362F" stroke-width="1.4" opacity="0.45"></path>
+
+<!-- ===== Hình vẽ nguệch ngoạc bằng bút bi ở lề (mực xanh, dạ quang, bút đỏ) ===== -->
+<g fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+
+<!-- phép tính viết tay -->
+<text class="hand" x="62" y="96" font-size="22" fill="#1C2A4A" stroke="none">2 × 3 = 6</text>
+<path d="M150 90 l6 7 l12 -16" stroke="#1E8C6E" stroke-width="3"></path>
+<text class="hand" x="300" y="560" font-size="20" fill="#1C2A4A" stroke="none">5 + 5</text>
+<text class="hand" x="304" y="584" font-size="20" fill="#1C2A4A" stroke="none">= 10</text>
+<text class="hand" x="58" y="1000" font-size="20" fill="#1C2A4A" stroke="none">9 − 4 = 5</text>
+<path d="M58 1008 H138" stroke="#FFE45C" stroke-width="9" opacity="0.9"></path>
+
+<!-- diều -->
+<g transform="translate(330 150)">
+<path d="M0 -36 L22 -6 L0 20 L-22 -6 Z" fill="#FFE45C"></path>
+<path d="M0 -36 V20 M-22 -6 H22"></path>
+<path d="M0 20 C-10 40 12 50 -2 70 C-12 84 4 94 -6 108" stroke-width="1.8"></path>
+<path d="M-8 42 l8 -4 l-2 9 Z M-10 78 l9 -3 l-3 9 Z" fill="#D6362F" stroke-width="1.4"></path>
+</g>
+
+<!-- bút chì -->
+<g transform="translate(78 1180) rotate(-14)">
+<rect x="-10" y="0" width="20" height="96" fill="#FFE45C"></rect>
+<path d="M-3 0 V96 M3 0 V96" stroke-width="1.2"></path>
+<rect x="-10" y="-16" width="20" height="16" rx="4" fill="#FFFFFF"></rect>
+<path d="M-10 -6 H10" stroke-width="1.6"></path>
+<path d="M-10 96 L0 120 L10 96 Z" fill="#FFFFFF"></path>
+<path d="M-3 112 L0 120 L3 112 Z" fill="#1C2A4A"></path>
+</g>
+
+<!-- chồng sách -->
+<g transform="translate(330 1000)">
+<rect x="-36" y="40" width="72" height="18" rx="2" fill="#FFFFFF"></rect>
+<rect x="-30" y="22" width="64" height="18" rx="2" fill="#FFE45C"></rect>
+<rect x="-34" y="4" width="66" height="18" rx="2" fill="#FFFFFF"></rect>
+<path d="M22 8 V18 M24 26 V36 M26 44 V54" stroke-width="1.4"></path>
+<path d="M-24 13 H4" stroke-width="1.4"></path>
+</g>
+
+<!-- quả táo bút đỏ -->
+<g transform="translate(86 880)">
+<path d="M0 -12 C-7 -21 -28 -19 -28 2 C-28 20 -12 30 0 25 C12 30 28 20 28 2 C28 -19 7 -21 0 -12 Z" fill="#FFFFFF"></path>
+<path d="M-20 0 C-20 -10 -12 -14 -6 -12" stroke="#D6362F" stroke-width="2"></path>
+<path d="M0 -12 C0 -19 2 -24 6 -28"></path>
+<path d="M6 -23 C13 -32 25 -28 23 -21 C16 -16 9 -18 6 -23 Z" fill="#DDF2EA"></path>
+</g>
+
+<!-- cặp sách -->
+<g transform="translate(336 740)">
+<path d="M-12 -16 C-12 -30 12 -30 12 -16" stroke-width="3"></path>
+<rect x="-30" y="-16" width="60" height="70" rx="12" fill="#FFFFFF"></rect>
+<path d="M-30 6 C-30 -8 30 -8 30 6 V20 H-30 Z" fill="#FFFFFF"></path>
+<rect x="-7" y="14" width="14" height="11" rx="3" fill="#FFE45C"></rect>
+<path d="M-20 36 H20 M-20 44 H8" stroke-width="1.4" stroke="#5B6B8C"></path>
+</g>
+
+<!-- hộp bút -->
+<g transform="translate(86 560)">
+<path d="M-12 6 L-16 -34 M0 6 V-44 M12 6 L16 -34" stroke-width="2"></path>
+<path d="M-16 -34 l-2 -10 l6 8 M0 -44 l0 -10 M16 -34 l2 -10 l-6 8" stroke-width="2"></path>
+<path d="M-26 6 H26 L22 56 H-22 Z" fill="#FFFFFF"></path>
+<path d="M-22 18 H22" stroke-width="1.6"></path>
+<text class="hand" x="0" y="44" text-anchor="middle" font-size="15" fill="#1C2A4A" stroke="none">bút</text>
+</g>
+
+<!-- tẩy -->
+<g transform="translate(330 430) rotate(10)">
+<rect x="-28" y="0" width="56" height="30" rx="7" fill="#FFFFFF"></rect>
+<rect x="2" y="0" width="26" height="30" rx="7" fill="#FFE45C"></rect>
+<path d="M2 0 V30"></path>
+</g>
+
+<!-- thước kẻ -->
+<g transform="translate(80 280) rotate(-8)">
+<rect x="-12" y="0" width="24" height="110" rx="3" fill="#FFFFFF"></rect>
+<path d="M-12 12 H-3 M-12 24 H-6 M-12 36 H-3 M-12 48 H-6 M-12 60 H-3 M-12 72 H-6 M-12 84 H-3 M-12 96 H-6" stroke-width="1.4"></path>
+</g>
+
+<!-- ngôi sao và dấu tick rải rác -->
+<path d="M318 300 l4 9 l10 1 l-8 6 l3 10 l-9 -5 l-9 5 l3 -10 l-8 -6 l10 -1 Z" fill="#FFE45C"></path>
+<path d="M300 1300 l6 7 l12 -16" stroke="#1E8C6E" stroke-width="3"></path>
+<path d="M62 700 l4 9 l10 1 l-8 6 l3 10 l-9 -5 l-9 5 l3 -10 l-8 -6 l10 -1 Z" fill="#FFFFFF"></path>
+<path d="M330 1180 q8 -10 16 0 q8 10 16 0" stroke-width="1.8"></path>
+</g>
+
+<!-- dấu đỏ "Bé ngoan" kiểu cô giáo đóng -->
+<g transform="translate(330 1230) rotate(-12)">
+<circle r="26" fill="none" stroke="#D6362F" stroke-width="2.4"></circle>
+<circle r="21" fill="none" stroke="#D6362F" stroke-width="1"></circle>
+<text class="hand" y="-2" text-anchor="middle" font-size="12" fill="#D6362F">BÉ</text>
+<text class="hand" y="12" text-anchor="middle" font-size="12" fill="#D6362F">NGOAN</text>
+</g>
+
+<!-- ===== Chân trang: trường học vẽ bút bi ===== -->
+<g fill="#FFFFFF" stroke="#1C2A4A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 1590 H380" fill="none" stroke-width="2"></path>
+<path d="M52 1640 L195 1586 L338 1640 Z"></path>
+<rect x="68" y="1640" width="254" height="120"></rect>
+<path d="M68 1652 H322" fill="none" stroke-width="1.6"></path>
+<rect x="140" y="1656" width="110" height="24" rx="5" fill="#1C2A4A"></rect>
+<g fill="#FFE45C"><rect x="84" y="1666" width="28" height="24" rx="3"></rect><rect x="84" y="1704" width="28" height="24" rx="3"></rect><rect x="122" y="1704" width="28" height="24" rx="3"></rect><rect x="278" y="1666" width="28" height="24" rx="3"></rect><rect x="240" y="1704" width="28" height="24" rx="3"></rect><rect x="278" y="1704" width="28" height="24" rx="3"></rect></g>
+<path d="M98 1666 V1690 M84 1678 H112 M98 1704 V1728 M84 1716 H112 M136 1704 V1728 M122 1716 H150 M292 1666 V1690 M278 1678 H306 M254 1704 V1728 M240 1716 H268 M292 1704 V1728 M278 1716 H306" fill="none" stroke-width="1.4"></path>
+<path d="M174 1760 V1716 C174 1700 216 1700 216 1716 V1760 Z"></path>
+<path d="M195 1706 V1760" fill="none" stroke-width="1.6"></path>
+<path d="M350 1760 V1590" fill="none" stroke-width="2.6"></path>
+<path d="M350 1594 L382 1604 L350 1616 Z" fill="#D6362F">
+<animate attributeName="d" values="M350 1594 L382 1604 L350 1616 Z;M350 1594 L380 1608 L350 1616 Z;M350 1594 L382 1604 L350 1616 Z" dur="1.6s" repeatCount="indefinite"></animate>
+</path>
+</g>
+<text x="195" y="1673" text-anchor="middle" font-size="12" font-weight="900" fill="#FFFFFF" letter-spacing="0.8">TIỂU HỌC</text>
+<path d="M10 1770 H380" stroke="#1C2A4A" stroke-width="2"></path>
+<text class="hand" x="195" y="1792" text-anchor="middle" font-size="15" fill="#5B6B8C">Trang 1 · Vở luyện nhẩm</text>
+
+<!-- trống trường -->
+<g transform="translate(32 1560)" fill="#FFFFFF" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-14 20 L-20 44 M14 20 L20 44" fill="none"></path>
+<rect x="-20" y="-12" width="40" height="32" rx="9"></rect>
+<ellipse cx="-20" cy="4" rx="5" ry="16" fill="#FFE45C"></ellipse>
+<path d="M-8 -12 V20 M4 -12 V20" fill="none" stroke-width="1.4"></path>
+<path d="M28 -16 L12 -2" fill="none" stroke-width="3"></path>
+</g>
+
+<!-- cây phượng: tán mực, hoa bút đỏ -->
+<g transform="translate(352 1510)" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 12 V64" fill="none" stroke-width="3"></path>
+<path d="M-36 14 C-52 0 -36 -24 -18 -20 C-14 -38 16 -40 20 -22 C40 -26 50 0 34 14 C26 26 -28 28 -36 14 Z" fill="#FFFFFF"></path>
+<g fill="#D6362F" stroke="none"><circle cx="-22" cy="-4" r="4"></circle><circle cx="-4" cy="-18" r="4"></circle><circle cx="16" cy="-6" r="4"></circle><circle cx="26" cy="8" r="4"></circle><circle cx="-8" cy="8" r="4"></circle><circle cx="6" cy="0" r="3"></circle></g>
+</g>
+
+<!-- ===== Con đường: nét bút bi, đoạn đã đi được tô dạ quang ===== -->
+<path d="M195 1470 C195 1400 247 1360 247 1300 C247 1256 280 1256 280 1212 C280 1168 281 1168 281 1124 C281 1080 250 1080 250 1036 C250 992 199 992 199 948 C199 904 146 904 146 860 C146 816 111 816 111 772 C111 728 108 728 108 684 C108 640 137 640 137 596" fill="none" stroke="#FFE45C" stroke-width="20" stroke-linecap="round" opacity="0.9"></path>
+<path d="M137 596 C137 552 188 552 188 508 C188 464 241 464 241 420 C241 376 277 376 277 332 C277 288 283 288 283 244 C283 200 255 200 255 156 C255 112 195 90 195 46" fill="none" stroke="#5B6B8C" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"></path>
+<path d="M195 1470 C195 1400 247 1360 247 1300 C247 1256 280 1256 280 1212 C280 1168 281 1168 281 1124 C281 1080 250 1080 250 1036 C250 992 199 992 199 948 C199 904 146 904 146 860 C146 816 111 816 111 772 C111 728 108 728 108 684 C108 640 137 640 137 596" fill="none" stroke="#1C2A4A" stroke-width="3.2" stroke-linecap="round"></path>
+<path d="M197 1468 C198 1398 249 1358 249 1298 C249 1254 282 1254 282 1210 C282 1166 283 1166 283 1122 C283 1078 252 1078 252 1034 C252 990 201 990 201 946 C201 902 148 902 148 858 C148 814 113 814 113 770 C113 726 110 726 110 682 C110 638 139 638 139 594" fill="none" stroke="#1C2A4A" stroke-width="1" stroke-linecap="round" opacity="0.45"></path>
+
+<!-- cổng trường -->
+<g stroke="#1C2A4A" stroke-width="2.4" stroke-linejoin="round">
+<rect x="118" y="1460" width="22" height="110" rx="3" fill="#FFFFFF"></rect>
+<rect x="250" y="1460" width="22" height="110" rx="3" fill="#FFFFFF"></rect>
+<rect x="104" y="1442" width="182" height="34" rx="10" fill="#1C2A4A"></rect>
+</g>
+<rect x="107" y="1445" width="182" height="34" rx="10" fill="none" stroke="#1C2A4A" stroke-width="2" opacity="0.3"></rect>
+<text x="195" y="1465" text-anchor="middle" font-size="13" font-weight="900" fill="#FFFFFF" letter-spacing="0.6">TRƯỜNG TIỂU HỌC</text>
+
+<!-- ===== Nhãn vở: tên chặng ===== -->
+<g transform="translate(195 1386)">
+<rect x="-104" y="-44" width="214" height="94" rx="16" fill="#1C2A4A"></rect>
+<rect x="-107" y="-47" width="214" height="94" rx="16" fill="#FFFFFF" stroke="#1C2A4A" stroke-width="2.4"></rect>
+<rect x="-99" y="-39" width="198" height="78" rx="10" fill="none" stroke="#1C2A4A" stroke-width="1" stroke-dasharray="3 3"></rect>
+<text x="0" y="-21" text-anchor="middle" font-size="10" font-weight="900" fill="#5B6B8C" letter-spacing="2">NHÃN VỞ</text>
+<rect x="-46" y="-12" width="92" height="12" fill="#FFE45C"></rect>
+<text x="0" y="0" text-anchor="middle" font-size="24" font-weight="900" fill="#1C2A4A" letter-spacing="-0.5">Lớp 1</text>
+<text x="-86" y="24" font-size="12" font-weight="700" fill="#5B6B8C">Trường:</text>
+<text class="hand" x="-38" y="24" font-size="16" fill="#1C2A4A">Tiểu học Nhẩm Nhanh</text>
+<path d="M-40 28 H90" stroke="#C6D3E3" stroke-width="1" stroke-dasharray="2 3"></path>
+<text x="-86" y="40" font-size="11" font-weight="700" fill="#5B6B8C">6 nấc · đạt 8/14 màn</text>
+</g>
+
+<!-- nhãn vở lớp 2 ở đỉnh, chưa mở -->
+<g transform="translate(195 24)">
+<rect x="-90" y="-30" width="180" height="56" rx="14" fill="#EEF2F7" stroke="#5B6B8C" stroke-width="2" stroke-dasharray="6 5"></rect>
+<text x="0" y="-6" text-anchor="middle" font-size="10" font-weight="900" fill="#5B6B8C" letter-spacing="2">NHÃN VỞ</text>
+<text x="0" y="14" text-anchor="middle" font-size="17" font-weight="900" fill="#5B6B8C">Lớp 2 · chưa mở</text>
+</g>
+
+<!-- ===== Các màn ===== -->
+<g font-weight="900" text-anchor="middle">
+<!-- đã đạt: vòng mực, nền xanh nhạt, điểm bút đỏ của cô -->
+<g transform="translate(247 1300)"><circle cx="3" cy="3" r="28" fill="#1C2A4A"></circle><circle r="28" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4"></circle><text y="7" font-size="20" fill="#1C2A4A">1</text>
+<g transform="translate(40 -26) rotate(-10)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">10</text><path d="M-14 -12 C2 -22 22 -12 14 6 C8 16 -14 14 -16 2" fill="none" stroke="#D6362F" stroke-width="1.8" stroke-linecap="round"></path></g></g>
+<g transform="translate(280 1212)"><circle cx="3" cy="3" r="28" fill="#1C2A4A"></circle><circle r="28" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4"></circle><text y="7" font-size="20" fill="#1C2A4A">2</text>
+<g transform="translate(-44 -26) rotate(8)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">9</text></g></g>
+<g transform="translate(281 1124)"><circle cx="3" cy="3" r="28" fill="#1C2A4A"></circle><circle r="28" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4"></circle><text y="7" font-size="20" fill="#1C2A4A">3</text>
+<circle cx="21" cy="21" r="11" fill="#FFE45C" stroke="#1C2A4A" stroke-width="2"></circle><path d="M23 13 L16 23 H21 L20 30 L27 20 H22 Z" fill="#1C2A4A"></path>
+<g transform="translate(-46 -24) rotate(8)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">8,5</text></g></g>
+<g transform="translate(250 1036)"><circle cx="3" cy="3" r="28" fill="#1C2A4A"></circle><circle r="28" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4"></circle><text y="7" font-size="20" fill="#1C2A4A">4</text>
+<circle cx="21" cy="21" r="11" fill="#FFE45C" stroke="#1C2A4A" stroke-width="2"></circle><path d="M23 13 L16 23 H21 L20 30 L27 20 H22 Z" fill="#1C2A4A"></path>
+<g transform="translate(44 -24) rotate(-8)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">9,5</text></g></g>
+<g transform="translate(199 948)"><circle cx="3" cy="3" r="28" fill="#1C2A4A"></circle><circle r="28" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4"></circle><text y="7" font-size="20" fill="#1C2A4A">5</text>
+<g transform="translate(42 -22) rotate(-10)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">10</text><path d="M-14 -12 C2 -22 22 -12 14 6 C8 16 -14 14 -16 2" fill="none" stroke="#D6362F" stroke-width="1.8" stroke-linecap="round"></path></g></g>
+<g transform="translate(146 860)"><circle cx="3" cy="3" r="28" fill="#1C2A4A"></circle><circle r="28" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4"></circle><text y="7" font-size="20" fill="#1C2A4A">6</text>
+<circle cx="21" cy="21" r="11" fill="#FFE45C" stroke="#1C2A4A" stroke-width="2"></circle><path d="M23 13 L16 23 H21 L20 30 L27 20 H22 Z" fill="#1C2A4A"></path>
+<g transform="translate(44 -24) rotate(-8)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">9</text></g></g>
+<!-- 7: kiểm tra giữa kỳ = tờ giấy kiểm tra gập góc -->
+<g transform="translate(111 772)"><path d="M-25 -29 H17 L31 -15 V35 H-25 Z" fill="#1C2A4A" transform="translate(3 3)"></path><path d="M-28 -32 H14 L28 -18 V32 H-28 Z" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4" stroke-linejoin="round"></path><path d="M14 -32 V-18 H28" fill="#FFFFFF" stroke="#1C2A4A" stroke-width="2" stroke-linejoin="round"></path><path d="M-20 -20 H6 M-20 18 H18 M-20 25 H10" stroke="#5B6B8C" stroke-width="1.4"></path><text y="8" font-size="19" fill="#1C2A4A">7</text>
+<g transform="translate(46 -6) rotate(-8)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">8,5</text></g></g>
+<g transform="translate(108 684)"><circle cx="3" cy="3" r="28" fill="#1C2A4A"></circle><circle r="28" fill="#DDF2EA" stroke="#1C2A4A" stroke-width="2.4"></circle><text y="7" font-size="20" fill="#1C2A4A">8</text>
+<g transform="translate(44 -24) rotate(-10)"><text class="hand" y="6" font-size="22" font-weight="400" fill="#D6362F">10</text><path d="M-14 -12 C2 -22 22 -12 14 6 C8 16 -14 14 -16 2" fill="none" stroke="#D6362F" stroke-width="1.8" stroke-linecap="round"></path></g></g>
+
+<!-- 9: đang chơi, tô dạ quang -->
+<g transform="translate(137 596)">
+<circle r="32" fill="none" stroke="#1C2A4A" stroke-width="2"><animate attributeName="r" values="31;44" dur="1.6s" repeatCount="indefinite"></animate><animate attributeName="opacity" values="0.7;0" dur="1.6s" repeatCount="indefinite"></animate></circle>
+<circle cx="3" cy="3" r="30" fill="#1C2A4A"></circle><circle r="30" fill="#FFE45C" stroke="#1C2A4A" stroke-width="2.6"></circle><text y="8" font-size="22" fill="#1C2A4A">9</text>
+<g transform="translate(34 -30) rotate(10)"><rect x="-17" y="-9" width="34" height="17" rx="5" fill="#D6362F"></rect><text y="4" font-size="10" fill="#FFFFFF">MỚI</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="1s" repeatCount="indefinite"></animateTransform>
+<rect x="-44" y="-82" width="88" height="28" rx="10" fill="#1C2A4A"></rect><path d="M-7 -55 L0 -47 L7 -55 Z" fill="#1C2A4A"></path><text y="-63" font-size="13" fill="#FFFFFF">Bạn ở đây</text></g>
+</g>
+
+<!-- chưa mở: viền nét đứt bút chì -->
+<g transform="translate(188 508)"><circle r="28" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="2.2" stroke-dasharray="5 4"></circle><text y="7" font-size="19" fill="#5B6B8C">10</text><circle cx="21" cy="21" r="10" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="1.8"></circle><path d="M22.5 14 L17 22 H21 L20 28 L26 20 H22 Z" fill="#5B6B8C"></path></g>
+<g transform="translate(241 420)"><circle r="28" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="2.2" stroke-dasharray="5 4"></circle><text y="7" font-size="19" fill="#5B6B8C">11</text><circle cx="21" cy="21" r="10" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="1.8"></circle><path d="M22.5 14 L17 22 H21 L20 28 L26 20 H22 Z" fill="#5B6B8C"></path></g>
+<g transform="translate(277 332)"><circle r="28" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="2.2" stroke-dasharray="5 4"></circle><text y="7" font-size="19" fill="#5B6B8C">12</text></g>
+<g transform="translate(283 244)"><circle r="28" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="2.2" stroke-dasharray="5 4"></circle><text y="7" font-size="19" fill="#5B6B8C">13</text><circle cx="21" cy="21" r="10" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="1.8"></circle><path d="M22.5 14 L17 22 H21 L20 28 L26 20 H22 Z" fill="#5B6B8C"></path></g>
+<g transform="translate(255 156)"><path d="M-28 -32 H14 L28 -18 V32 H-28 Z" fill="#FFFFFF" stroke="#5B6B8C" stroke-width="2.2" stroke-dasharray="5 4" stroke-linejoin="round"></path><path d="M14 -32 V-18 H28" fill="none" stroke="#5B6B8C" stroke-width="1.8"></path><text y="8" font-size="19" fill="#5B6B8C">14</text></g>
+</g>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1800}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

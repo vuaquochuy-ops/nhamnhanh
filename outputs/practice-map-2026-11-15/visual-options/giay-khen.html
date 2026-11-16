@@ -1,0 +1,215 @@
+<title>Giấy khen Học Hành</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: chọn chặng ở trên, xem tờ giấy to bên trái; lưới 6 mẫu bên dưới. Giao diện sáng duy nhất (giấy vở). */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3;
+  --ink:#1C2A4A; --inkSoft:#5B6B8C; --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF; --page:#E3E9F1; --lock:#E4EAF2;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font-family:var(--font);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font-size:28px;font-weight:900;letter-spacing:-.02em;margin:0 0 6px}
+h1 mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit;padding:0 2px}
+.lead{color:var(--inkSoft);font-size:15px;line-height:1.55;margin:0 0 18px;max-width:72ch}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+.chip{font:800 12.5px var(--font);border:2px solid var(--ink);background:var(--white);color:var(--ink);border-radius:999px;padding:5px 11px;cursor:pointer}
+.chip.sp{background:var(--hl)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.chip:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.stage{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.phone{width:375px;max-width:100%;min-height:720px;border-radius:36px;border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink),0 18px 40px rgba(28,42,74,.18);overflow:hidden;flex:none;
+  background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;
+  display:flex;flex-direction:column;justify-content:center;gap:18px;padding:28px 18px}
+.side{flex:1 1 300px;min-width:0;max-width:440px}
+.side h2{font-size:20px;font-weight:900;margin:4px 0 8px}
+.side p,.side li{color:var(--inkSoft);font-size:15px;line-height:1.55}
+.side b{color:var(--ink)}
+.side ul{padding-left:18px;margin:6px 0}
+.cta{display:block;width:100%;height:52px;border-radius:14px;border:2px solid var(--ink);background:var(--hl);font:900 18px var(--font);color:var(--ink);box-shadow:0 4px 0 var(--ink)}
+.sec{display:block;width:100%;height:46px;border-radius:14px;border:2px solid var(--ink);background:var(--white);font:800 16px var(--font);color:var(--ink);box-shadow:0 3px 0 var(--ink);margin-top:10px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin-top:40px}
+.gcell h3{font-size:15px;font-weight:900;margin:0 0 4px}
+.gcell p{margin:0 0 10px;font-size:13px;color:var(--inkSoft);line-height:1.45}
+
+/* ===== tờ giấy chung ===== */
+.cert{position:relative;width:100%;text-align:center;color:var(--ink)}
+.cert .brand{display:block;font-size:10.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--inkSoft)}
+.cert .ttl{margin:6px 0 4px;font-size:38px;font-weight:900;letter-spacing:.05em;line-height:1.05;color:var(--red);text-wrap:balance}
+.cert .line{margin:4px 0;font-size:14.5px;font-weight:700}
+.cert .who{display:inline-block;font-size:22px;font-weight:900;margin:8px 0 6px;border-bottom:2px dotted var(--ink);padding:0 10px;line-height:1.2}
+.cert .meta{margin:4px 0;font-size:13px;font-weight:700;color:var(--inkSoft)}
+.cert .avg{display:inline-block;margin-top:6px;font-size:13px;font-weight:800;color:var(--inkSoft)}
+.cert .avg b{color:var(--red);font-style:italic;font-size:20px}
+.stamp{position:absolute;right:14px;bottom:16px;transform:rotate(-12deg);border:3px solid var(--red);color:var(--red);border-radius:8px;padding:4px 9px;font-size:13px;font-weight:900;letter-spacing:.08em;background:rgba(255,255,255,.7);line-height:1}
+.stamp.round{left:50%;right:auto;margin-left:-37px;bottom:12px;border-radius:50%;width:74px;height:74px;display:grid;place-items:center;padding:0;font-size:10.5px;letter-spacing:.06em;text-align:center;box-shadow:inset 0 0 0 3px rgba(255,255,255,.9),inset 0 0 0 5px var(--red)}
+
+.cert .give{margin:8px 0 0;font-size:13px;font-weight:800;color:var(--inkSoft)}
+.cert .nm{display:inline-block;font-size:26px;font-weight:900;margin:2px 0 4px;border-bottom:2px dotted var(--ink);padding:0 12px;line-height:1.25;overflow:hidden;white-space:nowrap;max-width:100%;text-overflow:ellipsis}
+.cert .nm.guest{color:var(--inkSoft)}
+.cert .done{margin:2px 0;font-size:14.5px;font-weight:700}
+.cert .done b{font-weight:900}
+.title-pill{display:inline-flex;align-items:center;gap:6px;margin:8px 0 2px;background:var(--ink);color:var(--hl);font-size:14px;font-weight:900;border-radius:999px;padding:5px 14px 5px 10px}
+.title-pill svg{width:16px;height:16px}
+.c-tt .title-pill{background:var(--white);color:var(--ink);border:2px solid var(--ink)}
+.signin{margin:-6px 0 0;text-align:center;font-size:13px;font-weight:800;color:var(--inkSoft)}
+.signin a{color:var(--ink);text-decoration:underline;cursor:pointer}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.ctl label{font-size:13px;font-weight:800;color:var(--inkSoft)}
+.ctl input[type=text]{font:800 15px var(--font);color:var(--ink);border:2px solid var(--ink);border-radius:10px;padding:7px 10px;width:200px;background:var(--white)}
+.ctl .tg{font:800 13px var(--font);border:2px solid var(--ink);border-radius:10px;padding:7px 12px;background:var(--white);color:var(--ink);cursor:pointer}
+.ctl .tg[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+/* ===== hiệu ứng nhận giấy ===== */
+.play .cert{animation:certIn .55s cubic-bezier(.2,.9,.3,1.2) both}
+.play .nm{animation:write .7s .45s steps(14) both}
+.play .title-pill{animation:pop .45s 1.05s cubic-bezier(.3,1.6,.5,1) both}
+.play .stamp{animation:stampIn .32s 1.45s cubic-bezier(.5,0,.75,0) both}
+.play .cert.shake{animation:certIn .55s cubic-bezier(.2,.9,.3,1.2) both,thud .25s 1.75s both}
+.play .rays{animation:spin 18s linear infinite}
+.play .btns{animation:fadeUp .4s 1.9s both}
+@keyframes certIn{from{opacity:0;transform:translateY(60px) rotate(-4deg) scale(.92)}to{opacity:1;transform:none}}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+@keyframes stampIn{from{opacity:0;transform:rotate(-24deg) scale(2.6)}to{opacity:1;transform:rotate(-12deg) scale(1)}}
+@keyframes thud{0%{transform:none}35%{transform:translateY(3px) scale(.995)}100%{transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.stamp.round{transform-origin:center}
+@media (prefers-reduced-motion: reduce){.play *{animation:none!important}}
+/* 1. Giấy khen (mẫu đã duyệt) */
+.c-khen{background:var(--white);border:3px solid var(--ink);border-radius:8px;box-shadow:5px 6px 0 var(--ink);padding:26px 20px 26px;outline:2px solid var(--red);outline-offset:-10px}
+
+/* 2. Giấy chứng nhận hoàn thành Tiểu học */
+.c-cn{background:var(--white);border:3px solid var(--ink);border-radius:8px;box-shadow:5px 6px 0 var(--ink);padding:0 0 92px;overflow:hidden}
+.c-cn .band{background:var(--hl);border-bottom:3px solid var(--ink);padding:12px 16px 10px}
+.c-cn .band .brand{color:var(--ink)}
+.c-cn .ttl{font-size:28px;color:var(--ink);margin-top:20px}
+.c-cn .body{padding:0 20px}
+.c-cn .ribbon{display:inline-block;margin-top:8px;background:var(--red);color:var(--white);font-size:13px;font-weight:900;padding:5px 14px;border-radius:6px;letter-spacing:.04em}
+
+/* 3. Bằng tốt nghiệp THCS/THPT */
+.c-tn{background:var(--white);border:3px solid var(--ink);border-radius:10px;box-shadow:5px 6px 0 var(--ink);padding:10px}
+.c-tn .in{border:2px dashed var(--ink);border-radius:6px;padding:0 0 92px;overflow:hidden}
+.c-tn .head{background:var(--ink);color:var(--white);padding:14px 12px 12px}
+.c-tn .head .brand{color:var(--hl)}
+.c-tn .head .ttl{color:var(--white);font-size:30px;margin:4px 0 0}
+.c-tn .lvl{font-size:20px;font-weight:900;margin:16px 0 0;color:var(--red)}
+.c-tn .body{padding:0 16px}
+
+/* 4. Bằng học vị (cử nhân, thạc sĩ, tiến sĩ) */
+.c-hv{background:var(--ink);border:3px solid var(--ink);border-radius:12px;box-shadow:5px 6px 0 #0E1628;padding:12px}
+.c-hv .in{background:var(--white);border-radius:6px;outline:2px solid var(--hl);outline-offset:4px;padding:20px 16px 92px;position:relative}
+.c-hv .cap{width:56px;height:40px;margin:0 auto 2px;display:block}
+.c-hv .ttl{color:var(--ink);font-size:32px}
+.c-hv .deg{display:inline-block;font-size:21px;font-weight:900;background:var(--hl);padding:2px 10px;border-radius:4px;margin:4px 0}
+.c-hv .stamp{bottom:12px;right:10px}
+
+/* 5. Quyết định công nhận chức danh */
+.c-qd{background:var(--white);border:3px solid var(--ink);border-radius:6px;box-shadow:5px 6px 0 var(--ink);padding:22px 22px 96px;text-align:left}
+.c-qd .top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.c-qd .top span:last-child{color:var(--inkSoft);text-align:right}
+.c-qd .rule{height:2px;background:var(--ink);margin:10px 0 14px;width:60px}
+.c-qd .ttl{text-align:center;font-size:30px;color:var(--red);margin:0}
+.c-qd .sub{text-align:center;font-size:13px;font-weight:800;margin:4px 0 14px}
+.c-qd .art{font-size:14px;font-weight:700;line-height:1.5;margin:6px 0}
+.c-qd .art b{font-weight:900}
+.c-qd .rank{display:block;text-align:center;font-size:26px;font-weight:900;margin:10px 0 6px}
+.c-qd .sign{position:absolute;left:22px;bottom:30px;font-size:12px;font-weight:800;color:var(--inkSoft)}
+.c-qd .stamp{bottom:18px;right:14px}
+
+/* 6. Vinh danh Thiên tài */
+.c-tt{background:var(--hl);border:4px solid var(--ink);border-radius:20px;box-shadow:6px 7px 0 var(--ink);padding:26px 18px 28px;overflow:hidden}
+.c-tt .rays{position:absolute;left:50%;top:-180px;width:800px;height:800px;margin-left:-400px;pointer-events:none;opacity:.5}
+.c-tt .star{width:84px;height:84px;display:block;margin:0 auto 6px;position:relative}
+.c-tt .ttl{font-size:46px;color:var(--ink);letter-spacing:.02em;position:relative}
+.c-tt .brand{color:var(--ink);position:relative}
+.c-tt .line,.c-tt .meta,.c-tt .avg{position:relative}
+.c-tt .meta,.c-tt .avg{color:var(--ink)}
+.c-tt .stamp{background:var(--white)}
+</style>
+
+<div class="wrap">
+  <h1>Giấy khen <mark>Học Hành</mark> · 25 chặng</h1>
+  <p class="lead">Mỗi chặng xong nhận một tờ, có <b>tên người chơi</b> và <b>danh hiệu theo điểm trung bình</b> của chặng (từ 9,5: Xuất sắc · từ 9: Giỏi · còn lại: Khá). Khi hiện, tờ giấy trượt lên, tên được viết ra, danh hiệu bật lên rồi đóng dấu. Có 6 mẫu, càng lên cao càng trang trọng: giấy khen (mẫu đã duyệt) → giấy chứng nhận Tiểu học → bằng tốt nghiệp → bằng học vị → quyết định công nhận chức danh → vinh danh Thiên tài. Bấm một chặng để xem tờ của chặng đó trên màn hình nhận giấy. Ô vàng là 9 tờ đặc biệt.</p>
+  <div class="ctl"><label for="pname">Tên người chơi</label><input type="text" id="pname" value="Minh Anh" maxlength="24"><button class="tg" id="guest" aria-pressed="false">Xem khi là khách</button></div>
+  <div class="chips" id="chips"></div>
+  <div class="stage">
+    <div class="phone" id="ph"></div>
+    <div class="side" id="side"></div>
+  </div>
+  <div class="gallery" id="gal"></div>
+</div>
+
+<script>
+(function(){
+const STG=[["Lớp 1","Tiểu học",14,2],["Lớp 2","Tiểu học",14,2],["Lớp 3","Tiểu học",14,2],["Lớp 4","Tiểu học",14,2],["Lớp 5","Tiểu học",15,3],["Lớp 6","THCS",14,2],["Lớp 7","THCS",14,2],["Lớp 8","THCS",14,2],["Lớp 9","THCS",15,3],["Lớp 10","THPT",14,2],["Lớp 11","THPT",14,2],["Lớp 12","THPT",15,3],["Đại học năm 1","Đại học",14,2],["Đại học năm 2","Đại học",14,2],["Đại học năm 3","Đại học",14,2],["Đại học năm 4","Đại học",15,3],["Thạc sĩ năm 1","Sau đại học",14,2],["Thạc sĩ năm 2","Sau đại học",15,3],["Nghiên cứu sinh năm 1","Sau đại học",14,2],["Nghiên cứu sinh năm 2","Sau đại học",14,2],["Nghiên cứu sinh năm 3","Sau đại học",12,2],["Tiến sĩ","Sau đại học",13,3],["Phó giáo sư","Học hàm",12,2],["Giáo sư","Học hàm",12,2],["Thiên tài","Thiên tài",12,2]];
+// loại tờ cho từng chặng (1-based)
+const KIND=s=>s===5?"cn":s===9||s===12?"tn":s===16||s===18||s===22?"hv":s===23||s===24?"qd":s===25?"tt":"khen";
+const MAPNAME={5:"Giấy chứng nhận hoàn thành Tiểu học",9:"Bằng tốt nghiệp THCS",12:"Bằng tốt nghiệp THPT",16:"Bằng cử nhân",18:"Bằng thạc sĩ",22:"Bằng tiến sĩ",23:"Chức danh Phó giáo sư",24:"Chức danh Giáo sư",25:"Danh hiệu Thiên tài"};
+const mapName=s=>MAPNAME[s]||"Giấy khen "+STG[s-1][0];
+const AVG=[9.2,8.8,9.5,9,9.3,8.9,9.1,9.4,9.6,8.7,9.2,9,9.3,9.5,8.9,9.2,9.4,9.6,9.1,9.3,9.7,9.5,9.6,9.8,10];
+const fs=v=>String(v).replace(".",",");
+const NEXT=s=>s<25?STG[s][0]:null;
+const stampTxt=s=>({khen:s>=13?"LÊN NĂM":"LÊN LỚP",cn:"TỐT NGHIỆP",tn:"TỐT NGHIỆP",hv:s===16?"TỐT NGHIỆP":"BẢO VỆ XONG",qd:"CÔNG NHẬN",tt:"PHÁ ĐẢO"})[KIND(s)];
+const CAPSVG='<svg class="cap" viewBox="0 0 56 40" aria-hidden="true"><path d="M4 14 L28 4 L52 14 L28 24 Z" fill="#1C2A4A" stroke="#1C2A4A" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 18 V28 C14 34 42 34 42 28 V18" fill="#FFE45C" stroke="#1C2A4A" stroke-width="2.5"/><path d="M48 16 V28" stroke="#D6362F" stroke-width="3" stroke-linecap="round"/><circle cx="48" cy="30" r="2.6" fill="#D6362F"/></svg>';
+const STAR='<svg class="star" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#fff" stroke="#1C2A4A" stroke-width="3"/><path d="M24 9.5 L28.3 18.5 L38.2 19.7 L30.9 26.5 L32.8 36.3 L24 31.4 L15.2 36.3 L17.1 26.5 L9.8 19.7 L19.7 18.5 Z" fill="#D6362F" stroke="#1C2A4A" stroke-width="2.4" stroke-linejoin="round"/></svg>';
+const RAYS='<svg class="rays" viewBox="0 0 800 800" aria-hidden="true"><g stroke="#fff" stroke-width="14">'+Array.from({length:16},(_,k)=>{const a=k*Math.PI/8;return `<line x1="400" y1="400" x2="${400+400*Math.cos(a)}" y2="${400+400*Math.sin(a)}"/>`}).join("")+'</g></svg>';
+
+let PNAME="Minh Anh", GUEST=false;
+const tier=v=>v>=9.5?"Xuất sắc":v>=9?"Giỏi":"Khá";
+const role=s=>s<=12?"Học sinh":s<=16?"Sinh viên":s<=18?"Học viên":s<=22?"Nghiên cứu sinh":null;
+const MEDAL='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1h3l1 4-2.5 1zM12 1H9L8 5l2.5 1z" fill="#D6362F"/><circle cx="8" cy="10.5" r="4.5" fill="#FFE45C" stroke="#FFE45C"/><path d="M8 8l.9 1.8 2 .3-1.4 1.4.3 2L8 12.5l-1.8 1 .3-2-1.4-1.4 2-.3z" fill="#1C2A4A"/></svg>';
+function title(s){const k=KIND(s),t=tier(AVG[s-1]);
+  if(k==="khen"||k==="cn")return `${role(s)} ${t}`;
+  if(k==="tt")return "Thiên tài Nhẩm Nhanh";
+  return `Xếp loại ${t}`;}
+function cert(s){
+  const [name,cap,n,t]=STG[s-1], k=KIND(s), avg=`<span class="avg">Điểm trung bình <b>${fs(AVG[s-1])}</b></span>`;
+  const meta=`<p class="meta">${n} màn · ${t} bài kiểm tra</p>`, st=`<span class="stamp">${stampTxt(s)}</span>`;
+  const brand='<span class="brand">Nhẩm Nhanh · Học Hành</span>';
+  const nm=`<div class="nm${GUEST?" guest":""}">${GUEST?"Khách":esc(PNAME)}</div>`;
+  const pill=`<br><span class="title-pill">${MEDAL}${title(s)}</span>`;
+  if(k==="khen")return `<div class="cert c-khen">${brand}<div class="ttl">GIẤY KHEN</div><p class="give">Khen tặng ${s<=12?"em":""}</p>${nm}<p class="done">đã hoàn thành <b>${name}</b></p>${pill}${meta}${avg}${st}</div>`;
+  if(k==="cn")return `<div class="cert c-cn"><div class="band">${brand}</div><div class="body"><div class="ttl">GIẤY CHỨNG NHẬN</div><p class="give">Chứng nhận em</p>${nm}<p class="done">đã hoàn thành chương trình <b>Tiểu học</b></p>${pill}<p class="meta">Lớp 1 → Lớp 5 · 71 màn · qua thi chuyển cấp</p><span class="ribbon">Lên THCS</span><br>${avg}</div><span class="stamp round">TỐT<br>NGHIỆP</span></div>`;
+  if(k==="tn"){const lv=s===9?"Trung học cơ sở":"Trung học phổ thông",rg=s===9?"Lớp 6 → Lớp 9 · 57 màn · qua thi chuyển cấp":"Lớp 10 → Lớp 12 · 43 màn · qua thi tốt nghiệp";
+    return `<div class="cert c-tn"><div class="in"><div class="head">${brand}<div class="ttl">BẰNG TỐT NGHIỆP</div></div><div class="body"><div class="lvl">${lv}</div><p class="give">Cấp cho</p>${nm}${pill}<p class="meta">${rg}</p>${avg}</div></div><span class="stamp round">TỐT<br>NGHIỆP</span></div>`;}
+  if(k==="hv"){const d=s===16?["BẰNG CỬ NHÂN","Cử nhân Nhẩm học","Đại học năm 1 → 4 · 57 màn · qua thi tốt nghiệp"]:s===18?["BẰNG THẠC SĨ","Thạc sĩ Nhẩm học","Thạc sĩ năm 1 → 2 · 29 màn · bảo vệ luận văn"]:["BẰNG TIẾN SĨ","Tiến sĩ Nhẩm học","Nghiên cứu sinh → Tiến sĩ · 53 màn · bảo vệ luận án"];
+    return `<div class="cert c-hv"><div class="in">${CAPSVG}${brand}<div class="ttl">${d[0]}</div><p class="give">Cấp cho</p>${nm}<br><div class="deg">${d[1]}</div>${pill}<p class="meta">${d[2]}</p>${avg}<span class="stamp round">${stampTxt(s).replace(" ","<br>")}</span></div></div>`;}
+  if(k==="qd"){const r=s===23?"Phó giáo sư":"Giáo sư";
+    return `<div class="cert c-qd"><div class="top"><span>Hội đồng Nhẩm học</span><span>Nhẩm Nhanh<br>Học Hành</span></div><div class="rule"></div><div class="ttl">QUYẾT ĐỊNH</div><div class="sub">Công nhận đạt chức danh</div><p class="art"><b>Điều 1.</b> Công nhận người chơi</p><div style="text-align:center">${nm}</div><p class="art">đã vượt qua ${n} màn chặng ${name}, điểm trung bình <b style="color:#D6362F">${fs(AVG[s-1])}</b>, ${title(s).toLowerCase()}.</p><span class="rank">${r}</span><p class="art"><b>Điều 2.</b> ${s===23?"Được mở chặng Giáo sư.":"Được mở chặng cuối: Thiên tài."}</p><div class="sign">Chủ tịch Hội đồng</div><span class="stamp round">CÔNG<br>NHẬN</span></div>`;}
+  return `<div class="cert c-tt">${RAYS}${STAR}${brand}<div class="ttl">THIÊN TÀI</div><p class="give" style="position:relative">Vinh danh</p><div style="position:relative">${nm}</div><p class="line">người đã đi hết 346 màn</p>${pill.replace("<br>","")}<p class="meta">Lớp 1 → Thiên tài · 25 chặng · 7 cấp</p>${avg}<span class="stamp">PHÁ ĐẢO</span></div>`;
+}
+const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const BTN=s=>NEXT(s)?`Lên ${NEXT(s)}`:"Về bản đồ";
+const INFO={
+ khen:["Giấy khen","Dùng cho 16 chặng thường: Lớp 1–4, 6–8, 10–11, Đại học năm 1–3, Thạc sĩ năm 1, Nghiên cứu sinh năm 1–3. Đây là mẫu đã duyệt trong UI chi tiết; chỉ đổi tên chặng, số màn, điểm trung bình và dấu (Lên lớp / Lên năm)."],
+ cn:["Giấy chứng nhận Tiểu học","Cuối Lớp 5, sau thi chuyển cấp. Băng vàng trên đầu, nhãn đỏ “Lên THCS”, dấu tròn Tốt nghiệp. Không gọi là “bằng” vì ngoài đời học sinh tiểu học không được cấp bằng."],
+ tn:["Bằng tốt nghiệp","Cuối Lớp 9 (THCS) và Lớp 12 (THPT). Đầu bằng nền mực đậm, viền trong nét đứt như bằng in, dấu tròn đỏ."],
+ hv:["Bằng học vị","Cử nhân (Đại học năm 4), Thạc sĩ (Thạc sĩ năm 2), Tiến sĩ. Khung mực đậm bao quanh, viền vàng, mũ tốt nghiệp, tên học vị gạch dạ quang."],
+ qd:["Quyết định công nhận","Phó giáo sư và Giáo sư. Dạng văn bản “Quyết định” của Hội đồng Nhẩm học (tên vui, không giả cơ quan thật), có Điều 1, Điều 2 và dấu Công nhận."],
+ tt:["Vinh danh Thiên tài","Tờ cuối cùng. Nền vàng toàn tờ, tia sáng trắng mờ, ngôi sao đỏ, chữ THIÊN TÀI to nhất, dấu Phá đảo."],
+};
+let cur=1;
+const chips=document.getElementById("chips");
+chips.innerHTML=STG.map((x,k)=>`<button class="chip${KIND(k+1)!=="khen"?" sp":""}" data-s="${k+1}" aria-pressed="${k===0}">${x[0]}</button>`).join("");
+function show(s){cur=s;
+  chips.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.s===s));
+  const ph=document.getElementById("ph");
+  ph.classList.remove("play");void ph.offsetWidth;
+  ph.innerHTML=cert(s).replace('class="cert ','class="cert shake ')+(GUEST?'<p class="signin">Đăng nhập để ghi tên bạn lên giấy · <a>Đăng nhập</a></p>':"")+`<div class="btns"><button class="cta">${BTN(s)}</button><button class="sec">Bản đồ</button></div>`;
+  ph.classList.add("play");
+  const k=KIND(s);
+  document.getElementById("side").innerHTML=`<h2>${STG[s-1][0]} · ${INFO[k][0]}</h2><p><b>Tên trên bản đồ:</b> ${mapName(s)}</p><p>${INFO[k][1]}</p><p><b>Danh hiệu:</b> ${title(s)} (điểm trung bình ${fs(AVG[s-1])}). Nút chính dẫn sang chặng kế (“${BTN(s)}”), nút phụ về bản đồ. Điểm là số giả.</p><p><button class="tg" id="replay" style="font:800 13px var(--font);border:2px solid var(--ink);border-radius:10px;padding:7px 12px;background:var(--white);color:var(--ink);cursor:pointer">Xem lại hiệu ứng</button></p>`;
+  document.getElementById("replay").onclick=()=>show(cur);
+}
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(b)show(+b.dataset.s)});
+const SAMPLE={khen:1,cn:5,tn:9,hv:16,qd:24,tt:25};
+document.getElementById("gal").innerHTML=Object.keys(SAMPLE).map(k=>`<div class="gcell"><h3>${INFO[k][0]}</h3><p>${INFO[k][1].split(".")[0]}.</p>${cert(SAMPLE[k])}</div>`).join("");
+document.getElementById("pname").addEventListener("input",e=>{PNAME=e.target.value.trim()||"Minh Anh";show(cur)});
+document.getElementById("guest").addEventListener("click",e=>{GUEST=!GUEST;e.target.setAttribute("aria-pressed",GUEST);show(cur)});
+show(1);
+})();
+</script>

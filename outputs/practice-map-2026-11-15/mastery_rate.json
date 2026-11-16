@@ -1,0 +1,188 @@
+{
+ "snapshot": "2026-11-13 14:40:51 VN",
+ "method": "Mốc mỗi câu cho màn Thành thạo (16/11/2026): ~88% người đã làm đúng ≥80% qua trong một lượt\n(20 câu, cần ≥16 câu vừa đúng vừa kịp mốc). Cùng cách tính attempt_rate.py (mục tiêu Tốc độ 60%, kiểm tra 50%, thi 40%).\nNếu không mốc nào ≤ 40 giây đạt 88% (nhóm có người làm sai nhiều), lấy mốc đạt 99% mức trần (qua khi không giới hạn giờ).\nIn/ghi số tổng hợp, không ID. Chạy: python3 -I mastery_rate.py latest.sqlite skills.ts qa.txt difficulty.json",
+ "skills": {
+  "C1": {
+   "name": "1 chữ số + 1 chữ số",
+   "mocCau": 2.9,
+   "target": 0.88,
+   "ceiling": 0.965,
+   "n": 2635
+  },
+  "C2": {
+   "name": "2 chữ số + 1 chữ số, không nhớ",
+   "mocCau": 3.3,
+   "target": 0.88,
+   "ceiling": 0.974,
+   "n": 1376
+  },
+  "C3": {
+   "name": "2 chữ số + 1 chữ số, có nhớ",
+   "mocCau": 4.8,
+   "target": 0.88,
+   "ceiling": 0.943,
+   "n": 4066
+  },
+  "C4": {
+   "name": "2 chữ số − 1 chữ số, có mượn",
+   "mocCau": 5.5,
+   "target": 0.88,
+   "ceiling": 0.946,
+   "n": 1133
+  },
+  "C5": {
+   "name": "2 chữ số + 2 chữ số, không nhớ",
+   "mocCau": 4.7,
+   "target": 0.88,
+   "ceiling": 0.965,
+   "n": 3566
+  },
+  "C5a": {
+   "name": "2 chữ số − 2 chữ số, không mượn",
+   "mocCau": 5.0,
+   "target": 0.88,
+   "ceiling": 0.965,
+   "n": 1713
+  },
+  "C5b": {
+   "name": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+   "mocCau": 5.2,
+   "target": 0.88,
+   "ceiling": 0.974,
+   "n": 757
+  },
+  "C6": {
+   "name": "2 chữ số + 2 chữ số, có nhớ",
+   "mocCau": 6.0,
+   "target": 0.88,
+   "ceiling": 0.975,
+   "n": 884
+  },
+  "C7": {
+   "name": "2 chữ số − 2 chữ số, có mượn",
+   "mocCau": 6.0,
+   "target": 0.88,
+   "ceiling": 0.974,
+   "n": 316
+  },
+  "C8": {
+   "name": "3 chữ số + 2 chữ số, có nhớ",
+   "mocCau": 6.8,
+   "target": 0.88,
+   "ceiling": 0.97,
+   "n": 198
+  },
+  "M1": {
+   "name": "Bảng nhân 2–5",
+   "mocCau": 2.8,
+   "target": 0.88,
+   "ceiling": 0.967,
+   "n": 2599
+  },
+  "M2": {
+   "name": "Bảng nhân 6–9",
+   "mocCau": 4.3,
+   "target": 0.88,
+   "ceiling": 0.933,
+   "n": 2607
+  },
+  "M3": {
+   "name": "2 chữ số × 1 chữ số, không nhớ",
+   "mocCau": 4.1,
+   "target": 0.88,
+   "ceiling": 0.971,
+   "n": 3640
+  },
+  "M4": {
+   "name": "×11 (hai chữ số)",
+   "mocCau": 10.0,
+   "target": 0.88,
+   "ceiling": 0.931,
+   "n": 1197
+  },
+  "M4a": {
+   "name": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+   "mocCau": 6.8,
+   "target": 0.88,
+   "ceiling": 0.955,
+   "n": 924
+  },
+  "M5": {
+   "name": "×25 hai chữ số / ×5 ba chữ số",
+   "mocCau": 19.6,
+   "target": 0.872,
+   "ceiling": 0.88,
+   "n": 68
+  },
+  "M6": {
+   "name": "2 chữ số × 1 chữ số, có nhớ",
+   "mocCau": 8.0,
+   "target": 0.88,
+   "ceiling": 0.945,
+   "n": 158
+  },
+  "D1": {
+   "name": "Chia hết cho 2–5",
+   "mocCau": 2.7,
+   "target": 0.88,
+   "ceiling": 0.969,
+   "n": 1599
+  },
+  "D2": {
+   "name": "Chia hết bảng 6–9",
+   "mocCau": 3.8,
+   "target": 0.88,
+   "ceiling": 0.96,
+   "n": 1371
+  },
+  "D4": {
+   "name": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+   "mocCau": 5.9,
+   "target": 0.88,
+   "ceiling": 1.0,
+   "n": 517
+  },
+  "P1": {
+   "name": "10%, 50% của số tròn",
+   "mocCau": 9.6,
+   "target": 0.88,
+   "ceiling": 0.925,
+   "n": 802
+  },
+  "P2": {
+   "name": "25%, 75%, 20%",
+   "mocCau": 10.8,
+   "target": 0.88,
+   "ceiling": 0.938,
+   "n": 127
+  },
+  "S1": {
+   "name": "n², n từ 3 đến 12",
+   "mocCau": 3.8,
+   "target": 0.88,
+   "ceiling": 0.932,
+   "n": 116
+  },
+  "S2": {
+   "name": "√ số chính phương ≤ 144",
+   "mocCau": 2.3,
+   "target": 0.88,
+   "ceiling": 0.988,
+   "n": 1763
+  },
+  "X2": {
+   "name": "Thứ tự phép tính",
+   "mocCau": 7.6,
+   "target": 0.88,
+   "ceiling": 0.904,
+   "n": 204
+  },
+  "X3": {
+   "name": "Tìm ẩn cộng 2 chữ số",
+   "mocCau": 8.9,
+   "target": 0.88,
+   "ceiling": 0.901,
+   "n": 301
+  }
+ }
+}

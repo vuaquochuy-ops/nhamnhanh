@@ -1,0 +1,206 @@
+<title>Hiệu ứng Học Hành</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: ba khung điện thoại nhỏ, mỗi khung một hiệu ứng có nút chạy lại; dưới là bảng âm thanh. Giao diện sáng duy nhất (giấy vở). */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3;
+  --ink:#1C2A4A; --inkSoft:#5B6B8C; --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF; --page:#E3E9F1; --lock:#E4EAF2; --lockLine:#9AA8C0;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font-family:var(--font);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:28px;font-weight:900;letter-spacing:-.02em;margin:0 0 6px}
+h1 mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit;padding:0 2px}
+.lead{color:var(--inkSoft);font-size:15px;line-height:1.55;margin:0 0 22px;max-width:74ch}
+.row{display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+.col{width:340px;max-width:100%;display:flex;flex-direction:column;gap:10px}
+.cap{display:flex;gap:10px;align-items:baseline}
+.cap b{font-size:18px;font-weight:900;background:var(--ink);color:var(--white);border-radius:8px;padding:0 8px;line-height:28px}
+.cap span{font-size:17px;font-weight:900}
+.col p{margin:0;font-size:13.5px;color:var(--inkSoft);line-height:1.5}
+.run{font:900 15px var(--font);height:44px;border-radius:12px;border:2px solid var(--ink);background:var(--hl);color:var(--ink);box-shadow:0 3px 0 var(--ink);cursor:pointer}
+.run:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.run:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.scene{position:relative;width:340px;max-width:100%;height:440px;border-radius:28px;border:2px solid var(--ink);overflow:hidden;
+  background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.snd{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--ink);background:var(--white);border:1.5px solid var(--ink);border-radius:999px;padding:3px 10px;align-self:flex-start}
+.snd svg{width:14px;height:14px}
+
+/* thẻ màn (giống bản đồ đã duyệt) */
+.lv{position:absolute;width:224px;min-height:62px;border-radius:14px;border:2.5px solid var(--ink);background:var(--white);display:flex;align-items:center;box-shadow:3px 4px 0 var(--ink);transition:background .35s,border-color .35s,box-shadow .35s,color .35s}
+.lv .n{width:44px;flex:none;align-self:stretch;display:grid;place-items:center;border-right:2px solid var(--ink);font-size:16px;font-weight:900;transition:border-color .35s}
+.lv .t{flex:1;min-width:0;display:flex;align-items:center;gap:6px;padding:0 10px}
+.lv .ex{display:flex;flex-direction:column;flex:1;min-width:0}
+.lv .ex b{font-size:20px;font-weight:900;white-space:nowrap}
+.lv .ex small{font-size:11px;font-weight:800;color:var(--inkSoft)}
+.lv .sc{color:var(--red);font-style:italic;font-weight:800;font-size:15px;transform:rotate(-5deg);border-bottom:2px solid var(--red);line-height:1;white-space:nowrap}
+.lv .chip{font-size:11px;font-weight:800;background:var(--ink);color:var(--hl);border-radius:6px;padding:2px 7px;white-space:nowrap}
+.lv.cur{background:var(--hl);min-height:70px;box-shadow:4px 5px 0 var(--ink)}
+.lv.lock{background:var(--lock);border-color:var(--lockLine);color:var(--inkSoft);box-shadow:3px 4px 0 var(--lockLine)}
+.lv.lock .n{border-color:var(--lockLine)}
+.tk,.lk{flex:none;display:block}
+.hide{display:none!important}
+.path{position:absolute;left:0;top:0;pointer-events:none}
+.path .on{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round}
+.path .off{fill:none;stroke:var(--lockLine);stroke-width:4;stroke-linecap:round;stroke-dasharray:2 10}
+.tag{position:absolute;left:50%;transform:translate(-50%,-50%);background:var(--ink);color:var(--white);font-size:12.5px;font-weight:800;border-radius:999px;padding:5px 13px;white-space:nowrap}
+.tag span{color:var(--hl)}
+.pack{position:absolute;left:50%;width:224px;margin-left:-112px;display:flex;align-items:center;justify-content:space-between;background:var(--lock);border:2.5px solid var(--lockLine);border-radius:14px;padding:11px 15px;color:var(--inkSoft);
+  box-shadow:0 7px 0 -2px var(--lock),0 7px 0 .5px var(--lockLine),0 14px 0 -4px var(--lock),0 14px 0 -1.5px var(--lockLine)}
+.pack b{display:block;font-size:18px;font-weight:900}
+.pack span{display:block;font-size:12px;font-weight:700}
+.rw{position:absolute;left:50%;width:240px;margin-left:-120px;transform:rotate(-1.5deg);background:var(--lock);border:2.5px dashed var(--ink);border-radius:14px;box-shadow:3px 4px 0 var(--ink);padding:11px 12px 11px 64px;transition:background .3s}
+.rw b{display:block;font-size:15px;font-weight:900}
+.rw span{display:block;font-size:12px;color:var(--inkSoft);font-weight:700}
+.rw .seal{position:absolute;left:10px;top:50%;margin-top:-22px;width:44px;height:44px}
+.rw.got{background:var(--white);border-style:solid}
+.gate{position:absolute;left:14px;right:14px;background:var(--ink);color:var(--white);border-radius:16px;padding:14px 16px;box-shadow:0 5px 0 #0E1628;overflow:hidden}
+.gate small{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hl)}
+.gate b{display:block;font-size:26px;font-weight:900}
+.gate span.r{display:block;font-size:12.5px;color:#C6D3E3;font-weight:600}
+.gate .now{display:inline-block;margin-top:7px;background:var(--hl);color:var(--ink);font-size:11px;font-weight:900;border-radius:6px;padding:2px 8px}
+.gate .badge{position:absolute;right:14px;top:50%;margin-top:-26px;width:52px;height:52px;border-radius:50%;background:var(--hl);color:var(--ink);display:grid;place-items:center;font-size:23px;font-weight:900;border:2.5px solid var(--white)}
+.mini{position:absolute;left:0;right:0;top:0;background:var(--paper);border-bottom:2px solid var(--ink);padding:12px 12px 10px;z-index:3}
+.mini .steps{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.mini .steps::before{content:"";position:absolute;left:7.14%;right:7.14%;top:10px;height:3px;background:#C6D3E3}
+.mini .fill{position:absolute;left:7.14%;top:10px;height:3px;background:var(--tick);transition:width 1s cubic-bezier(.4,0,.2,1)}
+.mini .st{display:flex;flex-direction:column;align-items:center;gap:4px;position:relative}
+.mini .dot{width:22px;height:22px;border-radius:50%;border:2px solid #9AA8C0;background:var(--white);display:grid;place-items:center;font-size:10.5px;font-weight:900;color:var(--inkSoft);transition:all .35s}
+.mini .dot svg{width:11px;height:11px}
+.mini .nm{font-size:9.5px;font-weight:800;color:var(--inkSoft);white-space:nowrap}
+.mini .st.done .dot{background:var(--tick);border-color:var(--tick)}
+.mini .st.here .dot{background:var(--hl);border-color:var(--ink);color:var(--ink);transform:scale(1.18);box-shadow:0 2px 0 var(--ink)}
+.mini .st.here .nm{color:var(--ink);font-weight:900}
+
+/* ===== keyframes ===== */
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes popIn{0%{opacity:0;transform:scale(.3)}70%{opacity:1;transform:scale(1.15)}100%{transform:scale(1)}}
+@keyframes lockFall{0%{transform:none;opacity:1}30%{transform:translateY(-6px) rotate(-10deg)}100%{transform:translateY(40px) rotate(40deg);opacity:0}}
+@keyframes bump{0%,100%{transform:none}40%{transform:translateY(-6px) scale(1.04)}}
+@keyframes stamp{0%{opacity:0;transform:scale(2.6) rotate(-20deg)}100%{opacity:1;transform:none}}
+@keyframes unfold{0%{opacity:0;transform:translateY(var(--from)) scale(.85)}100%{opacity:1;transform:none}}
+@keyframes fadeOut{to{opacity:0;transform:scale(.9)}}
+@keyframes slideIn{0%{opacity:0;transform:translateY(40px)}100%{opacity:1;transform:none}}
+@keyframes spinBadge{0%{transform:rotate(-180deg) scale(.4)}100%{transform:none}}
+@keyframes shine{0%{transform:translateX(-120%) skewX(-20deg)}100%{transform:translateX(320%) skewX(-20deg)}}
+@keyframes flash{0%{opacity:.0}30%{opacity:.9}100%{opacity:0}}
+.gate .gl{position:absolute;top:0;bottom:0;left:0;width:60px;background:linear-gradient(90deg,transparent,rgba(255,228,92,.55),transparent);transform:translateX(-120%)}
+.ring{position:absolute;border-radius:16px;border:3px solid var(--hl);pointer-events:none;opacity:0}
+@media (prefers-reduced-motion: reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+
+.sounds{margin:36px auto 0;max-width:820px;background:var(--white);border:2px solid var(--ink);border-radius:16px;box-shadow:3px 4px 0 var(--ink);overflow:hidden}
+.sounds h2{margin:0;padding:14px 18px;font-size:18px;font-weight:900;border-bottom:2px solid var(--ink);background:var(--paper)}
+.sounds table{width:100%;border-collapse:collapse;font-size:14px}
+.sounds td,.sounds th{padding:10px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--grid)}
+.sounds th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--inkSoft)}
+.sounds td:first-child{font-weight:900;white-space:nowrap}
+.tbl{overflow-x:auto}
+</style>
+
+<div class="wrap">
+  <h1>Hiệu ứng <mark>Học Hành</mark> trên bản đồ</h1>
+  <p class="lead">Ba lúc người chơi tiến lên trên bản đồ, mỗi lúc một hiệu ứng ngắn (dưới 2 giây) để thấy rõ mình vừa tiến được một bước. Bấm nút dưới mỗi khung để chạy lại. Hiệu ứng nhận giấy khen nằm ở <b>trang mẫu giấy khen</b>. Người chơi bật “giảm chuyển động” trên máy thì bỏ hết hiệu ứng.</p>
+  <div class="row">
+    <div class="col">
+      <div class="cap"><b>1</b><span>Đạt màn → mở màn kế</span></div>
+      <p>Thẻ vừa đạt hiện dấu tích và điểm bút đỏ. Nét mực chạy tới thẻ kế, ổ khóa rơi, thẻ kế sáng vàng và nảy lên với chip “Tiếp theo”.</p>
+      <div class="scene" id="s1"></div>
+      <button class="run" data-run="1">Chạy lại</button>
+    </div>
+    <div class="col">
+      <div class="cap"><b>2</b><span>Hết lớp → lớp xa mở ra</span></div>
+      <p>Giấy khen lớp vừa xong được đóng dấu đỏ. Thẻ gấp của lớp sau nữa bung ra thành từng thẻ màn, rơi xuống lần lượt.</p>
+      <div class="scene" id="s2"></div>
+      <button class="run" data-run="2">Chạy lại</button>
+    </div>
+    <div class="col">
+      <div class="cap"><b>3</b><span>Hết cấp → vào cấp mới</span></div>
+      <p>Thanh 7 cấp trên đầu tô xanh tới cấp mới, chấm cấp cũ thành dấu tích. Băng tên cấp mới lóe sáng, số cấp xoay vào, nhãn “Bạn đang ở đây” bật lên.</p>
+      <div class="scene" id="s3"></div>
+      <button class="run" data-run="3">Chạy lại</button>
+    </div>
+  </div>
+
+  <div class="sounds">
+    <h2>Âm thanh đi kèm (ngắn, nhẹ, tắt được trong Cài đặt như âm khác của game)</h2>
+    <div class="tbl"><table>
+      <thead><tr><th>Lúc</th><th>Âm thanh</th><th>Ghi chú</th></tr></thead>
+      <tbody>
+        <tr><td>Đạt màn</td><td>“Ting” sáng, 0,3 giây, lúc dấu tích hiện</td><td>Dùng chung âm đúng của game nếu có</td></tr>
+        <tr><td>Mở khóa màn kế</td><td>“Tách” nhỏ như mở khóa, lúc ổ khóa rơi</td><td>Kèm rung nhẹ trên điện thoại</td></tr>
+        <tr><td>Đóng dấu giấy khen</td><td>“Cộp” trầm, lúc con dấu chạm giấy</td><td>Giấy trượt lên không có âm</td></tr>
+        <tr><td>Lên cấp</td><td>Hai tiếng trống trường “tùng tùng”</td><td>Gợi giờ vào lớp; chỉ 7 lần cả hành trình</td></tr>
+        <tr><td>Bằng / chức danh</td><td>“Cộp” + một hồi trống ngắn</td><td>9 tờ đặc biệt</td></tr>
+        <tr><td>Thiên tài</td><td>Hồi trống dài + tiếng vỗ tay ngắn</td><td>Chỉ một lần</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</div>
+
+<script>
+(function(){
+const TICK='<svg class="tk" width="17" height="15" viewBox="0 0 18 16" fill="none" stroke="#1E8C6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l4.2 4 9-10"/></svg>';
+const LOCK='<svg class="lk" width="14" height="14" viewBox="0 0 14 14"><rect x="2" y="6" width="10" height="7" rx="2" fill="#9AA8C0"/><path d="M4.5 6V4.6a2.5 2.5 0 015 0V6" fill="none" stroke="#9AA8C0" stroke-width="1.8"/></svg>';
+const SEAL=on=>on?'<svg class="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#D6362F" stroke="#1C2A4A" stroke-width="3"/><circle cx="24" cy="24" r="14" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/><path d="M17 24.5l5 4.5 9-10" fill="none" stroke="#FFE45C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+  :'<svg class="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#C6D3E3" stroke="#9AA8C0" stroke-width="3"/><circle cx="24" cy="24" r="14" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/><rect x="19" y="22" width="10" height="9" rx="2" fill="#fff"/><path d="M21.5 22v-1.6a2.5 2.5 0 015 0V22" fill="none" stroke="#fff" stroke-width="2"/></svg>';
+const card=(n,ex,kd,state,score)=>`<span class="n">${n}</span><span class="t"><span class="ex"><b>${ex}</b><small>${kd}</small></span>`+
+  `<span class="dn ${state==="done"?"":"hide"}" style="display:flex;align-items:center;gap:5px">${TICK}<span class="sc">${score||"9/10"}</span></span>`+
+  `<span class="cp ${state==="cur"?"":"hide"}"><span class="chip">Tiếp theo</span></span>`+
+  `<span class="lo ${state==="lock"?"":"hide"}">${LOCK}</span></span>`;
+const setState=(el,state)=>{el.className="lv "+state;el.querySelector(".dn").classList.toggle("hide",state!=="done");el.querySelector(".cp").classList.toggle("hide",state!=="cur");el.querySelector(".lo").classList.toggle("hide",state!=="lock")};
+const T=[];const later=(ms,f)=>T.push(setTimeout(f,ms));const clear=()=>{T.forEach(clearTimeout);T.length=0};
+const curve=(a,b)=>`M${a.x} ${a.y} C${a.x} ${(a.y+b.y)/2} ${b.x} ${(a.y+b.y)/2} ${b.x} ${b.y}`;
+
+/* 1. Đạt màn */
+function s1(){const s=document.getElementById("s1");
+  const P=[{x:150,y:380},{x:194,y:260},{x:150,y:140},{x:110,y:30}];
+  s.innerHTML=`<svg class="path" width="340" height="440"><path class="on" d="${curve(P[0],P[1])}"/><path class="off" d="${curve(P[1],P[2])}"/><path class="off" d="${curve(P[2],P[3])}"/><path class="on" id="p1" d="${curve(P[1],P[2])}"/></svg>
+  <div class="lv done" style="left:38px;top:350px">${card(17,"35 : 5","Tốc độ","done","8/10")}</div>
+  <div class="lv cur" id="a" style="left:82px;top:226px">${card(18,"90 − 40","Tốc độ","cur","9/10")}</div>
+  <div class="lv lock" id="b" style="left:38px;top:110px">${card(19,"47 × 100","Thành thạo","lock")}</div>
+  <div class="lv lock" style="left:0px;top:0px;opacity:.9">${card(20,"47 × 100","Tốc độ","lock")}</div>`;
+  const p=s.querySelector("#p1"),L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L;
+  const a=s.querySelector("#a"),b=s.querySelector("#b");
+  later(400,()=>{setState(a,"done");a.querySelector(".dn").style.animation="popIn .45s both"});
+  later(900,()=>{p.style.animation="draw .7s ease-in-out forwards"});
+  later(1450,()=>{b.querySelector(".lo").style.animation="lockFall .5s ease-in forwards"});
+  later(1700,()=>{setState(b,"cur");b.style.animation="bump .45s both";b.querySelector(".chip").style.animation="popIn .4s .15s both"});
+}
+/* 2. Hết lớp */
+function s2(){const s=document.getElementById("s2");
+  s.innerHTML=`<svg class="path" width="340" height="440"><path class="off" d="M170 420 V20"/></svg>
+  <div class="rw" id="rw" style="top:330px">${SEAL(false)}<b>Giấy khen Lớp 2</b><span>Đạt hết 14 màn Lớp 2</span></div>
+  <div class="tag" style="top:280px">Lớp 3 <span>· 14 màn</span></div>
+  <div class="lv lock" style="left:58px;top:200px">${card(29,"3 200 : 100","Thành thạo","lock")}</div>
+  <div class="pack" id="pk" style="top:96px"><div><b>Lớp 4</b><span>14 màn · 2 bài kiểm tra</span></div>${LOCK}</div>`;
+  later(300,()=>{const r=s.querySelector("#rw");r.classList.add("got");r.querySelector("span").textContent="Đã nhận";r.querySelector(".seal").outerHTML=SEAL(true);r.querySelector(".seal").style.animation="stamp .35s cubic-bezier(.5,0,.75,0) both"});
+  later(1000,()=>{const k=s.querySelector("#pk");k.style.animation="fadeOut .3s forwards";
+    later(250,()=>{k.remove();
+      const t=document.createElement("div");t.className="tag";t.style.top="24px";t.style.animation="popIn .35s both";t.innerHTML='Lớp 4 <span>· 14 màn</span>';
+      const cards=[[44,"7 × 6","Thành thạo",100],[88,"6 + ? = 13","Thành thạo",30]];
+      cards.forEach(([x,ex,kd,y],i)=>{const c=document.createElement("div");c.className="lv lock";c.style.left=x+"px";c.style.top=(y+22)+"px";c.style.setProperty("--from",(96-y-20)+"px");c.style.animation=`unfold .45s ${i*.14}s cubic-bezier(.2,.9,.3,1.2) both`;c.innerHTML=card(43+i,ex,kd,"lock");s.appendChild(c)});
+      s.appendChild(t);});
+  });
+}
+/* 3. Lên cấp */
+function s3(){const s=document.getElementById("s3");
+  const N=["Tiểu học","THCS","THPT","Đại học","Sau ĐH","Học hàm","Thiên tài"];
+  s.innerHTML=`<div class="mini"><div class="steps"><div class="fill" id="fl" style="width:calc(85.72% * .16)"></div>${N.map((x,k)=>`<div class="st ${k===0?"here":""}" data-k="${k}"><span class="dot">${k===6?"★":k+1}</span><span class="nm">${x}</span></div>`).join("")}</div></div>
+  <svg class="path" width="340" height="440"><path class="on" d="M170 440 V330"/><path class="off" d="M170 330 V120"/></svg>
+  <div class="rw got" style="top:360px">${SEAL(true)}<b>Giấy chứng nhận Tiểu học</b><span>Đã nhận</span></div>
+  <div class="gate" id="g" style="top:200px"><span class="gl" id="gl"></span><small>Cấp 2 / 7</small><b>THCS</b><span class="r">Lớp 6 → Lớp 9 · 57 màn</span><span class="now" id="now" style="display:none">Bạn đang ở đây</span><span class="badge" id="bd">2</span></div>
+  <div class="tag" style="top:150px">Lớp 6 <span>· 14 màn</span></div>`;
+  later(300,()=>{s.querySelector("#fl").style.width="calc(85.72% * .2)";});
+  later(700,()=>{const a=s.querySelector('[data-k="0"]');a.className="st done";a.querySelector(".dot").innerHTML='<svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.3l2.4 2.3 4.6-5"/></svg>';
+    const b=s.querySelector('[data-k="1"]');b.className="st here";b.querySelector(".dot").style.animation="popIn .4s both"});
+  later(900,()=>{s.querySelector("#gl").style.animation="shine .8s ease-in-out both";s.querySelector("#bd").style.animation="spinBadge .6s cubic-bezier(.2,.9,.3,1.2) both"});
+  later(1500,()=>{const n=s.querySelector("#now");n.style.display="inline-block";n.style.animation="popIn .4s both"});
+}
+const RUN={1:s1,2:s2,3:s3};
+document.querySelectorAll(".run").forEach(b=>b.addEventListener("click",()=>{clear();RUN[b.dataset.run]()}));
+s1();later(200,s2);later(400,s3);
+})();
+</script>

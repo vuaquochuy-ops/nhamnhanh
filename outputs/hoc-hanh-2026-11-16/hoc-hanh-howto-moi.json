@@ -1,0 +1,1184 @@
+[
+ {
+  "nac": "A_TRON.1",
+  "prompt": "40 + 30",
+  "promptLabel": null,
+  "answer": 70,
+  "intro": "Bỏ số 0 đi, cộng số chục, rồi gắn số 0 lại.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "4 + 3",
+    "value": 7,
+    "label": "Cộng số chục",
+    "why": "40 là 4 chục, 30 là 3 chục.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 10",
+    "value": 70,
+    "label": "Gắn lại số 0",
+    "why": "Có bao nhiêu chục thì nhân 10.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_TRON.2",
+  "prompt": "90 − 40",
+  "promptLabel": null,
+  "answer": 50,
+  "intro": "Bỏ số 0 đi, trừ số chục, rồi gắn số 0 lại.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "9 − 4",
+    "value": 5,
+    "label": "Trừ số chục",
+    "why": "90 là 9 chục, 40 là 4 chục.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 10",
+    "value": 50,
+    "label": "Gắn lại số 0",
+    "why": "Có bao nhiêu chục thì nhân 10.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_TRON.3",
+  "prompt": "800 − 300",
+  "promptLabel": null,
+  "answer": 500,
+  "intro": "Bỏ hai số 0 đi, tính số trăm, rồi gắn lại.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "8 − 3",
+    "value": 5,
+    "label": "Trừ số trăm",
+    "why": "800 là 8 trăm, 300 là 3 trăm.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 100",
+    "value": 500,
+    "label": "Gắn lại hai số 0",
+    "why": "Có bao nhiêu trăm thì nhân 100.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_TRON.4",
+  "prompt": "350 + 470",
+  "promptLabel": null,
+  "answer": 820,
+  "intro": "Đếm theo chục: bỏ số 0, cộng, rồi gắn số 0 lại.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "35 + 47",
+    "value": 82,
+    "label": "Cộng số chục",
+    "why": "350 là 35 chục, 470 là 47 chục.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 10",
+    "value": 820,
+    "label": "Gắn lại số 0",
+    "why": "Có bao nhiêu chục thì nhân 10.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_BU.1",
+  "prompt": "10 − 7",
+  "promptLabel": null,
+  "answer": 3,
+  "intro": "Hai số cộng lại bằng 10 là một cặp: 1–9, 2–8, 3–7, 4–6, 5–5.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "7 + □ = 10",
+    "value": 3,
+    "label": "7 đi cặp với số nào để thành 10?",
+    "why": "Lấy 10 trừ 7 cũng là tìm cặp của 7.",
+    "dependsOn": []
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_BU.2",
+  "prompt": "100 − 30",
+  "promptLabel": null,
+  "answer": 70,
+  "intro": "Nghĩ theo chục: 100 là 10 chục.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "3 + □ = 10",
+    "value": 7,
+    "label": "3 chục đi cặp với mấy chục để thành 10 chục?",
+    "why": "Cặp bù 10 của 3.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 10",
+    "value": 70,
+    "label": "Gắn lại số 0",
+    "why": "7 chục là 70.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_BU.3",
+  "prompt": "100 − 37",
+  "promptLabel": null,
+  "answer": 63,
+  "intro": "Bù 100: hàng chục cộng lại ra 9, hàng đơn vị cộng lại ra 10.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "3 + □ = 9",
+    "value": 6,
+    "label": "Hàng chục: 3 đi với mấy để ra 9?",
+    "why": "Chỉ cần ra 9 vì hàng đơn vị sẽ góp thêm 1 chục.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "7 + □ = 10",
+    "value": 3,
+    "label": "Hàng đơn vị: 7 đi với mấy để ra 10?",
+    "why": "Cặp bù 10 của 7.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "{n1} × 10 + {n2}",
+    "value": 63,
+    "label": "Ghép chục và đơn vị",
+    "why": "6 chục và 3 đơn vị.",
+    "dependsOn": [
+     "n1",
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_BU.4",
+  "prompt": "1000 − 465",
+  "promptLabel": null,
+  "answer": 535,
+  "intro": "Bù 1000: hàng trăm và hàng chục ra 9, hàng đơn vị ra 10.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "4 + □ = 9",
+    "value": 5,
+    "label": "Hàng trăm: 4 đi với mấy để ra 9?",
+    "why": "Hai hàng đầu chỉ cần ra 9.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "6 + □ = 9",
+    "value": 3,
+    "label": "Hàng chục: 6 đi với mấy để ra 9?",
+    "why": "Hai hàng đầu chỉ cần ra 9.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "5 + □ = 10",
+    "value": 5,
+    "label": "Hàng đơn vị: 5 đi với mấy để ra 10?",
+    "why": "Hàng cuối ra 10.",
+    "dependsOn": []
+   },
+   {
+    "id": "n4",
+    "expression": "{n1} × 100 + {n2} × 10 + {n3}",
+    "value": 535,
+    "label": "Ghép lại",
+    "why": "5 trăm, 3 chục, 5 đơn vị.",
+    "dependsOn": [
+     "n1",
+     "n2",
+     "n3"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_10.1",
+  "prompt": "47 × 100",
+  "promptLabel": null,
+  "answer": 4700,
+  "intro": "Nhân 10, 100, 1000 là viết thêm 1, 2, 3 số 0 vào sau.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "47 × 10",
+    "value": 470,
+    "label": "Nhân 10: thêm một số 0",
+    "why": "Nhân 10 là thêm một số 0.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 10",
+    "value": 4700,
+    "label": "Nhân 10 lần nữa: thêm số 0 thứ hai",
+    "why": "× 100 = × 10 hai lần.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_10.2",
+  "prompt": "3200 ÷ 100",
+  "promptLabel": null,
+  "answer": 32,
+  "intro": "Chia 10, 100, 1000 là bỏ bớt 1, 2, 3 số 0 ở cuối.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "3200 ÷ 10",
+    "value": 320,
+    "label": "Chia 10: bỏ một số 0",
+    "why": "Chia 10 là bỏ một số 0 ở cuối.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} ÷ 10",
+    "value": 32,
+    "label": "Chia 10 lần nữa: bỏ số 0 thứ hai",
+    "why": "÷ 100 = ÷ 10 hai lần.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_10.3",
+  "prompt": "23 × 30",
+  "promptLabel": null,
+  "answer": 690,
+  "intro": "Nhân số tròn chục: nhân phần không có số 0 trước, rồi thêm số 0.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "23 × 3",
+    "value": 69,
+    "label": "Nhân với 3 trước",
+    "why": "30 là 3 chục.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 10",
+    "value": 690,
+    "label": "Thêm số 0",
+    "why": "Trả lại số 0 của 30.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_DOI.1",
+  "prompt": "2 × 34",
+  "promptLabel": null,
+  "answer": 68,
+  "intro": "Nhân đôi phần chục và phần đơn vị riêng, rồi cộng lại.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "2 × 30",
+    "value": 60,
+    "label": "Nhân đôi phần chục",
+    "why": "34 gồm 30 và 4.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "2 × 4",
+    "value": 8,
+    "label": "Nhân đôi phần đơn vị",
+    "why": "34 gồm 30 và 4.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "{n1} + {n2}",
+    "value": 68,
+    "label": "Cộng hai phần",
+    "why": "Gộp đủ hai phần vừa tính.",
+    "dependsOn": [
+     "n1",
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_DOI.2",
+  "prompt": "2 × 68",
+  "promptLabel": null,
+  "answer": 136,
+  "intro": "Nhân đôi phần chục và phần đơn vị riêng, rồi cộng lại.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "2 × 60",
+    "value": 120,
+    "label": "Nhân đôi phần chục",
+    "why": "68 gồm 60 và 8.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "2 × 8",
+    "value": 16,
+    "label": "Nhân đôi phần đơn vị",
+    "why": "68 gồm 60 và 8.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "{n1} + {n2}",
+    "value": 136,
+    "label": "Cộng hai phần",
+    "why": "Gộp đủ hai phần vừa tính.",
+    "dependsOn": [
+     "n1",
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_DOI.3",
+  "prompt": "74 ÷ 2",
+  "promptLabel": null,
+  "answer": 37,
+  "intro": "Chia đôi phần chục và phần đơn vị riêng, rồi cộng lại.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "70 ÷ 2",
+    "value": 35,
+    "label": "Chia đôi phần chục",
+    "why": "74 gồm 70 và 4.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "4 ÷ 2",
+    "value": 2,
+    "label": "Chia đôi phần đơn vị",
+    "why": "74 gồm 70 và 4.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "{n1} + {n2}",
+    "value": 37,
+    "label": "Cộng hai nửa",
+    "why": "Gộp đủ hai phần vừa tính.",
+    "dependsOn": [
+     "n1",
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_DOI.4",
+  "prompt": "2 × 246",
+  "promptLabel": null,
+  "answer": 492,
+  "intro": "Tách số thành phần trăm và phần còn lại, nhân đôi từng phần.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "2 × 200",
+    "value": 400,
+    "label": "Nhân đôi phần trăm",
+    "why": "246 gồm 200 và 46.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "2 × 46",
+    "value": 92,
+    "label": "Nhân đôi phần còn lại",
+    "why": "246 gồm 200 và 46.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "{n1} + {n2}",
+    "value": 492,
+    "label": "Cộng hai phần",
+    "why": "Gộp đủ hai phần vừa tính.",
+    "dependsOn": [
+     "n1",
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_9.1",
+  "prompt": "37 × 9",
+  "promptLabel": null,
+  "answer": 333,
+  "intro": "× 9 = × 10 rồi bớt đi một lần số đó.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "37 × 10",
+    "value": 370,
+    "label": "Nhân 10 trước",
+    "why": "9 = 10 − 1.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} − 37",
+    "value": 333,
+    "label": "Bớt đi một lần 37",
+    "why": "Nhân 10 là thừa một lần 37.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_9.2",
+  "prompt": "24 × 99",
+  "promptLabel": null,
+  "answer": 2376,
+  "intro": "× 99 = × 100 rồi bớt đi một lần số đó.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "24 × 100",
+    "value": 2400,
+    "label": "Nhân 100 trước",
+    "why": "99 = 100 − 1.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} − 24",
+    "value": 2376,
+    "label": "Bớt đi một lần 24",
+    "why": "Nhân 100 là thừa một lần 24.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_SQ5.1",
+  "prompt": "35²",
+  "promptLabel": null,
+  "answer": 1225,
+  "intro": "Số tận cùng 5: lấy chữ số đầu nhân số liền sau nó, rồi viết 25 vào sau.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "3 × 4",
+    "value": 12,
+    "label": "Chữ số đầu nhân số liền sau",
+    "why": "Chữ số đầu là 3, số liền sau là 4.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 100 + 25",
+    "value": 1225,
+    "label": "Viết 25 vào sau",
+    "why": "Viết 25 vào sau = nhân 100 rồi cộng 25.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_SQ5.2",
+  "prompt": "75²",
+  "promptLabel": null,
+  "answer": 5625,
+  "intro": "Số tận cùng 5: lấy chữ số đầu nhân số liền sau nó, rồi viết 25 vào sau.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "7 × 8",
+    "value": 56,
+    "label": "Chữ số đầu nhân số liền sau",
+    "why": "Chữ số đầu là 7, số liền sau là 8.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} × 100 + 25",
+    "value": 5625,
+    "label": "Viết 25 vào sau",
+    "why": "Viết 25 vào sau = nhân 100 rồi cộng 25.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_SUM.1",
+  "prompt": "7 + 8 + 3",
+  "promptLabel": null,
+  "answer": 18,
+  "intro": "Tìm hai số cộng ra 10, cộng trước.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "7 + 3",
+    "value": 10,
+    "label": "Cộng cặp ra 10 trước",
+    "why": "7 và 3 là cặp bù 10.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} + 8",
+    "value": 18,
+    "label": "Cộng số còn lại",
+    "why": "Cộng vào số tròn chục rất nhanh.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_SUM.2",
+  "prompt": "7 + 8 + 3 + 2",
+  "promptLabel": null,
+  "answer": 20,
+  "intro": "Ghép thành các cặp cộng ra 10.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "7 + 3",
+    "value": 10,
+    "label": "Cặp thứ nhất ra 10",
+    "why": "7 và 3 là cặp bù 10.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "8 + 2",
+    "value": 10,
+    "label": "Cặp thứ hai ra 10",
+    "why": "8 và 2 là cặp bù 10.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "{n1} + {n2}",
+    "value": 20,
+    "label": "Cộng hai cặp",
+    "why": "10 + 10.",
+    "dependsOn": [
+     "n1",
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "A_SUM.3",
+  "prompt": "25 + 38 + 15",
+  "promptLabel": null,
+  "answer": 78,
+  "intro": "Tìm hai số cộng ra số tròn chục, cộng trước.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "25 + 15",
+    "value": 40,
+    "label": "Cộng cặp ra số tròn chục",
+    "why": "5 và 5 ghép thành 10.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} + 38",
+    "value": 78,
+    "label": "Cộng số còn lại",
+    "why": "Cộng vào số tròn chục rất nhanh.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "B_DV.1",
+  "prompt": "3 km 250 m",
+  "promptLabel": "Đổi ra mét",
+  "answer": 3250,
+  "intro": "Đổi phần lớn sang đơn vị nhỏ, rồi cộng phần lẻ. 1 km = 1000 m, 1 kg = 1000 g, 1 m = 100 cm.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "3 × 1000",
+    "value": 3000,
+    "label": "Đổi 3 km ra mét",
+    "why": "1 km = 1000 m.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} + 250",
+    "value": 3250,
+    "label": "Cộng phần mét lẻ",
+    "why": "Gộp đủ hai phần.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "B_DV.2",
+  "prompt": "2 giờ 15 phút",
+  "promptLabel": "Đổi ra phút",
+  "answer": 135,
+  "intro": "Đổi giờ ra phút rồi cộng phần phút lẻ. 1 giờ = 60 phút.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "2 × 60",
+    "value": 120,
+    "label": "Đổi 2 giờ ra phút",
+    "why": "1 giờ = 60 phút.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} + 15",
+    "value": 135,
+    "label": "Cộng phần phút lẻ",
+    "why": "Gộp đủ hai phần.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "B_DV.3",
+  "prompt": "180 phút",
+  "promptLabel": "Đổi ra giờ",
+  "answer": 3,
+  "intro": "Mỗi 60 phút là 1 giờ: đếm xem có mấy lần 60.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "60 × □ = 180",
+    "value": 3,
+    "label": "Mấy lần 60 phút thì được 180 phút?",
+    "why": "1 giờ = 60 phút.",
+    "dependsOn": []
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "B_DV.4",
+  "prompt": "3,5 km",
+  "promptLabel": "Đổi ra mét",
+  "answer": 3500,
+  "intro": "Đổi phần nguyên và phần sau dấu phẩy riêng rồi cộng. 0,5 km là một nửa của 1000 m.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "3 × 1000",
+    "value": 3000,
+    "label": "Đổi phần nguyên 3 km",
+    "why": "1 km = 1000 m.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "1000 ÷ 2",
+    "value": 500,
+    "label": "Đổi 0,5 km",
+    "why": "0,5 là một nửa.",
+    "dependsOn": []
+   },
+   {
+    "id": "n3",
+    "expression": "{n1} + {n2}",
+    "value": 3500,
+    "label": "Cộng hai phần",
+    "why": "Gộp đủ hai phần.",
+    "dependsOn": [
+     "n1",
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "B_TG.1",
+  "prompt": "8:15 → 8:50",
+  "promptLabel": "Từ 8:15 đến 8:50 là bao nhiêu phút?",
+  "answer": 35,
+  "intro": "Cùng một giờ: lấy phút sau trừ phút trước.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "50 − 15",
+    "value": 35,
+    "label": "Lấy phút sau trừ phút trước",
+    "why": "Cùng là 8 giờ nên chỉ trừ phút.",
+    "dependsOn": []
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "B_TG.2",
+  "prompt": "8:40 → 9:15",
+  "promptLabel": "Từ 8:40 đến 9:15 là bao nhiêu phút?",
+  "answer": 35,
+  "intro": "Đi tới giờ tròn trước, rồi đi tiếp.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "60 − 40",
+    "value": 20,
+    "label": "Từ 8:40 tới 9:00 là mấy phút?",
+    "why": "Một giờ có 60 phút.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} + 15",
+    "value": 35,
+    "label": "Thêm 15 phút từ 9:00 tới 9:15",
+    "why": "Gộp hai đoạn.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "B_TG.3",
+  "prompt": "8:40 → 10:15",
+  "promptLabel": "Từ 8:40 đến 10:15 là bao nhiêu phút?",
+  "answer": 95,
+  "intro": "Đi tới giờ tròn, rồi đi từng giờ, rồi đi tiếp.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "60 − 40",
+    "value": 20,
+    "label": "Từ 8:40 tới 9:00 là mấy phút?",
+    "why": "Một giờ có 60 phút.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} + 60",
+    "value": 80,
+    "label": "Thêm 1 giờ tới 10:00",
+    "why": "1 giờ = 60 phút.",
+    "dependsOn": [
+     "n1"
+    ]
+   },
+   {
+    "id": "n3",
+    "expression": "{n2} + 15",
+    "value": 95,
+    "label": "Thêm 15 phút tới 10:15",
+    "why": "Gộp các đoạn.",
+    "dependsOn": [
+     "n2"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_TIMX.1",
+  "prompt": "? ÷ 4 = 13",
+  "promptLabel": null,
+  "answer": 52,
+  "intro": "Làm ngược: số bị chia = thương × số chia.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "13 × 4",
+    "value": 52,
+    "label": "Nhân ngược lại",
+    "why": "Chia 4 được 13 thì số ban đầu là 13 × 4.",
+    "dependsOn": []
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_TIMX.2",
+  "prompt": "3 × ? + 5 = 26",
+  "promptLabel": null,
+  "answer": 7,
+  "intro": "Làm ngược từ ngoài vào: bỏ phần cộng trước, rồi chia.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "26 − 5",
+    "value": 21,
+    "label": "Bỏ phần cộng 5",
+    "why": "3 × ? phải bằng 26 bớt 5.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} ÷ 3",
+    "value": 7,
+    "label": "Chia cho 3",
+    "why": "3 × ? = 21.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_TIMX.3",
+  "prompt": "5 × ? − 7 = 38",
+  "promptLabel": null,
+  "answer": 9,
+  "intro": "Làm ngược từ ngoài vào: trả lại phần đã trừ, rồi chia.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "38 + 7",
+    "value": 45,
+    "label": "Trả lại 7 đã trừ",
+    "why": "5 × ? phải bằng 38 thêm 7.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} ÷ 5",
+    "value": 9,
+    "label": "Chia cho 5",
+    "why": "5 × ? = 45.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_DU.1",
+  "prompt": "Dư của 472 ÷ 9",
+  "promptLabel": null,
+  "answer": 4,
+  "intro": "Cộng các chữ số; tổng chia 9 dư bao nhiêu thì số đó cũng dư bấy nhiêu.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "4 + 7 + 2",
+    "value": 13,
+    "label": "Cộng các chữ số",
+    "why": "Số dư khi chia 9 không đổi.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} − 9",
+    "value": 4,
+    "label": "Tổng còn từ 9 trở lên thì bớt 9",
+    "why": "13 bớt 9 còn 4, nhỏ hơn 9 là số dư.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_DU.2",
+  "prompt": "Dư của 583 ÷ 3",
+  "promptLabel": null,
+  "answer": 1,
+  "intro": "Cộng các chữ số; tổng chia 3 dư bao nhiêu thì số đó cũng dư bấy nhiêu.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "5 + 8 + 3",
+    "value": 16,
+    "label": "Cộng các chữ số",
+    "why": "Số dư khi chia 3 không đổi.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} − 15",
+    "value": 1,
+    "label": "Bớt số chia hết cho 3 gần nhất (15)",
+    "why": "16 bớt 15 còn 1.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_DU.3",
+  "prompt": "Dư của 4782 ÷ 9",
+  "promptLabel": null,
+  "answer": 3,
+  "intro": "Cộng các chữ số; tổng chia 9 dư bao nhiêu thì số đó cũng dư bấy nhiêu.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "4 + 7 + 8 + 2",
+    "value": 21,
+    "label": "Cộng các chữ số",
+    "why": "Số dư khi chia 9 không đổi.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} − 18",
+    "value": 3,
+    "label": "Bớt số chia hết cho 9 gần nhất (18)",
+    "why": "21 bớt 18 còn 3.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_TBC.1",
+  "prompt": "12 và 18",
+  "promptLabel": "Trung bình cộng",
+  "answer": 15,
+  "intro": "Trung bình cộng: cộng hết lại rồi chia cho số các số.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "12 + 18",
+    "value": 30,
+    "label": "Cộng hai số",
+    "why": "Gộp hết lại.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} ÷ 2",
+    "value": 15,
+    "label": "Chia cho 2",
+    "why": "Có 2 số.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_TBC.2",
+  "prompt": "12, 15, 18",
+  "promptLabel": "Trung bình cộng",
+  "answer": 15,
+  "intro": "Các số cách đều nhau thì trung bình là số ở giữa.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "12 + 15 + 18",
+    "value": 45,
+    "label": "Cộng ba số",
+    "why": "Gộp hết lại.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} ÷ 3",
+    "value": 15,
+    "label": "Chia cho 3",
+    "why": "Có 3 số. Kết quả đúng bằng số ở giữa.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_TBC.3",
+  "prompt": "14, 17, 23",
+  "promptLabel": "Trung bình cộng",
+  "answer": 18,
+  "intro": "Trung bình cộng: cộng hết lại rồi chia cho số các số.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "14 + 17 + 23",
+    "value": 54,
+    "label": "Cộng ba số",
+    "why": "Gộp hết lại.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} ÷ 3",
+    "value": 18,
+    "label": "Chia cho 3",
+    "why": "Có 3 số.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ },
+ {
+  "nac": "C_TBC.4",
+  "prompt": "12, 15, 18, 23",
+  "promptLabel": "Trung bình cộng",
+  "answer": 17,
+  "intro": "Trung bình cộng: cộng hết lại rồi chia cho số các số.",
+  "nodes": [
+   {
+    "id": "n1",
+    "expression": "12 + 15 + 18 + 23",
+    "value": 68,
+    "label": "Cộng bốn số",
+    "why": "Gộp hết lại.",
+    "dependsOn": []
+   },
+   {
+    "id": "n2",
+    "expression": "{n1} ÷ 4",
+    "value": 17,
+    "label": "Chia cho 4",
+    "why": "Có 4 số.",
+    "dependsOn": [
+     "n1"
+    ]
+   }
+  ],
+  "kind": "steps",
+  "status": "Draft 16/11, chờ Huy duyệt"
+ }
+]

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tổng quan 25 chặng</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+.ov{width:1180px;height:960px;padding:36px 40px;display:flex;flex-direction:column;gap:20px;color:#1C2A4A;font-family:-apple-system,"SF Pro Text","SF Pro Display",system-ui,"Segoe UI",Roboto,sans-serif;background-color:#EEF2F7;background-image:linear-gradient(#DCE4EE 1px,transparent 1px),linear-gradient(90deg,#DCE4EE 1px,transparent 1px);background-size:24px 24px}
+.zone-th{--bg:#F1F8F3;--c:#1E8C6E;--ct:#146B53}
+.zone-cs{--bg:#F0F5FC;--c:#2F7FE0;--ct:#1D5DAE}
+.zone-pt{--bg:#F5F1FD;--c:#7B4FE8;--ct:#5732BF}
+.zone-dh{--bg:#EFF9FB;--c:#0E8AA8;--ct:#0B6478}
+.zone-sd{--bg:#FDF3F7;--c:#C2417A;--ct:#93265A}
+.zone-hh{--bg:#FFF6EF;--c:#D9622B;--ct:#A3431A}
+.zone-tt{--bg:#FCF8EC;--c:#B88400;--ct:#7A5600}
+h1{margin:0;font-size:32px;font-weight:900;letter-spacing:-1.1px}
+h1 mark{background:linear-gradient(transparent 58%,#FFE45C 58%);color:inherit}
+.sub{font-size:15px;font-weight:600;color:#3C4A66;margin-top:4px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.col{background:var(--bg);border:2px solid #1C2A4A;border-radius:16px;box-shadow:4px 4px 0 #1C2A4A;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.cname{font-size:18px;font-weight:900;letter-spacing:-.4px;color:var(--ct)}
+.cmeta{font-size:12px;font-weight:700;color:#3C4A66}
+.gl{display:flex;flex-direction:column;gap:5px}
+.g{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1.5px solid #1C2A4A;border-radius:10px;padding:6px 10px;font-size:13px;font-weight:800}
+.g span{font-size:12px;font-weight:600;color:#5B6B8C;font-variant-numeric:tabular-nums}
+.g.ex{border-color:var(--c);border-width:2px}
+.exam{font-size:11px;font-weight:800;color:var(--ct)}
+.bottom{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.box{background:#fff;border:2px solid #1C2A4A;border-radius:16px;box-shadow:4px 4px 0 #1C2A4A;padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+.box h2{margin:0;font-size:12px;font-weight:900;letter-spacing:.8px;color:#5B6B8C}
+.legend{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.lg{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:12px;font-weight:700;color:#3C4A66;padding-top:14px}
+.nd{position:relative;width:50px;height:50px;border:2px solid #1C2A4A;border-radius:50%;background:#fff;box-shadow:3px 3px 0 #1C2A4A;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:900;color:#1C2A4A}
+.nd.done{background:#DDF2EA}
+.nd.cur{background:#FFE45C}
+.nd.lock{background:#F4F6F9;border-color:#A2AEC1;box-shadow:3px 3px 0 #C6D3E3;color:#6D7A90}
+.nd.sq{border-radius:16px}
+.nd.big{background:#1E8C6E;color:#fff}
+.sc{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#fff;border:1.5px solid #1C2A4A;border-radius:8px;padding:0 5px;font-size:11px;font-weight:900;line-height:16px;color:#1C2A4A}
+.kb{position:absolute;right:-8px;bottom:-6px;width:23px;height:23px;border-radius:50%;background:#FFE45C;border:2px solid #1C2A4A;display:flex;align-items:center;justify-content:center}
+.kb.w{background:#fff}
+.kb svg{width:13px;height:13px}
+.crown{position:absolute;top:-22px;left:50%;transform:translateX(-50%)}
+.crown svg{width:30px;height:23px;display:block}
+.rules{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;line-height:18px}
+.rules b{font-weight:900}
+</style>
+</helmet>
+<div class="ov">
+<div>
+<h1><mark>Bản đồ luyện tập</mark> · 25 chặng</h1>
+<div class="sub">77 dạng · 145 nấc · 346 màn · mỗi chặng tối đa 15 màn · đi tuần tự, chơi lại thoải mái</div>
+</div>
+<div class="cols">
+<sc-for list="{{caps}}" as="c" hint-placeholder-count="7">
+<div class="{{c.cls}}">
+<div><div class="cname">{{c.name}}</div><div class="cmeta">{{c.meta}}</div></div>
+<div class="gl">
+<sc-for list="{{c.gs}}" as="g" hint-placeholder-count="5">
+<div class="{{g.cls}}">{{g.label}}<span>{{g.meta}}</span></div>
+</sc-for>
+</div>
+<sc-if value="{{c.hasExam}}" hint-placeholder-val="{{ true }}"><div class="exam">{{c.exam}}</div></sc-if>
+</div>
+</sc-for>
+<div class="box">
+<h2>NHỊP KHÓ (QUA TRONG MỘT LƯỢT)</h2>
+<div class="rules">
+<div><b>Thành thạo</b> ~85–90% · chỉ cần đúng</div>
+<div><b>Tốc độ</b> ~60% · đúng và kịp mốc</div>
+<div><b>Kiểm tra</b> ~50% · trộn nấc của chặng</div>
+<div><b>Thi / bảo vệ</b> ~40% · trộn dạng của cấp</div>
+</div>
+</div>
+</div>
+<div class="bottom">
+<div class="box">
+<h2>KÝ HIỆU MÀN</h2>
+<div class="legend">
+<div class="lg"><div class="nd done">12<span class="sc">9,5</span></div>Đã đạt (điểm cao nhất)</div>
+<div class="lg"><div class="nd cur">13</div>Đang chơi</div>
+<div class="lg"><div class="nd lock">14</div>Chưa mở</div>
+<div class="lg"><div class="nd">15<span class="kb"><svg viewBox="0 0 24 24"><path d="M13.5 2 L4.5 13.5 H11 L10 22 L19.5 10 H13 Z" fill="#1C2A4A"></path></svg></span></div>Tốc độ</div>
+<div class="lg"><div class="nd sq">16<span class="kb w"><svg viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="17" rx="2"></rect><path d="M9 3 H15 V7 H9 Z"></path><path d="M8.5 12 L10.5 14 L15 9.5"></path></svg></span></div>Kiểm tra</div>
+<div class="lg"><div class="nd big">71<span class="crown"><svg viewBox="0 0 34 26"><path d="M2 10 L17 3 L32 10 L17 17 Z" fill="#1C2A4A" stroke="#1C2A4A" stroke-width="2" stroke-linejoin="round"></path><path d="M8 13 V20 C8 24 26 24 26 20 V13" fill="#FFE45C" stroke="#1C2A4A" stroke-width="2"></path></svg></span></div>Thi / bảo vệ</div>
+</div>
+</div>
+<div class="box">
+<h2>LUẬT MỘT MÀN</h2>
+<div class="rules">
+<div><b>20 câu</b> một nấc (nấc ít câu hơn thì lấy tối đa số câu có)</div>
+<div>Kết quả là <b>điểm thang 10</b>, đạt từ <b>8 điểm</b> (16/20 câu)</div>
+<div>Hết chặng nhận <b>giấy khen</b>; hết cấp nhận <b>bằng</b></div>
+<div>Nút <b>Xem cách làm</b> tùy chọn trên thẻ màn</div>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1180,"height":960}}'>
+const G = [["Lớp 1",6,14],["Lớp 2",6,14],["Lớp 3",6,14],["Lớp 4",6,14],["Lớp 5",6,15],["Lớp 6",6,14],["Lớp 7",6,14],["Lớp 8",6,14],["Lớp 9",6,15],["Lớp 10",6,14],["Lớp 11",6,14],["Lớp 12",6,15],["Năm 1",6,14],["Năm 2",6,14],["Năm 3",6,14],["Năm 4",6,15],["Thạc sĩ năm 1",6,14],["Thạc sĩ năm 2",6,15],["NCS năm 1",6,14],["NCS năm 2",6,14],["NCS năm 3",5,12],["Tiến sĩ",5,13],["Phó giáo sư",5,12],["Giáo sư",5,12],["Thiên tài",5,12]];
+const CAPS = [
+  {key: "th", name: "Tiểu học", from: 1, to: 5, exam: "Thi chuyển cấp sau lớp 5", examAt: 5},
+  {key: "cs", name: "THCS", from: 6, to: 9, exam: "Thi chuyển cấp sau lớp 9", examAt: 9},
+  {key: "pt", name: "THPT", from: 10, to: 12, exam: "Thi tốt nghiệp THPT", examAt: 12},
+  {key: "dh", name: "Đại học", from: 13, to: 16, exam: "Thi tốt nghiệp đại học", examAt: 16},
+  {key: "sd", name: "Sau đại học", from: 17, to: 22, exam: "Bảo vệ luận văn thạc sĩ · bảo vệ luận án tiến sĩ", examAt: [18, 22]},
+  {key: "hh", name: "Học hàm", from: 23, to: 24, exam: "", examAt: 0},
+  {key: "tt", name: "Thiên tài", from: 25, to: 25, exam: "Hết bản đồ: phá đảo", examAt: 0}
+];
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      caps: CAPS.map(function (c) {
+        const gs = [];
+        let m = 0, n = 0;
+        for (let g = c.from; g <= c.to; g++) {
+          const x = G[g - 1]; m += x[2]; n += x[1];
+          const ex = Array.isArray(c.examAt) ? c.examAt.indexOf(g) >= 0 : c.examAt === g;
+          gs.push({label: x[0], meta: x[1] + " nấc · " + x[2] + " màn", cls: ex ? "g ex" : "g"});
+        }
+        return {cls: "col zone-" + c.key, name: c.name, meta: (c.to - c.from + 1) + " chặng · " + n + " nấc · " + m + " màn", gs: gs, exam: c.exam, hasExam: !!c.exam};
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

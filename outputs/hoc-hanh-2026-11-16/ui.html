@@ -1,0 +1,632 @@
+<title>Học Hành</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Bố cục: một điện thoại (375×800) chạy toàn luồng Home → Bản đồ → Thẻ màn → Chơi → Kết quả → Giấy khen; cột bên là bảng điều khiển thử.
+   Nhận diện đã duyệt (16/11): giấy ô ly 24px, mực, bút đỏ, dạ quang, xanh đạt, font hệ thống. Cố ý chỉ giao diện sáng (giấy vở). */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3;
+  --ink:#1C2A4A; --inkSoft:#5B6B8C; --red:#D6362F; --redSoft:#FBE3E1; --hl:#FFE45C; --tick:#1E8C6E; --tickSoft:#DDF1EA; --white:#FFFFFF;
+  --lockFill:#E4EAF2; --lockLine:#9AA8C0; --page:#E3E9F1;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font-family:var(--font);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+button{font-family:var(--font);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;max-width:1000px;margin:0 auto}
+.side{flex:1 1 300px;max-width:420px;min-width:0}
+.side h1{font-size:28px;font-weight:900;margin:0 0 10px;letter-spacing:-.02em;text-wrap:balance}
+.side h1 mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit;padding:0 2px}
+.side p,.side li{color:var(--inkSoft);font-size:15px;line-height:1.55}
+.side b{color:var(--ink)}
+.side ul{padding-left:18px;margin:8px 0 0}
+.side h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:22px 0 8px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px}
+.ctl button{border:2px solid var(--ink);background:var(--white);border-radius:10px;padding:7px 11px;font-size:13px;font-weight:800;box-shadow:0 2px 0 var(--ink)}
+.ctl button[aria-pressed="true"]{background:var(--hl)}
+
+/* ---------- phone ---------- */
+.phone{position:relative;width:375px;max-width:100%;height:800px;border-radius:36px;overflow:hidden;flex:none;
+  background-color:var(--paper);border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink),0 18px 40px rgba(28,42,74,.18)}
+.gridbg{background-image:linear-gradient(var(--gridMajor) 1px,transparent 1px),linear-gradient(90deg,var(--gridMajor) 1px,transparent 1px),
+    linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.scr{position:absolute;inset:0;display:flex;flex-direction:column}
+.scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;background-attachment:local}
+.scroll::-webkit-scrollbar{display:none}
+.inner{position:relative;width:375px}
+.path{position:absolute;left:0;top:0;pointer-events:none}
+
+/* ---------- Home ---------- */
+.home-scr{padding:22px 16px 16px;gap:14px;overflow:auto}
+.brand{display:flex;align-items:center;justify-content:space-between}
+.brand b{font-size:26px;font-weight:900;letter-spacing:-.03em}
+.brand span{font-size:12px;font-weight:800;color:var(--inkSoft);border:2px solid var(--ink);border-radius:999px;padding:4px 10px;background:var(--white)}
+.mode{border:2.5px solid var(--lockLine);background:var(--white);border-radius:16px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;color:var(--inkSoft)}
+.mode b{display:block;font-size:18px;color:var(--ink);font-weight:900}
+.mode small{font-size:12px;font-weight:700}
+.dim{opacity:.55}
+.hrow2{display:grid;grid-template-columns:3fr 1fr;gap:10px}
+.hh{position:relative;text-align:left;border:2.5px solid var(--ink);background:var(--hl);border-radius:16px;box-shadow:3px 4px 0 var(--ink);padding:12px 12px 12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.hh .k{font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.hh b{font-size:22px;font-weight:900;letter-spacing:-.02em;line-height:1}
+.hh .where{font-size:13px;font-weight:800}
+.hh .tr{height:7px;border-radius:4px;background:var(--white);border:1.5px solid var(--ink);overflow:hidden}
+.hh .tr i{display:block;height:100%;background:var(--tick)}
+.hh .go{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.pr{border:2.5px solid var(--ink);background:var(--white);border-radius:16px;box-shadow:3px 4px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px 4px;font-size:12px;font-weight:900;text-align:center}
+.pr svg{width:26px;height:26px}
+.hint{font-size:11.5px;font-weight:700;color:var(--inkSoft);text-align:center}
+
+/* ---------- Bản đồ (theo mẫu đã duyệt) ---------- */
+.head{position:absolute;left:0;right:0;top:0;padding:16px 14px 12px;z-index:5;background:var(--paper);border-bottom:2px solid var(--ink)}
+.hrow{display:flex;align-items:center;gap:10px}
+.hrow .back{width:28px;height:28px;flex:none;border:0;background:none;padding:2px;display:grid;place-items:center}
+.hrow .ttl{flex:1;min-width:0}
+.hrow h2{margin:0;font-size:24px;font-weight:900;letter-spacing:-.02em;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hrow .cap{font-size:13px;font-weight:700;color:var(--inkSoft)}
+.steps{position:relative;display:grid;grid-template-columns:repeat(7,1fr);margin-top:14px}
+.steps::before{content:"";position:absolute;left:7.14%;right:7.14%;top:11px;height:3px;background:#C6D3E3;border-radius:2px}
+.steps .fill{position:absolute;left:7.14%;top:11px;height:3px;background:var(--tick);border-radius:2px}
+.stp{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;background:none;border:0;padding:0}
+.stp .dot{width:24px;height:24px;border-radius:50%;border:2px solid var(--ink);background:var(--white);display:grid;place-items:center;font-size:11px;font-weight:900}
+.stp .dot svg{width:12px;height:12px}
+.stp.done .dot{background:var(--tick);border-color:var(--tick)}
+.stp.here .dot{background:var(--hl);transform:scale(1.18);box-shadow:0 2px 0 var(--ink)}
+.stp.next .dot{border-color:var(--lockLine);color:var(--inkSoft)}
+.stp .nm{font-size:10px;font-weight:800;color:var(--inkSoft);white-space:nowrap}
+.stp.here .nm{color:var(--ink);font-weight:900}
+.prow{margin-top:12px}
+.note{font-size:12.5px;font-weight:700;color:var(--inkSoft);margin-top:6px}
+.note b{color:var(--ink)}
+.pg .lb{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-size:12px;font-weight:900;white-space:nowrap}
+.pg .lb span{color:var(--inkSoft);font-weight:800;font-variant-numeric:tabular-nums}
+.pg .tr{height:8px;border-radius:4px;background:var(--white);border:1.5px solid var(--ink);margin-top:4px;overflow:hidden}
+.pg .tr i{display:block;height:100%;background:var(--tick)}
+.pack{position:absolute;left:50%;transform:translate(-50%,-50%);width:236px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--lockFill);border:2.5px solid var(--lockLine);border-radius:14px;padding:12px 16px;color:var(--inkSoft);pointer-events:none;
+  box-shadow:0 7px 0 -2px var(--lockFill),0 7px 0 .5px var(--lockLine),0 14px 0 -4px var(--lockFill),0 14px 0 -1.5px var(--lockLine)}
+.pack b{display:block;font-size:19px;font-weight:900}
+.pack span{display:block;font-size:12.5px;font-weight:700;margin-top:2px}
+.dd{position:absolute;width:36px;height:36px;color:var(--inkSoft);opacity:.6;pointer-events:none}
+.dd svg{width:100%;height:100%;display:block}
+.lv{position:absolute;transform:translate(0,-50%) rotate(var(--r,0deg));border:none;background:none;padding:0;color:var(--ink)}
+.card{width:236px;min-height:62px;border-radius:14px;border:2.5px solid var(--ink);background:var(--white);display:flex;align-items:center;box-shadow:3px 4px 0 var(--ink);position:relative}
+.exw{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding:7px 0}
+.kd{display:flex;align-items:center;gap:3px;font-size:11px;font-weight:800;color:var(--inkSoft);white-space:nowrap}
+.kd svg{width:11px;height:11px;flex:none}
+.kd.S{color:var(--ink)}
+.lv.lock .kd{color:#8A98B3}
+.card .n{width:46px;flex:none;align-self:stretch;display:grid;place-items:center;border-right:2px solid var(--ink);font-size:16px;font-weight:900;font-variant-numeric:tabular-nums}
+.card .t{flex:1;min-width:0;display:flex;align-items:center;gap:5px;padding:0 9px 0 11px}
+.ex{flex:1;min-width:0;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.01em;line-height:1.12;text-align:left}
+.ex.s1{font-size:21px;white-space:nowrap}.ex.s2{font-size:16px;white-space:nowrap}.ex.s3{font-size:13px}
+.sc{color:var(--red);font-style:italic;font-weight:800;font-size:16px;transform:rotate(-5deg);display:inline-block;border-bottom:2px solid var(--red);line-height:1;white-space:nowrap;flex:none}
+.tk{flex:none;display:block}
+svg.lock{width:14px;height:14px;display:block;flex:none}
+.chip{font-size:11px;font-weight:800;background:var(--ink);color:var(--hl);border-radius:6px;padding:2px 7px;white-space:nowrap;flex:none}
+.lv.cur .card{background:var(--hl);min-height:72px;box-shadow:4px 5px 0 var(--ink)}
+.lv.cur .card .n{font-size:19px}
+.lv.sel .card{outline:3px solid var(--red);outline-offset:3px}
+.lv.lock .card{background:var(--lockFill);border-color:var(--lockLine);color:var(--inkSoft);box-shadow:3px 4px 0 var(--lockLine)}
+.lv.lock .card .n{border-color:var(--lockLine)}
+.lv.test .card{outline:2px solid var(--red);outline-offset:3px}
+.lv.exam .card{width:256px;min-height:64px;outline:2px solid var(--red);outline-offset:3px;border-width:3px}
+.testname{flex:1;min-width:0;font-size:14.5px;font-weight:900;line-height:1.15}
+.testname small{display:block;font-size:11px;font-weight:800;color:var(--red);letter-spacing:.04em;text-transform:uppercase}
+.tag{position:absolute;left:50%;transform:translate(-50%,-50%);background:var(--ink);color:var(--white);font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;white-space:nowrap;pointer-events:none}
+.tag span{color:var(--hl)}
+.rw{position:absolute;left:50%;transform:translate(-50%,-50%) rotate(-1.5deg);width:250px;background:var(--white);border:2.5px solid var(--ink);border-radius:14px;box-shadow:3px 4px 0 var(--ink);padding:12px 14px 12px 70px;pointer-events:none}
+.rw .seal{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:46px;height:46px}
+.rw b{display:block;font-size:16px;font-weight:900;line-height:1.15}
+.rw span{display:block;font-size:12.5px;color:var(--inkSoft);font-weight:700;margin-top:3px}
+.rw.big{width:290px;padding:16px 16px 16px 82px;border-width:3px;box-shadow:4px 5px 0 var(--ink)}
+.rw.big .seal{width:56px;height:56px}
+.rw.lockd{background:var(--lockFill);border-style:dashed}
+.gate{position:absolute;left:14px;right:14px;transform:translateY(-50%);background:var(--ink);color:var(--white);border-radius:18px;padding:16px 18px;box-shadow:0 5px 0 #0E1628;pointer-events:none;overflow:hidden}
+.gate small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hl)}
+.gate b{display:block;font-size:28px;font-weight:900;letter-spacing:-.02em;margin-top:2px}
+.gate span{display:block;font-size:13px;font-weight:600;color:#C6D3E3;margin-top:2px}
+.gate .badge{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:54px;height:54px;border-radius:50%;background:var(--hl);color:var(--ink);display:grid;place-items:center;font-size:24px;font-weight:900;border:2.5px solid var(--white)}
+.gate .now{display:inline-block;margin-top:8px;background:var(--hl);color:var(--ink);font-size:11.5px;font-weight:900;border-radius:6px;padding:2px 8px}
+.finish{position:absolute;left:50%;transform:translate(-50%,-50%);width:300px;background:var(--hl);border:3px solid var(--ink);border-radius:20px;box-shadow:5px 6px 0 var(--ink);padding:18px 18px 18px 96px;pointer-events:none}
+.finish .seal{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:66px;height:66px}
+.finish small{display:block;font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.finish b{display:block;font-size:30px;font-weight:900;letter-spacing:-.02em;line-height:1.05}
+.finish span{display:block;font-size:13px;font-weight:700;margin-top:3px}
+.startlbl{position:absolute;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:6px;background:var(--white);border:2.5px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 var(--ink);padding:7px 16px 7px 12px;font-size:14px;font-weight:900;white-space:nowrap;pointer-events:none}
+.startlbl svg{width:16px;height:16px}
+.backto{position:absolute;right:14px;z-index:7;bottom:236px;background:var(--white);border:2px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 var(--ink);font:800 13px var(--font);padding:8px 14px;display:flex;align-items:center;gap:6px}
+.backto svg{width:14px;height:14px}
+
+/* ---------- Thẻ màn (dưới) ---------- */
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-top:2px solid var(--ink);padding:14px 18px 18px;z-index:6;display:flex;flex-direction:column;gap:10px}
+.tg{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-size:13px;font-weight:700;background:var(--paper);border-radius:7px;padding:3px 9px}
+.tg svg{width:12px;height:12px}
+.tg.new{background:var(--hl);font-weight:900}
+.sheet h3{margin:0;font-size:21px;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fact{border:2px solid var(--ink);border-radius:12px;padding:7px 6px;text-align:center;background:var(--white)}
+.fact b{display:block;font-size:19px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.1}
+.fact b.red{color:var(--red);font-style:italic}
+.fact span{font-size:11px;font-weight:800;color:var(--inkSoft)}
+.rule{font-size:12.5px;font-weight:700;color:var(--inkSoft)}
+.rule b{color:var(--ink)}
+.btns{display:flex;gap:10px}
+.cta{flex:1;height:52px;border-radius:14px;border:2px solid var(--ink);background:var(--hl);font:900 18px var(--font);box-shadow:0 4px 0 var(--ink)}
+.cta:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.cta[disabled]{background:var(--lockFill);color:var(--inkSoft);border-color:var(--inkSoft);box-shadow:0 4px 0 var(--inkSoft);cursor:default}
+.sec{height:52px;border-radius:14px;border:2px solid var(--ink);background:var(--white);font:800 15px var(--font);box-shadow:0 4px 0 var(--ink);padding:0 14px}
+.sec:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.nudge{font-size:12.5px;font-weight:800;color:var(--red)}
+
+/* ---------- Xem cách làm ---------- */
+.modal{position:absolute;inset:0;background:rgba(28,42,74,.45);z-index:20;display:flex;align-items:flex-end}
+.howto{width:100%;background:var(--white);border-top:2px solid var(--ink);border-radius:22px 22px 0 0;padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px}
+.howto h3{margin:0;font-size:20px;font-weight:900}
+.howto .tip{font-size:16px;font-weight:700;line-height:1.45;background:linear-gradient(transparent 62%,var(--hl) 62%);display:inline}
+.steps2{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:2px dashed var(--inkSoft);border-radius:12px;padding:12px 14px}
+.steps2 div{font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
+.steps2 small{display:block;font-size:12px;font-weight:700;color:var(--inkSoft)}
+
+.hw-ex{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.hw-ex small{flex-basis:100%;font-size:12px;font-weight:800;color:var(--inkSoft)}
+.hw-ex b{font-size:30px;font-weight:900}.hw-ex span{font-size:30px;font-weight:900;color:var(--inkSoft)}
+.hw-steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px}
+.hw-steps li{font-size:14px}
+.hw-steps li.later{opacity:.45}
+.hw-q{font-weight:800}
+.hw-e{margin-top:3px;font-size:18px;font-weight:800;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hw-e code{font-family:inherit;background:var(--paper);border-radius:6px;padding:1px 6px}
+.hw-e input{width:84px;height:36px;border:2px solid var(--ink);border-radius:8px;font:900 18px var(--font);text-align:center}
+.hw-e input.bad{border-color:var(--red);animation:sh .3s}
+@keyframes sh{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.hw-steps li.ok .hw-e b,.hw-e code b{color:var(--tick)}
+.hw-why,.hw-hint{font-size:12.5px;font-weight:700;color:var(--inkSoft);margin-top:2px}
+.hw-hint{color:var(--red)}
+.hw-done{font-size:16px;font-weight:800;background:var(--tickSoft);border-radius:10px;padding:8px 12px}
+.hw-done b{color:var(--tick)}
+.hw-src{font-size:11px;font-weight:700;color:var(--inkSoft)}
+.howto{max-height:92%;overflow:auto}
+/* ---------- Màn chơi: 20 câu, đồng hồ từng câu, 20 ô đúng/trượt ---------- */
+.play{gap:0}
+.gbar{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:8px;padding:14px 14px 6px}
+.gbar .bk{border:0;background:none;padding:0;width:26px;height:26px;display:grid;place-items:center}
+.re{border:0;background:none;padding:4px 6px;border-radius:8px;font-size:14px;font-weight:800;color:var(--inkSoft);display:flex;align-items:center;gap:4px;white-space:nowrap;transition:background .25s,color .25s}
+.re svg{width:13px;height:13px}
+.re.failed{background:var(--red);color:var(--white);padding:5px 9px}
+.gbar .ct{text-align:right;font-size:17px;font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+.goal{margin:4px 12px 0;background:var(--white);border:2px solid var(--ink);border-radius:16px;box-shadow:0 3px 0 var(--ink);padding:10px 12px 10px;display:flex;flex-direction:column;gap:7px}
+.glb{display:flex;justify-content:space-between;align-items:baseline;font-size:12.5px;font-weight:800;color:var(--inkSoft);font-variant-numeric:tabular-nums}
+.glb b{font-size:16px}
+.glb .g b{color:var(--tick)}.glb .r b{color:var(--red)}
+.cells{position:relative;display:grid;gap:3px;height:24px}
+.cells i{border-radius:5px;background:var(--paper);border:1.5px solid var(--gridMajor);display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:900;color:var(--white);transition:background .15s}
+.cells i.ok{background:var(--tick);border-color:var(--tick)}
+.cells i.bad{background:var(--red);border-color:var(--red)}
+.cells .line{position:absolute;top:-7px;bottom:-7px;width:3px;border-radius:2px;background:var(--ink)}
+.gnote{display:flex;justify-content:space-between;font-size:11.5px;font-weight:800;color:var(--inkSoft)}
+.board{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:0 16px;margin:8px 8px 6px;border-radius:18px;transition:background .15s}
+.board.bad{background:rgba(214,54,47,.13)}
+.board.ok{background:rgba(30,140,110,.10)}
+.tiers{display:grid;grid-template-columns:auto 1fr;align-items:end;gap:8px}
+.tiers .ngu{font-size:11px;font-weight:900;color:var(--lockLine);border:2px solid var(--gridMajor);border-radius:6px;padding:1px 6px;align-self:center;transition:all .1s}
+.tiers .ngu.on{background:var(--red);border-color:var(--red);color:var(--white);transform:scale(1.15)}
+.tr3{position:relative;height:30px}
+.tr3 .lbls{position:absolute;inset:0 0 auto 0;display:grid;grid-template-columns:40% 25% 35%;font-size:11.5px;font-weight:800;color:var(--lockLine);text-align:center}
+.tr3 .lbls span.gone{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}
+.tr3 .lbls span:last-child{color:var(--red)}
+.tr3 .lbls span:last-child.gone{color:var(--lockLine)}
+.tr3 .rail{position:absolute;left:0;right:0;bottom:2px;height:8px;border-radius:4px;background:var(--gridMajor);overflow:hidden}
+.tr3 .rail i{position:absolute;left:0;top:0;bottom:0;background:var(--red)}
+.tr3 .rail::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(40% - 2px),var(--paper) calc(40% - 2px) 40%,transparent 40% calc(65% - 2px),var(--paper) calc(65% - 2px) 65%,transparent 65%)}
+.tsec{font-size:12px;font-weight:800;color:var(--inkSoft);text-align:right;font-variant-numeric:tabular-nums;margin-top:-4px}
+.marks{position:relative;height:20px;margin-top:2px}
+.marks .cap{position:absolute;left:0;top:2px;font-size:11px;font-style:normal;font-weight:800;color:var(--inkSoft);white-space:nowrap}
+.marks span{position:absolute;top:0;transform:translateX(-100%);line-height:1.2;font-size:15px;font-weight:900;font-style:italic;color:var(--red);white-space:nowrap;padding-right:2px}
+.marks span small{font-size:10px;font-style:normal;font-weight:800;color:var(--inkSoft)}
+.marks span.gone{color:var(--lockLine);text-decoration:line-through;text-decoration-thickness:2px}
+.marks span.got{background:var(--hl);border-radius:4px;padding:0 3px}
+.cells .tick8,.cells .tick9{position:absolute;top:-6px;bottom:-6px;width:3px;border-radius:2px}
+.cells .tick9{background:var(--inkSoft);width:2px}
+.bq{font-size:64px;font-weight:900;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bq.m{font-size:48px}.bq.s{font-size:36px}
+.eq{display:flex;align-items:center;gap:14px;min-height:56px}
+.eq .bars{width:30px;display:flex;flex-direction:column;gap:7px}
+.eq .bars i{height:5px;border-radius:3px;background:var(--inkSoft)}
+.slots{display:flex;gap:10px}
+.slots span{width:46px;text-align:center;border-bottom:3px solid var(--ink);font-size:40px;font-weight:900;line-height:1.15;min-height:48px;font-variant-numeric:tabular-nums}
+.board.bad .slots span{color:var(--red);border-color:var(--red)}
+.sk2{align-self:flex-end;border:2px solid var(--gridMajor);background:var(--white);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:800;color:var(--inkSoft)}
+.ans2{position:absolute;right:18px;top:8px;font-size:15px;font-weight:900;color:var(--red)}
+.kp2{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 8px 10px}
+.kp2 button{height:58px;border-radius:14px;border:2px solid var(--ink);background:var(--white);box-shadow:0 4px 0 var(--ink);font-size:28px;font-weight:800;touch-action:manipulation}
+.kp2 button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink);background:var(--lockFill)}
+.kp2 .xo{font-size:17px}
+.c3{position:absolute;inset:0;display:grid;place-items:center;z-index:9;background:rgba(238,242,247,.94)}
+.c3 b{font-size:120px;font-weight:900;letter-spacing:-.04em}
+.c3 small{display:block;text-align:center;font-size:14px;font-weight:800;color:var(--inkSoft);max-width:260px}
+
+/* ---------- Kết quả ---------- */
+.res{padding:18px 16px;gap:14px;overflow:auto}
+.rcard{position:relative;background:var(--white);border:2.5px solid var(--ink);border-radius:20px;box-shadow:4px 5px 0 var(--ink);padding:20px 18px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.pen{font-size:96px;font-weight:900;font-style:italic;color:var(--red);line-height:.9;transform:rotate(-6deg);letter-spacing:-.04em}
+.pen small{font-size:30px}
+.stamp{font-size:18px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;border:3.5px solid var(--tick);color:var(--tick);border-radius:10px;padding:4px 16px;transform:rotate(-4deg)}
+.stamp.no{border-color:var(--red);color:var(--red)}
+.newbest{font-size:12px;font-weight:900;background:var(--hl);border:2px solid var(--ink);border-radius:6px;padding:2px 8px}
+.rstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
+.rstats div{border:2px solid var(--ink);border-radius:12px;padding:8px 4px;font-size:11px;font-weight:800;color:var(--inkSoft)}
+.rstats b{display:block;font-size:18px;color:var(--ink);font-variant-numeric:tabular-nums}
+.ladder{width:100%;display:grid;grid-template-columns:repeat(5,1fr);border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--white)}
+.ladder div{padding:6px 2px;text-align:center;font-size:11px;font-weight:800;color:var(--inkSoft);border-right:1.5px solid var(--gridMajor);font-variant-numeric:tabular-nums}
+.ladder div:last-child{border-right:0}
+.ladder b{display:block;font-size:15px;color:var(--red);font-style:italic}
+.ladder .me{background:var(--hl);color:var(--ink)}
+.lcap{font-size:12px;font-weight:800;color:var(--inkSoft);align-self:flex-start}
+.why{font-size:13px;font-weight:700;color:var(--inkSoft);line-height:1.45}
+.why b{color:var(--ink)}
+.col{display:flex;flex-direction:column;gap:10px}
+.saving{font-size:12px;font-weight:700;color:var(--inkSoft);text-align:center}
+
+/* ---------- Giấy khen ---------- */
+.aw{padding:24px 18px;gap:16px;align-items:center;justify-content:center}
+.cert{position:relative;width:100%;background:var(--white);border:3px solid var(--ink);border-radius:8px;box-shadow:5px 6px 0 var(--ink);padding:26px 20px 22px;text-align:center;outline:2px solid var(--red);outline-offset:-10px}
+.cert small{display:block;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--inkSoft)}
+.cert h2{margin:6px 0 4px;font-size:40px;font-weight:900;letter-spacing:.06em;color:var(--red)}
+.cert p{margin:4px 0;font-size:15px;font-weight:700}
+.cert .who{font-size:22px;font-weight:900;margin:10px 0 6px;border-bottom:2px dotted var(--ink);display:inline-block;padding:0 10px}
+.cert .seal{width:72px;height:72px;position:absolute;right:16px;bottom:14px;transform:rotate(-12deg)}
+.cert .avg{display:inline-block;margin-top:8px;font-size:13px;font-weight:800;color:var(--inkSoft)}
+.cert .avg b{color:var(--red);font-style:italic;font-size:20px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+  <div class="phone" id="ph"></div>
+  <div class="side">
+    <h1>Học Hành · <mark>UI chi tiết</mark></h1>
+    <p>Toàn luồng chơi được: <b>Home → Bản đồ → Thẻ màn → Xem cách làm → Chơi → Kết quả → Giấy khen</b>. Bản đồ theo hướng "bậc thang thẻ" đã duyệt. <b>Lớp 1–2 (màn 1–28) có câu hỏi thật</b> và mốc giây bản Draft; các lớp sau chỉ xem trên bản đồ.</p>
+    <h2>Đi thẳng tới màn hình</h2>
+    <div class="ctl">
+      <button data-go="home">Home</button><button data-go="map">Bản đồ</button><button data-go="sheet">Thẻ màn</button><button data-go="howto">Xem cách làm</button>
+      <button data-go="play">Đang chơi</button><button data-go="playfail">Đang chơi · đã trượt</button>
+      <button data-go="pass">Kết quả đạt</button><button data-go="fail">Kết quả chưa đạt</button><button data-go="award">Giấy khen</button>
+    </div>
+    <h2>Thử</h2>
+    <div class="ctl"><button id="c-unlock" aria-pressed="false">Mở hết màn</button><button id="c-reset">Xoá tiến độ</button></div>
+    <h2>Luật trong màn hình (theo luật đã chốt)</h2>
+    <ul>
+      <li>Mỗi màn <b>20 câu</b> (nấc ít câu thì ít hơn). Mỗi câu có <b>đồng hồ riêng</b>: Thành thạo gấp đôi giờ của Tốc độ, kiểm tra/thi chặt nhất. Dạng chưa có số liệu (vd. Bù 10, tròn chục) được nới thêm 10%.</li>
+      <li>Thanh giờ mỗi câu giống các chế độ thường: Thần đồng → Cấp 3 → Cấp 2 → <b>NGU</b>. Chạm NGU thì câu đó trượt và tự sang câu mới.</li><li>Đúng = ô xanh từ trái. Sai, bỏ, NGU = ô đỏ từ phải. Dưới thanh có mốc <b>8 đạt · 9 · 10</b>: xanh chạm mốc nào là giữ được điểm đó; đỏ lấn qua mốc nào thì mốc đó bị gạch.</li>
+      
+      <li>Đỏ qua vạch (trượt câu thứ 5) thì không dừng, không báo; chỉ nút Chơi lại đổi đỏ "Đã trượt · Chơi lại".</li>
+      <li>Ô Home: Học Hành 3/4 dòng, Luyện tập 1/4 dòng. Các ô chế độ khác chỉ minh hoạ vị trí.</li>
+    </ul>
+    <p>Tiến độ chỉ lưu trên trình duyệt này. Bản thật: kết quả, dấu Đạt, mở màn kế chờ server xác nhận.</p>
+  </div>
+</div>
+
+<script>
+const DATA={"NAC":[["Cộng 1 chữ số, tổng không quá 10","4 + 5"],["Bảng nhân 2 và 3","3 × 7"],["Bù 10","10 − 7"],["Cộng hai số tròn chục","40 + 30"],["Cộng 1 chữ số qua 10","8 + 7"],["Bảng nhân 4 và 5","4 × 8"],["Chia bảng 2–5","35 ÷ 5"],["Trừ hai số tròn chục","90 − 40"],["Nhân với 10, 100, 1000","47 × 100"],["Bù 100 với số tròn chục","100 − 30"],["Nhân đôi số 2 chữ số, không nhớ","2 × 34"],["Cộng, trừ số tròn trăm","300 + 500"],["Chia cho 10, 100, 1000","3200 ÷ 100"],["Bảng nhân 6 và 7","7 × 6"],["Tìm số còn thiếu (1 chữ số)","6 + ? = 13"],["Cộng 2 chữ số với 1 chữ số, không nhớ","43 + 5"],["Nhân 2 chữ số với 1 chữ số, không nhớ","23 × 3"],["Cộng ba số 1 chữ số","7 + 8 + 3"],["Bảng nhân 8 và 9","8 × 7"],["Chia bảng 6 và 7","42 ÷ 7"],["Bình phương 3–8","7²"],["Chia bảng 8 và 9","72 ÷ 8"],["10% của số tròn","10% của 80"],["Đổi km–m, kg–g, m–cm","3 km 250 m"],["Cộng 2 chữ số với 1 chữ số, có nhớ","27 + 8"],["Nhân đôi số 2 chữ số, có nhớ","2 × 68"],["Chia đôi số 2 chữ số","74 ÷ 2"],["Bình phương 9–12","11²"],["Căn đến √144","√81"],["Cộng bốn số, ghép cặp tròn chục","7 + 8 + 3 + 2"],["Trừ số tròn chục cho 1 chữ số","50 − 7"],["Bù 100 với số bất kỳ","100 − 37"],["Trừ hai số 2 chữ số, không mượn","68 − 25"],["Khoảng thời gian trong cùng một giờ","8:15 → 8:50"],["Cộng hai số 2 chữ số, không nhớ","34 + 25"],["Trung bình hai số","12 và 18"],["Trung bình ba số cách đều","12, 15, 18"],["Cộng số 2 chữ số nhỏ, có nhớ","18 + 27"],["Cộng, trừ tròn trăm với tròn chục","700 − 250"],["Bình phương 15, 25, 35, 45","35²"],["50% (một nửa)","50% của 46"],["Nhân với số tròn chục","23 × 30"],["Đổi giờ ra phút","2 giờ 15 phút"],["Đổi phút ra giờ","180 phút"],["Nhân 11, không nhớ","23 × 11"],["Cộng hai số 2 chữ số có nhớ, tổng dưới 100","38 + 47"],["Trừ 2 chữ số cho 1 chữ số, có mượn","52 − 7"],["Trừ số tròn chục cho số 2 chữ số","80 − 37"],["Bù 1000","1000 − 370"],["Nhân đôi, chia đôi số 3 chữ số","2 × 246"],["Nhân trước, cộng sau","4 + 6 × 3"],["Trừ hai số 2 chữ số, có mượn","82 − 39"],["Nhân số nhỏ với 3 hoặc 4, có nhớ","17 × 4"],["Tìm số dư","Dư của 47 ÷ 6"],["Số dư khi chia 9 (cộng các chữ số)","Dư của 472 ÷ 9"],["Số dư khi chia 3","Dư của 583 ÷ 3"],["Bình phương 55 đến 95","75²"],["Đổi số thập phân sang đơn vị nhỏ","3,5 km"],["Khoảng thời gian qua giờ tròn","8:40 → 9:15"],["Nhân trước, trừ sau","40 − 6 × 3"],["Chia ra thương 2 chữ số, chia cho 3 hoặc 4","84 ÷ 3"],["Cộng hai số 2 chữ số có nhớ, tổng từ 100","68 + 57"],["Cộng trăm tròn với số 2 chữ số","300 + 45"],["Nhân 2 chữ số với 2–5, có nhớ","47 × 3"],["Tìm số hạng còn thiếu (2 chữ số)","? + 27 = 64"],["Số 4 chữ số chia 9 dư mấy","Dư của 4782 ÷ 9"],["Cộng 3 chữ số với 2 chữ số, không nhớ","243 + 35"],["Nhân 11, có nhớ","68 × 11"],["Cộng ba số 2 chữ số","25 + 38 + 15"],["5% (nửa của 10%)","5% của 60"],["25% (một phần tư)","25% của 48"],["Ngoặc cộng rồi nhân","(12 + 8) × 3"],["Trung bình ba số bất kỳ","14, 17, 23"],["Chia ra thương 2 chữ số, chia cho 6–9","161 ÷ 7"],["Tìm thừa số còn thiếu","? × 7 = 126"],["Tìm số bị chia","? ÷ 4 = 13"],["Khoảng thời gian qua nhiều giờ","8:40 → 10:15"],["Tìm x hai bước, có cộng","3 × ? + 5 = 26"],["Nhân 2 chữ số với 6–9, có nhớ","68 × 7"],["Bình phương 13–19","17²"],["Nhân hai số 12–15","13 × 14"],["Nhân 5 bằng chia đôi","148 × 5"],["20% (một phần năm)","20% của 35"],["Ngoặc trừ rồi nhân","(42 − 15) × 3"],["Cộng 3 chữ số với 2 chữ số, có nhớ","267 + 58"],["Trừ 3 chữ số cho 2 chữ số, không mượn","365 − 42"],["15% (10% + 5%)","15% của 60"],["Bình phương 20–25","23²"],["Lũy thừa của 2 (2⁷ đến 2¹¹)","2⁹"],["Tìm x hai bước, có trừ","5 × ? − 7 = 38"],["Trừ 3 chữ số cho 2 chữ số, có mượn","342 − 67"],["Nhân 9 (= ×10 rồi trừ)","37 × 9"],["Nhân 99 (= ×100 rồi trừ)","24 × 99"],["Cộng 3 chữ số với 2 chữ số, nhớ hai hàng","386 + 57"],["Cộng hai số 3 chữ số, không nhớ","234 + 351"],["Chia 3 chữ số cho 1 chữ số, thương 31–79","252 ÷ 4"],["Ngoặc, nhân, rồi cộng/trừ thêm","(12 + 8) × 3 + 15"],["Chia 3 chữ số cho 3–5","615 ÷ 5"],["Căn 169 đến 361 (13–19)","√289"],["Trung bình bốn số","12, 15, 18, 23"],["75% (ba phần tư)","75% của 48"],["Phân số phần năm của một số","3/5 của 40"],["Phân số 2/3, 3/4 của một số","3/4 của 36"],["Nhân hai số 12–19","17 × 16"],["Nhân 3 chữ số với 2–5","238 × 4"],["Nhân hai số gần 100","97 × 96"],["Nhân 25 bằng chia 4","36 × 25"],["Cộng hai số 3 chữ số, có nhớ","468 + 375"],["Trừ hai số 3 chữ số, không mượn","687 − 254"],["Phần trăm chẵn chục","30% của 240"],["Chia 3 chữ số cho 6–9","714 ÷ 6"],["Căn 400 đến 625 (20–25)","√529"],["Trừ hai số 3 chữ số, có mượn","723 − 458"],["Ba phép tính","6 × 7 − 24 ÷ 3"],["Nhân 3 chữ số với 6–9","238 × 7"],["Lập phương 3–6","5³"],["Nhân hai số 2 chữ số nhỏ (23–49)","34 × 27"],["Lập phương 7–10","8³"],["Bình phương 26–39","37²"],["Bình phương trừ căn","13² − √144"],["Cộng 4 chữ số với 3 chữ số","2457 + 386"],["Nhân hai số cách đều một mốc","47 × 53"],["Chuỗi ba số cộng rồi trừ","258 + 341 − 122"],["Phần trăm lẻ 5","35% của 240"],["Tăng phần trăm","150 tăng 20%"],["Giảm phần trăm","150 giảm 20%"],["Cộng hai số 4 chữ số, có nhớ","4786 + 3459"],["Nhân hai số 2 chữ số bất kỳ","47 × 68"],["Chia 3 chữ số cho 11–19","494 ÷ 13"],["Chia 3 chữ số cho 20–29","864 ÷ 24"],["Bình phương 40–50","46²"],["Căn kết quả 26–39","√1369"],["Căn kết quả 40–50","√2116"],["Căn cộng bình phương rồi trừ","√81 + 7² − 12"],["Trừ hai số 4 chữ số, có mượn","8213 − 4675"],["Nhân hai số 2 chữ số lớn","87 × 76"],["Tìm số gốc","30% của số nào là 45?"],["Chia 4 chữ số cho 2 chữ số","8736 ÷ 24"],["Bình phương 51–99","73²"],["Căn số chính phương 4 chữ số","√5329"],["Căn trong ngoặc rồi nhân","(√196 + 6) × 15"],["Nhân 3 chữ số với 12–25","347 × 16"],["Nhân 25 cộng căn lớn","36 × 25 + √1764"],["Nhân 3 chữ số với 26–49","347 × 38"],["Bình phương lớn trừ một tích","42² − 13 × 21"]],"LV":[["T",1,0],["T",1,1],["S",1,0],["S",1,1],["T",1,2],["S",1,2],["K",1,"Kiểm tra giữa kỳ Lớp 1"],["T",1,3],["T",1,4],["S",1,3],["S",1,4],["T",1,5],["S",1,5],["C",1,"Kiểm tra cuối kỳ Lớp 1"],["T",2,6],["T",2,7],["S",2,6],["S",2,7],["T",2,8],["S",2,8],["K",2,"Kiểm tra giữa kỳ Lớp 2"],["T",2,9],["T",2,10],["S",2,9],["S",2,10],["T",2,11],["S",2,11],["C",2,"Kiểm tra cuối kỳ Lớp 2"],["T",3,12],["T",3,13],["S",3,12],["S",3,13],["T",3,14],["S",3,14],["K",3,"Kiểm tra giữa kỳ Lớp 3"],["T",3,15],["T",3,16],["S",3,15],["S",3,16],["T",3,17],["S",3,17],["C",3,"Kiểm tra cuối kỳ Lớp 3"],["T",4,18],["T",4,19],["S",4,18],["S",4,19],["T",4,20],["S",4,20],["K",4,"Kiểm tra giữa kỳ Lớp 4"],["T",4,21],["T",4,22],["S",4,21],["S",4,22],["T",4,23],["S",4,23],["C",4,"Kiểm tra cuối kỳ Lớp 4"],["T",5,24],["T",5,25],["S",5,24],["S",5,25],["T",5,26],["S",5,26],["K",5,"Kiểm tra giữa kỳ Lớp 5"],["T",5,27],["T",5,28],["S",5,27],["S",5,28],["T",5,29],["S",5,29],["C",5,"Kiểm tra cuối kỳ Lớp 5"],["E",5,"Thi chuyển cấp lên THCS"],["T",6,30],["T",6,31],["S",6,30],["S",6,31],["T",6,32],["S",6,32],["K",6,"Kiểm tra giữa kỳ Lớp 6"],["T",6,33],["T",6,34],["S",6,33],["S",6,34],["T",6,35],["S",6,35],["C",6,"Kiểm tra cuối kỳ Lớp 6"],["T",7,36],["T",7,37],["S",7,36],["S",7,37],["T",7,38],["S",7,38],["K",7,"Kiểm tra giữa kỳ Lớp 7"],["T",7,39],["T",7,40],["S",7,39],["S",7,40],["T",7,41],["S",7,41],["C",7,"Kiểm tra cuối kỳ Lớp 7"],["T",8,42],["T",8,43],["S",8,42],["S",8,43],["T",8,44],["S",8,44],["K",8,"Kiểm tra giữa kỳ Lớp 8"],["T",8,45],["T",8,46],["S",8,45],["S",8,46],["T",8,47],["S",8,47],["C",8,"Kiểm tra cuối kỳ Lớp 8"],["T",9,48],["T",9,49],["S",9,48],["S",9,49],["T",9,50],["S",9,50],["K",9,"Kiểm tra giữa kỳ Lớp 9"],["T",9,51],["T",9,52],["S",9,51],["S",9,52],["T",9,53],["S",9,53],["C",9,"Kiểm tra cuối kỳ Lớp 9"],["E",9,"Thi chuyển cấp lên THPT"],["T",10,54],["T",10,55],["S",10,54],["S",10,55],["T",10,56],["S",10,56],["K",10,"Kiểm tra giữa kỳ Lớp 10"],["T",10,57],["T",10,58],["S",10,57],["S",10,58],["T",10,59],["S",10,59],["C",10,"Kiểm tra cuối kỳ Lớp 10"],["T",11,60],["T",11,61],["S",11,60],["S",11,61],["T",11,62],["S",11,62],["K",11,"Kiểm tra giữa kỳ Lớp 11"],["T",11,63],["T",11,64],["S",11,63],["S",11,64],["T",11,65],["S",11,65],["C",11,"Kiểm tra cuối kỳ Lớp 11"],["T",12,66],["T",12,67],["S",12,66],["S",12,67],["T",12,68],["S",12,68],["K",12,"Kiểm tra giữa kỳ Lớp 12"],["T",12,69],["T",12,70],["S",12,69],["S",12,70],["T",12,71],["S",12,71],["C",12,"Kiểm tra cuối kỳ Lớp 12"],["E",12,"Thi tốt nghiệp THPT"],["T",13,72],["T",13,73],["S",13,72],["S",13,73],["T",13,74],["S",13,74],["K",13,"Kiểm tra giữa kỳ Đại học năm 1"],["T",13,75],["T",13,76],["S",13,75],["S",13,76],["T",13,77],["S",13,77],["C",13,"Kiểm tra cuối kỳ Đại học năm 1"],["T",14,78],["T",14,79],["S",14,78],["S",14,79],["T",14,80],["S",14,80],["K",14,"Kiểm tra giữa kỳ Đại học năm 2"],["T",14,81],["T",14,82],["S",14,81],["S",14,82],["T",14,83],["S",14,83],["C",14,"Kiểm tra cuối kỳ Đại học năm 2"],["T",15,84],["T",15,85],["S",15,84],["S",15,85],["T",15,86],["S",15,86],["K",15,"Kiểm tra giữa kỳ Đại học năm 3"],["T",15,87],["T",15,88],["S",15,87],["S",15,88],["T",15,89],["S",15,89],["C",15,"Kiểm tra cuối kỳ Đại học năm 3"],["T",16,90],["T",16,91],["S",16,90],["S",16,91],["T",16,92],["S",16,92],["K",16,"Kiểm tra giữa kỳ Đại học năm 4"],["T",16,93],["T",16,94],["S",16,93],["S",16,94],["T",16,95],["S",16,95],["C",16,"Kiểm tra cuối kỳ Đại học năm 4"],["E",16,"Thi tốt nghiệp đại học"],["T",17,96],["T",17,97],["S",17,96],["S",17,97],["T",17,98],["S",17,98],["K",17,"Kiểm tra giữa kỳ Thạc sĩ năm 1"],["T",17,99],["T",17,100],["S",17,99],["S",17,100],["T",17,101],["S",17,101],["C",17,"Kiểm tra cuối kỳ Thạc sĩ năm 1"],["T",18,102],["T",18,103],["S",18,102],["S",18,103],["T",18,104],["S",18,104],["K",18,"Kiểm tra giữa kỳ Thạc sĩ năm 2"],["T",18,105],["T",18,106],["S",18,105],["S",18,106],["T",18,107],["S",18,107],["C",18,"Kiểm tra cuối kỳ Thạc sĩ năm 2"],["E",18,"Bảo vệ luận văn thạc sĩ"],["T",19,108],["T",19,109],["S",19,108],["S",19,109],["T",19,110],["S",19,110],["K",19,"Kiểm tra giữa kỳ Nghiên cứu sinh năm 1"],["T",19,111],["T",19,112],["S",19,111],["S",19,112],["T",19,113],["S",19,113],["C",19,"Kiểm tra cuối kỳ Nghiên cứu sinh năm 1"],["T",20,114],["T",20,115],["S",20,114],["S",20,115],["T",20,116],["S",20,116],["K",20,"Kiểm tra giữa kỳ Nghiên cứu sinh năm 2"],["T",20,117],["T",20,118],["S",20,117],["S",20,118],["T",20,119],["S",20,119],["C",20,"Kiểm tra cuối kỳ Nghiên cứu sinh năm 2"],["T",21,120],["T",21,121],["S",21,120],["S",21,121],["T",21,122],["S",21,122],["K",21,"Kiểm tra giữa kỳ Nghiên cứu sinh năm 3"],["T",21,123],["T",21,124],["S",21,123],["S",21,124],["C",21,"Kiểm tra cuối kỳ Nghiên cứu sinh năm 3"],["T",22,125],["T",22,126],["S",22,125],["S",22,126],["T",22,127],["S",22,127],["K",22,"Kiểm tra giữa kỳ Tiến sĩ"],["T",22,128],["T",22,129],["S",22,128],["S",22,129],["C",22,"Kiểm tra cuối kỳ Tiến sĩ"],["E",22,"Bảo vệ luận án tiến sĩ"],["T",23,130],["T",23,131],["S",23,130],["S",23,131],["T",23,132],["S",23,132],["K",23,"Kiểm tra giữa kỳ Phó giáo sư"],["T",23,133],["T",23,134],["S",23,133],["S",23,134],["C",23,"Kiểm tra cuối kỳ Phó giáo sư"],["T",24,135],["T",24,136],["S",24,135],["S",24,136],["T",24,137],["S",24,137],["K",24,"Kiểm tra giữa kỳ Giáo sư"],["T",24,138],["T",24,139],["S",24,138],["S",24,139],["C",24,"Kiểm tra cuối kỳ Giáo sư"],["T",25,140],["T",25,141],["S",25,140],["S",25,141],["T",25,142],["S",25,142],["K",25,"Kiểm tra giữa kỳ Thiên tài"],["T",25,143],["T",25,144],["S",25,143],["S",25,144],["C",25,"Kiểm tra cuối kỳ Thiên tài"]],"STG":[["Lớp 1","Tiểu học"],["Lớp 2","Tiểu học"],["Lớp 3","Tiểu học"],["Lớp 4","Tiểu học"],["Lớp 5","Tiểu học"],["Lớp 6","THCS"],["Lớp 7","THCS"],["Lớp 8","THCS"],["Lớp 9","THCS"],["Lớp 10","THPT"],["Lớp 11","THPT"],["Lớp 12","THPT"],["Đại học năm 1","Đại học"],["Đại học năm 2","Đại học"],["Đại học năm 3","Đại học"],["Đại học năm 4","Đại học"],["Thạc sĩ năm 1","Sau đại học"],["Thạc sĩ năm 2","Sau đại học"],["Nghiên cứu sinh năm 1","Sau đại học"],["Nghiên cứu sinh năm 2","Sau đại học"],["Nghiên cứu sinh năm 3","Sau đại học"],["Tiến sĩ","Sau đại học"],["Phó giáo sư","Học hàm"],["Giáo sư","Học hàm"],["Thiên tài","Thiên tài"]]};
+(function(){
+const {NAC,LV,STG}=DATA, N=LV.length, N_ALL=LV.length;
+const ph=document.getElementById('ph');
+
+/* ===== Cấu hình chơi thật Lớp 1–2 (trích hoc-hanh-config.json) ===== */
+const QS={"1": 3.0, "2": 3.2, "3": 1.5, "4": 1.6, "5": 3.6, "6": 1.8, "8": 3.8, "9": 4.2, "10": 1.9, "11": 2.1, "12": 4.0, "13": 2.0, "15": 3.4, "16": 4.2, "17": 1.7, "18": 2.1, "19": 4.3, "20": 2.1, "22": 4.3, "23": 4.6, "24": 2.1, "25": 2.3, "26": 4.8, "27": 2.4}; // giây mỗi câu, màn đơn
+const EXQ={"7": {"0": 1.4, "1": 1.4, "2": 1.6}, "14": {"0": 1.4, "1": 1.4, "2": 1.6, "3": 1.8, "4": 1.9, "5": 1.8}, "21": {"6": 1.6, "7": 1.9, "8": 1.9}, "28": {"6": 1.6, "7": 1.9, "8": 1.9, "9": 1.9, "10": 2.1, "11": 2.2}}; // giây mỗi câu theo nấc, màn trộn
+const SLOTS={7:{0:6,1:7,2:7},14:{0:3,1:3,2:3,3:3,4:4,5:4},21:{6:6,7:7,8:7},28:{6:3,7:3,8:3,9:3,10:4,11:4}};
+const R=(a,b)=>{const o=[];for(let i=a;i<=b;i++)o.push(i);return o};
+const sym=(a,op,b,ans,k)=>({k:k||`${Math.min(a,b)}${op}${Math.max(a,b)}`,sw:[a,b],op,ans});
+const POOL={ // chỉ số nấc trong DATA.NAC
+ 0:()=>{const o=[];for(const a of R(1,9))for(const b of R(a,9))if(a+b<=10)o.push(sym(a,'+',b,a+b));return o},
+ 1:()=>{const m=new Map();for(const a of[2,3])for(const b of R(2,9))m.set(`${Math.min(a,b)}x${Math.max(a,b)}`,sym(a,'×',b,a*b));return[...m.values()]},
+ 2:()=>R(1,9).map(a=>({k:'b'+a,txt:()=>Math.random()<.5?`10 − ${a}`:`${a} + ? = 10`,ans:10-a})),
+ 3:()=>{const o=[];for(const a of R(1,9))for(const b of R(a,9))if(a+b<=10)o.push(sym(a*10,'+',b*10,(a+b)*10));return o},
+ 4:()=>{const o=[];for(const a of R(2,9))for(const b of R(a,9))if(a+b>=11)o.push(sym(a,'+',b,a+b));return o},
+ 5:()=>{const m=new Map();for(const a of[4,5])for(const b of R(2,9))m.set(`${Math.min(a,b)}x${Math.max(a,b)}`,sym(a,'×',b,a*b));return[...m.values()]},
+ 6:()=>{const o=[];for(const k of R(2,5))for(const q of R(2,9))o.push({k:`${k*q}:${k}`,txt:`${k*q} ÷ ${k}`,ans:q});return o},
+ 7:()=>{const o=[];for(const a of R(2,9))for(const b of R(1,a-1))o.push({k:`${a}-${b}`,txt:`${a*10} − ${b*10}`,ans:(a-b)*10});return o},
+ 8:()=>{const o=[];for(const n of R(2,99))for(const m of[10,100,1000])o.push({k:`${n}x${m}`,txt:`${n} × ${m}`,ans:n*m});return o},
+ 9:()=>R(1,9).map(a=>({k:'c'+a,txt:`100 − ${a*10}`,ans:100-a*10})),
+ 10:()=>{const o=[];for(const t of R(1,4))for(const u of R(1,4)){const n=t*10+u;o.push({k:'d'+n,txt:()=>Math.random()<.5?`2 × ${n}`:`${n} × 2`,ans:2*n})}return o},
+ 11:()=>{const o=[];for(const a of R(1,9))for(const b of R(a,9))if(a+b<=10)o.push(sym(a*100,'+',b*100,(a+b)*100));for(const a of R(2,9))for(const b of R(1,a-1))o.push({k:`${a}h-${b}`,txt:`${a*100} − ${b*100}`,ans:(a-b)*100});return o},
+};
+const ITEMS={};for(const k in POOL)ITEMS[k]=POOL[k]();
+const HOW2={"0": {"prompt": "8 + 7", "answer": 15, "intro": "8 + 7: cộng hai lượng. Nếu qua 10, lấy 2 trong 7 để làm đầy 10 trước.", "src": "Hiểu cách làm · bài Cộng một chữ số", "nodes": [{"id": "n1", "expression": "8 + 7", "value": 15, "label": "Nhớ và tự trả lời", "why": "Gộp đúng các phần vừa tìm được."}]}, "1": {"prompt": "4 × 6", "answer": 24, "intro": "4 × 6: có 4 phần, mỗi phần 6. Có thể dùng mốc bảng nhân bạn nhớ.", "src": "Hiểu cách làm · bài Bảng nhân 2–5", "nodes": [{"id": "n1", "expression": "4 × 6", "value": 24, "label": "Nhớ và tự trả lời", "why": "Gộp đúng các phần vừa tìm được."}]}, "2": {"prompt": "10 − 7", "label": null, "answer": 3, "intro": "Hai số cộng lại bằng 10 là một cặp: 1–9, 2–8, 3–7, 4–6, 5–5.", "src": "Dạng mới · Draft chờ duyệt", "nodes": [{"id": "n1", "expression": "7 + □ = 10", "value": 3, "label": "7 đi cặp với số nào để thành 10?", "why": "Lấy 10 trừ 7 cũng là tìm cặp của 7."}]}, "3": {"prompt": "40 + 30", "label": null, "answer": 70, "intro": "Bỏ số 0 đi, cộng số chục, rồi gắn số 0 lại.", "src": "Dạng mới · Draft chờ duyệt", "nodes": [{"id": "n1", "expression": "4 + 3", "value": 7, "label": "Cộng số chục", "why": "40 là 4 chục, 30 là 3 chục."}, {"id": "n2", "expression": "{n1} × 10", "value": 70, "label": "Gắn lại số 0", "why": "Có bao nhiêu chục thì nhân 10."}]}, "4": {"prompt": "8 + 7", "answer": 15, "intro": "8 + 7: cộng hai lượng. Nếu qua 10, lấy 2 trong 7 để làm đầy 10 trước.", "src": "Hiểu cách làm · bài Cộng một chữ số", "nodes": [{"id": "n1", "expression": "8 + 7", "value": 15, "label": "Nhớ và tự trả lời", "why": "Gộp đúng các phần vừa tìm được."}]}, "5": {"prompt": "4 × 6", "answer": 24, "intro": "4 × 6: có 4 phần, mỗi phần 6. Có thể dùng mốc bảng nhân bạn nhớ.", "src": "Hiểu cách làm · bài Bảng nhân 2–5", "nodes": [{"id": "n1", "expression": "4 × 6", "value": 24, "label": "Nhớ và tự trả lời", "why": "Gộp đúng các phần vừa tìm được."}]}, "6": {"prompt": "28 ÷ 4", "answer": 7, "intro": "28 ÷ 4: tìm một số nhân với 4 để được 28.", "src": "Hiểu cách làm · bài Chia hết theo bảng 2–5", "nodes": [{"id": "n1", "expression": "28 ÷ 4", "value": 7, "label": "Nhớ và tự trả lời", "why": "Gộp đúng các phần vừa tìm được."}]}, "7": {"prompt": "90 − 40", "label": null, "answer": 50, "intro": "Bỏ số 0 đi, trừ số chục, rồi gắn số 0 lại.", "src": "Dạng mới · Draft chờ duyệt", "nodes": [{"id": "n1", "expression": "9 − 4", "value": 5, "label": "Trừ số chục", "why": "90 là 9 chục, 40 là 4 chục."}, {"id": "n2", "expression": "{n1} × 10", "value": 50, "label": "Gắn lại số 0", "why": "Có bao nhiêu chục thì nhân 10."}]}, "8": {"prompt": "47 × 100", "label": null, "answer": 4700, "intro": "Nhân 10, 100, 1000 là viết thêm 1, 2, 3 số 0 vào sau.", "src": "Dạng mới · Draft chờ duyệt", "nodes": [{"id": "n1", "expression": "47 × 10", "value": 470, "label": "Nhân 10: thêm một số 0", "why": "Nhân 10 là thêm một số 0."}, {"id": "n2", "expression": "{n1} × 10", "value": 4700, "label": "Nhân 10 lần nữa: thêm số 0 thứ hai", "why": "× 100 = × 10 hai lần."}]}, "9": {"prompt": "100 − 30", "label": null, "answer": 70, "intro": "Nghĩ theo chục: 100 là 10 chục.", "src": "Dạng mới · Draft chờ duyệt", "nodes": [{"id": "n1", "expression": "3 + □ = 10", "value": 7, "label": "3 chục đi cặp với mấy chục để thành 10 chục?", "why": "Cặp bù 10 của 3."}, {"id": "n2", "expression": "{n1} × 10", "value": 70, "label": "Gắn lại số 0", "why": "7 chục là 70."}]}, "10": {"prompt": "2 × 34", "label": null, "answer": 68, "intro": "Nhân đôi phần chục và phần đơn vị riêng, rồi cộng lại.", "src": "Dạng mới · Draft chờ duyệt", "nodes": [{"id": "n1", "expression": "2 × 30", "value": 60, "label": "Nhân đôi phần chục", "why": "34 gồm 30 và 4."}, {"id": "n2", "expression": "2 × 4", "value": 8, "label": "Nhân đôi phần đơn vị", "why": "34 gồm 30 và 4."}, {"id": "n3", "expression": "{n1} + {n2}", "value": 68, "label": "Cộng hai phần", "why": "Gộp đủ hai phần vừa tính."}]}, "11": {"prompt": "800 − 300", "label": null, "answer": 500, "intro": "Bỏ hai số 0 đi, tính số trăm, rồi gắn lại.", "src": "Dạng mới · Draft chờ duyệt", "nodes": [{"id": "n1", "expression": "8 − 3", "value": 5, "label": "Trừ số trăm", "why": "800 là 8 trăm, 300 là 3 trăm."}, {"id": "n2", "expression": "{n1} × 100", "value": 500, "label": "Gắn lại hai số 0", "why": "Có bao nhiêu trăm thì nhân 100."}]}};
+const playable=i=>i<=28;
+
+/* ===== Trạng thái ===== */
+let S={best:{},open:1,unlock:false,fails:{},seen:{}};
+try{const s=JSON.parse(localStorage.getItem('hochanh-ui')||'null');if(s)S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem('hochanh-ui',JSON.stringify(S))}catch(e){}};
+let SEL=null, G=null, RES=null;
+const CUR=()=>Math.min(S.open,N);
+const st=i=>S.best[i]?'done':i===CUR()?'cur':(S.unlock||i<S.open)?'open':'lock';
+const fmt=s=>s.toFixed(1).replace('.',',');
+const fs=x=>String(x).replace('.',',');
+const scoreOf=(T,M)=>Math.min(10,8+.5*Math.floor((1-T/M)/.05+1e-9));
+const kindOf=i=>LV[i-1][0];
+const KIND={T:'Thành thạo',S:'Tốc độ',K:'Kiểm tra giữa kỳ',C:'Kiểm tra cuối kỳ',E:'Bài thi'};
+function info(i){const l=LV[i-1];if('TS'.includes(l[0])){const need=Math.min(20,ITEMS[l[2]].length);return{need,line:Math.ceil(.8*need),q:QS[i],nac:l[2]}}return{need:20,line:16,slots:SLOTS[i],exq:EXQ[i]}}
+const secTxt=x=>fmt(x).replace(',0','');
+function qRange(inf){if(inf.q)return secTxt(inf.q);const v=Object.values(inf.exq);const a=Math.min(...v),b=Math.max(...v);return a===b?secTxt(a):`${secTxt(a)}–${secTxt(b)}`}
+
+/* ===== Icon ===== */
+const I={
+ back:'<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#1C2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+ tick:'<svg class="tk" width="17" height="15" viewBox="0 0 18 16" fill="none" stroke="#1E8C6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l4.2 4 9-10"/></svg>',
+ lock:c=>`<svg class="lock" viewBox="0 0 14 14"><rect x="2" y="6" width="10" height="7" rx="2" fill="${c}"/><path d="M4.5 6V4.6a2.5 2.5 0 015 0V6" fill="none" stroke="${c}" stroke-width="1.8"/></svg>`,
+ seal:on=>`<svg class="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="${on?"#D6362F":"#C6D3E3"}" stroke="${on?"#1C2A4A":"#9AA8C0"}" stroke-width="3"/><circle cx="24" cy="24" r="14" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>${on?'<path d="M17 24.5l5 4.5 9-10" fill="none" stroke="#FFE45C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>':'<g transform="translate(17 16)"><rect x="2" y="6" width="10" height="9" rx="2" fill="#fff"/><path d="M4.5 6V4.4a2.5 2.5 0 015 0V6" fill="none" stroke="#fff" stroke-width="2"/></g>'}</svg>`,
+ star:'<svg class="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#fff" stroke="#1C2A4A" stroke-width="3"/><path d="M24 10.5l4 8.4 9.2 1.1-6.8 6.3 1.8 9.1-8.2-4.6-8.2 4.6 1.8-9.1-6.8-6.3 9.2-1.1z" fill="#D6362F" stroke="#1C2A4A" stroke-width="2.4" stroke-linejoin="round"/></svg>',
+ bolt:'<svg viewBox="0 0 12 12"><path d="M7 0.5L1.8 7H5.4L4.6 11.5 10.2 4.6H6.6z" fill="currentColor"/></svg>',
+ target:'<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="4.6"/><circle cx="6" cy="6" r="1.6" fill="currentColor"/></svg>',
+ replay:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8a5.5 5.5 0 109.6-3.6"/><path d="M12.6 1.8v2.9H9.7"/></svg>',
+ book:'<svg viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 5.5C5.5 4 9 4 12 6.5c3-2.5 6.5-2.5 9.5-1v13c-3-1.5-6.5-1.5-9.5 1-3-2.5-6.5-2.5-9.5-1z"/><path d="M12 6.5v12.5"/></svg>',
+ arrow:'<svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="#FFE45C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5L9.5 7 5 11.5"/></svg>',
+};
+const exClass=t=>t.length<=8?'s1':t.length<=13?'s2':'s3';
+const CAPS=[];STG.forEach(([n,c],k)=>{let g=CAPS.find(x=>x.name===c);if(!g){g={name:c,from:k+1,to:k+1,n:0};CAPS.push(g)}g.to=k+1});
+LV.forEach(l=>CAPS.find(c=>c.name===STG[l[1]-1][1]).n++);
+const capOf=s=>CAPS.findIndex(c=>c.from<=s&&s<=c.to);
+const lvOfStage=s=>LV.map((l,k)=>l[1]===s?k+1:0).filter(Boolean);
+const AWARD={5:'Giấy chứng nhận hoàn thành Tiểu học',9:'Bằng tốt nghiệp THCS',12:'Bằng tốt nghiệp THPT',16:'Bằng cử nhân',18:'Bằng thạc sĩ',22:'Bằng tiến sĩ',23:'Chức danh Phó giáo sư',24:'Chức danh Giáo sư'};
+const awardName=s=>s===STG.length?'danh hiệu Thiên tài':(AWARD[s]||`Giấy khen ${STG[s-1][0]}`);
+const nameOf=i=>{const l=LV[i-1];return 'TS'.includes(l[0])?NAC[l[2]][0]:l[2]};
+
+/* ===== HOME ===== */
+function home(){
+  const c=CUR(),s=LV[c-1][1],lv=lvOfStage(s),d=lv.filter(i=>S.best[i]).length;
+  ph.innerHTML=`<div class="scr gridbg home-scr">
+   <div class="brand"><b>Nhẩm Nhanh</b><span>Khách</span></div>
+   <div class="mode dim"><div><b>Nước Rút</b><small>20 câu đúng nhanh nhất</small></div></div>
+   <div class="mode dim"><div><b>Cháy Não</b><small>60 giây</small></div></div>
+   <div class="mode dim"><div><b>Leo Tới Nóc</b><small>Leo từng tầng</small></div></div>
+   <div class="hrow2">
+     <button class="hh" id="h-go"><span class="k">Học Hành</span><b>${STG[s-1][0]}</b><span class="where">Màn ${c} · ${KIND[kindOf(c)]}</span>
+       <span class="tr"><i style="width:${d/lv.length*100}%"></i></span><span class="go">${I.arrow}</span></button>
+     <button class="pr" id="h-pr">${I.book}Luyện tập</button>
+   </div>
+   <div class="mode dim"><div><b>Đối đầu</b><small>1v1 · Đua nhóm · Đấu hạng</small></div></div>
+   <div class="hint">Ô mờ: chỉ minh hoạ vị trí, giữ như app hiện tại.</div></div>`;
+  ph.querySelector('#h-go').onclick=()=>{SEL=null;map()};
+  ph.querySelector('#h-pr').onclick=()=>{};
+}
+
+/* ===== MAP (dựng từ mẫu đã duyệt, trạng thái thật) ===== */
+function map(){
+  const C=CUR(),CURS=LV[C-1][1];
+  const items=[{t:'start',slot:70}];
+  for(let s=1;s<=STG.length;s++){const ci=capOf(s);
+    if(CAPS[ci].from===s)items.push({t:'gate',ci,slot:180});
+    if(s>CURS+1&&!(S.unlock&&s<=2))items.push({t:'pack',s,slot:128});
+    else{items.push({t:'tag',s,slot:66});lvOfStage(s).forEach((i,k)=>items.push({t:'lv',i,s,slot:k===0?84:96}))}
+    if(s<STG.length)items.push({t:'rw',s,big:!!AWARD[s],slot:AWARD[s]?150:126});}
+  items.push({t:'finish',slot:230});
+  const PADB=290,PADT=200,H=PADB+PADT+items.reduce((a,b)=>a+b.slot,0);
+  let yb=PADB,z=0;const OFF=[22,66,110,66];
+  items.forEach(it=>{yb+=it.slot/2;it.y=H-yb;yb+=it.slot/2;if(it.t==='lv'){const k=z++;it.x=OFF[k%4];it.r=[-1,.8,-.6,1][k%4];it.cx=it.x+118}else it.cx=187});
+  const pts=items.filter(it=>it.t!=='gate').map(it=>({x:it.cx,y:it.y,it}));
+  const curK=pts.findIndex(p=>p.it.t==='lv'&&p.it.i===C);
+  const seg=(a,b)=>{let d=`M${pts[a].x} ${pts[a].y}`;for(let i=a;i<b;i++){const p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];
+    d+=` C${p1.x+(p2.x-p0.x)/6} ${p1.y+(p2.y-p0.y)/6} ${p2.x-(p3.x-p1.x)/6} ${p2.y-(p3.y-p1.y)/6} ${p2.x} ${p2.y}`}return d};
+  let h=`<svg class="path" width="375" height="${H}"><path d="${seg(curK,pts.length-1)}" fill="none" stroke="#9AA8C0" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>${curK>0?`<path d="${seg(0,curK)}" fill="none" stroke="#1C2A4A" stroke-width="4" stroke-linecap="round"/>`:''}</svg>`;
+  items.forEach(it=>{
+    if(it.t==='start')h+=`<span class="startlbl" style="top:${it.y}px"><svg viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21.5V3.5"/><path d="M5.5 4h12l-2.5 4 2.5 4h-12" fill="#FFE45C"/></svg>Bắt đầu</span>`;
+    if(it.t==='pack'){const lv=lvOfStage(it.s),nt=lv.filter(i=>'KCE'.includes(LV[i-1][0])).length;h+=`<div class="pack" style="top:${it.y}px"><div><b>${STG[it.s-1][0]}</b><span>${lv.length} màn · ${nt} bài kiểm tra</span></div>${I.lock('#9AA8C0')}</div>`}
+    if(it.t==='tag')h+=`<span class="tag" style="top:${it.y}px">${STG[it.s-1][0]} <span>· ${lvOfStage(it.s).length} màn</span></span>`;
+    if(it.t==='gate'){const c=CAPS[it.ci],here=capOf(CURS)===it.ci,range=c.from===c.to?STG[c.from-1][0]:`${STG[c.from-1][0]} → ${STG[c.to-1][0]}`;
+      h+=`<div class="gate" style="top:${it.y}px"><small>Cấp ${it.ci+1} / ${CAPS.length}</small><b>${c.name}</b><span>${range} · ${c.n} màn</span>${here?'<span class="now">Bạn đang ở đây</span>':''}<span class="badge">${it.ci+1}</span></div>`}
+    if(it.t==='rw'){const lv=lvOfStage(it.s),got=lv.every(i=>S.best[i]);h+=`<div class="rw ${it.big?'big':''} ${got?'':'lockd'}" style="top:${it.y}px">${I.seal(got)}<b>${AWARD[it.s]||'Giấy khen '+STG[it.s-1][0]}</b><span>${got?'Đã nhận':`Đạt hết ${lv.length} màn ${STG[it.s-1][0]}`}</span></div>`}
+    if(it.t==='finish')h+=`<div class="finish" style="top:${it.y}px">${I.star}<small>Đích cuối</small><b>Thiên tài</b><span>Danh hiệu khi đạt cả ${N} màn</span></div>`;
+    if(it.t==='lv'){const i=it.i,l=LV[i-1],s=st(i),k=l[0];let body;
+      const tail=s==='done'?I.tick+`<span class="sc">${fs(S.best[i])}/10</span>`:s==='cur'?'<span class="chip">Tiếp theo</span>':s==='lock'?I.lock('#9AA8C0'):'';
+      if('KCE'.includes(k)){const nm=k==='E'?l[2]:l[2].replace(' '+STG[l[1]-1][0],'').replace('Kiểm tra ','').replace(/^./,c=>c.toUpperCase());
+        body=`<span class="testname"><small>${k==='E'?'Bài thi':'Kiểm tra'}</small>${nm}</span>`+tail}
+      else{const e=NAC[l[2]][1];body=`<span class="exw"><span class="ex ${exClass(e)}">${e}</span><span class="kd ${k}">${k==='S'?I.bolt+'Tốc độ':I.target+'Thành thạo'}</span></span>`+tail}
+      h+=`<button class="lv ${s==='open'?'':s}${'KC'.includes(k)?' test':''}${k==='E'?' exam':''}${SEL===i?' sel':''}" data-i="${i}" style="left:${k==='E'?it.x-10:it.x}px;top:${it.y}px;--r:${it.r}deg" aria-label="Màn ${i}"><span class="card"><span class="n">${i}</span><span class="t">${body}</span></span></button>`}
+  });
+  const fillF=(()=>{const hc=capOf(CURS),before=CAPS.slice(0,hc).reduce((a,b)=>a+b.n,0);return(hc+Math.min(1,(C-1-before)/CAPS[hc].n))/(CAPS.length-1)})();
+  const SHORT=['Tiểu học','THCS','THPT','Đại học','Sau ĐH','Học hàm','Thiên tài'],hereCap=capOf(CURS);
+  const TK='<svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.3l2.4 2.3 4.6-5"/></svg>';
+  const STAR='<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5-4.9-4.5 6.6-.8z" fill="currentColor"/></svg>';
+  const bar=`<div class="fill" style="width:calc(85.72% * ${fillF.toFixed(4)})"></div>`+CAPS.map((c,k)=>{const cls=k<hereCap?'done':k===hereCap?'here':'next';return `<button class="stp ${cls}" data-cap="${k}" aria-label="${c.name}"><span class="dot">${cls==='done'?TK:k===CAPS.length-1?STAR:k+1}</span><span class="nm">${SHORT[k]}</span></button>`}).join('');
+  ph.innerHTML=`<div class="scroll gridbg"><div class="inner" style="height:${H}px">${h}</div></div>
+   <div class="head"><div class="hrow"><button class="back" id="m-back" aria-label="Về Home">${I.back}</button><div class="ttl"><h2 id="hName"></h2><div class="cap" id="hCap"></div></div></div>
+   <div class="steps">${bar}</div><div class="prow" id="prow"></div></div>
+   <button class="backto" id="m-to" hidden><svg viewBox="0 0 14 14" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v10M3 8l4 4 4-4"/></svg>Về màn ${C}</button>
+   <div class="sheet" id="sh"></div>`;
+  const sc=ph.querySelector('.scroll'),sh=ph.querySelector('#sh'),to=ph.querySelector('#m-to');
+  const target=items.find(it=>it.t==='lv'&&it.i===(SEL||C))||items.find(it=>it.t==='lv'&&it.i===C);
+  const curIt=items.find(it=>it.t==='lv'&&it.i===C);
+  sc.scrollTop=Math.max(0,target.y-sc.clientHeight*.45);
+  const fill=i=>{sh.innerHTML=sheetHTML(i);wireSheet(sh,i)};
+  fill(SEL||C);
+  ph.querySelectorAll('.lv').forEach(b=>b.onclick=()=>{SEL=+b.dataset.i;ph.querySelectorAll('.lv.sel').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');fill(SEL)});
+  ph.querySelectorAll('.stp').forEach(b=>b.onclick=()=>{const g=items.find(it=>it.t==='gate'&&it.ci===+b.dataset.cap);sc.scrollTo({top:Math.max(0,g.y-200-sc.clientHeight*.5),behavior:'smooth'})});
+  ph.querySelector('#m-back').onclick=home;
+  to.onclick=()=>sc.scrollTo({top:Math.max(0,curIt.y-sc.clientHeight*.45),behavior:'smooth'});
+  const lvItems=items.filter(it=>it.t==='lv'||it.t==='pack');let lastS=0;
+  const onScroll=()=>{const mid=sc.scrollTop+sc.clientHeight*.45;let best=lvItems[0];for(const it of lvItems)if(Math.abs(it.y-mid)<Math.abs(best.y-mid))best=it;
+    const s=best.s;ph.querySelector('#hName').textContent=STG[s-1][0];ph.querySelector('#hCap').textContent=STG[s-1][1];
+    if(s!==lastS){lastS=s;const lv=lvOfStage(s),d=lv.filter(i=>S.best[i]).length;
+      const pg=`<div class="pg"><div class="lb">${STG[s-1][0]}<span>${d}/${lv.length} màn</span></div><div class="tr"><i style="width:${d/lv.length*100}%"></i></div></div>`;
+      const note=d===lv.length?`Đã nhận ${awardName(s).replace(/^./,x=>x.toLowerCase())}`:s<=CURS?`Còn <b>${lv.length-d} màn</b> nữa là nhận ${awardName(s).replace(/^G/,'g')}`:`Mở khi xong ${STG[s-2][0]}`;
+      ph.querySelector('#prow').innerHTML=pg+`<div class="note">${note}</div>`}
+    to.hidden=Math.abs(curIt.y-mid)<sc.clientHeight*.4};
+  sc.addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+
+/* ===== Thẻ màn ===== */
+function sheetHTML(i){
+  const l=LV[i-1],k=l[0],s=st(i),stg=STG[l[1]-1][0],single='TS'.includes(k);
+  const isNew=single&&k==='T'&&!S.seen[l[2]]&&s!=='done';
+  const tag=`<span class="tg${isNew?' new':''}">${k==='S'?I.bolt:''}Màn ${i} · ${stg} · ${KIND[k]}${isNew?' · Dạng mới':''}</span>`;
+  if(!playable(i))return `${tag}<h3>${nameOf(i)}</h3><div class="rule">Prototype chỉ có câu hỏi thật cho Lớp 1–2.</div><div class="btns"><button class="cta" disabled>${s==='lock'?`Đạt màn ${i-1} để mở`:'Chưa có trong prototype'}</button></div>`;
+  const inf=info(i),best=S.best[i];
+  const mix=inf.slots?`<div class="rule">Trộn: ${Object.entries(inf.slots).map(([n,c])=>`<b>${NAC[n][1]}</b> ×${c}`).join(' · ')}</div>`:'';
+  const nudge=single&&(S.fails[i]||0)>=2&&s!=='done'?'<div class="nudge">Chưa đạt 2 lần rồi. Xem cách làm nhé?</div>':'';
+  const btn=s==='lock'?`<button class="cta" disabled>Đạt màn ${i-1} để mở</button>`:`<button class="cta" id="s-play">${s==='done'?'Chơi lại':'Chơi'} màn ${i}</button>`;
+  return `${tag}<h3>${nameOf(i)}</h3>
+   <div class="facts"><div class="fact"><b>${inf.need}</b><span>câu</span></div><div class="fact"><b>${qRange(inf)}s</b><span>mỗi câu</span></div><div class="fact"><b class="${best?'red':''}">${best?fs(best)+'/10':'–'}</b><span>cao nhất</span></div></div>
+   ${mix}<div class="rule">Đúng và kịp giờ <b>${inf.line}/${inf.need} câu</b> là đạt (8 điểm). Hết giờ một câu thì câu đó trượt.</div>${nudge}
+   <div class="btns">${single?'<button class="sec" id="s-how">Xem cách làm</button>':''}${btn}</div>`;
+}
+function wireSheet(sh,i){
+  const p=sh.querySelector('#s-play');if(p)p.onclick=()=>start(i);
+  const h=sh.querySelector('#s-how');if(h)h.onclick=()=>howto(i);
+}
+function howto(i){
+  // Giống "Hiểu cách làm" của thư viện luyện tập: ý chính, rồi tự điền từng bước; sai thì xem gợi ý "vì sao".
+  const l=LV[i-1],h=HOW2[l[2]],vals={};let k=0;
+  const m=document.createElement('div');m.className='modal';
+  const fill=e=>e.replace(/\{(n\d+)\}/g,(_,id)=>vals[id]??'□');
+  const render=()=>{
+    const done=k>=h.nodes.length;
+    m.innerHTML=`<div class="howto" role="dialog" aria-label="Xem cách làm"><span class="tg">Xem cách làm · ${NAC[l[2]][0]}</span>
+     <div class="hw-ex">${h.label?`<small>${h.label}</small>`:''}<b>${h.prompt}</b><span>= ${done?h.answer:'?'}</span></div>
+     <div><span class="tip">${h.intro}</span></div>
+     <ol class="hw-steps">${h.nodes.map((n,j)=>`<li class="${j<k?'ok':j===k?'now':'later'}"><div class="hw-q">${n.label}</div>
+       <div class="hw-e">${n.expression.includes('□')?(j<k?`<code>${fill(n.expression).replace('□',`<b>${n.value}</b>`)}</code>`:`<code>${fill(n.expression)}</code>${j===k?` □ = <input id="hw-in" inputmode="numeric" autocomplete="off" aria-label="${n.label}">`:''}`):`<code>${fill(n.expression)}</code>${j<k?` = <b>${n.value}</b>`:j===k?` = <input id="hw-in" inputmode="numeric" autocomplete="off" aria-label="${n.label}">`:''}`}</div>
+       ${j<k?`<div class="hw-why">${n.why}</div>`:''}<div class="hw-hint" id="hw-hint-${j}" hidden>${n.why}</div></li>`).join('')}</ol>
+     ${done?`<div class="hw-done">Xong! ${h.prompt} = <b>${h.answer}</b></div>`:''}
+     <div class="hw-src">${h.src}</div>
+     <div class="btns"><button class="sec" id="hw-close">Đóng</button>${done?`<button class="cta" id="hw-play">Chơi luôn</button>`:`<button class="cta" id="hw-ok">Kiểm tra</button>`}</div></div>`;
+    m.querySelector('#hw-close').onclick=()=>m.remove();
+    const pl=m.querySelector('#hw-play');if(pl){if(st(i)==='lock')pl.disabled=true;pl.onclick=()=>{m.remove();start(i)}}
+    const inp=m.querySelector('#hw-in'),ok=m.querySelector('#hw-ok');
+    if(inp){inp.focus();const check=()=>{const n=h.nodes[k];if(+inp.value===n.value&&inp.value!==''){vals[n.id]=n.value;k++;render()}else{inp.classList.remove('bad');void inp.offsetWidth;inp.classList.add('bad');m.querySelector('#hw-hint-'+k).hidden=false}};
+      ok.onclick=check;inp.onkeydown=e=>{if(e.key==='Enter')check()}}
+  };
+  m.onclick=e=>{if(e.target===m)m.remove()};
+  ph.appendChild(m);render();
+}
+
+/* ===== Màn chơi ===== */
+const shuffle=a=>{a=a.slice();for(let j=a.length-1;j>0;j--){const r=Math.floor(Math.random()*(j+1));[a[j],a[r]]=[a[r],a[j]]}return a};
+const qtxt=it=>typeof it.txt==='function'?it.txt():it.txt??(Math.random()<.5?`${it.sw[0]} ${it.op} ${it.sw[1]}`:`${it.sw[1]} ${it.op} ${it.sw[0]}`);
+function start(i,{skipCount=false}={}){
+  const l=LV[i-1],inf=info(i),slots=inf.slots||{[inf.nac]:inf.need};
+  if('TS'.includes(l[0]))S.seen[l[2]]=1;save();
+  // dựng sẵn 20 câu: màn đơn lấy không lặp; màn trộn rải theo slots rồi xáo
+  let list=[];for(const n in slots)list.push(...shuffle(ITEMS[n]).slice(0,slots[n]).map(it=>({n,it})));
+  if(inf.slots)list=shuffle(list);
+  G={i,...inf,list,k:0,ok:0,bad:0,late:0,skip:0,lock:true,raf:0,flag:false,qs:0,lim:0};
+  playHTML();
+  if(skipCount){go();return}
+  const c3=document.createElement('div');c3.className='c3';c3.innerHTML=`<div><b>3</b><small>${G.need} câu · đúng và kịp giờ ${G.line} câu là đạt</small></div>`;ph.querySelector('.scr').appendChild(c3);
+  let n=3;const tick=()=>{if(!G||!c3.isConnected)return;n--;if(n>0){c3.querySelector('b').textContent=n;setTimeout(tick,650)}else{c3.remove();go()}};setTimeout(tick,650);
+}
+function playHTML(){
+  const N=G.need,L=G.line;
+  const MK=[8,9,10].map(p=>({p,c:Math.ceil(p/10*N),lbl:p===8?'8 đạt':p===9?'9':'10',sub:`${Math.ceil(p/10*N)} câu`}));G.MK=MK;
+  ph.innerHTML=`<div class="scr gridbg play">
+   <div class="gbar"><button class="bk" id="p-x" aria-label="Thoát">${I.back}</button>
+     <button class="re" id="p-re">${I.replay}<span>Chơi lại</span></button>
+     <div class="ct" id="p-ct">Câu 1/${N}</div></div>
+   <div class="goal">
+     <div class="glb"><span class="g">Đúng <b id="p-okn">0</b> / ${N}</span><span class="r">Trượt <b id="p-badn">0</b></span></div>
+     <div class="cells" id="p-cells" style="grid-template-columns:repeat(${N},1fr)">${'<i></i>'.repeat(N)}${MK.filter(m=>m.c<N).map(m=>`<span class="${m.p===8?'line':'tick9'}" style="left:calc(${m.c/N*100}% - ${m.p===8?2.5:1.5}px)"></span>`).join('')}</div>
+     <div class="marks" id="p-marks">${MK.map(m=>`<span data-c="${m.c}" style="left:${m.c/N*100}%">${m.lbl}</span>`).join('')}<em class="cap">Xanh chạm mốc nào, được điểm đó</em></div>
+   </div>
+   <div class="board" id="p-board">
+     <div class="tiers"><span class="ngu" id="p-ngu">NGU</span><div class="tr3"><div class="lbls"><span id="l2">Cấp 2</span><span id="l3">Cấp 3</span><span id="l4">Thần đồng</span></div><div class="rail"><i id="p-rail" style="width:100%"></i></div></div></div>
+     <div class="tsec" id="p-lim"></div>
+     <div class="bq" id="p-q">&nbsp;</div>
+     <div class="eq"><div class="bars"><i></i><i></i></div><div class="slots" id="p-sl"></div></div>
+     <button class="sk2" id="p-sk">Bỏ qua</button><span class="ans2" id="p-ans"></span></div>
+   <div class="kp2" id="p-kp">${[7,8,9,4,5,6,1,2,3].map(d=>`<button data-d="${d}">${d}</button>`).join('')}<button class="xo" data-k="clr">Xoá</button><button data-d="0">0</button><button data-k="del" aria-label="Xoá một số"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linejoin="round"><path d="M8 5h12v14H8l-6-7z"/><path d="M11.5 9.5l5 5M16.5 9.5l-5 5"/></svg></button></div></div>`;
+  ph.querySelector('#p-x').onclick=()=>{quit();SEL=G.i;G=null;map()};
+  ph.querySelector('#p-re').onclick=()=>{const i=G.i;quit();start(i)};
+  ph.querySelector('#p-sk').onclick=()=>key('skip');
+  ph.querySelector('#p-kp').onclick=e=>{const b=e.target.closest('button');if(!b)return;key(b.dataset.d??b.dataset.k)};
+}
+function go(){show();loop()}
+function quit(){if(!G)return;cancelAnimationFrame(G.raf);if(G.qs&&!G.done){S.fails[G.i]=(S.fails[G.i]||0)+(G.flag?1:0);save()}}
+function setFlag(){if(G.flag)return;G.flag=true;const r=ph.querySelector('#p-re');if(r){r.classList.add('failed');r.querySelector('span').textContent='Đã trượt · Chơi lại'}}
+function loop(){if(!G||G.done||!ph.querySelector('#p-rail'))return;
+  if(!G.lock&&G.qs){const f=(performance.now()-G.qs)/1000/G.lim;
+    ph.querySelector('#p-rail').style.width=Math.max(0,100*(1-f))+'%';ph.querySelector('#p-lim').textContent=`còn ${fmt(Math.max(0,G.lim*(1-f)))}s / ${fmt(G.lim)}s`;
+    ph.querySelector('#l4').classList.toggle('gone',f>.35);ph.querySelector('#l3').classList.toggle('gone',f>.6);ph.querySelector('#l2').classList.toggle('gone',f>=1);
+    if(f>=1){ph.querySelector('#p-ngu').classList.add('on');judge('late')}}
+  G.raf=requestAnimationFrame(loop)}
+function slots(){const L=String(G.cur.it.ans).length;ph.querySelector('#p-sl').innerHTML=Array.from({length:L},(_,k)=>`<span>${G.inp[k]??''}</span>`).join('')}
+function show(){G.cur=G.list[G.k];G.inp='';G.lock=false;G.lim=G.q||G.exq[G.cur.n];G.qs=performance.now();
+  ph.querySelector('#p-board').className='board';ph.querySelector('#p-ans').textContent='';['l2','l3','l4'].forEach(id=>ph.querySelector('#'+id).classList.remove('gone'));ph.querySelector('#p-ngu').classList.remove('on');ph.querySelector('#p-ct').textContent=`Câu ${G.k+1}/${G.need}`;
+  const t=qtxt(G.cur.it),q=ph.querySelector('#p-q');q.textContent=t;q.className='bq'+(t.length>12?' s':t.length>8?' m':'');slots()}
+function key(k){if(!G||G.lock||!G.cur)return;
+  if(k==='del')G.inp=G.inp.slice(0,-1);else if(k==='clr')G.inp='';else if(k==='skip')return judge('skip');else if(G.inp.length<String(G.cur.it.ans).length)G.inp+=k;
+  slots();const a=String(G.cur.it.ans);if(G.inp.length>=a.length)judge(G.inp===a?'ok':'bad')}
+function judge(r){G.lock=true;const b=ph.querySelector('#p-board'),cells=ph.querySelectorAll('#p-cells i');
+  if(r==='ok'){G.ok++;b.classList.add('ok');const c=cells[G.ok-1];c.classList.add('ok');c.textContent='✓'}
+  else{G[r==='bad'?'bad':r==='late'?'late':'skip']++;const miss=G.bad+G.late+G.skip;const c=cells[G.need-miss];c.classList.add('bad');c.textContent='✕';
+    b.classList.add('bad');ph.querySelector('#p-ans').textContent=(r==='late'?'NGU! · ':'')+'= '+G.cur.it.ans;if(miss>G.need-G.line)setFlag()}
+  ph.querySelector('#p-okn').textContent=G.ok;ph.querySelector('#p-badn').textContent=G.bad+G.late+G.skip;
+  {const miss=G.bad+G.late+G.skip;ph.querySelectorAll('#p-marks span').forEach(m=>{const c=+m.dataset.c;m.classList.toggle('gone',G.need-miss<c);m.classList.toggle('got',G.ok>=c)})}
+  G.k++;
+  if(G.k>=G.need){G.done=true;cancelAnimationFrame(G.raf);return setTimeout(()=>finish(),r==='ok'?300:700)}
+  setTimeout(()=>{if(G&&!G.done)show()},r==='ok'?150:650)}
+document.addEventListener('keydown',e=>{if(!G||G.done||!ph.querySelector('#p-kp'))return;if(/^[0-9]$/.test(e.key))key(e.key);else if(e.key==='Backspace')key('del')});
+
+/* ===== Kết quả ===== */
+const scoreOf2=(ok,N)=>Math.floor(ok/N*20)/2;
+function finish(fake){
+  const i=G.i,N=G.need,L=G.line,ok=G.ok,pass=ok>=L,sc=scoreOf2(ok,N),prev=S.best[i]||0;
+  let award=null;
+  if(!fake){
+    if(pass){S.best[i]=Math.max(prev,sc);S.fails[i]=0;if(i===S.open)S.open=i+1;
+      const s=LV[i-1][1],lv=lvOfStage(s);if(lv[lv.length-1]===i&&lv.every(x=>S.best[x])&&!prev)award=s}
+    else S.fails[i]=(S.fails[i]||0)+1;
+    save()}
+  RES={i,N,L,ok,pass,sc,prev,bad:G.bad,late:G.late,skip:G.skip,award};G=null;result();
+}
+function result(){
+  const {i,N,L,ok,pass,sc,prev,bad,late,skip,award}=RES,l=LV[i-1],single='TS'.includes(l[0]);
+  const steps=[];for(let c=L;c<=N;c++)steps.push({c,p:scoreOf2(c,N)});
+  const uniq=steps.filter((x,k)=>k===0||x.p!==steps[k-1].p).slice(-5);
+  const ladder=`<div class="lcap">Câu đúng kịp giờ → điểm</div><div class="ladder" style="grid-template-columns:repeat(${uniq.length},1fr)">${uniq.map(x=>`<div class="${pass&&sc===x.p?'me':''}"><b>${fs(x.p)}</b>${x.c}/${N} câu</div>`).join('')}</div>`;
+  const head=pass?`<div class="pen">${fs(sc)}<small>/10</small></div><div class="stamp">Đạt</div>${sc>prev&&prev?'<span class="newbest">Điểm cao nhất mới</span>':''}`
+                 :`<div class="stamp no">Chưa đạt</div><div class="why">Đúng kịp giờ <b>${ok}/${N}</b> câu, cần <b>${L}</b>.${late?` Có <b>${late}</b> câu hết giờ.`:''}</div>`;
+  ph.innerHTML=`<div class="scr gridbg res">
+   <div class="plbl" style="text-align:left"><b>Màn ${i} · ${KIND[l[0]]}</b>${nameOf(i)}</div>
+   <div class="rcard">${head}
+     <div class="rstats"><div><b>${ok}/${N}</b>đúng kịp giờ</div><div><b>${bad+skip}</b>sai · bỏ</div><div><b>${late}</b>hết giờ</div></div>
+     ${pass&&prev&&sc<=prev?`<div class="why">Điểm cao nhất vẫn là <b>${fs(prev)}</b>.</div>`:''}
+     ${ladder}</div>
+   <div class="col">
+     ${pass?(award?`<button class="cta" id="r-aw">Nhận ${awardName(award).replace(/^G/,'g')}</button>`:i<N_ALL&&playable(i+1)?`<button class="cta" id="r-next">Màn ${i+1}</button>`:'')+`<div class="btns"><button class="sec" style="flex:1" id="r-again">Chơi lại</button><button class="sec" style="flex:1" id="r-map">Bản đồ</button></div>`
+           :`<button class="cta" id="r-again">Chơi lại</button><div class="btns">${single?'<button class="sec" style="flex:1" id="r-how">Xem cách làm</button>':''}<button class="sec" style="flex:1" id="r-map">Bản đồ</button></div>`}
+     <div class="saving">Bản thật: chờ server xác nhận rồi mới hiện Đạt và mở màn kế.</div></div></div>`;
+  const on=(id,f)=>{const b=ph.querySelector(id);if(b)b.onclick=f};
+  on('#r-again',()=>start(i));on('#r-map',()=>{SEL=null;map()});on('#r-next',()=>{SEL=i+1;map()});on('#r-aw',()=>awardScr(award));
+  on('#r-how',()=>{SEL=i;map();howto(i)});
+}
+
+/* ===== Giấy khen ===== */
+function awardScr(s){
+  const lv=lvOfStage(s),sc=lv.map(i=>S.best[i]||8),avg=sc.reduce((a,b)=>a+b,0)/sc.length;
+  ph.innerHTML=`<div class="scr gridbg aw">
+   <div class="cert"><small>Nhẩm Nhanh · Học Hành</small><h2>GIẤY KHEN</h2><p>Chứng nhận đã hoàn thành</p>
+     <div class="who">${STG[s-1][0]}</div><p>${lv.length} màn · ${lv.filter(i=>'KCE'.includes(LV[i-1][0])).length} bài kiểm tra</p>
+     <span class="avg">Điểm trung bình <b>${fs(Math.round(avg*10)/10)}</b></span>${I.seal(true)}</div>
+   <div class="col" style="width:100%"><button class="cta" id="a-next">Lên ${STG[s]?STG[s][0]:'tiếp'}</button><button class="sec" id="a-map">Bản đồ</button></div></div>`;
+  ph.querySelector('#a-next').onclick=()=>{SEL=null;map()};ph.querySelector('#a-map').onclick=()=>{SEL=null;map()};
+}
+
+/* ===== Bảng điều khiển ===== */
+const ub=document.getElementById('c-unlock');ub.setAttribute('aria-pressed',S.unlock);
+ub.onclick=()=>{S.unlock=!S.unlock;ub.setAttribute('aria-pressed',S.unlock);save();if(!G)map()};
+document.getElementById('c-reset').onclick=()=>{if(G)cancelAnimationFrame(G.raf);G=null;S={best:{},open:1,unlock:false,fails:{},seen:{}};ub.setAttribute('aria-pressed','false');save();SEL=null;home()};
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{
+  if(G){cancelAnimationFrame(G.raf);G=null}
+  const v=b.dataset.go,demo=Math.min(CUR(),28)||1;
+  if(v==='home')home();else if(v==='map'){SEL=null;map()}else if(v==='sheet'){SEL=demo;map()}else if(v==='howto'){const k=[1,2,3,4,5,6,8,9,10,11,12,13].includes(demo)?demo:9;SEL=k;map();howto(k)}
+  else if(v==='play'||v==='playfail'){start(9,{skipCount:true});if(v==='playfail'){const cells=ph.querySelectorAll('#p-cells i');for(let k=0;k<5;k++){cells[G.need-1-k].classList.add('bad');cells[G.need-1-k].textContent='✕'}G.bad=3;G.late=2;G.k=5;ph.querySelector('#p-badn').textContent=5;ph.querySelectorAll('#p-marks span').forEach(m=>m.classList.add('gone'));setFlag();show()}}
+  else if(v==='pass'||v==='fail'){const inf=info(4);G={i:4,...inf,ok:v==='pass'?Math.min(inf.need,Math.ceil(inf.need*.9)):inf.line-3,bad:1,late:v==='pass'?0:2,skip:0};finish(true)}
+  else if(v==='award')awardScr(1);
+});
+home();
+})();
+</script>

@@ -1,0 +1,558 @@
+{
+ "snapshot": "2026-11-13 14:40:51 VN",
+ "method": "Mốc màn Học Hành kiểu Nước Rút (16/11/2026).\nMột lượt: đồng hồ chạy tổng, làm đến khi đủ 20 câu đúng; câu sai tốn thời gian + 2 giây phạt.\nMỗi người (thiết bị): tỷ lệ đúng a, mẫu giờ câu đúng t. Câu sai: giả định tốn trung vị giờ câu đúng của người đó + 2s.\nMốc M (bước 1 giây) nhỏ nhất sao cho tỷ lệ lượt về đích ≤ M trong nhóm đạt mục tiêu:\n  Thành thạo ~88% (mọi người có ≥10 câu đúng có giờ), Tốc độ 60%, kiểm tra 50%, thi 40% (nhóm đã làm đúng ≥80%).\nChỉ in/ghi số tổng hợp, không ID. Chạy:\n  python3 -I sprint_rate.py latest.sqlite skills.ts qa.txt difficulty.json",
+ "ratio": {
+  "thanh_thao": 1.3349802371541504,
+  "toc_do": 0.851063829787234,
+  "kiem_tra": 0.7925531914893617,
+  "thi": 0.7340425531914894
+ },
+ "skills": {
+  "C1": {
+   "name": "1 chữ số + 1 chữ số",
+   "visitors": 3046,
+   "oldPerQ": 1.9,
+   "thanh_thao": {
+    "mocGiay": 59.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 30.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 27.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 25.0,
+    "n": 1500
+   }
+  },
+  "C2": {
+   "name": "2 chữ số + 1 chữ số, không nhớ",
+   "visitors": 1407,
+   "oldPerQ": 2.3,
+   "thanh_thao": {
+    "mocGiay": 58.0,
+    "n": 1407
+   },
+   "toc_do": {
+    "mocGiay": 43.0,
+    "n": 1376
+   },
+   "kiem_tra": {
+    "mocGiay": 39.0,
+    "n": 1376
+   },
+   "thi": {
+    "mocGiay": 37.0,
+    "n": 1376
+   }
+  },
+  "C3": {
+   "name": "2 chữ số + 1 chữ số, có nhớ",
+   "visitors": 4435,
+   "oldPerQ": 2.8,
+   "thanh_thao": {
+    "mocGiay": 85.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 59.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 55.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 51.0,
+    "n": 1500
+   }
+  },
+  "C4": {
+   "name": "2 chữ số − 1 chữ số, có mượn",
+   "visitors": 1340,
+   "oldPerQ": 3.1,
+   "thanh_thao": {
+    "mocGiay": 98.0,
+    "n": 1340
+   },
+   "toc_do": {
+    "mocGiay": 66.0,
+    "n": 1133
+   },
+   "kiem_tra": {
+    "mocGiay": 61.0,
+    "n": 1133
+   },
+   "thi": {
+    "mocGiay": 57.0,
+    "n": 1133
+   }
+  },
+  "C5": {
+   "name": "2 chữ số + 2 chữ số, không nhớ",
+   "visitors": 3660,
+   "oldPerQ": 3.4,
+   "thanh_thao": {
+    "mocGiay": 78.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 62.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 59.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 55.0,
+    "n": 1500
+   }
+  },
+  "C5a": {
+   "name": "2 chữ số − 2 chữ số, không mượn",
+   "visitors": 1771,
+   "oldPerQ": 3.9,
+   "thanh_thao": {
+    "mocGiay": 82.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 64.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 60.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 56.0,
+    "n": 1500
+   }
+  },
+  "C5b": {
+   "name": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+   "visitors": 767,
+   "oldPerQ": 4.4,
+   "thanh_thao": {
+    "mocGiay": 88.0,
+    "n": 767
+   },
+   "toc_do": {
+    "mocGiay": 67.0,
+    "n": 757
+   },
+   "kiem_tra": {
+    "mocGiay": 62.0,
+    "n": 757
+   },
+   "thi": {
+    "mocGiay": 57.0,
+    "n": 757
+   }
+  },
+  "C6": {
+   "name": "2 chữ số + 2 chữ số, có nhớ",
+   "visitors": 941,
+   "oldPerQ": 4.7,
+   "thanh_thao": {
+    "mocGiay": 99.0,
+    "n": 941
+   },
+   "toc_do": {
+    "mocGiay": 78.0,
+    "n": 884
+   },
+   "kiem_tra": {
+    "mocGiay": 73.0,
+    "n": 884
+   },
+   "thi": {
+    "mocGiay": 68.0,
+    "n": 884
+   }
+  },
+  "C7": {
+   "name": "2 chữ số − 2 chữ số, có mượn",
+   "visitors": 336,
+   "oldPerQ": 5.0,
+   "thanh_thao": {
+    "mocGiay": 95.0,
+    "n": 336
+   },
+   "toc_do": {
+    "mocGiay": 71.0,
+    "n": 316
+   },
+   "kiem_tra": {
+    "mocGiay": 66.0,
+    "n": 316
+   },
+   "thi": {
+    "mocGiay": 61.0,
+    "n": 316
+   }
+  },
+  "C8": {
+   "name": "3 chữ số + 2 chữ số, có nhớ",
+   "visitors": 208,
+   "oldPerQ": 6.2,
+   "thanh_thao": {
+    "mocGiay": 116.0,
+    "n": 208
+   },
+   "toc_do": {
+    "mocGiay": 91.0,
+    "n": 198
+   },
+   "kiem_tra": {
+    "mocGiay": 85.0,
+    "n": 198
+   },
+   "thi": {
+    "mocGiay": 80.0,
+    "n": 198
+   }
+  },
+  "M1": {
+   "name": "Bảng nhân 2–5",
+   "visitors": 3025,
+   "oldPerQ": 1.9,
+   "thanh_thao": {
+    "mocGiay": 60.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 30.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 27.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 25.0,
+    "n": 1500
+   }
+  },
+  "M2": {
+   "name": "Bảng nhân 6–9",
+   "visitors": 3285,
+   "oldPerQ": 2.5,
+   "thanh_thao": {
+    "mocGiay": 81.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 45.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 41.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 38.0,
+    "n": 1500
+   }
+  },
+  "M3": {
+   "name": "2 chữ số × 1 chữ số, không nhớ",
+   "visitors": 3728,
+   "oldPerQ": 3.4,
+   "thanh_thao": {
+    "mocGiay": 64.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 49.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 45.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 42.0,
+    "n": 1500
+   }
+  },
+  "M4": {
+   "name": "×11 (hai chữ số)",
+   "visitors": 1583,
+   "oldPerQ": 3.9,
+   "thanh_thao": {
+    "mocGiay": 152.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 85.0,
+    "n": 1197
+   },
+   "kiem_tra": {
+    "mocGiay": 78.0,
+    "n": 1197
+   },
+   "thi": {
+    "mocGiay": 72.0,
+    "n": 1197
+   }
+  },
+  "M4a": {
+   "name": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+   "visitors": 1054,
+   "oldPerQ": 4.4,
+   "thanh_thao": {
+    "mocGiay": 124.0,
+    "n": 1054
+   },
+   "toc_do": {
+    "mocGiay": 82.0,
+    "n": 924
+   },
+   "kiem_tra": {
+    "mocGiay": 76.0,
+    "n": 924
+   },
+   "thi": {
+    "mocGiay": 70.0,
+    "n": 924
+   }
+  },
+  "M5": {
+   "name": "×25 hai chữ số / ×5 ba chữ số",
+   "visitors": 115,
+   "oldPerQ": 4.7,
+   "thanh_thao": {
+    "mocGiay": 222.0,
+    "n": 115
+   },
+   "toc_do": {
+    "mocGiay": 105.0,
+    "n": 68
+   },
+   "kiem_tra": {
+    "mocGiay": 95.0,
+    "n": 68
+   },
+   "thi": {
+    "mocGiay": 85.0,
+    "n": 68
+   }
+  },
+  "M6": {
+   "name": "2 chữ số × 1 chữ số, có nhớ",
+   "visitors": 202,
+   "oldPerQ": 5.0,
+   "thanh_thao": {
+    "mocGiay": 158.0,
+    "n": 202
+   },
+   "toc_do": {
+    "mocGiay": 93.0,
+    "n": 158
+   },
+   "kiem_tra": {
+    "mocGiay": 86.0,
+    "n": 158
+   },
+   "thi": {
+    "mocGiay": 79.0,
+    "n": 158
+   }
+  },
+  "D1": {
+   "name": "Chia hết cho 2–5",
+   "visitors": 1724,
+   "oldPerQ": 2.3,
+   "thanh_thao": {
+    "mocGiay": 49.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 31.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 29.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 26.0,
+    "n": 1500
+   }
+  },
+  "D2": {
+   "name": "Chia hết bảng 6–9",
+   "visitors": 1461,
+   "oldPerQ": 3.1,
+   "thanh_thao": {
+    "mocGiay": 60.0,
+    "n": 1461
+   },
+   "toc_do": {
+    "mocGiay": 40.0,
+    "n": 1371
+   },
+   "kiem_tra": {
+    "mocGiay": 37.0,
+    "n": 1371
+   },
+   "thi": {
+    "mocGiay": 34.0,
+    "n": 1371
+   }
+  },
+  "D4": {
+   "name": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+   "visitors": 517,
+   "oldPerQ": 5.5,
+   "thanh_thao": {
+    "mocGiay": 88.0,
+    "n": 517
+   },
+   "toc_do": {
+    "mocGiay": 72.0,
+    "n": 517
+   },
+   "kiem_tra": {
+    "mocGiay": 68.0,
+    "n": 517
+   },
+   "thi": {
+    "mocGiay": 63.0,
+    "n": 517
+   }
+  },
+  "P1": {
+   "name": "10%, 50% của số tròn",
+   "visitors": 993,
+   "oldPerQ": 3.1,
+   "thanh_thao": {
+    "mocGiay": 96.0,
+    "n": 993
+   },
+   "toc_do": {
+    "mocGiay": 61.0,
+    "n": 802
+   },
+   "kiem_tra": {
+    "mocGiay": 56.0,
+    "n": 802
+   },
+   "thi": {
+    "mocGiay": 51.0,
+    "n": 802
+   }
+  },
+  "P2": {
+   "name": "25%, 75%, 20%",
+   "visitors": 203,
+   "oldPerQ": 4.7,
+   "thanh_thao": {
+    "mocGiay": 187.0,
+    "n": 203
+   },
+   "toc_do": {
+    "mocGiay": 95.0,
+    "n": 127
+   },
+   "kiem_tra": {
+    "mocGiay": 90.0,
+    "n": 127
+   },
+   "thi": {
+    "mocGiay": 85.0,
+    "n": 127
+   }
+  },
+  "S1": {
+   "name": "n², n từ 3 đến 12",
+   "visitors": 141,
+   "oldPerQ": 2.3,
+   "thanh_thao": {
+    "mocGiay": 72.0,
+    "n": 141
+   },
+   "toc_do": {
+    "mocGiay": 42.0,
+    "n": 116
+   },
+   "kiem_tra": {
+    "mocGiay": 38.0,
+    "n": 116
+   },
+   "thi": {
+    "mocGiay": 35.0,
+    "n": 116
+   }
+  },
+  "S2": {
+   "name": "√ số chính phương ≤ 144",
+   "visitors": 1802,
+   "oldPerQ": 3.9,
+   "thanh_thao": {
+    "mocGiay": 39.0,
+    "n": 1500
+   },
+   "toc_do": {
+    "mocGiay": 28.0,
+    "n": 1500
+   },
+   "kiem_tra": {
+    "mocGiay": 26.0,
+    "n": 1500
+   },
+   "thi": {
+    "mocGiay": 25.0,
+    "n": 1500
+   }
+  },
+  "X2": {
+   "name": "Thứ tự phép tính",
+   "visitors": 253,
+   "oldPerQ": 4.7,
+   "thanh_thao": {
+    "mocGiay": 112.0,
+    "n": 253
+   },
+   "toc_do": {
+    "mocGiay": 77.0,
+    "n": 204
+   },
+   "kiem_tra": {
+    "mocGiay": 71.0,
+    "n": 204
+   },
+   "thi": {
+    "mocGiay": 67.0,
+    "n": 204
+   }
+  },
+  "X3": {
+   "name": "Tìm ẩn cộng 2 chữ số",
+   "visitors": 428,
+   "oldPerQ": 4.7,
+   "thanh_thao": {
+    "mocGiay": 137.0,
+    "n": 428
+   },
+   "toc_do": {
+    "mocGiay": 82.0,
+    "n": 301
+   },
+   "kiem_tra": {
+    "mocGiay": 76.0,
+    "n": 301
+   },
+   "thi": {
+    "mocGiay": 70.0,
+    "n": 301
+   }
+  }
+ }
+}

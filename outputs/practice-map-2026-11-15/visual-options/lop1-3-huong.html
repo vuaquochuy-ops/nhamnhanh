@@ -1,0 +1,306 @@
+<title>Bản đồ luyện tập</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: một điện thoại lớn, bản đồ liền 25 chặng cuộn từ dưới lên; cột bên cạnh giải thích. Giao diện sáng duy nhất (giấy vở). */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3;
+  --ink:#1C2A4A; --inkSoft:#5B6B8C; --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF;
+  --lockFill:#E4EAF2; --page:#E3E9F1;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font-family:var(--font);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+.wrap{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;max-width:1000px;margin:0 auto}
+.side{flex:1 1 300px;max-width:420px;min-width:0}
+.side h1{font-size:28px;font-weight:900;margin:0 0 10px;letter-spacing:-.02em;text-wrap:balance}
+.side h1 mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit;padding:0 2px}
+.side p,.side li{color:var(--inkSoft);font-size:15px;line-height:1.55}
+.side b{color:var(--ink)}
+.side ul{padding-left:18px;margin:8px 0 0}
+
+/* ---------- phone ---------- */
+.phone{position:relative;width:375px;max-width:100%;height:800px;border-radius:36px;overflow:hidden;flex:none;
+  background-color:var(--paper);border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink),0 18px 40px rgba(28,42,74,.18)}
+.scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;
+  background-image:linear-gradient(var(--gridMajor) 1px,transparent 1px),linear-gradient(90deg,var(--gridMajor) 1px,transparent 1px),
+    linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-attachment:local}
+.scroll::-webkit-scrollbar{display:none}
+.inner{position:relative;width:375px}
+.path{position:absolute;left:0;top:0;pointer-events:none}
+
+/* header: chặng đang xem + tiến độ cả hành trình */
+.head{position:absolute;left:0;right:0;top:0;padding:16px 14px 12px;z-index:5;background:var(--paper);border-bottom:2px solid var(--ink)}
+.hrow{display:flex;align-items:center;gap:10px}
+.hrow .back{width:24px;height:24px;flex:none}
+.hrow .ttl{flex:1;min-width:0}
+.hrow h2{margin:0;font-size:24px;font-weight:900;letter-spacing:-.02em;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hrow .cap{font-size:13px;font-weight:700;color:var(--inkSoft)}
+.hrow .cnt{font-size:15px;font-weight:900;font-variant-numeric:tabular-nums;text-align:right;line-height:1.1}
+.hrow .cnt small{display:block;font-size:12px;font-weight:700;color:var(--inkSoft)}
+.steps{position:relative;display:grid;grid-template-columns:repeat(7,1fr);margin-top:14px}
+.steps::before{content:"";position:absolute;left:7.14%;right:7.14%;top:11px;height:3px;background:#C6D3E3;border-radius:2px}
+.steps .fill{position:absolute;left:7.14%;top:11px;height:3px;background:var(--tick);border-radius:2px}
+.stp{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;background:none;border:0;padding:0;cursor:pointer;font-family:var(--font)}
+.stp .dot{width:24px;height:24px;border-radius:50%;border:2px solid var(--ink);background:var(--white);display:grid;place-items:center;font-size:11px;font-weight:900;color:var(--ink)}
+.stp .dot svg{width:12px;height:12px}
+.stp.done .dot{background:var(--tick);border-color:var(--tick)}
+.stp.here .dot{background:var(--hl);transform:scale(1.18);box-shadow:0 2px 0 var(--ink)}
+.stp.next .dot{border-color:#9AA8C0;color:var(--inkSoft)}
+.stp .nm{font-size:10px;letter-spacing:-.01em;font-weight:800;color:var(--inkSoft);white-space:nowrap}
+.stp.here .nm{color:var(--ink);font-weight:900}
+.stp:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:6px}
+.prow{margin-top:12px}
+.note{font-size:12.5px;font-weight:700;color:var(--inkSoft);margin-top:6px}
+.note b{color:var(--ink)}
+.pack{position:absolute;left:50%;transform:translate(-50%,-50%);width:236px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--lockFill);border:2.5px solid #9AA8C0;border-radius:14px;padding:12px 16px;color:var(--inkSoft);pointer-events:none;
+  box-shadow:0 7px 0 -2px var(--lockFill),0 7px 0 .5px #9AA8C0,0 14px 0 -4px var(--lockFill),0 14px 0 -1.5px #9AA8C0}
+.pack b{display:block;font-size:19px;font-weight:900;color:var(--inkSoft)}
+.pack span{display:block;font-size:12.5px;font-weight:700;margin-top:2px}
+.pg .lb{display:flex;justify-content:space-between;align-items:baseline;gap:6px;font-size:12px;font-weight:900;white-space:nowrap}
+.pg .lb span{color:var(--inkSoft);font-weight:800;font-variant-numeric:tabular-nums}
+.pg .tr{height:8px;border-radius:4px;background:var(--white);border:1.5px solid var(--ink);margin-top:4px;overflow:hidden}
+.pg .tr i{display:block;height:100%;background:var(--tick)}
+.dd{position:absolute;width:36px;height:36px;color:var(--inkSoft);opacity:.6;pointer-events:none}
+.dd svg{width:100%;height:100%;display:block}
+
+/* màn */
+.lv{position:absolute;transform:translate(0,-50%) rotate(var(--r,0deg));border:none;background:none;padding:0;font-family:var(--font);color:var(--ink);cursor:pointer}
+.lv:focus-visible{outline:3px solid var(--red);outline-offset:4px;border-radius:14px}
+.card{width:236px;min-height:62px;border-radius:14px;border:2.5px solid var(--ink);background:var(--white);display:flex;align-items:center;box-shadow:3px 4px 0 var(--ink);position:relative}
+.exw{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;padding:7px 0}
+.exw .ex{flex:none}
+.kd{display:flex;align-items:center;gap:3px;font-size:11px;font-weight:800;color:var(--inkSoft);white-space:nowrap}
+.kd svg{width:11px;height:11px;flex:none}
+.kd.S{color:var(--ink)}
+.lv.lock .kd{color:#8A98B3}
+.card .n{width:46px;flex:none;align-self:stretch;display:grid;place-items:center;border-right:2px solid var(--ink);font-size:16px;font-weight:900;font-variant-numeric:tabular-nums}
+.card .t{flex:1;min-width:0;display:flex;align-items:center;gap:5px;padding:0 9px 0 11px}
+.ex{flex:1;min-width:0;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-.01em;line-height:1.12;text-align:left}
+.ex.s1{font-size:21px;white-space:nowrap}.ex.s2{font-size:16px;white-space:nowrap}.ex.s3{font-size:13px}
+.sc{color:var(--red);font-style:italic;font-weight:800;font-size:16px;transform:rotate(-5deg);display:inline-block;border-bottom:2px solid var(--red);line-height:1;white-space:nowrap;flex:none}
+.tk{flex:none;display:block}
+svg.lock{width:14px;height:14px;display:block;flex:none}
+.chip{font-size:11px;font-weight:800;background:var(--ink);color:var(--hl);border-radius:6px;padding:2px 7px;white-space:nowrap;flex:none}
+.bolt{position:absolute;top:-10px;left:-10px;width:22px;height:22px;border-radius:50%;background:var(--ink);display:grid;place-items:center;border:2px solid var(--white)}
+.bolt svg{width:11px;height:11px}
+.lv.cur .card{background:var(--hl);min-height:72px;box-shadow:4px 5px 0 var(--ink)}
+.lv.cur .card .n{font-size:19px}
+.lv.lock .card{background:var(--lockFill);border-color:#9AA8C0;color:var(--inkSoft);box-shadow:3px 4px 0 #9AA8C0}
+.lv.lock .card .n{border-color:#9AA8C0}
+.lv.test .card{outline:2px solid var(--red);outline-offset:3px}
+.lv.exam .card{width:256px;min-height:64px;outline:2px solid var(--red);outline-offset:3px;border-width:3px}
+.testname{flex:1;min-width:0;font-size:14.5px;font-weight:900;line-height:1.15}
+.testname small{display:block;font-size:11px;font-weight:800;color:var(--red);letter-spacing:.04em;text-transform:uppercase}
+
+/* mốc: nhãn chặng, giấy khen/bằng, cổng cấp, đích */
+.tag{position:absolute;left:50%;transform:translate(-50%,-50%);background:var(--ink);color:var(--white);font-size:13px;font-weight:800;border-radius:999px;padding:6px 14px;white-space:nowrap;pointer-events:none}
+.tag span{color:var(--hl)}
+.rw{position:absolute;left:50%;transform:translate(-50%,-50%) rotate(-1.5deg);width:250px;background:var(--white);border:2.5px solid var(--ink);border-radius:14px;box-shadow:3px 4px 0 var(--ink);padding:12px 14px 12px 70px;pointer-events:none}
+.rw .seal{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:46px;height:46px}
+.rw b{display:block;font-size:16px;font-weight:900;line-height:1.15}
+.rw span{display:block;font-size:12.5px;color:var(--inkSoft);font-weight:700;margin-top:3px}
+.rw.big{width:290px;padding:16px 16px 16px 82px;border-width:3px;box-shadow:4px 5px 0 var(--ink)}
+.rw.big .seal{width:56px;height:56px}
+.rw.big b{font-size:18px}
+.rw.lockd{background:var(--lockFill);border-style:dashed}
+.rw.got{background:var(--white)}
+.gate{position:absolute;left:14px;right:14px;transform:translateY(-50%);background:var(--ink);color:var(--white);border-radius:18px;padding:16px 18px;box-shadow:0 5px 0 #0E1628;pointer-events:none;overflow:hidden}
+.gate small{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hl)}
+.gate b{display:block;font-size:28px;font-weight:900;letter-spacing:-.02em;margin-top:2px}
+.gate span{display:block;font-size:13px;font-weight:600;color:#C6D3E3;margin-top:2px}
+.gate .badge{position:absolute;right:16px;top:50%;transform:translateY(-50%);width:54px;height:54px;border-radius:50%;background:var(--hl);color:var(--ink);display:grid;place-items:center;font-size:24px;font-weight:900;border:2.5px solid var(--white)}
+.gate .now{display:inline-block;margin-top:8px;background:var(--hl);color:var(--ink);font-size:11.5px;font-weight:900;border-radius:6px;padding:2px 8px}
+.finish{position:absolute;left:50%;transform:translate(-50%,-50%);width:300px;background:var(--hl);border:3px solid var(--ink);border-radius:20px;box-shadow:5px 6px 0 var(--ink);padding:18px 18px 18px 96px;pointer-events:none}
+.finish .seal{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:66px;height:66px}
+.finish small{display:block;font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.finish b{display:block;font-size:30px;font-weight:900;letter-spacing:-.02em;line-height:1.05}
+.finish span{display:block;font-size:13px;font-weight:700;margin-top:3px}
+.startlbl{position:absolute;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:6px;background:var(--white);border:2.5px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 var(--ink);padding:7px 16px 7px 12px;font-size:14px;font-weight:900;color:var(--ink);white-space:nowrap;pointer-events:none}
+.startlbl svg{width:16px;height:16px}
+
+/* thẻ màn dưới + nút về màn đang chơi */
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-top:2px solid var(--ink);padding:14px 18px 18px;z-index:6}
+.sheet .tg{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;background:var(--paper);border-radius:7px;padding:3px 9px}
+.sheet .tg svg{width:12px;height:12px}
+.sheet h3{margin:8px 0 2px;font-size:21px;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+.sheet p{margin:0 0 12px;font-size:13px;color:var(--inkSoft);font-weight:600}
+.cta{display:block;width:100%;height:52px;border-radius:14px;border:2px solid var(--ink);background:var(--hl);color:var(--ink);font:900 18px var(--font);box-shadow:0 4px 0 var(--ink);cursor:pointer}
+.cta:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.cta[disabled]{background:var(--lockFill);color:var(--inkSoft);border-color:var(--inkSoft);box-shadow:0 4px 0 var(--inkSoft);cursor:default}
+.home{position:absolute;right:14px;z-index:7;bottom:186px;background:var(--white);border:2px solid var(--ink);border-radius:999px;box-shadow:0 3px 0 var(--ink);font:800 13px var(--font);color:var(--ink);padding:8px 14px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.home svg{width:14px;height:14px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion: reduce){.scroll{scroll-behavior:auto}}
+</style>
+
+<div class="wrap">
+  <div class="phone" id="ph"></div>
+  <div class="side">
+    <h1>Bản đồ luyện tập · <mark>cả hành trình</mark></h1>
+    <p>Vẫn thấy cả đường từ <b>Lớp 1 đến Thiên tài</b>, nhưng chỉ mở chi tiết <b>lớp đang học và lớp kế tiếp</b>. Các lớp xa hơn gấp lại thành một thẻ tóm tắt; chúng mở ra khi người chơi tới gần. Trên cùng chỉ nói mục tiêu gần: còn bao nhiêu màn nữa là nhận giấy khen.</p>
+    <ul>
+      <li><b>Đường nối</b> chạy qua mọi màn: nét liền là đoạn đã đi, nét đứt là đoạn còn lại.</li>
+      <li><b>Thanh trên cùng</b> là 7 chặng lớn từ Tiểu học đến Thiên tài: cấp đã xong có dấu tích xanh, cấp đang học tô vàng, cấp sau để trắng. Bấm vào một cấp để cuộn tới đó.</li>
+      <li><b>Mốc trên đường:</b> nhãn đầu mỗi chặng, giấy khen cuối chặng, bằng/chức danh cuối mỗi cấp, băng tên cấp mới và đích Thiên tài. Lề trống rắc icon nét màu mực nhạt (diều, mặt trời, bút chì, sách, quả táo, quả địa cầu, tên lửa…) cho vui mắt.</li>
+      <li>Chữ to trong thẻ là phép tính ví dụ; bài kiểm tra và bài thi (viền đỏ) không có ví dụ. Dưới phép tính ghi rõ loại màn: Thành thạo (làm đúng) hoặc Tốc độ (đúng và nhanh), nên người chơi hiểu vì sao một dạng xuất hiện hai lần.</li>
+    </ul>
+    <p>Dữ liệu màn lấy từ bản đồ đã chốt. Tiến độ giả: đã xong Lớp 1, đang ở màn 18 (Lớp 2). Điểm là số giả.</p>
+  </div>
+</div>
+
+<script>
+const DATA={"NAC":[["Cộng 1 chữ số, tổng không quá 10","4 + 5"],["Bảng nhân 2 và 3","3 × 7"],["Bù 10","10 − 7"],["Cộng hai số tròn chục","40 + 30"],["Cộng 1 chữ số qua 10","8 + 7"],["Bảng nhân 4 và 5","4 × 8"],["Chia bảng 2–5","35 : 5"],["Trừ hai số tròn chục","90 − 40"],["Nhân với 10, 100, 1000","47 × 100"],["Bù 100 với số tròn chục","100 − 30"],["Nhân đôi số 2 chữ số, không nhớ","2 × 34"],["Cộng, trừ số tròn trăm","300 + 500"],["Chia cho 10, 100, 1000","3200 : 100"],["Bảng nhân 6 và 7","7 × 6"],["Tìm số còn thiếu (1 chữ số)","6 + ? = 13"],["Cộng 2 chữ số với 1 chữ số, không nhớ","43 + 5"],["Nhân 2 chữ số với 1 chữ số, không nhớ","23 × 3"],["Cộng ba số 1 chữ số","7 + 8 + 3"],["Bảng nhân 8 và 9","8 × 7"],["Chia bảng 6 và 7","42 : 7"],["Bình phương 3–8","7²"],["Chia bảng 8 và 9","72 : 8"],["10% của số tròn","10% của 80"],["Đổi km–m, kg–g, m–cm","3 km 250 m = ? m"],["Cộng 2 chữ số với 1 chữ số, có nhớ","27 + 8"],["Nhân đôi số 2 chữ số, có nhớ","2 × 68"],["Chia đôi số 2 chữ số","74 : 2"],["Bình phương 9–12","11²"],["Căn đến √144","√81"],["Cộng bốn số, ghép cặp tròn chục","7 + 8 + 3 + 2"],["Trừ số tròn chục cho 1 chữ số","50 − 7"],["Bù 100 với số bất kỳ","100 − 37"],["Trừ hai số 2 chữ số, không mượn","68 − 25"],["Khoảng thời gian trong cùng một giờ","Từ 8:15 đến 8:50 là ? phút"],["Cộng hai số 2 chữ số, không nhớ","34 + 25"],["Trung bình hai số","Trung bình của 12 và 18"],["Trung bình ba số cách đều","Trung bình của 12, 15, 18"],["Cộng số 2 chữ số nhỏ, có nhớ","18 + 27"],["Cộng, trừ tròn trăm với tròn chục","700 − 250"],["Bình phương 15, 25, 35, 45","35²"],["50% (một nửa)","50% của 46"],["Nhân với số tròn chục","23 × 30"],["Đổi giờ ra phút","2 giờ 15 phút = ? phút"],["Đổi phút ra giờ","180 phút = ? giờ"],["Nhân 11, không nhớ","23 × 11"],["Cộng hai số 2 chữ số có nhớ, tổng dưới 100","38 + 47"],["Trừ 2 chữ số cho 1 chữ số, có mượn","52 − 7"],["Trừ số tròn chục cho số 2 chữ số","80 − 37"],["Bù 1000","1000 − 370"],["Nhân đôi, chia đôi số 3 chữ số","2 × 246"],["Nhân trước, cộng sau","4 + 6 × 3"],["Trừ hai số 2 chữ số, có mượn","82 − 39"],["Nhân số nhỏ với 3 hoặc 4, có nhớ","17 × 4"],["Tìm số dư","47 : 6 dư mấy?"],["Số dư khi chia 9 (cộng các chữ số)","472 chia 9 dư mấy?"],["Số dư khi chia 3","583 chia 3 dư mấy?"],["Bình phương 55 đến 95","75²"],["Đổi số thập phân sang đơn vị nhỏ","3,5 km = ? m"],["Khoảng thời gian qua giờ tròn","Từ 8:40 đến 9:15 là ? phút"],["Nhân trước, trừ sau","40 − 6 × 3"],["Chia ra thương 2 chữ số, chia cho 3 hoặc 4","84 : 3"],["Cộng hai số 2 chữ số có nhớ, tổng từ 100","68 + 57"],["Cộng trăm tròn với số 2 chữ số","300 + 45"],["Nhân 2 chữ số với 2–5, có nhớ","47 × 3"],["Tìm số hạng còn thiếu (2 chữ số)","? + 27 = 64"],["Số 4 chữ số chia 9 dư mấy","4782 chia 9 dư mấy?"],["Cộng 3 chữ số với 2 chữ số, không nhớ","243 + 35"],["Nhân 11, có nhớ","68 × 11"],["Cộng ba số 2 chữ số","25 + 38 + 15"],["5% (nửa của 10%)","5% của 60"],["25% (một phần tư)","25% của 48"],["Ngoặc cộng rồi nhân","(12 + 8) × 3"],["Trung bình ba số bất kỳ","Trung bình của 14, 17, 23"],["Chia ra thương 2 chữ số, chia cho 6–9","161 : 7"],["Tìm thừa số còn thiếu","? × 7 = 126"],["Tìm số bị chia","? : 4 = 13"],["Khoảng thời gian qua nhiều giờ","Từ 8:40 đến 10:15 là ? phút"],["Tìm x hai bước, có cộng","3 × ? + 5 = 26"],["Nhân 2 chữ số với 6–9, có nhớ","68 × 7"],["Bình phương 13–19","17²"],["Nhân hai số 12–15","13 × 14"],["Nhân 5 bằng chia đôi","148 × 5"],["20% (một phần năm)","20% của 35"],["Ngoặc trừ rồi nhân","(42 − 15) × 3"],["Cộng 3 chữ số với 2 chữ số, có nhớ","267 + 58"],["Trừ 3 chữ số cho 2 chữ số, không mượn","365 − 42"],["15% (10% + 5%)","15% của 60"],["Bình phương 20–25","23²"],["Lũy thừa của 2 (2⁷ đến 2¹¹)","2⁹"],["Tìm x hai bước, có trừ","5 × ? − 7 = 38"],["Trừ 3 chữ số cho 2 chữ số, có mượn","342 − 67"],["Nhân 9 (= ×10 rồi trừ)","37 × 9"],["Nhân 99 (= ×100 rồi trừ)","24 × 99"],["Cộng 3 chữ số với 2 chữ số, nhớ hai hàng","386 + 57"],["Cộng hai số 3 chữ số, không nhớ","234 + 351"],["Chia 3 chữ số cho 1 chữ số, thương 31–79","252 : 4"],["Ngoặc, nhân, rồi cộng/trừ thêm","(12 + 8) × 3 + 15"],["Chia 3 chữ số cho 3–5","615 : 5"],["Căn 169 đến 361 (13–19)","√289"],["Trung bình bốn số","Trung bình của 12, 15, 18, 23"],["75% (ba phần tư)","75% của 48"],["Phân số phần năm của một số","3/5 của 40"],["Phân số 2/3, 3/4 của một số","3/4 của 36"],["Nhân hai số 12–19","17 × 16"],["Nhân 3 chữ số với 2–5","238 × 4"],["Nhân hai số gần 100","97 × 96"],["Nhân 25 bằng chia 4","36 × 25"],["Cộng hai số 3 chữ số, có nhớ","468 + 375"],["Trừ hai số 3 chữ số, không mượn","687 − 254"],["Phần trăm chẵn chục","30% của 240"],["Chia 3 chữ số cho 6–9","714 : 6"],["Căn 400 đến 625 (20–25)","√529"],["Trừ hai số 3 chữ số, có mượn","723 − 458"],["Ba phép tính","6 × 7 − 24 : 3"],["Nhân 3 chữ số với 6–9","238 × 7"],["Lập phương 3–6","5³"],["Nhân hai số 2 chữ số nhỏ (23–49)","34 × 27"],["Lập phương 7–10","8³"],["Bình phương 26–39","37²"],["Bình phương trừ căn","13² − √144"],["Cộng 4 chữ số với 3 chữ số","2457 + 386"],["Nhân hai số cách đều một mốc","47 × 53"],["Chuỗi ba số cộng rồi trừ","258 + 341 − 122"],["Phần trăm lẻ 5","35% của 240"],["Tăng phần trăm","150 tăng 20%"],["Giảm phần trăm","150 giảm 20%"],["Cộng hai số 4 chữ số, có nhớ","4786 + 3459"],["Nhân hai số 2 chữ số bất kỳ","47 × 68"],["Chia 3 chữ số cho 11–19","494 : 13"],["Chia 3 chữ số cho 20–29","864 : 24"],["Bình phương 40–50","46²"],["Căn kết quả 26–39","√1369"],["Căn kết quả 40–50","√2116"],["Căn cộng bình phương rồi trừ","√81 + 7² − 12"],["Trừ hai số 4 chữ số, có mượn","8213 − 4675"],["Nhân hai số 2 chữ số lớn","87 × 76"],["Tìm số gốc","30% của số nào là 45?"],["Chia 4 chữ số cho 2 chữ số","8736 : 24"],["Bình phương 51–99","73²"],["Căn số chính phương 4 chữ số","√5329"],["Căn trong ngoặc rồi nhân","(√196 + 6) × 15"],["Nhân 3 chữ số với 12–25","347 × 16"],["Nhân 25 cộng căn lớn","36 × 25 + √1764"],["Nhân 3 chữ số với 26–49","347 × 38"],["Bình phương lớn trừ một tích","42² − 13 × 21"]],"LV":[["T",1,0],["T",1,1],["S",1,0],["S",1,1],["T",1,2],["S",1,2],["K",1,"Kiểm tra giữa kỳ Lớp 1"],["T",1,3],["T",1,4],["S",1,3],["S",1,4],["T",1,5],["S",1,5],["C",1,"Kiểm tra cuối kỳ Lớp 1"],["T",2,6],["T",2,7],["S",2,6],["S",2,7],["T",2,8],["S",2,8],["K",2,"Kiểm tra giữa kỳ Lớp 2"],["T",2,9],["T",2,10],["S",2,9],["S",2,10],["T",2,11],["S",2,11],["C",2,"Kiểm tra cuối kỳ Lớp 2"],["T",3,12],["T",3,13],["S",3,12],["S",3,13],["T",3,14],["S",3,14],["K",3,"Kiểm tra giữa kỳ Lớp 3"],["T",3,15],["T",3,16],["S",3,15],["S",3,16],["T",3,17],["S",3,17],["C",3,"Kiểm tra cuối kỳ Lớp 3"],["T",4,18],["T",4,19],["S",4,18],["S",4,19],["T",4,20],["S",4,20],["K",4,"Kiểm tra giữa kỳ Lớp 4"],["T",4,21],["T",4,22],["S",4,21],["S",4,22],["T",4,23],["S",4,23],["C",4,"Kiểm tra cuối kỳ Lớp 4"],["T",5,24],["T",5,25],["S",5,24],["S",5,25],["T",5,26],["S",5,26],["K",5,"Kiểm tra giữa kỳ Lớp 5"],["T",5,27],["T",5,28],["S",5,27],["S",5,28],["T",5,29],["S",5,29],["C",5,"Kiểm tra cuối kỳ Lớp 5"],["E",5,"Thi chuyển cấp lên THCS"],["T",6,30],["T",6,31],["S",6,30],["S",6,31],["T",6,32],["S",6,32],["K",6,"Kiểm tra giữa kỳ Lớp 6"],["T",6,33],["T",6,34],["S",6,33],["S",6,34],["T",6,35],["S",6,35],["C",6,"Kiểm tra cuối kỳ Lớp 6"],["T",7,36],["T",7,37],["S",7,36],["S",7,37],["T",7,38],["S",7,38],["K",7,"Kiểm tra giữa kỳ Lớp 7"],["T",7,39],["T",7,40],["S",7,39],["S",7,40],["T",7,41],["S",7,41],["C",7,"Kiểm tra cuối kỳ Lớp 7"],["T",8,42],["T",8,43],["S",8,42],["S",8,43],["T",8,44],["S",8,44],["K",8,"Kiểm tra giữa kỳ Lớp 8"],["T",8,45],["T",8,46],["S",8,45],["S",8,46],["T",8,47],["S",8,47],["C",8,"Kiểm tra cuối kỳ Lớp 8"],["T",9,48],["T",9,49],["S",9,48],["S",9,49],["T",9,50],["S",9,50],["K",9,"Kiểm tra giữa kỳ Lớp 9"],["T",9,51],["T",9,52],["S",9,51],["S",9,52],["T",9,53],["S",9,53],["C",9,"Kiểm tra cuối kỳ Lớp 9"],["E",9,"Thi chuyển cấp lên THPT"],["T",10,54],["T",10,55],["S",10,54],["S",10,55],["T",10,56],["S",10,56],["K",10,"Kiểm tra giữa kỳ Lớp 10"],["T",10,57],["T",10,58],["S",10,57],["S",10,58],["T",10,59],["S",10,59],["C",10,"Kiểm tra cuối kỳ Lớp 10"],["T",11,60],["T",11,61],["S",11,60],["S",11,61],["T",11,62],["S",11,62],["K",11,"Kiểm tra giữa kỳ Lớp 11"],["T",11,63],["T",11,64],["S",11,63],["S",11,64],["T",11,65],["S",11,65],["C",11,"Kiểm tra cuối kỳ Lớp 11"],["T",12,66],["T",12,67],["S",12,66],["S",12,67],["T",12,68],["S",12,68],["K",12,"Kiểm tra giữa kỳ Lớp 12"],["T",12,69],["T",12,70],["S",12,69],["S",12,70],["T",12,71],["S",12,71],["C",12,"Kiểm tra cuối kỳ Lớp 12"],["E",12,"Thi tốt nghiệp THPT"],["T",13,72],["T",13,73],["S",13,72],["S",13,73],["T",13,74],["S",13,74],["K",13,"Kiểm tra giữa kỳ Đại học năm 1"],["T",13,75],["T",13,76],["S",13,75],["S",13,76],["T",13,77],["S",13,77],["C",13,"Kiểm tra cuối kỳ Đại học năm 1"],["T",14,78],["T",14,79],["S",14,78],["S",14,79],["T",14,80],["S",14,80],["K",14,"Kiểm tra giữa kỳ Đại học năm 2"],["T",14,81],["T",14,82],["S",14,81],["S",14,82],["T",14,83],["S",14,83],["C",14,"Kiểm tra cuối kỳ Đại học năm 2"],["T",15,84],["T",15,85],["S",15,84],["S",15,85],["T",15,86],["S",15,86],["K",15,"Kiểm tra giữa kỳ Đại học năm 3"],["T",15,87],["T",15,88],["S",15,87],["S",15,88],["T",15,89],["S",15,89],["C",15,"Kiểm tra cuối kỳ Đại học năm 3"],["T",16,90],["T",16,91],["S",16,90],["S",16,91],["T",16,92],["S",16,92],["K",16,"Kiểm tra giữa kỳ Đại học năm 4"],["T",16,93],["T",16,94],["S",16,93],["S",16,94],["T",16,95],["S",16,95],["C",16,"Kiểm tra cuối kỳ Đại học năm 4"],["E",16,"Thi tốt nghiệp đại học"],["T",17,96],["T",17,97],["S",17,96],["S",17,97],["T",17,98],["S",17,98],["K",17,"Kiểm tra giữa kỳ Thạc sĩ năm 1"],["T",17,99],["T",17,100],["S",17,99],["S",17,100],["T",17,101],["S",17,101],["C",17,"Kiểm tra cuối kỳ Thạc sĩ năm 1"],["T",18,102],["T",18,103],["S",18,102],["S",18,103],["T",18,104],["S",18,104],["K",18,"Kiểm tra giữa kỳ Thạc sĩ năm 2"],["T",18,105],["T",18,106],["S",18,105],["S",18,106],["T",18,107],["S",18,107],["C",18,"Kiểm tra cuối kỳ Thạc sĩ năm 2"],["E",18,"Bảo vệ luận văn thạc sĩ"],["T",19,108],["T",19,109],["S",19,108],["S",19,109],["T",19,110],["S",19,110],["K",19,"Kiểm tra giữa kỳ Nghiên cứu sinh năm 1"],["T",19,111],["T",19,112],["S",19,111],["S",19,112],["T",19,113],["S",19,113],["C",19,"Kiểm tra cuối kỳ Nghiên cứu sinh năm 1"],["T",20,114],["T",20,115],["S",20,114],["S",20,115],["T",20,116],["S",20,116],["K",20,"Kiểm tra giữa kỳ Nghiên cứu sinh năm 2"],["T",20,117],["T",20,118],["S",20,117],["S",20,118],["T",20,119],["S",20,119],["C",20,"Kiểm tra cuối kỳ Nghiên cứu sinh năm 2"],["T",21,120],["T",21,121],["S",21,120],["S",21,121],["T",21,122],["S",21,122],["K",21,"Kiểm tra giữa kỳ Nghiên cứu sinh năm 3"],["T",21,123],["T",21,124],["S",21,123],["S",21,124],["C",21,"Kiểm tra cuối kỳ Nghiên cứu sinh năm 3"],["T",22,125],["T",22,126],["S",22,125],["S",22,126],["T",22,127],["S",22,127],["K",22,"Kiểm tra giữa kỳ Tiến sĩ"],["T",22,128],["T",22,129],["S",22,128],["S",22,129],["C",22,"Kiểm tra cuối kỳ Tiến sĩ"],["E",22,"Bảo vệ luận án tiến sĩ"],["T",23,130],["T",23,131],["S",23,130],["S",23,131],["T",23,132],["S",23,132],["K",23,"Kiểm tra giữa kỳ Phó giáo sư"],["T",23,133],["T",23,134],["S",23,133],["S",23,134],["C",23,"Kiểm tra cuối kỳ Phó giáo sư"],["T",24,135],["T",24,136],["S",24,135],["S",24,136],["T",24,137],["S",24,137],["K",24,"Kiểm tra giữa kỳ Giáo sư"],["T",24,138],["T",24,139],["S",24,138],["S",24,139],["C",24,"Kiểm tra cuối kỳ Giáo sư"],["T",25,140],["T",25,141],["S",25,140],["S",25,141],["T",25,142],["S",25,142],["K",25,"Kiểm tra giữa kỳ Thiên tài"],["T",25,143],["T",25,144],["S",25,143],["S",25,144],["C",25,"Kiểm tra cuối kỳ Thiên tài"]],"STG":[["Lớp 1","Tiểu học"],["Lớp 2","Tiểu học"],["Lớp 3","Tiểu học"],["Lớp 4","Tiểu học"],["Lớp 5","Tiểu học"],["Lớp 6","THCS"],["Lớp 7","THCS"],["Lớp 8","THCS"],["Lớp 9","THCS"],["Lớp 10","THPT"],["Lớp 11","THPT"],["Lớp 12","THPT"],["Đại học năm 1","Đại học"],["Đại học năm 2","Đại học"],["Đại học năm 3","Đại học"],["Đại học năm 4","Đại học"],["Thạc sĩ năm 1","Sau đại học"],["Thạc sĩ năm 2","Sau đại học"],["Nghiên cứu sinh năm 1","Sau đại học"],["Nghiên cứu sinh năm 2","Sau đại học"],["Nghiên cứu sinh năm 3","Sau đại học"],["Tiến sĩ","Sau đại học"],["Phó giáo sư","Học hàm"],["Giáo sư","Học hàm"],["Thiên tài","Thiên tài"]]};
+(function(){
+const {NAC,LV,STG}=DATA, N=LV.length, CUR=18;
+const score=i=>[9,8,10,9,10,8,9,10][i%8];
+const st=i=>i<CUR?"done":i===CUR?"cur":"lock";
+const CAPS=[];STG.forEach(([n,c],k)=>{let g=CAPS.find(x=>x.name===c);if(!g){g={name:c,from:k+1,to:k+1,n:0};CAPS.push(g)}g.to=k+1});
+LV.forEach(l=>CAPS.find(c=>c.name===STG[l[1]-1][1]).n++);
+const capOf=s=>CAPS.findIndex(c=>c.from<=s&&s<=c.to);
+const lvOfStage=s=>LV.map((l,k)=>l[1]===s?k+1:0).filter(Boolean);
+const AWARD={5:"Giấy chứng nhận hoàn thành Tiểu học",9:"Bằng tốt nghiệp THCS",12:"Bằng tốt nghiệp THPT",16:"Bằng cử nhân",18:"Bằng thạc sĩ",22:"Bằng tiến sĩ",23:"Chức danh Phó giáo sư",24:"Chức danh Giáo sư"};
+
+const I={
+ back:'<svg class="back" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+ bolt:'<svg viewBox="0 0 12 12"><path d="M7 0.5L1.8 7H5.4L4.6 11.5 10.2 4.6H6.6z" fill="#FFE45C"/></svg>',
+ tick:'<svg class="tk" width="17" height="15" viewBox="0 0 18 16" fill="none" stroke="#1E8C6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l4.2 4 9-10"/></svg>',
+ lock:c=>`<svg class="lock" viewBox="0 0 14 14"><rect x="2" y="6" width="10" height="7" rx="2" fill="${c}"/><path d="M4.5 6V4.6a2.5 2.5 0 015 0V6" fill="none" stroke="${c}" stroke-width="1.8"/></svg>`,
+ seal:(on,big)=>`<svg class="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="${on?"#D6362F":"#C6D3E3"}" stroke="${on?"#1C2A4A":"#9AA8C0"}" stroke-width="3"/><circle cx="24" cy="24" r="14" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>${on?'<path d="M17 24.5l5 4.5 9-10" fill="none" stroke="#FFE45C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>':'<g transform="translate(17 16)">'+'<rect x="2" y="6" width="10" height="9" rx="2" fill="#fff"/><path d="M4.5 6V4.4a2.5 2.5 0 015 0V6" fill="none" stroke="#fff" stroke-width="2"/></g>'}</svg>`,
+ star:'<svg class="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="#fff" stroke="#1C2A4A" stroke-width="3"/><path d="M24 10.5l4 8.4 9.2 1.1-6.8 6.3 1.8 9.1-8.2-4.6-8.2 4.6 1.8-9.1-6.8-6.3 9.2-1.1z" fill="#D6362F" stroke="#1C2A4A" stroke-width="2.4" stroke-linejoin="round"/></svg>',
+};
+const exClass=t=>t.length<=8?"s1":t.length<=13?"s2":"s3";
+
+/* ---- dựng danh sách mốc từ dưới lên ---- */
+const CURS=LV[CUR-1][1];
+const awardName=s=>s===STG.length?"danh hiệu Thiên tài":(AWARD[s]||`Giấy khen ${STG[s-1][0]}`);
+const items=[{t:"start",slot:70}];
+for(let s=1;s<=STG.length;s++){
+  const ci=capOf(s);
+  if(CAPS[ci].from===s)items.push({t:"gate",ci,slot:180});
+  if(s>CURS+1){items.push({t:"pack",s,slot:128});}
+  else{items.push({t:"tag",s,slot:66});
+  lvOfStage(s).forEach((i,k)=>items.push({t:"lv",i,s,slot:k===0?84:96}));}
+  if(s<STG.length)items.push({t:"rw",s,big:!!AWARD[s],slot:AWARD[s]?150:126});
+}
+items.push({t:"finish",slot:230});
+const PADB=210, PADT=200;
+const H=PADB+PADT+items.reduce((a,b)=>a+b.slot,0);
+let yb=PADB, z=0;
+const OFF=[22,66,110,66];
+items.forEach(it=>{yb+=it.slot/2;it.y=H-yb;yb+=it.slot/2;
+  if(it.t==="lv"){const k=z++;it.x=OFF[k%4];it.r=[-1,.8,-.6,1][k%4];it.cx=it.x+118;}else it.cx=187;});
+
+/* ---- đường nối ---- */
+const pts=items.filter(it=>it.t!=="gate").map(it=>({x:it.cx,y:it.y,it}));
+const curK=pts.findIndex(p=>p.it.t==="lv"&&p.it.i===CUR);
+const seg=(a,b)=>{let d=`M${pts[a].x} ${pts[a].y}`;for(let i=a;i<b;i++){const p0=pts[Math.max(i-1,0)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(i+2,pts.length-1)];
+  d+=` C${p1.x+(p2.x-p0.x)/6} ${p1.y+(p2.y-p0.y)/6} ${p2.x-(p3.x-p1.x)/6} ${p2.y-(p3.y-p1.y)/6} ${p2.x} ${p2.y}`}return d};
+let h=`<svg class="path" width="375" height="${H}"><path d="${seg(curK,pts.length-1)}" fill="none" stroke="#9AA8C0" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/><path d="${seg(0,curK)}" fill="none" stroke="#1C2A4A" stroke-width="4" stroke-linecap="round"/></svg>`;
+
+/* ---- vẽ ---- */
+items.forEach(it=>{
+  if(it.t==="start")h+=`<span class="startlbl" style="top:${it.y}px"><svg viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 21.5V3.5"/><path d="M5.5 4h12l-2.5 4 2.5 4h-12" fill="#FFE45C"/></svg>Bắt đầu</span>`;
+  if(it.t==="pack"){const lv=lvOfStage(it.s),nt=lv.filter(i=>"KCE".includes(LV[i-1][0])).length;
+    h+=`<div class="pack" style="top:${it.y}px"><div><b>${STG[it.s-1][0]}</b><span>${lv.length} màn · ${nt} bài kiểm tra</span></div>${I.lock("#9AA8C0")}</div>`}
+  if(it.t==="tag"){const n=lvOfStage(it.s).length;h+=`<span class="tag" style="top:${it.y}px">${STG[it.s-1][0]} <span>· ${n} màn</span></span>`}
+  if(it.t==="gate"){const c=CAPS[it.ci],here=capOf(LV[CUR-1][1])===it.ci;
+    const range=c.from===c.to?STG[c.from-1][0]:`${STG[c.from-1][0]} → ${STG[c.to-1][0]}`;
+    h+=`<div class="gate" style="top:${it.y}px" data-cap="${it.ci}"><small>Cấp ${it.ci+1} / ${CAPS.length}</small><b>${c.name}</b><span>${range} · ${c.n} màn</span>${here?'<span class="now">Bạn đang ở đây</span>':""}<span class="badge">${it.ci+1}</span></div>`}
+  if(it.t==="rw"){const lv=lvOfStage(it.s),got=lv[lv.length-1]<CUR;
+    const name=AWARD[it.s]||`Giấy khen ${STG[it.s-1][0]}`;
+    h+=`<div class="rw ${it.big?"big":""} ${got?"got":"lockd"}" style="top:${it.y}px">${I.seal(got)}<b>${name}</b><span>${got?"Đã nhận":`Đạt hết ${lv.length} màn ${STG[it.s-1][0]}`}</span></div>`}
+  if(it.t==="finish")h+=`<div class="finish" style="top:${it.y}px">${I.star}<small>Đích cuối</small><b>Thiên tài</b><span>Danh hiệu khi đạt cả ${N} màn</span></div>`;
+  if(it.t==="lv"){const i=it.i,l=LV[i-1],s=st(i),kind=l[0];let body;
+    if("KCE".includes(kind)){const nm=kind==="E"?l[2]:l[2].replace(" "+STG[l[1]-1][0],"");
+      body=`<span class="testname"><small>${kind==="E"?"Bài thi":"Kiểm tra"}</small>${kind==="E"?nm:nm.replace("Kiểm tra ","").replace(/^./,c=>c.toUpperCase())}</span>`+(s==="done"?I.tick+`<span class="sc">${score(i)}/10</span>`:s==="lock"?I.lock("#9AA8C0"):"");}
+    else{const e=NAC[l[2]][1];const kd=kind==="S"?'<svg viewBox="0 0 12 12"><path d="M7 0.5L1.8 7H5.4L4.6 11.5 10.2 4.6H6.6z" fill="currentColor"/></svg>Tốc độ':'<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="4.6"/><circle cx="6" cy="6" r="1.6" fill="currentColor"/></svg>Thành thạo';
+      body=`<span class="exw"><span class="ex ${exClass(e)}">${e}</span><span class="kd ${kind}">${kd}</span></span>`+(s==="done"?I.tick+`<span class="sc">${score(i)}/10</span>`:s==="cur"?'<span class="chip">Tiếp theo</span>':I.lock("#9AA8C0"));}
+    const x=kind==="E"?it.x-10:it.x;
+    h+=`<button class="lv ${s}${"KC".includes(kind)?" test":""}${kind==="E"?" exam":""}" data-i="${i}" style="left:${x}px;top:${it.y}px;--r:${it.r}deg" aria-label="Màn ${i}"><span class="card"><span class="n">${i}</span><span class="t">${body}</span></span></button>`;}
+});
+
+/* ---- icon nét nhỏ rắc ở lề trống ---- */
+const G='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">';
+const DD=[G+'<path d="M12 2.5l6 7-6 9-6-9z"/><path d="M6 9.5h12M12 2.5v16"/><path d="M12 18.5c-1.2 1.4 1.2 2.1-.4 3.4"/></svg>',
+ G+'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>',
+ G+'<path d="M15.5 4.5l4 4L8.5 19.5 3.5 20.5l1-5z"/><path d="M13 7l4 4"/></svg>',
+ G+'<path d="M12 21.5V17M12 19.5l2-1.6"/><path d="M9 17A4.3 4.3 0 017.4 9 4.8 4.8 0 0116.6 9 4.3 4.3 0 0115 17z"/></svg>',
+ G+'<path d="M2.5 5.5C5.5 4 9 4 12 6.5c3-2.5 6.5-2.5 9.5-1v13c-3-1.5-6.5-1.5-9.5 1-3-2.5-6.5-2.5-9.5-1z"/><path d="M12 6.5v12.5"/></svg>',
+ G+'<path d="M12 7.5C10 6 5 6.3 5 12c0 4.8 3.4 9 7 8.2 3.6.8 7-3.4 7-8.2 0-5.7-5-6-7-4.5z"/><path d="M12 7.5c0-2.2 1-3.8 3-4.6"/></svg>',
+ G+'<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>',
+ G+'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z"/></svg>',
+ G+'<rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M8.5 6h7v3.5h-7z"/><path d="M8.5 13.5h.01M12 13.5h.01M15.5 13.5h.01M8.5 17.5h.01M12 17.5h.01M15.5 17.5h.01"/></svg>',
+ G+'<path d="M7 18.5h10a4 4 0 00.6-8 6 6 0 00-11.4 1.6A3.4 3.4 0 007 18.5z"/></svg>',
+ G+'<path d="M4 20.5V3.5l17 17z"/><path d="M8 16.5v-5l5 5z"/></svg>',
+ G+'<path d="M9 18h6M10 21.5h4"/><path d="M12 2.5a6.5 6.5 0 00-4 11.6c.8.7 1 1.5 1 2.4V18h6v-1.5c0-.9.2-1.7 1-2.4A6.5 6.5 0 0012 2.5z"/></svg>',
+ G+'<path d="M3 11L21 3l-6 18-4-7z"/><path d="M21 3L11 14"/></svg>',
+ G+'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.5 5.3 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.3-3.5-8.5s1-6 3.5-8.5z"/></svg>',
+ G+'<path d="M2.8 16.2L16.2 2.8l5 5L7.8 21.2z"/><path d="M6.5 12.5l2 2M9.5 9.5l2 2M12.5 6.5l2 2"/></svg>',
+ G+'<path d="M12 2.5c3 2.2 4.5 6 4 10.5l-2 3h-4l-2-3c-.5-4.5 1-8.3 4-10.5z"/><path d="M10 16l-2.5 4.5 3.5-1.5M14 16l2.5 4.5-3.5-1.5"/><circle cx="12" cy="9.5" r="1.6"/></svg>',
+ G+'<path d="M6.5 3.5v6M3.5 6.5h6M14.5 6.5h6M4 15l5 5M9 15l-5 5M14.5 17.5h6"/><path d="M17.5 14.5h.01M17.5 20.5h.01"/></svg>',
+ G+'<path d="M5.5 9.5a6.5 6.5 0 0113 0V21h-13z"/><path d="M9 14h6v4H9zM10 3.5V2.5h4v1"/></svg>',
+ G+'<path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0112 7.3a4.2 4.2 0 017.5 2.5C19.5 15.4 12 20 12 20z"/></svg>',
+ G+'<path d="M8.5 12V6.5a3.5 3.5 0 017 0V16a2.2 2.2 0 01-4.4 0V8.5"/></svg>',
+ G+'<path d="M5.5 21.5V3.5"/><path d="M5.5 4h12l-2.5 4 2.5 4h-12"/></svg>',
+ G+'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>',
+ G+'<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>',
+ G+'<circle cx="12" cy="12" r="2.5"/><path d="M12 9.5c-1.5-4 3.5-6 3-1.5M14.5 12c4-1.5 6 3.5 1.5 3M12 14.5c1.5 4-3.5 6-3 1.5M9.5 12c-4 1.5-6-3.5-1.5-3"/></svg>'];
+const rnd=n=>{const x=Math.sin(n*12.9898)*43758.5453;return x-Math.floor(x)};
+let dn=0;
+items.forEach((it,k)=>{
+  if(it.t==="lv"&&rnd(k+11)>.35){const lf=it.x-12, rf=375-(it.x+236)-8;
+    const left=lf>rf, room=left?lf:rf; if(room<46)return;
+    const cx=left?room/2+4:it.x+236+8+room/2, jx=(rnd(k)-.5)*Math.max(0,room-50), jy=(rnd(k+7)-.5)*34;
+    h+=`<div class="dd" style="left:${cx+jx-18}px;top:${it.y+jy-18}px;transform:rotate(${(rnd(k+3)-.5)*30}deg)">${DD[dn++%DD.length]}</div>`;}
+  if(it.t==="rw"||it.t==="tag"||it.t==="pack"){const side=rnd(k)>.5, room=it.t==="rw"?(it.big?44:60):it.t==="pack"?58:110;
+    const cx=side?room/2+6:375-room/2-6, jy=(rnd(k+5)-.5)*20;
+    h+=`<div class="dd" style="left:${cx-18}px;top:${it.y+jy-18}px;transform:rotate(${(rnd(k+9)-.5)*30}deg)">${DD[dn++%DD.length]}</div>`;}
+});
+
+/* ---- khung máy ---- */
+const KIND={T:"Thành thạo",S:"Tốc độ",K:"Kiểm tra giữa kỳ",C:"Kiểm tra cuối kỳ",E:"Bài thi"};
+function sheet(i){const l=LV[i-1],k=l[0],s=st(i),stg=STG[l[1]-1][0];
+  const name="TS".includes(k)?NAC[l[2]][0]:l[2];
+  const rule=k==="S"?"20 câu · đúng và kịp mốc · đạt từ 8 điểm":k==="T"?"20 câu · chỉ cần đúng · đạt từ 8 điểm":"Gồm các dạng đã học · đạt từ 8 điểm";
+  let sub=rule,btn=`<button class="cta">Chơi màn ${i}</button>`;
+  if(s==="done"){sub=`Điểm cao nhất ${score(i)}/10 · ${rule.split(" · ")[0]}`;btn=`<button class="cta">Chơi lại màn ${i}</button>`}
+  if(s==="lock")btn=`<button class="cta" disabled>Đạt màn ${i-1} để mở</button>`;
+  return `<span class="tg">${k==="S"?'<svg viewBox="0 0 12 12"><path d="M7 0.5L1.8 7H5.4L4.6 11.5 10.2 4.6H6.6z" fill="#1C2A4A"/></svg>':""}Màn ${i} · ${stg} · ${KIND[k].replace(/ giữa kỳ| cuối kỳ/,"")}</span><h3>${name}</h3><p>${sub}</p>${btn}`;}
+const done=CUR-1, ph=document.getElementById("ph");
+const hereCap=capOf(LV[CUR-1][1]);
+const SHORT=["Tiểu học","THCS","THPT","Đại học","Sau ĐH","Học hàm","Thiên tài"];
+const capBefore=k=>CAPS.slice(0,k).reduce((a,b)=>a+b.n,0);
+const fillF=(hereCap+Math.min(1,(done-capBefore(hereCap))/CAPS[hereCap].n))/(CAPS.length-1);
+const STAR='<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5-4.9-4.5 6.6-.8z" fill="currentColor"/></svg>';
+const TK='<svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.3l2.4 2.3 4.6-5"/></svg>';
+const bar=`<div class="fill" style="width:calc(85.72% * ${fillF.toFixed(4)})"></div>`+CAPS.map((c,k)=>{const cls=k<hereCap?"done":k===hereCap?"here":"next";
+  return `<button class="stp ${cls}" data-cap="${k}" aria-label="${c.name}"><span class="dot">${cls==="done"?TK:k===CAPS.length-1?STAR:k+1}</span><span class="nm">${SHORT[k]}</span></button>`}).join("");
+ph.innerHTML=`<div class="scroll"><div class="inner" style="height:${H}px">${h}</div></div>
+ <div class="head"><div class="hrow">${I.back}<div class="ttl"><h2 id="hName">Lớp 2</h2><div class="cap" id="hCap">Tiểu học</div></div></div>
+ <div class="steps">${bar}</div><div class="prow" id="prow"></div></div>
+ <button class="home" id="home" hidden><svg viewBox="0 0 14 14" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v10M3 8l4 4 4-4"/></svg>Về màn ${CUR}</button>
+ <div class="sheet" id="sh">${sheet(CUR)}</div>`;
+const sc=ph.querySelector(".scroll"),sh=ph.querySelector("#sh"),home=ph.querySelector("#home");
+const curIt=items.find(it=>it.t==="lv"&&it.i===CUR);
+const toY=y=>sc.scrollTo({top:Math.max(0,y-sc.clientHeight*0.5),behavior:"smooth"});
+sc.scrollTop=Math.max(0,curIt.y-sc.clientHeight*0.55);
+ph.querySelectorAll(".lv").forEach(b=>b.addEventListener("click",()=>{sh.innerHTML=sheet(+b.dataset.i)}));
+ph.querySelectorAll(".stp").forEach(b=>b.addEventListener("click",()=>{const g=items.find(it=>it.t==="gate"&&it.ci===+b.dataset.cap);toY(g.y-200)}));
+home.addEventListener("click",()=>toY(curIt.y));
+const lvItems=items.filter(it=>it.t==="lv"||it.t==="pack");
+let lastS=0;
+function onScroll(){const mid=sc.scrollTop+sc.clientHeight*0.5;let best=lvItems[0];
+  for(const it of lvItems){if(Math.abs(it.y-mid)<Math.abs(best.y-mid))best=it}
+  const s=best.s;ph.querySelector("#hName").textContent=STG[s-1][0];ph.querySelector("#hCap").textContent=STG[s-1][1];
+  if(s!==lastS){lastS=s;const lv=lvOfStage(s),d=lv.filter(i=>i<CUR).length,ci=capOf(s),c=CAPS[ci];
+    const cd=LV.filter((l,k)=>capOf(l[1])===ci&&k+1<CUR).length;
+    const pg=(nm,a,b)=>`<div class="pg"><div class="lb">${nm}<span>${a}/${b} màn</span></div><div class="tr"><i style="width:${a/b*100}%"></i></div></div>`;
+    const note=d===lv.length?`Đã nhận ${awardName(s).replace(/^./,x=>x.toLowerCase())}`:s===CURS?`Còn <b>${lv.length-d} màn</b> nữa là nhận ${awardName(s).replace(/^G/,"g")}`:`Mở khi xong ${STG[s-2][0]}`;
+    ph.querySelector("#prow").innerHTML=pg(STG[s-1][0],d,lv.length)+`<div class="note">${note}</div>`;}
+  home.hidden=Math.abs(curIt.y-mid)<sc.clientHeight*0.4;}
+sc.addEventListener("scroll",onScroll,{passive:true});onScroll();
+})();
+</script>

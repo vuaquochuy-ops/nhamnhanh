@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><style>
+/* Lưới thẻ: mỗi dòng một trường hợp, hai khung điện thoại 375pt (trước/sau). Giấy ô ly, mực, bút đỏ như game; một giao diện sáng. */
+:root{--paper:#EEF2F7;--grid:#DCE4EE;--ink:#1C2A4A;--soft:#5B6B8C;--red:#D6362F;--ok:#1E8C6E;--hl:#FFE45C;--white:#fff;color-scheme:light;
+ --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#E3E9F1;color:var(--ink);font-family:var(--font);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:860px;margin:0 auto;display:grid;gap:22px}
+h1{font-size:28px;font-weight:900;margin:0;letter-spacing:-.02em}
+.intro{color:var(--soft);font-size:15px;line-height:1.55;margin:6px 0 0;max-width:68ch}
+.row{background:var(--white);border:2px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);padding:16px;display:grid;gap:12px}
+.hd h2{margin:4px 0 0;font-size:18px;font-weight:900}
+.hd p{margin:4px 0 0;color:var(--soft);font-size:14px}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;background:var(--hl);border-radius:6px;padding:2px 8px}
+.pair{display:flex;flex-wrap:wrap;gap:16px}
+figure{margin:0;display:grid;gap:6px;min-width:0}
+figcaption{font-size:12px;font-weight:900;color:var(--soft);text-transform:uppercase;letter-spacing:.06em}
+.ph{width:375px;max-width:100%;border:2px solid var(--ink);border-radius:22px;overflow:hidden;background-color:var(--paper);
+ background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.bar{display:flex;gap:14px;align-items:center;padding:12px 16px;font-weight:800;color:var(--soft);font-size:14px}
+.bar b{margin-left:auto;color:var(--ink);font-size:16px}
+.q{padding:18px 24px 22px;display:grid;gap:10px;min-height:170px;align-content:center}
+.lab{font-size:15px;font-weight:800;color:var(--soft)}
+.txt{font-weight:800;letter-spacing:-.01em;line-height:1.05;white-space:nowrap;font-variant-numeric:tabular-nums;overflow:hidden}
+.eq{display:flex;align-items:center;gap:10px;font-size:34px;font-weight:900;color:var(--soft)}
+.eq i{display:inline-block;width:38px;border-bottom:3px solid var(--ink);height:34px}
+.meta{padding:6px 16px 10px;font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums}
+.note{margin:0;max-width:375px;font-size:13px;color:var(--soft);line-height:1.45}
+.meta.ok{color:var(--ok)}.meta.bad{color:var(--red)}.meta.warn{color:#A86A00}
+</style><body style="padding:16px;background:#E3E9F1"><figure style="margin:0"><figcaption style="font:900 15px -apple-system,Arial;color:#1C2A4A;margin-bottom:8px">B · Nhãn nói đủ câu</figcaption><div class="ph"><div class="bar"><span>←</span><span>↻ Chơi lại</span><b>Câu 7/20</b></div>
+<div class="q"><div class="lab">Từ 10:40 đến 12:15 là bao nhiêu phút?</div><div class="txt" style="font-size:39.4px">10:40 → 12:15</div><div class="eq">= <i></i><i></i></div></div>
+<div class="meta warn">39.4pt · co nhẹ</div></div><p class="note">Nhãn nhỏ đọc trọn câu hỏi, dòng lớn giữ hai mốc giờ.</p></figure></body>
