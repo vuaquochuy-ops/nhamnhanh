@@ -36,6 +36,15 @@ Codex bắt đầu theo [PROMPT](PROMPT.md) rồi dừng vì hết credit. Claud
 - Test cỡ chữ thành test thật (`test:hoc-hanh-fit`), quét toàn bộ kho ≤ 1 triệu câu và lấy mẫu 20.000 câu với kho lớn hơn.
 - Test đóng gói server hỗ trợ COPY cả thư mục; icon bỏ `Polyline` (mock test không có).
 
+## Ô Học Hành trên Home theo mẫu (16/11 tối)
+
+Ô cũ chỉ ghi "Học Hành · Lớp 1 · Màn 2". Sửa theo mẫu đã duyệt (W0 điện thoại, B máy tính trong `outputs/home-redesign-2026-11-16/mau/`, cùng kiểu với `ui.html`): nhãn nhỏ "HỌC HÀNH", lớp chữ to (22pt điện thoại, 28pt máy tính), dòng "Màn N · loại màn", thanh tiến độ lớp, nút tròn nền mực mũi tên vàng ở góc phải trên. Server trả thêm `levelTitle` trong tiến độ; ô tự lấy tiến độ mới từ server khi mở Home thay vì chờ người chơi mở bản đồ.
+
+- Commit nguồn `8ae16f8` (nhánh `codex/hoc-hanh-20261116`, đã push). Commit staging `a8229ea` (FF `f0ab4cf→a8229ea`, push 21:07:07 VN, bundle `index-ff1e7f6f…` khớp lúc 21:08:32 VN). Trên staging thật ô hiện tiến độ thật của tài khoản QA: [ảnh](images/home-tile-390-staging.jpg).
+- Kiểm thử: TS app/server, copy 0 thiếu, 1.264 render VI/EN, test Học Hành; toàn bộ suite staging **178/178**.
+- Ảnh so sánh (trái app, phải mẫu): [điện thoại app](images/home-tile-390-app.jpg) · [điện thoại mẫu W0](images/home-tile-390-mau.jpg) · [máy tính app](images/home-tile-1280-app.jpg) · [máy tính mẫu B](images/home-tile-1280-mau.jpg).
+- Lưu ý khi build local: cache Metro có thể gắn cờ Học Hành thành tắt; dùng `expo export --clear`. Railway build sạch nên không bị.
+
 ## Kiểm thử thật (16/11)
 
 | Kiểm tra | Kết quả |
@@ -78,7 +87,7 @@ Trên staging thật (tài khoản QA có sẵn "QA Domain 1107"): Home điện 
 
 ## Chờ Huy
 
-1. **X8.2** "√100 + 10² − 100" co còn 38,2pt trên iPhone 375 (thấp hơn bậc 40pt khoảng 4,5%). Nấc này không có trong danh sách co nhẹ của spec §5.4. Test tạm cho phép; cần Huy chọn giữ nguyên hay thu hẹp phạm vi số.
+1. **X8.2** "√100 + 10² − 100" co còn 38,2pt trên iPhone 375 (thấp hơn bậc 40pt khoảng 4,5%). Nấc này không có trong danh sách co nhẹ của spec §5.4. Test tạm cho phép; cần Huy chọn giữ nguyên hay thu hẹp phạm vi số. **→ Huy chọn A: giữ nguyên (16/11 ~21:20).**
 2. ~~39 ví dụ "Xem cách làm"~~: Huy đã duyệt 16/11; staging `b819d91` dùng bản đã duyệt (chỉ đổi trường trạng thái, nội dung không đổi).
 3. Số câu thật từng nấc ở [`pool-sizes.json`](pool-sizes.json) để Claude chỉnh `poolEstimate` trong config.
 4. Thử staging trên máy thật rồi mới quyết production (gom vào đợt đẩy production một lần/ngày).
