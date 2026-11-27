@@ -13,11 +13,13 @@ Thư mục này đã gom mã nguồn GitHub vào `game/`, giữ các bản tài 
 | Tổng quan sản phẩm, luật chơi | [Product](docs/product/overview.md), [gameplay](docs/product/gameplay.md) |
 | Luyện tập đã chốt | [Practice](docs/product/practice.md) |
 | Leo Tháp/Cháy Não đang thiết kế | [Open mechanics](docs/product/open-mechanics.md) |
+| Giữ chân tầng 2–3 (Draft) | [Học Hành: spec cơ chế](docs/product/hoc-hanh-spec.md), [Bản đồ luyện tập theo màn](docs/product/practice-map-draft.md), [đề xuất ban đầu](docs/product/retention-journey-proposal-draft.md) |
 | Code, nhánh, môi trường | [Source map](docs/engineering/source-map.md) |
 | Staging | [Release state](docs/engineering/releases.md) |
 | Tracking và phân tích số liệu | [Analytics](docs/analytics/README.md) |
 | Thiết kế, Figma, prototype | [Design](docs/design/README.md) |
 | Growth, kênh phân phối, TikTok effect | [Growth](docs/growth/README.md) |
+| Viết/phân tích content Threads | [Framework làm content](docs/growth/content-framework.md) |
 | Nghiên cứu người chơi | [Research](docs/research/README.md) |
 | Tìm chat/file cũ, độ phủ lần gom | [Sources](docs/sources/README.md) |
 | Quyết định và lý do | [Decision log](docs/decisions/README.md) |
@@ -46,3 +48,4 @@ Mở chat mới trong Project và giao việc cụ thể. Ví dụ:
 - Chưa đọc toàn bộ lịch sử từng chat, toàn bộ Google Sheets hoặc mọi file thiết kế gốc. Độ phủ chi tiết ở Sources.
 
 Thư mục chứa context nội bộ và đường dẫn nguồn riêng tư; việc gom này không publish hoặc upload các tài liệu lên dịch vụ khác.
+# nhamnhanh
