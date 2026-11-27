@@ -1,0 +1,72 @@
+[
+  {
+    "phase": "RUN_EXPO_DOCTOR",
+    "marker": "START_PHASE"
+  },
+  {
+    "phase": "RUN_EXPO_DOCTOR",
+    "marker": "END_PHASE",
+    "result": "warning",
+    "durationMs": 2755
+  },
+  {
+    "phase": "PREBUILD",
+    "marker": "START_PHASE"
+  },
+  {
+    "phase": "PREBUILD",
+    "marker": "END_PHASE",
+    "result": "success",
+    "durationMs": 1435
+  },
+  {
+    "phase": "INSTALL_PODS",
+    "marker": "START_PHASE"
+  },
+  {
+    "phase": "INSTALL_PODS",
+    "marker": "END_PHASE",
+    "result": "success",
+    "durationMs": 39393
+  },
+  {
+    "phase": "EAGER_BUNDLE",
+    "marker": "START_PHASE"
+  },
+  {
+    "phase": "EAGER_BUNDLE",
+    "marker": "END_PHASE",
+    "result": "success",
+    "durationMs": 7859
+  },
+  {
+    "phase": "RUN_FASTLANE",
+    "marker": "START_PHASE"
+  },
+  {
+    "phase": "RUN_FASTLANE",
+    "marker": "END_PHASE",
+    "result": "success",
+    "durationMs": 195095
+  },
+  {
+    "phase": "UPLOAD_APPLICATION_ARCHIVE",
+    "marker": "START_PHASE"
+  },
+  {
+    "phase": "UPLOAD_APPLICATION_ARCHIVE",
+    "marker": "END_PHASE",
+    "result": "success",
+    "durationMs": 3468
+  },
+  {
+    "phase": "ON_BUILD_SUCCESS_HOOK",
+    "marker": "START_PHASE"
+  },
+  {
+    "phase": "ON_BUILD_SUCCESS_HOOK",
+    "marker": "END_PHASE",
+    "result": "success",
+    "durationMs": 0
+  }
+]

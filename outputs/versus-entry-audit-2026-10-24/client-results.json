@@ -1,0 +1,44 @@
+{
+  "at": "2026-10-24T15:53:24.013Z",
+  "source": "a500a2f",
+  "results": [
+    {
+      "label": "initial socket handshake timeout disables automatic retry",
+      "confirmed": true,
+      "status": "offline",
+      "socketsAfter60s": 1
+    },
+    {
+      "label": "early close does retry, unlike handshake timeout",
+      "confirmed": true,
+      "sockets": 2
+    },
+    {
+      "label": "visitor storage promise can block before socket and before any deadline",
+      "confirmed": true,
+      "statusAfter60s": "connecting",
+      "sockets": 0,
+      "timers": 0
+    },
+    {
+      "label": "create sent but ack lost: reconnect does not replay intent",
+      "confirmed": true,
+      "status": "online",
+      "createReplayed": false,
+      "room": null
+    },
+    {
+      "label": "room connection drop discards room and does not rejoin after automatic reconnect",
+      "confirmed": true,
+      "roomAfterReconnect": null,
+      "rejoined": false
+    },
+    {
+      "label": "lost create ack without close has no request timeout",
+      "confirmed": true,
+      "statusAfter60s": "online",
+      "room": null,
+      "requestDeadlines": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "bb13658",
+  "priorFullRegression": "158/158 on9fc984b; unchanged backup/engine code",
+  "targeted": [
+    "analytics lifecycle",
+    "analytics HTTP and real CLI",
+    "hardening",
+    "server TypeScript"
+  ],
+  "targetedPass": true,
+  "linuxCI": "https://github.com/vuaquochuy-ops/nham-nhanh-giai-doan-1/actions/runs/42245784884",
+  "linuxSuccess": true,
+  "productionPlayerSnapshotDownloadedForTest": false,
+  "linuxMainCI": "https://github.com/vuaquochuy-ops/nham-nhanh-giai-doan-1/actions/runs/42247081212",
+  "productionDeployment": "f2b23697-98ec-4d05-8029-028c4a1eb3cb",
+  "productionVerifiedAtVN": "2026-11-06T22:56:57+07:00",
+  "productionRuntimePass": true,
+  "stagingSource": "e67b08f",
+  "expoDoctorBaselineFailure": "20/21; expo, expo-asset, expo-constants, expo-sharing patch mismatches"
+}

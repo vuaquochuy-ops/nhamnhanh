@@ -1,0 +1,100 @@
+{
+  "status": "Draft browser preview, not native QA",
+  "sourceHead": "c3655ba31608e6eaa12aec21335c6f19bcc860b2",
+  "sourceHashes": {
+    "src/native/NativeHomeScreen.tsx": "a544d6bbb2e4a3e2567d57893c45f216a15fe9be09d4d6de82de0d9719a3a0b6",
+    "src/components/ResearchCard.tsx": "459b6139f370644726c8011cd9c6e8a258c1a0f66ad886e7c6f37906795e060c"
+  },
+  "layouts": {
+    "thumb-first": {
+      "selfContained": true,
+      "javascript": false,
+      "lines": 51,
+      "at320": {
+        "viewportWidth": 320,
+        "scrollWidth": 320,
+        "smallTargets": [],
+        "cta": {
+          "y": 429,
+          "height": 56
+        },
+        "contentCanScroll": true
+      }
+    },
+    "open-paper": {
+      "selfContained": true,
+      "javascript": false,
+      "lines": 34,
+      "at320": {
+        "viewportWidth": 320,
+        "scrollWidth": 320,
+        "smallTargets": [],
+        "cta": {
+          "y": 341.82,
+          "height": 54
+        },
+        "contentCanScroll": true
+      }
+    },
+    "journey-first": {
+      "selfContained": true,
+      "javascript": false,
+      "lines": 37,
+      "at320": {
+        "viewportWidth": 320,
+        "scrollWidth": 320,
+        "smallTargets": [],
+        "cta": {
+          "y": 422.02,
+          "height": 52
+        },
+        "contentCanScroll": true
+      }
+    }
+  },
+  "browser": "in-app browser",
+  "sizes": [
+    "390x844",
+    "320x568"
+  ],
+  "prototypeOnly": true,
+  "detector": {
+    "warnings": 0,
+    "advisories": [
+      {
+        "antipattern": "codex-grid-background",
+        "name": "Decorative grid-line background",
+        "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+        "severity": "advisory",
+        "category": "slop",
+        "file": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/impeccable-home-redesign-2026-10-29/.impeccable/mocks/decision/thumb-first.html",
+        "line": 0,
+        "snippet": "two-axis grid-line gradient background",
+        "advisory": true
+      },
+      {
+        "antipattern": "codex-grid-background",
+        "name": "Decorative grid-line background",
+        "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+        "severity": "advisory",
+        "category": "slop",
+        "file": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/impeccable-home-redesign-2026-10-29/.impeccable/mocks/decision/open-paper.html",
+        "line": 0,
+        "snippet": "two-axis grid-line gradient background",
+        "advisory": true
+      },
+      {
+        "antipattern": "codex-grid-background",
+        "name": "Decorative grid-line background",
+        "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+        "severity": "advisory",
+        "category": "slop",
+        "file": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/impeccable-home-redesign-2026-10-29/.impeccable/mocks/decision/journey-first.html",
+        "line": 0,
+        "snippet": "two-axis grid-line gradient background",
+        "advisory": true
+      }
+    ],
+    "gridDecision": "Preserved explicitly requested notebook grid; advisory does not override user constraint."
+  }
+}

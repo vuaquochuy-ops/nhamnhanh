@@ -1,0 +1,29 @@
+verify	Run npx --yes expo-doctor	﻿2026-11-06T08:15:25.7416622Z ##[group]Run npx --yes expo-doctor
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:25.7416931Z ^[[36;1mnpx --yes expo-doctor^[[0m
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:25.7433899Z shell: /usr/bin/bash -e {0}
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:25.7434046Z ##[endgroup]
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:26.6300383Z Running 21 checks on your project...
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1940951Z 20/21 checks passed. 1 checks failed. Possible issues detected:
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1941842Z Use the --verbose flag to see more details about passed checks.
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1942258Z 
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1942940Z ✖ Check that packages match versions required by installed Expo SDK
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1943365Z 
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1943661Z 🔧 Patch version mismatches
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1944033Z 1 check failed, indicating possible issues with the project.
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1944490Z package         expected  found    
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1946288Z expo            ~57.0.32  57.0.30  
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1946754Z expo-asset      ~57.0.21  57.0.20  
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1947126Z expo-constants  ~57.0.23  57.0.22  
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1947570Z expo-sharing    ~57.0.25  57.0.23  
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1947832Z 
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1948018Z Changelogs:
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.1948602Z - expo-asset → https://github.com/expo/expo/blob/sdk-57/packages/expo-asset/CHANGELOG.md
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3258779Z - expo-constants → https://github.com/expo/expo/blob/sdk-57/packages/expo-constants/CHANGELOG.md
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3259443Z - expo-sharing → https://github.com/expo/expo/blob/sdk-57/packages/expo-sharing/CHANGELOG.md
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3259717Z 
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3259886Z 4 packages out of date.
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3260072Z Advice:
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3260396Z Use 'npx expo install --check' to review and upgrade your dependencies.
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3261023Z To ignore specific packages, add them to "expo.install.exclude" in package.json. Learn more: https://expo.fyi/dependency-validation
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3261403Z 
+verify	Run npx --yes expo-doctor	2026-11-06T08:15:29.3413929Z ##[error]Process completed with exit code 1.

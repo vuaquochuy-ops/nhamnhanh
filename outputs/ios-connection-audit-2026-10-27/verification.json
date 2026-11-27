@@ -1,0 +1,53 @@
+{
+  "atVN": "2026-10-27T18:02:47.602478+07:00",
+  "source": "8f9db85e761d3c2b4cb9677da8d6db07ef2dae08",
+  "designSourceWeb": "a99651e",
+  "designSourceNative": "8f9db85",
+  "components": [
+    {
+      "path": "src/components/VersusResultHero.tsx",
+      "sameAsClaudeNative": true,
+      "sha256": "7f72e9dfdb8c684ebb03a6261fbe853fd8505c09291d315b6e0f76cc8aebb50e"
+    },
+    {
+      "path": "src/components/VersusResultParts.tsx",
+      "sameAsClaudeNative": true,
+      "sha256": "23ae8f79f30111410d112042ddcea4b58ceb4f70d6cf86f9c71b72386b801119"
+    },
+    {
+      "path": "src/components/useNativeMotion.tsx",
+      "sameAsClaudeNative": true,
+      "sha256": "74dffe6d2e22e66e5543663d78e3af549ac2d01b95b88bdf46bc73cff9f5b459"
+    },
+    {
+      "path": "src/components/resultSounds.ts",
+      "sameAsClaudeNative": true,
+      "sha256": "a6b0b02155a79d871b9d2ffa37537070cdd463d8196ef619a675bbfec057c218"
+    },
+    {
+      "path": "src/group/GroupResults.tsx",
+      "sameAsClaudeNative": true,
+      "sha256": "c85e0b9b816f03e88b41c54fd311a4b92264088d26ec95e39f63317208fb5b7d"
+    },
+    {
+      "path": "src/screens/versus/RoomView.tsx",
+      "sameAsClaudeNative": true,
+      "sha256": "6df544105f9d0334eaaa0aeabf692d163c87fad870863560135880ab4ac9ed4d"
+    }
+  ],
+  "binaryContainsNewMotion": true,
+  "binaryContainsGroupRaceBoard": true,
+  "deviceVisualResultAcceptance": "pending",
+  "network": {
+    "webStatic": "200, 0.318s",
+    "appleControl": "200, 0.489s",
+    "directBackendHealth": "0 bytes, timeout 10s and 15s",
+    "directBackendMe": "read timeout 15s",
+    "webProxyMe": "0 bytes, timeout 10s and 15s",
+    "webProxyTrainingHub": "read timeout 15s"
+  },
+  "githubMain": "51577a9",
+  "githubDeploymentStatus": "success at 17:04VN, not proof of current runtime health",
+  "railwayDashboard": "blocked by CUA local browser disabled; no alternative UI automation attempted",
+  "mutations": "none; no app code changes/rebuild/redeploy"
+}

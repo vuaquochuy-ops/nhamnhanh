@@ -1,0 +1,47 @@
+{
+  "status": "local prototype; scoped browser checks complete; user review pending",
+  "hubBranch": "main",
+  "hubHead": "962ba190134c01d267e9232a84b1211482688934",
+  "tests": 242,
+  "newCoverage": {
+    "scopes": [
+      "C7",
+      "C8",
+      "C9",
+      "C9a",
+      "C10",
+      "C11",
+      "C12-add",
+      "C12-chain",
+      "C13",
+      "C14"
+    ],
+    "sourceFacts": 420,
+    "acceptedStepStates": 1099,
+    "rateScopes": [
+      "P1-10",
+      "P1-50",
+      "P2-25",
+      "P2-75",
+      "P2-20",
+      "P3",
+      "P4-5",
+      "P4-15",
+      "P5",
+      "P6-up",
+      "P6-down",
+      "P7"
+    ],
+    "rateExamples": 468
+  },
+  "unchangedSources": {
+    "src/library/engine.js": "81310222778671f4f0eb07d5d4cc75685a5222213b3a24fbeb23fa23fe4f6800",
+    "public/learning-library.json": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+  },
+  "builtAssets": [
+    "library-DmBfF2Fd.js",
+    "library-BH-MB0CE.css"
+  ],
+  "deployment": "none",
+  "browserLimit": "Work settings disabled browser access at the final C7 correction check; viewport reset/tab close unavailable."
+}

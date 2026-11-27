@@ -1,0 +1,248 @@
+PASS test
+FAIL test:hardening
+(node:14140) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:14142) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/group-lobby-web-20261104/server/hardeningtest.ts:24:2) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:survival
+PASS test:group
+PASS test:accounts
+PASS test:recovery
+PASS test:feedback
+PASS test:skills
+PASS test:rating
+PASS test:research
+PASS test:analytics
+PASS test:input
+PASS test:input-net
+PASS test:guest
+PASS test:queue
+PASS test:survey
+PASS test:survey-client
+PASS test:temple
+PASS test:password-reset
+PASS test:feel
+PASS test:engagement
+PASS test:versus-history
+PASS test:versus-results
+FAIL test:report-performance
+✓ 231000 sự kiện / 28000 ván: báo cáo đầy đủ 11193 ms; tỷ số, cohort, lọc và dữ liệu giữ nguyên
+(node:14678) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Phễu mới mất 20858 ms, vượt ngân sách 19445 ms cho 7000 người.
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/group-lobby-web-20261104/server/reportperformancetest.ts:71:1)
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:691:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:report-optimization
+PASS test:report-events
+PASS test:activation
+PASS test:activation-client
+PASS test:manual-recovery
+PASS test:return-survey
+PASS test:mastery
+PASS test:sprint-result
+PASS test:sprint-result-client
+PASS test:questions
+PASS test:question-tickets
+PASS test:question-net
+PASS test:mastery-tracking
+PASS test:mastery-tracking-client
+PASS test:delete-account
+PASS test:sprint-entry-client
+PASS test:native-client
+PASS test:native-audio
+PASS test:library-measure
+PASS test:library-measure-client
+PASS test:library-measure-net
+PASS test:audio-preferences
+PASS test:throne-share-client
+PASS test:group-throne
+PASS test:group-session
+PASS test:group-session-net
+PASS test:group-tracking-client
+PASS test:group-persistence
+PASS test:versus-combat
+PASS test:versus-combat-net
+PASS test:versus-entry-client
+PASS test:versus-entry-net
+PASS test:versus-client
+PASS test:group-feedback-client
+FAIL test:group-connection-client
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/music/music-d.wav
+
+    ../src/audio/music.ts:20:10:
+      20 │   require('../../assets/music/music-d.wav'),
+         ╵           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/music/music-c.wav
+
+    ../src/audio/music.ts:19:10:
+      19 │   require('../../assets/music/music-c.wav'),
+         ╵           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/music/music-a.wav
+
+    ../src/audio/music.ts:17:10:
+      17 │   require('../../assets/music/music-a.wav'),
+         ╵           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/music/music-b.wav
+
+    ../src/audio/music.ts:18:10:
+      18 │   require('../../assets/music/music-b.wav'),
+         ╵           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] Expected "from" but found "{"
+
+    ../../../game-ios/node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12:
+      13 │ import type {HostComponent} from '../../src/private/types/HostComp...
+         │             ^
+         ╵             from
+
+Error: Build failed with 5 errors:
+../../../game-ios/node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12: ERROR: Expected "from" but found "{"
+../src/audio/music.ts:17:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-a.wav
+../src/audio/music.ts:18:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-b.wav
+../src/audio/music.ts:19:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-c.wav
+../src/audio/music.ts:20:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-d.wav
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:duel-feedback
+PASS test:versus-pairs
+PASS test:versus-pairs-net
+PASS test:tower
+PASS test:tower-net
+PASS test:tower-tracking
+PASS test:tower-client
+PASS test:tower-report-v2
+PASS test:tower-report-performance
+PASS test:tower-screen-qa
+PASS test:i18n
+PASS test:language-account
+PASS test:copy
+PASS test:i18n-ui
+PASS test:link-entry
+PASS test:safety
+PASS test:safety-net
+PASS test:safety-client
+PASS test:practice
+PASS test:practice-client
+PASS test:practice-screen
+PASS test:practice-history
+PASS test:server-package
+PASS test:practice-cache
+PASS test:practice-performance
+PASS test:account-session-client
+PASS test:auth-feedback-client
+PASS test:connection-timing
+PASS test:practice-tracking-client
+PASS test:practice-tracking
+PASS test:training
+PASS test:training-net
+PASS test:training-fixtures
+PASS test:training-explanations
+PASS test:training-journey
+PASS test:training-blitz
+PASS test:training-library
+PASS test:training-blitz-net
+PASS test:training-tower-net
+PASS test:training-tower
+PASS test:training-library-target
+PASS test:training-library-evidence
+PASS test:training-library-context
+PASS test:training-library-context-net
+PASS test:training-library-policy
+PASS test:training-library-policy-net
+PASS test:training-library-policy-ui
+PASS test:training-connection-client
+PASS test:training-connection-net
+PASS test:training-production
+PASS test:training-history
+PASS test:history-query-performance
+PASS test:training-feature-client
+PASS test:training-operations
+PASS test:training-operations-net
+PASS test:training-operation-retry
+PASS test:training-operation-hub
+PASS test:training-operation-presentation
+PASS test:training-operation-goals
+PASS test:training-operation-flow
+PASS test:training-operation-review
+PASS test:training-library-v2
+PASS test:training-library-logic-fixes
+PASS test:training-library-batch
+PASS test:training-library-v2-net
+PASS test:training-library-journal
+PASS test:training-journal-client
+PASS test:report-cache
+PASS test:report-cache-net
+PASS test:report-cache-client
+PASS test:sixseven-client
+PASS test:sixseven-audio
+PASS test:sixseven-visual
+PASS test:solo-result
+PASS test:solo-result-client
+PASS test:sprint-leaderboard
+PASS test:sprint-leaderboard-client
+PASS test:escape
+PASS test:escape-client
+PASS test:auth-policy
+PASS test:auth-flow
+PASS test:auth-prompt
+PASS test:account-mail
+PASS test:homescreen
+PASS test:homescreen-client
+PASS test:homescreen-http
+PASS test:homescreen-guide
+PASS test:channel-tracking
+PASS test:versus-invite-pair
+PASS test:versus-invite-client
+PASS test:versus-invite-net
+PASS test:practice-localization
+PASS test:result-prompt-budget
+PASS test:group-lobby
+PASS test:group-copy
+Các test chưa qua: test:hardening, test:report-performance, test:group-connection-client

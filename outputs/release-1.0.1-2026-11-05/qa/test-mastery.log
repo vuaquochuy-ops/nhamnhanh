@@ -1,0 +1,5 @@
+{"event":"account_request","requestId":"s02af2b1ae512c767","at":1793880729292,"status":200,"outcome":"finished","totalMs":0.28,"stages":{"session":0.06,"preferences":0.03,"records":0.06,"rating":0.03,"serialize":0.01}}
+{"event":"account_request","requestId":"s5d55a95e3e0aec0e","at":1793880729306,"status":200,"outcome":"finished","totalMs":0.23,"stages":{"session":0.04,"preferences":0.03,"records":0.06,"rating":0.04,"serialize":0.01}}
+✓ 5 bậc: cấu trúc 15/12/9/6, mốc 45/49/53/55/60, migration v1/v2→v3, replay v1/v2, PB/hoàn thành tách phiên bản, replay sai, giữ bậc 1, hai trong ba, bỏ dở, chống giả bậc, idempotent, khách→tài khoản, cô lập bảng/NQ, baseline và ván đầu
+(node:56115) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

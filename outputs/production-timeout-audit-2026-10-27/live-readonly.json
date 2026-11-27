@@ -1,0 +1,217 @@
+[
+  {
+    "atVN": "2026-10-27T20:49:02.329772+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+    "status": 200,
+    "timing": null,
+    "database": {
+      "ready": true,
+      "writable": true,
+      "error": null,
+      "eventLoopMaxMs": 4782
+    },
+    "ok": true,
+    "rules": null,
+    "elapsedMs": 399.62
+  },
+  {
+    "atVN": "2026-10-27T20:49:02.330041+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.15, auth;dur=0.08, body;dur=0.03, history;dur=23.45, state;dur=0.06, selection;dur=0.87, serialize;dur=0.08, total;dur=24.73",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 427.85
+  },
+  {
+    "atVN": "2026-10-27T20:49:02.330299+07:00",
+    "url": "https://nham-nhanh.vercel.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.14, auth;dur=0.08, body;dur=0.02, history;dur=21.08, state;dur=0.05, selection;dur=0.72, serialize;dur=0.07, total;dur=22.17",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 1200.21
+  },
+  {
+    "atVN": "2026-10-27T20:49:06.535788+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+    "status": 200,
+    "timing": null,
+    "database": {
+      "ready": true,
+      "writable": true,
+      "error": null,
+      "eventLoopMaxMs": 4782
+    },
+    "ok": true,
+    "rules": null,
+    "elapsedMs": 303.31
+  },
+  {
+    "atVN": "2026-10-27T20:49:06.535906+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.2, auth;dur=0.19, body;dur=0.03, history;dur=0.14, state;dur=0.02, selection;dur=0.97, serialize;dur=0.11, total;dur=1.67",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 312.13
+  },
+  {
+    "atVN": "2026-10-27T20:49:06.536067+07:00",
+    "url": "https://nham-nhanh.vercel.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.11, auth;dur=0.07, body;dur=0.02, history;dur=20.41, state;dur=0.05, selection;dur=1.08, serialize;dur=0.08, total;dur=21.85",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 4301.0
+  },
+  {
+    "atVN": "2026-10-27T20:49:13.842134+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+    "status": 200,
+    "timing": null,
+    "database": {
+      "ready": true,
+      "writable": true,
+      "error": null,
+      "eventLoopMaxMs": 4782
+    },
+    "ok": true,
+    "rules": null,
+    "elapsedMs": 261.29
+  },
+  {
+    "atVN": "2026-10-27T20:49:13.842452+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.22, auth;dur=0.23, body;dur=0.03, history;dur=0.17, state;dur=0.02, selection;dur=0.75, serialize;dur=0.06, total;dur=1.50",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 261.07
+  },
+  {
+    "atVN": "2026-10-27T20:49:13.842759+07:00",
+    "url": "https://nham-nhanh.vercel.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.11, auth;dur=0.07, body;dur=0.02, history;dur=19.34, state;dur=0.09, selection;dur=0.83, serialize;dur=0.07, total;dur=20.55",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 2250.94
+  },
+  {
+    "atVN": "2026-10-27T20:49:19.095482+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+    "status": 200,
+    "timing": null,
+    "database": {
+      "ready": true,
+      "writable": true,
+      "error": null,
+      "eventLoopMaxMs": 4782
+    },
+    "ok": true,
+    "rules": null,
+    "elapsedMs": 436.06
+  },
+  {
+    "atVN": "2026-10-27T20:49:19.095898+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.11, auth;dur=0.11, body;dur=0.02, history;dur=0.11, state;dur=0.02, selection;dur=0.71, serialize;dur=0.06, total;dur=1.16",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 435.52
+  },
+  {
+    "atVN": "2026-10-27T20:49:19.096379+07:00",
+    "url": "https://nham-nhanh.vercel.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.13, auth;dur=0.09, body;dur=0.03, history;dur=19.08, state;dur=0.05, selection;dur=1.44, serialize;dur=0.07, total;dur=20.91",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 794.42
+  },
+  {
+    "atVN": "2026-10-27T20:49:22.895184+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+    "status": 200,
+    "timing": null,
+    "database": {
+      "ready": true,
+      "writable": true,
+      "error": null,
+      "eventLoopMaxMs": 4782
+    },
+    "ok": true,
+    "rules": null,
+    "elapsedMs": 280.0
+  },
+  {
+    "atVN": "2026-10-27T20:49:22.895435+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.1, auth;dur=0.14, body;dur=0.02, history;dur=0.11, state;dur=0.02, selection;dur=0.68, serialize;dur=0.05, total;dur=1.12",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 290.69
+  },
+  {
+    "atVN": "2026-10-27T20:49:22.895940+07:00",
+    "url": "https://nham-nhanh.vercel.app/api/training?hub=1&view=library-v2",
+    "status": 200,
+    "timing": "session;dur=0.11, auth;dur=0.08, body;dur=0.03, history;dur=22.05, state;dur=0.07, selection;dur=0.78, serialize;dur=0.08, total;dur=23.23",
+    "keys": [
+      "environment",
+      "libraryHome",
+      "libraryV2"
+    ],
+    "environment": "production",
+    "hasLibraryHome": true,
+    "elapsedMs": 669.39
+  }
+]

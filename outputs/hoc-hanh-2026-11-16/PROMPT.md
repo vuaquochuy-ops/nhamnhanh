@@ -62,6 +62,7 @@
 ## 6. Client
 
 - Home (cờ bật): dòng Luyện tập chia **Học Hành 3/4 + Luyện tập 1/4**; ô Học Hành ghi chặng + màn đang đến. Giữ đường vào Luyện tập như cũ.
+  - Nếu `HomePracticeRow` (PROMPT sắp lại Home 16/11, `outputs/home-redesign-2026-11-16/PROMPT.md`) đã có trên staging: chỉ truyền ô Học Hành vào prop `learn`, không dựng dòng riêng.
 - Màn bản đồ theo hướng "bậc thang thẻ" đã duyệt (thẻ ghi phép tính ví dụ, Thành thạo/Tốc độ, điểm bút đỏ; chỉ mở chi tiết chặng đang học + chặng kế; đầu màn hình chỉ nói mục tiêu gần). Dùng `name`/`example`/`gradeLabel` từ config.
 - Thẻ màn: Chơi; "Xem cách làm" (màn đơn) theo spec §7; nhãn "Dạng mới" lần đầu gặp dạng; chưa đạt 2 lần liên tiếp thì gợi ý nhẹ.
 - Màn chơi theo spec §3 mục 8 và mẫu `outputs/hoc-hanh-2026-11-16/ui.html`: tái dùng thành phần màn chơi sẵn có (`QuestionBoard`, `NumPad`, `Countdown`, nút Chơi lại), thêm **thanh đúng/trượt N ô có mốc 8 đạt · 9 · 10** (xanh từ trái, đỏ từ phải; mốc tô vàng khi giữ được, gạch khi mất) và dùng **thanh tốc độ của chế độ thường** (`SPEED_TIERS`: Thần đồng/Cấp 3/Cấp 2/NGU) với độ dài = `mocCau`; chạm NGU → câu trượt, tự sang câu mới. Không có phạt giây.

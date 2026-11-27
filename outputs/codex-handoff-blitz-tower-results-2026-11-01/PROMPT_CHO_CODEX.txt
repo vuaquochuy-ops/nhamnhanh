@@ -1,0 +1,10 @@
+Triển khai màn kết quả mới cho Cháy Não và Leo Tháp (web) của Nhẩm Nhanh, theo cùng khung màn kết quả Nước Rút đã phát hành.
+
+Làm SAU khi xong đợt phát hành production Nước Rút + hiệu ứng 67 đang chạy. Bắt đầu từ origin/main mới nhất sau đợt đó; không sửa cùng file với nhánh bảng xếp hạng nếu đang làm song song.
+
+Đọc CODEX_BRIEF.md trong gói này trước. Nếu dùng workspace local, file ở:
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/codex-handoff-blitz-tower-results-2026-11-01/CODEX_BRIEF.md
+
+Tôi đã chốt: Cháy Não giữ danh hiệu lớp, câu khịa dùng bộ Nước Rút (riêng "Ủa, cháy ngược à?"), mục tiêu nói bằng số câu. Leo Tháp giữ Điểm làm số lớn, ô "Leo tới · Tầng N" + tên tầng, dòng "Hết 3 tim vì…", bộ 11 câu khịa riêng trong brief. Cả hai có vị trí so với người chơi khác (tính cả khách lẫn tài khoản, làm y như Nước Rút) và hai mục tiêu sát nút Chơi lại. Prototype mẫu: index.html trong gói.
+
+Không được làm màn kết quả chậm đi. Đưa lên staging trước để tôi xem. Chưa push main/deploy production khi tôi chưa ra lệnh riêng. Không đổi luật/điểm/dữ liệu người chơi.

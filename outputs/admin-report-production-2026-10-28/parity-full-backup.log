@@ -1,0 +1,7 @@
+(node:18142) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"side":"before","case":"full-backup-all","ms":28716,"bytes":4184272}
+{"side":"before","case":"full-backup-current-day","ms":18841,"bytes":941779}
+{"side":"after","case":"full-backup-all","ms":22274,"bytes":4184272}
+{"side":"after","case":"full-backup-current-day","ms":15326,"bytes":941779}
+{"pass":true,"cases":2,"databaseUnchanged":true}

@@ -1,0 +1,21 @@
+{
+  "observed_vn": "2026-11-04 23:37",
+  "source": "Railway Log Explorer UI, Last 15 min, current deployment only",
+  "filter": "@deployment:d05c6b48-cdcf-4cc0-baf0-e8c8c900672c AND (@level:error OR @status:500 OR @status:502 OR @status:503 OR @status:504)",
+  "matches": [
+    {
+      "at_vn": "23:28:42.757",
+      "message": "Node SQLite ExperimentalWarning plus trace-warnings help"
+    },
+    {
+      "at_vn": "23:32:09.103",
+      "kind": "research-cache",
+      "reason": "memory",
+      "heapMiB": 2048,
+      "elapsedMs": 206270,
+      "signal": "SIGABRT"
+    }
+  ],
+  "matchingLoginOrRedeemErrors": 0,
+  "limitation": "Application log query, not total HTTP request population. Memory failure also observed before rollout at 23:13:29 VN. Health sampling remains separate."
+}

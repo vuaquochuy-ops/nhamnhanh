@@ -1,0 +1,589 @@
+{
+  "scope": "Approved Sprint learning paths and free practice; not unfinished Blitz/Tower selectors",
+  "historicalSources": "21/22 October content snapshots; no fresh player analysis or newly calibrated benchmark",
+  "domains": 29,
+  "stages": 48,
+  "types": 146,
+  "speedConfigured": 2,
+  "missingSpeedConfigurations": 27,
+  "items": [
+    {
+      "skill": "C1",
+      "title": "Cộng trong 20",
+      "stages": [
+        {
+          "title": "Cộng hai số một chữ số",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Bù cho đủ 10, rồi cộng phần còn lại."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 28,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C2",
+      "title": "Cộng thêm số nhỏ",
+      "stages": [
+        {
+          "title": "Giữ chục, cộng đơn vị",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Giữ hàng chục, cộng thêm phần đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 252,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C3",
+      "title": "Cộng qua hàng chục",
+      "stages": [
+        {
+          "title": "Kết quả dưới 100",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Cộng cho tròn chục, rồi cộng phần còn lại."
+        },
+        {
+          "title": "Kết quả từ 100",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Cộng cho tròn chục, rồi cộng phần còn lại."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 387,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C4",
+      "title": "Trừ qua hàng chục",
+      "stages": [
+        {
+          "title": "Bớt qua một chục",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Bớt cho tròn chục, rồi bớt phần còn lại."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 396,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C5",
+      "title": "Cộng hai số không nhớ",
+      "stages": [
+        {
+          "title": "Cộng chục và đơn vị",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Cộng hàng chục trước, rồi cộng đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 656,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C5a",
+      "title": "Trừ hai số không mượn",
+      "stages": [
+        {
+          "title": "Trừ chục và đơn vị",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Trừ hàng chục trước, rồi trừ đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 1540,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "stages": [
+        {
+          "title": "Cộng có nhớ",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 345,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C6",
+      "title": "Cộng hai số có nhớ",
+      "stages": [
+        {
+          "title": "Kết quả dưới 100",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị."
+        },
+        {
+          "title": "Kết quả từ 100",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 1845,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C7",
+      "title": "Trừ hai số có mượn",
+      "stages": [
+        {
+          "title": "Trừ có mượn",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Trừ phần chục, rồi bớt phần đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 1620,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "C8",
+      "title": "Cộng qua hàng trăm",
+      "stages": [
+        {
+          "title": "Cộng chưa qua trăm",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị."
+        },
+        {
+          "title": "Cộng qua trăm",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": true,
+      "finiteRawQuestions": 32400,
+      "speedGap": null
+    },
+    {
+      "skill": "C9",
+      "title": "Trừ qua hàng trăm",
+      "stages": [
+        {
+          "title": "Trừ chưa qua trăm",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Trừ phần chục trước, rồi trừ phần đơn vị."
+        },
+        {
+          "title": "Trừ qua trăm",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Trừ phần chục trước, rồi trừ phần đơn vị."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 32400,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "M1",
+      "title": "Bảng nhân 2–5",
+      "stages": [
+        {
+          "title": "Nhân với 2, 3, 4, 5",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Nhân 2 là gấp đôi; nhân 3 là gấp đôi rồi cộng thêm; nhân 4 là gấp đôi hai lần; nhân 5 là lấy nửa của nhân 10."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 26,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "M2",
+      "title": "Bảng nhân 6–9",
+      "stages": [
+        {
+          "title": "Nhân với 6, 7, 8, 9",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Nhân 6 là nhân 5 rồi cộng thêm; nhân 7 là nhân 5 cộng nhân 2; nhân 8 là gấp đôi ba lần; nhân 9 là nhân 10 rồi bớt đi một lần."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 22,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "stages": [
+        {
+          "title": "Nhân với 2, 3, 4",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Nhân phần chục và phần đơn vị, rồi cộng hai kết quả đúng giá trị hàng."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 29,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "M4",
+      "title": "Nhân 11",
+      "stages": [
+        {
+          "title": "Nhân 11 không nhớ",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Nhân với 10, rồi cộng thêm chính số đó."
+        },
+        {
+          "title": "Nhân 11 có nhớ",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Nhân với 10, rồi cộng thêm chính số đó."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 79,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "M4a",
+      "title": "Nhân số nhỏ với 3 hoặc 4",
+      "stages": [
+        {
+          "title": "Nhân với 3 hoặc 4",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Tách hàng chục và đơn vị để nhân."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 39,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "M5",
+      "title": "Nhân 25 và nhân 5",
+      "stages": [
+        {
+          "title": "Nhân 25 thuận tính",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Chia đôi hai lần rồi nhân 100."
+        },
+        {
+          "title": "Nhân 25 với số còn lại",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Chia đôi hai lần rồi nhân 100."
+        },
+        {
+          "title": "Nhân 5 thuận tính",
+          "requiredTypes": 1,
+          "kind": "distinct_types",
+          "method": "Chia đôi rồi nhân 10."
+        },
+        {
+          "title": "Nhân 5 với số còn lại",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Chia đôi rồi nhân 10."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 471,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "stages": [
+        {
+          "title": "Nhân và giữ số nhớ",
+          "requiredTypes": 6,
+          "kind": "distinct_types",
+          "method": "Nhân phần chục và phần đơn vị, rồi cộng lại."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 477,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "D1",
+      "title": "Chia cho 2–5",
+      "stages": [
+        {
+          "title": "Chia theo bảng 2–5",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Dùng phép nhân ngược để tìm thương."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 28,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "D2",
+      "title": "Chia cho 6–9",
+      "stages": [
+        {
+          "title": "Chia theo bảng 6–9",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Dùng phép nhân ngược để tìm thương."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 28,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "P1",
+      "title": "10% và 50%",
+      "stages": [
+        {
+          "title": "Tìm 10%",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "10% là một phần mười: chia số đó cho 10."
+        },
+        {
+          "title": "50% thuận tính",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "50% là một nửa: chia số đó cho 2."
+        },
+        {
+          "title": "50% với số còn lại",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "50% là một nửa: chia số đó cho 2."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 338,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "P2",
+      "title": "Phần trăm",
+      "stages": [
+        {
+          "title": "25% thuận tính",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Chia số đó cho 4. Có thể chia đôi hai lần."
+        },
+        {
+          "title": "25% với các số còn lại",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Chia đôi hai lần, giữ kết quả lần chia đầu."
+        },
+        {
+          "title": "75% thuận tính",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Tìm 25% trước, rồi nhân kết quả với 3."
+        },
+        {
+          "title": "75% với các số còn lại",
+          "requiredTypes": 6,
+          "kind": "distinct_types",
+          "method": "Tìm 25% trước, rồi nhân kết quả với 3."
+        },
+        {
+          "title": "20% số tận cùng 0",
+          "requiredTypes": 6,
+          "kind": "distinct_types",
+          "method": "Tìm 10% rồi nhân kết quả với 2."
+        },
+        {
+          "title": "20% số tận cùng 5",
+          "requiredTypes": 6,
+          "kind": "distinct_types",
+          "method": "Gấp đôi số đó, rồi chia cho 10."
+        },
+        {
+          "title": "Trộn các tỷ lệ",
+          "requiredTypes": 0,
+          "kind": "fixed_batch",
+          "method": "Trộn 25%, 75% và 20%. Tự nhẩm cả câu."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": true,
+      "finiteRawQuestions": 269,
+      "speedGap": null
+    },
+    {
+      "skill": "P3",
+      "title": "Phân số của một số",
+      "stages": [
+        {
+          "title": "Tìm phân số của một số",
+          "requiredTypes": 10,
+          "kind": "distinct_types",
+          "method": "Chia cho mẫu số, rồi nhân với tử số."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 245,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "S1",
+      "title": "Bình phương 3–12",
+      "stages": [
+        {
+          "title": "Bình phương từ 3 đến 12",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Nhân số đó với chính nó."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 10,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "S2",
+      "title": "Căn bậc hai",
+      "stages": [
+        {
+          "title": "Căn bậc hai của số chính phương",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Tìm số nhân với chính nó ra số đã cho."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 7,
+      "speedGap": "Only 7 distinct target questions; eight-question batch conflicts with existing no-repeat/domain rules. Also missing compatible speed config."
+    },
+    {
+      "skill": "X1",
+      "title": "Tìm số thiếu trong phép cộng",
+      "stages": [
+        {
+          "title": "Tìm số hạng còn thiếu",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Lấy tổng trừ đi số hạng đã biết."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 112,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "X2",
+      "title": "Nhân trước, cộng trừ sau",
+      "stages": [
+        {
+          "title": "Phép nhân rồi phép cộng",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Tính phép nhân trước, rồi cộng hoặc trừ."
+        },
+        {
+          "title": "Phép nhân rồi phép trừ",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Tính phép nhân trước, rồi cộng hoặc trừ."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 2128,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "X3",
+      "title": "Tìm số thiếu với hai chữ số",
+      "stages": [
+        {
+          "title": "Tìm số thiếu, không mượn",
+          "requiredTypes": 1,
+          "kind": "distinct_types",
+          "method": "Lấy tổng trừ đi số hạng đã biết."
+        },
+        {
+          "title": "Tìm số thiếu, có mượn",
+          "requiredTypes": 3,
+          "kind": "distinct_types",
+          "method": "Lấy tổng trừ đi số hạng đã biết."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 4761,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    },
+    {
+      "skill": "X5",
+      "title": "Biểu thức có ngoặc",
+      "stages": [
+        {
+          "title": "Tính trong ngoặc, không nhớ",
+          "requiredTypes": 2,
+          "kind": "distinct_types",
+          "method": "Tính trong ngoặc trước, rồi nhân."
+        },
+        {
+          "title": "Tính trong ngoặc và nhân",
+          "requiredTypes": 4,
+          "kind": "distinct_types",
+          "method": "Tính trong ngoặc trước, rồi nhân."
+        }
+      ],
+      "learningConfigVerified": true,
+      "speedConfigured": false,
+      "finiteRawQuestions": 13559,
+      "speedGap": "Missing a complete, verified speed blueprint and benchmark scope/target in runtime config."
+    }
+  ]
+}

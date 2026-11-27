@@ -1,0 +1,47 @@
+{
+  "app-store-attributes" : {
+    "buildAudienceType" : "APP_STORE_ELIGIBLE",
+    "computedMinMacOsVersion" : "12.0",
+    "computedMinVisionOsVersion" : "1.0",
+    "expirationDate" : "expirationDate",
+    "expired" : false,
+    "iconAssetToken" : {
+      "height" : 152,
+      "templateUrl" : "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/3e/63/6e3e6369-2b05-0104-03f7-a6dd3762e215/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+      "width" : 152
+    },
+    "lsMinimumSystemVersion" : "12.0",
+    "minOsVersion" : "16.4",
+    "processingState" : "VALID",
+    "uploadedDate" : "uploadedDate",
+    "usesNonExemptEncryption" : false,
+    "version" : "34"
+  },
+  "apple-id" : "6823474910",
+  "build-audience-type" : "APP_STORE_ELIGIBLE",
+  "build-status" : "VALID",
+  "bundle-short-version-string" : "1.0.1",
+  "bundle-version" : "34",
+  "delivery-uuid" : "fdb126e2-2ba0-46c1-af25-f653731830cd",
+  "expiration-date" : "4/2/27, 01:57:39",
+  "import-status" : "VALID",
+  "is-on-app-store-connect" : true,
+  "uploaded-date" : "6/11/26, 01:57:39",
+  "uses-non-exempt-encryption" : false
+}
+{
+  "details" : {
+    "delivery-uuid" : "fdb126e2-2ba0-46c1-af25-f653731830cd",
+    "transferred" : "36953386 bytes in 16.252 seconds (2.3MB/s, 18.190Mbps)"
+  },
+  "os-version" : "Version 27.2 (Build 26B123)",
+  "success-message" : "No errors uploading archive at '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/ios-ink-testflight-20261106/nham-nhanh-1.0.1-34.ipa'.",
+  "tool-path" : "/Applications/Xcode.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources",
+  "tool-version" : "27.0.5 (2.1)"
+}
+2026-11-06 01:56:34.854  INFO: [ContentDelivery.Uploader.78AD0798C0] 
+==========================================
+UPLOAD SUCCEEDED with no errors
+Delivery UUID: fdb126e2-2ba0-46c1-af25-f653731830cd
+Transferred 36953386 bytes in 16.252 seconds (2.3MB/s, 18.190Mbps)
+==========================================

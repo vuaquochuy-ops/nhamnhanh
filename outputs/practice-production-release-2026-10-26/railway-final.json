@@ -1,0 +1,41 @@
+{
+  "timeUtc": "2026-10-26 16:31:53 UTC",
+  "deployments": [
+    {
+      "id": "078a86c1-7a87-4b6c-8f2b-dd3c811fee58",
+      "status": "SUCCESS",
+      "createdAt": "2026-10-26T16:29:51.271Z",
+      "updatedAt": "2026-10-26T16:31:20.654Z",
+      "meta": {
+        "reason": "deploy",
+        "commitMessage": "fix(practice): capture per-question timing on production web",
+        "commitHash": "ca88ebc1035ae36e274b7eb63d3b7d7b62afff0a",
+        "branch": "main"
+      }
+    },
+    {
+      "id": "f7135514-368e-497a-9abb-4c1a319e49f6",
+      "status": "REMOVED",
+      "createdAt": "2026-10-26T16:25:29.098Z",
+      "updatedAt": "2026-10-26T16:31:24.349Z",
+      "meta": {
+        "reason": "deploy",
+        "commitMessage": "feat(practice): release approved library on production web",
+        "commitHash": "c5c8bb5e755362476421b58dde6890c4808d7a32",
+        "branch": "main"
+      }
+    },
+    {
+      "id": "eab90dc8-b508-43ba-86a5-15e52552f2b1",
+      "status": "REMOVED",
+      "createdAt": "2026-10-26T16:23:21.834Z",
+      "updatedAt": "2026-10-26T16:26:18.389Z",
+      "meta": {
+        "reason": "deploy",
+        "commitMessage": "feat(practice): release approved library on production web",
+        "commitHash": "c5c8bb5e755362476421b58dde6890c4808d7a32",
+        "branch": "codex/practice-production-20261026"
+      }
+    }
+  ]
+}

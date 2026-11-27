@@ -1,0 +1,6 @@
+PASS a batch equals the same steps sent one by one and stays one transaction
+PASS FINISH ends a test early, keeps answered rows and never passes
+PASS TIMEOUT is accepted within 2s of the budget, not earlier
+{"status":"PASS","checks":3}
+(node:10895) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

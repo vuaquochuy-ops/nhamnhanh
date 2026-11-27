@@ -1,0 +1,19 @@
+(node:31761) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:31764) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/hardeningtest.ts:24:2) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0

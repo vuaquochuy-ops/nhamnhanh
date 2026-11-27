@@ -1,0 +1,20 @@
+{
+  "liveStagingBundle": true,
+  "liveStagingBackend": true,
+  "isolatedBrowserOrigin": "http://127.0.0.1:39267",
+  "reason": "Separate storage from Huy browser profile",
+  "scenario": [
+    "one completed zen game with input evidence",
+    "popup shown and seen recorded",
+    "skip",
+    "new tab same storage new tracking session",
+    "second completed zen game with input evidence",
+    "popup absent; HTTP seen_today; client prompt_suppressed seen_today"
+  ],
+  "pass": true,
+  "screenshots": [
+    "staging-survey-shown.png",
+    "staging-new-tab-no-survey.png"
+  ],
+  "dayChange": "Real account API on temporary test server, own clock, survey-http.json; no host or live server clock changed"
+}

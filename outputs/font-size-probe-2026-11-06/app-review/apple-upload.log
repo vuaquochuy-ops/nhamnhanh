@@ -1,0 +1,54 @@
+{
+  "app-store-attributes" : {
+    "buildAudienceType" : "APP_STORE_ELIGIBLE",
+    "computedMinMacOsVersion" : "12.0",
+    "computedMinVisionOsVersion" : "1.0",
+    "expirationDate" : "expirationDate",
+    "expired" : false,
+    "iconAssetToken" : {
+      "height" : 152,
+      "templateUrl" : "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/c8/10/92c8109b-eaf8-1d63-11d0-a6d3a528f001/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+      "width" : 152
+    },
+    "lsMinimumSystemVersion" : "12.0",
+    "minOsVersion" : "16.4",
+    "processingState" : "VALID",
+    "uploadedDate" : "uploadedDate",
+    "usesNonExemptEncryption" : false,
+    "version" : "36"
+  },
+  "apple-id" : "6823474910",
+  "build-audience-type" : "APP_STORE_ELIGIBLE",
+  "build-status" : "PREPARE_FOR_SUBMISSION",
+  "bundle-short-version-string" : "1.0.1",
+  "bundle-version" : "36",
+  "created-date" : "5/11/26, 01:23:15",
+  "delivery-uuid" : "4d9c25ff-b329-483d-ac98-cc28b5ed90b1",
+  "expiration-date" : "4/2/27, 14:40:54",
+  "import-status" : "VALID",
+  "is-on-app-store-connect" : true,
+  "release-type" : "AFTER_APPROVAL",
+  "uploaded-date" : "6/11/26, 14:40:54",
+  "uses-non-exempt-encryption" : false
+}
+{
+  "details" : {
+    "delivery-uuid" : "4d9c25ff-b329-483d-ac98-cc28b5ed90b1",
+    "transferred" : "37953128 bytes in 7.374 seconds (5.1MB/s, 41.177Mbps)"
+  },
+  "os-version" : "Version 27.2 (Build 26B123)",
+  "success-message" : "No errors uploading archive at '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/apple-release-36/nham-nhanh-1.0.1-36.ipa'.",
+  "tool-path" : "/Applications/Xcode.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources",
+  "tool-version" : "27.0.5 (2.1)"
+}
+2026-11-06 14:39:51.261  INFO: [ContentDelivery.Uploader.7ADF061940] 
+==========================================
+UPLOAD SUCCEEDED with no errors
+Delivery UUID: 4d9c25ff-b329-483d-ac98-cc28b5ed90b1
+Transferred 37953128 bytes in 7.374 seconds (5.1MB/s, 41.177Mbps)
+==========================================
+2026-11-06 14:43:46.554 ERROR: [CDASCAPI.7ADF204A40] Download task 1 failed with error: Error Domain=NSURLErrorDomain Code=-1001 "The request timed out." UserInfo={_kCFStreamErrorCodeKey=60, NSUnderlyingError=0x7adea52940 {Error Domain=kCFErrorDomainCFNetwork Code=-1001 "(null)" UserInfo={_NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: good, _kCFStreamErrorCodeKey=60, _kCFStreamErrorDomainKey=1}}, _NSURLErrorFailingURLSessionTaskErrorKey=LocalDownloadTask <819A8096-ED7F-4CE7-86A4-92B0E0D3222D>.<1>, _NSURLErrorRelatedURLSessionTaskErrorKey=(
+    "LocalDownloadTask <819A8096-ED7F-4CE7-86A4-92B0E0D3222D>.<1>"
+), NSLocalizedDescription=The request timed out., NSErrorFailingURLStringKey=[temporary URL omitted] NSErrorFailingURLKey=[temporary URL omitted] _kCFStreamErrorDomainKey=1}
+2026-11-06 14:43:46.555 ERROR: [CDASCAPI.7ADF200180] APP STORE CONNECT API read-build-info: error: Error Domain=NSURLErrorDomain Code=-1001 "The request timed out." UserInfo={NSUnderlyingError=0x7adea52940 {Error Domain=kCFErrorDomainCFNetwork Code=-1001 "(null)" UserInfo={_NSURLErrorNWPathKey=satisfied (Path is satisfied), interface: en0[802.11], ipv4, dns, uses wifi, LQM: good, _kCFStreamErrorCodeKey=60, _kCFStreamErrorDomainKey=1}}, NSErrorFailingURLStringKey=[temporary URL omitted] NSErrorFailingURLKey=[temporary URL omitted] _kCFStreamErrorDomainKey=1, _kCFStreamErrorCodeKey=60, NSLocalizedDescription=The request timed out.}
+2026-11-06 14:43:46.555 ERROR: [CDASCAPI.7ADF200180] APP STORE CONNECT API read-build-info: Did not receive a response.

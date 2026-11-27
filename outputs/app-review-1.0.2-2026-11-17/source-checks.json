@@ -1,0 +1,201 @@
+{
+  "commit": "ffddb89a494843d3266a9309e76943c92f44bc8c",
+  "branch": "claude/app-1.0.2-20261116",
+  "source_only_not_runtime_validation": true,
+  "features": [
+    {
+      "prompt_row": 1,
+      "finding": "Four tabs; labels Play, Ranked Duel, Friends, Temple."
+    },
+    {
+      "prompt_row": 2,
+      "finding": "3 placement matches; empty queue bot 10-15 s, occupied 15-25 s; Your answers in Ranked; History opens Match history; account needed to be listed."
+    },
+    {
+      "prompt_row": 3,
+      "finding": "Give up confirmation > Leave match > saving state > loss result; error fallback can return to hub with a loss notice."
+    },
+    {
+      "prompt_row": 4,
+      "finding": "Ranked board in Temple; account, 5 matches, activity within 14 days."
+    },
+    {
+      "prompt_row": 5,
+      "finding": "Learning levels 8-20 questions; test levels 20; See how only for levels with nac; displayed accuracy/time threshold; grade completion awards vary by grade."
+    },
+    {
+      "prompt_row": 6,
+      "finding": "Solo Review answers only appears when local question data exists; Wrong/Slow/All filters."
+    },
+    {
+      "prompt_row": 7,
+      "finding": "Practice NumPad follows useKeyboardLayout 123/789."
+    },
+    {
+      "prompt_row": 8,
+      "finding": "Friends 1v1 leave confirmation and result/rematch; known staging QA documented in FEEDBACK-APP.md."
+    },
+    {
+      "prompt_row": 9,
+      "finding": "New nhamnhanh.com link parser; no promise of /vs/ opening installed app. Room-code path used in reviewer instructions."
+    },
+    {
+      "prompt_row": 10,
+      "finding": "Results footer refined; Tower Climb timeout effect code and staging capture exist."
+    },
+    {
+      "prompt_row": 11,
+      "finding": "Account notice entry requires a signed-in user and nonempty fairPlay.cases; absent for unaffected account. Live unauthenticated API 401; demo status not inspected."
+    },
+    {
+      "prompt_row": 12,
+      "finding": "Tracking and cached entry implemented; deliberately omitted from Whats New as requested."
+    }
+  ],
+  "labels": {
+    "Đấu hạng": "Ranked Duel",
+    "Ngôi đền": "Temple",
+    "Cùng bạn": "Friends",
+    "Các câu đã làm": "Your answers",
+    "Xem lại các câu": "Review answers",
+    "Xem cách làm": "See how",
+    "Bỏ cuộc": "Give up",
+    "Rời trận": "Leave match",
+    "Tìm trận": "Find match",
+    "Luật đấu hạng": "Ranked rules",
+    "Các bậc": "Tiers",
+    "Giấy khen": "Certificate of merit",
+    "Thông báo về tài khoản": "Account notice",
+    "Khiếu nại": "Appeal",
+    "Đổi bàn phím": "Number pad layout",
+    "Gỡ lại ngay": "Win it back",
+    "Chơi lại": "Play again",
+    "Chi tiết": "Details",
+    "Lịch sử": "History",
+    "Lịch sử đấu": "Match history",
+    "Chơi màn {0}": "Play level {0}"
+  },
+  "files": [
+    {
+      "file": "src/i18n/en.json",
+      "sha256": "f42ff72bfe92d86df966db01342a7f7830bc37f87e9349440d1c087a6346caa2"
+    },
+    {
+      "file": "src/screens/ranked/RankedFlow.tsx",
+      "sha256": "1beb160b012ea1ddeb1de2cc191b150a629f2efcdbf82532eddf0383e9c1a47a"
+    },
+    {
+      "file": "src/screens/ranked/RankedHub.tsx",
+      "sha256": "7cec07f6338f478b4a6d42ec6c323001596e01a20d0372f64f74b0a8abaeb5e7"
+    },
+    {
+      "file": "src/screens/ranked/RankedResultView.tsx",
+      "sha256": "3ac30760af48e9b7b06854de7163b52cb4db3cf88584f59fafa395b7c816b5fa"
+    },
+    {
+      "file": "src/screens/ranked/RankedPages.tsx",
+      "sha256": "8da1f475f9a1064038e3d3b71e4ced3c7f3aed0081890bf66d2141898c6e385a"
+    },
+    {
+      "file": "src/engine/rankedPools.ts",
+      "sha256": "2c066b6833cc08f12d3eb9aa428308da834c72685a771f50221e523f90358760"
+    },
+    {
+      "file": "src/hocHanh/LevelCard.tsx",
+      "sha256": "82f72ea8fcc69a2658652aa4ab351163e64da890c418c64faacc6c34224c977a"
+    },
+    {
+      "file": "src/hocHanh/config.ts",
+      "sha256": "02658abf4d567d7dddab177af25bd037d0e3d3a044c0c67e6968550b9726a998"
+    },
+    {
+      "file": "src/hocHanh/awards.ts",
+      "sha256": "ff49fe5f5cb6863bb25ca4844c7b98102c2a6bcdba5b4b2370805b7932b92711"
+    },
+    {
+      "file": "src/hocHanh/attempt.ts",
+      "sha256": "7302ef5824bdcc86d4c3b169e34889466f46a2adbf08a638f6247bd32b6b6bac"
+    },
+    {
+      "file": "server/hocHanh/store.ts",
+      "sha256": "a2b29d6603213ff88c6371b0a2e5984151382472b436e52e07527f9c79e1df83"
+    },
+    {
+      "file": "src/screens/SoloReview.tsx",
+      "sha256": "8bc2b3a669939942943f3e6968ce78d62719b26a1e3e4528ed93d48e8f1f748a"
+    },
+    {
+      "file": "src/components/NumPad.tsx",
+      "sha256": "de4bc2278c8d77d1e2de56e1e16d1ac59d1f39af270fe866c241cfdc0431cedd"
+    },
+    {
+      "file": "src/components/QuestionBoard.tsx",
+      "sha256": "d939dbdd96942465a7cb45d3d0b91c24aa09e51102eab5fb11d43d79afe13a12"
+    },
+    {
+      "file": "src/screens/AccountScreen.tsx",
+      "sha256": "bdb34e920ed015ba5b66ff4bddee01ffadd3b90b0f3571829f196fbf075c3f40"
+    },
+    {
+      "file": "src/safety/FairPlayNotice.tsx",
+      "sha256": "cd57ddf17666929166e31829b4abbda6252564e2de466116ca8adc2d48af8b07"
+    },
+    {
+      "file": "src/links/appLinks.ts",
+      "sha256": "238bd5b6e9129af9c030c2d337b7f98eab31c78a9e188814faa72772c58b2ab4"
+    },
+    {
+      "file": "src/engine/rankedHocMeasure.ts",
+      "sha256": "61121c93b5ceb767693068495210723bd5d4679a9abacc0f66f1b11ba7dfdc98"
+    },
+    {
+      "file": "src/engine/engagement.ts",
+      "sha256": "55255e8d4f4d8922e8e9536dcda419ee08ecad18b4260f287cec6afdd7542b5f"
+    },
+    {
+      "file": "src/account/AccountProvider.tsx",
+      "sha256": "4bd6d14bcf897c5217e2edebcb09ab1aa0cfc7017aad2df1a02c819c96c877b6"
+    },
+    {
+      "file": "src/hocHanh/progressCache.ts",
+      "sha256": "274cfcffe9ff737c738b533ceb125afac986e3ee71d19eaa374fb36bda791670"
+    },
+    {
+      "file": "src/hocHanh/lazyScreen.ts",
+      "sha256": "e40bf8f7caf074378dd910c04dce91f4d98b570d6cb2701f6f2f1ed2c27c67af"
+    },
+    {
+      "file": "eas.json",
+      "sha256": "47501dca88a47114acf970fa0d86755eb29a999c4a03cb94b198771c8c310353"
+    },
+    {
+      "file": "docs/APP_STORE_READINESS.md",
+      "sha256": "ce182357435b9a6141dcbc0ec73e4ebcaebb6fdd0f815b205221983a2f36d663"
+    },
+    {
+      "file": "docs/APP_STORE.md",
+      "sha256": "a7e0ca57254b3bdbcda8cf54344d2ddafcee284ac3796bdb31d5998947c59112"
+    },
+    {
+      "file": "App.tsx",
+      "sha256": "2c86ab4ada598d02ddd7dada3780d3329cbf7dcaedcfc7e3a3dcafab17d08af2"
+    },
+    {
+      "file": "src/screens/versus/VersusFlow.tsx",
+      "sha256": "2197ce7d181610ce11ec80b44c978515c996c94442c476e1f0fee5ccd8d141b0"
+    },
+    {
+      "file": "src/native/NativeTempleScreen.tsx",
+      "sha256": "f27ee2316c289cc7af5315be691da41fd62062ab92484f7f8bcf671b184e4a64"
+    },
+    {
+      "file": "src/components/VersusResultHero.tsx",
+      "sha256": "a8b1c0912388fb22499911bdc24b62396ca609b503eb540b3642b1be285e504f"
+    },
+    {
+      "file": "src/native/NativeChrome.tsx",
+      "sha256": "64654cc26b391a05091f26763331e322456ecf588a8670c574bede2818410887"
+    }
+  ],
+  "baseline_pdf": "output/pdf/Nham-Nhanh-1.0.1-36-Update-Review.pdf"
+}

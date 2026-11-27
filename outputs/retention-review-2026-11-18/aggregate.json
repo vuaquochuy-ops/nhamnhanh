@@ -1,0 +1,759 @@
+{
+ "snapshot_vn": "2026-11-18T15:52:19.473000+07:00",
+ "last_received_vn": "2026-11-18T15:48:20.643000+07:00",
+ "missing": [],
+ "excluded_qa": 209,
+ "cohorts": [
+  {
+   "day": "11-01",
+   "app_new": 0,
+   "app_D1": null,
+   "app_D3": null,
+   "app_D7": null,
+   "web_new": 51,
+   "web_D1": 5.9,
+   "web_D3": 3.9,
+   "web_D7": 2.0,
+   "web_ios_new": 1,
+   "web_ios_D1": 0.0,
+   "web_other_D1": 6.0
+  },
+  {
+   "day": "11-02",
+   "app_new": 0,
+   "app_D1": null,
+   "app_D3": null,
+   "app_D7": null,
+   "web_new": 93,
+   "web_D1": 11.8,
+   "web_D3": 6.5,
+   "web_D7": 1.1,
+   "web_ios_new": 5,
+   "web_ios_D1": 0.0,
+   "web_other_D1": 12.5
+  },
+  {
+   "day": "11-03",
+   "app_new": 2,
+   "app_D1": 50.0,
+   "app_D3": 0.0,
+   "app_D7": 0.0,
+   "web_new": 4711,
+   "web_D1": 7.1,
+   "web_D3": 2.0,
+   "web_D7": 1.0,
+   "web_ios_new": 239,
+   "web_ios_D1": 38.9,
+   "web_other_D1": 5.4
+  },
+  {
+   "day": "11-04",
+   "app_new": 3,
+   "app_D1": 66.7,
+   "app_D3": 33.3,
+   "app_D7": 0.0,
+   "web_new": 507,
+   "web_D1": 11.8,
+   "web_D3": 5.3,
+   "web_D7": 1.6,
+   "web_ios_new": 114,
+   "web_ios_D1": 20.2,
+   "web_other_D1": 9.4
+  },
+  {
+   "day": "11-05",
+   "app_new": 1,
+   "app_D1": 100.0,
+   "app_D3": 0.0,
+   "app_D7": 0.0,
+   "web_new": 202,
+   "web_D1": 15.3,
+   "web_D3": 3.5,
+   "web_D7": 2.0,
+   "web_ios_new": 48,
+   "web_ios_D1": 18.8,
+   "web_other_D1": 14.3
+  },
+  {
+   "day": "11-06",
+   "app_new": 5,
+   "app_D1": 20.0,
+   "app_D3": 40.0,
+   "app_D7": 20.0,
+   "web_new": 124,
+   "web_D1": 13.7,
+   "web_D3": 7.3,
+   "web_D7": 4.0,
+   "web_ios_new": 32,
+   "web_ios_D1": 6.2,
+   "web_other_D1": 16.3
+  },
+  {
+   "day": "11-07",
+   "app_new": 135,
+   "app_D1": 43.0,
+   "app_D3": 28.1,
+   "app_D7": 15.6,
+   "web_new": 103,
+   "web_D1": 8.7,
+   "web_D3": 0.0,
+   "web_D7": 1.9,
+   "web_ios_new": 23,
+   "web_ios_D1": 26.1,
+   "web_other_D1": 3.8
+  },
+  {
+   "day": "11-08",
+   "app_new": 54,
+   "app_D1": 42.6,
+   "app_D3": 27.8,
+   "app_D7": 16.7,
+   "web_new": 77,
+   "web_D1": 9.1,
+   "web_D3": 2.6,
+   "web_D7": 0.0,
+   "web_ios_new": 26,
+   "web_ios_D1": 11.5,
+   "web_other_D1": 7.8
+  },
+  {
+   "day": "11-09",
+   "app_new": 36,
+   "app_D1": 38.9,
+   "app_D3": 25.0,
+   "app_D7": 19.4,
+   "web_new": 66,
+   "web_D1": 9.1,
+   "web_D3": 1.5,
+   "web_D7": 1.5,
+   "web_ios_new": 23,
+   "web_ios_D1": 8.7,
+   "web_other_D1": 9.3
+  },
+  {
+   "day": "11-10",
+   "app_new": 31,
+   "app_D1": 41.9,
+   "app_D3": 12.9,
+   "app_D7": 22.6,
+   "web_new": 89,
+   "web_D1": 13.5,
+   "web_D3": 3.4,
+   "web_D7": 1.1,
+   "web_ios_new": 37,
+   "web_ios_D1": 8.1,
+   "web_other_D1": 17.3
+  },
+  {
+   "day": "11-11",
+   "app_new": 17,
+   "app_D1": 47.1,
+   "app_D3": 17.6,
+   "web_new": 61,
+   "web_D1": 11.5,
+   "web_D3": 6.6,
+   "web_ios_new": 28,
+   "web_ios_D1": 10.7,
+   "web_other_D1": 12.1
+  },
+  {
+   "day": "11-12",
+   "app_new": 23,
+   "app_D1": 56.5,
+   "app_D3": 21.7,
+   "web_new": 43,
+   "web_D1": 11.6,
+   "web_D3": 7.0,
+   "web_ios_new": 18,
+   "web_ios_D1": 16.7,
+   "web_other_D1": 8.0
+  },
+  {
+   "day": "11-13",
+   "app_new": 23,
+   "app_D1": 34.8,
+   "app_D3": 17.4,
+   "web_new": 44,
+   "web_D1": 9.1,
+   "web_D3": 2.3,
+   "web_ios_new": 16,
+   "web_ios_D1": 6.2,
+   "web_other_D1": 10.7
+  },
+  {
+   "day": "11-14",
+   "app_new": 1482,
+   "app_D1": 46.6,
+   "app_D3": 22.1,
+   "web_new": 916,
+   "web_D1": 17.6,
+   "web_D3": 4.9,
+   "web_ios_new": 297,
+   "web_ios_D1": 14.8,
+   "web_other_D1": 18.9
+  },
+  {
+   "day": "11-15",
+   "app_new": 1337,
+   "app_D1": 42.9,
+   "web_new": 2242,
+   "web_D1": 7.9,
+   "web_ios_new": 1296,
+   "web_ios_D1": 3.9,
+   "web_other_D1": 13.4
+  },
+  {
+   "day": "11-16",
+   "app_new": 348,
+   "app_D1": 42.8,
+   "web_new": 519,
+   "web_D1": 15.2,
+   "web_ios_new": 208,
+   "web_ios_D1": 10.1,
+   "web_other_D1": 18.6
+  },
+  {
+   "day": "11-17",
+   "app_new": 156,
+   "web_new": 265,
+   "web_ios_new": 104
+  },
+  {
+   "day": "11-18",
+   "app_new": 73,
+   "web_new": 159,
+   "web_ios_new": 61
+  }
+ ],
+ "daily_active": [
+  {
+   "day": "11-01",
+   "app_players": 0,
+   "web_players": 136,
+   "app_returning": 0,
+   "web_returning": 85,
+   "app_new_devices": 0
+  },
+  {
+   "day": "11-02",
+   "app_players": 1,
+   "web_players": 174,
+   "app_returning": 1,
+   "web_returning": 81,
+   "app_new_devices": 0
+  },
+  {
+   "day": "11-03",
+   "app_players": 2,
+   "web_players": 4869,
+   "app_returning": 0,
+   "web_returning": 158,
+   "app_new_devices": 5
+  },
+  {
+   "day": "11-04",
+   "app_players": 6,
+   "web_players": 918,
+   "app_returning": 3,
+   "web_returning": 411,
+   "app_new_devices": 3
+  },
+  {
+   "day": "11-05",
+   "app_players": 5,
+   "web_players": 469,
+   "app_returning": 4,
+   "web_returning": 267,
+   "app_new_devices": 1
+  },
+  {
+   "day": "11-06",
+   "app_players": 8,
+   "web_players": 335,
+   "app_returning": 3,
+   "web_returning": 211,
+   "app_new_devices": 11
+  },
+  {
+   "day": "11-07",
+   "app_players": 137,
+   "web_players": 300,
+   "app_returning": 2,
+   "web_returning": 197,
+   "app_new_devices": 145
+  },
+  {
+   "day": "11-08",
+   "app_players": 116,
+   "web_players": 210,
+   "app_returning": 62,
+   "web_returning": 133,
+   "app_new_devices": 54
+  },
+  {
+   "day": "11-09",
+   "app_players": 99,
+   "web_players": 154,
+   "app_returning": 63,
+   "web_returning": 88,
+   "app_new_devices": 35
+  },
+  {
+   "day": "11-10",
+   "app_players": 98,
+   "web_players": 220,
+   "app_returning": 67,
+   "web_returning": 131,
+   "app_new_devices": 32
+  },
+  {
+   "day": "11-11",
+   "app_players": 88,
+   "web_players": 143,
+   "app_returning": 71,
+   "web_returning": 82,
+   "app_new_devices": 24
+  },
+  {
+   "day": "11-12",
+   "app_players": 85,
+   "web_players": 125,
+   "app_returning": 62,
+   "web_returning": 82,
+   "app_new_devices": 24
+  },
+  {
+   "day": "11-13",
+   "app_players": 80,
+   "web_players": 115,
+   "app_returning": 57,
+   "web_returning": 71,
+   "app_new_devices": 25
+  },
+  {
+   "day": "11-14",
+   "app_players": 1553,
+   "web_players": 1013,
+   "app_returning": 71,
+   "web_returning": 97,
+   "app_new_devices": 1504
+  },
+  {
+   "day": "11-15",
+   "app_players": 2088,
+   "web_players": 2488,
+   "app_returning": 751,
+   "web_returning": 246,
+   "app_new_devices": 1363
+  },
+  {
+   "day": "11-16",
+   "app_players": 1416,
+   "web_players": 829,
+   "app_returning": 1068,
+   "web_returning": 310,
+   "app_new_devices": 342
+  },
+  {
+   "day": "11-17",
+   "app_players": 1069,
+   "web_players": 548,
+   "app_returning": 913,
+   "web_returning": 283,
+   "app_new_devices": 153
+  },
+  {
+   "day": "11-18",
+   "app_players": 599,
+   "web_players": 324,
+   "app_returning": 526,
+   "web_returning": 165,
+   "app_new_devices": 78
+  }
+ ],
+ "app_prompt": [
+  {
+   "day": "11-11",
+   "ios_web_players": 39,
+   "popup_shown": 23.1,
+   "any_invite_seen": 82.1,
+   "store_open": 0,
+   "store_open_pct": 0.0,
+   "new_ios_web": 28,
+   "new_popup_shown": 17.9,
+   "store_by_ct": {},
+   "shown_by_surface": {
+    "null": 9
+   },
+   "not_shown_reasons": {
+    "no_eligible_event": 30
+   }
+  },
+  {
+   "day": "11-12",
+   "ios_web_players": 34,
+   "popup_shown": 50.0,
+   "any_invite_seen": 91.2,
+   "store_open": 4,
+   "store_open_pct": 11.8,
+   "new_ios_web": 18,
+   "new_popup_shown": 44.4,
+   "store_by_ct": {
+    "null": 4
+   },
+   "shown_by_surface": {
+    "null": 17
+   },
+   "not_shown_reasons": {
+    "no_eligible_event": 17
+   }
+  },
+  {
+   "day": "11-13",
+   "ios_web_players": 33,
+   "popup_shown": 36.4,
+   "any_invite_seen": 81.8,
+   "store_open": 1,
+   "store_open_pct": 3.0,
+   "new_ios_web": 16,
+   "new_popup_shown": 50.0,
+   "store_by_ct": {
+    "null": 1
+   },
+   "shown_by_surface": {
+    "null": 12
+   },
+   "not_shown_reasons": {
+    "no_eligible_event": 21
+   }
+  },
+  {
+   "day": "11-14",
+   "ios_web_players": 315,
+   "popup_shown": 81.6,
+   "any_invite_seen": 100.0,
+   "store_open": 15,
+   "store_open_pct": 4.8,
+   "new_ios_web": 297,
+   "new_popup_shown": 81.1,
+   "store_by_ct": {
+    "null": 1,
+    "web_card": 8,
+    "web_result": 4,
+    "web_account": 1,
+    "web_entry": 1
+   },
+   "shown_by_surface": {
+    "result_solo": 204,
+    "home": 15,
+    "null": 2,
+    "result_versus": 18,
+    "result_group": 18
+   },
+   "not_shown_reasons": {
+    "new_user_home": 34,
+    "multi:new_user_home+save_pending": 6,
+    "multi:left_screen+new_user_home+save_pending": 5,
+    "daily_cap": 4,
+    "no_eligible_event": 3,
+    "multi:cooldown_after_store+new_user_home": 3,
+    "direct_entry": 2,
+    "multi:direct_entry+left_screen+save_pending": 1
+   }
+  },
+  {
+   "day": "11-15",
+   "ios_web_players": 1356,
+   "popup_shown": 75.7,
+   "any_invite_seen": 99.2,
+   "store_open": 171,
+   "store_open_pct": 12.6,
+   "new_ios_web": 1296,
+   "new_popup_shown": 74.9,
+   "store_by_ct": {
+    "web_entry": 2,
+    "web_result": 109,
+    "web_card": 72,
+    "web_account": 5,
+    "web_versus": 3
+   },
+   "shown_by_surface": {
+    "home": 80,
+    "result_solo": 846,
+    "result_group": 49,
+    "result_versus": 52
+   },
+   "not_shown_reasons": {
+    "new_user_home": 187,
+    "daily_cap": 33,
+    "multi:new_user_home+save_pending": 25,
+    "multi:left_screen+new_user_home+save_pending": 23,
+    "multi:cooldown_after_store+new_user_home": 21,
+    "direct_entry": 13,
+    "save_pending": 6,
+    "multi:cooldown_after_store+direct_entry": 4
+   }
+  },
+  {
+   "day": "11-16",
+   "ios_web_players": 287,
+   "popup_shown": 87.5,
+   "any_invite_seen": 97.2,
+   "store_open": 15,
+   "store_open_pct": 5.2,
+   "new_ios_web": 208,
+   "new_popup_shown": 85.1,
+   "store_by_ct": {
+    "web_card": 4,
+    "web_entry": 1,
+    "web_result": 9,
+    "web_versus": 1
+   },
+   "shown_by_surface": {
+    "home": 67,
+    "result_solo": 83,
+    "result_group": 71,
+    "result_versus": 30
+   },
+   "not_shown_reasons": {
+    "new_user_home": 11,
+    "daily_cap": 6,
+    "cooldown_after_store": 4,
+    "multi:new_user_home+save_pending": 3,
+    "no_eligible_event": 3,
+    "multi:cooldown_after_store+new_user_home": 2,
+    "direct_entry": 2,
+    "multi:direct_entry+left_screen+save_pending": 1
+   }
+  },
+  {
+   "day": "11-17",
+   "ios_web_players": 164,
+   "popup_shown": 86.0,
+   "any_invite_seen": 97.0,
+   "store_open": 13,
+   "store_open_pct": 7.9,
+   "new_ios_web": 104,
+   "new_popup_shown": 84.6,
+   "store_by_ct": {
+    "web_card": 4,
+    "web_account": 2,
+    "web_result": 6,
+    "web_group": 1
+   },
+   "shown_by_surface": {
+    "home": 43,
+    "result_solo": 51,
+    "result_group": 33,
+    "result_versus": 14
+   },
+   "not_shown_reasons": {
+    "daily_cap": 6,
+    "new_user_home": 4,
+    "backoff_3d": 3,
+    "direct_entry": 3,
+    "cooldown_after_store": 2,
+    "session_cap": 1,
+    "no_eligible_event": 1,
+    "later_today": 1
+   }
+  },
+  {
+   "day": "11-18",
+   "ios_web_players": 111,
+   "popup_shown": 91.9,
+   "any_invite_seen": 99.1,
+   "store_open": 6,
+   "store_open_pct": 5.4,
+   "new_ios_web": 61,
+   "new_popup_shown": 93.4,
+   "store_by_ct": {
+    "web_card": 4,
+    "web_result": 3,
+    "web_account": 1,
+    "web_versus": 1
+   },
+   "shown_by_surface": {
+    "home": 30,
+    "result_versus": 9,
+    "result_solo": 30,
+    "result_group": 33
+   },
+   "not_shown_reasons": {
+    "backoff_3d": 3,
+    "cooldown_after_store": 2,
+    "multi:cooldown_after_store+new_user_home": 2,
+    "direct_entry": 1,
+    "daily_cap": 1
+   }
+  }
+ ],
+ "versus": {
+  "before_03_13": {
+   "n": 384,
+   "attempted": 60.4,
+   "failed": 27.1,
+   "joined_ok": 45.3,
+   "played_1v1": 46.4,
+   "played_solo_same_day": 12.8,
+   "D1": 7.8,
+   "D1_n": 384,
+   "err": {
+    "not_found": 54,
+    "full": 27,
+    "expired": 14,
+    "same_owner": 9
+   },
+   "fail_detail": {
+    "not_found:None": 54,
+    "full:None": 27,
+    "expired:None": 14,
+    "same_owner:None": 9
+   }
+  },
+  "after_14_18": {
+   "n": 554,
+   "attempted": 55.1,
+   "failed": 19.7,
+   "joined_ok": 45.5,
+   "played_1v1": 41.2,
+   "played_solo_same_day": 13.0,
+   "D1": 10.0,
+   "D1_n": 441,
+   "err": {
+    "not_found": 68,
+    "full": 40,
+    "expired": 1
+   },
+   "fail_detail": {
+    "not_found:host_left": 35,
+    "not_found:unknown": 19,
+    "full:other_person": 37,
+    "not_found:host_timeout": 9,
+    "full:None": 1,
+    "not_found:match_end": 4,
+    "not_found:None": 1,
+    "expired:host_timeout": 1,
+    "full:same_browser": 2
+   }
+  },
+  "after_new": {
+   "n": 512,
+   "attempted": 52.7,
+   "failed": 18.9,
+   "joined_ok": 43.6,
+   "played_1v1": 39.5,
+   "played_solo_same_day": 11.5,
+   "D1": 7.9,
+   "D1_n": 416,
+   "err": {
+    "full": 33,
+    "not_found": 63,
+    "expired": 1
+   },
+   "fail_detail": {
+    "full:other_person": 30,
+    "not_found:host_timeout": 9,
+    "not_found:host_left": 32,
+    "full:None": 1,
+    "not_found:match_end": 3,
+    "not_found:unknown": 18,
+    "not_found:None": 1,
+    "expired:host_timeout": 1,
+    "full:same_browser": 2
+   }
+  },
+  "by_day": {
+   "11-01": {
+    "n": 0,
+    "failed": null,
+    "attempted": null
+   },
+   "11-02": {
+    "n": 0,
+    "failed": null,
+    "attempted": null
+   },
+   "11-03": {
+    "n": 11,
+    "failed": 9.1,
+    "attempted": 63.6
+   },
+   "11-04": {
+    "n": 136,
+    "failed": 25.7,
+    "attempted": 61.0
+   },
+   "11-05": {
+    "n": 61,
+    "failed": 29.5,
+    "attempted": 63.9
+   },
+   "11-06": {
+    "n": 25,
+    "failed": 44.0,
+    "attempted": 80.0
+   },
+   "11-07": {
+    "n": 32,
+    "failed": 18.8,
+    "attempted": 50.0
+   },
+   "11-08": {
+    "n": 28,
+    "failed": 25.0,
+    "attempted": 60.7
+   },
+   "11-09": {
+    "n": 18,
+    "failed": 22.2,
+    "attempted": 55.6
+   },
+   "11-10": {
+    "n": 42,
+    "failed": 28.6,
+    "attempted": 45.2
+   },
+   "11-11": {
+    "n": 19,
+    "failed": 31.6,
+    "attempted": 63.2
+   },
+   "11-12": {
+    "n": 8,
+    "failed": 50.0,
+    "attempted": 75.0
+   },
+   "11-13": {
+    "n": 4,
+    "failed": 0.0,
+    "attempted": 75.0
+   },
+   "11-14": {
+    "n": 82,
+    "failed": 23.2,
+    "attempted": 61.0
+   },
+   "11-15": {
+    "n": 236,
+    "failed": 19.5,
+    "attempted": 52.5
+   },
+   "11-16": {
+    "n": 123,
+    "failed": 17.1,
+    "attempted": 52.0
+   },
+   "11-17": {
+    "n": 81,
+    "failed": 18.5,
+    "attempted": 58.0
+   },
+   "11-18": {
+    "n": 32,
+    "failed": 25.0,
+    "attempted": 62.5
+   }
+  }
+ }
+}

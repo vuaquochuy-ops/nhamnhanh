@@ -1,0 +1,261 @@
+{
+  "scope": "Synthetic local QA only",
+  "at": "2026-10-27T09:49:17.252Z",
+  "summary": {
+    "version": "practice-library-measure-v1",
+    "available": true,
+    "firstMeasured": 1793094313365,
+    "clientEvents": 51,
+    "serverEvents": 6,
+    "unlinkedServerEvents": 0,
+    "entryDevices": 1,
+    "devices": 1,
+    "accounts": 0,
+    "guestDevices": 1,
+    "visits": 2,
+    "selectedVisits": 1,
+    "startedVisits": 1,
+    "engagedVisits": 1,
+    "starts": 1,
+    "completed": 1,
+    "passed": 1,
+    "firstMaster": 0,
+    "endedEarly": 0,
+    "resumed": 0,
+    "unfinished": 0,
+    "submissions": 3,
+    "totalTimes": {
+      "elapsedMs": 180337,
+      "visibleMs": 180337,
+      "activeMs": 108599,
+      "learnMs": 15682,
+      "practiceMs": 0,
+      "examMs": 0,
+      "browseMs": 92917,
+      "helpMs": 0,
+      "waitMs": 59,
+      "pauseMs": 44
+    },
+    "medianActiveMs": 54299.5,
+    "p75ActiveMs": 98834,
+    "drops": [],
+    "filters": [
+      {
+        "filter": "search",
+        "option": "nonempty",
+        "n": 2,
+        "empty": 1
+      }
+    ],
+    "steps": [
+      {
+        "course": "C1",
+        "title": "Cộng một chữ số",
+        "phase": "learn",
+        "step": "c1_gap",
+        "role": "compute",
+        "submissions": 1,
+        "wrong": 0,
+        "help": 0
+      },
+      {
+        "course": "C1",
+        "title": "Cộng một chữ số",
+        "phase": "learn",
+        "step": "c1_rest",
+        "role": "compute",
+        "submissions": 1,
+        "wrong": 0,
+        "help": 0
+      },
+      {
+        "course": "C1",
+        "title": "Cộng một chữ số",
+        "phase": "learn",
+        "step": "n1",
+        "role": "compute",
+        "submissions": 1,
+        "wrong": 0,
+        "help": 0
+      }
+    ],
+    "retention": [
+      {
+        "day": 1,
+        "eligible": 0,
+        "returned": 0,
+        "pending": 1
+      },
+      {
+        "day": 7,
+        "eligible": 0,
+        "returned": 0,
+        "pending": 1
+      }
+    ],
+    "accountRetention": [
+      {
+        "day": 1,
+        "eligible": 0,
+        "returned": 0,
+        "pending": 0
+      },
+      {
+        "day": 7,
+        "eligible": 0,
+        "returned": 0,
+        "pending": 0
+      }
+    ],
+    "courses": [
+      {
+        "course": "C1",
+        "title": "Cộng một chữ số",
+        "phase": "learn",
+        "origin": "free",
+        "contentVersion": "library-83-20261026-fcfefb55",
+        "assessmentPolicy": "standard",
+        "starts": 1,
+        "completed": 1,
+        "passed": 1,
+        "firstMaster": 0,
+        "endedEarly": 0,
+        "submissions": 3,
+        "help": 0,
+        "questions": 1,
+        "wrongSubmissions": 0,
+        "wrong": 0,
+        "qualified": 0,
+        "slow": 0,
+        "assisted": 0,
+        "interrupted": 0,
+        "timeout": 0
+      }
+    ],
+    "courseTimes": [
+      {
+        "course": "C1",
+        "title": "Cộng một chữ số",
+        "times": {
+          "elapsedMs": 120327,
+          "visibleMs": 120327,
+          "activeMs": 79075,
+          "learnMs": 15682,
+          "practiceMs": 0,
+          "examMs": 0,
+          "browseMs": 63393,
+          "helpMs": 0,
+          "waitMs": 37,
+          "pauseMs": 44
+        },
+        "visits": 1,
+        "medianActiveMs": 79075
+      }
+    ],
+    "sources": [
+      {
+        "source": "menu",
+        "visits": 2,
+        "selected": 1,
+        "engaged": 1,
+        "started": 1
+      }
+    ],
+    "actions": [
+      {
+        "action": "entry_visible",
+        "n": 2
+      },
+      {
+        "action": "load",
+        "n": 18
+      },
+      {
+        "action": "open",
+        "n": 2
+      },
+      {
+        "action": "view",
+        "n": 7
+      },
+      {
+        "action": "checkpoint",
+        "n": 12
+      },
+      {
+        "action": "filter",
+        "n": 2
+      },
+      {
+        "action": "select",
+        "n": 1
+      },
+      {
+        "action": "first_input",
+        "n": 1
+      },
+      {
+        "action": "cards",
+        "n": 6
+      }
+    ],
+    "cards": [
+      {
+        "course": "C4",
+        "title": "Trừ qua hàng chục",
+        "origin": "free",
+        "visibleVisits": 1,
+        "selectedVisits": 0
+      },
+      {
+        "course": "C5",
+        "title": "Cộng hai số không nhớ",
+        "origin": "free",
+        "visibleVisits": 1,
+        "selectedVisits": 0
+      },
+      {
+        "course": "C5a",
+        "title": "Trừ hai số không mượn",
+        "origin": "free",
+        "visibleVisits": 1,
+        "selectedVisits": 0
+      },
+      {
+        "course": "C5b",
+        "title": "Cộng hai số nhỏ có nhớ",
+        "origin": "free",
+        "visibleVisits": 1,
+        "selectedVisits": 0
+      },
+      {
+        "course": "C6",
+        "title": "Cộng hai số có nhớ",
+        "origin": "free",
+        "visibleVisits": 1,
+        "selectedVisits": 0
+      },
+      {
+        "course": "C7",
+        "title": "Trừ hai số có mượn",
+        "origin": "free",
+        "visibleVisits": 1,
+        "selectedVisits": 0
+      }
+    ],
+    "loads": [
+      {
+        "operation": "load",
+        "state": "success",
+        "n": 3,
+        "medianMs": 11
+      },
+      {
+        "operation": "command",
+        "state": "success",
+        "n": 6,
+        "medianMs": 11
+      }
+    ]
+  }
+}

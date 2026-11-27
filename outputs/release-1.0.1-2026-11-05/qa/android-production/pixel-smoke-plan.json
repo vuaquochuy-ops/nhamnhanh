@@ -1,0 +1,18 @@
+{
+  "device": "Pixel_8 emulator API36",
+  "readOnlyEphemeral": true,
+  "launchFlags": [
+    "-read-only",
+    "-no-snapshot-save",
+    "-no-snapshot-load",
+    "-no-window",
+    "-no-audio"
+  ],
+  "airplaneMode": true,
+  "wifi": false,
+  "cellularData": false,
+  "pageSize": 4096,
+  "smokePlan": "Install production-key-signed APK derived from AAB; play one round offline; discard guest changes to prevent production test records and preserve original emulator data.",
+  "baseGuestVersionCodeObserved": 5,
+  "note": "No-snapshot-load read-only guest reports vc5; original saved guest is not modified by this test."
+}

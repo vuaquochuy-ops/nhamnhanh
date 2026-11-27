@@ -1,0 +1,4 @@
+(lldb) device select 00008020-001103261104003A
+(lldb) device process attach -n NhmNhanh
+(lldb) expression -l objc -O -- (id)[NSClassFromString(@"AVAudioSession") sharedInstance]
+error: unable to evaluate expression while the process is connected: the process must be stopped because the expression might require allocating memory.

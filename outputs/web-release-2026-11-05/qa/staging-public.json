@@ -1,0 +1,35 @@
+{
+  "checked_vn": "2026-11-05T12:23:21+07:00",
+  "base": "https://nham-practice-web-staging.up.railway.app",
+  "aasa": {
+    "status": 200,
+    "contentType": "application/json",
+    "redirect": false,
+    "vs": true,
+    "allPreviousLinks": true,
+    "exact": true
+  },
+  "privacy.html": {
+    "status": 200,
+    "exact": true,
+    "appOptOutSentence": true,
+    "recoveryPhonePreserved": true,
+    "webToggleAdded": false
+  },
+  "privacy.en.html": {
+    "status": 200,
+    "exact": true,
+    "appOptOutSentence": true,
+    "recoveryPhonePreserved": true,
+    "webToggleAdded": false
+  },
+  "bundle": {
+    "path": "/_expo/static/js/web/index-29fbed23e35e8bbb67d9cf83bc458c59.js",
+    "sha256": "8daeacff8ac72323004516b55abe4a0fa498e2892ab76e377db17aa506a5c419",
+    "exact": true
+  },
+  "android_assetlinks": {
+    "validJson": false,
+    "error": "HTTP Error 404: Not Found"
+  }
+}

@@ -1,0 +1,6 @@
+(node:48665) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Read key is separate from admin/player credentials, expires, denies mutations and arbitrary queries.
+✓ Explicit export excludes credentials, live rooms and future private columns/tables; counts match source.
+✓ Real HTTP→gzip→SQLite CLI refresh includes updates/deletions; revoked access fails without overwriting old snapshot.
+✓ One bounded export worker, safe CLI failures, admin UI script syntax and no token logging.

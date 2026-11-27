@@ -1,0 +1,94 @@
+{
+  "checkedAt": "2026-11-05T15:35:47.743Z",
+  "app": {
+    "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+    "fullName": "@huyinin219s-team/nham-nhanh",
+    "owner": "huyinin219s-team"
+  },
+  "usage": {
+    "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+    "subscription": {
+      "id": "si_defaultplan",
+      "name": "Free",
+      "__typename": "SubscriptionDetails"
+    },
+    "billingPeriod": {
+      "id": "2026-11-01T00:00:00.000Z",
+      "start": "2026-11-01T00:00:00.000Z",
+      "end": "2026-12-01T00:00:00.000Z",
+      "__typename": "BillingPeriod"
+    },
+    "usageMetrics": {
+      "EAS_BUILD": {
+        "id": "b7a276b3-32b9-59ee-9f1f-9b59d8e55a83",
+        "planMetrics": [
+          {
+            "id": "1c02e8cf-453d-5179-953f-dceed92285f7",
+            "serviceMetric": "BUILDS",
+            "metricType": "BUILD",
+            "value": 1,
+            "limit": 30,
+            "platformBreakdown": {
+              "ios": {
+                "value": 0,
+                "limit": 15,
+                "__typename": "EstimatedUsagePlatformDetail"
+              },
+              "android": {
+                "value": 1,
+                "limit": 15,
+                "__typename": "EstimatedUsagePlatformDetail"
+              },
+              "__typename": "EstimatedUsagePlatformBreakdown"
+            },
+            "__typename": "EstimatedUsage"
+          },
+          {
+            "id": "8ce1be9f-c694-590d-b2d5-1bdb73673529",
+            "serviceMetric": "LOCAL_BUILDS",
+            "metricType": "BUILD",
+            "value": 0,
+            "limit": 10,
+            "platformBreakdown": null,
+            "__typename": "EstimatedUsage"
+          }
+        ],
+        "__typename": "UsageMetricTotal"
+      },
+      "__typename": "AccountUsageMetrics"
+    },
+    "__typename": "Account"
+  },
+  "credentials": [
+    {
+      "applicationIdentifier": "com.nhamnhanh.app",
+      "androidAppBuildCredentialsList": [
+        {
+          "id": "f1d5597c-1b15-42bd-8d32-645d834b9d32",
+          "name": "Build Credentials OVXzQsC2SM",
+          "isDefault": true,
+          "androidKeystore": {
+            "id": "eb51575b-f33f-4664-bbc7-4d2fafffe412",
+            "type": "JKS",
+            "sha1CertificateFingerprint": "dd194ba0c8e86436d9c47e598188a838afc40b57",
+            "sha256CertificateFingerprint": "cb4a444399f80c9456a4199c3a8b72d8858e85837e5ec7b4e2c35e5de6dc6bbb",
+            "createdAt": "2026-11-03T08:23:01.903Z",
+            "updatedAt": "2026-11-03T08:23:01.903Z",
+            "__typename": "AndroidKeystore"
+          },
+          "__typename": "AndroidAppBuildCredentials"
+        }
+      ],
+      "__typename": "AndroidAppCredentials"
+    }
+  ],
+  "versionCode2": {
+    "id": "67b54ddc-d527-40e3-a077-5979e331a44e",
+    "status": "FINISHED",
+    "appVersion": "1.0.0",
+    "appBuildVersion": "2",
+    "gitCommitHash": "76d0f84ecbf98a53ed69628a7afd341d8857f82e",
+    "buildProfile": "production",
+    "createdAt": "2026-11-03T08:23:25.091Z"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "sourceCommit": "51577a9f8e63a398897bca8f6e73b3e34ebeaa9a",
+  "environment": "Local Node24, synthetic in-memory DB; rewrite only in test harness; source and production unchanged",
+  "original": {
+    "totalMs": 6129.692,
+    "stages": {
+      "history": 0.847,
+      "state": 0.032,
+      "selection": 6128.678
+    },
+    "timerDelayMs": 6129.916,
+    "hash": "81a5c843ac90ca7b033077e365f72e0d5c2ef2d1b1a0d8eb9019875694416d67",
+    "topQueries": [
+      {
+        "sql": "SELECT e.event,e.visitor,e.play,e.mode,e.occurred,e.data FROM (SELECT event FROM versus_study_event_owners WHERE owner=? ORDER BY rowid DESC LIMIT 500) o JOIN research_events e ON e.event=o.event WHERE e.user_id IS NULL AND e.mode IN ('sprint','blitz') AND e.occurred BETWEEN ? AND ? AND length(e.data)<=65536 ORDER BY e.occurred DESC,e.event DESC LIMIT 500",
+        "ms": 6127.205
+      },
+      {
+        "sql": "SELECT id,result,timing,created FROM training_game_evidence\n    WHERE owner=? AND created<=? AND json_extract(result,'$.mode')='blitz'\n    AND json_extract(result,'$.rules')='b8' AND json_array_length(result,'$.log')>0\n    AND id NOT IN (SELECT id FROM training_excluded_evidence)\n    ORDER BY created DESC,id ASC LIMIT 5",
+        "ms": 0.006
+      },
+      {
+        "sql": "SELECT * FROM training_game_evidence WHERE owner=? AND created BETWEEN ? AND ? AND id NOT IN (SELECT id FROM training_excluded_evidence) ORDER BY created DESC LIMIT 100",
+        "ms": 0.006
+      }
+    ]
+  },
+  "boundedJoin": {
+    "totalMs": 1.022,
+    "stages": {
+      "history": 0.03,
+      "state": 0.012,
+      "selection": 0.97
+    },
+    "timerDelayMs": 1.441,
+    "hash": "81a5c843ac90ca7b033077e365f72e0d5c2ef2d1b1a0d8eb9019875694416d67",
+    "topQueries": [
+      {
+        "sql": "SELECT e.event,e.visitor,e.play,e.mode,e.occurred,e.data FROM (SELECT event FROM versus_study_event_owners WHERE owner=? ORDER BY rowid DESC LIMIT 500) o JOIN research_events e ON e.event=o.event WHERE e.user_id IS NULL AND e.mode IN ('sprint','blitz') AND e.occurred BETWEEN ? AND ? AND length(e.data)<=65536 ORDER BY e.occurred DESC,e.event DESC LIMIT 500",
+        "ms": 0.582
+      },
+      {
+        "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+        "ms": 0.003
+      },
+      {
+        "sql": "SELECT id,result,timing,created FROM training_game_evidence\n    WHERE owner=? AND created<=? AND json_extract(result,'$.mode')='blitz'\n    AND json_extract(result,'$.rules')='b8' AND json_array_length(result,'$.log')>0\n    AND id NOT IN (SELECT id FROM training_excluded_evidence)\n    ORDER BY created DESC,id ASC LIMIT 5",
+        "ms": 0.003
+      }
+    ]
+  },
+  "sameResponse": true
+}

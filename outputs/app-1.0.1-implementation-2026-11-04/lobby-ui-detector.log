@@ -1,0 +1,14 @@
+
+3 files scanned with regex matching only (.tsx).
+Rules that need a parsed page (tiny-text, low-contrast and other element rules) did not run on them; findings are an undercount, not a clean bill of health.
+For the full check, scan the running dev server (npx impeccable detect http://localhost:PORT) or a static site's built .html.
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/src/group/GroupLobbyParts.tsx
+  line 25: [bounce-easing] cubic-bezier(.3, 1.5, .5, 1)
+    → Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.
+
+1 advisory note. Suppress with --no-advisory.

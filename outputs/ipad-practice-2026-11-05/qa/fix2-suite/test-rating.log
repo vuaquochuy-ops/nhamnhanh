@@ -1,0 +1,17 @@
+  ✓ firstAttempts: chỉ tính lần gõ đầu của mỗi câu; sai rồi gõ lại đúng vẫn là một lần sai
+  ✓ firstAttempts (luật mới, không gõ lại): mỗi dòng là một câu; hết giờ và bỏ qua đều tính là 0
+  ✓ firstAttempts: bỏ qua dòng không có độ khó d (ván cũ, Sprint…)
+  ✓ điểm hiệu suất theo mốc tốc độ: 1 / .75 / .5 / .25 / 0
+  ✓ điểm kỳ vọng: 0.5 tại rho = ln d, giảm khi câu khó hơn
+  ✓ nhật ký theo phiên bản: luật mới tính từng câu, ván khách cũ chỉ tính lần thử đầu
+  ✓ rating tăng khi trả lời nhanh, giảm khi sai; xác định (cùng đầu vào → cùng kết quả)
+  ✓ mức điều chỉnh: lớn khi mới chơi, nhỏ dần nhưng không về 0
+  ✓ NQ: người mới = 100, không có trần, có sàn, tăng đơn điệu
+  ✓ top %: ước tính theo thang chuẩn (trung bình 100, độ lệch 15) và cách hiển thị
+  ✓ Sprint và Leo tháp cũng tính NQ, và người giỏi hơn có NQ cao hơn; sai lệch ≤ 7 ở nhóm chính, ≤ 13 ở nhóm rất giỏi
+  ✓ mô phỏng: người giỏi hơn có NQ cao hơn, cách nhau rõ ràng, người trung bình ≈ 100
+  ✓ mô phỏng: cùng một người, NQ dao động ít giữa các nhóm (≈ ±6 NQ sau 1 ván, ±4 sau 6 ván)
+  ✓ mô phỏng: người tiến bộ thì NQ theo kịp (luyện tập làm NQ tăng)
+  ✓ NQ ít phụ thuộc tốc độ leo của Blitz: đổi nhịp PACE_LADDER chỉ lệch vài điểm
+
+PASS: 15 nhóm kiểm tra NQ.

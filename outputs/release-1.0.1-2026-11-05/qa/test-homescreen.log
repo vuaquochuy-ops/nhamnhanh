@@ -1,0 +1,9 @@
+{"case":"within_ttl_and_source_preserved","before":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3},"after":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3}}
+{"case":"expired_source_preserved","before":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3},"after":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3}}
+{"case":"server_restart","before":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3},"after":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3}}
+{"case":"played_more_in_safari_then_restore_including_failed_refresh","before":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3},"after":{"tier":3,"pb":{"sprint":42000,"blitz":300,"zen":90},"localHistory":4}}
+{"case":"source_local_storage_cleared_server_capsule_survives","before":{"tier":3,"pb":{"sprint":42000,"blitz":300,"zen":90},"localHistory":4},"after":{"tier":3,"pb":{"sprint":42000,"blitz":300,"zen":90},"localHistory":4}}
+{"case":"destination_stronger_merge","before":{"source":{"tier":3,"pb":{"sprint":50000,"blitz":300,"zen":90},"localHistory":3},"destination":{"tier":5,"sprint":39000,"blitz":500}},"after":{"tier":5,"pb":{"sprint":39000,"blitz":500,"zen":90},"localHistory":4}}
+PASS homescreen UA/query/eligibility; durable one-use/30-day expiry/restart/refresh/alias/merge/source preservation. Android shared storage and iOS URL selection still require real-device QA.
+(node:57631) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

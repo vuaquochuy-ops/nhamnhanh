@@ -1,0 +1,2345 @@
+{
+  "createdAtVN": "2026-10-23T16:33:12.381327+07:00",
+  "purpose": "Local code/flow consolidation only; no code change or deployment",
+  "commit": "bc4405d1dd522f24e727a9f6b682f7f3f6cd62d9",
+  "branch": "codex/practice-staging-20261022",
+  "repository": "https://github.com/vuaquochuy-ops/nham-nhanh-giai-doan-1",
+  "releaseCheckout": "/private/tmp/nham-ui-staging-release-20261023",
+  "counts": {
+    "forms": 29,
+    "stages": 49,
+    "learningTypes": 146,
+    "distinctStages": 47,
+    "mixedStages": 2,
+    "speedForms": 27,
+    "speedScopes": 78,
+    "canonicalQuestions": 94442,
+    "typeMemberships": 94498
+  },
+  "sourceFileCount": 461,
+  "sourceBytes": 8776426,
+  "sourceZipSha256": "b48f036aa9e851c48b2dfc862f73b7e4d8c77f9389c4dac544235e263f2cbd28",
+  "sourceFiles": [
+    {
+      "path": ".dockerignore",
+      "bytes": 115,
+      "sha256": "8caaa95cd0cc71cf91ebc8b570c5b8c33eee079f1fba417556886b3c8475a136"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 66,
+      "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 811,
+      "sha256": "a3368ac8d87506ca00a57a9bf195dc15c1819dc7d4eba5bb9269f35507340381"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 711,
+      "sha256": "adb9dc8b3de78ace8b856aac12a7a2ef01f4f7e02091595f0f4b2cf68926ac0b"
+    },
+    {
+      "path": "App.tsx",
+      "bytes": 28325,
+      "sha256": "4f54e26483d6f3a0abfb0c7fe2aca4e464726fa7adbf1c0ebcdd432715dcef1a"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 84771,
+      "sha256": "17ced95cd700fce89b5e73b234219768d65b7c8e4189043bf4bf36d3b68dac5f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 26890,
+      "sha256": "5cb054d1f4c50799d203ee54ce8169c2cdd2c3ce39a878e43e462ced42834376"
+    },
+    {
+      "path": "app.json",
+      "bytes": 2541,
+      "sha256": "976b49af117d6ae3d45d3302880eea4e2e9bc6a0fcd5102bd9d8b243e7c345bc"
+    },
+    {
+      "path": "assets/android-icon-background.png",
+      "bytes": 17549,
+      "sha256": "fb139c2dee362ebf2070e23b96da6fc0d43f8492de38b8af1fd7223e19b5861d"
+    },
+    {
+      "path": "assets/android-icon-foreground.png",
+      "bytes": 78796,
+      "sha256": "9e3d0315a33c6799de601dd34cd8bf8cc3a8d16f3bf75592baec2ceb7240b391"
+    },
+    {
+      "path": "assets/android-icon-monochrome.png",
+      "bytes": 4140,
+      "sha256": "6371fc2c12e33ad2215a86c281db3d682a81bebe7c957a842c13b8bf00cceb83"
+    },
+    {
+      "path": "assets/favicon.png",
+      "bytes": 1511,
+      "sha256": "a807d808115f4f120e58c132de726ef59c4a90ebc21ea258f1cd2614a48cebc2"
+    },
+    {
+      "path": "assets/icon.png",
+      "bytes": 46069,
+      "sha256": "727545e04a623e89241015866ff64041ef23bef1ca063629a07fdd031fc3ef05"
+    },
+    {
+      "path": "assets/icon.svg",
+      "bytes": 775,
+      "sha256": "9edb0c982c75132ebca8bd170bf6a6a118cb90bd3f0119e0cd1232c287e29c33"
+    },
+    {
+      "path": "assets/music/music-a.wav",
+      "bytes": 705644,
+      "sha256": "4dbba5cee620e5e3d1ca100effd6d243fb2a4ab51e026510c7e50b6082f08362"
+    },
+    {
+      "path": "assets/music/music-b.wav",
+      "bytes": 705644,
+      "sha256": "0f0f374b5fc43a37630305f4f573fa40539dea4c728d547579ba177548a65a80"
+    },
+    {
+      "path": "assets/music/music-c.wav",
+      "bytes": 705644,
+      "sha256": "21d230e8f33e03b28faed638d995b456698cd15642434e8987aa83a217f35d93"
+    },
+    {
+      "path": "assets/music/music-d.wav",
+      "bytes": 705644,
+      "sha256": "71ce218666e2c71e5407d502b60713b3730fd52493bd0582249c4a048d09a91c"
+    },
+    {
+      "path": "assets/practice/path-check.png",
+      "bytes": 1062,
+      "sha256": "3297dd3d8d3dadd7a2d5c3198f91e4f0684f795dd8982f3b59053c03e1efebf3"
+    },
+    {
+      "path": "assets/practice/path-speed.png",
+      "bytes": 1042,
+      "sha256": "8552b8a578f78e6ae63aac3ca73c267b4ffa05a00d77fccb2e7741b6a69bfcbf"
+    },
+    {
+      "path": "assets/practice/percentage-three-quarters.png",
+      "bytes": 2139,
+      "sha256": "3a4b734d6cb0380cc17cc25914623840880f88bbefd5df6c5c764a65d23fcd62"
+    },
+    {
+      "path": "assets/sounds/alarm.wav",
+      "bytes": 45908,
+      "sha256": "acb4657ff3787dc4b631e0f6fb6576dab7760689075d42a6166120d253309417"
+    },
+    {
+      "path": "assets/sounds/attack.wav",
+      "bytes": 22094,
+      "sha256": "ee77353c981709d48f3731e1ae3965ba20b9e3049151692de77c34488428620b"
+    },
+    {
+      "path": "assets/sounds/break.wav",
+      "bytes": 30032,
+      "sha256": "64087ee7d8685ae3ee1c4470e3eb30202dfb0cdeaad20e179bff6a2017d23891"
+    },
+    {
+      "path": "assets/sounds/combo-break.wav",
+      "bytes": 16802,
+      "sha256": "b7bdd9a29f1f1080e814eee1c2b62ad847ba1e1b076d0cc4518282d23c662a8b"
+    },
+    {
+      "path": "assets/sounds/combo-chime.wav",
+      "bytes": 12392,
+      "sha256": "cee9fbb0deb6fa90e4c9b5b5f7f91bff2de1b3dd99495f4f9f33d12757cc7204"
+    },
+    {
+      "path": "assets/sounds/combo-stage1.wav",
+      "bytes": 8334,
+      "sha256": "26be429cd2d1044ab35baafaa6ab656b6a48a764ee4c0a1f2e25fc32dbb3b595"
+    },
+    {
+      "path": "assets/sounds/combo-stage2.wav",
+      "bytes": 10628,
+      "sha256": "323d900240d4b39acefc6b78f4f0c56edc878d04102955a6b5ae378a00ad90fb"
+    },
+    {
+      "path": "assets/sounds/combo-stage3.wav",
+      "bytes": 10628,
+      "sha256": "ad2f3d9cb05bea6fef81817fb397e86242453464fc28db9b1b625f144c00a8bc"
+    },
+    {
+      "path": "assets/sounds/combo-stage4.wav",
+      "bytes": 10628,
+      "sha256": "99dccd9d195f36042cac1e762969a397d118390a683a288fff8b72e7755abc52"
+    },
+    {
+      "path": "assets/sounds/combo-stage5.wav",
+      "bytes": 10628,
+      "sha256": "2a0cc006bfde5b71e25731f377ea92f6c5916245de511b64b72372383c80c639"
+    },
+    {
+      "path": "assets/sounds/combo.wav",
+      "bytes": 36646,
+      "sha256": "e1c04d73b915cd897e29e2b2a1a22aca36b96a3b8d6db24040892894084970ce"
+    },
+    {
+      "path": "assets/sounds/correct0.wav",
+      "bytes": 15920,
+      "sha256": "30952353dc2df68f78d824a6620b448af2d8447d551841d8d2a2c4afabc20716"
+    },
+    {
+      "path": "assets/sounds/correct1.wav",
+      "bytes": 15920,
+      "sha256": "a06f8cd3832842c54453c231765ed1aaca3d1036f3c4390071a097fabb4a9c40"
+    },
+    {
+      "path": "assets/sounds/correct2.wav",
+      "bytes": 15920,
+      "sha256": "0bed8e3294d22fc18e18340c0b8060c5b991e6d769f3401d369561c9880cfb59"
+    },
+    {
+      "path": "assets/sounds/correct3.wav",
+      "bytes": 15920,
+      "sha256": "d1b13389b26cc7245ee2c861b767c7aa95384db77242de079c55eee6e8d732d8"
+    },
+    {
+      "path": "assets/sounds/correct4.wav",
+      "bytes": 15920,
+      "sha256": "28cf382ab4bdcdd2a2f088c1447f37cd19bbd9881308e21e7ef50bbd5b6ffaf8"
+    },
+    {
+      "path": "assets/sounds/correct5.wav",
+      "bytes": 15920,
+      "sha256": "5b2b9796079732930b6a430ece8a7da9ee3cc3c786110bdb8fccea38e3bc9db2"
+    },
+    {
+      "path": "assets/sounds/correct6.wav",
+      "bytes": 15920,
+      "sha256": "cb4b61123778cce3ceb1b92ef676b1d8c380440d23adbe6d11d4def2193b080c"
+    },
+    {
+      "path": "assets/sounds/correct7.wav",
+      "bytes": 15920,
+      "sha256": "845e2eeab0e37d87ef57c181c48f1149da731e717db3140a2d42fa11f7978042"
+    },
+    {
+      "path": "assets/sounds/count.wav",
+      "bytes": 10628,
+      "sha256": "9c829e93a427c99172b11665b8146de498f8e635524853711a37e31bab4cb5fe"
+    },
+    {
+      "path": "assets/sounds/duel-danger.wav",
+      "bytes": 16802,
+      "sha256": "4a0a1562fb08e929e1bab138e91bfdeaa0b1a1010473152cf0a7e79109e9f217"
+    },
+    {
+      "path": "assets/sounds/duel-heal.wav",
+      "bytes": 19888,
+      "sha256": "3671a401fb0c37b29418e7101a134d70cb62a027dfe428c30726e59989568bd0"
+    },
+    {
+      "path": "assets/sounds/duel-hit.wav",
+      "bytes": 13274,
+      "sha256": "6f078a2378816a38e460dadd9b52073d5f854e3e4e92b68a2a68ec8383497b3f"
+    },
+    {
+      "path": "assets/sounds/duel-shot1.wav",
+      "bytes": 10628,
+      "sha256": "d1356c78c05856e5da2758d0af1143c8a2706187e75a1da2e8e4ea38e178f254"
+    },
+    {
+      "path": "assets/sounds/duel-shot2.wav",
+      "bytes": 10628,
+      "sha256": "0051adef3cb1c434b53d94daad6da27269424acc82587479cfd41ee8ce4b9a29"
+    },
+    {
+      "path": "assets/sounds/duel-shot3.wav",
+      "bytes": 10628,
+      "sha256": "c93bb11e2798214a54eae1b27f69b8a769d11010e32b58ca06d62b8aecd327c6"
+    },
+    {
+      "path": "assets/sounds/duel-shot4.wav",
+      "bytes": 10628,
+      "sha256": "d7efbc672eb33ab341d1b771fc54ac4f14adeb947a3f916c2d4a145da4504e6d"
+    },
+    {
+      "path": "assets/sounds/duel-wrong.wav",
+      "bytes": 6660,
+      "sha256": "d9debd84bfb77b6f30619c76cb8a650f596ee9121540f4a8fc937a9a5de76ce0"
+    },
+    {
+      "path": "assets/sounds/go.wav",
+      "bytes": 26504,
+      "sha256": "c727808768b35d57b37d1f3b10d9ca069bdce6d2c97f2ca0d31994400539ca38"
+    },
+    {
+      "path": "assets/sounds/heat.wav",
+      "bytes": 61782,
+      "sha256": "cca1219d3100ec0bcd1275149349efbce1f2dc65e60bb0d2486f1ed969c3e669"
+    },
+    {
+      "path": "assets/sounds/hit.wav",
+      "bytes": 17684,
+      "sha256": "d29bfe3e8ed19f704d6cbb3d4030656034c1efef8dddab36192574783b2ec4d5"
+    },
+    {
+      "path": "assets/sounds/key.wav",
+      "bytes": 3130,
+      "sha256": "e3dedfd66c616c0c349aa576f63c73fb9814626e9912b6e52d54d31b4821fb14"
+    },
+    {
+      "path": "assets/sounds/levelup.wav",
+      "bytes": 79424,
+      "sha256": "a249e2250dee8dbe5ab6692c4f5ee86af2573fcd2f113fb4e38e54ca9c28c75c"
+    },
+    {
+      "path": "assets/sounds/lose.wav",
+      "bytes": 67958,
+      "sha256": "dc664a488f55d5287806273f0088b037017dff1ce16de726279bcdc870adeb9d"
+    },
+    {
+      "path": "assets/sounds/skip.wav",
+      "bytes": 19448,
+      "sha256": "9dd1be399134192ed34c50ec0679c7dc077cf1b7d4358fdfa573a33ea4dda36c"
+    },
+    {
+      "path": "assets/sounds/smash.wav",
+      "bytes": 97064,
+      "sha256": "e8e40890313fd9ca5d5765a7f7295cbb3174bcf1aef9ad4e219c7db99ca246eb"
+    },
+    {
+      "path": "assets/sounds/stamp.wav",
+      "bytes": 30912,
+      "sha256": "6830916b9b8e1f131714c7e04c31c2ccbc0896466a4acf1941818f72772074fb"
+    },
+    {
+      "path": "assets/sounds/tick.wav",
+      "bytes": 2690,
+      "sha256": "dda58e6a14e1896757eac1b0a8aff03755926b01430a19ab2cbfadbb2df2b614"
+    },
+    {
+      "path": "assets/sounds/vai.wav",
+      "bytes": 127934,
+      "sha256": "98bd0550f07fed43cd0a5ef67f4f31c0db2c0089d560ab6ca16529adfc7c9d2f"
+    },
+    {
+      "path": "assets/sounds/win.wav",
+      "bytes": 68840,
+      "sha256": "fc64d0ea7ed56bd363278e5cf37d96413625e80344b7b5c241e86834f44f79c7"
+    },
+    {
+      "path": "assets/sounds/wrong-clear.wav",
+      "bytes": 10628,
+      "sha256": "c64fa268041237c6bd9b41f80e50a1584d23bfeba413e81ba6c1779a7bd0722d"
+    },
+    {
+      "path": "assets/sounds/wrong.wav",
+      "bytes": 19448,
+      "sha256": "ff8f01ea8d695f1cd3971c769e10fc44df7c8847327add8aeac05eadc4cd38fa"
+    },
+    {
+      "path": "assets/splash-icon.png",
+      "bytes": 17547,
+      "sha256": "5f4c0a732b6325bf4071d9124d2ae67e037cb24fcc9c482ef82bea742109a3b8"
+    },
+    {
+      "path": "design-qa.md",
+      "bytes": 10006,
+      "sha256": "5768361b7532eb1654bd53db3de2e2e07a7c9eb05638f1c542291f485642f284"
+    },
+    {
+      "path": "docs/ACCOUNT_CONNECTION.md",
+      "bytes": 4890,
+      "sha256": "a72979702019ca433b3ee3adb07de3b72167a34934f62bc8839e7ca2784c44ac"
+    },
+    {
+      "path": "docs/ANALYTICS_ACCESS.md",
+      "bytes": 7669,
+      "sha256": "70178c271d1a49a84614bd0302ead413e0953c30eb2e15deccb4a9f2aa6a5f89"
+    },
+    {
+      "path": "docs/APP_STORE.md",
+      "bytes": 18130,
+      "sha256": "e0a0a1566ae080f44b190964689252e423b381d7f26bd4ce9dc16d34f058c85c"
+    },
+    {
+      "path": "docs/GROUP_SESSION_THRONE.md",
+      "bytes": 6848,
+      "sha256": "e895f0a476a3b63846b5d2b03d1274772c53579b1af88b5d74993f3a70ac6d72"
+    },
+    {
+      "path": "docs/LEVEL_DESIGN_NQ.md",
+      "bytes": 15462,
+      "sha256": "2848b51778e193b1b2c11220a6f8433e727a611fdfb8d4778f9acdcc79ceec8c"
+    },
+    {
+      "path": "docs/LOCALIZATION.md",
+      "bytes": 8802,
+      "sha256": "969c38262177c07c4073256a3f46966647423d2fd973ac874eda779d00c92cbe"
+    },
+    {
+      "path": "docs/LOCALIZATION_RELEASE.md",
+      "bytes": 3066,
+      "sha256": "2c2c9c1f868b03be0c850208a41f6b6d849e5073258d55c68eb1bb0945002008"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "bytes": 7999,
+      "sha256": "85921460800160818276d2751e774202e64bcb4266f469a739c74ad06782fa47"
+    },
+    {
+      "path": "docs/POST_SURVEY_FEEDBACK.md",
+      "bytes": 2989,
+      "sha256": "15bd9ed3a23484bea0acb136144e78163b42c3d13eb1e3823a5e4ad6586c4162"
+    },
+    {
+      "path": "docs/PRACTICE.md",
+      "bytes": 20717,
+      "sha256": "6b1ee82505d000af5d11d72cc5e7e3b75565884ba632bb9a820394adfd5cbeb3"
+    },
+    {
+      "path": "docs/PRACTICE_STAGING.md",
+      "bytes": 11187,
+      "sha256": "8ce1d6477a72b3aa0a87d240884a6b8b15612e87c1575019831c0b4913ec1351"
+    },
+    {
+      "path": "docs/PRACTICE_TRACKING.md",
+      "bytes": 7484,
+      "sha256": "2218f482b18ba4ea91850ee28f186c4b4cbe04067757eeb7d51b01c18b96429a"
+    },
+    {
+      "path": "docs/SKILL_LADDER.md",
+      "bytes": 25370,
+      "sha256": "ce3c9989498aa22c0e7ad785e99baa8b47a4fde059b984b71f3bcdd31e40e838"
+    },
+    {
+      "path": "docs/SPRINT_MASTERY.md",
+      "bytes": 6921,
+      "sha256": "b0dd4c6cdf04877dc804782bb5c162d1744aaeb8404da78fd1d240282d2ffba6"
+    },
+    {
+      "path": "docs/TOWER.md",
+      "bytes": 12974,
+      "sha256": "841faa9118faca6776da438bb5e71cf0079f577399a2314c479787cf76a2d5cf"
+    },
+    {
+      "path": "docs/TRAINING_PATH_EXPERIENCE.md",
+      "bytes": 2953,
+      "sha256": "c666dec089a90f2a6214b56b40f133dc528738ecc2808e591e1e8bcc62e23878"
+    },
+    {
+      "path": "docs/TRAINING_SPEED_CONFIG.md",
+      "bytes": 3622,
+      "sha256": "ca3684dc48f01d3ba7415bae6241dca73570d1e33aca888d6c02e0b1fd5c6f64"
+    },
+    {
+      "path": "docs/VERSUS_AB.md",
+      "bytes": 9297,
+      "sha256": "43a8eec75f4724e63510398aba3640fc55583b0267b961dce9c9fb24ea1b9cbf"
+    },
+    {
+      "path": "docs/VERSUS_COMBAT.md",
+      "bytes": 11174,
+      "sha256": "5f8ae89fee7343ff6801dbc3d332b2ad3a22feacbe44228bbb6ecc1ac1004912"
+    },
+    {
+      "path": "eas.json",
+      "bytes": 470,
+      "sha256": "c86d1f875d7ab48a7e8bfc67d5a57808aa1e252469973d6ec388b5f040138f81"
+    },
+    {
+      "path": "index.ts",
+      "bytes": 307,
+      "sha256": "5c157f4d44972d9c84415e1e4bda595b3abcd8cf733f8a9cd20935bec3eccc42"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 247445,
+      "sha256": "4a25b5510771a954bb7316994be4b4083da79ad7010df36fbbfb3f6ff7ae4d35"
+    },
+    {
+      "path": "package.json",
+      "bytes": 954,
+      "sha256": "457051b91acfa1e9b8fbac49a284ecbd4876a83cb408c5ae9566b78077af238a"
+    },
+    {
+      "path": "public/.well-known/apple-app-site-association",
+      "bytes": 710,
+      "sha256": "732794c8676ac449a9a0ae4c3e204b60b6e0a4a55c9d0495e3dc402737661d83"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 2514,
+      "sha256": "bb2d4b5aa99c97263f9f3076675696dec012f712ba3cbe85ef8365cd3172c8c0"
+    },
+    {
+      "path": "public/legal-language.js",
+      "bytes": 579,
+      "sha256": "6db4f37190b224797a1fad52bc8931e32d01d1584efc7bb621193a54627a671d"
+    },
+    {
+      "path": "public/legal.css",
+      "bytes": 1533,
+      "sha256": "60ca2196bcb0ff5ed0530e750fe3211bdacc09c072ed039628433f147b91ed0c"
+    },
+    {
+      "path": "public/privacy.en.html",
+      "bytes": 6557,
+      "sha256": "19cc26bb68a19c4cc9e84631f76bc066c6a1d8db78a0cbcde5f2679746ae1fb3"
+    },
+    {
+      "path": "public/privacy.html",
+      "bytes": 8304,
+      "sha256": "c30bf878b7899eb7fa9a1e68338f7100e254e0c4364adae463ba5731cb400b3d"
+    },
+    {
+      "path": "public/support-form.js",
+      "bytes": 5739,
+      "sha256": "c37b54b1276318099098655d93c862e19539ffb05edd2edb7a4fbe2a8b45b67c"
+    },
+    {
+      "path": "public/support.en.html",
+      "bytes": 2625,
+      "sha256": "ea742a9d12efa8c4869263dd5262906dc704f93ebd422e272451fea44235d3e2"
+    },
+    {
+      "path": "public/support.html",
+      "bytes": 2665,
+      "sha256": "706e50790e4e2862407a911741dcb8abc1c4b0a3f9449051ac154319b9bd57e9"
+    },
+    {
+      "path": "railway.json",
+      "bytes": 247,
+      "sha256": "13a0eff254056cfcf5d7edc3fb182818cab6e43b7ab322c8f6a4dfa4219058c4"
+    },
+    {
+      "path": "scripts/generate-feel-sounds.py",
+      "bytes": 3275,
+      "sha256": "e72256b36bb8731f0021e569059c2f3b4b547629a1f7b0fd4e8e8e500695fa4a"
+    },
+    {
+      "path": "scripts/localization-copy.cjs",
+      "bytes": 3603,
+      "sha256": "8ad4316a1ae15b2c8c3e1f8e692c42f1b2d6fb443434816b5c6a21aed7152b54"
+    },
+    {
+      "path": "scripts/make-duel-sounds.py",
+      "bytes": 1661,
+      "sha256": "c0b62f296d0790b12ae24a4ccaf75d05436c49dbb854b4ffc8597d11b18e5671"
+    },
+    {
+      "path": "scripts/pull-analytics.py",
+      "bytes": 7258,
+      "sha256": "eb078fa1633ef2d86654f05230f79c56fff331d5789e1a696cad3b60dc2c33b1"
+    },
+    {
+      "path": "scripts/render-icon.cjs",
+      "bytes": 485,
+      "sha256": "71523cde83fb01043c46d6fa84e8d5b0f39db9f4b24e3c099203ec3815d0b620"
+    },
+    {
+      "path": "scripts/test-all.py",
+      "bytes": 2618,
+      "sha256": "b6dd6f418324be4a7f4691f83b000e5e8f5c2093cd5c6c57afaad4e6d1bcd75f"
+    },
+    {
+      "path": "scripts/training/benchmarks-calibrated.json",
+      "bytes": 20356,
+      "sha256": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89"
+    },
+    {
+      "path": "scripts/training/benchmarks.json",
+      "bytes": 1657,
+      "sha256": "9a710d089111c2ab766016247aefa1893d667c0637ed449d7da5e903504fc0ec"
+    },
+    {
+      "path": "scripts/training/blueprints.py",
+      "bytes": 1549,
+      "sha256": "04c4bb3578ade19652401309e05b019eb360f51c93c00ac70361f887f5673db6"
+    },
+    {
+      "path": "scripts/training/branches.py",
+      "bytes": 6791,
+      "sha256": "72ef296a0fc51aed53b66a86da8d0c00c22533562de2cd9cfecddc3674cdacb9"
+    },
+    {
+      "path": "scripts/training/build.py",
+      "bytes": 6212,
+      "sha256": "252d6b0c8c7f145d67c282ff4cfbd9bcd497997a80bc54a9a0f45553bf4286a9"
+    },
+    {
+      "path": "scripts/training/calibrate.py",
+      "bytes": 11393,
+      "sha256": "b3d69c22529f096b662e7bcdf1069524d0ec8d062998b0135768055f0d82d7a1"
+    },
+    {
+      "path": "scripts/training/calibration_math.py",
+      "bytes": 641,
+      "sha256": "cd000447e64583c697b9099f80b1ac37dce8288dcbef925c4c4671b00a78ec6c"
+    },
+    {
+      "path": "scripts/training/classify.py",
+      "bytes": 11959,
+      "sha256": "ffc3550224cd42c35c1f9c88c2452cc3fd7d0e4148facefc04af3c98e3e17042"
+    },
+    {
+      "path": "scripts/training/domains.py",
+      "bytes": 2808,
+      "sha256": "506316b68536910d70b2a5da39be04d292f2019f3d2ddac20fe61b413d7458c2"
+    },
+    {
+      "path": "scripts/training/fixture-oracle.py",
+      "bytes": 4624,
+      "sha256": "788c6f7ccc50c5ac7869c24498450bfc24637d4a2e44acd9474b8f062557a52f"
+    },
+    {
+      "path": "scripts/training/test_calibration.py",
+      "bytes": 1131,
+      "sha256": "ee37453bc86e38ba8e852ca01693dd8361c6d415e091c7d732d50c4c3ec55cf4"
+    },
+    {
+      "path": "scripts/training/ui-fixture.json",
+      "bytes": 46639,
+      "sha256": "67269c59cb1551626a4706610abb9b50ef1270ba070d293bb01a953a5c0d4469"
+    },
+    {
+      "path": "server/Dockerfile",
+      "bytes": 629,
+      "sha256": "ceffb537c40553628b5f1bf64dc1015f3c9c233f4297b4253483059e1a4ece3c"
+    },
+    {
+      "path": "server/Dockerfile.staging",
+      "bytes": 746,
+      "sha256": "0fbb311f5d32d678e3ecb215df4ec57599b2567e4f7b51ccb31dd92e380b03c6"
+    },
+    {
+      "path": "server/accounts.ts",
+      "bytes": 41515,
+      "sha256": "b2aaed1328886479dc5cdc3ad90f285a6f8ea413c9362f7b7c670b3b27c50b52"
+    },
+    {
+      "path": "server/accountsessionclienttest.cjs",
+      "bytes": 13178,
+      "sha256": "06d6ed2c7536a156b27775e9c61f159fb9c792f042ebb05e67f5acc7ce29a98a"
+    },
+    {
+      "path": "server/accounttest.ts",
+      "bytes": 14071,
+      "sha256": "d0ed592a25933223176c492a10d8b7b8b51c89d3438bfdb7ba311cfd2e203a3a"
+    },
+    {
+      "path": "server/activationAdmin.ts",
+      "bytes": 6643,
+      "sha256": "2b2c75f5a08bf01e469a67878d3a4610c44911c7679cfd5ff65f09a1d8d493ff"
+    },
+    {
+      "path": "server/activationReport.ts",
+      "bytes": 7943,
+      "sha256": "461f4a7aaf063ed86bf6b670e83c3465ce047fbac14d17074800275a867d194f"
+    },
+    {
+      "path": "server/activationclienttest.cjs",
+      "bytes": 8107,
+      "sha256": "15defe321496b72384b4d989e46200769aeff1695871281739ec300940f783b7"
+    },
+    {
+      "path": "server/activationtest.ts",
+      "bytes": 7964,
+      "sha256": "443c1002abd0d293ba98e0c0013c834c60af73d1c1be818fe7ffbd32a8927831"
+    },
+    {
+      "path": "server/analyticsAccess.ts",
+      "bytes": 1669,
+      "sha256": "be521e3de31f817bdbd67ea162e8127ba72b7ffd30fdc5d5fd5c8fd510903dc6"
+    },
+    {
+      "path": "server/analyticsAdmin.ts",
+      "bytes": 2631,
+      "sha256": "9dddec3ee650bd18414e32eebf955c53ce618999c87e500dfdb323ae4ec2296a"
+    },
+    {
+      "path": "server/analyticsExport.ts",
+      "bytes": 6232,
+      "sha256": "5c65c458f02585aa506835945ad5c238e55ce77f6db1658d348c5bfadcec3fcb"
+    },
+    {
+      "path": "server/analyticsSnapshot.ts",
+      "bytes": 1747,
+      "sha256": "f500181155021d96f97e1e86a32f33503a0c59be50b10f5bfc3918254700c0cc"
+    },
+    {
+      "path": "server/analyticsWorker.ts",
+      "bytes": 523,
+      "sha256": "ac53717dbb401758ea35b28858073af15c629a897f98bc822f8ce45cd8e96f79"
+    },
+    {
+      "path": "server/analyticstest.ts",
+      "bytes": 8567,
+      "sha256": "af2d5de839c11e04492d17911f86315f0cca2583a7aa0fb32449d6104d3e742c"
+    },
+    {
+      "path": "server/backup.ts",
+      "bytes": 1800,
+      "sha256": "055bf2008fec756435429b0743618d01745365e5bfaafcacefbd314276d770d9"
+    },
+    {
+      "path": "server/backupCli.ts",
+      "bytes": 260,
+      "sha256": "c4ed0c4db54a10f7bdffda5959f8120e644b064c55c9ed0e4dd3180133e936e2"
+    },
+    {
+      "path": "server/backupWorker.ts",
+      "bytes": 2908,
+      "sha256": "49ea03d42b7b40eb24462377ee386762e614bbb9ed8a6742c6660dee6fa4f2fe"
+    },
+    {
+      "path": "server/boot.ts",
+      "bytes": 528,
+      "sha256": "a18bdf66bc7e47ea489f56a29c024fc6c73c26fd7463e2bacc2bddbbb6e4a463"
+    },
+    {
+      "path": "server/connectionTiming.ts",
+      "bytes": 1839,
+      "sha256": "6cad0bd88e357ec1564ca11cb8bc947d73c92047702bf413fcf861e269c1f1c2"
+    },
+    {
+      "path": "server/connectiontimingtest.ts",
+      "bytes": 3195,
+      "sha256": "6ab9c994a601a32ad28ca71585fbc8c7cb9ae51a69a4f41911e603fd0a88af76"
+    },
+    {
+      "path": "server/contacts.ts",
+      "bytes": 1757,
+      "sha256": "8c0efe9717f261537dc8f0fcaa1c063ef6edfab0b1d5806782bc40ce67063338"
+    },
+    {
+      "path": "server/databasePath.ts",
+      "bytes": 265,
+      "sha256": "7d94a4319db50b45f37fb0b066b5f75fa40ea8b9941d7ebfe74cca2c49c6606c"
+    },
+    {
+      "path": "server/deleteAccount.ts",
+      "bytes": 5844,
+      "sha256": "6cc5f76080e88c193536b0ff4e5b6bc4eab485776cc03b8b9a89828ef1c2b97e"
+    },
+    {
+      "path": "server/deleteaccounttest.ts",
+      "bytes": 8302,
+      "sha256": "2ff68f6f667b063c2e4f5d9bacdd963d1c8a4e7c848563cd8a3e9043e8516adf"
+    },
+    {
+      "path": "server/duelfeedbacktest.cjs",
+      "bytes": 2225,
+      "sha256": "ac3f141e0982b3c9e53c916df2c04c53963aef5bbde22ab2367f9869ecf5d718"
+    },
+    {
+      "path": "server/engagementAdmin.ts",
+      "bytes": 14731,
+      "sha256": "cbea8c1b9b4edd86ba1a04b84f0bd08c2f1bd0e3ba21a0d5e714eeacf6178288"
+    },
+    {
+      "path": "server/engagementReport.ts",
+      "bytes": 11231,
+      "sha256": "b1075f1532d5b6b65a1f82eac014072b442b601c8693ee12d2d74c7def168d0d"
+    },
+    {
+      "path": "server/engagementtest.ts",
+      "bytes": 10026,
+      "sha256": "ef7d3f61904ee6bb219875714628fe46d479f8d337284869400fa7aa0dd12a3b"
+    },
+    {
+      "path": "server/feedbacktest.ts",
+      "bytes": 5024,
+      "sha256": "a318a8e5e26aa5cf4e20be24cefa827474b4bf4776ee0b8b2ac0ead91d300368"
+    },
+    {
+      "path": "server/feelReport.ts",
+      "bytes": 2626,
+      "sha256": "8285394836117c31282453dbf897738904728b42674efc0fb40b6bf93f4ca82f"
+    },
+    {
+      "path": "server/feeltest.ts",
+      "bytes": 4296,
+      "sha256": "73242053c05d868df8c9623e66ec455ce9832d62d232783985ff18bf60894889"
+    },
+    {
+      "path": "server/fixtures/questionLegacy.json",
+      "bytes": 2845,
+      "sha256": "6a6432257686e68e674a25bb883241df21c0b88e911719dad7a2144af4de3a44"
+    },
+    {
+      "path": "server/groupServer.ts",
+      "bytes": 15381,
+      "sha256": "c79baa1cf9c1b79cbec1da2e2a59603b582537da74a856924f3969d2ec4808da"
+    },
+    {
+      "path": "server/groupSessionReport.ts",
+      "bytes": 1578,
+      "sha256": "bd7e21b60f80384bc528b791cf0e1859c881487ef7f3774ce51b418cb9e33763"
+    },
+    {
+      "path": "server/groupStore.ts",
+      "bytes": 2719,
+      "sha256": "f5fe5fae14c720b492c293dea6ba08e1a4e6e8ac7de18c691792a25dc393c195"
+    },
+    {
+      "path": "server/groupfeedbackclienttest.cjs",
+      "bytes": 8388,
+      "sha256": "cd8cbed265fa5dafd8d7566907c187a37910ef6fa48c8c0859a068e5fa40bc45"
+    },
+    {
+      "path": "server/grouppersistencetest.ts",
+      "bytes": 3324,
+      "sha256": "68fc47054cd4e0b179cb06148e3aa800eb0302428703162484fa8bec43d6d7a8"
+    },
+    {
+      "path": "server/groupsessionnettest.ts",
+      "bytes": 5405,
+      "sha256": "b1b0481dbe07493122efd5660c9f5ea8b9de6a5b725d9c5eb437f507355d0717"
+    },
+    {
+      "path": "server/groupsessiontest.ts",
+      "bytes": 5023,
+      "sha256": "e421307c8be86927b4c3a219cfde8eaaaec6c48aabd996f3e73846e768822297"
+    },
+    {
+      "path": "server/grouptest.ts",
+      "bytes": 5579,
+      "sha256": "c557af43d0a64e01bae373093cf08df76fc20af4bf59cfd94c87aebfcb3dc96c"
+    },
+    {
+      "path": "server/groupthronetest.ts",
+      "bytes": 6980,
+      "sha256": "681c221baeb471525d3fb940ac71ca20ca1a5f711d8d5767a68d5599a0b19ffc"
+    },
+    {
+      "path": "server/grouptrackingclienttest.cjs",
+      "bytes": 4482,
+      "sha256": "249e9e82068c58031206cfa649092380d21ac36ef12f1e6b7201ac671e73ba58"
+    },
+    {
+      "path": "server/guesttest.ts",
+      "bytes": 10777,
+      "sha256": "a922585400a7654bad223454fb92b2bfe84fbd384b7cdc810ac576fcfe5841e0"
+    },
+    {
+      "path": "server/hardeningtest.ts",
+      "bytes": 10306,
+      "sha256": "65ac221e1d1534e4d62f5332179e4da9c0ef360a2605cd0cb83027baec6f0e97"
+    },
+    {
+      "path": "server/i18ntest.cjs",
+      "bytes": 8916,
+      "sha256": "f1d25ab4b7bba9fddbc08b95aa13b0bdd242a4ec175a423e7f5971ff2467a5a4"
+    },
+    {
+      "path": "server/identityEvents.ts",
+      "bytes": 377,
+      "sha256": "5d37732bc1d5e3e7f976ce91b78da312917e6c5e1f0ddbf3efb1d89f6516f1b1"
+    },
+    {
+      "path": "server/index.ts",
+      "bytes": 24432,
+      "sha256": "6e33e92ca451ae86c0663de106228fb8c0d1718ae444aeab116c523caf98486b"
+    },
+    {
+      "path": "server/inputnettest.ts",
+      "bytes": 6783,
+      "sha256": "36c5b0a93e1ca33e3e787deb936fad97da6adbdd4f6452eae5cfcaf7abec6ad1"
+    },
+    {
+      "path": "server/inputtest.ts",
+      "bytes": 5218,
+      "sha256": "64198fb387670024192cee7f4c0fba170a6bd61abd51710eea071d99ab251de3"
+    },
+    {
+      "path": "server/languageaccounttest.ts",
+      "bytes": 2817,
+      "sha256": "afe7c71dadd25df1cc1338d72adc14cbeac15486df938b4eaa5aee717d817b0d"
+    },
+    {
+      "path": "server/leaderboard.ts",
+      "bytes": 3211,
+      "sha256": "3a68bc04ae167f39bbffd0e58ce00b45801705ae5470a57b3db0815b9957dca1"
+    },
+    {
+      "path": "server/linkentrytest.ts",
+      "bytes": 2056,
+      "sha256": "c2ae4c47aa2af7e60b5e73659b316c150c33928fca8fa1171c547dcbb757a313"
+    },
+    {
+      "path": "server/localizationLegacyMock.cjs",
+      "bytes": 916,
+      "sha256": "420315951ebc136515e718d01988c688ae9566683bd44d05e53306ff5188c36a"
+    },
+    {
+      "path": "server/localizationcopytest.cjs",
+      "bytes": 196,
+      "sha256": "fa7cd89647797e1735c6a4a4046cb8f7ccd855da37bafc867b540012b97d75fe"
+    },
+    {
+      "path": "server/localizationuitest.cjs",
+      "bytes": 14845,
+      "sha256": "06e8c3a9545655e869f5ca6f9d18ea88e5f0ec317077dd43ea96d231c63cd358"
+    },
+    {
+      "path": "server/mail.ts",
+      "bytes": 1217,
+      "sha256": "7d5eae1ea24d56c9e53ab9eb66ecee51e3bf7b2013f7f431c8ae3364a2ea85df"
+    },
+    {
+      "path": "server/manualRecovery.ts",
+      "bytes": 6798,
+      "sha256": "3cea9f5d6401f26f553f00fbef35b4dcb91a44464631db1fb640fe2d6c12eefd"
+    },
+    {
+      "path": "server/manualRecoveryAdmin.ts",
+      "bytes": 7263,
+      "sha256": "9b770ef46d2eab8f479ee4a53c1b8b586edbaf8aaa1ac565616ad32aab99c984"
+    },
+    {
+      "path": "server/manualrecoverytest.ts",
+      "bytes": 9892,
+      "sha256": "17e1e66b56beab42d002aa5383b9086113b1d2278c133e581a1da25d406014d5"
+    },
+    {
+      "path": "server/masterytrackingclienttest.cjs",
+      "bytes": 5433,
+      "sha256": "8a82fe9ff6fa3a9a48a1250efaa2ed551e28d813992b188f0766d05ba2bf8dcc"
+    },
+    {
+      "path": "server/masterytrackingtest.ts",
+      "bytes": 10546,
+      "sha256": "ad5699c8f89a3517e8de43eb476094dc317fc9fa37d93e6cc4a08e52d361b16b"
+    },
+    {
+      "path": "server/nativeaudiotest.cjs",
+      "bytes": 3557,
+      "sha256": "6aa3378c31ed1ed09c3f328a7adf5a534f434dfc6804b33105611d5e16e5dea8"
+    },
+    {
+      "path": "server/nativeclienttest.cjs",
+      "bytes": 4081,
+      "sha256": "1401afd0f660a20c8ba35bd76a80b7a50fe525be85763ef4b1ce3df8409ac597"
+    },
+    {
+      "path": "server/operations.ts",
+      "bytes": 1709,
+      "sha256": "14d186cb885c873a7b4793bade46aec7a661e7815892d0aafdf9bbb8c469613a"
+    },
+    {
+      "path": "server/package-lock.json",
+      "bytes": 17685,
+      "sha256": "f6118aeac913294c9039dcf88a231d3b5c79e334cefce24e84fc08fa334fcd5d"
+    },
+    {
+      "path": "server/package.json",
+      "bytes": 4687,
+      "sha256": "8c00d21cbffc178eeeaba0d86cc1e74322ed9c2d7c3d74c30453339730d37af0"
+    },
+    {
+      "path": "server/passwordReset.ts",
+      "bytes": 3916,
+      "sha256": "a693bce613e805e83323854eb1b6dfabdf828add1d875a6de0e25c4e2a3c9230"
+    },
+    {
+      "path": "server/passwordresettest.ts",
+      "bytes": 6380,
+      "sha256": "57110fabb80fbd4e14337808839f29c7fee772b3bfaadb790daa11eb6071bb1f"
+    },
+    {
+      "path": "server/practiceHistory.ts",
+      "bytes": 6548,
+      "sha256": "8d4f80034112d1919442c7d6ade9f300fc6f27cd4d03b329ef570e1d306617bb"
+    },
+    {
+      "path": "server/practiceReport.ts",
+      "bytes": 9209,
+      "sha256": "441889d165dcf9928285fe1c2a6c9cf4e2614831864df840476351cb56348071"
+    },
+    {
+      "path": "server/practicecachetest.cjs",
+      "bytes": 10152,
+      "sha256": "7234094731553455ebfbcfd9b6b9b28df6851c74ffc9cda492b81005b5b85b3b"
+    },
+    {
+      "path": "server/practiceclienttest.cjs",
+      "bytes": 7870,
+      "sha256": "4808b28d8ad372974b7696e00ac761a01e5ccadb77fb072233c4557d4361d98d"
+    },
+    {
+      "path": "server/practicehistorytest.ts",
+      "bytes": 7007,
+      "sha256": "26a2a2a5e5726ac1c6c512add7298a5a623a84da88df7b42a4bba7cb89ca8d96"
+    },
+    {
+      "path": "server/practiceperformancetest.ts",
+      "bytes": 3260,
+      "sha256": "e309658e65de31cdeb4698550e9d444646a03399f8c6b3a55f160f44c1f5ceb9"
+    },
+    {
+      "path": "server/practicescreentest.cjs",
+      "bytes": 16782,
+      "sha256": "234b558b1a6ce627b7f914cc9a134ff2fe0ceb0fd33c7d8923a64938f8ca5c21"
+    },
+    {
+      "path": "server/practicetest.ts",
+      "bytes": 9493,
+      "sha256": "9cfa5f28f0e6043361d53a8df490907bd3a251bf8f757ba81a04dea3db4cf327"
+    },
+    {
+      "path": "server/practicetrackingclienttest.cjs",
+      "bytes": 5967,
+      "sha256": "3f98e41e4cfdc8e0039f91b62937dfbb3af510a916d0233e2ddf31507d2e499f"
+    },
+    {
+      "path": "server/practicetrackingtest.ts",
+      "bytes": 7560,
+      "sha256": "967ff3c1143911c7a284b10820bdfd0b38f61dcf33a0874c9d78b5bcb3b5d04c"
+    },
+    {
+      "path": "server/questionnettest.ts",
+      "bytes": 2460,
+      "sha256": "d49c94b888416d0301b4a2fedd9e3d22a32c9a2f359bd8b04f213401ebfbb4ac"
+    },
+    {
+      "path": "server/questiontest.ts",
+      "bytes": 6800,
+      "sha256": "e4c318f1addaedfb6bb12fdcf397fb1b3a8ab0b589f1ddfdbfcadad845942557"
+    },
+    {
+      "path": "server/questiontickettest.ts",
+      "bytes": 4042,
+      "sha256": "2264bb7ac03f7a8436e7c758de52d3f32e71a71c0bcc904125655a73623fce91"
+    },
+    {
+      "path": "server/queuetest.ts",
+      "bytes": 7407,
+      "sha256": "35e77906494d76811973b0b4adf379e9d5491ce57961096a1e4e7a087cd55f54"
+    },
+    {
+      "path": "server/ratings.ts",
+      "bytes": 6895,
+      "sha256": "9f9cf64a0f4bd1a4b9179f143577c369b644caa2af76ac54e321ab5f478eb718"
+    },
+    {
+      "path": "server/ratingtest.ts",
+      "bytes": 14074,
+      "sha256": "e0101ba93deb7ec549df95d6da471bd07f54cba6f3989b4b851d7a04b4185e0a"
+    },
+    {
+      "path": "server/recovery.ts",
+      "bytes": 5790,
+      "sha256": "41be86ce24367a5cd810a3e0e8573ae6a1450ff63b7aa0efb88507bc4e16b5cf"
+    },
+    {
+      "path": "server/recoverytest.ts",
+      "bytes": 9329,
+      "sha256": "8f31534706ef0f8f546b6125427faaa702c25aa5c2f8087c8a54867eab5f9401"
+    },
+    {
+      "path": "server/reportProcess.ts",
+      "bytes": 3819,
+      "sha256": "846b1b6d5ad2c7706c710786fd6a9b3dcf6ab10fd44da7526c315aa38c8e5085"
+    },
+    {
+      "path": "server/reportWorker.ts",
+      "bytes": 863,
+      "sha256": "d3c9bc9c62df5c5a65a339b7973ca8784927a944a3041e9150e9c89bf79d6827"
+    },
+    {
+      "path": "server/reportperformancetest.ts",
+      "bytes": 6511,
+      "sha256": "3c9ff9533802bd28088fa2a29210a34af4067be6b2087ab7f620312a0d618720"
+    },
+    {
+      "path": "server/research.ts",
+      "bytes": 37795,
+      "sha256": "5043cd0811018e53849c31693952031a2a83d6e9930309d7a97957801eb2f125"
+    },
+    {
+      "path": "server/researchAdmin.ts",
+      "bytes": 41242,
+      "sha256": "7f8270411714be680abaa3656c32beeb897ff1a1071b6ccf48c6f105b10bf6c1"
+    },
+    {
+      "path": "server/researchtest.ts",
+      "bytes": 15497,
+      "sha256": "af2fb1bf8602f78fd9bfa3c76e830399f87d81a7f18a37a0bad62a9bce6e05ed"
+    },
+    {
+      "path": "server/restoreCheck.ts",
+      "bytes": 1216,
+      "sha256": "0616f7a3bf36db3e38585e1382b803404a4e63f7e4fe3b9b31da869b08daffe8"
+    },
+    {
+      "path": "server/retentionMotives.ts",
+      "bytes": 2274,
+      "sha256": "a83fe9132209fe7daacf78e41cd94e17494b26db2f78e9769c80f4c1913e38fa"
+    },
+    {
+      "path": "server/returnSurvey.ts",
+      "bytes": 7897,
+      "sha256": "bbca46400e0a326f48829d2702ef0dfaf10300d116b4ed79baf284e39a9e1980"
+    },
+    {
+      "path": "server/returnsurveytest.ts",
+      "bytes": 8499,
+      "sha256": "a0ff64104033838b6299fc2065e3271b752cce36c5c566b23d56d32927737d08"
+    },
+    {
+      "path": "server/roomCodes.ts",
+      "bytes": 507,
+      "sha256": "e0c94a15dcde8b1369e3a1585e5be17df8c4b7c02538d952adf72801471294a6"
+    },
+    {
+      "path": "server/runStorage.ts",
+      "bytes": 17692,
+      "sha256": "17abaf74c401365829716ad9091ae6b07f870ff3c0950355295c90527584ffaa"
+    },
+    {
+      "path": "server/safety.ts",
+      "bytes": 12502,
+      "sha256": "bdac667a8896506b65f25d4446915d138f135757f1583c38232e602ceb59416d"
+    },
+    {
+      "path": "server/safetyAdmin.ts",
+      "bytes": 2976,
+      "sha256": "215a55e6d23567f2418f8efce8f94b12da6d11e1d04336783993d7050feb16d7"
+    },
+    {
+      "path": "server/safetyclienttest.cjs",
+      "bytes": 4538,
+      "sha256": "848e5c44bb9a347338ef07fb4a924452d8233de7339bbc0f9f33a8609925236e"
+    },
+    {
+      "path": "server/safetynettest.ts",
+      "bytes": 8083,
+      "sha256": "947dd8cad0ab2c9d3d7946bf5936632e613b38e94985830f244792e3236db770"
+    },
+    {
+      "path": "server/safetytest.ts",
+      "bytes": 5125,
+      "sha256": "6ef76703711de2f0bc760b1f7c70f48040a030c84138555ce3b9ed8160c249b6"
+    },
+    {
+      "path": "server/selftest.ts",
+      "bytes": 6019,
+      "sha256": "b5418a1068f7997e8f123d51125fae8e8dea4603699e73298f68e5a096312b0a"
+    },
+    {
+      "path": "server/serverpackagetest.cjs",
+      "bytes": 3364,
+      "sha256": "8c083f2db2e5389f59b528415e9e9e43e36fb2f9236c1bd28a0f3fad2447f1ef"
+    },
+    {
+      "path": "server/skilltest.ts",
+      "bytes": 25544,
+      "sha256": "fe8005082954166fdd09e780add91ec70b75b2a6b93d5844e8aac1dcc2185592"
+    },
+    {
+      "path": "server/socketSafety.ts",
+      "bytes": 1012,
+      "sha256": "9ed42ac02039a8a0cc247aa2c76b0a4db146e399673dd0e83aa3c83cd025a45f"
+    },
+    {
+      "path": "server/sprintMastery.ts",
+      "bytes": 8966,
+      "sha256": "4f9bf97e02e0a0013917b2183d4417d5b238250222883b537b950f905547c295"
+    },
+    {
+      "path": "server/sprintMasteryAdmin.ts",
+      "bytes": 12657,
+      "sha256": "a4c683e26d0105f3143f432e77e4ba9ae130c456448a8c96b56e2efd43905636"
+    },
+    {
+      "path": "server/sprintMasteryMetrics.ts",
+      "bytes": 15107,
+      "sha256": "0c88e2ebccd068db07ad1020a5f17595e922498d2571cc49d8d349b35464d6fa"
+    },
+    {
+      "path": "server/sprintMasteryReport.ts",
+      "bytes": 9105,
+      "sha256": "44b8698941274c1c8b27783c288cbe8a2b67bf44057427edb975de2dfee11456"
+    },
+    {
+      "path": "server/sprintentryclienttest.cjs",
+      "bytes": 6849,
+      "sha256": "cb25b6352a6e6607b7ef2f382002dfb0132ad097c9a474c64e5f1a16b994e6a8"
+    },
+    {
+      "path": "server/sprintmasterytest.ts",
+      "bytes": 17349,
+      "sha256": "b80940274c9cf782c7ac34dd1e249eb821a886f7e378bf99286ceabc9040fe12"
+    },
+    {
+      "path": "server/stagingWeb.ts",
+      "bytes": 1925,
+      "sha256": "2015dedb2a096132ac011298dd05323fe48132e51f1ce74ce41c5b3ce2f32311"
+    },
+    {
+      "path": "server/stats.ts",
+      "bytes": 13166,
+      "sha256": "16c635ab0928b81cd683def33f437f741e9390863c4a547a772973afdbdf02f0"
+    },
+    {
+      "path": "server/survey.ts",
+      "bytes": 13879,
+      "sha256": "c973e87c9ce611fe821229e61d26c234679bc01f554bc2c22ea1c1f694547551"
+    },
+    {
+      "path": "server/surveyclienttest.cjs",
+      "bytes": 10858,
+      "sha256": "07ce79dce853534f8c5b3352fb10462af42cca978486d0570b6a651b3ea9ceab"
+    },
+    {
+      "path": "server/surveytest.ts",
+      "bytes": 11473,
+      "sha256": "4b1b063470231c8d70babdfbadc57890b3f84bd24b187fb432ae06bf2c8310ae"
+    },
+    {
+      "path": "server/survivaltest.ts",
+      "bytes": 4952,
+      "sha256": "9847bd36f600f0bd46ef7aa22bb266a7910a5c8ca029c6037b9663eb07d929e0"
+    },
+    {
+      "path": "server/templetest.ts",
+      "bytes": 1953,
+      "sha256": "2a4175024f2b43e7da84675b153a8fb2e75d6043f62bcd8d0ac6332e0fba6859"
+    },
+    {
+      "path": "server/throneshareclienttest.cjs",
+      "bytes": 2642,
+      "sha256": "dad832e9fd6501b8602299a5c7ca6e40e5ea28e37047686a72ddf4c74c9416b2"
+    },
+    {
+      "path": "server/towerAdmin.ts",
+      "bytes": 7691,
+      "sha256": "be5553e0086e263d7000ecacc4e478c3485b46bdb8a2643141d102b3e3e9ba16"
+    },
+    {
+      "path": "server/towerAnswerCheck.ts",
+      "bytes": 2125,
+      "sha256": "eb9b13a514c82e5c0ea9432b25d7fa147ed3d10bd42d3582cbe503574d72e16a"
+    },
+    {
+      "path": "server/towerReplay.ts",
+      "bytes": 3885,
+      "sha256": "cf84bdb8bcca36c69b6cb936baabe8b3e77508c2540ef5b3cc570ab211c03d5e"
+    },
+    {
+      "path": "server/towerReport.ts",
+      "bytes": 15043,
+      "sha256": "3341bf61b43e108c19f81d04cef5b09071f7da7a436a5c748f2ea9a2ae280280"
+    },
+    {
+      "path": "server/towerclienttest.cjs",
+      "bytes": 5141,
+      "sha256": "2675a122d1d08f5285b6bbc102902c7e3529b4d4bc406e1d53a097c21801fe14"
+    },
+    {
+      "path": "server/towernettest.ts",
+      "bytes": 8322,
+      "sha256": "399547fa8f8a02980383509764a9865b62677446838c0aab43d3b133a018a04b"
+    },
+    {
+      "path": "server/towerreportperformancetest.ts",
+      "bytes": 2274,
+      "sha256": "03140e9b4190afd6c48769dc6e677c8697d0b8becefee6bd5e31c89bf1dc1009"
+    },
+    {
+      "path": "server/towerreportv2test.ts",
+      "bytes": 7373,
+      "sha256": "87f544fff4fd5ae6cfe7f59baa14d9937756b11d7cae93b37f5032261a50edaf"
+    },
+    {
+      "path": "server/towerscreenqatest.cjs",
+      "bytes": 16420,
+      "sha256": "1682507d14d9c216ea5a7503262124502cb40682782039b9f0a0f699a214ac73"
+    },
+    {
+      "path": "server/towertest.ts",
+      "bytes": 4613,
+      "sha256": "69ca93faffae7084eb7d2f40ed676d6e55ba8611a45bce67ca0bd8db70c93442"
+    },
+    {
+      "path": "server/towertrackingtest.ts",
+      "bytes": 4307,
+      "sha256": "2367a40e7b3c34b5a8b1dccf53af7a6ad4279ada008df2a8f78e4d8faa22c9e3"
+    },
+    {
+      "path": "server/training-content.json",
+      "bytes": 1421286,
+      "sha256": "c8c06d1c4999757200d93df55ef98a68a195efd05385871883ee46e6b187b69c"
+    },
+    {
+      "path": "server/training-paths.json",
+      "bytes": 15124,
+      "sha256": "dccffe536c9cb0ecf033ff76d45905f52270825d2b48641cafa8ded879dd5573"
+    },
+    {
+      "path": "server/training.ts",
+      "bytes": 19752,
+      "sha256": "6aab6a1a99343b46cc243dd2705313b756527f2cf683002313a92feaaec5dde2"
+    },
+    {
+      "path": "server/trainingEngine.ts",
+      "bytes": 39131,
+      "sha256": "28d27162e0c0cec2c67ffe39eab5d2e79d85b414c8929547d56e3b4c3d9d9c31"
+    },
+    {
+      "path": "server/trainingFixtures.ts",
+      "bytes": 11620,
+      "sha256": "0aa654f6ecb7ecc2f21ff7cb37a0cc6ec1c14063ed40ad2dae0011427aa337bf"
+    },
+    {
+      "path": "server/trainingexplanationtest.ts",
+      "bytes": 4346,
+      "sha256": "27855e9830c0e74c2aea4a0e337eedeb7f0c222f32035ae4f1ee5c219e1f3e84"
+    },
+    {
+      "path": "server/trainingfixturetest.ts",
+      "bytes": 10721,
+      "sha256": "1c4508b9b80ecee13c4ef7bb8c1e2082b9b89311a9c0132ab7daef705f54fba2"
+    },
+    {
+      "path": "server/trainingflowtest.ts",
+      "bytes": 6192,
+      "sha256": "4af9e06b5cf7b36bf29cbe32e55439fa13f65d03205c88f1931924a39ffc6aa1"
+    },
+    {
+      "path": "server/trainingnettest.ts",
+      "bytes": 7302,
+      "sha256": "41177942510759c921eb817867e2003d5f89ebf0d0cea15432856108654aaa83"
+    },
+    {
+      "path": "server/trainingtest.ts",
+      "bytes": 25481,
+      "sha256": "252bc5a20d4d03f8c53425d21bb040c825b909b1a0dffd9288d96223f3e7b51d"
+    },
+    {
+      "path": "server/tsconfig.json",
+      "bytes": 275,
+      "sha256": "a529d0bf3e1c128318d9288ebaa24f04e2c8ef5299a504c0d781bf2920bb0c36"
+    },
+    {
+      "path": "server/verifyRun.ts",
+      "bytes": 5707,
+      "sha256": "ee181785f1413e4a07405ab2406a18df264f993480562c4759e507c4439a6dfd"
+    },
+    {
+      "path": "server/versusExperiment.ts",
+      "bytes": 2119,
+      "sha256": "a41b534b0436d8a1b248ec8b9af139ab26b9ae9ddcb605f8cdd2b4f6c18c53d8"
+    },
+    {
+      "path": "server/versusHistory.ts",
+      "bytes": 9461,
+      "sha256": "d3a0475348ee69f51233fa9f604155310b603c51d69db52f138ef3b6028c9efb"
+    },
+    {
+      "path": "server/versusMetrics.ts",
+      "bytes": 7790,
+      "sha256": "4bbdd2c847a193a594ef5775cebe11c73f99be9c8117cfc6e98aa223a6c66c6b"
+    },
+    {
+      "path": "server/versusPairAdmin.ts",
+      "bytes": 8208,
+      "sha256": "dd8965e5f7d61092d2002ddffbad312fa666d31a3d4c0ccbeecbb4d55de8e7ee"
+    },
+    {
+      "path": "server/versusPairReport.ts",
+      "bytes": 11917,
+      "sha256": "aa0b470ff31daec4376d58336b3a620fa4d68ea6ca6bd6e3d647d8d8ad5083fb"
+    },
+    {
+      "path": "server/versusPairStudy.ts",
+      "bytes": 16450,
+      "sha256": "9f488a66df80c77decee997405476c329402c6556e2c92413ef95e979c147725"
+    },
+    {
+      "path": "server/versusStudyQuality.ts",
+      "bytes": 632,
+      "sha256": "fbcde7b144a99249c180784a5ec90c1635cc582e9568ac15e6610724f05eeefa"
+    },
+    {
+      "path": "server/versusclienttest.cjs",
+      "bytes": 7531,
+      "sha256": "5d8fced179636965282e2f295243b5fa633fc580c8af45807e5862182f82d6f7"
+    },
+    {
+      "path": "server/versuscombatnettest.ts",
+      "bytes": 5902,
+      "sha256": "b9a1c67701b787f95a7ca95fab55436d0d88d3c6ba7e228c28dff3d59ee64bf5"
+    },
+    {
+      "path": "server/versuscombattest.ts",
+      "bytes": 9351,
+      "sha256": "67b01b9f4db69fe4510fa4fe377437f24e97fe1c13e85b235a1c8a3ead88fcb8"
+    },
+    {
+      "path": "server/versushistorytest.ts",
+      "bytes": 5986,
+      "sha256": "6815ed56092d502a6a346ca46ee7c631e7fc6a991fdf002cc4a47b58d443a963"
+    },
+    {
+      "path": "server/versuspairsnettest.ts",
+      "bytes": 4622,
+      "sha256": "d568319cdbd0d2a86dcde8c5933f21bda876efbb769002e7ee37a8ce3dd57d5d"
+    },
+    {
+      "path": "server/versuspairstest.ts",
+      "bytes": 11814,
+      "sha256": "33b561e367e964acab6ccbfafa3a1d0f944f5c420e795fa93e80f42da8991abc"
+    },
+    {
+      "path": "server/versusresultnettest.ts",
+      "bytes": 5547,
+      "sha256": "b8b97af440ee7f2beba8aab39b0b1ff2d12ef71916978e449c5bc10c8d238315"
+    },
+    {
+      "path": "src/account/AccountProvider.tsx",
+      "bytes": 18124,
+      "sha256": "865d2b305d03afaa8e908e4bd6b689c0d28ddc02506e67ac7fc7ec5e2cadc177"
+    },
+    {
+      "path": "src/account/activationSession.ts",
+      "bytes": 1823,
+      "sha256": "6472ca64ff5593ead70fef766bf7e07420670bf5f0f7559d8ae835fec973009f"
+    },
+    {
+      "path": "src/account/api.ts",
+      "bytes": 5735,
+      "sha256": "b993f9470ada3f42ad25e04f5ffe61fa2a7a6ddbcf31b6c24c0cadb9e8b9d75d"
+    },
+    {
+      "path": "src/account/connectionDiagnostics.ts",
+      "bytes": 1863,
+      "sha256": "4a08844d0016cabe9f2c1e41776f5f8ce88e9fe4ea28f6fbb0e229456f4c6c6e"
+    },
+    {
+      "path": "src/account/displayCache.ts",
+      "bytes": 2849,
+      "sha256": "6c3a2199697cc83e599868db62550ff1bebe2593d2d6ab9fd14dcab5e9e68831"
+    },
+    {
+      "path": "src/account/passwordReset.ts",
+      "bytes": 645,
+      "sha256": "0b858659ee96cd135976de17397079e4643e63f3f6e0b25d1c7c3de1e46a95b5"
+    },
+    {
+      "path": "src/account/runQueue.ts",
+      "bytes": 6905,
+      "sha256": "653a3ec4514f95aeeae23bfa690c78808bd7b20b4d1926edea401b0b927db82b"
+    },
+    {
+      "path": "src/account/sendRun.ts",
+      "bytes": 2046,
+      "sha256": "f2413d6f350db2b296e2838928be9c463ec42d68edaac721c7ae39cfbbadc58f"
+    },
+    {
+      "path": "src/account/sessionStatus.ts",
+      "bytes": 1037,
+      "sha256": "a718c38c348a10882b16856fed4423da5b2ed20e760527b9550826e5eac44d1e"
+    },
+    {
+      "path": "src/account/sprintMastery.ts",
+      "bytes": 1320,
+      "sha256": "e61acc0d271488675e64392ef966da538e6a2480109ef414dce60b1b3d29d0a7"
+    },
+    {
+      "path": "src/account/towerSaveMeasure.ts",
+      "bytes": 595,
+      "sha256": "131898c4b4a0087764fac8f6800e616561d1d0bde92402d7494acb9807a2eead"
+    },
+    {
+      "path": "src/account/track.ts",
+      "bytes": 22233,
+      "sha256": "aa3cd5236a17eec9453255a6ca4c25946e54c4cb9cfb6f801064e3a8e9df4d02"
+    },
+    {
+      "path": "src/audio/duel.ts",
+      "bytes": 1083,
+      "sha256": "8f40c15223ee46c225780c431dd46a666c3272329dca9f8f37ffa635dac97a09"
+    },
+    {
+      "path": "src/audio/feedback.ts",
+      "bytes": 1612,
+      "sha256": "f272c3c49c96f0ea4d7bd7b5747975409cccde398becb79ed54982ddbdc503e9"
+    },
+    {
+      "path": "src/audio/haptics.ts",
+      "bytes": 4282,
+      "sha256": "55917da0b4928eb13824114952f7fe37852deec8732fb517e722b2bd084085ae"
+    },
+    {
+      "path": "src/audio/music.ts",
+      "bytes": 4476,
+      "sha256": "d1112b201d84605cff925caa68bced45f1a7b952d590a38a68b0c82f2a672972"
+    },
+    {
+      "path": "src/audio/sounds.ts",
+      "bytes": 10004,
+      "sha256": "8099437fb28d7c1182065013fabc9d63536477cd4e0b1ced5f0fede0f378fd23"
+    },
+    {
+      "path": "src/audio/useMusicScene.ts",
+      "bytes": 358,
+      "sha256": "b87f6e1123e6d31002aa78f9e4f3daa76aa07b132eb069d69833d370901cb2ac"
+    },
+    {
+      "path": "src/components/AudioToggle.tsx",
+      "bytes": 941,
+      "sha256": "d3296751c2c1c78ecbc4fae4447a2c42591a42d382b4e00af6541d02fdf59cf6"
+    },
+    {
+      "path": "src/components/Button.tsx",
+      "bytes": 1601,
+      "sha256": "a878f6786d61629f7cc79c3774f57ae517604f5f89ba38d670f90163c1fb6248"
+    },
+    {
+      "path": "src/components/Celebration.tsx",
+      "bytes": 7775,
+      "sha256": "c175e383ca0c742a4324693a98dfdb774996ee816d097f4d483165943323181f"
+    },
+    {
+      "path": "src/components/ComboFeedback.tsx",
+      "bytes": 3789,
+      "sha256": "e68f2ba668efca363539e0da774fa7b8ebb6e6b8d3ad6e72fc40bcfa9751d276"
+    },
+    {
+      "path": "src/components/Countdown.tsx",
+      "bytes": 1282,
+      "sha256": "23886c069cc5ef53277635211808a98212dc6e1752fafdc0d11b032dda5357ce"
+    },
+    {
+      "path": "src/components/DebugHud.tsx",
+      "bytes": 4447,
+      "sha256": "c1766b02a8d5f4eff343037f8ccdd8836254b4c2640be9912dd9ce1f2a9da234"
+    },
+    {
+      "path": "src/components/ForgotPasswordForm.tsx",
+      "bytes": 4494,
+      "sha256": "2ccf657657054effc60d42ad3b9dfaf95658464028ff49e0efa639a55cc61682"
+    },
+    {
+      "path": "src/components/GhostInfo.tsx",
+      "bytes": 4937,
+      "sha256": "66bcc555b199c67c96724fc1cd34c6cd42c52b58195536de8a8c6fa3804c4d16"
+    },
+    {
+      "path": "src/components/GridPaper.tsx",
+      "bytes": 1937,
+      "sha256": "2985bc8186c67f5eb5d057c714d2e4a31c03eec632a82239690531fdfa6a35b0"
+    },
+    {
+      "path": "src/components/GroundSmash.tsx",
+      "bytes": 14333,
+      "sha256": "ce05fb25704411864be8beb1cd8a25cdbfd1b5da9cde9cf7d8fffd691ff4c48f"
+    },
+    {
+      "path": "src/components/HeatBackground.tsx",
+      "bytes": 10289,
+      "sha256": "1878a40772bdbf7ca9c1a5688ef1a0373391a197a755694471dffe7890b2534a"
+    },
+    {
+      "path": "src/components/HowToPlay1v1.tsx",
+      "bytes": 2814,
+      "sha256": "68592e88bd49852fc4375c3d697396d75e9786a61c2991c782524dcf7abf6f6f"
+    },
+    {
+      "path": "src/components/InstallHint.tsx",
+      "bytes": 2192,
+      "sha256": "a119cd1ab4f6f3a93258550d0fec5b8d303f39b5b73b75aff9c614f82860ab78"
+    },
+    {
+      "path": "src/components/KeyboardSettings.tsx",
+      "bytes": 4821,
+      "sha256": "848ecd244aa76a232b16626e9b29115c938ee6d178318db283919e42804357b9"
+    },
+    {
+      "path": "src/components/LegalLinks.tsx",
+      "bytes": 2094,
+      "sha256": "3237c2287865371cb508659aa0dfe3cc915ef89ae0e980b5c062f1a514037310"
+    },
+    {
+      "path": "src/components/ManualRecoveryForm.tsx",
+      "bytes": 5309,
+      "sha256": "4f127dd4574d885c8564e585456c9e38d481ceafc88020285a920ccbef473e5b"
+    },
+    {
+      "path": "src/components/NqCard.tsx",
+      "bytes": 4645,
+      "sha256": "9ef8168d9dfad156d8ec69599c09d9c9962ca8af2bce0b308cd3ce08f9cfa4f9"
+    },
+    {
+      "path": "src/components/NqNote.tsx",
+      "bytes": 1862,
+      "sha256": "dd43b14d5e4546e5bd4eca8acec622c557945f94227446e56ec68c9a08ed6c4b"
+    },
+    {
+      "path": "src/components/NumPad.tsx",
+      "bytes": 6722,
+      "sha256": "5a91324055a249aab17db5c7cd433c9ad496ae5c59c3e65db5d42eda6f43240d"
+    },
+    {
+      "path": "src/components/PenaltyTicker.tsx",
+      "bytes": 1634,
+      "sha256": "f8f023f63eb195342424d08ecad1a78602f301bf7b45ff09e3a08b2535344664"
+    },
+    {
+      "path": "src/components/PlaySurface.tsx",
+      "bytes": 1832,
+      "sha256": "5a42c47d8158eab60cbfb7eeecd3a7a1c56fb11bd324123958c1cbd8df96a231"
+    },
+    {
+      "path": "src/components/PlayerPanel.tsx",
+      "bytes": 4749,
+      "sha256": "d8b8d4e3d0b370e2e92d6f0e5862e6d2b9cce5530e75f287f03dee823f3dfd62"
+    },
+    {
+      "path": "src/components/PlayerStrip.tsx",
+      "bytes": 5838,
+      "sha256": "97316cd771b73fc543c7232916d37886d87731d5d739d0a3530c5cb6f7404421"
+    },
+    {
+      "path": "src/components/PracticeEntry.tsx",
+      "bytes": 1420,
+      "sha256": "449984d825a25a51180acd73ea91a74b5bfa31dd126145c184345540c208414c"
+    },
+    {
+      "path": "src/components/QuestionBoard.tsx",
+      "bytes": 24138,
+      "sha256": "6a1ed0c46975e6e7d6ebe9b5e545cb854ef78665072dce4a290bc07fba023beb"
+    },
+    {
+      "path": "src/components/RecordSlam.tsx",
+      "bytes": 21289,
+      "sha256": "d64875e7028115551742f66b58f62ed2520d1c2206f3184dc33b14944a13e315"
+    },
+    {
+      "path": "src/components/RecoveryEmailForm.tsx",
+      "bytes": 3840,
+      "sha256": "60115f5b2ae97f20c0d4187596ee6729a122a90cb1d57c77095827a4e4bd6d7e"
+    },
+    {
+      "path": "src/components/RecoveryEmailPrompt.tsx",
+      "bytes": 2836,
+      "sha256": "98f0bf5c3a1a14b8d97fbf6a0d4b5139f494b77ffc6ad7dafa6d7c4e1de46242"
+    },
+    {
+      "path": "src/components/ResearchCard.tsx",
+      "bytes": 20789,
+      "sha256": "ccd1daf680eaa9c9833533db54c1d03bd4bdec152bff5dc103e6e1db16a4080a"
+    },
+    {
+      "path": "src/components/ReturnSurvey.tsx",
+      "bytes": 6720,
+      "sha256": "4be929e731166db1ac61712e9db6e42bd946eee2a73eab14289df673e65e8b87"
+    },
+    {
+      "path": "src/components/RulesCard.tsx",
+      "bytes": 6588,
+      "sha256": "4c9cd32ac387ab30e358765acd83cf74dbff1733bee390540f47779a45a8e048"
+    },
+    {
+      "path": "src/components/SpeedBar.tsx",
+      "bytes": 8161,
+      "sha256": "fd4ff36103b42ba2167e6f194014edcba60b51d69980c7e65b3477ad02b53e51"
+    },
+    {
+      "path": "src/components/SprintMasteryCard.tsx",
+      "bytes": 4907,
+      "sha256": "c8b5d87edd2befdf859724adcb680e99e005aaaaa5eb96888468173ab82da9a2"
+    },
+    {
+      "path": "src/components/SprintMasterySummary.tsx",
+      "bytes": 2661,
+      "sha256": "cabaea97e565b6481ad9e4a7f4f4e1f8533925e14473571ec3f33adaa8c1e121"
+    },
+    {
+      "path": "src/components/SurveyDolphin.tsx",
+      "bytes": 4415,
+      "sha256": "23dec128d7a6ef17e9a0c301576c22ecf7334c2e786ae840e737f65c89c0a7d9"
+    },
+    {
+      "path": "src/components/TempleArrival.tsx",
+      "bytes": 1466,
+      "sha256": "52ba4d07ce2be9fd169fd24f5af780943e3f31fbcad33a7123b4e27dac50acb4"
+    },
+    {
+      "path": "src/components/VersusFx.tsx",
+      "bytes": 10518,
+      "sha256": "0f159a5ad22fe3e54a25e6773c94237df81ac873de2f701071031eaf52199ee9"
+    },
+    {
+      "path": "src/components/VersusResultHero.tsx",
+      "bytes": 5231,
+      "sha256": "7020ce159f84da95eb72f14cca5fdea39cb902b9e12f8387559fbf90ffdd3977"
+    },
+    {
+      "path": "src/components/ZenBar.tsx",
+      "bytes": 2248,
+      "sha256": "6c0dce3e3d0958b97b6a00fe07610d93935e6f468ede98c44a5ec611774b9829"
+    },
+    {
+      "path": "src/components/fixedBoardLayout.ts",
+      "bytes": 1089,
+      "sha256": "fce3d218dfea028bbf42f8080e97b4bb957d29bd478854e1cf91769a0fd4c5b5"
+    },
+    {
+      "path": "src/components/layout.tsx",
+      "bytes": 7884,
+      "sha256": "6368b48b1a7fa9adbf1ed7c04b2fa8b55ced6f49530232ba484a7b916401feac"
+    },
+    {
+      "path": "src/components/live.tsx",
+      "bytes": 4999,
+      "sha256": "0de3f434f6f4d13cf169a8a70ed191aa8304108f51692d765262a003005f82e3"
+    },
+    {
+      "path": "src/components/questionTypography.ts",
+      "bytes": 630,
+      "sha256": "b87fb56da1db84493f5e58ccb7a220f3c433aaa4021d9ab1d4c6770f8731bfcd"
+    },
+    {
+      "path": "src/components/soloPlayLayout.ts",
+      "bytes": 816,
+      "sha256": "71125b190a28f58f48183716bfa0785da07dfd5fdb1ceb80dbfca3e11f813b8c"
+    },
+    {
+      "path": "src/components/surveyOverlay.ts",
+      "bytes": 351,
+      "sha256": "b65f3cd190fd400fbd4021e00c41105891bf664e28d0232a4bc21925a51cb9f3"
+    },
+    {
+      "path": "src/components/useKeyboardKeys.ts",
+      "bytes": 3514,
+      "sha256": "d229654a6643f43a9273725ddf9bb94ef2a28050bf81632079163f992566689c"
+    },
+    {
+      "path": "src/components/useScreenHistory.ts",
+      "bytes": 1929,
+      "sha256": "3ae08a39b7988eafd81addb13a94f3cbae7369a175fa277e84b3f53eb82bee1f"
+    },
+    {
+      "path": "src/components/useWebMotion.tsx",
+      "bytes": 2858,
+      "sha256": "b5dca8f01f9656602e76dbc02494770faf09d22b6c482de74f9b33a323736e37"
+    },
+    {
+      "path": "src/components/webLayer.ts",
+      "bytes": 461,
+      "sha256": "288f5bd9938cf7618cd1a8b4b6727d46ee730bb10c1a098922a1bdb4ec9f3157"
+    },
+    {
+      "path": "src/debug.ts",
+      "bytes": 2322,
+      "sha256": "3eee6805e9012fa217d7004e92e6154a9cef2d4b3623da9ef43f04c85f60ebe8"
+    },
+    {
+      "path": "src/engine/accountRecovery.ts",
+      "bytes": 891,
+      "sha256": "90076c1ba2f30466014d3b1201d30dc0c29d5c48ce6960352981b19f7fba72e0"
+    },
+    {
+      "path": "src/engine/activation.ts",
+      "bytes": 1305,
+      "sha256": "223db763a7b401187debef474df82af6fad4df775732aa8238f433c6bb002d40"
+    },
+    {
+      "path": "src/engine/boardFeedback.ts",
+      "bytes": 784,
+      "sha256": "6f959736a3ea2af45431f7e0e6fa4142c9024e66a28b93eb2546e8dbaa55092d"
+    },
+    {
+      "path": "src/engine/challenge.ts",
+      "bytes": 6456,
+      "sha256": "be671343245a0c081a1e151c6164d529b55d4a402fcbd9393e798fa8c9234c7f"
+    },
+    {
+      "path": "src/engine/combatFeedback.ts",
+      "bytes": 793,
+      "sha256": "27bed6a2421ea13d6e4fa76e00bbd309694c801a99c915245a051fa389419d41"
+    },
+    {
+      "path": "src/engine/engagement.ts",
+      "bytes": 4909,
+      "sha256": "c2675be9e27e72fb906b3bfbf410422436a8ebc482d1eabc63f9f09784bd8e06"
+    },
+    {
+      "path": "src/engine/feel.ts",
+      "bytes": 1022,
+      "sha256": "e1db72e49fa39e991db46461438d288e982cd3ecd2c70733573bc11a5a7b3d3d"
+    },
+    {
+      "path": "src/engine/feelMetrics.ts",
+      "bytes": 1991,
+      "sha256": "61099362bd13b5c1fe30f4684395e6d7c20043690953a822371e31f91918e21a"
+    },
+    {
+      "path": "src/engine/ghost.ts",
+      "bytes": 2556,
+      "sha256": "f000c4483f06ce0f3da0b82c087ec4acbcfc238c98c30a37088e3ca32abd6d9e"
+    },
+    {
+      "path": "src/engine/group.ts",
+      "bytes": 5693,
+      "sha256": "809308bf78ea920bc22e19859a3e59468f2c96f61ab5a009edacb77cd34ffff0"
+    },
+    {
+      "path": "src/engine/groupSession.ts",
+      "bytes": 11427,
+      "sha256": "b605985007166eee0473fed9abf7d70f10374e68e26117bb08ab78f665a29663"
+    },
+    {
+      "path": "src/engine/input.ts",
+      "bytes": 643,
+      "sha256": "c3357abb95ba4723db835fe7c28766c3180b76593c1c16fa9d1ba0f1fea378bd"
+    },
+    {
+      "path": "src/engine/inputGuard.ts",
+      "bytes": 1203,
+      "sha256": "8db1a1a417d80bfc79fcfb239871f2d1269cb98f8e95bdb7ffe0db3b82387399"
+    },
+    {
+      "path": "src/engine/inputStore.ts",
+      "bytes": 725,
+      "sha256": "c23902f85ae48e9d50a9b5c748e5049583d46593fddee4b7ff7142049700669f"
+    },
+    {
+      "path": "src/engine/journey.ts",
+      "bytes": 3924,
+      "sha256": "c0a2e0b2bf7683a0fb8568dc66803b36b21d7e83986a0ebd973a80cccb270de9"
+    },
+    {
+      "path": "src/engine/localRating.ts",
+      "bytes": 2219,
+      "sha256": "5f2d723339b12659d87546dde97d326c9c867f4bd564f23e2031cce1a3b2c7a4"
+    },
+    {
+      "path": "src/engine/modes.ts",
+      "bytes": 9112,
+      "sha256": "feacc8b3809ba20bd57556d183e24f2d189e117151ce76ea0bbd5d5edf8effb7"
+    },
+    {
+      "path": "src/engine/playClock.ts",
+      "bytes": 747,
+      "sha256": "6b881d7acbce2293f99cde13a78ff8b82bf249a97af979d8ccab744d8299b21e"
+    },
+    {
+      "path": "src/engine/practiceMeasure.ts",
+      "bytes": 6337,
+      "sha256": "f66cf09a05cee42b302b0429d9bc4fb183a19086ae9342f04ee0bd79faec44d4"
+    },
+    {
+      "path": "src/engine/progression.ts",
+      "bytes": 1190,
+      "sha256": "0da8620a0e89f50d3e35b7bc75bda5db6d54b7243e38d110c88b8aa1fbbf585b"
+    },
+    {
+      "path": "src/engine/publicName.ts",
+      "bytes": 1897,
+      "sha256": "1b5973802751bc460c94f666c7d7681b8938a9ae9e66ea65f6e674d32f9fdb78"
+    },
+    {
+      "path": "src/engine/questionHistory.ts",
+      "bytes": 769,
+      "sha256": "a9c3ecf931bff8b8a6ad87920d5ca97656bcd23ad6d695c0a3717eaca43a41e7"
+    },
+    {
+      "path": "src/engine/questions.ts",
+      "bytes": 11338,
+      "sha256": "100e39c2e6caf0efff63597e9017844b8d9299012eb48951cec3dd22986e08fd"
+    },
+    {
+      "path": "src/engine/rank.ts",
+      "bytes": 4403,
+      "sha256": "444b621cf82b923c3ad24caee7af43c70fc5589fffeac9750dd940ff975af75e"
+    },
+    {
+      "path": "src/engine/rating.ts",
+      "bytes": 6613,
+      "sha256": "32845d3e9bbc0c8f4c0141f7913f8ddef6aa2a2df2eef5b9bd4b51067f9b4c32"
+    },
+    {
+      "path": "src/engine/records.ts",
+      "bytes": 3657,
+      "sha256": "f67f6fbaaad8dc66410aa511d85d041d5c3cfcbb735ee37c986b465388349caa"
+    },
+    {
+      "path": "src/engine/research.ts",
+      "bytes": 1760,
+      "sha256": "e561f614d05ef26afaf351ee4ba72c73c1cae80f286bb5679f1acdc2f37bd403"
+    },
+    {
+      "path": "src/engine/returnSurvey.ts",
+      "bytes": 883,
+      "sha256": "05ecc65ea8e42ae051963afe8d222340e91ff3fbe0547db5b432aacdefe09532"
+    },
+    {
+      "path": "src/engine/rng.ts",
+      "bytes": 797,
+      "sha256": "983abd0c172468cf319b87239b8e90a0fb3f17cb78644ff18a39f2211f9dc6de"
+    },
+    {
+      "path": "src/engine/run.ts",
+      "bytes": 9388,
+      "sha256": "69485ca5648cb46a6e5c16374edf7844b0251f5c91f45ffae390b3056ddad215"
+    },
+    {
+      "path": "src/engine/skills.ts",
+      "bytes": 21904,
+      "sha256": "8350c9e4f6fea39c2d5841ced69c4110ae93b3b124f3a8b31fbf434b938dce60"
+    },
+    {
+      "path": "src/engine/speed.ts",
+      "bytes": 2498,
+      "sha256": "7cd0babf5d84a05d8b95a09fb868f714d1be715bcc47a4dd231fd25b11676cb2"
+    },
+    {
+      "path": "src/engine/sprintMastery.ts",
+      "bytes": 5374,
+      "sha256": "5b026a55223a61fcb2c05aef7ca9e09a089c87e61dba89e17cb7513049ed9f89"
+    },
+    {
+      "path": "src/engine/survey.ts",
+      "bytes": 1444,
+      "sha256": "2bce840be54fbdebbe4b60aa3bbd88821e9e28aae1063accef42bf0be3c54d08"
+    },
+    {
+      "path": "src/engine/temple.ts",
+      "bytes": 1378,
+      "sha256": "b70d2be52fa1d5da2e5609126affa91d7234ec11aebc52d37c734db39bfcfd2e"
+    },
+    {
+      "path": "src/engine/tower.ts",
+      "bytes": 3987,
+      "sha256": "8ceb3d4d3e9fdbcc6c0755048c04a108114dac12131acf2a62eb97be8bb010f2"
+    },
+    {
+      "path": "src/engine/towerContent.ts",
+      "bytes": 16454,
+      "sha256": "450575de41e29fac9eae10a73cca4afe3c788d9074eb981d79720bb186a04f7c"
+    },
+    {
+      "path": "src/engine/useGame.ts",
+      "bytes": 18483,
+      "sha256": "795c4dc39473b81c5e14cfe0c29e14e2074777eb617015aaf67560794c01fafc"
+    },
+    {
+      "path": "src/engine/useRecordBreak.ts",
+      "bytes": 955,
+      "sha256": "fb742764646da3bd304e20bb37b91029732f6722aa6585de17a5b9188d6339bf"
+    },
+    {
+      "path": "src/engine/useZen.ts",
+      "bytes": 2355,
+      "sha256": "2c88bf15cf47b740eadd3de4ae6fd28329ddf06e1f3014293ca58d55d67367e5"
+    },
+    {
+      "path": "src/engine/versusCombat.ts",
+      "bytes": 2768,
+      "sha256": "f6de0970dd0bd2a603c4aa51e1d6b6c4de5a34f163e48cae2ff5994a56072ba4"
+    },
+    {
+      "path": "src/engine/versusResult.ts",
+      "bytes": 3339,
+      "sha256": "d22e741eb2effe374615f80d24a4a1974d57cf6f242efbc299f92b81379afd9f"
+    },
+    {
+      "path": "src/group/GroupInvite.tsx",
+      "bytes": 5927,
+      "sha256": "42a72c4d263817b2aff7d92760f2e3a1f6cd36e12b607ac4482ab072f4cba840"
+    },
+    {
+      "path": "src/group/GroupOvertake.tsx",
+      "bytes": 2358,
+      "sha256": "fb457b10605f85da939dcf87e8f5219142d4a9234475655df917f94647c227c0"
+    },
+    {
+      "path": "src/group/GroupResults.tsx",
+      "bytes": 10209,
+      "sha256": "98f4dfdd437586d482f1fafb90e3c680c54d9cb1a15e4c64dbb8106dec090072"
+    },
+    {
+      "path": "src/group/GroupSessionThrone.tsx",
+      "bytes": 14347,
+      "sha256": "d0f3b631532255a8cb1c4e290ea9c6c8e56dd35b1ad0af5095e610e9f178e602"
+    },
+    {
+      "path": "src/group/GroupTimeoutSmash.tsx",
+      "bytes": 2019,
+      "sha256": "a294c2d1f331de97acabdca4754418bbc1e5a2f478af42a71d3eef8e4507d247"
+    },
+    {
+      "path": "src/group/SessionVictoryCard.tsx",
+      "bytes": 3982,
+      "sha256": "37e74c3f74f377603ff2cf5e6050bd6babb90bfb0c91d889a7578adce2e04365"
+    },
+    {
+      "path": "src/group/SphereDummy.tsx",
+      "bytes": 3434,
+      "sha256": "9a05d1342c17d073e537d4e5ffdec160b7626048669dbe0316f9be156a024dc9"
+    },
+    {
+      "path": "src/group/ThroneStage.tsx",
+      "bytes": 9806,
+      "sha256": "0070fb9b829e8a67f6d7750df9c5a6ef70dba0712b79964e7911638a22d79d5d"
+    },
+    {
+      "path": "src/group/invite.ts",
+      "bytes": 739,
+      "sha256": "8dfd3ffca8ef3077be8d9dec4ceed2994d855db0a1fb27f8efd7c7db1a892fa3"
+    },
+    {
+      "path": "src/group/shareVictory.ts",
+      "bytes": 1184,
+      "sha256": "29ad165ad5f4c1cadaa880b18129cf63477ba05a403ee79ded1d688cc11da494"
+    },
+    {
+      "path": "src/group/shareVictory.web.ts",
+      "bytes": 2211,
+      "sha256": "6cf4648729f397f4992f06bce9072ba42cb52224280432c715e5dbfb147d2668"
+    },
+    {
+      "path": "src/group/telemetry.ts",
+      "bytes": 586,
+      "sha256": "0f201abf63d2c1e0c622bf8ba15384cf31b92f782382f13ac7761c24636b5e8f"
+    },
+    {
+      "path": "src/group/throneTimeline.ts",
+      "bytes": 919,
+      "sha256": "f4306937e460fbac5960da4f6fbb72c6461737e910334ceca26f5be48a425c2d"
+    },
+    {
+      "path": "src/i18n/LanguageSettings.tsx",
+      "bytes": 2167,
+      "sha256": "ccbfc902fc23ed366d1a06524a2c23aacc3cd7508aa70f489c44ddf861f10eb0"
+    },
+    {
+      "path": "src/i18n/core.ts",
+      "bytes": 4944,
+      "sha256": "2a67b9d7335e87085b27d740cdfe460b306a3e4ce37e3ac0ad15749cc54de2c9"
+    },
+    {
+      "path": "src/i18n/en.json",
+      "bytes": 135559,
+      "sha256": "b4d72fc93d8d0ceface0e49a451e187104bb4e7a28ad9751afcbc4b378bdc26a"
+    },
+    {
+      "path": "src/i18n/format.ts",
+      "bytes": 334,
+      "sha256": "4a7a18da10bd9c18ce28dac34c450dde01fd097da5ded70b66e85bd2bb950e99"
+    },
+    {
+      "path": "src/i18n/store.ts",
+      "bytes": 3557,
+      "sha256": "146b8c8575e95dc9c03eefc0000c9e8b2ee3d4cb8ec355a5fe3cbf124f00e3d9"
+    },
+    {
+      "path": "src/i18n/ui.tsx",
+      "bytes": 2627,
+      "sha256": "230f0fa483c988bcb309e630fbf4ffe9bed5d10bd5b262c46e2f89062d4147a8"
+    },
+    {
+      "path": "src/keyboardLayout.ts",
+      "bytes": 1208,
+      "sha256": "18c4bfba49b691833f188c4eadc58de1c8f8272af3a0e9f0369c813689a86453"
+    },
+    {
+      "path": "src/net/groupPrediction.ts",
+      "bytes": 1544,
+      "sha256": "80d6290c94cf0505114fe900b78680682391d1b219a994ba789ba00ebece6a33"
+    },
+    {
+      "path": "src/net/groupProtocol.ts",
+      "bytes": 1721,
+      "sha256": "ae1ea51518b1f18c50438f9c7e2921516f9ec8d9c2be964fbc53c43021a524ee"
+    },
+    {
+      "path": "src/net/practiceHistory.ts",
+      "bytes": 585,
+      "sha256": "ce4ace77f926cedb88ef186323b05f13e857c7cbd70163e9f2ead62bbddfaad1"
+    },
+    {
+      "path": "src/net/protocol.ts",
+      "bytes": 2927,
+      "sha256": "5fe7c5dfb75628663543dc4f79d2daabd84df045f9bc161667d61e922e4aa2ea"
+    },
+    {
+      "path": "src/net/serverUrl.ts",
+      "bytes": 969,
+      "sha256": "2df4a4e051079dbe1ca8b254d8b243d9af217641b3348aacc1fec1b8ac88df93"
+    },
+    {
+      "path": "src/net/useGroup.ts",
+      "bytes": 16702,
+      "sha256": "82dd029b9477a9021df7065d77cf58d028cda8b7bf685195e58913b25fffc3c6"
+    },
+    {
+      "path": "src/net/useVersus.ts",
+      "bytes": 18148,
+      "sha256": "8378c0dd43932172df1cf8673de98c286b6cde46dba9d50ec4e8fb0d07bb3bcb"
+    },
+    {
+      "path": "src/net/versusHistoryProtocol.ts",
+      "bytes": 698,
+      "sha256": "908f37e8b3356a9274198951241e83fa02616ab0160cc452c5f8f036b731ebe6"
+    },
+    {
+      "path": "src/net/versusPrediction.ts",
+      "bytes": 1970,
+      "sha256": "fa7a16ba6c6e9edf071fc4d78d6141b78835df0f54dab8d2842a6d016bee75d3"
+    },
+    {
+      "path": "src/practice/PracticePlay.tsx",
+      "bytes": 15557,
+      "sha256": "ad2c2383a43ef53b9ee09498324477e75fa948caaf1372019c8cd8950739f7e0"
+    },
+    {
+      "path": "src/practice/PracticeWelcome.tsx",
+      "bytes": 4089,
+      "sha256": "03056fa44349c529b20f7c0b100c341248e040ee90798381850e5fab43ff373a"
+    },
+    {
+      "path": "src/practice/assessment.ts",
+      "bytes": 5928,
+      "sha256": "3e792eb745aeecff2ed9b61850ffe7be4af8be00a1120c9037e2207645448b7c"
+    },
+    {
+      "path": "src/practice/cards.ts",
+      "bytes": 2005,
+      "sha256": "7ec4be5810a63071ec8bf6bcfcdda8607c217085fe36994be8d0de3e3dcee898"
+    },
+    {
+      "path": "src/practice/generator.ts",
+      "bytes": 6832,
+      "sha256": "7b3fed725ec661293bf12085b8031056089d6423d2e244ef031f86c48664e09b"
+    },
+    {
+      "path": "src/practice/history.ts",
+      "bytes": 857,
+      "sha256": "4066ef1326fa68f585f49325353147a3129e9b2ea3613147ff11fbe3145079cb"
+    },
+    {
+      "path": "src/practice/historyCache.ts",
+      "bytes": 4578,
+      "sha256": "7d060c9f52fe15b701a2ddb137d5f3c1ad7f9b93d081760f3e13a498a7e9132b"
+    },
+    {
+      "path": "src/practice/methods.ts",
+      "bytes": 4346,
+      "sha256": "607bfe16c09f848e58af0679d3406a40c6b303c536e28ab0bd157d6af9688b83"
+    },
+    {
+      "path": "src/practice/model.ts",
+      "bytes": 3597,
+      "sha256": "36263961312a780d65b7b2d0727e997d1f7535e9223f95fd333ff849064c3601"
+    },
+    {
+      "path": "src/practice/session.ts",
+      "bytes": 5777,
+      "sha256": "01f5dc5e598aae90e3a6d64f9051189fc3c759d707f8ebe51f502d436ef27022"
+    },
+    {
+      "path": "src/practice/storage.ts",
+      "bytes": 4105,
+      "sha256": "2fd12ee9e20bd46d0807f769026cf20c72d68de0ce77846ad969e6e4d6b8a37c"
+    },
+    {
+      "path": "src/practice/telemetry.ts",
+      "bytes": 11110,
+      "sha256": "cb280681973a2e1c2e50063d33dd9c6aed2f63f3fb3772f3f9806be7e69da16c"
+    },
+    {
+      "path": "src/practice/usePracticePreload.ts",
+      "bytes": 1632,
+      "sha256": "3358dd4885e4fba889b12c4bb08dcdb12d598a9cf7d49f416ceb1e90c7ac0662"
+    },
+    {
+      "path": "src/safety/PlayerSafety.tsx",
+      "bytes": 6713,
+      "sha256": "fd7eb23f4bdcd1aa960c7772a832df8ad15e892d6c7947c3b50d14d01fb7f38b"
+    },
+    {
+      "path": "src/screens/AccountScreen.tsx",
+      "bytes": 19970,
+      "sha256": "18a3d24e9b0fc442b8f2a6f615ed82e85d1b4576cf7d7a70327289e194fd01ed"
+    },
+    {
+      "path": "src/screens/ChallengeScreen.tsx",
+      "bytes": 4873,
+      "sha256": "378a3e7782eac22d5ebdcc4fa0f4342fac51f380e96fa0410c0306c16114707a"
+    },
+    {
+      "path": "src/screens/DesktopGame.tsx",
+      "bytes": 10073,
+      "sha256": "dbf12969460f4a72083bcba75e91d290ef307d49c521775a36f0cf7b9fb1b5eb"
+    },
+    {
+      "path": "src/screens/DesktopMenu.tsx",
+      "bytes": 8323,
+      "sha256": "26b13b3dd384e31a1ce1aa011feced6678a661f943abff476fcde0c2a23b59f5"
+    },
+    {
+      "path": "src/screens/GameScreen.tsx",
+      "bytes": 10700,
+      "sha256": "c0cfbf6896a4dc3b5504a146f68ee79d88ba355d30a6c17ab34c71b8dec35291"
+    },
+    {
+      "path": "src/screens/GroupScreen.tsx",
+      "bytes": 27413,
+      "sha256": "82b033f10c04995dfeb1e678f17740643cc555ae638354ffb85ceeba0e3e9042"
+    },
+    {
+      "path": "src/screens/LeaderboardScreen.tsx",
+      "bytes": 21904,
+      "sha256": "0560576ebf9bb37c7e608b580c6c599e98bda3a4a566315926d2600d9c7b1b82"
+    },
+    {
+      "path": "src/screens/MenuScreen.tsx",
+      "bytes": 10651,
+      "sha256": "c50e0ec1b57febb91c0f2e64f0017e455266d7ad102bda555a55eae1f65ba6c2"
+    },
+    {
+      "path": "src/screens/PasswordResetScreen.tsx",
+      "bytes": 5359,
+      "sha256": "f9246ec6f67e223ac6402945ee079918a4d1148729b82b0d89b460dcfe92a16f"
+    },
+    {
+      "path": "src/screens/PracticeScreen.tsx",
+      "bytes": 26911,
+      "sha256": "3f1a4a2136fe81649629d6ed267bff6cd1b5154e1ca1749d3ee550d026d1974b"
+    },
+    {
+      "path": "src/screens/ResultScreen.tsx",
+      "bytes": 24811,
+      "sha256": "867ace3e6893ebb9e45eca980045df0035c7947264c8f02db32db1a6018ccf43"
+    },
+    {
+      "path": "src/screens/versus/CombatGame.tsx",
+      "bytes": 8362,
+      "sha256": "2fb852201b629dfe039d93e02e536dcaab74be735396e36f15d4cde8c1cf646f"
+    },
+    {
+      "path": "src/screens/versus/CombatHealthBackground.tsx",
+      "bytes": 3044,
+      "sha256": "0918a3d6dfc3dedbcff98f65f53a2c5953b139568815a0e75bc8d6d0794b1d60"
+    },
+    {
+      "path": "src/screens/versus/LegacyVersusGameView.tsx",
+      "bytes": 10520,
+      "sha256": "b0499ae4ee8f2ff28cdebaeaee3e89fdf008bd7ba5274735bf544a433d9ab91d"
+    },
+    {
+      "path": "src/screens/versus/LobbyView.tsx",
+      "bytes": 4385,
+      "sha256": "d42ff3417376697e85414ae6087d0ff39d6067ff5a1bec497f2f8b520b242fda"
+    },
+    {
+      "path": "src/screens/versus/RoomView.tsx",
+      "bytes": 12596,
+      "sha256": "39607634dc572af6aef83d44e36a78553085a390441c9520b85d47a4a6783a7e"
+    },
+    {
+      "path": "src/screens/versus/VersusFlow.tsx",
+      "bytes": 4601,
+      "sha256": "25cedf2f9389be215d799050c4d4a1c947473e56179cbd400af1ff76a11be30f"
+    },
+    {
+      "path": "src/screens/versus/VersusGameView.tsx",
+      "bytes": 436,
+      "sha256": "46a1419f76aaf01b8b56ddb4b26ae62ab7cdc6cdd21fe9ad15463969bd389031"
+    },
+    {
+      "path": "src/settings.ts",
+      "bytes": 413,
+      "sha256": "363e1e089e9c278227a9bf04fc343e5b8d461c13c85bca47cd9d1355f72d09a4"
+    },
+    {
+      "path": "src/share/shareCard.ts",
+      "bytes": 8545,
+      "sha256": "23aac87f1ce31f666885835ae0284a6cfee58ecedbadc5502a53e9f11192bb75"
+    },
+    {
+      "path": "src/theme.ts",
+      "bytes": 512,
+      "sha256": "f8631bed6b83312e619bb135ba9e5a16904af717d3e55b2e2210e868a578a192"
+    },
+    {
+      "path": "src/training/GuidedPracticeLesson.tsx",
+      "bytes": 4495,
+      "sha256": "dbe64b7178394257e9e259cc6cd560d36a16768caa2b68cd75e33de74bed27ea"
+    },
+    {
+      "path": "src/training/PracticePath.tsx",
+      "bytes": 4859,
+      "sha256": "9594b5d171b73c88e19af6d4215b1c50faa3036c2925089556c3361fbbda9719"
+    },
+    {
+      "path": "src/training/PracticePresentation.tsx",
+      "bytes": 4789,
+      "sha256": "f55feb963d943e1e223e544b560a0473f895f309fc68460475d1663769185b53"
+    },
+    {
+      "path": "src/training/SuggestionEvidence.tsx",
+      "bytes": 5965,
+      "sha256": "0c73d51f758cdc636d38a2b5ff3bbd17e900b60c965e90f0bede53bc25bf17c0"
+    },
+    {
+      "path": "src/training/TrainingFixtures.tsx",
+      "bytes": 10288,
+      "sha256": "0efeb1999da6a44b36ebf2e9bfd8ebb55aaf03f5a7ebcf548c37e37c7114f501"
+    },
+    {
+      "path": "src/training/TrainingScreen.tsx",
+      "bytes": 55145,
+      "sha256": "a18d77408256554450bc890aeb3aac79ef01f790cdecf38a4546eab37aeece77"
+    },
+    {
+      "path": "src/training/batchPolicy.ts",
+      "bytes": 291,
+      "sha256": "7d68cbeb5cfabdc7b9ebdb2f414dc193cb5100e92a1c5bc7f25c42a1b66b66ed"
+    },
+    {
+      "path": "src/training/catalog.json",
+      "bytes": 95333,
+      "sha256": "4e6f0cb0bcb2e97757129bce29d9fbf74f6b63f74fa03c96249c336315a896b2"
+    },
+    {
+      "path": "src/training/pathFlow.ts",
+      "bytes": 769,
+      "sha256": "ac4c18b7e8ca7fcfdb4393d4ba23d900dc30c879912f2edd25874ef983181f89"
+    },
+    {
+      "path": "src/training/types.ts",
+      "bytes": 4801,
+      "sha256": "646e7cef03e219274d0992061377559de96d00afb1b7a580dfc4793674e688a9"
+    },
+    {
+      "path": "tsconfig.json",
+      "bytes": 147,
+      "sha256": "d8c05645a58ab2fe3befe75864311060569941f76a042dac87262329da930326"
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 560,
+      "sha256": "5843fe2ecf84de8bd36d2c31da420a02e8109c526ff4ea4d7699d1f66faf0634"
+    }
+  ],
+  "copiedSpecCount": 12,
+  "excluded": [
+    ".git",
+    "node_modules",
+    "runtime DB",
+    "production snapshots",
+    "private fixture histories",
+    "passwords",
+    "cookies",
+    "tokens"
+  ],
+  "limitations": [
+    "Visual QA pending",
+    "Fixture correctness conformance is not recommendation efficacy",
+    "No fresh player analysis"
+  ]
+}

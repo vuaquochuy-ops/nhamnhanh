@@ -1,0 +1,110 @@
+<title>Thẻ tải app ở Home</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap">
+<style>
+/* Layout: một ảnh lớn + bảng thông số ở đầu, rồi các nhóm ảnh chụp theo hàng (tự xuống dòng trên điện thoại).
+   Bảng màu cố định theo game (giấy ô ly sáng), cố ý chỉ một giao diện sáng giống game. */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3; --ink:#1C2A4A; --inkSoft:#5B6B8C;
+  --hl:#FFE45C; --red:#D6362F; --tick:#1E8C6E; --white:#FFFFFF; --desk:#E2E8F0;
+  --font:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--desk);color:var(--ink);font-family:var(--font);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:36px}
+h1{font-size:26px;font-weight:900;margin:0 0 6px;text-wrap:balance}
+h2{font-size:18px;font-weight:900;margin:0 0 12px;text-wrap:balance}
+p.lead{margin:0;color:var(--inkSoft);font-size:15px;line-height:23px;max-width:70ch}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--hl);border:1.5px solid var(--ink);border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:2px}
+.hero{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.phone{background:#111827;border-radius:30px;padding:8px;max-width:100%}
+.phone img{display:block;width:100%;height:auto;border-radius:23px}
+.panel{background:var(--white);border:1.5px solid var(--ink);border-radius:14px;padding:18px 20px;min-width:0}
+.panel h3{margin:0 0 10px;font-size:15px;font-weight:900}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td{padding:7px 0;border-bottom:1px dashed var(--gridMajor);vertical-align:top}
+td:first-child{color:var(--inkSoft);font-weight:700;width:36%;padding-right:12px}
+ul{margin:0;padding-left:18px;font-size:14px;line-height:21px;display:flex;flex-direction:column;gap:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
+figure{margin:0;display:flex;flex-direction:column;gap:10px;min-width:0}
+figcaption{font-size:13.5px;line-height:20px}
+figcaption b{display:block;font-size:14px;font-weight:800}
+figcaption span{color:var(--inkSoft)}
+.ok{color:var(--tick);font-weight:800}
+.warn{color:var(--red);font-weight:800}
+.ask{background:var(--hl);border:1.5px solid var(--ink);border-radius:14px;padding:16px 20px}
+.ask ol{margin:0;padding-left:20px;font-size:14.5px;line-height:22px;display:flex;flex-direction:column;gap:8px}
+.wide .phone{border-radius:22px}.wide .phone img{border-radius:15px}
+</style>
+
+<main>
+  <header>
+    <h1>Thẻ “Tải app” ở Home · ảnh chụp bản thật</h1>
+    <p class="lead"><span class="tag">Chưa lên staging</span>Ảnh chụp từ chính code game (component thật, chữ thật, cỡ chữ thật), chạy trên máy với dữ liệu tạm, giả lập iPhone/iPad bằng Chrome. Thẻ dùng lại đúng số đo của thẻ “Lưu ra màn hình chính” đã duyệt ngày 02–03/11, đặt cùng chỗ: ngay dưới “7 × 8 = 56”.</p>
+  </header>
+
+  <section class="hero">
+    <div class="phone"><img src="img/safari-390.jpg" alt="Home trên Safari iPhone 390px, thẻ Tải app Nhẩm Nhanh dưới tên game" width="390" height="844"></div>
+    <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
+      <div class="panel">
+        <h3>Thẻ trông thế nào</h3>
+        <table>
+          <tr><td>Vị trí</td><td>Dưới tên game và “7 × 8 = 56”, trên “Chơi một mình”. Nằm trong trang, cuộn cùng trang, không đè menu.</td></tr>
+          <tr><td>Khung</td><td>Nền trắng, viền mực 1,5px, bo góc 14, cách mục dưới 20px (y hệt thẻ cũ).</td></tr>
+          <tr><td>Nội dung</td><td>Icon game 34px · “Tải app Nhẩm Nhanh” (13,5 đậm) · “Bớt lướt, thêm nhẩm” (12, mực nhạt)</td></tr>
+          <tr><td>Nút</td><td>“Tải” nền vàng dạ quang viền mực (vùng chạm 44px) · ✕ (vùng chạm 44px)</td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <h3>Hành vi</h3>
+        <ul>
+          <li>Chỉ iPhone/iPad, chỉ ở Home. <span class="ok">Không bao giờ hiện trong ván</span>, nên phép tính và bàn phím giữ nguyên cỡ.</li>
+          <li>Bấm “Tải”: mở thẳng trang Nhẩm Nhanh trên App Store ngay trong lần chạm (không đợi gửi số liệu).</li>
+          <li>Bấm ✕: ẩn luôn trên trình duyệt đó. Nút “Tải app Nhẩm Nhanh” ở Tài khoản vẫn còn.</li>
+          <li>Popup “Bớt lướt, thêm nhẩm” sau ván 2 (Safari) / ván 1 (Threads) giữ nguyên.</li>
+          <li>Android, máy tính: không có thẻ. Người mở bằng icon: giữ dải “víp” ở đầu Home như trước.</li>
+          <li>Đo lường: số lần thẻ hiện / bấm Tải / bấm ✕, link App Store có nhãn <code>ct=web_banner</code> (Safari) hoặc <code>web_inapp</code> (Threads).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Các cỡ iPhone</h2>
+    <div class="grid">
+      <figure><div class="phone"><img src="img/safari-375-se.jpg" alt="iPhone SE 375px" width="375" height="667" loading="lazy"></div><figcaption><b>iPhone SE · 375 × 667</b><span>Thẻ một dòng chữ, vẫn thấy được Cháy Não ngay màn đầu.</span></figcaption></figure>
+      <figure><div class="phone"><img src="img/safari-390.jpg" alt="iPhone 390px" width="390" height="844" loading="lazy"></div><figcaption><b>iPhone 15 · 390 × 844</b><span>Cỡ phổ biến nhất.</span></figcaption></figure>
+      <figure><div class="phone"><img src="img/safari-430-promax.jpg" alt="iPhone Pro Max 430px" width="430" height="932" loading="lazy"></div><figcaption><b>Pro Max · 430 × 932</b><span>Thẻ giãn theo chiều ngang, nút sát phải.</span></figcaption></figure>
+      <figure><div class="phone"><img src="img/safari-320-narrow.jpg" alt="Màn hẹp 320px" width="320" height="640" loading="lazy"></div><figcaption><b>Màn rất hẹp · 320px</b><span class="warn">“Tải app Nhẩm Nhanh” xuống 2 dòng</span><span>, thẻ cao thêm ~18px. Không vỡ, nút vẫn đủ to.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Ngữ cảnh khác</h2>
+    <div class="grid">
+      <figure><div class="phone"><img src="img/threads-390.jpg" alt="Mở trong Threads" width="390" height="844" loading="lazy"></div><figcaption><b>Trong Threads</b><span>Cùng thẻ. Thanh trên của Threads không có trong ảnh (Threads tự vẽ). Bấm “Tải” mở App Store; Threads có hỏi hay không là do Threads.</span></figcaption></figure>
+      <figure><div class="phone"><img src="img/safari-en.jpg" alt="Tiếng Anh" width="390" height="844" loading="lazy"></div><figcaption><b>Tiếng Anh</b><span>“Get the Nhẩm Nhanh app / Less scrolling, more mental math / Get”. Dòng phụ xuống 2 dòng.</span></figcaption></figure>
+      <figure class="wide"><div class="phone"><img src="img/ipad-820.jpg" alt="iPad 820px" width="820" height="1180" loading="lazy"></div><figcaption><b>iPad Safari · 820px</b><span>Bố cục máy tính bảng, thẻ cùng chỗ dưới tên game.</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lúc thẻ không hiện</h2>
+    <div class="grid">
+      <figure><div class="phone"><img src="img/safari-closed.jpg" alt="Sau khi bấm ✕" width="390" height="844" loading="lazy"></div><figcaption><b>Sau khi bấm ✕</b><span>Home trở lại như hiện tại trên production.</span></figcaption></figure>
+      <figure><div class="phone"><img src="img/safari-ingame.jpg" alt="Trong ván Cháy Não" width="390" height="844" loading="lazy"></div><figcaption><b>Trong ván (Cháy Não)</b><span class="ok">Không có thẻ, không có dải.</span><span> Phép tính và bàn phím đủ cỡ. (Chữ NGU là do ảnh chụp lúc hết giờ câu đầu.)</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="ask">
+    <h2>Cần Huy chốt</h2>
+    <ol>
+      <li><b>Threads có bật thẻ không?</b> Bản ảnh này đang bật cho cả Threads. Nếu tắt, Threads chỉ còn popup sau ván 1 và nút vàng ở màn kết quả.</li>
+      <li><b>Màn 320px chữ xuống 2 dòng</b>: giữ, hay rút tiêu đề thành “Tải app” cho màn hẹp?</li>
+      <li><b>✕ ẩn luôn</b> (như thẻ cũ), hay ẩn 7 ngày rồi hiện lại?</li>
+    </ol>
+  </section>
+</main>

@@ -1,0 +1,2856 @@
+{
+  "scope": "Native simulator fixture, rendered DOM measurements. Air3 is a fixed 834x1112 viewport inside a supported simulator, not Air3 hardware.",
+  "rows": [
+    {
+      "model": "11-landscape",
+      "scene": "game-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/game-play-correct-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "game-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/game-play-typing-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "game-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/game-play-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "game-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/game-play-wrong-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "game-welcome",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/game-welcome-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-catalog-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-exam",
+      "language": "en",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-exam-en.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-fix-add-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-help-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-hub-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-long-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-landscape/lib-result-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-catalog",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-catalog-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-hub",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-hub-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-play-correct-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-play-long",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-play-long-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-play-slow",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-play-slow-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-play-typing-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-play-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-play-wrong-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-prep",
+      "language": "en",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-prep-en.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-prep",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-prep-vi.json"
+    },
+    {
+      "model": "11-landscape",
+      "scene": "op-review",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-landscape/op-review-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "game-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/game-play-correct-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "game-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/game-play-typing-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "game-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/game-play-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "game-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/game-play-wrong-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "game-welcome",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/game-welcome-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-catalog-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-exam",
+      "language": "en",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-exam-en.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-fix-add-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-help-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-hub-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-long-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/11-portrait/lib-result-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-catalog",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-catalog-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-hub",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-hub-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-play-correct-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-play-long",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-play-long-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-play-slow",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-play-slow-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-play-typing-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-play-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-play-wrong-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-prep",
+      "language": "en",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-prep-en.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-prep",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-prep-vi.json"
+    },
+    {
+      "model": "11-portrait",
+      "scene": "op-review",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/11-portrait/op-review-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "game-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/game-play-correct-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "game-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/game-play-typing-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "game-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/game-play-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "game-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/game-play-wrong-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "game-welcome",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/game-welcome-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-catalog-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-exam",
+      "language": "en",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-exam-en.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-fix-add-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-help-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-hub-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-long-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-landscape/lib-result-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-catalog",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-catalog-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-hub",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-hub-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-play-correct-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-play-long",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-play-long-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-play-slow",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-play-slow-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-play-typing-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-play-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-play-wrong-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-prep",
+      "language": "en",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-prep-en.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-prep",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-prep-vi.json"
+    },
+    {
+      "model": "13-landscape",
+      "scene": "op-review",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/13-landscape/op-review-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-catalog-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-fix-add-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-help-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-hub-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-long-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-practice",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-practice-vi.json"
+    },
+    {
+      "model": "13-portrait",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/13-portrait/lib-result-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "game-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/game-play-correct-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "game-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/game-play-typing-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "game-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/game-play-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "game-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/game-play-wrong-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "game-welcome",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/game-welcome-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-catalog-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-chips",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-chips-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-correct",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-correct-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-exam",
+      "language": "en",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-exam-en.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-exam",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-exam-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-fix-add-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-help-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-hub-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-learn",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-learn-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-long-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-model",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-model-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-practice",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-practice-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-prep",
+      "language": "vi",
+      "checks": {
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-prep-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-result-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-slow",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-slow-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-typing",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-typing-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "lib-wrong",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-landscape/lib-wrong-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-catalog",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-catalog-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-hub",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-hub-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-play-correct-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-play-long",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-play-long-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-play-slow",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-play-slow-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-play-typing-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-play-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-play-wrong-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-prep",
+      "language": "en",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-prep-en.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-prep",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-prep-vi.json"
+    },
+    {
+      "model": "air3-landscape",
+      "scene": "op-review",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-landscape/op-review-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "game-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/game-play-correct-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "game-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/game-play-typing-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "game-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/game-play-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "game-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/game-play-wrong-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "game-welcome",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/game-welcome-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-catalog-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-exam",
+      "language": "en",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-exam-en.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-fix-add-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-help-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-hub-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-long-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/air3-portrait/lib-result-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-catalog",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-catalog-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-hub",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-hub-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-play-correct-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-play-long",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-play-long-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-play-slow",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-play-slow-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-play-typing-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-play-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-play-wrong-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-prep",
+      "language": "en",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-prep-en.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-prep",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-prep-vi.json"
+    },
+    {
+      "model": "air3-portrait",
+      "scene": "op-review",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/air3-portrait/op-review-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "game-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/game-play-correct-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "game-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/game-play-typing-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "game-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/game-play-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "game-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/game-play-wrong-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "game-welcome",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/game-welcome-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-catalog-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-exam",
+      "language": "en",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-exam-en.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-fix-add-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-help-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-hub-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-long-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini/lib-result-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-catalog",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-catalog-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-hub",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-hub-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-play-correct-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-play-long",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-play-long-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-play-slow",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-play-slow-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-play-typing-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-play-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-play-wrong-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-prep",
+      "language": "en",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-prep-en.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-prep",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-prep-vi.json"
+    },
+    {
+      "model": "mini",
+      "scene": "op-review",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini/op-review-vi.json"
+    },
+    {
+      "model": "mini-final-choice-landscape",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-final-choice-landscape/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "mini-final-choice-portrait",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-final-choice-portrait/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "game-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/game-play-correct-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "game-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/game-play-typing-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "game-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/game-play-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "game-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/game-play-wrong-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "game-welcome",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/game-welcome-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-catalog",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-catalog-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-exam",
+      "language": "en",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-exam-en.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-fix-add",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-fix-add-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-fix-exam",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-fix-exam-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-fix-mul",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-fix-mul-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-fix-pick",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-fix-pick-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-fix-prep",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-fix-prep-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-fix-sub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "expectedGuidance": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-fix-sub-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-help",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-help-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-hub",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-hub-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-long",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "noScroll": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true,
+        "padInViewport": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-long-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "lib-result",
+      "language": "vi",
+      "checks": {
+        "modelInside": true,
+        "expectedGuide": true,
+        "expectedChips": true,
+        "inside": true,
+        "guidance": true,
+        "questionRatio": true,
+        "key": true,
+        "prepWidth": true
+      },
+      "error": null,
+      "file": "screens-fix2/mini-landscape/lib-result-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-catalog",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-catalog-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-hub",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-hub-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-play-correct",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-play-correct-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-play-long",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-play-long-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-play-slow",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-play-slow-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-play-typing",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-play-typing-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-play",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-play-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-play-wrong",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-play-wrong-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-prep",
+      "language": "en",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-prep-en.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-prep",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-prep-vi.json"
+    },
+    {
+      "model": "mini-landscape",
+      "scene": "op-review",
+      "language": "vi",
+      "checks": {},
+      "error": null,
+      "file": "screens-fix2/mini-landscape/op-review-vi.json"
+    }
+  ],
+  "failed": []
+}

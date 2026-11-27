@@ -1,0 +1,346 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Nhẩm Nhanh Tài khoản</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap">
+<style>
+/* Layout: điện thoại giấy ô li ở giữa, cột ghi chú thay đổi bên phải (dưới trên mobile). Một giao diện sáng như game. */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3; --ink:#1C2A4A; --inkSoft:#5B6B8C;
+  --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF; --desk:#E2E8F0;
+  --font:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--desk);color:var(--ink);font-family:var(--font);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:800px){.wrap{grid-template-columns:minmax(0,1fr)}}
+h1.page{font-size:22px;font-weight:900;margin:0 0 4px;text-wrap:balance}
+.sub{color:var(--inkSoft);font-size:14px;line-height:21px;margin:0 0 16px;max-width:65ch}
+
+/* Bảng điều khiển mô phỏng */
+.sim{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-size:13px}
+.sim label{display:flex;gap:6px;align-items:center;background:var(--white);border:1px solid var(--gridMajor);border-radius:999px;padding:6px 12px;cursor:pointer}
+.sim button{font:inherit;font-weight:700;background:none;border:1px solid var(--ink);border-radius:999px;padding:6px 12px;color:var(--ink);cursor:pointer}
+.demo{font-size:12.5px;color:var(--inkSoft);line-height:19px;margin:-4px 0 14px}
+.demo code{background:var(--white);padding:1px 5px;border-radius:4px;color:var(--ink)}
+
+/* Điện thoại */
+.phone{background:var(--paper);border-radius:28px;border:8px solid var(--ink);min-height:720px;position:relative;overflow:hidden;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.screen{padding:22px 20px 28px;display:flex;flex-direction:column;gap:14px}
+.back{font-weight:700;font-size:15px;background:none;border:0;color:var(--ink);padding:6px 0;text-align:left;cursor:pointer;align-self:flex-start}
+.title{font-size:32px;font-weight:900;line-height:38px;margin:0;text-wrap:balance}
+.desc{font-size:15px;line-height:22px;color:var(--inkSoft);margin:0}
+.field{display:flex;flex-direction:column;gap:6px}
+.field>span{font-size:13px;font-weight:700;letter-spacing:.02em}
+.inputRow{position:relative}
+input[type=text],input[type=email],input[type=password],input[type=tel]{width:100%;border:2px solid var(--ink);border-radius:10px;padding:13px 14px;font:inherit;font-size:17px;color:var(--ink);background:var(--white)}
+input.bad{border-color:var(--red)}
+input.good{border-color:var(--tick)}
+.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;font:inherit;font-weight:700;font-size:13px;color:var(--ink);padding:8px;cursor:pointer}
+.inputRow input[type=password],.inputRow input.pw{padding-right:64px}
+.hint{font-size:13px;line-height:19px;color:var(--inkSoft);margin:0}
+.hint.err{color:var(--red)}
+.hint.ok{color:var(--tick)}
+.btn{background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:15px;font:inherit;font-weight:800;font-size:17px;cursor:pointer;width:100%}
+.btn[disabled]{opacity:.45;cursor:default}
+.btn.ghost{background:var(--white);color:var(--ink);border:2px solid var(--ink)}
+.btn.small{padding:10px 12px;font-size:15px}
+.link{background:none;border:0;color:var(--ink);font:inherit;font-weight:700;font-size:15px;padding:6px 0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;text-align:left}
+.box{background:var(--hl);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.box.alert{background:var(--white);border:2px solid var(--red)}
+.box.okbox{background:var(--white);border:2px solid var(--tick)}
+.box h3{margin:0;font-size:17px;font-weight:800}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.row>*{flex:1 1 140px}
+.divider{display:flex;align-items:center;gap:10px;color:var(--inkSoft);font-size:13px}
+.divider:before,.divider:after{content:"";flex:1;height:1px;background:var(--gridMajor)}
+button:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--hl);outline-offset:2px}
+
+/* Màn kết quả */
+.res{align-items:center;text-align:center;padding-top:34px}
+.mode{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--inkSoft)}
+.time{font-size:72px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.pb{background:var(--hl);font-weight:800;padding:4px 12px;border-radius:6px;transform:rotate(-2deg)}
+.save{margin-top:18px;text-align:left;width:100%}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;background:var(--ink);color:var(--hl);border-radius:4px;padding:2px 6px;vertical-align:2px}
+
+/* Ghi chú thay đổi */
+.notes{display:flex;flex-direction:column;gap:14px}
+.note{background:var(--white);border-radius:12px;padding:14px 16px;border:1px solid var(--gridMajor)}
+.note.on{border-color:var(--ink);box-shadow:0 0 0 2px var(--hl)}
+.note h2{font-size:16px;margin:0 0 6px;font-weight:800;text-wrap:balance}
+.note p,.note li{font-size:14px;line-height:21px;color:var(--inkSoft);margin:0}
+.note ul{margin:6px 0 0;padding-left:18px}
+.note .data{color:var(--ink);font-weight:600}
+.fine{font-size:12.5px;color:var(--inkSoft);line-height:19px}
+@media (prefers-reduced-motion:no-preference){.screen{animation:in .18s ease-out}@keyframes in{from{opacity:.4;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style>
+
+<div class="wrap">
+  <div>
+    <h1 class="page">Đăng nhập · đăng ký mới</h1>
+    <p class="sub">Bấm thử như người chơi thật. Mọi thứ chạy trên máy bạn, không gửi dữ liệu đi đâu.</p>
+    <div class="sim" aria-label="Mô phỏng">
+      <label><input type="checkbox" id="simRemember"> Máy này từng đăng nhập</label>
+      <label><input type="checkbox" id="simMailFail"> Email gửi lỗi</label>
+      <button type="button" id="simReset">Chơi lại từ đầu</button>
+    </div>
+    <p class="demo">Tài khoản có sẵn để thử: <code>huy@vidu.com</code> hoặc <code>huy_123</code>, mật khẩu <code>nhamnhanh8</code>.</p>
+    <div class="phone"><div id="app"></div></div>
+  </div>
+
+  <div class="notes" id="notes">
+    <div class="note" data-n="1">
+      <h2><span class="badge">SỬA 1</span> Người mới vào thẳng form Tạo tài khoản</h2>
+      <p><span class="data">150/298 người</span> bấm đăng nhập là người mới gõ nhầm vào form Đăng nhập (đang mặc định). 135 người chuyển sang đăng ký trong 2 phút.</p>
+      <ul>
+        <li>Máy chưa từng đăng nhập → mở Tạo tài khoản. Máy từng đăng nhập → mở Đăng nhập, điền sẵn tên cũ (bật ô "Máy này từng đăng nhập" để xem).</li>
+        <li>Gõ email đã có tài khoản vào form đăng ký → báo ngay và cho nút "Đăng nhập bằng email này".</li>
+        <li>Form đăng ký: 3 ô bắt buộc (tên, email, mật khẩu) và 1 ô số điện thoại không bắt buộc, dùng để lấy lại tài khoản khi email không dùng được. Ô đồng ý xin góp ý chuyển sang sau khi tạo xong.</li>
+      </ul>
+    </div>
+    <div class="note" data-n="2">
+      <h2><span class="badge">SỬA 2</span> Báo lỗi cụ thể ngay trong ô</h2>
+      <p><span class="data">16 người</span> bỏ cuộc vì gõ sai định dạng, <span class="data">27 người</span> vì sai mật khẩu.</p>
+      <ul>
+        <li>Tên có dấu hoặc khoảng trắng → "Tên đăng nhập không có dấu, khoảng trắng. Ví dụ huy_123, hoặc nhập email".</li>
+        <li>Nút Hiện mật khẩu. Đếm số ký tự còn thiếu.</li>
+        <li>Sai mật khẩu → hộp lỗi có 2 lối ra: Quên mật khẩu (điền sẵn email) và Tạo tài khoản mới (mang email sang).</li>
+      </ul>
+    </div>
+    <div class="note" data-n="3">
+      <h2><span class="badge">SỬA 3</span> Quên mật khẩu không bị bỏ rơi</h2>
+      <p>23 người dùng, chỉ <span class="data">10 người</span> đặt lại được. Dịch vụ email báo "unavailable" <span class="data">10/24 lần</span>, thêm 10 lỗi server.</p>
+      <ul>
+        <li>Gửi xong: hiện email đã che bớt, hạn 30 phút, nút Gửi lại sau 60 giây.</li>
+        <li>Email lỗi (bật ô "Email gửi lỗi"): không chỉ báo lỗi, mở luôn form lấy lại qua số điện thoại đã có sẵn trong game.</li>
+        <li>Quên cả tên đăng nhập lẫn email: link "Quên cả tên đăng nhập?" mở form nhờ người làm game tìm giúp (số điện thoại/Zalo + gợi ý). Huy tự tra và gửi lại tài khoản. Kèm Zalo hỗ trợ 24/7 0868 637 997, có nút sao chép.</li>
+      </ul>
+    </div>
+    <div class="note" data-n="4">
+      <h2><span class="badge">SỬA 4</span> Mời tạo tài khoản lúc vừa lập kỷ lục</h2>
+      <p>Chỉ khoảng <span class="data">6%</span> người chơi 1 ngày có tài khoản, nhưng ai đã thử đăng ký thì <span class="data">96%</span> làm được. Thiếu lời mời đúng lúc.</p>
+      <ul>
+        <li>Hiện ở màn kết quả khi có kỷ lục mới, từ ván thứ 2 trở đi, tối đa 1 lần mỗi ngày.</li>
+        <li>Đang ở trình duyệt trong app (Threads…) thì ưu tiên bảng "Chơi trên Safari" trước, mời tài khoản để sau.</li>
+      </ul>
+    </div>
+    <p class="fine">Prototype tham chiếu hành vi và chữ. Bản thật dùng component, i18n và API sẵn có (`AccountScreen`, `ForgotPasswordForm`, `ManualRecoveryForm`). Số liệu: snapshot 02/11/2026 09:40 VN.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  const DEMO={email:'huy@vidu.com',username:'huy_123',pw:'nhamnhanh8'};
+  const PB='51,8';
+  const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+  const $=s=>document.querySelector(s);
+  const app=$('#app');
+  const emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  let st={};
+  function reset(){
+    st={screen:'result',fails:0,reg:{name:'',email:'',pw:'',phone:''},login:{id:'',pw:''},showPw:false,touched:{},error:'',forgotEmail:'',forgotState:'',cooldown:0,phoneSent:false,newUser:null,optIn:false,contact:{phone:'',name:'',note:'',sent:false}};
+    render();
+  }
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const remembered=()=>$('#simRemember').checked;
+  function focusNote(n){document.querySelectorAll('.note').forEach(el=>el.classList.toggle('on',el.dataset.n==String(n)));}
+
+  // Kiểm tra từng ô; trả về [trạng thái, câu gợi ý]
+  function checkName(v){v=v.trim();if(!v)return['',"Hiện trên bảng xếp hạng, tối đa 16 ký tự."];return['ok',"Hiện trên bảng xếp hạng."];}
+  function checkEmail(v){v=v.trim();if(!v)return['',"Dùng để đăng nhập và lấy lại mật khẩu. Không hiện công khai."];
+    if(!v.includes('@'))return['err',"Email cần có @, ví dụ: ban@gmail.com"];
+    if(!emailRe.test(v))return['err',"Email thiếu tên miền, ví dụ: ban@gmail.com"];
+    if(v.toLowerCase()===DEMO.email)return['exists',"Email này đã có tài khoản."];
+    return['ok',"Dùng để đăng nhập và lấy lại mật khẩu."];}
+  function checkPhone(v){const d=v.replace(/\D/g,'');if(!v.trim())return['',"Giúp lấy lại tài khoản nếu không dùng được email. Không hiện công khai."];if(d.length<9||d.length>15)return['err',"Số điện thoại cần 9–15 chữ số, ví dụ: 0912 345 678. Có thể để trống."];return['ok',"Dùng để lấy lại tài khoản. Không hiện công khai."];}
+  function checkPw(v){if(!v)return['',"Ít nhất 8 ký tự."];if(v.length<8)return['err',`Còn thiếu ${8-v.length} ký tự.`];return['ok',"Đủ dài."];}
+  function checkId(v){v=v.trim();if(!v)return['',"Email hoặc tên đăng nhập (ví dụ huy_123)."];
+    if(v.includes('@'))return emailRe.test(v)?['ok','']:['err',"Email thiếu tên miền, ví dụ: ban@gmail.com"];
+    const low=v.toLowerCase();
+    if(/\s/.test(v))return['err',"Tên đăng nhập không có khoảng trắng. Ví dụ huy_123, hoặc nhập email."];
+    if(/[^\x00-\x7F]/.test(v))return['err',"Tên đăng nhập không có dấu. Ví dụ huy_123, hoặc nhập email."];
+    if(!/^[a-z0-9_]*$/.test(low))return['err',"Tên đăng nhập chỉ gồm chữ, số và dấu _. Hoặc nhập email."];
+    if(low.length<3)return['err',"Tên đăng nhập dài ít nhất 3 ký tự."];
+    return['ok',''];}
+
+  function pwField(id,val,check,label,auto){
+    const [k,msg]=check(val);const show=st.touched[id]||k==='ok';
+    return `<div class="field"><span>${label}</span><div class="inputRow">
+      <input id="${id}" class="pw ${show&&k==='err'?'bad':''}" type="${st.showPw?'text':'password'}" value="${esc(val)}" autocomplete="${auto}" autocapitalize="none" spellcheck="false">
+      <button type="button" class="eye" data-act="eye" aria-pressed="${st.showPw}">${st.showPw?'Ẩn':'Hiện'}</button></div>
+      <p class="hint ${show&&k==='err'?'err':''}" id="${id}-hint" aria-live="polite">${msg}</p></div>`;
+  }
+  function field(id,val,check,label,type,auto,ph){
+    const [k,msg]=check(val);const show=st.touched[id]||k==='exists';
+    const cls=show&&(k==='err'||k==='exists')?'bad':'';
+    return `<div class="field"><span>${label}</span>
+      <input id="${id}" class="${cls}" type="${type}" value="${esc(val)}" autocomplete="${auto}" autocapitalize="none" spellcheck="false" placeholder="${ph||''}">
+      <p class="hint ${show&&(k==='err'||k==='exists')?'err':''}" id="${id}-hint" aria-live="polite">${msg}${k==='exists'?' <button type="button" class="link" data-act="useLogin">Đăng nhập bằng email này →</button>':''}</p></div>`;
+  }
+
+  const V={
+    result(){focusNote(4);return `<div class="screen res">
+      <span class="mode">Nước Rút · Bậc 1 · ván thứ 3</span>
+      <div class="time">${PB}s</div>
+      <span class="pb">Kỷ lục mới! −2,1s</span>
+      <p class="desc">20 câu đúng · sai 1 · bỏ 0</p>
+      <div class="box save">
+        <h3>Lưu kỷ lục ${PB}s vào tài khoản</h3>
+        <p class="desc" style="color:var(--ink)">Giữ kỷ lục, bậc và 3 ván đã chơi khi đổi máy hoặc xóa trình duyệt. Mất 10 giây.</p>
+        <button class="btn" data-act="toAccount">Tạo tài khoản</button>
+        <button class="link" data-act="later" style="align-self:center">Để sau</button>
+      </div>
+      <button class="btn ghost" data-act="noop" style="margin-top:4px">Chơi lại</button>
+    </div>`;},
+
+    register(){focusNote(1);const r=st.reg;
+      const ok=checkName(r.name)[0]==='ok'&&checkEmail(r.email)[0]==='ok'&&checkPw(r.pw)[0]==='ok'&&checkPhone(r.phone)[0]!=='err';
+      return `<div class="screen">
+      <button class="back" data-act="toResult">← Chơi game</button>
+      <h2 class="title">Tạo tài khoản</h2>
+      <p class="desc">Giữ kỷ lục <b style="color:var(--ink)">${PB}s</b> và 3 ván khách. Chơi tiếp ngay sau khi tạo.</p>
+      ${field('rName',r.name,checkName,'Tên hiển thị','text','nickname','Ví dụ: An Nguyễn')}
+      ${field('rEmail',r.email,checkEmail,'Email','email','email','ban@gmail.com')}
+      ${pwField('rPw',r.pw,checkPw,'Mật khẩu','new-password')}
+      ${field('rPhone',r.phone,checkPhone,'Số điện thoại <span style="font-weight:400;color:var(--inkSoft)">(không bắt buộc)</span>','tel','tel','0912 345 678')}
+      <button class="btn" data-act="register" ${ok?'':'disabled'}>Tạo tài khoản và lưu kỷ lục</button>
+      <div class="divider">đã có tài khoản?</div>
+      <button class="btn ghost" data-act="toLogin">Đăng nhập</button>
+      <p class="hint">Chỉ tên hiển thị và kỷ lục được công khai.</p>
+    </div>`;},
+
+    login(){focusNote(2);const l=st.login;const [ik]=checkId(l.id);const ok=ik==='ok'&&l.pw.length>=8;
+      const welcome=remembered()&&l.id===DEMO.username;
+      return `<div class="screen">
+      <button class="back" data-act="toResult">← Chơi game</button>
+      <h2 class="title">${welcome?'Chào lại!':'Đăng nhập'}</h2>
+      <p class="desc">${welcome?'Máy này đã đăng nhập @huy_123 trước đây. Nhập mật khẩu để tiếp tục.':'Dùng email hoặc tên đăng nhập của bạn.'}</p>
+      ${st.error?`<div class="box alert" role="alert"><h3>Email, tên đăng nhập hoặc mật khẩu chưa đúng</h3>
+        <p class="desc">${st.fails>=2?'Đã sai 2 lần. Đặt lại mật khẩu sẽ nhanh hơn.':'Kiểm tra lại, hoặc chọn một cách dưới đây.'}</p>
+        <div class="row"><button class="btn small" data-act="toForgot">Quên mật khẩu</button><button class="btn small ghost" data-act="toRegisterCarry">Tạo tài khoản mới</button></div></div>`:''}
+      ${field('lId',l.id,checkId,'Email hoặc tên đăng nhập','text','username','ban@gmail.com hoặc huy_123')}
+      ${pwField('lPw',l.pw,v=>v?(v.length<8?['err',`Mật khẩu có ít nhất 8 ký tự, còn thiếu ${8-v.length}.`]:['ok','']):['',''],'Mật khẩu','current-password')}
+      <button class="btn" data-act="login" ${ok?'':'disabled'}>Đăng nhập</button>
+      <div class="row" style="justify-content:space-between"><button class="link" data-act="toForgot" style="flex:0 0 auto">Quên mật khẩu?</button><button class="link" data-act="toContact" style="flex:0 0 auto">Quên cả tên đăng nhập?</button></div>
+      <div class="divider">chưa có tài khoản?</div>
+      <button class="btn ghost" data-act="toRegister">Tạo tài khoản</button>
+    </div>`;},
+
+    forgot(){focusNote(3);const e=st.forgotEmail;const [ek]=checkEmail(e);const valid=ek==='ok'||ek==='exists';
+      let body='';
+      if(st.forgotState==='sent'){const [u,d]=e.split('@');body=`<div class="box okbox" role="status"><h3>✓ Đã gửi link đặt lại mật khẩu</h3>
+        <p class="desc" style="color:var(--ink)">Tới <b>${esc(u.slice(0,1))}${'•'.repeat(Math.max(2,u.length-1))}@${esc(d)}</b>. Link dùng 1 lần, hạn 30 phút. Kiểm tra cả thư rác, Quảng cáo.</p>
+        <button class="btn small ghost" data-act="resend" ${st.cooldown>0?'disabled':''}>${st.cooldown>0?`Gửi lại sau ${st.cooldown}s`:'Gửi lại'}</button>
+        <button class="link" data-act="toPhone">Vẫn không nhận được? Lấy lại qua số điện thoại</button></div>`;}
+      else if(st.forgotState==='mailfail'||st.forgotState==='phone'){body=`<div class="box ${st.forgotState==='mailfail'?'alert':''}" role="alert">
+        ${st.forgotState==='mailfail'?'<h3>Chưa gửi được email lúc này</h3><p class="desc">Lỗi ở phía game, không phải do email của bạn. Để lại số điện thoại, người làm game gửi mật khẩu mới cho bạn trong ngày.</p>':'<h3>Lấy lại qua số điện thoại</h3><p class="desc" style="color:var(--ink)">Người làm game tra soát rồi gửi mật khẩu mới qua số này, trong ngày.</p>'}
+        ${st.phoneSent?'<p class="hint ok">✓ Đã nhận yêu cầu. Mã yêu cầu: NN-4821. Kỷ lục cũ vẫn giữ nguyên.</p>':`<div class="field"><span>Số điện thoại</span><input id="fPhone" type="tel" autocomplete="tel" placeholder="0912 345 678"></div>
+        <button class="btn small" data-act="sendPhone">Gửi yêu cầu</button>`}</div>`;}
+      return `<div class="screen">
+      <button class="back" data-act="toLogin">← Đăng nhập</button>
+      <h2 class="title">Quên mật khẩu</h2>
+      <p class="desc">Nhập email của tài khoản. Bạn sẽ nhận tên đăng nhập và link đặt mật khẩu mới.</p>
+      ${field('fEmail',e,v=>{const r=checkEmail(v);return r[0]==='exists'?['ok','']:r;},'Email','email','email','ban@gmail.com')}
+      ${st.forgotState?'':`<button class="btn" data-act="sendMail" ${valid?'':'disabled'}>Gửi link đặt lại</button>
+      <button class="link" data-act="toContact">Không nhớ email lẫn tên đăng nhập? Nhờ người làm game tìm giúp</button>`}
+      ${body}
+    </div>`;},
+
+    contact(){focusNote(3);const c=st.contact;const d=c.phone.replace(/\D/g,'');const ok=d.length>=9&&d.length<=15;
+      return `<div class="screen">
+      <button class="back" data-act="toLogin">← Đăng nhập</button>
+      <h2 class="title">Nhờ người làm game tìm giúp</h2>
+      ${c.sent?`<div class="box okbox" role="status"><h3>✓ Đã gửi cho người làm game</h3>
+        <p class="desc" style="color:var(--ink)">Mã yêu cầu: <b>NN-4821</b>. Người làm game sẽ tự tra tài khoản rồi gọi hoặc nhắn Zalo tới <b>${esc(c.phone)}</b> để gửi lại tên đăng nhập và mật khẩu mới.</p>
+        <p class="desc">Kỷ lục, bậc và NQ cũ vẫn giữ nguyên. Trong lúc chờ, bạn vẫn chơi khách được; ván khách sẽ chuyển vào tài khoản khi đăng nhập lại.</p></div>
+        <div class="box" style="background:var(--white);border:2px solid var(--ink)"><h3>Cần nhanh hơn? Nhắn Zalo hỗ trợ 24/7</h3>
+        <div class="row" style="align-items:center"><span style="font-size:22px;font-weight:900;font-variant-numeric:tabular-nums;user-select:all;flex:1 1 auto" id="zaloNum">0868 637 997</span><button class="btn small ghost" data-act="copyZalo" style="flex:0 0 auto;width:auto">${st.copied?'✓ Đã sao chép':'Sao chép số'}</button></div>
+        <p class="hint">Mở Zalo, tìm số này rồi nhắn tên hiển thị hoặc kỷ lục bạn nhớ.</p></div>
+        <button class="btn" data-act="toResult">Chơi tiếp trong lúc chờ</button>`:`
+      <p class="desc">Không nhớ tên đăng nhập lẫn email cũng không sao. Để lại số điện thoại, người làm game sẽ tự tra và liên hệ lại để trả tài khoản cho bạn.</p>
+      <div class="field"><span>Số điện thoại hoặc Zalo</span><input id="cPhone" type="tel" autocomplete="tel" placeholder="0912 345 678" value="${esc(c.phone)}"><p class="hint" id="cPhone-hint">Chỉ dùng để liên hệ trả tài khoản, không hiện công khai.</p></div>
+      <div class="field"><span>Tên hiển thị hoặc tên đăng nhập gần đúng <span style="font-weight:400;color:var(--inkSoft)">(nếu nhớ)</span></span><input id="cName" type="text" autocapitalize="none" placeholder="Ví dụ: Huy, huydepzai…" value="${esc(c.name)}"></div>
+      <div class="field"><span>Gợi ý thêm <span style="font-weight:400;color:var(--inkSoft)">(không bắt buộc)</span></span><input id="cNote" type="text" placeholder="Kỷ lục khoảng 45s, chơi trên iPhone từ tháng 10…" value="${esc(c.note)}"><p class="hint">Càng nhiều gợi ý, càng tìm nhanh.</p></div>
+      <button class="btn" data-act="sendContact" ${ok?'':'disabled'}>Gửi cho người làm game</button>
+      <div class="box" style="background:var(--white);border:2px solid var(--ink)"><h3>Cần nhanh hơn? Nhắn Zalo hỗ trợ 24/7</h3>
+        <div class="row" style="align-items:center"><span style="font-size:22px;font-weight:900;font-variant-numeric:tabular-nums;user-select:all;flex:1 1 auto" id="zaloNum">0868 637 997</span><button class="btn small ghost" data-act="copyZalo" style="flex:0 0 auto;width:auto">${st.copied?'✓ Đã sao chép':'Sao chép số'}</button></div>
+        <p class="hint">Mở Zalo, tìm số này rồi nhắn tên hiển thị hoặc kỷ lục bạn nhớ.</p></div>`}
+    </div>`;},
+
+    done(){focusNote(st.newUser?1:2);const u=st.newUser;return `<div class="screen res">
+      <span class="mode">${u?'Tài khoản mới':'Đã đăng nhập'}</span>
+      <div class="time" style="font-size:56px">✓</div>
+      <h2 class="title" style="font-size:26px;line-height:32px">Đã lưu kỷ lục ${PB}s</h2>
+      <p class="desc">${u?`Tên đăng nhập của bạn: <b style="color:var(--ink)">@${esc(u)}</b>. Đăng nhập bằng email hoặc tên này.`:'3 ván khách đã chuyển vào tài khoản @huy_123.'}</p>
+      ${u?`<div class="box save"><label style="display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px;cursor:pointer"><input type="checkbox" id="optIn" ${st.optIn?'checked':''} style="margin-top:3px"> Cho phép người làm game gửi email hỏi góp ý (tùy chọn).</label></div>`:''}
+      <button class="btn" data-act="toResult" style="margin-top:6px">Chơi tiếp</button>
+    </div>`;}
+  };
+
+  function render(){
+    const f=document.activeElement&&document.activeElement.id;const pos=f&&document.activeElement.selectionStart;
+    app.innerHTML=V[st.screen]();
+    if(f){const el=document.getElementById(f);if(el){el.focus();try{el.setSelectionRange(pos,pos)}catch(e){}}}
+  }
+  function go(s){st.screen=s;st.touched={};render();app.parentElement.scrollIntoView({block:'nearest'});}
+  function slug(name){const base=name.normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/gi,'d').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,16)||'nguoi_choi';return base+'_'+(1000+Math.floor(Math.random()*9000));}
+
+  let timer=null;
+  function startCooldown(){st.cooldown=60;clearInterval(timer);timer=setInterval(()=>{st.cooldown--;if(st.cooldown<=0)clearInterval(timer);if(st.screen==='forgot'){const b=app.querySelector('[data-act=resend]');if(b){b.disabled=st.cooldown>0;b.textContent=st.cooldown>0?`Gửi lại sau ${st.cooldown}s`:'Gửi lại';}}},1000);}
+
+  const act={
+    toAccount(){remembered()?prefillLogin():null;go(remembered()?'login':'register');},
+    later(){go('result');},
+    noop(){},
+    toResult(){go('result');},
+    toLogin(){if(remembered()&&!st.login.id)prefillLogin();st.error='';go('login');},
+    toRegister(){st.error='';go('register');},
+    toRegisterCarry(){if(st.login.id.includes('@'))st.reg.email=st.login.id.trim();st.error='';go('register');},
+    useLogin(){st.login.id=st.reg.email.trim();st.login.pw='';st.error='';go('login');setTimeout(()=>{const p=$('#lPw');p&&p.focus();},0);},
+    eye(){st.showPw=!st.showPw;render();},
+    register(){st.newUser=slug(st.reg.name);go('done');},
+    login(){const id=st.login.id.trim().toLowerCase();
+      if((id===DEMO.email||id===DEMO.username)&&st.login.pw===DEMO.pw){store.set('nn-proto-login','1');$('#simRemember').checked=true;st.newUser=null;st.fails=0;st.error='';go('done');}
+      else{st.fails++;st.error='bad';st.login.pw='';render();}},
+    toForgot(){st.forgotEmail=st.login.id.includes('@')?st.login.id.trim():(st.login.id.trim().toLowerCase()===DEMO.username?DEMO.email:'');st.forgotState='';st.phoneSent=false;go('forgot');},
+    sendMail(){st.forgotState=$('#simMailFail').checked?'mailfail':'sent';if(st.forgotState==='sent')startCooldown();render();},
+    resend(){startCooldown();render();},
+    toContact(){st.contact.sent=false;st.copied=false;if(!st.contact.name&&st.login.id&&!st.login.id.includes('@'))st.contact.name=st.login.id.trim();go('contact');},
+    copyZalo(){const t='0868637997';const done=()=>{st.copied=true;render();};try{navigator.clipboard.writeText(t).then(done,()=>{selZalo();});}catch(e){selZalo();}},
+    sendContact(){st.contact.sent=true;render();},
+    toPhone(){st.forgotState='phone';st.phoneSent=false;render();},
+    sendPhone(){const p=($('#fPhone')||{}).value||'';if(p.replace(/\D/g,'').length<9){const h=$('#fPhone');h.classList.add('bad');h.insertAdjacentHTML('afterend','<p class="hint err">Số điện thoại cần ít nhất 9 chữ số.</p>');return;}st.phoneSent=true;render();}
+  };
+  function selZalo(){const el=document.getElementById('zaloNum');if(!el)return;const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);}
+  function prefillLogin(){st.login.id=DEMO.username;}
+
+  app.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;e.preventDefault();act[b.dataset.act]&&act[b.dataset.act]();});
+  const map={rName:['reg','name'],rEmail:['reg','email'],rPw:['reg','pw'],rPhone:['reg','phone'],lId:['login','id'],lPw:['login','pw'],fEmail:[null,'forgotEmail'],cPhone:['contact','phone'],cName:['contact','name'],cNote:['contact','note']};
+  app.addEventListener('input',e=>{const m=map[e.target.id];if(!m){if(e.target.id==='optIn')st.optIn=e.target.checked;return;}
+    if(m[0])st[m[0]][m[1]]=e.target.value;else st[m[1]]=e.target.value;
+    if(e.isComposing)return;
+    if(e.target.id==='fEmail'&&st.forgotState){st.forgotState='';render();return;}
+    patch();});
+  app.addEventListener('focusout',e=>{if(map[e.target.id]&&e.target.value){st.touched[e.target.id]=true;setTimeout(patch,0);}});
+  // Chỉ cập nhật gợi ý, viền ô và nút; không vẽ lại ô đang gõ để không phá bộ gõ tiếng Việt.
+  function patch(){
+    const tmp=document.createElement('div');tmp.innerHTML=V[st.screen]();
+    tmp.querySelectorAll('.hint[id]').forEach(h=>{const cur=document.getElementById(h.id);if(cur&&cur.innerHTML!==h.innerHTML){cur.innerHTML=h.innerHTML;cur.className=h.className;}});
+    tmp.querySelectorAll('input[id]').forEach(i=>{const cur=document.getElementById(i.id);if(cur)cur.className=i.className;});
+    const nb=tmp.querySelectorAll('button[data-act]'),cb=app.querySelectorAll('button[data-act]');
+    if(nb.length===cb.length)nb.forEach((b,k)=>{cb[k].disabled=b.disabled;});else render();
+  }
+  app.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT')return;const b=app.querySelector('.btn:not(.ghost):not([disabled])');if(b){e.preventDefault();b.click();}});
+  $('#simRemember').checked=store.get('nn-proto-login')==='1';
+  $('#simRemember').addEventListener('change',e=>{store.set('nn-proto-login',e.target.checked?'1':'0');if(!e.target.checked)st.login.id='';});
+  $('#simReset').addEventListener('click',reset);
+  document.querySelectorAll('.note').forEach(n=>n.addEventListener('click',()=>{const s={1:'register',2:'login',3:'forgot',4:'result'}[n.dataset.n];if(s==='login'&&remembered())prefillLogin();if(s==='forgot')act.toForgot();else go(s);}));
+  reset();
+})();
+</script>
+
+</body></html>

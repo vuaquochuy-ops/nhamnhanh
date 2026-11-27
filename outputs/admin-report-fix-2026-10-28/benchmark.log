@@ -1,0 +1,7 @@
+{"side": "before", "round": 1, "ms": 37704, "bytes": 4062072}
+{"side": "after", "round": 1, "ms": 33760, "bytes": 4062072}
+{"side": "after", "round": 2, "ms": 30216, "bytes": 4062072}
+{"side": "before", "round": 2, "ms": 30616, "bytes": 4062072}
+{"side": "before", "round": 3, "ms": 25513, "bytes": 4062072}
+{"side": "after", "round": 3, "ms": 19648, "bytes": 4062072}
+{"node": "22.23.4", "beforeMedianMs": 30616, "afterMedianMs": 30216, "allOutputsEqual": true, "limits": "local macOS; no regression suite running in parallel; not production container latency", "improvementPercent": 1.3}

@@ -1,0 +1,657 @@
+{
+  "snapshotAtVN": "31/10/2026 21:28:28 VN",
+  "lastReceivedAtVN": "31/10/2026 21:28:27 VN",
+  "schema": {
+    "research_events": [
+      "event",
+      "visitor",
+      "user_id",
+      "session",
+      "play",
+      "type",
+      "mode",
+      "occurred",
+      "received",
+      "version",
+      "source",
+      "device",
+      "data"
+    ],
+    "events": [
+      "id",
+      "visitor",
+      "user_id",
+      "type",
+      "mode",
+      "created",
+      "device",
+      "ms",
+      "score",
+      "correct",
+      "floor",
+      "level",
+      "wrong"
+    ],
+    "research_flags": [
+      "identity",
+      "is_test",
+      "note",
+      "updated"
+    ]
+  },
+  "scope": {
+    "first_recorded_devices": 7474,
+    "legacy_predecessor_excluded": 4,
+    "first_sprint_recorded": 5843,
+    "legacy_sprint_predecessor_excluded": 3,
+    "test_flag_rows": 0,
+    "test_identities": 0,
+    "excluded_devices": 0,
+    "selected_play_duplicates": 0,
+    "selected_play_conflicts": 0
+  },
+  "first_game": {
+    "first_starts": 7470,
+    "classified": 2334,
+    "status": {
+      "other_mode": 883,
+      "finish_without_first_input": 27,
+      "no_terminal": 1678,
+      "quit": 999,
+      "no_question_details": 1026,
+      "under_4_correct": 5,
+      "missing_duration": 513,
+      "classified": 2334,
+      "title_hidden_tier_above_1": 5
+    },
+    "status_by_mode": {
+      "sprint": {
+        "finish_without_first_input": 11,
+        "no_terminal": 1492,
+        "quit": 723,
+        "no_question_details": 823,
+        "missing_duration": 513,
+        "classified": 1541,
+        "title_hidden_tier_above_1": 5
+      },
+      "blitz": {
+        "quit": 276,
+        "finish_without_first_input": 16,
+        "no_question_details": 203,
+        "no_terminal": 186,
+        "under_4_correct": 5,
+        "classified": 793
+      },
+      "zen": {
+        "other_mode": 155
+      },
+      "versus": {
+        "other_mode": 408
+      },
+      "group": {
+        "other_mode": 320
+      }
+    },
+    "classified_by_mode": {
+      "sprint": 1541,
+      "blitz": 793,
+      "zen": 0,
+      "versus": 0,
+      "group": 0
+    },
+    "result_view_observed": 2334,
+    "duration_view_mismatch": 0,
+    "duration_sources": {
+      "fixed_60s_blitz_rules": 208,
+      "result_view.resultValue": 4,
+      "finish.resultValue": 2122
+    },
+    "start_by_mode": {
+      "zen": 155,
+      "group": 320,
+      "versus": 408,
+      "sprint": 5108,
+      "blitz": 1479
+    },
+    "start_min": 1791971194001,
+    "start_max": 1793456514727,
+    "distribution": [
+      {
+        "title": "Học sinh lớp 1",
+        "min_rating": 0,
+        "devices": 9,
+        "pct": 0.3856,
+        "by_mode": {
+          "sprint": {
+            "devices": 1,
+            "pct": 0.0649
+          },
+          "blitz": {
+            "devices": 8,
+            "pct": 1.0088
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 2",
+        "min_rating": 4,
+        "devices": 39,
+        "pct": 1.671,
+        "by_mode": {
+          "sprint": {
+            "devices": 25,
+            "pct": 1.6223
+          },
+          "blitz": {
+            "devices": 14,
+            "pct": 1.7654
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 3",
+        "min_rating": 6,
+        "devices": 70,
+        "pct": 2.9991,
+        "by_mode": {
+          "sprint": {
+            "devices": 49,
+            "pct": 3.1798
+          },
+          "blitz": {
+            "devices": 21,
+            "pct": 2.6482
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 4",
+        "min_rating": 8,
+        "devices": 111,
+        "pct": 4.7558,
+        "by_mode": {
+          "sprint": {
+            "devices": 78,
+            "pct": 5.0616
+          },
+          "blitz": {
+            "devices": 33,
+            "pct": 4.1614
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 5",
+        "min_rating": 10,
+        "devices": 144,
+        "pct": 6.1697,
+        "by_mode": {
+          "sprint": {
+            "devices": 103,
+            "pct": 6.684
+          },
+          "blitz": {
+            "devices": 41,
+            "pct": 5.1702
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 6",
+        "min_rating": 12,
+        "devices": 211,
+        "pct": 9.0403,
+        "by_mode": {
+          "sprint": {
+            "devices": 147,
+            "pct": 9.5393
+          },
+          "blitz": {
+            "devices": 64,
+            "pct": 8.0706
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 7",
+        "min_rating": 14.5,
+        "devices": 206,
+        "pct": 8.826,
+        "by_mode": {
+          "sprint": {
+            "devices": 136,
+            "pct": 8.8254
+          },
+          "blitz": {
+            "devices": 70,
+            "pct": 8.8272
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 8",
+        "min_rating": 17,
+        "devices": 247,
+        "pct": 10.5827,
+        "by_mode": {
+          "sprint": {
+            "devices": 172,
+            "pct": 11.1616
+          },
+          "blitz": {
+            "devices": 75,
+            "pct": 9.4578
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 9",
+        "min_rating": 20,
+        "devices": 254,
+        "pct": 10.8826,
+        "by_mode": {
+          "sprint": {
+            "devices": 171,
+            "pct": 11.0967
+          },
+          "blitz": {
+            "devices": 83,
+            "pct": 10.4666
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 10",
+        "min_rating": 23,
+        "devices": 278,
+        "pct": 11.9109,
+        "by_mode": {
+          "sprint": {
+            "devices": 191,
+            "pct": 12.3945
+          },
+          "blitz": {
+            "devices": 87,
+            "pct": 10.971
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 11",
+        "min_rating": 26.5,
+        "devices": 222,
+        "pct": 9.5116,
+        "by_mode": {
+          "sprint": {
+            "devices": 156,
+            "pct": 10.1233
+          },
+          "blitz": {
+            "devices": 66,
+            "pct": 8.3228
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 12",
+        "min_rating": 30,
+        "devices": 271,
+        "pct": 11.611,
+        "by_mode": {
+          "sprint": {
+            "devices": 163,
+            "pct": 10.5775
+          },
+          "blitz": {
+            "devices": 108,
+            "pct": 13.6192
+          }
+        }
+      },
+      {
+        "title": "Thủ khoa",
+        "min_rating": 36,
+        "devices": 197,
+        "pct": 8.4404,
+        "by_mode": {
+          "sprint": {
+            "devices": 105,
+            "pct": 6.8138
+          },
+          "blitz": {
+            "devices": 92,
+            "pct": 11.6015
+          }
+        }
+      },
+      {
+        "title": "Thần đồng",
+        "min_rating": 48,
+        "devices": 58,
+        "pct": 2.485,
+        "by_mode": {
+          "sprint": {
+            "devices": 36,
+            "pct": 2.3361
+          },
+          "blitz": {
+            "devices": 22,
+            "pct": 2.7743
+          }
+        }
+      },
+      {
+        "title": "Máy tính người",
+        "min_rating": 65,
+        "devices": 17,
+        "pct": 0.7284,
+        "by_mode": {
+          "sprint": {
+            "devices": 8,
+            "pct": 0.5191
+          },
+          "blitz": {
+            "devices": 9,
+            "pct": 1.1349
+          }
+        }
+      }
+    ]
+  },
+  "first_sprint": {
+    "first_starts": 5840,
+    "classified": 1836,
+    "status": {
+      "finish_without_first_input": 16,
+      "no_terminal": 1546,
+      "quit": 888,
+      "no_question_details": 926,
+      "missing_duration": 621,
+      "classified": 1836,
+      "title_hidden_tier_above_1": 7
+    },
+    "status_by_mode": {
+      "sprint": {
+        "finish_without_first_input": 16,
+        "no_terminal": 1546,
+        "quit": 888,
+        "no_question_details": 926,
+        "missing_duration": 621,
+        "classified": 1836,
+        "title_hidden_tier_above_1": 7
+      },
+      "blitz": {},
+      "zen": {},
+      "versus": {},
+      "group": {}
+    },
+    "classified_by_mode": {
+      "sprint": 1836,
+      "blitz": 0,
+      "zen": 0,
+      "versus": 0,
+      "group": 0
+    },
+    "result_view_observed": 1836,
+    "duration_view_mismatch": 0,
+    "duration_sources": {
+      "result_view.resultValue": 8,
+      "finish.resultValue": 1828
+    },
+    "start_by_mode": {
+      "sprint": 5840
+    },
+    "start_min": 1792082033166,
+    "start_max": 1793456160269,
+    "distribution": [
+      {
+        "title": "Học sinh lớp 1",
+        "min_rating": 0,
+        "devices": 1,
+        "pct": 0.0545,
+        "by_mode": {
+          "sprint": {
+            "devices": 1,
+            "pct": 0.0545
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 2",
+        "min_rating": 4,
+        "devices": 25,
+        "pct": 1.3617,
+        "by_mode": {
+          "sprint": {
+            "devices": 25,
+            "pct": 1.3617
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 3",
+        "min_rating": 6,
+        "devices": 52,
+        "pct": 2.8322,
+        "by_mode": {
+          "sprint": {
+            "devices": 52,
+            "pct": 2.8322
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 4",
+        "min_rating": 8,
+        "devices": 86,
+        "pct": 4.6841,
+        "by_mode": {
+          "sprint": {
+            "devices": 86,
+            "pct": 4.6841
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 5",
+        "min_rating": 10,
+        "devices": 111,
+        "pct": 6.0458,
+        "by_mode": {
+          "sprint": {
+            "devices": 111,
+            "pct": 6.0458
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 6",
+        "min_rating": 12,
+        "devices": 166,
+        "pct": 9.0414,
+        "by_mode": {
+          "sprint": {
+            "devices": 166,
+            "pct": 9.0414
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 7",
+        "min_rating": 14.5,
+        "devices": 147,
+        "pct": 8.0065,
+        "by_mode": {
+          "sprint": {
+            "devices": 147,
+            "pct": 8.0065
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 8",
+        "min_rating": 17,
+        "devices": 197,
+        "pct": 10.7298,
+        "by_mode": {
+          "sprint": {
+            "devices": 197,
+            "pct": 10.7298
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 9",
+        "min_rating": 20,
+        "devices": 193,
+        "pct": 10.512,
+        "by_mode": {
+          "sprint": {
+            "devices": 193,
+            "pct": 10.512
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 10",
+        "min_rating": 23,
+        "devices": 223,
+        "pct": 12.146,
+        "by_mode": {
+          "sprint": {
+            "devices": 223,
+            "pct": 12.146
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 11",
+        "min_rating": 26.5,
+        "devices": 201,
+        "pct": 10.9477,
+        "by_mode": {
+          "sprint": {
+            "devices": 201,
+            "pct": 10.9477
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Học sinh lớp 12",
+        "min_rating": 30,
+        "devices": 202,
+        "pct": 11.0022,
+        "by_mode": {
+          "sprint": {
+            "devices": 202,
+            "pct": 11.0022
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Thủ khoa",
+        "min_rating": 36,
+        "devices": 155,
+        "pct": 8.4423,
+        "by_mode": {
+          "sprint": {
+            "devices": 155,
+            "pct": 8.4423
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Thần đồng",
+        "min_rating": 48,
+        "devices": 66,
+        "pct": 3.5948,
+        "by_mode": {
+          "sprint": {
+            "devices": 66,
+            "pct": 3.5948
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      },
+      {
+        "title": "Máy tính người",
+        "min_rating": 65,
+        "devices": 11,
+        "pct": 0.5991,
+        "by_mode": {
+          "sprint": {
+            "devices": 11,
+            "pct": 0.5991
+          },
+          "blitz": {
+            "devices": 0,
+            "pct": null
+          }
+        }
+      }
+    ]
+  },
+  "source_commit": "c2e6ebf4273cfef3f49f4a42f46fa9f9abe37c9c",
+  "source": "src/engine/rank.ts",
+  "checks": [
+    "all 15 title rows and cohort/status partitions sum PASS",
+    "question sequence and finish counters agree for classified plays PASS",
+    "independent SQL earliest start membership PASS",
+    "actual rank.ts on 2629 reconstructed first-play cases PASS"
+  ]
+}

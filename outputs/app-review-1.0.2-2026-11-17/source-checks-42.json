@@ -1,0 +1,87 @@
+{
+  "source_commit": "144470202e534ad092667b02baf61b4403533568",
+  "branch": "claude/app-1.0.2-20261116",
+  "baseline": "ffddb89",
+  "commits": [
+    "1444702 Học Hành iPad ngang: thêm lề hai bên, cột trái không dính mép (QA bản 41)",
+    "6ad8955 Học Hành: nút Bỏ qua không còn bị bàn phím che (QA 40, Huy duyệt sửa luôn)",
+    "ae031be Học Hành: viết đáp án bằng Apple Pencil trên iPad (QA 40 #6)",
+    "16768c2 Học Hành: xin đề không còn kẹt \"Đang lấy đề…\" (QA 40 #3)",
+    "56744e1 Đấu hạng: nền vở ô ly trong trận (QA 40 #5)",
+    "ecf368f Học Hành, Đấu hạng: phép tính to bằng chơi đơn trên app (QA 40 #4)",
+    "8ae4695 Leo Tháp: hết giờ chỉ kêu 1 tiếng đập (QA 40 #1)"
+  ],
+  "files": [
+    {
+      "file": "src/pencil/native.ios.tsx",
+      "sha256": "4328b393ce6ea7239124f0f19e18244fdfef20fbd5954cefa8569ff51f7356ed"
+    },
+    {
+      "file": "src/pencil/preference.ts",
+      "sha256": "467f9d4181ba6d31824718df0daeb73d1949394344c75f7df3c41ac0211bc8cc"
+    },
+    {
+      "file": "src/pencil/PencilSettings.tsx",
+      "sha256": "429efe3f0a8bb6a7f2ae25540dc43c87c150c86d4bc274cd69a5f2e08e09c9b9"
+    },
+    {
+      "file": "src/pencil/PencilAnswer.tsx",
+      "sha256": "d78c009f6e19c449b366b1653df39c08cf80b5895632aad65a07b55a7fb1c291"
+    },
+    {
+      "file": "src/hocHanh/Play.tsx",
+      "sha256": "6a6082a63ce129ca4cf898e456f01f6030ae774e707262f47561d4fa467d8dfb"
+    },
+    {
+      "file": "src/hocHanh/Screen.tsx",
+      "sha256": "c5eccf1ed586dcae5022f091a6f37db5b0a26b302a179cc8553a1d4217064f3b"
+    },
+    {
+      "file": "src/hocHanh/LevelCard.tsx",
+      "sha256": "3b4e16747694c626f501423a415d3ab111ea0ba820dbbe4e48180de66edaf03c"
+    },
+    {
+      "file": "src/native/NativeHomeScreen.tsx",
+      "sha256": "95a87194f9f525b54205e74a51dbd88c658816fd3243a9d8db56150bd018c28d"
+    },
+    {
+      "file": "src/i18n/en.json",
+      "sha256": "48a0789eab005b5ad97629e025e53140816466750ac28a49bc6e73913d8250bf"
+    },
+    {
+      "file": "modules/nham-pencil/ios/NhamPencilModule.swift",
+      "sha256": "f4e715f1265ce4e0e9b25b6e1c59f75e9e5eacb8b43dae31ab47fa66db2fc403"
+    }
+  ],
+  "labels": {
+    "⌨ Bàn phím số": "⌨ Number pad",
+    "· Đổi cách nhập": "· Input method",
+    "Chơi bằng bút trên iPad": "Write with Apple Pencil on iPad",
+    "⌨ Dùng bàn phím": "⌨ Use number pad",
+    "Bỏ qua": "Skip",
+    "Viết ở đây": "Write here",
+    "Tiếp tục đấu": "Keep playing"
+  },
+  "pencil_availability": "Optional native NhamPencil module + supported iPad. No paired-Pencil detection: module supported is based on iPad idiom. Expo Go lacks this custom module, so available=false. Native canvas only accepts Pencil input.",
+  "features_added_to_marketing": [
+    "Apple Pencil answers in Học Hành on iPad"
+  ],
+  "features_grouped_as_fixes": [
+    "question size",
+    "ranked grid paper",
+    "ticket request retry/error placement",
+    "Skip position",
+    "single Tower Climb impact",
+    "iPad landscape margins"
+  ],
+  "deferred": [
+    "Pencil for ranked/friends/group/practice",
+    "practice loading optimization",
+    "AASA /vs/* activation"
+  ],
+  "historical_testflight_evidence": {
+    "source": "outputs/app-1.0.2-2026-11-16/HANDOFF.md",
+    "as_of_vn": "2026-11-18 03:58",
+    "status": "Build 42 upload errored with SERVER_ERROR during Apple outage; live state not checked in this documentation task."
+  }
+}

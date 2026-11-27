@@ -1,0 +1,332 @@
+{
+  "policy": "tower-target-selection-v1",
+  "status": "read-only research simulation; no writes or deployment",
+  "snapshotAtVN": "24/10/2026 13:09:44",
+  "lastReceivedAtVN": "24/10/2026 13:09:43",
+  "screenedAccounts": 48,
+  "sampleAccounts": 10,
+  "sampleRuns": 33,
+  "sampleObservations": 1250,
+  "sampleErrors": 133,
+  "sampleCategories": {
+    "two_errors": 7,
+    "error_and_speed": 1,
+    "one_error": 2
+  },
+  "selectedTargets": 18,
+  "timingSensitiveAccounts": 1,
+  "samples": [
+    {
+      "idPrefix": "ae9dcd3b",
+      "runs": 5,
+      "observations": 233,
+      "errors": 26,
+      "category": "two_errors",
+      "selected": [
+        {
+          "item": "C7",
+          "kind": "error",
+          "title": "2 chữ số − 2 chữ số, có mượn",
+          "profile": "sub-1",
+          "role": "boss",
+          "N": 5,
+          "L": 3,
+          "A": 0.2724831718661928,
+          "M": 2,
+          "T": 0.009338654624493601
+        },
+        {
+          "item": "M4a",
+          "kind": "error",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "profile": "mul-1",
+          "role": "ordinary",
+          "N": 16,
+          "L": 4,
+          "A": 0.11755580446533705,
+          "M": 12,
+          "T": 0.05123402746479461
+        }
+      ]
+    },
+    {
+      "idPrefix": "ceb11eda",
+      "runs": 1,
+      "observations": 105,
+      "errors": 2,
+      "category": "error_and_speed",
+      "selected": [
+        {
+          "item": "D4",
+          "kind": "error",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "profile": "div-2",
+          "role": "boss",
+          "N": 2,
+          "L": 1,
+          "A": 0.12086631942227365,
+          "M": 1,
+          "T": 0.0
+        },
+        {
+          "item": "P2",
+          "kind": "speed",
+          "title": "25%, 75%, 20%",
+          "profile": "ratio-1",
+          "role": "ordinary",
+          "N": 3,
+          "L": 0,
+          "A": 0.0,
+          "M": 3,
+          "T": 0.02439941175366588
+        }
+      ]
+    },
+    {
+      "idPrefix": "31ed82a1",
+      "runs": 1,
+      "observations": 23,
+      "errors": 2,
+      "category": "one_error",
+      "selected": [
+        {
+          "item": "D4",
+          "kind": "error",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "profile": "div-1",
+          "role": "ordinary",
+          "N": 3,
+          "L": 2,
+          "A": 0.2535338682812242,
+          "M": 0,
+          "T": null
+        }
+      ]
+    },
+    {
+      "idPrefix": "fc73df41",
+      "runs": 5,
+      "observations": 20,
+      "errors": 12,
+      "category": "two_errors",
+      "selected": [
+        {
+          "item": "C4",
+          "kind": "error",
+          "title": "2 chữ số − 1 chữ số, có mượn",
+          "profile": "sub-0",
+          "role": "ordinary",
+          "N": 3,
+          "L": 3,
+          "A": 0.5258044258424873,
+          "M": 0,
+          "T": null
+        },
+        {
+          "item": "M1",
+          "kind": "error",
+          "title": "Bảng nhân 2–5",
+          "profile": "mul-0",
+          "role": "ordinary",
+          "N": 3,
+          "L": 3,
+          "A": 0.5258044258424873,
+          "M": 0,
+          "T": null
+        }
+      ]
+    },
+    {
+      "idPrefix": "c4639eec",
+      "runs": 5,
+      "observations": 196,
+      "errors": 15,
+      "category": "two_errors",
+      "selected": [
+        {
+          "item": "P2",
+          "kind": "error",
+          "title": "25%, 75%, 20%",
+          "profile": "ratio-2",
+          "role": "ordinary",
+          "N": 3,
+          "L": 3,
+          "A": 0.5258044258424873,
+          "M": 0,
+          "T": null
+        },
+        {
+          "item": "D4",
+          "kind": "error",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "profile": "div-2",
+          "role": "prepare",
+          "N": 3,
+          "L": 1,
+          "A": 0.0782657263337284,
+          "M": 2,
+          "T": 0.02559706808033426
+        }
+      ]
+    },
+    {
+      "idPrefix": "d1c0bcf6",
+      "runs": 1,
+      "observations": 36,
+      "errors": 6,
+      "category": "two_errors",
+      "selected": [
+        {
+          "item": "M4a",
+          "kind": "error",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "profile": "mul-1",
+          "role": "ordinary",
+          "N": 3,
+          "L": 3,
+          "A": 0.5258044258424873,
+          "M": 0,
+          "T": null
+        },
+        {
+          "item": "C6",
+          "kind": "error",
+          "title": "2 chữ số + 2 chữ số, có nhớ",
+          "profile": "add-1",
+          "role": "boss",
+          "N": 2,
+          "L": 1,
+          "A": 0.12086631942227365,
+          "M": 1,
+          "T": 0.0
+        }
+      ]
+    },
+    {
+      "idPrefix": "9d579d39",
+      "runs": 5,
+      "observations": 354,
+      "errors": 29,
+      "category": "two_errors",
+      "selected": [
+        {
+          "item": "P2",
+          "kind": "error",
+          "title": "25%, 75%, 20%",
+          "profile": "ratio-1",
+          "role": "ordinary",
+          "N": 10,
+          "L": 5,
+          "A": 0.2692718211382672,
+          "M": 0,
+          "T": null
+        },
+        {
+          "item": "C8",
+          "kind": "error",
+          "title": "3 chữ số + 2 chữ số, có nhớ",
+          "profile": "add-3",
+          "role": "ordinary",
+          "N": 4,
+          "L": 2,
+          "A": 0.18240016325464492,
+          "M": 0,
+          "T": null
+        }
+      ]
+    },
+    {
+      "idPrefix": "9d142a7b",
+      "runs": 1,
+      "observations": 44,
+      "errors": 3,
+      "category": "one_error",
+      "selected": [
+        {
+          "item": "P2",
+          "kind": "error",
+          "title": "25%, 75%, 20%",
+          "profile": "ratio-1",
+          "role": "ordinary",
+          "N": 2,
+          "L": 2,
+          "A": 0.42503060900634637,
+          "M": 0,
+          "T": null
+        }
+      ]
+    },
+    {
+      "idPrefix": "71081370",
+      "runs": 4,
+      "observations": 84,
+      "errors": 16,
+      "category": "two_errors",
+      "selected": [
+        {
+          "item": "D4",
+          "kind": "error",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "profile": "div-1",
+          "role": "ordinary",
+          "N": 4,
+          "L": 3,
+          "A": 0.3561680085985064,
+          "M": 1,
+          "T": 0.03132489643486592
+        },
+        {
+          "item": "D1",
+          "kind": "error",
+          "title": "Chia hết cho 2–5",
+          "profile": "div-0",
+          "role": "ordinary",
+          "N": 6,
+          "L": 2,
+          "A": 0.1172760941022896,
+          "M": 4,
+          "T": 0.0008773836545433126
+        }
+      ]
+    },
+    {
+      "idPrefix": "3c59dd0c",
+      "runs": 5,
+      "observations": 155,
+      "errors": 22,
+      "category": "two_errors",
+      "selected": [
+        {
+          "item": "M4a",
+          "kind": "error",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "profile": "mul-1",
+          "role": "boss",
+          "N": 7,
+          "L": 4,
+          "A": 0.28947709101359287,
+          "M": 2,
+          "T": 0.048609901373372996
+        },
+        {
+          "item": "C7",
+          "kind": "error",
+          "title": "2 chữ số − 2 chữ số, có mượn",
+          "profile": "sub-1",
+          "role": "boss",
+          "N": 1,
+          "L": 1,
+          "A": 0.2698659487840541,
+          "M": 0,
+          "T": null
+        }
+      ]
+    }
+  ],
+  "sourceRef": "cebb172",
+  "limits": {
+    "timing": "research-only play-time-v1 all emitted packets delta(wall-visible)0..1ms, finished run; NOT a per-question production interruption flag",
+    "sourceRef": "cebb172",
+    "fingerprints": "candidate generator reconstruction plus source/profile/features/hash; sampled search not exhaustive proof"
+  }
+}

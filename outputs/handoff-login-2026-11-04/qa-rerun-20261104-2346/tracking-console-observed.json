@@ -1,0 +1,76 @@
+{
+  "verifiedVia": "Railway browser console readOnly:true; values observed from terminal screenshot during QA rerun",
+  "since_vn": "2026-11-04 23:46:00",
+  "qaFlags": 3,
+  "eventCount": 4,
+  "events": [
+    {
+      "flow": "escape",
+      "loginCarried": 1,
+      "loginSkip": null
+    },
+    {
+      "flow": "escape",
+      "loginCarried": 0,
+      "loginSkip": "revoked"
+    },
+    {
+      "flow": "homescreen",
+      "loginCarried": 1,
+      "loginSkip": null
+    },
+    {
+      "flow": "homescreen",
+      "loginCarried": 0,
+      "loginSkip": "revoked"
+    }
+  ],
+  "ledger": [
+    {
+      "flow": "escape",
+      "login_source": null,
+      "login_carried": null,
+      "login_skip": null,
+      "n": 1
+    },
+    {
+      "flow": "escape",
+      "login_source": 1,
+      "login_carried": 0,
+      "login_skip": "revoked",
+      "n": 1
+    },
+    {
+      "flow": "escape",
+      "login_source": 1,
+      "login_carried": 1,
+      "login_skip": null,
+      "n": 2
+    },
+    {
+      "flow": "homescreen",
+      "login_source": null,
+      "login_carried": null,
+      "login_skip": null,
+      "n": 1
+    },
+    {
+      "flow": "homescreen",
+      "login_source": 1,
+      "login_carried": 0,
+      "login_skip": "revoked",
+      "n": 1
+    },
+    {
+      "flow": "homescreen",
+      "login_source": 1,
+      "login_carried": 1,
+      "login_skip": null,
+      "n": 3
+    }
+  ],
+  "capsules": 9,
+  "reportAvailable": true,
+  "reportFlows": 2,
+  "realPlayerRecordsRead": false
+}

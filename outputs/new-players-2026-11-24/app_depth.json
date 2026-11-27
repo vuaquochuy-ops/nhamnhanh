@@ -1,0 +1,111 @@
+{
+  "snapshot_vn": "2026-11-23T23:45:20.664000+07:00",
+  "last_received_vn": "2026-11-23T23:40:02.032000+07:00",
+  "app_players": 4107,
+  "excluded_native": 0,
+  "retention_all": {
+    "D1": {
+      "n": 1747,
+      "den": 3993,
+      "pct": 43.75
+    },
+    "D3": {
+      "n": 857,
+      "den": 3851,
+      "pct": 22.25
+    },
+    "D7": {
+      "n": 334,
+      "den": 3168,
+      "pct": 10.54
+    }
+  },
+  "retention_since_1107": {
+    "D1": {
+      "n": 1740,
+      "den": 3965,
+      "pct": 43.88
+    },
+    "D3": {
+      "n": 853,
+      "den": 3823,
+      "pct": 22.31
+    },
+    "D7": {
+      "n": 333,
+      "den": 3140,
+      "pct": 10.61
+    }
+  },
+  "depth_all": {
+    "visitors": 4047,
+    "plays": 149659,
+    "sessions": 16888,
+    "sessions_per_visitor_day": {
+      "n": 10061,
+      "mean": 1.68,
+      "median": 1,
+      "p90": 3
+    },
+    "minutes_per_visitor_day": {
+      "n": 10116,
+      "mean": 10.64,
+      "median": 4.14,
+      "p90": 25.88
+    },
+    "session_minutes": {
+      "n": 16888,
+      "mean": 6.38,
+      "median": 2.76,
+      "p90": 15.56
+    },
+    "plays_per_session": {
+      "n": 16888,
+      "mean": 8.86,
+      "median": 3.0,
+      "p90": 20
+    },
+    "total_minutes_per_visitor": {
+      "n": 4047,
+      "mean": 26.61,
+      "median": 8.71,
+      "p90": 64.81
+    }
+  },
+  "depth_since_1107": {
+    "visitors": 4029,
+    "plays": 149361,
+    "sessions": 16803,
+    "sessions_per_visitor_day": {
+      "n": 10015,
+      "mean": 1.68,
+      "median": 1,
+      "p90": 3
+    },
+    "minutes_per_visitor_day": {
+      "n": 10069,
+      "mean": 10.67,
+      "median": 4.14,
+      "p90": 26.02
+    },
+    "session_minutes": {
+      "n": 16803,
+      "mean": 6.4,
+      "median": 2.77,
+      "p90": 15.62
+    },
+    "plays_per_session": {
+      "n": 16803,
+      "mean": 8.89,
+      "median": 3,
+      "p90": 20
+    },
+    "total_minutes_per_visitor": {
+      "n": 4029,
+      "mean": 26.67,
+      "median": 8.71,
+      "p90": 65.49
+    }
+  },
+  "note": "depth excludes the partial snapshot day; mixes 07/11+ app with the handful of earlier native test-like devices in all"
+}

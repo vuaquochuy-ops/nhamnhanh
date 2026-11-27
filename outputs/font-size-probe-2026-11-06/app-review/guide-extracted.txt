@@ -1,0 +1,140 @@
+UPDATE REVIEW / 1.0.1 (36)
+Results and playing together
+Complete iOS update: submitted 1.0.1 (36) compared with App Store 1.0 (21).
+Nhẩm Nhanh | Changes in this update
+1 / 5
+1. Refined results and tier rankings
+2. Invitations and Group Race lobby
+Mode-specific records/ties, comparisons, question detail,
+next goals and tier sharing. Sprint rankings filter by tier.
+Direct 1v1 links, room recovery, pair history and
+20-question rules. Group Race lobby, ready/host states and
+sharing.
+Illustrative QA result (Vietnamese).
+Illustrative QA lobby; room code is an example.
+Review path
+Home > Sprint: finish a run and inspect the result.
+Then open Temple > Sprint and switch between Total
+and a tier.
+Review path
+Friends > 1v1 / Group Race: create, join on device 2
+with a different player, Ready and play. Inspect 1v1
+history/20-question rules, Group Race states and
+standings.
+These captures show the updated layouts retained in build 36. They illustrate navigation; session scores and room codes are not preloaded
+into the review account.
+
+UPDATE REVIEW / 1.0.1 (36)
+iPad practice and Pencil
+Layout, language and handwriting fixes included in the submitted build.
+Nhẩm Nhanh | Changes in this update
+2 / 5
+3. Practice fits iPad in both orientations
+One-column practice layouts keep instructions, the question and input accessible in portrait and landscape. English
+resume buttons now read “Continue example” and “Continue question 1/10”, with a live question count.
+Updated iPad layout - earlier QA capture (English).
+Review: Home > Practice corner > choose a
+topic. Try its example and Practise step,
+return to Get ready to inspect Continue, then
+rotate during a question.
+4. Pencil controls and recovery
+CONTROL POSITION - SCHEMATIC
+12 ÷ 2
+=
+Write here
+Eraser beneath =
+Recovery messages appear below the eraser.
+Review: Home > Change input > Apple Pencil (compatible iPad). Start a solo run. “Write here” sits above the answer line
+and disappears on ink. Use the eraser below =, or double-tap a supported Pencil while the tip is lifted. Unreadable ink
+clears before rewriting; clearing during a stroke waits for tip-up.
+5. Other improvements
+Keyboard/form handling, audio recovery after leaving and returning to the app, account access/recovery, and usage-analytics
+controls in Account > Privacy.
+
+UPDATE REVIEW / 1.0.1 (36)
+Readability and how to play
+Readability and Home rules changed since distributed App Store 1.0 (21).
+Nhẩm Nhanh | Changes in this update
+3 / 5
+6. Stable game text and complete questions
+The app uses fixed game typography. Questions choose from six measured sizes to fit their available width, with a
+single-line safety fit. The change fixes final digits being cut off when system text size is enlarged.
+Browser fixture of the real question component. This is a layout
+reference, not an iPhone build36 screenshot.
+Review: On iPhone, enlarge Text Size in system
+Settings and return to a solo run. The game keeps its text
+sizes. Check that long questions show every character,
+including the final digit. Exact questions vary by run.
+Group Race result stamps and compact throne
+nameplates are more readable. The Tower Climb result
+now shows the reached floor number without a
+secondary decorative floor name.
+7. Full rules from Home
+Home > select Sprint, Brain Burn or Tower Climb > How to play. All three sheets show the corresponding rules. Sprint
+includes the promotion rule and current time target. Tower Climb explains hearts, eight questions followed by a boss,
+score and recovery. Vietnamese and English are available.
+Review access
+Solo and practice are available as a guest. Use the existing demo credentials in Sign-In Information for account
+features. Home gear > Language > English switches language. More changes and review paths follow.
+Runtime updates
+This build includes Expo Updates for compatible JavaScript and asset fixes. Downloads apply on a later app launch. The reviewer
+can use the bundled app normally; no special update action is required.
+
+UPDATE REVIEW / 1.0.1 (36)
+Accounts, privacy and reliability
+Account and native reliability changes since the distributed App Store version.
+Nhẩm Nhanh | Changes in this update
+4 / 5
+8. Account entry and recovery
+Registration/sign-in defaults, remembered login names, inline validation, completion feedback and password recovery
+are improved. A recovery phone is optional. The support route can copy the Zalo contact; record results offer clearer
+account prompts.
+Review path and expected result
+Account > sign in using the demo credentials supplied separately. Inspect Create account and Forgot password.
+Normal demo sign-in needs no invitation or one-time code. Validation appears beside the relevant field;
+recovery/support options remain reachable.
+9. Usage analytics and privacy controls
+Usage analytics is enabled by default and can be turned off in Account > Privacy > Usage analytics. Gameplay,
+practice and room events plus technical context follow that preference; native visit context includes system font scale
+and runtime-update identifiers. Privacy links explain the controls and services. Public-name safeguards/report wording
+are refined.
+Review path and expected result
+Toggle Usage analytics off/on, reopen the settings and inspect the policy link. The choice is retained. Open player
+safety from a leaderboard/room to inspect reporting and blocking. Existing account deletion is in Account after sign-in;
+do not delete the shared demo account merely to inspect its confirmation.
+10. Forms, audio and native lifecycle
+Focused account/recovery fields and multiline feedback/survey/report sheets now keep fields and actions above the
+keyboard. iOS audio recovers more reliably after background/interruption; native scene and link lifecycle handling is
+updated.
+Review: Focus lower fields, type several lines and scroll to actions. With sound on, play, background the app for about
+10 seconds, return and start another run. Fields/actions should stay reachable and correct-answer/combo sound
+should continue, respecting sound settings.
+
+UPDATE REVIEW / 1.0.1 (36)
+Practice, effects and review checklist
+Remaining changes and review paths for the complete update from App Store 1.0 (21).
+Nhẩm Nhanh | Changes in this update
+5 / 5
+11. Practice paths, language and progress
+The update includes guided/operation practice paths, suggestions and review/progress handling, fuller English copy
+and corrected Continue labels with a live question count. The iPad layout and Pencil changes are detailed on page 2;
+practice uses keys, while Pencil is optional for solo play.
+Review path and expected result
+Home > Practice corner > topic/path > worked example > Practise/check > review. Return to Get ready and resume.
+Switch to English, repeat, and rotate iPad during a question. The chosen path/progress and current input should
+remain consistent; Continue should resume the correct example or question.
+12. Conditional 67 celebration in solo play
+Solo play adds a short 67 visual/sound celebration with coordinated timer and input pause. It follows the sound
+preference and uses a shorter effect with Reduced Motion.
+Review: Play Sprint, Brain Burn or Tower Climb. If the conditional event occurs, wait for the brief effect and continue
+entering answers: timer and input should resume together. It need not appear in every run.
+13. Result invitations and feedback
+Automatic invitations on result screens are limited; short feedback remains accessible. Inspect repeated solo results
+and open the feedback/survey form when offered. Optional invitations should not obscure repeated result actions;
+multiline input and its submit controls should remain reachable.
+Review context
+Multiplayer, account sync, rankings and server-confirmed progress need internet. Use different players for multiplayer; use
+the same account on two devices only to inspect sync. Guest solo/practice can be reviewed without signing in. Compatible
+Pencil hardware is required only for handwriting checks.
+All captures are labeled earlier QA images, a browser fixture or a schematic. Exact scores, questions, codes and account progress vary.
+This guide covers the iOS update, not Android-only work, website browser-transfer flows or operator dashboards.

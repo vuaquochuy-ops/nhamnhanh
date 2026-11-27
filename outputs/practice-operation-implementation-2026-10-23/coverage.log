@@ -1,0 +1,6 @@
+
+> training:operations-coverage
+> node --import tsx trainingoperationcoverage.ts ../../../outputs/practice-operation-implementation-2026-10-23/coverage.json
+
+{"policy":"practice-operation-v1","at":"2026-10-23T15:51:09.961Z","skills":65,"methods":79,"stages":262,"skillsReadyFromFirst":47,"skillsReadyDirect":59,"methodsReadyFromFirst":57,"methodsReadyDirect":73,"entriesReady":213}
+First-entry blocked: C2/main, M3/main, M4a/main, M5/times25, M7/main, M8/main, D4/main, P4/percent-15, P4/percent-5, S1/main, S2/main, S3/main, S4/square, S5/main, S6/main, S7/square, X7/main, X8/−(power(n),root(n)), X8/−(+(root(n),power(n)),n), X9/×(+(root(n),n),n), T1/−(power(n),×(n,n)), T1/+(×(n,n),root(n))

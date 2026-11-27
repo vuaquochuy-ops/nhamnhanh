@@ -1,0 +1,57 @@
+The following is a diff from the previous accessibility tree for Window: "Nhẩm Nhanh · Tính nhẩm mỗi ngày 🔊" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 765
+~											405 container Open Console to view 24 errors
+~												406 button Open Console to view 24 errors
++														765 container Failed to load resource: the server responded with a status of 502 ()
++															766 container
++																767 container Error
++																768 container  POST https://nham-nhanh.vercel.app/api/research/events 502 (Bad Gateway) Stack table collapsed
++																	769 container
++																		770 link index-0b25443c4dfd80…da39f53f3db3.js:209, Help: https://nham-nhanh.vercel.app/_expo/static/js/web/index-0b25443c4dfd80a1ff48da39f53f3db3.js:209
++																			771 text index-0b25443c4dfd80
++																			772 text …
++																			773 text da39f53f3db3.js:209
++																		774 button Click to open the Network panel and show request for URL: https://nham-nhanh.vercel.app/api/research/events
++																		775 text POST 
++																		776 link https://nham-nhanh.vercel.app/api/research/events
++																			777 text https://nham-nhanh.vercel.app/api/research/events
++																		778 text 502
++																		779 text  (
++																		780 text Bad Gateway
++																		781 text )
++														782 container Failed to load resource: the server responded with a status of 502 ()
++															783 container
++																784 container Error
++																785 container  POST https://nham-nhanh.vercel.app/api/research/survey 502 (Bad Gateway) Stack table collapsed
++																	786 container
++																		787 link index-0b25443c4dfd80…da39f53f3db3.js:209, Help: https://nham-nhanh.vercel.app/_expo/static/js/web/index-0b25443c4dfd80a1ff48da39f53f3db3.js:209
++																			788 text index-0b25443c4dfd80
++																			789 text …
++																			790 text da39f53f3db3.js:209
++																		791 button Click to open the Network panel and show request for URL: https://nham-nhanh.vercel.app/api/research/survey
++																		792 text POST 
++																		793 link https://nham-nhanh.vercel.app/api/research/survey
++																			794 text https://nham-nhanh.vercel.app/api/research/survey
++																		795 text 502
++																		796 text  (
++																		797 text Bad Gateway
++																		798 text )
++														799 container Failed to load resource: the server responded with a status of 502 ()
++															800 container
++																801 container Error
++																802 container  POST https://nham-nhanh.vercel.app/api/research/events 502 (Bad Gateway) Stack table collapsed
++																	803 container
++																		804 link index-0b25443c4dfd80…da39f53f3db3.js:209, Help: https://nham-nhanh.vercel.app/_expo/static/js/web/index-0b25443c4dfd80a1ff48da39f53f3db3.js:209
++																			805 text index-0b25443c4dfd80
++																			806 text …
++																			807 text da39f53f3db3.js:209
++																		808 button Click to open the Network panel and show request for URL: https://nham-nhanh.vercel.app/api/research/events
++																		809 text POST 
++																		810 link https://nham-nhanh.vercel.app/api/research/events
++																			811 text https://nham-nhanh.vercel.app/api/research/events
++																		812 text 502
++																		813 text  (
++																		814 text Bad Gateway
++																		815 text )
++	816 menu button Window sharing
+The focused UI element is 280 stepper (settable, float) Width, Value: 1280

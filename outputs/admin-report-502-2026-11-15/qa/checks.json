@@ -1,0 +1,18 @@
+{
+  "baseCommit": "4c970687aca561257cc044234c1ba6e80ec83b66",
+  "fixCommit": "4389ed1",
+  "branch": "codex/admin-report-502-20261115",
+  "node": "24.10.0",
+  "fullSuite": {
+    "passed": 173,
+    "failed": 0,
+    "exitCode": 0,
+    "log": "qa/full-suite.log"
+  },
+  "appTypeScript": "PASS",
+  "serverTypeScript": "PASS",
+  "gitDiffCheck": "PASS",
+  "productionDeployed": false,
+  "productionRestoredVerified": false,
+  "data": "synthetic SQLite fixtures; no player snapshot pulled"
+}

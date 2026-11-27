@@ -1,0 +1,53 @@
+{
+  "commit": "9755d0c1db7b814787ae776db9a068e7bbd6fb2a",
+  "fullRunner": {
+    "total": 114,
+    "pass": 86,
+    "failed": 28
+  },
+  "correctedLoaderReruns": 22,
+  "deleteAccountFixtureUpdatedAndPassed": true,
+  "finalPassed": 109,
+  "baselineFailures": [
+    "test:sprint-entry-client",
+    "test:tower-client",
+    "test:tower-screen-qa",
+    "test:copy",
+    "test:practice-client"
+  ],
+  "targeted": [
+    {
+      "test": "versuspairstest.ts",
+      "exit": 0
+    },
+    {
+      "test": "versuspairsnettest.ts",
+      "exit": 0
+    },
+    {
+      "test": "versuscombatnettest.ts",
+      "exit": 0
+    },
+    {
+      "test": "versusentrynettest.ts",
+      "exit": 0
+    },
+    {
+      "test": "versusentryclienttest.cjs",
+      "exit": 0
+    },
+    {
+      "test": "serverpackagetest.cjs",
+      "exit": 0
+    }
+  ],
+  "appTypeScript": "PASS",
+  "serverTypeScript": "PASS",
+  "webExport": "PASS",
+  "actualScreenHostRenders": 248,
+  "status": "Deployed production SUCCESS and live room/health/exact-bundle QA PASS 2026-10-27 10:39:20 VN",
+  "productionBundle": {
+    "name": "index-58aba8c5e7f4330e4b2e5a9c32417a1e.js",
+    "sha256": "1e682fca33962691938f0a869798bbc1398be75647396bf539620f9c3503a974"
+  }
+}

@@ -1,0 +1,7 @@
+
+> test:training-library-policy-net
+> node --import tsx traininglibrarypolicynettest.ts
+
+(node:98128) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"status":"PASS","requests":41,"checks":["versioned policies","legacy partial exam retained without retroactive master","ordinary pass preserved","fresh full 7/7 grants master and retires need","forged threshold ignored","completed-result replay cannot refresh cutoff","new evidence reactivates","owner isolation"]}

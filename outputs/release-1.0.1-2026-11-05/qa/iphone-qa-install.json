@@ -1,0 +1,39 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "install",
+      "app",
+      "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/NhamReleaseQA-device.app",
+      "--device",
+      "00008110-000E504201A0401E",
+      "--timeout",
+      "30",
+      "--json-output",
+      "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/release-1.0.1-2026-11-05/qa/iphone-qa-install.json"
+    ],
+    "commandType" : "devicectl.device.install.app",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+    "installedApplications" : [
+      {
+        "bundleID" : "com.nhamnhanh.app",
+        "databaseSequenceNumber" : 3312,
+        "databaseUUID" : "E06CF1A9-3EDA-4D6A-9816-582DCA94CB97",
+        "installationURL" : "file:///private/var/containers/Bundle/Application/5A2D8DBE-4362-483A-8AA3-4696839F2488/NhamReleaseQA-device.app/",
+        "launchServicesIdentifier" : "unknown",
+        "options" : {
+
+        }
+      }
+    ]
+  }
+}

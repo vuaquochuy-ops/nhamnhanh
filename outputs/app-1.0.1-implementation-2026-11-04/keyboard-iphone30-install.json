@@ -1,0 +1,46 @@
+{
+  "error" : {
+    "code" : 4000,
+    "domain" : "com.apple.dt.CoreDeviceError",
+    "userInfo" : {
+      "DeviceIdentifier" : {
+        "string" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6"
+      },
+      "NSLocalizedDescription" : {
+        "string" : "The tunnel was interrupted while establishing connectivity to coredevice-66."
+      },
+      "NSUnderlyingError" : {
+        "error" : {
+          "code" : 60,
+          "domain" : "Network.NWError",
+          "userInfo" : {
+            "NSDescription" : {
+              "string" : "Operation timed out"
+            }
+          }
+        }
+      }
+    }
+  },
+  "errorSignature" : "(com.apple.dt.CoreDeviceError 4000 (Network.NWError 60))",
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "install",
+      "app",
+      "--device",
+      "00008110-000E504201A0401E",
+      "work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app",
+      "--json-output",
+      "../../outputs/app-1.0.1-implementation-2026-11-04/keyboard-iphone30-install.json"
+    ],
+    "commandType" : "devicectl.device.install.app",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "failed",
+    "version" : "651.13.5"
+  }
+}

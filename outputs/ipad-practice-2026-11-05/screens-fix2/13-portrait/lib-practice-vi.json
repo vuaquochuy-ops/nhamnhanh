@@ -1,0 +1,107 @@
+{
+  "source": "119cece",
+  "device": "71A26431-F110-4999-BBCD-5835ED6EB372",
+  "model": "13-portrait",
+  "scene": "lib-practice",
+  "language": "vi",
+  "ready": {
+    "scene": "lib-practice",
+    "language": "vi",
+    "serial": "1793875299394468000",
+    "active": "active",
+    "window": {
+      "scale": 2,
+      "width": 1024,
+      "height": 1366,
+      "fontScale": 1
+    }
+  },
+  "dom": {
+    "scene": "lib-practice",
+    "w": 1024,
+    "h": 1334,
+    "bodyH": 1334,
+    "question": {
+      "x": 310.53125,
+      "y": 708.109375,
+      "w": 402.9375,
+      "h": 92.390625,
+      "right": 713.46875,
+      "bottom": 800.5,
+      "font": 88,
+      "display": "block",
+      "text": "8 + … = 10"
+    },
+    "pad": {
+      "x": 153,
+      "y": 872.171875,
+      "w": 718,
+      "h": 388,
+      "right": 871,
+      "bottom": 1260.171875,
+      "font": 16,
+      "display": "grid",
+      "text": "789456123Xoá0⌫"
+    },
+    "key": {
+      "x": 153,
+      "y": 872.171875,
+      "w": 231.328125,
+      "h": 88,
+      "right": 384.328125,
+      "bottom": 960.171875,
+      "font": 44,
+      "display": "block",
+      "text": "7"
+    },
+    "guide": [
+      {
+        "x": 152.97811889648438,
+        "y": 247.1843719482422,
+        "w": 717.9937744140625,
+        "h": 36.00001525878906,
+        "right": 870.9718933105469,
+        "bottom": 283.18438720703125,
+        "font": 16,
+        "display": "block",
+        "text": "Đang giải8 + 7 = ?"
+      },
+      {
+        "x": 152.97811889648438,
+        "y": 292.78436279296875,
+        "w": 717.9937744140625,
+        "h": 267.20623779296875,
+        "right": 870.9718933105469,
+        "bottom": 559.9906005859375,
+        "font": 16,
+        "display": "block",
+        "text": "Giữ 8 chấm xanh. Lấy chấm vàng để làm đầy 10.Khung 107 chấm vàng"
+      }
+    ],
+    "prep": [],
+    "checks": {
+      "modelInside": true,
+      "expectedGuide": true,
+      "expectedChips": true,
+      "noScroll": true,
+      "inside": true,
+      "guidance": true,
+      "questionRatio": true,
+      "key": true,
+      "prepWidth": true
+    },
+    "fit": "1.200",
+    "column": {
+      "x": 152,
+      "y": 0,
+      "w": 720,
+      "h": 1314,
+      "right": 872,
+      "bottom": 1314,
+      "font": 16,
+      "display": "flex",
+      "text": "← ThoátCộng một chữ sốTrợ giúpTìm phần để làm đầy 10Có đủ từng bước · Câu 1/8Đang giải8 + "
+    },
+    "text": "Tìm phần để làm đầy 10Có đủ từng bước · Câu 1/8Đang giải8 + 7 = ?Giữ 8 chấm xanh. Lấy chấm vàng để làm đầy 10.Khung 107 chấm vàngChuyển 2 chấm vàng vào khung, ghép đủ 10.Đủ 10 chấmChấm vàng còn lại18 + 2 = 10Chuyển 2 chấm vàng vào khung, ghép đủ 10.Đủ 10 chấmCòn 5 chấm vàng18 + 2 = 1027 − 2 =5Lấy mấy chấm vàng để làm đầy 10?8 + … = 10?789456123Xoá0⌫Gõ đủ số, đáp án tự chấm."
+  }
+}

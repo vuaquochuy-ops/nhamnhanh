@@ -1,0 +1,96 @@
+{
+  "branch": "codex/app-1.0.1-20261104",
+  "head": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+  "appBase": "119240b",
+  "firstWeb": "98b7ff0",
+  "webMerged": "a236f21a99e574179347356e07d328b5685766df",
+  "merge": "14fb07ce0e392badb19c5b65dc4132e5929052d3",
+  "ios": {
+    "version": "1.0.1",
+    "build": 32,
+    "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+    "signing": "Apple Development",
+    "installedDevices": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "build": 32,
+        "installedAck": "../release-1.0.1-2026-11-05/qa/iphone-restored32-restore.json",
+        "verified": "../release-1.0.1-2026-11-05/qa/iphone-restored32-version.json",
+        "launch": "../release-1.0.1-2026-11-05/qa/iphone-restored32-launch.json",
+        "launchStatus": "Restored normal local32 and launched after releaseQA",
+        "source": "119cecef91ef71a9cb76e99cca348a29979f2bea"
+      },
+      {
+        "device": "iPad Air 3 / iPadOS 18.7.8",
+        "build": 32,
+        "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+        "installedAck": "../release-1.0.1-2026-11-05/qa/ipad-restored32-restore.json",
+        "verified": "../release-1.0.1-2026-11-05/qa/ipad-restored32-version.json",
+        "launch": "../release-1.0.1-2026-11-05/qa/ipad-restored32-launch.json",
+        "launchStatus": "Restored normal local32 and launched after releaseQA"
+      }
+    ],
+    "sha256": {
+      "executable": "ab20a5a5c03b7e35489dcca912b8cc86e2b1e0e8d189c9c8fc17a2a8c74d62e7",
+      "jsBundle": "5d1524461a34598942b5d18765fb698face9a625f59b0a6d5eafa8fb7cbf40d3"
+    },
+    "verification": "../ipad-practice-2026-11-05/qa/final-build-results.json"
+  },
+  "android": {
+    "version": "1.0.1",
+    "build": 10,
+    "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+    "signing": "local debug",
+    "sha256": "30fd937af69c19e30f028803573d5d92e5dbf825f6d44746daaf6dd2f3ebdec6",
+    "installed": "Pixel_8 API36; normal local10 restored after releaseQA",
+    "verification": "../ipad-practice-2026-11-05/qa/final-build-results.json",
+    "elf16KB": "../ipad-practice-2026-11-05/qa/android10-elf.json",
+    "previousInstall": "Pixel_8 last verified build9 from 374feaf; build10 installation not yet checked",
+    "installedVerification": "../release-1.0.1-2026-11-05/qa/pixel-restored-build10.txt",
+    "installedVerificationScope": "Package version10 read back after successful installation of known local APK; installed-file SHA not re-read in this QA turn"
+  },
+  "upload": false,
+  "deploy": false,
+  "releaseEntrypoint": "index.ts",
+  "screenshotFixtureExcluded": true,
+  "keyboard": {
+    "testSuites": 184,
+    "allHavePassEvidence": true,
+    "tests": "keyboard-tests-summary.json",
+    "screenshots": 90,
+    "gallery": "keyboard-screens/index.html",
+    "report": "KEYBOARD_FIX_2026-11-05.md",
+    "physicalKeyboardFloatingScribbleAndAndroidPhysical": "pending",
+    "source": "818b51f9a61093eaf1f34a3be339d0f42dbb7d72",
+    "orientationTests": [
+      "keyboard-orientation-portrait.log",
+      "keyboard-orientation-safe-area-landscape.log"
+    ]
+  },
+  "previousMetadata": "final-local-builds-before-release-qa.json",
+  "ipadPractice": {
+    "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+    "spec": "../ipad-practice-2026-11-05/FIX-PLAN.md",
+    "report": "../ipad-practice-2026-11-05/STATUS.md",
+    "gallery": "../ipad-practice-2026-11-05/REVIEW.html",
+    "testSuites": 185,
+    "allHavePassEvidence": true,
+    "realDevicePracticeAcceptance": "pending Huy; install+launch only verified",
+    "orientationTests": {
+      "count": 2,
+      "passed": 2,
+      "log": "../ipad-practice-2026-11-05/qa/fix2-rotation-installed-bridge.log"
+    },
+    "phonePixelComparison": "../ipad-practice-2026-11-05/qa/phone-pixels.json",
+    "finalQATimeVN": "2026-11-05 19:02"
+  },
+  "releaseQA": {
+    "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+    "conclusion": "ĐẠT, sẵn sàng build; existing invite UI accepted by Huy",
+    "report": "../release-1.0.1-2026-11-05/QA_REPORT.md",
+    "restoredNormalBinary": true,
+    "restoreEvidence": "../release-1.0.1-2026-11-05/qa/restore-normal32.json",
+    "noNewReleaseBuild": true,
+    "acceptanceUpdatedVN": "2026-11-05T21:57:13.686648+07:00"
+  }
+}

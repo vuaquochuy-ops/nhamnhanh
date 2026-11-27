@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "environment": "production",
+  "storageReady": true,
+  "towerRules": "t4",
+  "versusRules": "vs6",
+  "versusExperiment": null,
+  "versusStudy": {
+    "version": "versus-pairs-v1",
+    "phase": "stopped",
+    "started": 1792162972057,
+    "stoppedAt": 1793072247895,
+    "rules": "vs6"
+  },
+  "database": {
+    "ready": true,
+    "checkedAt": 1793589132800,
+    "writable": true,
+    "freeBytes": 4596273152,
+    "error": null,
+    "backup": {
+      "lastSuccessAt": 1793589127122,
+      "bytes": 475513880,
+      "file": "nham-backup-20261102T031031460Z.sqlite.gz"
+    },
+    "eventLoopMaxMs": 466,
+    "heapBytes": 216818992,
+    "reports": {
+      "active": true,
+      "cachedSnapshots": 0,
+      "lastCompletedAt": null,
+      "lastDurationMs": null,
+      "lastFailureAt": null
+    }
+  },
+  "rooms": 0,
+  "players": 0
+}

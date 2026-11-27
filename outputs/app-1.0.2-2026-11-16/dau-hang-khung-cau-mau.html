@@ -1,0 +1,216 @@
+<title>Khung câu Đấu hạng</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Bố cục: mỗi khổ máy một hàng, "Hiện tại" và "Đề xuất" cạnh nhau, đúng 1:1 điểm ảnh CSS. Một thế giới màu: giấy ô ly của game (chủ ý chỉ một giao diện sáng). */
+:root{--paper:#EEF2F7;--grid:#DCE4EE;--gridMajor:#C6D3E3;--ink:#1C2A4A;--inkSoft:#5B6B8C;--red:#D6362F;--hl:#FFE45C;--page:#F7F9FC;--line:#D3DCE8;--note:#0F6E56;
+--ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;color-scheme:light}
+html,body{background:var(--page);color:var(--ink)}
+body{font-family:var(--ui);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+h1{font-size:22px;margin:0 0 6px;text-wrap:balance}
+.lead{margin:0 0 18px;color:var(--inkSoft);max-width:68ch;line-height:1.5}
+.changes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.changes li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px}
+.changes b{color:var(--note)}
+section{margin:0 0 30px}
+section h2{font-size:16px;margin:0 0 4px}
+section p.m{margin:0 0 10px;font-size:13px;color:var(--inkSoft)}
+.row{display:flex;gap:28px;overflow-x:auto;padding-bottom:8px}
+.col{flex:0 0 auto}
+.col .lab{font-size:13px;font-weight:700;margin:0 0 6px;display:flex;gap:8px;align-items:baseline}
+.col .lab span{font-weight:400;color:var(--inkSoft)}
+.dev{border-radius:22px;border:6px solid #1b2233;overflow:hidden;position:relative;background:var(--paper)}
+.scr{position:relative;display:flex;flex-direction:column;background-color:var(--paper);
+background-image:linear-gradient(to right,var(--gridMajor) 1px,transparent 1px),linear-gradient(to bottom,var(--gridMajor) 1px,transparent 1px),linear-gradient(to right,var(--grid) 1px,transparent 1px),linear-gradient(to bottom,var(--grid) 1px,transparent 1px);
+background-size:120px 120px,120px 120px,24px 24px,24px 24px;font-variant-numeric:tabular-nums}
+.top{height:44px;flex:0 0 44px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:16px;font-weight:600;color:var(--inkSoft)}
+.strip{margin:0 8px;padding:2px 12px;flex:0 0 auto;box-sizing:border-box}
+.srow{display:flex;align-items:center;gap:6px}
+.name{font-weight:700;color:var(--inkSoft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.name.me{color:var(--ink)}
+.combo{background:var(--hl);color:var(--ink);font-weight:800;padding:0 5px}
+.cnt{font-weight:900;color:var(--ink)}
+.unit{font-size:14px;color:var(--inkSoft)}
+.track{height:4px;background:var(--gridMajor);border-radius:3px;margin-top:2px}
+.track i{display:block;height:4px;border-radius:3px;background:var(--inkSoft)}
+.track.me i{background:var(--ink)}
+.debt{display:flex;align-items:center;gap:3px;font-size:12px;font-weight:800;color:var(--red)}
+.blk{width:10px;height:10px;background:var(--red);border-radius:2px}
+.prog{height:18px;line-height:18px;font-size:12px;color:var(--inkSoft);padding:0 12px;flex:0 0 18px}
+.energy{height:28px;flex:0 0 28px;display:flex;align-items:center;gap:6px;padding:0 12px;font-size:12px;color:var(--inkSoft)}
+.energy b{color:var(--red);font-weight:900}
+.pill{width:22px;height:8px;border-radius:4px;background:var(--gridMajor)}
+.board{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding:0 16px;box-sizing:border-box}
+.meta{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--inkSoft)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--gridMajor)}.dot.on{background:var(--ink)}
+.speed{display:flex;align-items:flex-end;gap:8px;flex:0 0 auto}
+.ngu{height:22px;box-sizing:border-box;padding:0 6px;border:1.5px solid var(--gridMajor);border-radius:5px;font-size:11px;font-weight:900;color:var(--gridMajor);display:flex;align-items:center;letter-spacing:.5px}
+.bar{flex:1}
+.lbls{height:18px;margin-bottom:3px;display:flex;font-size:11px;font-weight:700;color:var(--gridMajor);justify-content:space-around}
+.lbls .cur{color:var(--ink);font-weight:900}
+.btrack{height:8px;border-radius:4px;background:var(--gridMajor);overflow:hidden}
+.btrack i{display:block;height:100%;width:58%;background:#1E8C6E}
+.q{font-size:64px;line-height:1.2;font-weight:900;color:var(--ink);letter-spacing:-1px;white-space:nowrap}
+.ans{display:flex;align-items:flex-end;gap:6px;position:relative}
+.eq{width:30px;display:flex;flex-direction:column;gap:6px;margin-right:10px;padding-bottom:10px}.eq i{height:5px;background:var(--inkSoft);border-radius:2px}
+.slot{width:42px;border-bottom:3px solid var(--ink)}
+.skip{height:44px;box-sizing:border-box;padding:0 14px;border-radius:22px;border:1.5px solid var(--gridMajor);background:var(--paper);display:flex;align-items:center;font-size:14px;font-weight:700;color:var(--inkSoft);white-space:nowrap}
+.skip em{font-style:normal;color:var(--red);margin-left:4px}
+.ctl{flex:0 0 56px;display:flex;justify-content:flex-end;align-items:center;padding:0 12px}
+.pad{flex:0 0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 12px 8px;box-sizing:border-box}
+.key{background:#fff;border:2px solid var(--ink);border-radius:12px;box-shadow:0 3px 0 var(--ink);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;color:var(--ink);box-sizing:border-box}
+.key.s{font-size:18px;font-weight:700;background:var(--grid)}
+.cols{display:flex;gap:6px;padding:0 8px}.cols>div{flex:1;min-width:0}
+.fit{font-size:11px;color:var(--inkSoft);margin-top:6px}
+.legend{font-size:13px;color:var(--inkSoft);margin:0 0 18px}
+</style>
+
+<h1>Trận Đấu hạng trên điện thoại web: khung phép tính thoáng hơn</h1>
+<p class="lead">Mẫu tĩnh để duyệt, chưa sửa code. Bên dưới: 8 khổ điện thoại, mỗi khổ so "Hiện tại (staging)" với "Bản 2". Màn này dùng chung cho Đấu hạng và 1v1 bạn bè. Vẽ đúng 1:1 theo cỡ trong code staging (chữ phép tính 64px như Nước Rút, phím số, thanh người chơi). Chiều cao là vùng nhìn thấy khi mở trong Safari/Chrome (đã trừ thanh địa chỉ). Tình huống: bạn đang bị 3 câu phạt, đối thủ combo ×8.</p>
+<ul class="changes">
+<li><b>Giữ</b> 2 thanh người chơi riêng, tên và số câu to hơn</li>
+<li><b>Chuyển</b> "+3 phạt ■■■" lên cạnh tên người bị phạt</li>
+<li><b>Bỏ</b> dòng "Đã giải 2/23 câu · 3 câu phạt"</li>
+<li><b>Bỏ</b> chấm độ khó "Vừa ●●○○○" trong trận</li>
+<li><b>Giữ</b> chữ "Cấp 2 · Cấp 3 · Thần đồng" trên thanh tốc độ</li>
+<li><b>Chuyển</b> nút "Bỏ qua · mất combo" lên cạnh ô đáp án, chữ nhỏ lại (14 → 12px), vùng bấm vẫn 44px</li>
+</ul>
+<section id="tyle">
+<h2>Bản 2 (18/11, chờ duyệt): phép tính và ô đáp án theo tỷ lệ Nước Rút · so với Nước Rút ở 393×660, các khổ máy khác ở bên dưới</h2>
+<p class="m">Số đo thật trên staging. Nước Rút: phép tính → ô đáp án cách 12px, ô đáp án cao 60px, rồi mới tới khoảng trống. Đấu hạng hiện tại: phép tính bị đẩy xuống giữa khung, ô đáp án dồn sát bàn phím (14px). Đề xuất: phép tính + ô đáp án thành một cụm (cách 12px, ô cao 60px như Nước Rút), đặt giữa vùng trống từ thanh tốc độ tới bàn phím; máy càng cao thì khoảng trống chia đều trên và dưới cụm.</p>
+<div class="row" id="tyleRow"></div>
+</section>
+<div id="rows"></div>
+
+<script>
+const DEV=[
+ {id:'se',name:'iPhone SE / 8',w:375,h:548,note:'Safari, màn thấp: hai người xếp 2 cột (như hiện có)'},
+ {id:'mini',name:'iPhone 12/13 mini',w:375,h:629,note:'Safari, màn thấp: hai người xếp 2 cột'},
+ {id:'iab',name:'iPhone 13/14/15 mở trong Messenger/Zalo',w:393,h:600,note:'Trình duyệt trong app, thanh trên/dưới dày hơn Safari'},
+ {id:'i15',name:'iPhone 13 / 14 / 15 / 16',w:393,h:660,note:'Safari'},
+ {id:'max',name:'iPhone Plus / Pro Max',w:430,h:740,note:'Safari'},
+ {id:'and-s',name:'Android nhỏ (Galaxy A, Redmi)',w:360,h:640,note:'Chrome'},
+ {id:'and',name:'Android (Pixel, Galaxy S)',w:412,h:700,note:'Chrome'},
+ {id:'and-l',name:'Android lớn (Galaxy S Ultra, Pixel Pro)',w:412,h:800,note:'Chrome'}
+];
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+function strip(o,lean,compact){
+ const s=el('div','strip');
+ if(compact){
+  s.innerHTML=`<div class="srow" style="height:16px;font-size:11px"><span class="name ${o.me?'me':''}" style="flex:1;max-width:none">${o.name}</span>${o.combo?`<span class="combo" style="font-size:11px">×${o.combo}</span>`:''}</div>
+  <div class="srow" style="height:18px;justify-content:space-between"><span class="cnt" style="font-size:16px">${o.left}/${o.total}</span>${o.debt?`<span class="debt" style="font-size:10px;font-weight:400">+${o.debt} phạt</span>`:'<span></span>'}</div>
+  <div class="track ${o.me?'me':''}"><i style="width:${o.p}%"></i></div>`;
+  s.style.padding='2px 4px';s.style.margin='0';return s;
+ }
+ const big=lean;
+ s.style.height=(lean?40:46)+'px';
+ const debtInline=lean&&o.debt?`<span class="debt" style="margin-left:8px">+${o.debt} phạt${'<span class="blk"></span>'.repeat(Math.min(o.debt,4))}</span>`:'';
+ s.innerHTML=`<div class="srow" style="height:${lean?26:22}px;align-items:baseline"><span class="name ${o.me?'me':''}" style="font-size:${big?16:14}px">${o.name}</span>${debtInline}${o.combo?`<span class="combo" style="font-size:14px;margin-left:2px">×${o.combo}</span>`:''}<span style="flex:1"></span><span class="cnt" style="font-size:${big?22:18}px">${o.left}</span><span class="unit">&nbsp;câu</span></div>
+ <div class="track ${o.me?'me':''}"><i style="width:${o.p}%"></i></div>
+ ${lean?'':`<div class="debt" style="height:12px;margin-top:2px">${o.debt?`+${o.debt} câu phạt&nbsp;${'<span class="blk"></span>'.repeat(Math.min(o.debt,4))}`:''}</div>`}`;
+ return s;
+}
+function screen(d,lean){
+ const compact=d.h<640;
+ const scr=el('div','scr');scr.style.width=d.w+'px';scr.style.height=d.h+'px';
+ scr.appendChild(el('div','top','<span>Bỏ cuộc</span><span>♫</span>'));
+ const opp={name:'bon',left:12,total:23,debt:0,combo:8,p:48},me={name:'Huy (bạn)',left:21,total:23,debt:3,combo:0,me:true,p:9};
+ let hud=0;
+ if(compact){const c=el('div','cols');c.appendChild(strip(opp,lean,true));c.appendChild(strip(me,lean,true));scr.appendChild(c);hud+=42;}
+ else{scr.appendChild(strip(opp,lean));scr.appendChild(strip(me,lean));hud+=lean?80:92;
+  if(!lean){scr.appendChild(el('div','prog','Đã giải 2/23 câu · 3 câu phạt'));hud+=18;}}
+ scr.appendChild(el('div','energy','<span>⚡</span><b>PHẢN ĐÒN</b><span class="pill"></span><span class="pill"></span><span>2 đúng → +1 câu</span>'));hud+=28;
+ const surface=d.h-44-hud, ctl=lean?0:56;
+ // Bàn phím giữ đúng cỡ như bản hiện tại; phần dư dồn hết cho khung phép tính.
+ const hudNow=compact?70:138, surfNow=d.h-44-hudNow;
+ const pad=Math.max(208,Math.min(288,surfNow-56-(compact?148:180)));
+ const board=surface-ctl-pad;
+ const b=el('div','board');b.style.height=board+'px';b.style.flex='0 0 '+board+'px';
+ const feedback=board<160?24:board<240?28:38;
+ let meta=lean?0:board<160?0:board<240?24:32, speed=38, line=77, answer=Math.max(24,Math.min(60,board*.2));
+ let deficit=Math.max(0,line+feedback+meta+speed+answer+4-board);
+ if(deficit&&meta){deficit=Math.max(0,deficit-meta);meta=0}
+ answer=Math.max(24,answer-deficit);
+ b.style.paddingTop=feedback+'px';
+ if(meta)b.appendChild(el('div','meta',`<span style="height:${meta}px;display:flex;align-items:center;gap:6px">Vừa <i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></span>`));
+ const sp=el('div','speed');sp.style.height=speed+'px';
+ sp.innerHTML='<span class="ngu" style="margin-bottom:-7px">NGU</span><div class="bar"><div class="lbls"><span class="cur">Cấp 2</span><span>Cấp 3</span><span style="color:var(--red)">Thần đồng</span></div><div class="btrack"><i></i></div></div>';
+ b.appendChild(sp);
+ const qwrap=el('div','');qwrap.style.cssText='flex:1;min-height:0;display:flex;align-items:center';qwrap.appendChild(el('div','q','15 + 44'));b.appendChild(qwrap);
+ const a=el('div','ans');a.style.height=answer+'px';a.style.flex='0 0 '+answer+'px';
+ const slotH=Math.min(answer,60);
+ a.innerHTML=`<div class="eq"><i></i><i></i></div><div class="slot" style="height:${slotH}px"></div><div class="slot" style="height:${slotH}px"></div>`;
+ if(lean){const s=el('div','skip','Bỏ qua<em>· mất combo</em>');s.style.cssText+='position:absolute;right:0;top:50%;transform:translateY(-50%);height:32px;border-radius:16px;padding:0 10px;font-size:12px';a.appendChild(s);}
+ b.appendChild(a);b.appendChild(el('div','','<div style="height:4px"></div>'));
+ scr.appendChild(b);
+ if(!lean)scr.appendChild(el('div','ctl','<span class="skip">Bỏ qua<em>· mất combo</em></span>'));
+ const p=el('div','pad');const kh=Math.min(64,(pad-8-24)/4);p.style.height=pad+'px';p.style.alignContent='end';
+ ['7','8','9','4','5','6','1','2','3','Xoá','0','⌫'].forEach(k=>{const e=el('div','key'+(k==='Xoá'||k==='⌫'?' s':''),k);e.style.height=kh+'px';p.appendChild(e)});
+ scr.appendChild(p);
+ return {scr,board,kh:Math.round(kh)};
+}
+// Bản 2: vẽ theo toạ độ đo thật (px CSS, khổ 393×660).
+function abs(scr,top,h,html,extra){const e=el('div','',html);e.style.cssText=`position:absolute;left:0;right:0;top:${top}px;${h?`height:${h}px;`:''}${extra||''}`;scr.appendChild(e);return e}
+function phone2(kind){
+ const scr=el('div','scr');scr.style.width='393px';scr.style.height='660px';
+ const ans=(top,h,skip)=>abs(scr,top,h,`<div class="ans" style="height:${h}px;padding:0 16px"><div class="eq"><i></i><i></i></div><div class="slot" style="height:${h}px"></div><div class="slot" style="height:${h}px"></div>${skip?'<div class="skip" style="position:absolute;right:16px;top:50%;transform:translateY(-50%);height:32px;border-radius:16px;padding:0 10px;font-size:12px">Bỏ qua<em>· mất combo</em></div>':''}</div>`);
+ const speed=(top,cur)=>abs(scr,top,40,`<div class="speed" style="padding:0 16px"><span class="ngu" style="margin-bottom:-7px">NGU</span><div class="bar"><div class="lbls"><span class="cur">${cur}</span><span>Cấp 3</span><span style="color:var(--red)">Thần đồng</span></div><div class="btrack"><i></i></div></div></div>`);
+ const q=(top,t)=>abs(scr,top,77,`<div class="q" style="padding:0 16px">${t}</div>`);
+ const keys=(top,kh)=>{const p=el('div','pad');p.style.cssText=`position:absolute;left:0;right:0;top:${top}px;padding-bottom:8px`;['7','8','9','4','5','6','1','2','3','Xoá','0','⌫'].forEach(k=>{const e=el('div','key'+(k==='Xoá'||k==='⌫'?' s':''),k);e.style.height=kh+'px';p.appendChild(e)});scr.appendChild(p)};
+ abs(scr,0,44,'<div class="top"><span>Bỏ cuộc</span><span>♫</span></div>');
+ if(kind==='solo'){
+  abs(scr,0,44,'<div class="top" style="background:var(--paper)"><span>← ↻ Chơi lại</span><b style="color:var(--ink)">B2 · 0/20</b><span>0:02.71</span></div>');
+  abs(scr,110,20,'<div class="meta" style="padding:0 16px">Dễ <i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>');
+  speed(148,'Cấp 2');q(193,'2 × 8');ans(281,60,false);
+  abs(scr,353,32,'<div style="display:flex;justify-content:flex-end;padding:0 16px"><span class="skip" style="height:31px">Bỏ qua<em style="color:var(--red)">+3s</em></span></div>');
+  keys(372,64);return scr;
+ }
+ const hud=`<div class="strip" style="height:40px"><div class="srow" style="height:26px;align-items:baseline"><span class="name" style="font-size:16px">honganh</span><span class="combo" style="font-size:14px;margin-left:2px">×3</span><span style="flex:1"></span><span class="cnt" style="font-size:22px">15</span><span class="unit">&nbsp;câu</span></div><div class="track"><i style="width:30%"></i></div></div>
+ <div class="strip" style="height:40px"><div class="srow" style="height:26px;align-items:baseline"><span class="name me" style="font-size:16px">Huy (bạn)</span><span class="debt" style="margin-left:8px">+1 phạt<span class="blk"></span></span><span style="flex:1"></span><span class="cnt" style="font-size:22px">21</span><span class="unit">&nbsp;câu</span></div><div class="track me"><i style="width:5%"></i></div></div>
+ <div class="energy"><span>⚡</span><b>PHẢN ĐÒN</b><span class="pill"></span><span class="pill"></span><span>2 đúng → +1 câu</span></div>`;
+ abs(scr,44,108,hud);
+ speed(182,'Cấp 2');
+ if(kind==='now'){q(253,'3 × 3');ans(348,54,true);}
+ else{q(241,'3 × 3');ans(330,60,true);}
+ keys(416,53);return scr;
+}
+(()=>{const row=document.getElementById('tyleRow');[['Nước Rút (chuẩn)','solo','phép tính → đáp án 12px · ô cao 60 · đáp án → bàn phím 31px'],['Đấu hạng hiện tại (staging d1897dd)','now','phép tính → đáp án 19px · ô cao 54 · đáp án → bàn phím 14px'],['Đấu hạng đề xuất bản 2','new','phép tính → đáp án 12px · ô cao 60 · đáp án → bàn phím 26px']].forEach(([lab,k,fit])=>{const c=el('div','col');c.appendChild(el('div','lab',lab));const d=el('div','dev');d.appendChild(phone2(k));c.appendChild(d);c.appendChild(el('div','fit',fit));row.appendChild(c)});})();
+const rows=document.getElementById('rows');
+// Bản 2 cho mọi khổ: dựng theo đúng công thức bố cục của staging d1897dd, chỉ đổi cách xếp phép tính/đáp án.
+function screen2(d,kind){
+ const compact=d.h<640,W=d.w,H=d.h;
+ const scr=el('div','scr');scr.style.width=W+'px';scr.style.height=H+'px';
+ abs(scr,0,44,'<div class="top"><span>Bỏ cuộc</span><span>♫</span></div>');
+ let hud;
+ if(compact){hud=70;abs(scr,44,42,`<div class="cols"><div class="strip" style="padding:2px 4px;margin:0"><div class="srow" style="height:16px;font-size:11px"><span class="name" style="flex:1;max-width:none">honganh</span><span class="combo" style="font-size:11px">×3</span></div><div class="srow" style="height:18px"><span class="cnt" style="font-size:16px">15/20</span></div><div class="track"><i style="width:30%"></i></div></div><div class="strip" style="padding:2px 4px;margin:0"><div class="srow" style="height:16px;font-size:11px"><span class="name me" style="flex:1;max-width:none">Huy (bạn)</span></div><div class="srow" style="height:18px;justify-content:space-between"><span class="cnt" style="font-size:16px">21/21</span><span class="debt" style="font-size:10px;font-weight:400">+1 phạt</span></div><div class="track me"><i style="width:5%"></i></div></div></div>`);
+  abs(scr,86,28,'<div class="energy"><span>⚡</span><b>PHẢN ĐÒN</b><span class="pill"></span><span class="pill"></span><span>2 đúng → +1 câu</span></div>');}
+ else{hud=108;abs(scr,44,108,`<div class="strip" style="height:40px"><div class="srow" style="height:26px;align-items:baseline"><span class="name" style="font-size:16px">honganh</span><span class="combo" style="font-size:14px;margin-left:2px">×3</span><span style="flex:1"></span><span class="cnt" style="font-size:22px">15</span><span class="unit">&nbsp;câu</span></div><div class="track"><i style="width:30%"></i></div></div>
+ <div class="strip" style="height:40px"><div class="srow" style="height:26px;align-items:baseline"><span class="name me" style="font-size:16px">Huy (bạn)</span><span class="debt" style="margin-left:8px">+1 phạt<span class="blk"></span></span><span style="flex:1"></span><span class="cnt" style="font-size:22px">21</span><span class="unit">&nbsp;câu</span></div><div class="track me"><i style="width:5%"></i></div></div>
+ <div class="energy"><span>⚡</span><b>PHẢN ĐÒN</b><span class="pill"></span><span class="pill"></span><span>2 đúng → +1 câu</span></div>`);}
+ const surfNow=H-44-(compact?70:138),pad=Math.max(208,Math.min(288,surfNow-56-(compact?148:180)));
+ const boardTop=44+hud,board=H-boardTop-pad,kh=Math.min(64,(pad-32)/4);
+ const feedback=board<160?24:board<240?28:38,speed=38,line=77;
+ let qTop,aTop,aH,gapQA,toPad;
+ if(kind==='now'){aH=Math.max(24,Math.min(60,board*.2));let deficit=Math.max(0,line+feedback+speed+aH+14-board);aH=Math.max(24,aH-deficit);
+  const qFrame=board-feedback-speed-aH-14;qTop=boardTop+feedback+speed+(qFrame-line)/2;aTop=boardTop+board-14-aH;}
+ else{const fb=Math.min(feedback,Math.max(12,board-(speed+line+12+60+14)));aH=Math.max(44,Math.min(60,board-(fb+speed+line+12+14)));const g=aH<60?8:12,areaTop=boardTop+fb+speed,areaBot=H-pad-14,spare=Math.max(0,areaBot-areaTop-(line+g+aH));qTop=areaTop+spare/2;aTop=qTop+line+g;}
+ gapQA=Math.round(aTop-(qTop+line));toPad=Math.round(H-pad-(aTop+aH));
+ abs(scr,(kind==='now'?boardTop+feedback:boardTop+Math.min(feedback,Math.max(12,board-(speed+line+12+60+14)))),40,`<div class="speed" style="padding:0 16px"><span class="ngu" style="margin-bottom:-7px">NGU</span><div class="bar"><div class="lbls"><span class="cur">Cấp 2</span><span>Cấp 3</span><span style="color:var(--red)">Thần đồng</span></div><div class="btrack"><i></i></div></div></div>`);
+ abs(scr,qTop,line,'<div class="q" style="padding:0 16px">3 × 3</div>');
+ abs(scr,aTop,aH,`<div class="ans" style="height:${aH}px;padding:0 16px"><div class="eq"><i></i><i></i></div><div class="slot" style="height:${aH}px"></div><div class="slot" style="height:${aH}px"></div><div class="skip" style="position:absolute;right:16px;top:50%;transform:translateY(-50%);height:32px;border-radius:16px;padding:0 10px;font-size:12px">Bỏ qua<em>· mất combo</em></div></div>`);
+ const p=el('div','pad');p.style.cssText=`position:absolute;left:0;right:0;top:${H-pad}px;height:${pad}px;align-content:end;padding-bottom:8px`;
+ ['7','8','9','4','5','6','1','2','3','Xoá','0','⌫'].forEach(k=>{const e=el('div','key'+(k==='Xoá'||k==='⌫'?' s':''),k);e.style.height=kh+'px';p.appendChild(e)});scr.appendChild(p);
+ return {scr,fit:`phép tính → đáp án ${gapQA}px · ô cao ${Math.round(aH)}px · đáp án → bàn phím ${toPad}px · phím ${Math.round(kh)}px`};
+}
+DEV.forEach(d=>{
+ const sec=el('section');sec.appendChild(el('h2','',`${d.name} · ${d.w}×${d.h}`));sec.appendChild(el('p','m',d.note));
+ const row=el('div','row');
+ [['Hiện tại (staging d1897dd)','now'],['Bản 2 (đề xuất)','new']].forEach(([lab,k])=>{
+  const c=el('div','col');const r=screen2(d,k);
+  c.appendChild(el('div','lab',lab));
+  const dev=el('div','dev');dev.appendChild(r.scr);c.appendChild(dev);
+  c.appendChild(el('div','fit',r.fit));
+  row.appendChild(c);
+ });
+ sec.appendChild(row);rows.appendChild(sec);
+});
+</script>

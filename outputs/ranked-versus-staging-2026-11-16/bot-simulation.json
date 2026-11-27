@@ -1,0 +1,308 @@
+{
+  "snapshotAtVN": "2026-11-13T14:40:51.319000+07:00",
+  "lastReceivedAtVN": "2026-11-13T14:40:49.417000+07:00",
+  "method": "Chronological empirical human outcome/time tape replay against ranked engine; bot uses measured distributions. Replayed human time/outcome are not re-estimated for changed question difficulty; this limits cross-band conclusions.",
+  "unit": "simulated matches / answer tapes",
+  "results": [
+    {
+      "band": 1350,
+      "realTapes": 15,
+      "speedFactor": 0.9725,
+      "same": {
+        "n": 800,
+        "winRate": 0.505,
+        "perfectRate": 0,
+        "durationP10": 75134,
+        "durationP50": 101116.54329201579,
+        "durationP90": 129119.84366853535
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.85,
+        "perfectRate": 0.006666666666666667,
+        "durationP10": 63646.07439088449,
+        "durationP50": 84703.0861664936,
+        "durationP90": 109208.89407776296
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.6466666666666666,
+        "perfectRate": 0,
+        "durationP10": 74201.92957622558,
+        "durationP50": 98910,
+        "durationP90": 123906
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1400,
+      "realTapes": 16,
+      "speedFactor": 0.9303,
+      "same": {
+        "n": 800,
+        "winRate": 0.49,
+        "perfectRate": 0.0025,
+        "durationP10": 70170.5057634525,
+        "durationP50": 87184,
+        "durationP90": 108737
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.5233333333333333,
+        "perfectRate": 0,
+        "durationP10": 68271.04434749112,
+        "durationP50": 83961,
+        "durationP90": 105249.99603588134
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.36,
+        "perfectRate": 0,
+        "durationP10": 72150,
+        "durationP50": 87629.9779395163,
+        "durationP90": 109170
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1450,
+      "realTapes": 29,
+      "speedFactor": 0.8881,
+      "same": {
+        "n": 800,
+        "winRate": 0.4825,
+        "perfectRate": 0,
+        "durationP10": 64700,
+        "durationP50": 81897,
+        "durationP90": 101830.75108141452
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.5966666666666667,
+        "perfectRate": 0.0033333333333333335,
+        "durationP10": 61911,
+        "durationP50": 79028,
+        "durationP90": 97557.14270943776
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.26,
+        "perfectRate": 0.0033333333333333335,
+        "durationP10": 65603,
+        "durationP50": 81324.20401253551,
+        "durationP90": 105603
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1500,
+      "realTapes": 20,
+      "speedFactor": 0.8564,
+      "same": {
+        "n": 796,
+        "winRate": 0.5113065326633166,
+        "perfectRate": 0,
+        "durationP10": 58100,
+        "durationP50": 75279,
+        "durationP90": 97264
+      },
+      "higherBotRating": {
+        "n": 299,
+        "winRate": 0.5919732441471572,
+        "perfectRate": 0,
+        "durationP10": 56782.04940184578,
+        "durationP50": 73882.10437556729,
+        "durationP90": 97927
+      },
+      "lowerBotRating": {
+        "n": 295,
+        "winRate": 0.39322033898305087,
+        "perfectRate": 0,
+        "durationP10": 60419.95242571458,
+        "durationP50": 79602.24927578866,
+        "durationP90": 103210
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1550,
+      "realTapes": 59,
+      "speedFactor": 0.8248,
+      "same": {
+        "n": 800,
+        "winRate": 0.505,
+        "perfectRate": 0.00125,
+        "durationP10": 54112,
+        "durationP50": 72018,
+        "durationP90": 91913
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.6366666666666667,
+        "perfectRate": 0,
+        "durationP10": 51007.978179611266,
+        "durationP50": 66311,
+        "durationP90": 86013
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.38,
+        "perfectRate": 0.006666666666666667,
+        "durationP10": 53405,
+        "durationP50": 73910.67815306783,
+        "durationP90": 96627
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1600,
+      "realTapes": 44,
+      "speedFactor": 0.8459,
+      "same": {
+        "n": 800,
+        "winRate": 0.49625,
+        "perfectRate": 0.0075,
+        "durationP10": 56503,
+        "durationP50": 74079,
+        "durationP90": 93012
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.89,
+        "perfectRate": 0,
+        "durationP10": 43087.09063737467,
+        "durationP50": 56677.58413345739,
+        "durationP90": 74145.65044622868
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.37,
+        "perfectRate": 0.0033333333333333335,
+        "durationP10": 55658,
+        "durationP50": 73937.31059617549,
+        "durationP90": 95566
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1650,
+      "realTapes": 34,
+      "speedFactor": 0.8459,
+      "same": {
+        "n": 800,
+        "winRate": 0.495,
+        "perfectRate": 0,
+        "durationP10": 53896,
+        "durationP50": 67788,
+        "durationP90": 83309.89146462083
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.48,
+        "perfectRate": 0.006666666666666667,
+        "durationP10": 50672,
+        "durationP50": 66291,
+        "durationP90": 81002.73431762308
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.36,
+        "perfectRate": 0.0033333333333333335,
+        "durationP10": 55527,
+        "durationP50": 70808,
+        "durationP90": 88685
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1700,
+      "realTapes": 51,
+      "speedFactor": 0.6666,
+      "same": {
+        "n": 800,
+        "winRate": 0.50875,
+        "perfectRate": 0,
+        "durationP10": 44638,
+        "durationP50": 56910.6467298083,
+        "durationP90": 68849.51730001718
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.63,
+        "perfectRate": 0,
+        "durationP10": 44638,
+        "durationP50": 56465.40746840462,
+        "durationP90": 68056.25674407184
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.44666666666666666,
+        "perfectRate": 0.006666666666666667,
+        "durationP10": 48995.39512642473,
+        "durationP50": 60639,
+        "durationP90": 73134.33465411142
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1750,
+      "realTapes": 53,
+      "speedFactor": 0.6771,
+      "same": {
+        "n": 800,
+        "winRate": 0.50375,
+        "perfectRate": 0.005,
+        "durationP10": 42074,
+        "durationP50": 53829.68126463145,
+        "durationP90": 68017
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.35333333333333333,
+        "perfectRate": 0.0033333333333333335,
+        "durationP10": 43083,
+        "durationP50": 55692,
+        "durationP90": 71563
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.18666666666666668,
+        "perfectRate": 0.013333333333333334,
+        "durationP10": 40668,
+        "durationP50": 56378,
+        "durationP90": 71756
+      },
+      "acceptance": true
+    },
+    {
+      "band": 1850,
+      "realTapes": 10,
+      "speedFactor": 0.3924,
+      "same": {
+        "n": 800,
+        "winRate": 0.49875,
+        "perfectRate": 0.00125,
+        "durationP10": 35115.89095402509,
+        "durationP50": 45394.3397413753,
+        "durationP90": 56989.22152701765
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.24333333333333335,
+        "perfectRate": 0,
+        "durationP10": 37404,
+        "durationP50": 48278,
+        "durationP90": 57252
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.7533333333333333,
+        "perfectRate": 0.0033333333333333335,
+        "durationP10": 33912.345804423094,
+        "durationP50": 41171.48083867133,
+        "durationP90": 50739.05922418833
+      },
+      "acceptance": true
+    }
+  ]
+}

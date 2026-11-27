@@ -1,0 +1,13 @@
+import {DatabaseSync} from 'node:sqlite';
+import {ResearchReportCache,reportRevision} from '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/admin-report-memory-20261030/server/reportCache.ts';
+const db=new DatabaseSync(':memory:'); db.exec('CREATE TABLE users(id TEXT PRIMARY KEY)');
+let finish,calls=0; const tick=()=>new Promise(r=>setImmediate(r));
+const cache=new ResearchReportCache(()=>{calls++;return new Promise(resolve=>finish=resolve)},()=>reportRevision(db));
+const req={since:0,until:null,afterDistribution:false,filters:{}};
+cache.poll(req); await tick();
+db.exec("INSERT INTO users VALUES('synthetic-new-account')");
+finish({value:{synthetic:true},snapshotAt:1,completedAt:2,through:1}); await tick();
+console.log(JSON.stringify({case:'account-created-during-compute',health:cache.health(),nextStatus:cache.poll(req).status,callsBeforeNextTick:calls})); await tick();
+finish({value:{synthetic:true},snapshotAt:3,completedAt:4,through:3}); await tick();
+console.log(JSON.stringify({case:'no-mutation-during-next-compute',health:cache.health(),nextStatus:cache.poll(req).status,calls}));
+cache.close(); db.close();

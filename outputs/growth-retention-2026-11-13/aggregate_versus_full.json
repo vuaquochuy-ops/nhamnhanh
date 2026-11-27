@@ -1,0 +1,41 @@
+{
+ "snapshot_vn": "2026-11-13T14:40:51.319000+07:00",
+ "tracking_since": "2026-11-03",
+ "visitors_with_full": 33,
+ "category": {
+  "no_sign_of_same_person": 17,
+  "same_browser_other_tab_already_in_room": 16
+ },
+ "later_join_ok_delay": {
+  "never_joined": 15,
+  "20-60s": 9,
+  ">10min": 4,
+  "2-10min": 2,
+  "60-120s": 2,
+  "<20s": 1
+ },
+ "later_join_ok_delay_no_sign": {
+  "never_joined": 12,
+  "20-60s": 2,
+  ">10min": 1,
+  "<20s": 1,
+  "60-120s": 1
+ },
+ "failing_context": {
+  "inapp-ios": 14,
+  "chrome-android": 6,
+  "other": 5,
+  "safari": 4,
+  "inapp-android": 4
+ },
+ "failing_auth": {
+  "guest": 32,
+  "account": 1
+ },
+ "full_errors_per_visitor": {
+  "2": 10,
+  "1": 19,
+  "3": 3,
+  "5": 1
+ }
+}

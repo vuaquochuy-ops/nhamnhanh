@@ -1,0 +1,104 @@
+{
+  "snapshotAtVN": "2026-10-31T22:10:52.400000+07:00",
+  "lastReceivedAtVN": "2026-10-31T22:10:50.020000+07:00",
+  "observationCutoffVN": "2026-10-31T22:10:50.020000+07:00",
+  "unit": "visitor device/browser installation, not a unique person/account",
+  "definition": "First-ever observed Sprint start per device across all versions; restrict that first play to mastery-v3 Tier 1 and known web browsers. First-play completion requires same-play client first_input + finish. Next Sprint start/input measured after that finish; exclude incomplete 30m/24h windows. No server-ticket completion join.",
+  "allHistoryWeb": {
+    "firstStartDevices": 3490,
+    "firstInputDevices": 2803,
+    "firstPlayCompletedDevices": 1806,
+    "repeatAfterFirstFinish": {
+      "30m": {
+        "nextSprintStarted": {
+          "n": 1128,
+          "den": 1806,
+          "pct": 62.46
+        },
+        "nextSprintInput": {
+          "n": 1083,
+          "den": 1806,
+          "pct": 59.97
+        },
+        "immatureExcluded": 0
+      },
+      "24h": {
+        "nextSprintStarted": {
+          "n": 1145,
+          "den": 1775,
+          "pct": 64.51
+        },
+        "nextSprintInput": {
+          "n": 1101,
+          "den": 1775,
+          "pct": 62.03
+        },
+        "immatureExcluded": 31
+      }
+    }
+  },
+  "last7DaysFirstStartsWeb": {
+    "firstStartDevices": 2847,
+    "firstInputDevices": 2305,
+    "firstPlayCompletedDevices": 1502,
+    "repeatAfterFirstFinish": {
+      "30m": {
+        "nextSprintStarted": {
+          "n": 944,
+          "den": 1502,
+          "pct": 62.85
+        },
+        "nextSprintInput": {
+          "n": 903,
+          "den": 1502,
+          "pct": 60.12
+        },
+        "immatureExcluded": 0
+      },
+      "24h": {
+        "nextSprintStarted": {
+          "n": 948,
+          "den": 1471,
+          "pct": 64.45
+        },
+        "nextSprintInput": {
+          "n": 906,
+          "den": 1471,
+          "pct": 61.59
+        },
+        "immatureExcluded": 31
+      }
+    }
+  },
+  "quality": {
+    "testFlags": 0,
+    "excludedDevices": 0,
+    "firstV3Tier1AllBrowsers": 3506,
+    "firstV3Tier1Browsers": {
+      "safari": 546,
+      "chrome": 1519,
+      "other": 1311,
+      "native": 16,
+      "edge": 100,
+      "firefox": 14
+    },
+    "masteryAttemptRows": 23271,
+    "preRolloutSprintV1Views": 0
+  },
+  "limits": [
+    "Test flags may be incomplete; no flags does not prove all traffic is real.",
+    "Device may differ across account/browser/installations; no deduplication to people.",
+    "Not a causal experiment; native excluded and changes released at the same time must be listed.",
+    "The earlier 51% metric used a different denominator (two input plays after first start), so is not directly comparable."
+  ],
+  "independentSqlCheck": {
+    "30m": {
+      "den": 1806,
+      "n": 1128
+    },
+    "24h": {
+      "den": 1775,
+      "n": 1145
+    }
+  }
+}

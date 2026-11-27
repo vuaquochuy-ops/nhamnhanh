@@ -1,0 +1,12 @@
+{
+  "title":"Thử bố cục Home mới",
+  "question":"Ba phương án giữ giấy ô ly và bảng màu hiện tại. Chọn hướng để tiếp tục xem xét; chưa triển khai vào app.",
+  "options":[
+    {"id":"thumb-first","kind":"assigned","label":"Chơi trong tầm tay","thesis":"Nút Chơi ghim gần ngón cái; chế độ hiện tại dùng mảng mực navy rõ ràng.","palette":["#EEF2F7","#1C2A4A","#FFE45C","#D6362F"],"materials":["giấy ô ly","mực navy","dạ quang vàng"],"viewport":"Chế độ gần nhất ở trên, lựa chọn phụ ở giữa và nút Chơi ghim trên thanh tab.","risk":"Vùng nút ghim chiếm thêm chiều cao; cần kiểm tra màn thấp.","html":".impeccable/mocks/decision/thumb-first.html","htmlFrame":"390x844","comp":".impeccable/mocks/decision/thumb-first.png"},
+    {"id":"open-paper","kind":"dealt","label":"Mặt giấy thoáng","thesis":"Bỏ khung thẻ chính; tên chế độ, số liệu và nút Chơi đọc trực tiếp trên mặt giấy.","palette":["#EEF2F7","#1C2A4A","#FFE45C","#D6362F"],"materials":["giấy ô ly","mực navy","dạ quang vàng"],"viewport":"Tiêu đề chế độ lớn, số liệu theo hàng, nút Chơi ở giữa và các chế độ phụ thành dòng.","risk":"Phân nhóm dựa nhiều vào khoảng cách và đường kẻ, cần giữ nhịp rõ.","html":".impeccable/mocks/decision/open-paper.html","htmlFrame":"390x844","comp":".impeccable/mocks/decision/open-paper.png"},
+    {"id":"journey-first","kind":"dealt","label":"Hành trình 5 bậc","thesis":"Mở Home là thấy mình đang ở đâu trong hành trình, rồi bắt đầu lượt chơi tiếp.","palette":["#EEF2F7","#1C2A4A","#FFE45C","#D6362F"],"materials":["giấy ô ly","mực navy","dạ quang vàng"],"viewport":"Hành trình bậc 1–5 dẫn đầu; CTA bậc hiện tại phía dưới, chế độ khác và luyện tập sau đó.","risk":"Nước Rút nổi bật hơn hai chế độ còn lại trong trạng thái mẫu này.","html":".impeccable/mocks/decision/journey-first.html","htmlFrame":"390x844","comp":".impeccable/mocks/decision/journey-first.png"}
+  ],
+  "reroll":true,
+  "steer":true,
+  "buildPath":{"value":"code","toggle":true}
+}

@@ -1,0 +1,37 @@
+PASS node audiopreferencetest.cjs
+PASS hydration + mounted controls + one-click enable + synchronization across controls
+PASS delayed/missing/failed reads preserve user choices, including choices before init
+PASS ordered persistence + independent music/SFX + unsubscribe
+PASS unavailable storage defaults + failed write does not poison subsequent saves
+
+
+PASS node nativeaudiotest.cjs
+PASS: âm native dùng API đổi tốc độ đúng, đếm ngược/combo/phím và công tắc tiếng giữ nguyên.
+
+
+PASS node --import tsx feeltest.ts
+✓ Nấc combo, trần tải, thống kê lỗi/phản hồi, mốc một lần và chống lặp xác nhận
+✓ Mã phòng số không trùng/nhầm loại; báo cáo chơi lại nhanh, thiếu dữ liệu và loại kiểm thử
+
+(node:58640) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+PASS node traininglibrarypolicyuitest.cjs
+{"status":"PASS","checks":27,"eligible":83,"finiteDomains":12,"scope":"static shared UI; no browser/device acceptance"}
+
+
+PASS node groupfeedbackclienttest.cjs
+PASS: NGU chỉ từ server, dự đoán không phát giả; lặp không nhân âm, tim cuối vẫn đập, ván mới/reload dọn đúng.
+
+
+PASS node duelfeedbacktest.cjs
+PASS: 40 câu/combo, sai/bỏ và đứt chuỗi giữ nguyên âm/rate/volume/nhạc/rung gốc; không chồng bắn/hồi ở mốc thưởng.
+
+
+PASS node nativeclienttest.cjs
+PASS: native khởi động không DOM; tracking nền/hiện giữ đúng thời gian, dọn listener và dữ liệu người tự xóa.
+
+
+PASS node localizationuitest.cjs
+PASS: 248 actual screen renders in English/Vietnamese across four sizes, including names, web Home, Account, mastery, keys, question, desktop and results. Host rendering only; device layout QA still required.
+

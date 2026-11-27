@@ -1,0 +1,69 @@
+[
+  {
+    "action": "host_away_shown",
+    "awaySec": 0
+  },
+  {
+    "action": "seat_moved",
+    "role": "host",
+    "samePage": false
+  },
+  {
+    "action": "host_returned",
+    "awaySec": 2
+  },
+  {
+    "action": "invite_join_failed",
+    "inviteError": "not_found",
+    "failDetail": "host_left",
+    "closeReason": "host_left",
+    "roomAgeSec": 0
+  },
+  {
+    "action": "host_away_shown",
+    "awaySec": 3
+  },
+  {
+    "action": "closed_action",
+    "choice": "new_room"
+  },
+  {
+    "action": "seat_moved",
+    "role": "guest",
+    "samePage": false
+  },
+  {
+    "action": "invite_join_failed",
+    "inviteError": "full",
+    "failDetail": "other_person"
+  },
+  {
+    "action": "full_action",
+    "choice": "group_room"
+  },
+  {
+    "action": "host_away_shown",
+    "awaySec": 0
+  },
+  {
+    "action": "host_away_action",
+    "choice": "solo"
+  },
+  {
+    "action": "seat_moved",
+    "role": "host",
+    "samePage": false
+  },
+  {
+    "action": "host_returned",
+    "awaySec": 1
+  },
+  {
+    "action": "host_away_shown",
+    "awaySec": 0
+  },
+  {
+    "action": "host_away_action",
+    "choice": "new_room"
+  }
+]

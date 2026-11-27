@@ -1,0 +1,7 @@
+
+> test:training-operations-net
+> node --import tsx trainingoperationnettest.ts
+
+(node:86242) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS operation HTTP: 65 catalog, private questions, idempotency, revisions, help, save/resume, SQLite state, owner/CSRF isolation, no ranked writes.

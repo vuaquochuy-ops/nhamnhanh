@@ -1,0 +1,14 @@
+{
+  "atVN": "2026-11-03T22:59:37.119758+07:00",
+  "runner": "scripts/test-all.py, complete 150-entry runner on release 4da3098",
+  "pass": 146,
+  "baselineFailures": [
+    "test:tower-client",
+    "test:tower-screen-qa",
+    "test:copy",
+    "test:practice-client"
+  ],
+  "timeouts": [],
+  "node": "24.10.0",
+  "componentChecks": "P1 homescreen, P1 escape, reduced motion PASS outside 150 entries"
+}

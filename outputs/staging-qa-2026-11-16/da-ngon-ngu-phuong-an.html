@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phương án đa ngôn ngữ</title>
+<style>
+:root{--paper:#EEF2F7;--gridM:#C6D3E3;--ink:#1C2A4A;--soft:#5B6B8C;--red:#D6362F;--hl:#FFE45C;--tick:#1E8C6E}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 -apple-system,"SF Pro Text",system-ui,sans-serif;padding:20px 16px 60px}
+main{max-width:900px;margin:0 auto}h1{font-size:24px;margin:0 0 4px}h2{font-size:19px;margin:30px 0 8px;padding-top:12px;border-top:2px solid var(--ink)}
+.lead{color:var(--soft)}.box{border:2px solid var(--ink);border-radius:14px;padding:12px 14px;margin:10px 0;box-shadow:0 3px 0 var(--ink)}
+.rec{background:#FFFBE0;border-left:4px solid var(--hl);padding:8px 12px;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid var(--gridM);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--paper)}
+code{background:var(--paper);padding:0 4px;border-radius:4px;font-size:13px}.bad{color:var(--red);font-weight:700}.ok{color:var(--tick);font-weight:700}
+ol li,ul li{margin:4px 0}
+</style></head><body><main>
+<h1>Đa ngôn ngữ — phương án tổng thể</h1>
+<p class="lead">Mục 3 đợt góp ý 2. Mục tiêu: sửa xong tiếng Anh bây giờ, và sau này thêm tiếng Thái, Indonesia… chỉ bằng cách thêm một bộ chữ, không phải sửa code từng màn. Đây là đề xuất, chưa làm.</p>
+
+<h2>Hiện tại đang thế nào</h2>
+<ul>
+ <li><b>Hai cách dịch chạy song song.</b> Cách chính: code viết chữ tiếng Việt, khi hiển thị thì tra bảng Việt → Anh (~4.450 cặp). Cách mới thử: 55 câu có mã riêng (ví dụ <code>versus.disconnectTag</code>), mỗi ngôn ngữ một file.</li>
+ <li><b>Bảng chỉ có hai cột Việt/Anh</b>, nên không có chỗ cho ngôn ngữ thứ ba.</li>
+ <li><b>Câu bị ghép từng mảnh</b> (“Còn” + 14 + “màn nữa là nhận” + tên giấy khen). Mảnh nào không có trong bảng thì còn nguyên tiếng Việt. Thứ tự từ ở ngôn ngữ khác cũng sẽ sai.</li>
+ <li><b>Nội dung game là dữ liệu chỉ có tiếng Việt</b>: 346 màn Học Hành (tên dạng bài, ví dụ, loại màn, cấp học), tên bậc Đấu hạng, giấy khen, bài Luyện tập.</li>
+ <li><b>Số ít/số nhiều tiếng Anh xử lý tạm</b> bằng một danh sách từ (“1 questions” → “1 question”). Mỗi ngôn ngữ có luật riêng, cách này không mở rộng được.</li>
+ <li><b>Web staging, web production và app viết chữ theo hai kiểu khác nhau</b>, nên mỗi lần chép bản sửa từ staging sang phải viết lại phần chữ.</li>
+</ul>
+
+<h2>Phương án: “mỗi câu một mã, mỗi ngôn ngữ một bộ chữ”</h2>
+<div class="box">
+<ol>
+ <li><b>Một bộ chữ cho mỗi ngôn ngữ, chung cho web và app.</b> Mỗi câu hiển thị có một mã cố định. Tiếng Việt cũng chỉ là một bộ trong số đó. Muốn thêm ngôn ngữ thì thêm một file, rồi bật trong danh sách ngôn ngữ (đã có sẵn chỗ này).</li>
+ <li><b>Câu đầy đủ có chỗ trống, không ghép mảnh.</b> Ví dụ <code>hh.awardRemaining = "Còn {n} màn nữa là nhận {award}"</code>. Mỗi ngôn ngữ tự đặt thứ tự từ và tự xử lý số ít/số nhiều theo chuẩn quốc tế (ICU, có sẵn trong trình duyệt và app), thay danh sách từ tạm hiện nay.</li>
+ <li><b>Nội dung game dịch theo mã dữ liệu.</b> Server chỉ gửi mã (dạng bài <code>nac.c1-10</code>, bậc <code>tier.cn</code>…). Chữ hiển thị lấy từ bộ chữ của ngôn ngữ đang chọn. Ví dụ có chữ như “10 − 7 hoặc 3 + ? = 10” lưu thành mẫu có chỗ trống cho chữ “hoặc”.</li>
+ <li><b>Lỗi và câu do server tạo</b> (thông báo lỗi, câu cà khịa sau trận 1v1) gửi về dạng mã + số liệu, máy người chơi tự dịch.</li>
+ <li><b>Kiểm tra tự động khi build</b> (mở rộng bài kiểm tra chữ đang có):
+  <ul>
+   <li>ngôn ngữ nào đang bật mà thiếu câu nào thì báo lỗi;</li>
+   <li>bản tiếng Anh không được còn chữ có dấu tiếng Việt;</li>
+   <li>có thêm một “ngôn ngữ giả”: chữ kéo dài thêm khoảng 40% và có dấu lạ, để phát hiện chỗ bị tràn và chỗ quên dịch;</li>
+   <li>chụp ảnh từng màn theo từng ngôn ngữ.</li>
+  </ul></li>
+ <li><b>Quy trình thêm một ngôn ngữ:</b>
+  <ol>
+   <li>Xuất bảng tính gồm mã, tiếng Việt, tiếng Anh, ghi chú ngữ cảnh và độ dài tối đa.</li>
+   <li>Người dịch hoặc AI dịch.</li>
+   <li>Nhập bảng vào game.</li>
+   <li>Chạy kiểm tra tự động và chụp ảnh.</li>
+   <li>Ngôn ngữ chỉ hiện trong Tài khoản khi đã đủ 100% câu.</li>
+  </ol></li>
+</ol>
+</div>
+
+<h2>Làm theo từng bước</h2>
+<table>
+<tr><th>Bước</th><th>Việc</th><th>Phạm vi</th></tr>
+<tr><td><b>1 · Ngay đợt này</b></td><td>Học Hành tiếng Anh đầy đủ theo cấu trúc mới: bộ chữ cho 346 màn (201 tên dạng bài, 145 ví dụ, loại màn, cấp học, giấy khen) và các câu đang ghép (“Play màn 1”, “giấy khen lớp 1”, “Lớp 1 · 14 levels”, ô Home “Level 1 · Thành thạo”). Mình xuất bảng Việt–Anh để Huy lướt duyệt.</td><td>Staging, rồi production và app khi Huy đồng ý</td></tr>
+<tr><td><b>2</b></td><td>Đổi bảng hai cột thành bộ chữ theo ngôn ngữ, thêm cách xử lý số ít/số nhiều chuẩn, thêm ngôn ngữ giả và kiểm tra tự động. Web và app dùng chung một bộ chữ, nên chép bản sửa không còn phải viết lại chữ.</td><td>Một nhánh riêng, không chặn phát hành</td></tr>
+<tr><td><b>3</b></td><td>Chuyển dần các màn còn lại sang mã câu (Đấu hạng, kết quả, tài khoản…), mỗi lần một nhóm màn, có ảnh so sánh trước/sau.</td><td>Nhiều đợt nhỏ</td></tr>
+<tr><td><b>4</b></td><td>Thêm ngôn ngữ thứ ba khi Huy chọn thị trường.</td><td>Chỉ dịch và kiểm tra, không sửa code</td></tr>
+</table>
+<div class="rec"><b>Đề xuất:</b> đồng ý hướng này. Làm bước 1 ngay để tiếng Anh của Học Hành đủ trước khi phát hành. Bước 2–3 làm sau đợt phát hành hôm nay, ở nhánh riêng.</div>
+</main></body></html>

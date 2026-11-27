@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "reviewed_at_vn": "2026-11-18T04:47:47.367916+07:00",
+  "build": 42,
+  "page_count": 5,
+  "page_sizes_pt": [
+    [
+      595.2756,
+      841.8898
+    ],
+    [
+      595.2756,
+      841.8898
+    ],
+    [
+      595.2756,
+      841.8898
+    ],
+    [
+      595.2756,
+      841.8898
+    ],
+    [
+      595.2756,
+      841.8898
+    ]
+  ],
+  "pdf_bytes": 3669212,
+  "pdf_md5": "a4437e5dcdc9e314615cfd161f69448b",
+  "pdf_sha256": "ee12cd45406760f5651243614a5556f0d5b7b900a0b5600da9ae605092df04dd",
+  "notes_characters": 2437,
+  "whats_new_characters": {
+    "vi": 619,
+    "en-US": 686
+  },
+  "source_commit": "144470202e534ad092667b02baf61b4403533568",
+  "app_working_tree_clean": true,
+  "visual_review": {
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "result": "All final PNGs inspected: no text clipping/overlap, Vietnamese glyphs correct. Source names masked as in build 40; no staging banners. Pencil and old in-match 1v1 confirmation are explicit schematics."
+  },
+  "build_40_preservation": {
+    "verified": true,
+    "protected_sha256": {
+      "outputs/app-review-1.0.2-2026-11-17/Review-Notes-1.0.2-40.txt": "82939c80c151e4bad0d139e66015a026459850415c35f4d48da942bf11d699f8",
+      "outputs/app-review-1.0.2-2026-11-17/pdf-provenance.json": "3f92c70d62b80c41bb94443da408b63fa3724c31887413f8d01a30f771f18e8b",
+      "outputs/app-review-1.0.2-2026-11-17/pdf-qa.json": "953295375081507b511da68163284da846e53f3d0ef9ebed20e40592fe4c1488",
+      "outputs/app-review-1.0.2-2026-11-17/api-checks.json": "9d090bb79dd075451574abf952233fa52ad34c4486616de549144ece8b192d8f",
+      "outputs/app-review-1.0.2-2026-11-17/source-checks.json": "c32c8a2cbedcf3c7886dd11411a63fe7c541ee5bdfd727ea9414aa094dd05f95",
+      "outputs/app-review-1.0.2-2026-11-17/privacy-check.json": "d415233ccb43f387576fa136048fcb9c44636adf233142b3f029175175b956c4",
+      "outputs/app-review-1.0.2-2026-11-17/PROMPT.md": "bc9aff3f36661380fadbbdc32d8c97d3610a8dc9a23c0c95ce30108225b0b208",
+      "output/pdf/Nham-Nhanh-1.0.2-40-Update-Review.pdf": "54e1ed6153a0b25c133de37a3660a4623b38eb2ee5e0d37331a4a4aafb8e25b1",
+      "outputs/app-review-1.0.2-2026-11-17/page-1.png": "3d14f73769d7ba51eb983a23cbfc17cac213323285e7cb41ad16b19717f034ca",
+      "outputs/app-review-1.0.2-2026-11-17/page-3.png": "01e3e61ca5db80761c7e158c3fa4e0c534bb0ba6ca52c51fe80b956fc16f124f",
+      "outputs/app-review-1.0.2-2026-11-17/page-2.png": "1f6cfb32a85d670a5f81fcc52a4206fbe4dd8cecf575696e141f58a664d09f36",
+      "outputs/app-review-1.0.2-2026-11-17/page-4.png": "1253a795c0916256206713b6501e773d49953f8fe11bb995f19eeb51042a9c63"
+    },
+    "readme_backup": "README-40.md",
+    "whats_new_backup": "whats-new-40.json",
+    "builder_backup": "build-guide-40.py",
+    "backup_sha256": {
+      "README-40.md": "4d940675774742c8ce0e02ebb90f0e9d968c416a4cebd4667d75927ec440f4a0",
+      "whats-new-40.json": "7630288fdf3421f5e9d60fb85a894676c95c99ee148cbf2c63e7fc95f685b582",
+      "build-guide-40.py": "f015bc8506436f6811216ed038a839e15e85055417f251bd9f19f6209c604e57"
+    }
+  },
+  "capture_limits": [
+    "No new screenshots",
+    "No binary-42 test in this task",
+    "No production gameplay or demo sign-in",
+    "No App Store Connect access; TestFlight status quoted from HANDOFF 03:58 VN only"
+  ],
+  "render": {
+    "tool": "pdftoppm",
+    "max_dimension_px": 1350,
+    "pages": [
+      {
+        "file": "page-42-1.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "b56c1a2a94ccc6143653a912f6f4ee56d47a5a5ce00a0605631876e380d4d376"
+      },
+      {
+        "file": "page-42-2.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "2418b8cac8cd5a1aafc36a2b5f0010669d456d2d92130ff96bb4848e6f1e13b2"
+      },
+      {
+        "file": "page-42-3.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "e2993e18c075c7126a9fb90112fefbc31c84d678704c62c50e0e9e531ed1a9e5"
+      },
+      {
+        "file": "page-42-4.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "db3e9f147049cf852279b5d9dd1c34cb6788dafcbc6170f6a93a1d0ce1e7be48"
+      },
+      {
+        "file": "page-42-5.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "4e26ad089b1e100c32e1be53376d99eda9d2788028448b28d6de033c0bdd3889"
+      }
+    ]
+  }
+}

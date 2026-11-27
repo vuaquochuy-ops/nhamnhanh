@@ -1,0 +1,4016 @@
+{
+  "asOfVn": "2026-10-23 16:48:22",
+  "forms": [
+    {
+      "id": "C1",
+      "title": "Cộng trong 20",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng hai số một chữ số",
+          "example": {
+            "q": "3 + 3",
+            "a": 6
+          },
+          "method": "Bù cho đủ 10, rồi cộng phần còn lại.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C1-60-v1",
+        "version": "blitz-b8-60-C1-v1",
+        "scope": "blitz/b8/C1",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 3120,
+        "targetMs": 1872,
+        "rawBenchmarkMs": 1872,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C1-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-C1-20261023",
+        "version": "2026-10-23-C1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C1",
+        "rawBenchmarkMs": 801.25,
+        "targetMs": 810,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 293
+      }
+    },
+    {
+      "id": "C2",
+      "title": "Cộng thêm số nhỏ",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Giữ chục, cộng đơn vị",
+          "example": {
+            "q": "11 + 2",
+            "a": 13
+          },
+          "method": "Giữ hàng chục, cộng thêm phần đơn vị.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C2-60-v1",
+        "version": "blitz-b8-60-C2-v1",
+        "scope": "blitz/b8/C2",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 3900,
+        "targetMs": 2340,
+        "rawBenchmarkMs": 2340,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C2-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-C2-20261023",
+        "version": "2026-10-23-C2-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C2",
+        "rawBenchmarkMs": 1292,
+        "targetMs": 1300,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 93,
+        "correctQuestions": 132
+      }
+    },
+    {
+      "id": "C3",
+      "title": "Cộng qua hàng chục",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "example": {
+            "q": "12 + 8",
+            "a": 20
+          },
+          "method": "Cộng cho tròn chục, rồi cộng phần còn lại.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "example": {
+            "q": "92 + 8",
+            "a": 100
+          },
+          "method": "Cộng cho tròn chục, rồi cộng phần còn lại.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C3-60-v1",
+        "version": "blitz-b8-60-C3-v1",
+        "scope": "blitz/b8/C3",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 4680,
+        "targetMs": 2808,
+        "rawBenchmarkMs": 2808,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C3-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-C3-20261023",
+        "version": "2026-10-23-C3-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C3",
+        "rawBenchmarkMs": 1768.75,
+        "targetMs": 1770,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 598
+      }
+    },
+    {
+      "id": "C4",
+      "title": "Trừ qua hàng chục",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Bớt qua một chục",
+          "example": {
+            "q": "21 − 2",
+            "a": 19
+          },
+          "method": "Bớt cho tròn chục, rồi bớt phần còn lại.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C4-60-v1",
+        "version": "blitz-b8-60-C4-v1",
+        "scope": "blitz/b8/C4",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 5200,
+        "targetMs": 3120,
+        "rawBenchmarkMs": 3120,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C4-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-C4-20261023",
+        "version": "2026-10-23-C4-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C4",
+        "rawBenchmarkMs": 2113,
+        "targetMs": 2120,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c4-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 83,
+        "correctQuestions": 120
+      }
+    },
+    {
+      "id": "C5",
+      "title": "Cộng hai số không nhớ",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng chục và đơn vị",
+          "example": {
+            "q": "11 + 11",
+            "a": 22
+          },
+          "method": "Cộng hàng chục trước, rồi cộng đơn vị.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C5-60-v1",
+        "version": "blitz-b8-60-C5-v1",
+        "scope": "blitz/b8/C5",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 5720,
+        "targetMs": 3432,
+        "rawBenchmarkMs": 3432,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C5-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-C5-20261023",
+        "version": "2026-10-23-C5-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C5",
+        "rawBenchmarkMs": 1999.25,
+        "targetMs": 2000,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 649
+      }
+    },
+    {
+      "id": "C5a",
+      "title": "Trừ hai số không mượn",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Trừ chục và đơn vị",
+          "example": {
+            "q": "32 − 11",
+            "a": 21
+          },
+          "method": "Trừ hàng chục trước, rồi trừ đơn vị.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C5a-60-v1",
+        "version": "blitz-b8-60-C5a-v1",
+        "scope": "blitz/b8/C5a",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 6500,
+        "targetMs": 3900,
+        "rawBenchmarkMs": 3900,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C5a-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-C5a-20261023",
+        "version": "2026-10-23-C5a-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C5a",
+        "rawBenchmarkMs": 2056.107142857143,
+        "targetMs": 2060,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 118,
+        "correctQuestions": 392
+      }
+    },
+    {
+      "id": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng có nhớ",
+          "example": {
+            "q": "11 + 19",
+            "a": 30
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C5b-60-v1",
+        "version": "blitz-b8-60-C5b-v1",
+        "scope": "blitz/b8/C5b",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7280,
+        "targetMs": 4368,
+        "rawBenchmarkMs": 4368,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C5b-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-C5b-20261023",
+        "version": "2026-10-23-C5b-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C5b",
+        "rawBenchmarkMs": 2493,
+        "targetMs": 2500,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5b-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 73,
+        "correctQuestions": 181
+      }
+    },
+    {
+      "id": "C6",
+      "title": "Cộng hai số có nhớ",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "example": {
+            "q": "11 + 19",
+            "a": 30
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "example": {
+            "q": "11 + 89",
+            "a": 100
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C6-60-v1",
+        "version": "blitz-b8-60-C6-v1",
+        "scope": "blitz/b8/C6",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7800,
+        "targetMs": 4680,
+        "rawBenchmarkMs": 4680,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C6-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 2,
+        "id": "sprint-tier2-C6-20261023",
+        "version": "2026-10-23-C6-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C6",
+        "rawBenchmarkMs": 2917.583333333333,
+        "targetMs": 2920,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 336
+      }
+    },
+    {
+      "id": "C7",
+      "title": "Trừ hai số có mượn",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Trừ có mượn",
+          "example": {
+            "q": "31 − 12",
+            "a": 19
+          },
+          "method": "Trừ phần chục, rồi bớt phần đơn vị.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C7-60-v1",
+        "version": "blitz-b8-60-C7-v1",
+        "scope": "blitz/b8/C7",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 8320,
+        "targetMs": 4992,
+        "rawBenchmarkMs": 4992,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C7-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 3,
+        "id": "sprint-tier3-C7-20261023",
+        "version": "2026-10-23-C7-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C7",
+        "rawBenchmarkMs": 2628,
+        "targetMs": 2630,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c7-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 54
+      }
+    },
+    {
+      "id": "C8",
+      "title": "Cộng qua hàng trăm",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng chưa qua trăm",
+          "example": {
+            "q": "101 + 19",
+            "a": 120
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Cộng qua trăm",
+          "example": {
+            "q": "268 + 57",
+            "a": 325
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C8-60-v1",
+        "version": "blitz-b8-60-C8-v1",
+        "scope": "blitz/b8/C8",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 10400,
+        "targetMs": 6240,
+        "rawBenchmarkMs": 6240,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C8-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 4,
+        "id": "sprint-tier4-C8",
+        "version": "2026-10-21-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C8",
+        "rawBenchmarkMs": 3667.25,
+        "targetMs": 3670,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c8-1-2-1-4-v1",
+        "source": "sprint-benchmark-validation-2026-10-21.json",
+        "sourceHash": "e3be3360790ae963c4403dbc42fba9c7ed6b2abaf7aebf54471f5955ff38e3a9",
+        "snapshotAt": "2026-10-21T00:46:18+07:00",
+        "profiles": 9,
+        "correctQuestions": 36
+      }
+    },
+    {
+      "id": "C9",
+      "title": "Trừ qua hàng trăm",
+      "newForm": false,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Trừ chưa qua trăm",
+          "example": {
+            "q": "121 − 12",
+            "a": 109
+          },
+          "method": "Trừ phần chục trước, rồi trừ phần đơn vị.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Trừ qua trăm",
+          "example": {
+            "q": "100 − 11",
+            "a": 89
+          },
+          "method": "Trừ phần chục trước, rồi trừ phần đơn vị.",
+          "types": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C9-60-v1",
+        "version": "blitz-b8-60-C9-v1",
+        "scope": "blitz/b8/C9",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 10920,
+        "targetMs": 6552,
+        "rawBenchmarkMs": 6552,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C9-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 5,
+        "id": "sprint-tier5-C9-20261023",
+        "version": "2026-10-23-C9-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/C9",
+        "rawBenchmarkMs": 3897.5,
+        "targetMs": 3900,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c9-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 20
+      }
+    },
+    {
+      "id": "M1",
+      "title": "Bảng nhân 2–5",
+      "newForm": false,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4, 5",
+          "example": {
+            "q": "2 × 2",
+            "a": 4
+          },
+          "method": "Nhân 2 là gấp đôi; nhân 3 là gấp đôi rồi cộng thêm; nhân 4 là gấp đôi hai lần; nhân 5 là lấy nửa của nhân 10.",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M1-60-v1",
+        "version": "blitz-b8-60-M1-v1",
+        "scope": "blitz/b8/M1",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 3120,
+        "targetMs": 1872,
+        "rawBenchmarkMs": 1872,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M1-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-M1-20261023",
+        "version": "2026-10-23-M1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M1",
+        "rawBenchmarkMs": 813.5,
+        "targetMs": 820,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 293
+      }
+    },
+    {
+      "id": "M2",
+      "title": "Bảng nhân 6–9",
+      "newForm": false,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 6, 7, 8, 9",
+          "example": {
+            "q": "3 × 6",
+            "a": 18
+          },
+          "method": "Nhân 6 là nhân 5 rồi cộng thêm; nhân 7 là nhân 5 cộng nhân 2; nhân 8 là gấp đôi ba lần; nhân 9 là nhân 10 rồi bớt đi một lần.",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M2-60-v1",
+        "version": "blitz-b8-60-M2-v1",
+        "scope": "blitz/b8/M2",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 4160,
+        "targetMs": 2496,
+        "rawBenchmarkMs": 2496,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M2-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-M2-20261023",
+        "version": "2026-10-23-M2-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M2",
+        "rawBenchmarkMs": 1297.5,
+        "targetMs": 1300,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 314
+      }
+    },
+    {
+      "id": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "newForm": false,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4",
+          "example": {
+            "q": "11 × 2",
+            "a": 22
+          },
+          "method": "Nhân phần chục và phần đơn vị, rồi cộng hai kết quả đúng giá trị hàng.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M3-60-v1",
+        "version": "blitz-b8-60-M3-v1",
+        "scope": "blitz/b8/M3",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 5720,
+        "targetMs": 3432,
+        "rawBenchmarkMs": 3432,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M3-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-M3-20261023",
+        "version": "2026-10-23-M3-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M3",
+        "rawBenchmarkMs": 1491,
+        "targetMs": 1500,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 636
+      }
+    },
+    {
+      "id": "M4",
+      "title": "Nhân 11",
+      "newForm": false,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân 11 không nhớ",
+          "example": {
+            "q": "23 × 11",
+            "a": 253
+          },
+          "method": "Nhân với 10, rồi cộng thêm chính số đó.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Nhân 11 có nhớ",
+          "example": {
+            "q": "19 × 11",
+            "a": 209
+          },
+          "method": "Nhân với 10, rồi cộng thêm chính số đó.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M4-60-v1",
+        "version": "blitz-b8-60-M4-v1",
+        "scope": "blitz/b8/M4",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 6500,
+        "targetMs": 3900,
+        "rawBenchmarkMs": 3900,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M4-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-M4-20261023",
+        "version": "2026-10-23-M4-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M4",
+        "rawBenchmarkMs": 2632.5,
+        "targetMs": 2640,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m4-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 112,
+        "correctQuestions": 360
+      }
+    },
+    {
+      "id": "M4a",
+      "title": "Nhân số nhỏ với 3 hoặc 4",
+      "newForm": false,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 3 hoặc 4",
+          "example": {
+            "q": "14 × 3",
+            "a": 42
+          },
+          "method": "Tách hàng chục và đơn vị để nhân.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M4a-60-v1",
+        "version": "blitz-b8-60-M4a-v1",
+        "scope": "blitz/b8/M4a",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7280,
+        "targetMs": 4368,
+        "rawBenchmarkMs": 4368,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M4a-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-M4a-20261023",
+        "version": "2026-10-23-M4a-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M4a",
+        "rawBenchmarkMs": 2933.5,
+        "targetMs": 2940,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m4a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 73,
+        "correctQuestions": 176
+      }
+    },
+    {
+      "id": "M5",
+      "title": "Nhân 25 và nhân 5",
+      "newForm": false,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "25-A",
+          "title": "Nhân 25 thuận tính",
+          "example": {
+            "q": "40 × 25",
+            "a": 1000
+          },
+          "method": "Chia đôi hai lần rồi nhân 100.",
+          "types": [
+            "25-A1",
+            "25-A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "25-B",
+          "title": "Nhân 25 với số còn lại",
+          "example": {
+            "q": "44 × 25",
+            "a": 1100
+          },
+          "method": "Chia đôi hai lần rồi nhân 100.",
+          "types": [
+            "25-B1",
+            "25-B2",
+            "25-B3"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "5-A",
+          "title": "Nhân 5 thuận tính",
+          "example": {
+            "q": "200 × 5",
+            "a": 1000
+          },
+          "method": "Chia đôi rồi nhân 10.",
+          "types": [
+            "5-A1"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "5-B",
+          "title": "Nhân 5 với số còn lại",
+          "example": {
+            "q": "102 × 5",
+            "a": 510
+          },
+          "method": "Chia đôi rồi nhân 10.",
+          "types": [
+            "5-B1",
+            "5-B2",
+            "5-B3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M5-60-v1",
+        "version": "blitz-b8-60-M5-v1",
+        "scope": "blitz/b8/M5",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7800,
+        "targetMs": 4680,
+        "rawBenchmarkMs": 4680,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M5-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 4,
+        "id": "sprint-tier4-M5-20261023",
+        "version": "2026-10-23-M5-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/M5",
+        "rawBenchmarkMs": 3513.25,
+        "targetMs": 3520,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      }
+    },
+    {
+      "id": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "newForm": false,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân và giữ số nhớ",
+          "example": {
+            "q": "13 × 4",
+            "a": 52
+          },
+          "method": "Nhân phần chục và phần đơn vị, rồi cộng lại.",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M6-60-v1",
+        "version": "blitz-b8-60-M6-v1",
+        "scope": "blitz/b8/M6",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 8320,
+        "targetMs": 4992,
+        "rawBenchmarkMs": 4992,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M6-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 3,
+        "id": "sprint-tier3-M6-20261023",
+        "version": "2026-10-23-M6-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/M6",
+        "rawBenchmarkMs": 4214,
+        "targetMs": 4220,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 54
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Chia cho 2–5",
+      "newForm": false,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 2–5",
+          "example": {
+            "q": "6 ÷ 2",
+            "a": 3
+          },
+          "method": "Dùng phép nhân ngược để tìm thương.",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D1-60-v1",
+        "version": "blitz-b8-60-D1-v1",
+        "scope": "blitz/b8/D1",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 3900,
+        "targetMs": 2340,
+        "rawBenchmarkMs": 2340,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D1-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-D1-20261023",
+        "version": "2026-10-23-D1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/D1",
+        "rawBenchmarkMs": 966.75,
+        "targetMs": 970,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "d1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 98,
+        "correctQuestions": 142
+      }
+    },
+    {
+      "id": "D2",
+      "title": "Chia cho 6–9",
+      "newForm": false,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 6–9",
+          "example": {
+            "q": "18 ÷ 6",
+            "a": 3
+          },
+          "method": "Dùng phép nhân ngược để tìm thương.",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D2-60-v1",
+        "version": "blitz-b8-60-D2-v1",
+        "scope": "blitz/b8/D2",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 5200,
+        "targetMs": 3120,
+        "rawBenchmarkMs": 3120,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D2-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-D2-20261023",
+        "version": "2026-10-23-D2-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/D2",
+        "rawBenchmarkMs": 1260,
+        "targetMs": 1260,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "d2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 82,
+        "correctQuestions": 126
+      }
+    },
+    {
+      "id": "P1",
+      "title": "10% và 50%",
+      "newForm": false,
+      "group": "% & phân số",
+      "stages": [
+        {
+          "id": "10-A",
+          "title": "Tìm 10%",
+          "example": {
+            "q": "10% của 30",
+            "a": 3
+          },
+          "method": "10% là một phần mười: chia số đó cho 10.",
+          "types": [
+            "10-A1",
+            "10-A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "50-A",
+          "title": "50% thuận tính",
+          "example": {
+            "q": "50% của 20",
+            "a": 10
+          },
+          "method": "50% là một nửa: chia số đó cho 2.",
+          "types": [
+            "50-A1",
+            "50-A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "50-B",
+          "title": "50% với số còn lại",
+          "example": {
+            "q": "50% của 30",
+            "a": 15
+          },
+          "method": "50% là một nửa: chia số đó cho 2.",
+          "types": [
+            "50-B1",
+            "50-B2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-P1-60-v1",
+        "version": "blitz-b8-60-P1-v1",
+        "scope": "blitz/b8/P1",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 5200,
+        "targetMs": 3120,
+        "rawBenchmarkMs": 3120,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "P1-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-P1-20261023",
+        "version": "2026-10-23-P1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/P1",
+        "rawBenchmarkMs": 1642.5,
+        "targetMs": 1650,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "p1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 84,
+        "correctQuestions": 124
+      }
+    },
+    {
+      "id": "P2",
+      "title": "Phần trăm",
+      "newForm": false,
+      "group": "% & phân số",
+      "stages": [
+        {
+          "id": "S1",
+          "title": "25% thuận tính",
+          "example": {
+            "q": "25% của 40",
+            "a": 10
+          },
+          "method": "Chia số đó cho 4. Có thể chia đôi hai lần.",
+          "types": [
+            "S1.1",
+            "S1.2",
+            "S1.3",
+            "S1.4"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "S2",
+          "title": "25% với các số còn lại",
+          "example": {
+            "q": "25% của 44",
+            "a": 11
+          },
+          "method": "Chia đôi hai lần, giữ kết quả lần chia đầu.",
+          "types": [
+            "S2.1",
+            "S2.2",
+            "S2.3",
+            "S2.4"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "S3",
+          "title": "75% thuận tính",
+          "example": {
+            "q": "75% của 40",
+            "a": 30
+          },
+          "method": "Tìm 25% trước, rồi nhân kết quả với 3.",
+          "types": [
+            "S3.1",
+            "S3.2",
+            "S3.3",
+            "S3.4"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "S4",
+          "title": "75% với các số còn lại",
+          "example": {
+            "q": "75% của 268",
+            "a": 201
+          },
+          "method": "Tìm 25% trước, rồi nhân kết quả với 3.",
+          "types": [
+            "S4.1",
+            "S4.2",
+            "S4.3",
+            "S4.4",
+            "S4.5",
+            "S4.6"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "S5",
+          "title": "20% số tận cùng 0",
+          "example": {
+            "q": "20% của 20",
+            "a": 4
+          },
+          "method": "Tìm 10% rồi nhân kết quả với 2.",
+          "types": [
+            "S5.1",
+            "S5.2",
+            "S5.3",
+            "S5.4",
+            "S5.5",
+            "S5.6"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "S6",
+          "title": "20% số tận cùng 5",
+          "example": {
+            "q": "20% của 25",
+            "a": 5
+          },
+          "method": "Gấp đôi số đó, rồi chia cho 10.",
+          "types": [
+            "S6.1",
+            "S6.2",
+            "S6.3",
+            "S6.4",
+            "S6.5",
+            "S6.6"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "mixed",
+          "title": "Trộn các tỷ lệ",
+          "example": {
+            "q": "25% · 75% · 20%",
+            "a": null
+          },
+          "method": "Trộn 25%, 75% và 20%. Tự nhẩm cả câu.",
+          "types": [],
+          "kind": "fixed_batch"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-P2-60-v1",
+        "version": "blitz-b8-60-P2-v1",
+        "scope": "blitz/b8/P2",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7800,
+        "targetMs": 4680,
+        "rawBenchmarkMs": 4680,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "P2-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 4,
+        "id": "sprint-tier4-P2",
+        "version": "2026-10-21-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/P2",
+        "rawBenchmarkMs": 3337.5000000000005,
+        "targetMs": 3340,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "p2-8-3-3-2-20261023-v1",
+        "source": "percentage-practice-benchmark-check-2026-10-21.json",
+        "sourceHash": "8a832f3c1c35e82837e8e0694e249710c89bd4f534966162f8d9be50a12321a9",
+        "snapshotAt": "2026-10-21T12:45:19+07:00",
+        "profiles": 9,
+        "correctQuestions": 36
+      }
+    },
+    {
+      "id": "P3",
+      "title": "Phân số của một số",
+      "newForm": false,
+      "group": "% & phân số",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm phân số của một số",
+          "example": {
+            "q": "2/3 của 36",
+            "a": 24
+          },
+          "method": "Chia cho mẫu số, rồi nhân với tử số.",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-P3-60-v1",
+        "version": "blitz-b8-60-P3-v1",
+        "scope": "blitz/b8/P3",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 9100,
+        "targetMs": 5460,
+        "rawBenchmarkMs": 5460,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "P3-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 5,
+        "id": "sprint-tier5-P3-20261023",
+        "version": "2026-10-23-P3-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/P3",
+        "rawBenchmarkMs": 3347.25,
+        "targetMs": 3350,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "p3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 20
+      }
+    },
+    {
+      "id": "S1",
+      "title": "Bình phương 3–12",
+      "newForm": false,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Bình phương từ 3 đến 12",
+          "example": {
+            "q": "3²",
+            "a": 9
+          },
+          "method": "Nhân số đó với chính nó.",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-S1-60-v1",
+        "version": "blitz-b8-60-S1-v1",
+        "scope": "blitz/b8/S1",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 3900,
+        "targetMs": 2340,
+        "rawBenchmarkMs": 2340,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S1-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 1,
+        "id": "sprint-tier1-S1-20261023",
+        "version": "2026-10-23-S1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/S1",
+        "rawBenchmarkMs": 1383,
+        "targetMs": 1390,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "s1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 11,
+        "correctQuestions": 15
+      }
+    },
+    {
+      "id": "S2",
+      "title": "Căn bậc hai",
+      "newForm": false,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Căn bậc hai của số chính phương",
+          "example": {
+            "q": "√36",
+            "a": 6
+          },
+          "method": "Tìm số nhân với chính nó ra số đã cho.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "mixed",
+          "title": "Bộ trộn 8 căn bậc hai",
+          "example": {
+            "q": "√169",
+            "a": 13
+          },
+          "method": "Tìm số không âm có bình phương bằng số dưới dấu căn.",
+          "types": [],
+          "kind": "fixed_batch"
+        }
+      ],
+      "blitzBenchmark": {
+        "contentLabel": "8 căn: √36 đến √169",
+        "targetNotes": "√36…√144: dưới 3,90 giây; √169: dưới 7,80 giây.",
+        "questionTargets": {
+          "√36": {
+            "skill": "S2",
+            "budgetMs": 6500,
+            "targetMs": 3900
+          },
+          "√49": {
+            "skill": "S2",
+            "budgetMs": 6500,
+            "targetMs": 3900
+          },
+          "√64": {
+            "skill": "S2",
+            "budgetMs": 6500,
+            "targetMs": 3900
+          },
+          "√81": {
+            "skill": "S2",
+            "budgetMs": 6500,
+            "targetMs": 3900
+          },
+          "√100": {
+            "skill": "S2",
+            "budgetMs": 6500,
+            "targetMs": 3900
+          },
+          "√121": {
+            "skill": "S2",
+            "budgetMs": 6500,
+            "targetMs": 3900
+          },
+          "√144": {
+            "skill": "S2",
+            "budgetMs": 6500,
+            "targetMs": 3900
+          },
+          "√169": {
+            "skill": "S6",
+            "budgetMs": 13000,
+            "targetMs": 7800
+          }
+        },
+        "id": "blitz-b8-S2-60-roots6-13",
+        "version": "blitz-b8-60-S2-roots6-13",
+        "scope": "blitz/b8/S2/roots6-13",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 6500,
+        "targetMs": 3900,
+        "rawBenchmarkMs": 3900,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S2-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X1",
+      "title": "Tìm số thiếu trong phép cộng",
+      "newForm": false,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm số hạng còn thiếu",
+          "example": {
+            "q": "? + 3 = 10",
+            "a": 7
+          },
+          "method": "Lấy tổng trừ đi số hạng đã biết.",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X1-60-v1",
+        "version": "blitz-b8-60-X1-v1",
+        "scope": "blitz/b8/X1",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 3900,
+        "targetMs": 2340,
+        "rawBenchmarkMs": 2340,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X1-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X2",
+      "title": "Nhân trước, cộng trừ sau",
+      "newForm": false,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Phép nhân rồi phép cộng",
+          "example": {
+            "q": "5 + 3 × 4",
+            "a": 17
+          },
+          "method": "Tính phép nhân trước, rồi cộng hoặc trừ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Phép nhân rồi phép trừ",
+          "example": {
+            "q": "13 − 3 × 4",
+            "a": 1
+          },
+          "method": "Tính phép nhân trước, rồi cộng hoặc trừ.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X2-60-v1",
+        "version": "blitz-b8-60-X2-v1",
+        "scope": "blitz/b8/X2",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7800,
+        "targetMs": 4680,
+        "rawBenchmarkMs": 4680,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X2-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 3,
+        "id": "sprint-tier3-X2-20261023",
+        "version": "2026-10-23-X2-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/X2",
+        "rawBenchmarkMs": 2710,
+        "targetMs": 2710,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "x2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 108
+      }
+    },
+    {
+      "id": "X3",
+      "title": "Tìm số thiếu với hai chữ số",
+      "newForm": false,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm số thiếu, không mượn",
+          "example": {
+            "q": "11 + ? = 22",
+            "a": 11
+          },
+          "method": "Lấy tổng trừ đi số hạng đã biết.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Tìm số thiếu, có mượn",
+          "example": {
+            "q": "11 + ? = 30",
+            "a": 19
+          },
+          "method": "Lấy tổng trừ đi số hạng đã biết.",
+          "types": [
+            "B1",
+            "B2",
+            "B3"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X3-60-v1",
+        "version": "blitz-b8-60-X3-v1",
+        "scope": "blitz/b8/X3",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7800,
+        "targetMs": 4680,
+        "rawBenchmarkMs": 4680,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X3-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 2,
+        "id": "sprint-tier2-X3-20261023",
+        "version": "2026-10-23-X3-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/X3",
+        "rawBenchmarkMs": 3280.625,
+        "targetMs": 3290,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "x3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 224
+      }
+    },
+    {
+      "id": "X5",
+      "title": "Biểu thức có ngoặc",
+      "newForm": false,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tính trong ngoặc, không nhớ",
+          "example": {
+            "q": "(5 + 10) × 3",
+            "a": 45
+          },
+          "method": "Tính trong ngoặc trước, rồi nhân.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types"
+        },
+        {
+          "id": "B",
+          "title": "Tính trong ngoặc và nhân",
+          "example": {
+            "q": "(5 + 15) × 3",
+            "a": 60
+          },
+          "method": "Tính trong ngoặc trước, rồi nhân.",
+          "types": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ],
+          "kind": "distinct_types"
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X5-60-v1",
+        "version": "blitz-b8-60-X5-v1",
+        "scope": "blitz/b8/X5",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 10400,
+        "targetMs": 6240,
+        "rawBenchmarkMs": 6240,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X5-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": {
+        "tier": 5,
+        "id": "sprint-tier5-X5-20261023",
+        "version": "2026-10-23-X5-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/X5",
+        "rawBenchmarkMs": 3288.75,
+        "targetMs": 3290,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "x5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 20
+      }
+    },
+    {
+      "id": "C9a",
+      "title": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "newForm": true,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhớ đơn vị làm qua trăm",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "735 + 65",
+            "a": 800
+          }
+        },
+        {
+          "id": "B",
+          "title": "Nhớ cả đơn vị và hàng chục",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "881 + 39",
+            "a": 920
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C9a-60-v1",
+        "version": "blitz-b8-60-C9a-v1",
+        "scope": "blitz/b8/C9a",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 11700,
+        "targetMs": 7020,
+        "rawBenchmarkMs": 7020,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C9a-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "C10",
+      "title": "3 chữ số + 3 chữ số, có nhớ",
+      "newForm": true,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng ba chữ số, kết quả dưới nghìn",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "249 + 713",
+            "a": 962
+          }
+        },
+        {
+          "id": "B",
+          "title": "Cộng qua một nghìn",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "491 + 689",
+            "a": 1180
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C10-60-v1",
+        "version": "blitz-b8-60-C10-v1",
+        "scope": "blitz/b8/C10",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 13000,
+        "targetMs": 7800,
+        "rawBenchmarkMs": 7800,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C10-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "C11",
+      "title": "3 chữ số − 3 chữ số, có mượn",
+      "newForm": true,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Mượn ở hàng đơn vị",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "485 − 267",
+            "a": 218
+          }
+        },
+        {
+          "id": "B",
+          "title": "Mượn qua hàng trăm",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "800 − 747",
+            "a": 53
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C11-60-v1",
+        "version": "blitz-b8-60-C11-v1",
+        "scope": "blitz/b8/C11",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 14300,
+        "targetMs": 8580,
+        "rawBenchmarkMs": 8580,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C11-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "newForm": true,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng số bốn chữ số với ba chữ số",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "8562 + 508",
+            "a": 9070
+          }
+        },
+        {
+          "id": "B",
+          "title": "Cộng rồi trừ trong chuỗi ba số",
+          "method": "Cộng hai số đầu, giữ tổng rồi trừ số cuối.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "327 + 200 − 388",
+            "a": 139
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C12-60-v1",
+        "version": "blitz-b8-60-C12-v1",
+        "scope": "blitz/b8/C12",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 16900,
+        "targetMs": 10140,
+        "rawBenchmarkMs": 10140,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C12-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "newForm": true,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng hai số bốn chữ số",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "4627 + 4767",
+            "a": 9394
+          }
+        },
+        {
+          "id": "B",
+          "title": "Kết quả qua mười nghìn",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "4994 + 5967",
+            "a": 10961
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C13-60-v1",
+        "version": "blitz-b8-60-C13-v1",
+        "scope": "blitz/b8/C13",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 19500,
+        "targetMs": 11700,
+        "rawBenchmarkMs": 11700,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C13-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "newForm": true,
+      "group": "Cộng & trừ",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Trừ bốn chữ số, không mượn tiếp ở chục",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "9670 − 3024",
+            "a": 6646
+          }
+        },
+        {
+          "id": "B",
+          "title": "Trừ có mượn qua nhiều hàng",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "7901 − 5054",
+            "a": 2847
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-C14-60-v1",
+        "version": "blitz-b8-60-C14-v1",
+        "scope": "blitz/b8/C14",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 20800,
+        "targetMs": 12480,
+        "rawBenchmarkMs": 12480,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "C14-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "M7",
+      "title": "12–19 × 12–19",
+      "newForm": true,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân các số 12–19, tổng đơn vị nhỏ",
+          "method": "Lấy 100, thêm mười lần tổng hai đơn vị, rồi thêm tích hai đơn vị.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "12 × 12",
+            "a": 144
+          }
+        },
+        {
+          "id": "B",
+          "title": "Nhân các số 12–19, tổng đơn vị lớn",
+          "method": "Vẫn giữ ba phần: 100, mười lần tổng đơn vị và tích đơn vị; cộng thay vì ghép chữ số.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "19 × 19",
+            "a": 361
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M7-60-v1",
+        "version": "blitz-b8-60-M7-v1",
+        "scope": "blitz/b8/M7",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 11700,
+        "targetMs": 7020,
+        "rawBenchmarkMs": 7020,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M7-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "M8",
+      "title": "Số gần 100",
+      "newForm": true,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Hai số cùng phía của 100",
+          "method": "Dùng 100 làm mốc, cộng hoặc trừ các phần chênh lệch rồi ghép tích nhỏ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "98 × 94",
+            "a": 9212
+          }
+        },
+        {
+          "id": "B",
+          "title": "Một số dưới và một số trên 100",
+          "method": "Nhân phần mốc 100 rồi trừ tích hai phần chênh lệch.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "91 × 105",
+            "a": 9555
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M8-60-v1",
+        "version": "blitz-b8-60-M8-v1",
+        "scope": "blitz/b8/M8",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 13000,
+        "targetMs": 7800,
+        "rawBenchmarkMs": 7800,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M8-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "newForm": true,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân ba chữ số, đơn vị chưa cần nhớ",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "790 × 5",
+            "a": 3950
+          }
+        },
+        {
+          "id": "B",
+          "title": "Nhân ba chữ số có nhớ từ đơn vị",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "233 × 4",
+            "a": 932
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M9-60-v1",
+        "version": "blitz-b8-60-M9-v1",
+        "scope": "blitz/b8/M9",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 14300,
+        "targetMs": 8580,
+        "rawBenchmarkMs": 8580,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M9-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "M10",
+      "title": "2 chữ số × 2 chữ số tổng quát",
+      "newForm": true,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân hai chữ số bằng hai tích phần",
+          "method": "Tách thừa số thứ hai thành chục và đơn vị, nhân riêng rồi cộng.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "27 × 73",
+            "a": 1971
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M10-60-v1",
+        "version": "blitz-b8-60-M10-v1",
+        "scope": "blitz/b8/M10",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 18200,
+        "targetMs": 10920,
+        "rawBenchmarkMs": 10920,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M10-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "M11",
+      "title": "2 chữ số lớn × 2 chữ số lớn",
+      "newForm": true,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân hai số lớn có hai chữ số",
+          "method": "Tách thừa số thứ hai thành chục và đơn vị; không ghép hai tích như chuỗi chữ số.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "84 × 62",
+            "a": 5208
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M11-60-v1",
+        "version": "blitz-b8-60-M11-v1",
+        "scope": "blitz/b8/M11",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 20800,
+        "targetMs": 12480,
+        "rawBenchmarkMs": 12480,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M11-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "M12",
+      "title": "3 chữ số × 2 chữ số",
+      "newForm": true,
+      "group": "Nhân",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Ba chữ số nhỏ nhân hai chữ số",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "435 × 29",
+            "a": 12615
+          }
+        },
+        {
+          "id": "B",
+          "title": "Ba chữ số lớn nhân hai chữ số",
+          "method": "Tách theo giá trị hàng, tính từng phần rồi ghép kết quả. Giữ kết quả trung gian khi có nhớ.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "732 × 18",
+            "a": 13176
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-M12-60-v1",
+        "version": "blitz-b8-60-M12-v1",
+        "scope": "blitz/b8/M12",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 28600,
+        "targetMs": 17160,
+        "rawBenchmarkMs": 17160,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "M12-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "D3",
+      "title": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "newForm": true,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm số dư khi chia cho 3–5",
+          "method": "Tìm bội lớn nhất của số chia không vượt số bị chia, rồi lấy phần còn lại.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "Dư của 73 ÷ 3",
+            "a": 1
+          }
+        },
+        {
+          "id": "B",
+          "title": "Tìm số dư khi chia cho 6–9",
+          "method": "Số dư bằng số bị chia trừ bội vừa tìm; luôn nhỏ hơn số chia.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "Dư của 73 ÷ 8",
+            "a": 1
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D3-60-v1",
+        "version": "blitz-b8-60-D3-v1",
+        "scope": "blitz/b8/D3",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 7800,
+        "targetMs": 4680,
+        "rawBenchmarkMs": 4680,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D3-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "D4",
+      "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "newForm": true,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia được thương 13–19",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "52 ÷ 4",
+            "a": 13
+          }
+        },
+        {
+          "id": "B",
+          "title": "Chia được thương 21–29",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "72 ÷ 3",
+            "a": 24
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D4-60-v1",
+        "version": "blitz-b8-60-D4-v1",
+        "scope": "blitz/b8/D4",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 9100,
+        "targetMs": 5460,
+        "rawBenchmarkMs": 5460,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D4-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "newForm": true,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia được thương 31–49",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "176 ÷ 4",
+            "a": 44
+          }
+        },
+        {
+          "id": "B",
+          "title": "Chia được thương 51–79",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "252 ÷ 4",
+            "a": 63
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D4a-60-v1",
+        "version": "blitz-b8-60-D4a-v1",
+        "scope": "blitz/b8/D4a",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 11700,
+        "targetMs": 7020,
+        "rawBenchmarkMs": 7020,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D4a-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "newForm": true,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia ba chữ số, thương hai chữ số",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "225 ÷ 5",
+            "a": 45
+          }
+        },
+        {
+          "id": "B",
+          "title": "Chia ba chữ số, thương ba chữ số",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "651 ÷ 3",
+            "a": 217
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D5-60-v1",
+        "version": "blitz-b8-60-D5-v1",
+        "scope": "blitz/b8/D5",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 13000,
+        "targetMs": 7800,
+        "rawBenchmarkMs": 7800,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D5-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "newForm": true,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia cho số 11–19",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "225 ÷ 15",
+            "a": 15
+          }
+        },
+        {
+          "id": "B",
+          "title": "Chia cho số 20–29",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "351 ÷ 27",
+            "a": 13
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D6-60-v1",
+        "version": "blitz-b8-60-D6-v1",
+        "scope": "blitz/b8/D6",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 18200,
+        "targetMs": 10920,
+        "rawBenchmarkMs": 10920,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D6-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "newForm": true,
+      "group": "Chia",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia bốn chữ số, thương dưới 50",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "1125 ÷ 25",
+            "a": 45
+          }
+        },
+        {
+          "id": "B",
+          "title": "Chia bốn chữ số, thương từ 50",
+          "method": "Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "1725 ÷ 23",
+            "a": 75
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-D7-60-v1",
+        "version": "blitz-b8-60-D7-v1",
+        "scope": "blitz/b8/D7",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 23400,
+        "targetMs": 14040,
+        "rawBenchmarkMs": 14040,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "D7-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "P4",
+      "title": "5%, 15%",
+      "newForm": true,
+      "group": "% & phân số",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tính 5%",
+          "method": "5% là một phần hai mươi: chia số ban đầu cho 20.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "5% của 60",
+            "a": 3
+          }
+        },
+        {
+          "id": "B",
+          "title": "Tính 15%",
+          "method": "Tìm 5% bằng cách chia 20, rồi nhân 3.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "15% của 40",
+            "a": 6
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-P4-60-v1",
+        "version": "blitz-b8-60-P4-v1",
+        "scope": "blitz/b8/P4",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 10400,
+        "targetMs": 6240,
+        "rawBenchmarkMs": 6240,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "P4-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "P5",
+      "title": "x% tuỳ ý",
+      "newForm": true,
+      "group": "% & phân số",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tỷ lệ từ 15% đến 45%",
+          "method": "Tìm 5% bằng cách chia 20. Tỷ lệ cần tìm có bao nhiêu phần 5% thì nhân bấy nhiêu.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "15% của 120",
+            "a": 18
+          }
+        },
+        {
+          "id": "B",
+          "title": "Tỷ lệ từ 50% đến 95%",
+          "method": "Giữ phần 5% đã tính, nhân số phần cần lấy; có thể đối chiếu với 100%.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "60% của 80",
+            "a": 48
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-P5-60-v1",
+        "version": "blitz-b8-60-P5-v1",
+        "scope": "blitz/b8/P5",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 15600,
+        "targetMs": 9360,
+        "rawBenchmarkMs": 9360,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "P5-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "P6",
+      "title": "Tăng/giảm x%",
+      "newForm": true,
+      "group": "% & phân số",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tăng một tỷ lệ phần trăm",
+          "method": "Tính phần tăng, rồi cộng vào số ban đầu.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "80 tăng 30%",
+            "a": 104
+          }
+        },
+        {
+          "id": "B",
+          "title": "Giảm một tỷ lệ phần trăm",
+          "method": "Tính phần giảm, rồi trừ khỏi số ban đầu.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "60 giảm 40%",
+            "a": 36
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-P6-60-v1",
+        "version": "blitz-b8-60-P6-v1",
+        "scope": "blitz/b8/P6",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 15600,
+        "targetMs": 9360,
+        "rawBenchmarkMs": 9360,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "P6-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "P7",
+      "title": "Tìm số gốc",
+      "newForm": true,
+      "group": "% & phân số",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm số gốc từ một phần đơn giản",
+          "method": "Đổi tỷ lệ sang phân số; chia phần đã cho theo tử, rồi nhân mẫu để tìm toàn bộ.",
+          "types": [
+            "A10",
+            "A20",
+            "A25",
+            "A50"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "10% của ? là 48",
+            "a": 480
+          }
+        },
+        {
+          "id": "B",
+          "title": "Tìm số gốc từ 40%, 60%, 75%",
+          "method": "40%=2/5, 60%=3/5, 75%=3/4: chia tử rồi nhân mẫu.",
+          "types": [
+            "B40",
+            "B60",
+            "B75"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "40% của ? là 232",
+            "a": 580
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-P7-60-v1",
+        "version": "blitz-b8-60-P7-v1",
+        "scope": "blitz/b8/P7",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 20800,
+        "targetMs": 12480,
+        "rawBenchmarkMs": 12480,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "P7-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "S3",
+      "title": "2^k, k từ 7 đến 11",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Lũy thừa 2⁷ đến 2¹¹",
+          "method": "Bắt đầu từ 2⁶=64, mỗi lần tăng số mũ thì gấp đôi kết quả. Giữ số mũ và kết quả sau mỗi lần.",
+          "types": [
+            "A1",
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "2⁸",
+            "a": 256
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "contentLabel": "5 lũy thừa của 2 + 3 bình phương nền",
+        "targetNotes": "5 lũy thừa: dưới 5,46 giây; 3², 4², 5²: dưới 2,34 giây.",
+        "questionTargets": {
+          "3²": {
+            "skill": "S1",
+            "budgetMs": 3900,
+            "targetMs": 2340
+          },
+          "4²": {
+            "skill": "S1",
+            "budgetMs": 3900,
+            "targetMs": 2340
+          },
+          "5²": {
+            "skill": "S1",
+            "budgetMs": 3900,
+            "targetMs": 2340
+          }
+        },
+        "id": "blitz-b8-S3-60-powers2-core5-foundation3",
+        "version": "blitz-b8-60-S3-powers2-core5-foundation3",
+        "scope": "blitz/b8/S3/powers2-core5-foundation3",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 9100,
+        "targetMs": 5460,
+        "rawBenchmarkMs": 5460,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S3-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "S4",
+      "title": "n², n từ 13 đến 25",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Bình phương 13–19",
+          "method": "Tách số thành chục và đơn vị. Bình phương bằng số đó nhân chính nó; cộng hai tích phần đúng giá trị hàng.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "16²",
+            "a": 256
+          }
+        },
+        {
+          "id": "B",
+          "title": "Bình phương 20–25",
+          "method": "Tách số thành chục và đơn vị. Bình phương bằng số đó nhân chính nó; cộng hai tích phần đúng giá trị hàng.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "23²",
+            "a": 529
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-S4-60-v1",
+        "version": "blitz-b8-60-S4-v1",
+        "scope": "blitz/b8/S4",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 10400,
+        "targetMs": 6240,
+        "rawBenchmarkMs": 6240,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S4-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "S5",
+      "title": "n³, n từ 3 đến 10",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Lập phương 3–5",
+          "method": "n³=n²×n: tìm bình phương rồi nhân thêm n, không nhân n với 3.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "4³",
+            "a": 64
+          }
+        },
+        {
+          "id": "B",
+          "title": "Lập phương 6–10",
+          "method": "Giữ bình phương vừa tính, nhân tiếp với chính số đó.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "7³",
+            "a": 343
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-S5-60-v1",
+        "version": "blitz-b8-60-S5-v1",
+        "scope": "blitz/b8/S5",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 10400,
+        "targetMs": 6240,
+        "rawBenchmarkMs": 6240,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S5-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "S6",
+      "title": "√ số chính phương ≤ 625",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Căn của các bình phương 13–19",
+          "method": "Tìm số không âm mà bình phương bằng số dưới dấu căn; dùng các bình phương đã biết để kiểm tra.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "√196",
+            "a": 14
+          }
+        },
+        {
+          "id": "B",
+          "title": "Căn của các bình phương 20–25",
+          "method": "Tìm số không âm mà bình phương bằng số dưới dấu căn; dùng các bình phương đã biết để kiểm tra.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "√484",
+            "a": 22
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-S6-60-v1",
+        "version": "blitz-b8-60-S6-v1",
+        "scope": "blitz/b8/S6",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 13000,
+        "targetMs": 7800,
+        "rawBenchmarkMs": 7800,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S6-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "S7",
+      "title": "n², n từ 26 đến 50",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Bình phương 26–39",
+          "method": "Tách số thành chục và đơn vị. Bình phương bằng số đó nhân chính nó; cộng hai tích phần đúng giá trị hàng.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "31²",
+            "a": 961
+          }
+        },
+        {
+          "id": "B",
+          "title": "Bình phương 40–50",
+          "method": "Tách số thành chục và đơn vị. Bình phương bằng số đó nhân chính nó; cộng hai tích phần đúng giá trị hàng.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "44²",
+            "a": 1936
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-S7-60-v1",
+        "version": "blitz-b8-60-S7-v1",
+        "scope": "blitz/b8/S7",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 18200,
+        "targetMs": 10920,
+        "rawBenchmarkMs": 10920,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S7-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "S8",
+      "title": "√ số chính phương ≤ 2500",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Căn của các bình phương 26–39",
+          "method": "Tìm số không âm mà bình phương bằng số dưới dấu căn; dùng các bình phương đã biết để kiểm tra.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "√729",
+            "a": 27
+          }
+        },
+        {
+          "id": "B",
+          "title": "Căn của các bình phương 40–50",
+          "method": "Tìm số không âm mà bình phương bằng số dưới dấu căn; dùng các bình phương đã biết để kiểm tra.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "√1849",
+            "a": 43
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-S8-60-v1",
+        "version": "blitz-b8-60-S8-v1",
+        "scope": "blitz/b8/S8",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 18200,
+        "targetMs": 10920,
+        "rawBenchmarkMs": 10920,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S8-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "square-A",
+          "title": "Bình phương 51–74",
+          "method": "Tách số thành chục và đơn vị. Bình phương bằng số đó nhân chính nó; cộng hai tích phần đúng giá trị hàng.",
+          "types": [
+            "A1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "64²",
+            "a": 4096
+          }
+        },
+        {
+          "id": "square-B",
+          "title": "Bình phương 75–99",
+          "method": "Tách số thành chục và đơn vị. Bình phương bằng số đó nhân chính nó; cộng hai tích phần đúng giá trị hàng.",
+          "types": [
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "95²",
+            "a": 9025
+          }
+        },
+        {
+          "id": "root-A",
+          "title": "Căn của các bình phương 51–74",
+          "method": "Tìm số không âm mà bình phương bằng số dưới dấu căn; dùng các bình phương đã biết để kiểm tra.",
+          "types": [
+            "B1"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "√5329",
+            "a": 73
+          }
+        },
+        {
+          "id": "root-B",
+          "title": "Căn của các bình phương 75–99",
+          "method": "Tìm số không âm mà bình phương bằng số dưới dấu căn; dùng các bình phương đã biết để kiểm tra.",
+          "types": [
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "√6724",
+            "a": 82
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-S9-60-v1",
+        "version": "blitz-b8-60-S9-v1",
+        "scope": "blitz/b8/S9",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 23400,
+        "targetMs": 14040,
+        "rawBenchmarkMs": 14040,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "S9-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X4",
+      "title": "Tìm ẩn nhân",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm thừa số trong phép nhân, số thiếu 12–19",
+          "method": "Lấy tích chia thừa số đã biết; vẫn phải tự chọn phép chia từ đề tìm ẩn.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "? × 4 = 60",
+            "a": 15
+          }
+        },
+        {
+          "id": "B",
+          "title": "Tìm thừa số, số thiếu 20–29",
+          "method": "Lấy tích chia thừa số đã biết. Tìm một bội tròn chục của số chia, trừ phần đã chia rồi chia phần còn lại; cộng hai phần thương.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "? × 3 = 84",
+            "a": 28
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X4-60-v1",
+        "version": "blitz-b8-60-X4-v1",
+        "scope": "blitz/b8/X4",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 9100,
+        "targetMs": 5460,
+        "rawBenchmarkMs": 5460,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X4-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Ngoặc chưa nhớ, rồi nhân và cộng/trừ",
+          "method": "Ngoặc trước, nhân tiếp, cuối cùng mới cộng hoặc trừ số ngoài ngoặc.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "(24 + 24) × 9 + 23",
+            "a": 455
+          }
+        },
+        {
+          "id": "B",
+          "title": "Ngoặc có nhớ, rồi nhân và cộng/trừ",
+          "method": "Giữ kết quả từng tầng; không cộng số cuối trước khi nhân.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "(29 + 17) × 4 + 25",
+            "a": 209
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X5a-60-v1",
+        "version": "blitz-b8-60-X5a-v1",
+        "scope": "blitz/b8/X5a",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 11700,
+        "targetMs": 7020,
+        "rawBenchmarkMs": 7020,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X5a-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X6",
+      "title": "Ba phép tính",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân và chia trước, rồi cộng",
+          "method": "Tính riêng tích và thương, giữ cả hai rồi cộng.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "8 × 4 + 10 ÷ 2",
+            "a": 37
+          }
+        },
+        {
+          "id": "B",
+          "title": "Nhân và chia trước, rồi trừ",
+          "method": "Tính riêng tích và thương, rồi lấy tích trừ thương.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "5 × 3 − 15 ÷ 3",
+            "a": 10
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X6-60-v1",
+        "version": "blitz-b8-60-X6-v1",
+        "scope": "blitz/b8/X6",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 15600,
+        "targetMs": 9360,
+        "rawBenchmarkMs": 9360,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X6-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X7",
+      "title": "Hiệu hai bình phương",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhận ra hiệu hai bình phương",
+          "method": "Hai số cách đều một số tròn chục: tích bằng bình phương số ở giữa trừ bình phương độ lệch.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "73 × 67",
+            "a": 4891
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X7-60-v1",
+        "version": "blitz-b8-60-X7-v1",
+        "scope": "blitz/b8/X7",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 16900,
+        "targetMs": 10140,
+        "rawBenchmarkMs": 10140,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X7-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Bình phương trừ căn",
+          "method": "Tính bình phương và căn riêng rồi trừ, không gộp số dưới dấu căn với số ngoài.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "9² − √64",
+            "a": 73
+          }
+        },
+        {
+          "id": "B",
+          "title": "Căn cộng bình phương rồi trừ",
+          "method": "Tính căn và bình phương trước, cộng hai kết quả rồi trừ số cuối.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "√64 + 8² − 7",
+            "a": 65
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X8-60-v1",
+        "version": "blitz-b8-60-X8-v1",
+        "scope": "blitz/b8/X8",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 18200,
+        "targetMs": 10920,
+        "rawBenchmarkMs": 10920,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X8-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "X9",
+      "title": "Nhiều tầng",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Căn trong ngoặc rồi nhân một chữ số",
+          "method": "Lấy căn, cộng trong ngoặc rồi nhân.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "(√169 + 3) × 7",
+            "a": 112
+          }
+        },
+        {
+          "id": "B",
+          "title": "Căn trong ngoặc rồi nhân hai chữ số",
+          "method": "Giữ kết quả ngoặc; tách phép nhân hai chữ số thành hai tích phần.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "(√169 + 6) × 10",
+            "a": 190
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-X9-60-v1",
+        "version": "blitz-b8-60-X9-v1",
+        "scope": "blitz/b8/X9",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 24700,
+        "targetMs": 14820,
+        "rawBenchmarkMs": 14820,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "X9-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    },
+    {
+      "id": "T1",
+      "title": "Chuỗi hai tầng",
+      "newForm": true,
+      "group": "Dạng khác",
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân 25 rồi cộng căn lớn",
+          "method": "Chia 4 rồi nhân 100, tính căn riêng, sau đó cộng.",
+          "types": [
+            "A1",
+            "A2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "48 × 25 + √1156",
+            "a": 1234
+          }
+        },
+        {
+          "id": "B",
+          "title": "Bình phương trừ một tích",
+          "method": "Tính bình phương và tích riêng, rồi trừ; giữ kết quả trung gian của cả hai nhánh.",
+          "types": [
+            "B1",
+            "B2"
+          ],
+          "kind": "distinct_types",
+          "example": {
+            "q": "34² − 26 × 24",
+            "a": 532
+          }
+        }
+      ],
+      "blitzBenchmark": {
+        "id": "blitz-b8-T1-60-v1",
+        "version": "blitz-b8-60-T1-v1",
+        "scope": "blitz/b8/T1",
+        "targetGame": "blitz",
+        "scoring": "per_question",
+        "budgetMs": 31200,
+        "targetMs": 18720,
+        "rawBenchmarkMs": 18720,
+        "total": 8,
+        "minCorrect": 7,
+        "blueprint": "T1-8-blitz-b8-v1",
+        "provisional": false,
+        "source": "engine/speed.ts:b8",
+        "sourceHash": "b8:2600d:min3000:strict60",
+        "snapshotAt": "rules-b8",
+        "profiles": 0,
+        "correctQuestions": 0
+      },
+      "sprintBenchmark": null
+    }
+  ]
+}

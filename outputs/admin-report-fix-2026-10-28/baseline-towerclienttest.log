@@ -1,0 +1,21 @@
+✘ [ERROR] No matching export in "mock:react-native" for import "Platform"
+
+    ../src/training/featureFlag.ts:1:8:
+      1 │ import {Platform} from 'react-native';
+        ╵         ~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/training/featureFlag.ts:1:8: ERROR: No matching export in "mock:react-native" for import "Platform"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}

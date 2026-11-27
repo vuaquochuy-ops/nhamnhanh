@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-03T18:48:22.210203+07:00",
+  "status": 200,
+  "environment": "staging",
+  "database": {
+    "ready": true,
+    "checkedAt": 1793706488103,
+    "writable": true,
+    "freeBytes": 4601212928,
+    "error": null,
+    "backup": {
+      "lastSuccessAt": 1793704893753,
+      "bytes": 15433846,
+      "file": "nham-backup-20261103T112129110Z.sqlite.gz"
+    },
+    "eventLoopMaxMs": 60,
+    "heapBytes": 91329000,
+    "reports": {
+      "active": false,
+      "cachedSnapshots": 1,
+      "lastCompletedAt": 1793704899681,
+      "lastDurationMs": 569,
+      "lastFailureAt": null,
+      "discardedJobs": 0,
+      "lastDiscardedAt": null
+    }
+  }
+}

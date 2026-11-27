@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.ipadpracticeqa'
+  ↪︎Find: Descendants matching type WebView
+    ↪︎Find: Descendants matching type Button
+      ↪︎Find: Elements matching predicate '"1" IN identifiers'

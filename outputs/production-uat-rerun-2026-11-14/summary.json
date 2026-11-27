@@ -1,0 +1,29 @@
+{
+  "completedAtVN": "14/11 02:55 VN",
+  "commit": "4c970687aca561257cc044234c1ba6e80ec83b66",
+  "fullSuitesPassed": 173,
+  "fullSuitesFailed": 0,
+  "homePolicyMatrixGroups": 13,
+  "messengerGroups": 5,
+  "recoveryGroups": 9,
+  "disconnectUiGroups": 4,
+  "expiryWait": "600000 ms real hold, expired UI observed",
+  "acceptedScreenshots": 26,
+  "blockingProductBugsObserved": 0,
+  "findings": [
+    {
+      "severity": "P3",
+      "title": "Swipe handle touch area is only 36x5 CSS px",
+      "touchSwipeWorks": true
+    }
+  ],
+  "limits": [
+    "Chrome device/UA simulation, no real iOS UAT",
+    "Claude design canvas blocked at security verification",
+    "App Store requests intercepted, no native install/handoff verified",
+    "cooldown multi-day history seeded, ten-minute expiry waited in real time",
+    "browser telemetry not complete production DB event readback"
+  ],
+  "applicationCodeChanged": false,
+  "additionalDeployment": false
+}

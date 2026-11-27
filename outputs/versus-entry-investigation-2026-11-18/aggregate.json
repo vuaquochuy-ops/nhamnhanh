@@ -1,0 +1,1239 @@
+{
+  "snapshotAtVN": "2026-11-18T16:19:16.376000+07:00",
+  "lastReceivedAtVN": "2026-11-18T16:15:36.496000+07:00",
+  "missing": [],
+  "filter_identity_count": 209,
+  "excluded_invite_devices": 50,
+  "legacy_before": {
+    "n": 384,
+    "attempted": 232,
+    "failed": 104,
+    "ok": 174,
+    "failed_pct": 27.08,
+    "attempted_pct": 60.42,
+    "ok_pct": 45.31,
+    "failed_among_attempted_pct": 44.83,
+    "failed_and_ok": 46,
+    "failure_first": {
+      "not_found:None": 54,
+      "full:None": 27,
+      "expired:None": 14,
+      "same_owner:None": 9
+    }
+  },
+  "legacy_after": {
+    "n": 560,
+    "attempted": 307,
+    "failed": 110,
+    "ok": 253,
+    "failed_pct": 19.64,
+    "attempted_pct": 54.82,
+    "ok_pct": 45.18,
+    "failed_among_attempted_pct": 35.83,
+    "failed_and_ok": 56,
+    "failure_first": {
+      "full:other_person": 37,
+      "not_found:host_left": 35,
+      "not_found:unknown": 19,
+      "not_found:host_timeout": 10,
+      "not_found:match_end": 4,
+      "full:same_browser": 2,
+      "full:None": 1,
+      "not_found:None": 1,
+      "expired:host_timeout": 1
+    }
+  },
+  "legacy_no_attempt": {
+    "n": 253,
+    "devices": 253,
+    "browser": {
+      "other": 76,
+      "chrome-android": 65,
+      "inapp-android": 48,
+      "inapp-ios": 48,
+      "safari": 15,
+      "ios-browser": 1
+    },
+    "auth": {
+      "guest": 253
+    },
+    "app": {
+      "2026-11-13-app-prompt-v3": 207,
+      "2026-11-17-ranked-hoc-tracking": 45,
+      "2026-11-04-app-1.0.1": 1
+    },
+    "invite_actions": {
+      "seat_moved": 7,
+      "invite_dismiss": 7,
+      "host_away_shown": 4,
+      "safari_note_shown": 3,
+      "invite_shown": 2,
+      "invite_create_instead": 2,
+      "invite_share": 1,
+      "invite_shared": 1,
+      "host_returned": 1,
+      "closed_action": 1
+    },
+    "context_events": {
+      "screen_view": 646,
+      "session_end": 245,
+      "escape_flow": 194,
+      "visit": 76,
+      "client_error": 67,
+      "first_input": 56,
+      "mode_select": 53,
+      "finish": 34,
+      "quit": 22,
+      "room_join": 13,
+      "room_view": 8,
+      "page_exit": 3,
+      "room_create": 2
+    },
+    "room_view": 8,
+    "room_join": 0,
+    "room_create": 1,
+    "versus_play": 5,
+    "solo_play": 10,
+    "client_error": 23,
+    "escape_actions": {
+      "auto_fallback": 86,
+      "handoff_created": 50,
+      "auto_attempt": 50,
+      "handoff_redeemed": 4,
+      "handoff_failed": 1,
+      "handoff_expired": 1,
+      "arrival_error_shown": 1,
+      "arrival_continue": 1
+    },
+    "session_span_seconds": {
+      "min": 0.0,
+      "p25": 14.79,
+      "median": 30.36,
+      "p75": 61.59,
+      "p90": 459.47,
+      "max": 80830.76
+    },
+    "next_attempt_same_device_24h": 0
+  },
+  "episodes_after": {
+    "n": 1030,
+    "attempted": 671,
+    "failed": 213,
+    "ok": 459,
+    "failed_pct": 20.68,
+    "attempted_pct": 65.15,
+    "ok_pct": 44.56,
+    "failed_among_attempted_pct": 31.74,
+    "failed_and_ok": 1,
+    "failure_first": {
+      "full:other_person": 70,
+      "not_found:unknown": 60,
+      "not_found:host_left": 59,
+      "not_found:host_timeout": 12,
+      "not_found:match_end": 5,
+      "full:None": 2,
+      "not_found:None": 2,
+      "full:same_browser": 2,
+      "expired:host_timeout": 1
+    }
+  },
+  "episodes_by_day": {
+    "2026-11-14": {
+      "n": 141,
+      "attempted": 95,
+      "failed": 24,
+      "ok": 72,
+      "failed_pct": 17.02,
+      "attempted_pct": 67.38,
+      "ok_pct": 51.06,
+      "failed_among_attempted_pct": 25.26,
+      "failed_and_ok": 1,
+      "failure_first": {
+        "not_found:host_left": 7,
+        "full:other_person": 6,
+        "not_found:host_timeout": 4,
+        "not_found:unknown": 2,
+        "full:None": 2,
+        "not_found:match_end": 1,
+        "not_found:None": 1,
+        "expired:host_timeout": 1
+      }
+    },
+    "2026-11-15": {
+      "n": 425,
+      "attempted": 271,
+      "failed": 84,
+      "ok": 187,
+      "failed_pct": 19.76,
+      "attempted_pct": 63.76,
+      "ok_pct": 44.0,
+      "failed_among_attempted_pct": 31.0,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "not_found:host_left": 26,
+        "full:other_person": 26,
+        "not_found:unknown": 24,
+        "not_found:host_timeout": 3,
+        "not_found:match_end": 3,
+        "not_found:None": 1,
+        "full:same_browser": 1
+      }
+    },
+    "2026-11-16": {
+      "n": 252,
+      "attempted": 165,
+      "failed": 46,
+      "ok": 119,
+      "failed_pct": 18.25,
+      "attempted_pct": 65.48,
+      "ok_pct": 47.22,
+      "failed_among_attempted_pct": 27.88,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "full:other_person": 19,
+        "not_found:host_left": 13,
+        "not_found:unknown": 8,
+        "not_found:host_timeout": 4,
+        "not_found:match_end": 1,
+        "full:same_browser": 1
+      }
+    },
+    "2026-11-17": {
+      "n": 138,
+      "attempted": 87,
+      "failed": 32,
+      "ok": 55,
+      "failed_pct": 23.19,
+      "attempted_pct": 63.04,
+      "ok_pct": 39.86,
+      "failed_among_attempted_pct": 36.78,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "not_found:unknown": 13,
+        "full:other_person": 11,
+        "not_found:host_left": 8
+      }
+    },
+    "2026-11-18": {
+      "n": 74,
+      "attempted": 53,
+      "failed": 27,
+      "ok": 26,
+      "failed_pct": 36.49,
+      "attempted_pct": 71.62,
+      "ok_pct": 35.14,
+      "failed_among_attempted_pct": 50.94,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "not_found:unknown": 13,
+        "full:other_person": 8,
+        "not_found:host_left": 5,
+        "not_found:host_timeout": 1
+      }
+    }
+  },
+  "episodes_by_browser": {
+    "chrome-android": {
+      "n": 182,
+      "attempted": 109,
+      "failed": 24,
+      "ok": 85,
+      "failed_pct": 13.19,
+      "attempted_pct": 59.89,
+      "ok_pct": 46.7,
+      "failed_among_attempted_pct": 22.02,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "not_found:unknown": 9,
+        "full:other_person": 7,
+        "not_found:host_left": 6,
+        "not_found:host_timeout": 1,
+        "not_found:match_end": 1
+      }
+    },
+    "inapp-android": {
+      "n": 164,
+      "attempted": 59,
+      "failed": 25,
+      "ok": 34,
+      "failed_pct": 15.24,
+      "attempted_pct": 35.98,
+      "ok_pct": 20.73,
+      "failed_among_attempted_pct": 42.37,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "not_found:unknown": 9,
+        "not_found:host_left": 8,
+        "full:other_person": 7,
+        "not_found:host_timeout": 1
+      }
+    },
+    "inapp-ios": {
+      "n": 328,
+      "attempted": 250,
+      "failed": 78,
+      "ok": 172,
+      "failed_pct": 23.78,
+      "attempted_pct": 76.22,
+      "ok_pct": 52.44,
+      "failed_among_attempted_pct": 31.2,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "not_found:host_left": 27,
+        "not_found:unknown": 27,
+        "full:other_person": 20,
+        "full:same_browser": 2,
+        "not_found:match_end": 1,
+        "not_found:host_timeout": 1
+      }
+    },
+    "ios-browser": {
+      "n": 3,
+      "attempted": 2,
+      "failed": 1,
+      "ok": 1,
+      "failed_pct": 33.33,
+      "attempted_pct": 66.67,
+      "ok_pct": 33.33,
+      "failed_among_attempted_pct": 50.0,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "full:other_person": 1
+      }
+    },
+    "other": {
+      "n": 284,
+      "attempted": 201,
+      "failed": 63,
+      "ok": 138,
+      "failed_pct": 22.18,
+      "attempted_pct": 70.77,
+      "ok_pct": 48.59,
+      "failed_among_attempted_pct": 31.34,
+      "failed_and_ok": 0,
+      "failure_first": {
+        "full:other_person": 22,
+        "not_found:host_left": 14,
+        "not_found:unknown": 12,
+        "not_found:host_timeout": 8,
+        "full:None": 2,
+        "not_found:None": 2,
+        "not_found:match_end": 2,
+        "expired:host_timeout": 1
+      }
+    },
+    "safari": {
+      "n": 69,
+      "attempted": 50,
+      "failed": 22,
+      "ok": 29,
+      "failed_pct": 31.88,
+      "attempted_pct": 72.46,
+      "ok_pct": 42.03,
+      "failed_among_attempted_pct": 44.0,
+      "failed_and_ok": 1,
+      "failure_first": {
+        "full:other_person": 13,
+        "not_found:host_left": 4,
+        "not_found:unknown": 3,
+        "not_found:match_end": 1,
+        "not_found:host_timeout": 1
+      }
+    }
+  },
+  "failures_all": {
+    "events": 289,
+    "devices": 147,
+    "same_session_ok_within_30m": 3,
+    "room_age_sec": {
+      "min": 15,
+      "p25": 71,
+      "median": 205,
+      "p75": 470,
+      "p90": 789,
+      "max": 2743
+    },
+    "browser": {
+      "other": 89,
+      "inapp-ios": 82,
+      "safari": 44,
+      "chrome-android": 44,
+      "inapp-android": 26,
+      "ios-browser": 3,
+      "standalone": 1
+    },
+    "join_via": {
+      "link": 210,
+      "code": 79
+    },
+    "auth": {
+      "guest": 263,
+      "account": 26
+    },
+    "by_day": {
+      "2026-11-15": 98,
+      "2026-11-16": 64,
+      "2026-11-14": 48,
+      "2026-11-17": 44,
+      "2026-11-18": 35
+    }
+  },
+  "failures_by_detail": {
+    "not_found:host_left": {
+      "events": 71,
+      "devices": 50,
+      "same_session_ok_within_30m": 0,
+      "room_age_sec": {
+        "min": 15,
+        "p25": 64,
+        "median": 148,
+        "p75": 379,
+        "p90": 496,
+        "max": 2743
+      },
+      "browser": {
+        "inapp-ios": 28,
+        "other": 17,
+        "chrome-android": 12,
+        "inapp-android": 8,
+        "safari": 5,
+        "ios-browser": 1
+      },
+      "join_via": {
+        "link": 58,
+        "code": 13
+      },
+      "auth": {
+        "guest": 69,
+        "account": 2
+      },
+      "by_day": {
+        "2026-11-15": 30,
+        "2026-11-16": 14,
+        "2026-11-18": 11,
+        "2026-11-17": 9,
+        "2026-11-14": 7
+      }
+    },
+    "full:other_person": {
+      "events": 73,
+      "devices": 42,
+      "same_session_ok_within_30m": 0,
+      "room_age_sec": {},
+      "browser": {
+        "other": 22,
+        "inapp-ios": 20,
+        "safari": 15,
+        "chrome-android": 7,
+        "inapp-android": 7,
+        "standalone": 1,
+        "ios-browser": 1
+      },
+      "join_via": {
+        "link": 70,
+        "code": 3
+      },
+      "auth": {
+        "guest": 68,
+        "account": 5
+      },
+      "by_day": {
+        "2026-11-15": 26,
+        "2026-11-16": 19,
+        "2026-11-17": 11,
+        "2026-11-14": 9,
+        "2026-11-18": 8
+      }
+    },
+    "not_found:unknown": {
+      "events": 118,
+      "devices": 61,
+      "same_session_ok_within_30m": 0,
+      "room_age_sec": {},
+      "browser": {
+        "other": 35,
+        "inapp-ios": 30,
+        "chrome-android": 23,
+        "safari": 19,
+        "inapp-android": 10,
+        "ios-browser": 1
+      },
+      "join_via": {
+        "code": 60,
+        "link": 58
+      },
+      "auth": {
+        "guest": 102,
+        "account": 16
+      },
+      "by_day": {
+        "2026-11-15": 33,
+        "2026-11-16": 25,
+        "2026-11-17": 24,
+        "2026-11-14": 21,
+        "2026-11-18": 15
+      }
+    },
+    "not_found:host_timeout": {
+      "events": 12,
+      "devices": 11,
+      "same_session_ok_within_30m": 0,
+      "room_age_sec": {
+        "min": 624,
+        "p25": 789,
+        "median": 825,
+        "p75": 923,
+        "p90": 1220,
+        "max": 1770
+      },
+      "browser": {
+        "other": 8,
+        "inapp-android": 1,
+        "chrome-android": 1,
+        "inapp-ios": 1,
+        "safari": 1
+      },
+      "join_via": {
+        "link": 12
+      },
+      "auth": {
+        "guest": 11,
+        "account": 1
+      },
+      "by_day": {
+        "2026-11-14": 4,
+        "2026-11-16": 4,
+        "2026-11-15": 3,
+        "2026-11-18": 1
+      }
+    },
+    "full:None": {
+      "events": 2,
+      "devices": 1,
+      "same_session_ok_within_30m": 2,
+      "room_age_sec": {},
+      "browser": {
+        "other": 2
+      },
+      "join_via": {
+        "link": 2
+      },
+      "auth": {
+        "guest": 2
+      },
+      "by_day": {
+        "2026-11-14": 2
+      }
+    },
+    "not_found:match_end": {
+      "events": 8,
+      "devices": 6,
+      "same_session_ok_within_30m": 0,
+      "room_age_sec": {
+        "min": 71,
+        "p25": 112,
+        "median": 137,
+        "p75": 230,
+        "p90": 230,
+        "max": 359
+      },
+      "browser": {
+        "safari": 4,
+        "other": 2,
+        "inapp-ios": 1,
+        "chrome-android": 1
+      },
+      "join_via": {
+        "link": 5,
+        "code": 3
+      },
+      "auth": {
+        "guest": 6,
+        "account": 2
+      },
+      "by_day": {
+        "2026-11-15": 4,
+        "2026-11-14": 3,
+        "2026-11-16": 1
+      }
+    },
+    "not_found:None": {
+      "events": 2,
+      "devices": 1,
+      "same_session_ok_within_30m": 1,
+      "room_age_sec": {},
+      "browser": {
+        "other": 2
+      },
+      "join_via": {
+        "link": 2
+      },
+      "auth": {
+        "guest": 2
+      },
+      "by_day": {
+        "2026-11-14": 1,
+        "2026-11-15": 1
+      }
+    },
+    "expired:host_timeout": {
+      "events": 1,
+      "devices": 1,
+      "same_session_ok_within_30m": 0,
+      "room_age_sec": {
+        "min": 660,
+        "p25": 660,
+        "median": 660,
+        "p75": 660,
+        "p90": 660,
+        "max": 660
+      },
+      "browser": {
+        "other": 1
+      },
+      "join_via": {
+        "link": 1
+      },
+      "auth": {
+        "guest": 1
+      },
+      "by_day": {
+        "2026-11-14": 1
+      }
+    },
+    "full:same_browser": {
+      "events": 2,
+      "devices": 2,
+      "same_session_ok_within_30m": 0,
+      "room_age_sec": {},
+      "browser": {
+        "inapp-ios": 2
+      },
+      "join_via": {
+        "link": 2
+      },
+      "auth": {
+        "guest": 2
+      },
+      "by_day": {
+        "2026-11-15": 1,
+        "2026-11-16": 1
+      }
+    }
+  },
+  "failures_link_only": {
+    "events": 210,
+    "devices": 114,
+    "same_session_ok_within_30m": 3,
+    "room_age_sec": {
+      "min": 15,
+      "p25": 102,
+      "median": 241,
+      "p75": 496,
+      "p90": 825,
+      "max": 2743
+    },
+    "browser": {
+      "inapp-ios": 78,
+      "other": 63,
+      "chrome-android": 24,
+      "inapp-android": 24,
+      "safari": 20,
+      "ios-browser": 1
+    },
+    "join_via": {
+      "link": 210
+    },
+    "auth": {
+      "guest": 197,
+      "account": 13
+    },
+    "by_day": {
+      "2026-11-15": 83,
+      "2026-11-16": 46,
+      "2026-11-17": 31,
+      "2026-11-18": 27,
+      "2026-11-14": 23
+    }
+  },
+  "legacy_first_failure_join_via": {
+    "link": 105,
+    "code": 5
+  },
+  "merged_browser_transfer_legacy_after": {
+    "n": 530,
+    "attempted": 302,
+    "failed": 110,
+    "ok": 250,
+    "failed_pct": 20.75,
+    "attempted_pct": 56.98,
+    "ok_pct": 47.17,
+    "failed_among_attempted_pct": 36.42,
+    "failed_and_ok": 58,
+    "failure_first": {
+      "full:other_person": 37,
+      "not_found:host_left": 35,
+      "not_found:unknown": 19,
+      "not_found:host_timeout": 10,
+      "not_found:match_end": 4,
+      "full:same_browser": 2,
+      "full:None": 1,
+      "not_found:None": 1,
+      "expired:host_timeout": 1
+    }
+  },
+  "no_attempt_episodes": {
+    "n": 359,
+    "devices": 287,
+    "browser": {
+      "inapp-android": 105,
+      "other": 83,
+      "inapp-ios": 78,
+      "chrome-android": 73,
+      "safari": 19,
+      "ios-browser": 1
+    },
+    "auth": {
+      "guest": 359
+    },
+    "app": {
+      "2026-11-13-app-prompt-v3": 291,
+      "2026-11-17-ranked-hoc-tracking": 66,
+      "2026-11-04-app-1.0.1": 2
+    },
+    "invite_actions": {
+      "invite_dismiss": 20,
+      "seat_moved": 10,
+      "safari_note_shown": 8,
+      "invite_shown": 6,
+      "invite_create_instead": 4,
+      "host_away_shown": 3,
+      "invite_copy_link": 2,
+      "closed_action": 1,
+      "host_returned": 1,
+      "host_away_action": 1
+    },
+    "context_events": {
+      "screen_view": 764,
+      "session_end": 244,
+      "escape_flow": 83,
+      "client_error": 79,
+      "mode_select": 66,
+      "first_input": 62,
+      "finish": 37,
+      "quit": 25,
+      "room_view": 25,
+      "room_create": 12,
+      "room_join": 6,
+      "page_exit": 3
+    },
+    "room_view": 21,
+    "room_join": 2,
+    "room_create": 8,
+    "versus_play": 11,
+    "solo_play": 15,
+    "client_error": 40,
+    "escape_actions": {
+      "auto_fallback": 79,
+      "handoff_created": 1,
+      "chip_shown": 1,
+      "prompt_shown": 1,
+      "prompt_later": 1
+    },
+    "session_span_seconds": {
+      "min": 0.0,
+      "p25": 5.68,
+      "median": 30.27,
+      "p75": 73.58,
+      "p90": 233.63,
+      "max": 1792.01
+    },
+    "next_attempt_same_device_24h": 11
+  },
+  "no_attempt_by_browser": {
+    "chrome-android": {
+      "n": 73,
+      "devices": 71,
+      "browser": {
+        "chrome-android": 73
+      },
+      "auth": {
+        "guest": 73
+      },
+      "app": {
+        "2026-11-13-app-prompt-v3": 64,
+        "2026-11-17-ranked-hoc-tracking": 9
+      },
+      "invite_actions": {
+        "invite_dismiss": 3,
+        "seat_moved": 1,
+        "invite_create_instead": 1,
+        "invite_shown": 1
+      },
+      "context_events": {
+        "screen_view": 96,
+        "session_end": 64,
+        "room_view": 3,
+        "mode_select": 2,
+        "first_input": 2,
+        "finish": 2,
+        "room_create": 1,
+        "room_join": 1,
+        "client_error": 1
+      },
+      "room_view": 3,
+      "room_join": 1,
+      "room_create": 1,
+      "versus_play": 1,
+      "solo_play": 0,
+      "client_error": 1,
+      "escape_actions": {},
+      "session_span_seconds": {
+        "min": 0.01,
+        "p25": 22.46,
+        "median": 30.27,
+        "p75": 30.55,
+        "p90": 32.88,
+        "max": 1792.01
+      },
+      "next_attempt_same_device_24h": 2
+    },
+    "inapp-android": {
+      "n": 105,
+      "devices": 55,
+      "browser": {
+        "inapp-android": 105
+      },
+      "auth": {
+        "guest": 105
+      },
+      "app": {
+        "2026-11-13-app-prompt-v3": 84,
+        "2026-11-17-ranked-hoc-tracking": 21
+      },
+      "invite_actions": {
+        "invite_dismiss": 4,
+        "safari_note_shown": 3,
+        "invite_shown": 2,
+        "invite_copy_link": 1,
+        "invite_create_instead": 1
+      },
+      "context_events": {
+        "screen_view": 212,
+        "escape_flow": 83,
+        "session_end": 69,
+        "client_error": 49,
+        "mode_select": 11,
+        "first_input": 5,
+        "room_create": 5,
+        "finish": 3,
+        "quit": 3,
+        "room_view": 3,
+        "room_join": 1
+      },
+      "room_view": 2,
+      "room_join": 0,
+      "room_create": 3,
+      "versus_play": 1,
+      "solo_play": 1,
+      "client_error": 30,
+      "escape_actions": {
+        "auto_fallback": 79,
+        "handoff_created": 1,
+        "chip_shown": 1,
+        "prompt_shown": 1,
+        "prompt_later": 1
+      },
+      "session_span_seconds": {
+        "min": 0.03,
+        "p25": 8.16,
+        "median": 80.17,
+        "p75": 220.55,
+        "p90": 432.96,
+        "max": 1121.86
+      },
+      "next_attempt_same_device_24h": 2
+    },
+    "inapp-ios": {
+      "n": 78,
+      "devices": 62,
+      "browser": {
+        "inapp-ios": 78
+      },
+      "auth": {
+        "guest": 78
+      },
+      "app": {
+        "2026-11-13-app-prompt-v3": 62,
+        "2026-11-17-ranked-hoc-tracking": 16
+      },
+      "invite_actions": {
+        "invite_dismiss": 10,
+        "safari_note_shown": 5,
+        "invite_create_instead": 2,
+        "host_away_shown": 1,
+        "invite_shown": 1,
+        "host_returned": 1
+      },
+      "context_events": {
+        "screen_view": 175,
+        "mode_select": 33,
+        "first_input": 26,
+        "client_error": 24,
+        "session_end": 23,
+        "quit": 15,
+        "finish": 12,
+        "room_view": 4,
+        "room_create": 3,
+        "page_exit": 1
+      },
+      "room_view": 4,
+      "room_join": 0,
+      "room_create": 3,
+      "versus_play": 0,
+      "solo_play": 7,
+      "client_error": 8,
+      "escape_actions": {},
+      "session_span_seconds": {
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 4.6,
+        "p75": 37.02,
+        "p90": 149.61,
+        "max": 431.85
+      },
+      "next_attempt_same_device_24h": 5
+    },
+    "ios-browser": {
+      "n": 1,
+      "devices": 1,
+      "browser": {
+        "ios-browser": 1
+      },
+      "auth": {
+        "guest": 1
+      },
+      "app": {
+        "2026-11-13-app-prompt-v3": 1
+      },
+      "invite_actions": {
+        "seat_moved": 1
+      },
+      "context_events": {
+        "screen_view": 5,
+        "room_view": 1
+      },
+      "room_view": 1,
+      "room_join": 0,
+      "room_create": 0,
+      "versus_play": 0,
+      "solo_play": 0,
+      "client_error": 0,
+      "escape_actions": {},
+      "session_span_seconds": {
+        "min": 120.43,
+        "p25": 120.43,
+        "median": 120.43,
+        "p75": 120.43,
+        "p90": 120.43,
+        "max": 120.43
+      },
+      "next_attempt_same_device_24h": 0
+    },
+    "other": {
+      "n": 83,
+      "devices": 82,
+      "browser": {
+        "other": 83
+      },
+      "auth": {
+        "guest": 83
+      },
+      "app": {
+        "2026-11-13-app-prompt-v3": 62,
+        "2026-11-17-ranked-hoc-tracking": 19,
+        "2026-11-04-app-1.0.1": 2
+      },
+      "invite_actions": {
+        "invite_dismiss": 2,
+        "invite_shown": 2,
+        "host_away_shown": 2,
+        "invite_copy_link": 1,
+        "host_away_action": 1
+      },
+      "context_events": {
+        "screen_view": 222,
+        "session_end": 85,
+        "mode_select": 17,
+        "first_input": 16,
+        "finish": 11,
+        "room_view": 6,
+        "client_error": 5,
+        "quit": 4,
+        "room_join": 4,
+        "room_create": 3,
+        "page_exit": 2
+      },
+      "room_view": 3,
+      "room_join": 1,
+      "room_create": 1,
+      "versus_play": 4,
+      "solo_play": 4,
+      "client_error": 1,
+      "escape_actions": {},
+      "session_span_seconds": {
+        "min": 0.0,
+        "p25": 23.23,
+        "median": 30.52,
+        "p75": 30.96,
+        "p90": 72.75,
+        "max": 530.54
+      },
+      "next_attempt_same_device_24h": 2
+    },
+    "safari": {
+      "n": 19,
+      "devices": 16,
+      "browser": {
+        "safari": 19
+      },
+      "auth": {
+        "guest": 19
+      },
+      "app": {
+        "2026-11-13-app-prompt-v3": 18,
+        "2026-11-17-ranked-hoc-tracking": 1
+      },
+      "invite_actions": {
+        "seat_moved": 8,
+        "closed_action": 1,
+        "invite_dismiss": 1
+      },
+      "context_events": {
+        "screen_view": 54,
+        "first_input": 13,
+        "finish": 9,
+        "room_view": 8,
+        "mode_select": 3,
+        "quit": 3,
+        "session_end": 3
+      },
+      "room_view": 8,
+      "room_join": 0,
+      "room_create": 0,
+      "versus_play": 5,
+      "solo_play": 3,
+      "client_error": 0,
+      "escape_actions": {},
+      "session_span_seconds": {
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 4.64,
+        "p75": 99.24,
+        "p90": 202.49,
+        "max": 884.51
+      },
+      "next_attempt_same_device_24h": 0
+    }
+  },
+  "legacy_no_attempt_detail": {
+    "n": 253,
+    "client_error_episodes": 23,
+    "client_error_first_delay_seconds": {
+      "min": 0.83,
+      "p25": 1.34,
+      "median": 149.51,
+      "p75": 387.83,
+      "p90": 714.38,
+      "max": 13496.45
+    },
+    "client_error_browsers": {
+      "inapp-android": 18,
+      "inapp-ios": 3,
+      "other": 1,
+      "chrome-android": 1
+    },
+    "first_seen_within_5m": 239,
+    "existing_before_day": 3,
+    "server_recorded_browser_redemptions": 20,
+    "redemption_source_devices": 13,
+    "redemptions_same_visitor": 0,
+    "redemptions_with_dest_join_ok": 13,
+    "redemptions_with_dest_join_ok_source_devices": 10,
+    "client_error_screens": {
+      "versus": 47,
+      "group": 9,
+      "game": 7,
+      "practice": 3,
+      "menu": 1
+    }
+  },
+  "episode_no_attempt_detail": {
+    "n": 359,
+    "client_error_episodes": 40,
+    "client_error_first_delay_seconds": {
+      "min": 0.83,
+      "p25": 1.43,
+      "median": 5.96,
+      "p75": 170.18,
+      "p90": 382.8,
+      "max": 1121.65
+    },
+    "client_error_browsers": {
+      "inapp-android": 30,
+      "inapp-ios": 8,
+      "other": 1,
+      "chrome-android": 1
+    },
+    "first_seen_within_5m": 275,
+    "existing_before_day": 34,
+    "server_recorded_browser_redemptions": 47,
+    "redemption_source_devices": 18,
+    "redemptions_same_visitor": 0,
+    "redemptions_with_dest_join_ok": 33,
+    "redemptions_with_dest_join_ok_source_devices": 13,
+    "client_error_screens": {
+      "versus": 65,
+      "game": 7,
+      "menu": 4,
+      "practice": 3
+    }
+  },
+  "episode_attempt_detail": {
+    "n": 671,
+    "client_error_episodes": 60,
+    "client_error_first_delay_seconds": {
+      "min": 0.36,
+      "p25": 24.13,
+      "median": 68.47,
+      "p75": 148.59,
+      "p90": 389.37,
+      "max": 1021.28
+    },
+    "client_error_browsers": {
+      "inapp-ios": 41,
+      "inapp-android": 18,
+      "other": 1
+    },
+    "first_seen_within_5m": 345,
+    "existing_before_day": 106,
+    "server_recorded_browser_redemptions": 24,
+    "redemption_source_devices": 12,
+    "redemptions_same_visitor": 0,
+    "redemptions_with_dest_join_ok": 4,
+    "redemptions_with_dest_join_ok_source_devices": 2,
+    "client_error_screens": {
+      "versus": 103,
+      "result": 8,
+      "game": 8,
+      "menu": 6,
+      "group": 1
+    }
+  },
+  "invite_actions_after": {
+    "invite_shown": 1360,
+    "invite_open": 1030,
+    "safari_note_shown": 668,
+    "host_away_shown": 507,
+    "invite_join_ok": 459,
+    "invite_join_auto": 435,
+    "invite_share": 388,
+    "invite_shared": 313,
+    "host_returned": 308,
+    "invite_copy_link": 307,
+    "invite_join_failed": 289,
+    "invite_join_manual": 234,
+    "seat_moved": 111,
+    "closed_action": 104,
+    "host_away_action": 93,
+    "invite_cancel": 75,
+    "invite_copy_code": 70,
+    "invite_dismiss": 60,
+    "full_action": 31,
+    "safari_note_open": 17,
+    "safari_note_later": 14,
+    "invite_create_instead": 10,
+    "safari_note_copy": 4,
+    "invite_failed": 1
+  },
+  "failure_hour_vn": {
+    "2026-11-14T23": 29,
+    "2026-11-15T12": 20,
+    "2026-11-17T23": 20,
+    "2026-11-16T22": 15,
+    "2026-11-16T19": 11,
+    "2026-11-14T21": 10,
+    "2026-11-15T11": 10,
+    "2026-11-15T13": 10,
+    "2026-11-15T00": 9,
+    "2026-11-15T21": 9,
+    "2026-11-16T13": 9,
+    "2026-11-18T15": 9,
+    "2026-11-15T14": 8,
+    "2026-11-16T21": 8,
+    "2026-11-14T22": 7,
+    "2026-11-15T17": 7,
+    "2026-11-18T12": 7,
+    "2026-11-15T20": 6,
+    "2026-11-18T07": 6,
+    "2026-11-15T16": 5,
+    "2026-11-16T08": 5,
+    "2026-11-17T14": 5,
+    "2026-11-15T22": 4,
+    "2026-11-17T17": 4,
+    "2026-11-18T11": 4,
+    "2026-11-15T18": 3,
+    "2026-11-15T19": 3,
+    "2026-11-16T09": 3,
+    "2026-11-18T10": 3,
+    "2026-11-15T23": 2,
+    "2026-11-16T15": 2,
+    "2026-11-16T20": 2,
+    "2026-11-16T23": 2,
+    "2026-11-17T01": 2,
+    "2026-11-17T21": 2,
+    "2026-11-18T14": 2,
+    "2026-11-18T16": 2,
+    "2026-11-14T02": 1,
+    "2026-11-14T20": 1,
+    "2026-11-15T01": 1,
+    "2026-11-15T09": 1,
+    "2026-11-16T00": 1,
+    "2026-11-16T01": 1,
+    "2026-11-16T11": 1,
+    "2026-11-16T12": 1,
+    "2026-11-16T14": 1,
+    "2026-11-16T17": 1,
+    "2026-11-16T18": 1,
+    "2026-11-17T02": 1,
+    "2026-11-17T08": 1,
+    "2026-11-17T09": 1,
+    "2026-11-17T10": 1,
+    "2026-11-17T12": 1,
+    "2026-11-17T13": 1,
+    "2026-11-17T15": 1,
+    "2026-11-17T16": 1,
+    "2026-11-17T18": 1,
+    "2026-11-17T20": 1,
+    "2026-11-17T22": 1,
+    "2026-11-18T09": 1,
+    "2026-11-18T13": 1
+  },
+  "fail_to_ok_seconds": {},
+  "open_to_first_attempt_seconds": {
+    "min": 0.32,
+    "p25": 0.75,
+    "median": 1.37,
+    "p75": 6.68,
+    "p90": 13.17,
+    "max": 667.16
+  },
+  "limitations": [
+    "An episode is a tracking-session/time window, not a room: exported invite telemetry has no room code or room identifier.",
+    "other_person means a different server owner identity; it does not establish a third human.",
+    "unknown is not proof of restart: remembered close reasons are in RAM, expire after 30 minutes, and are capped at 1000.",
+    "No-attempt means no recorded accepted join intent; no name-field or raw join-button event exists.",
+    "Same-session later success can involve a different room.",
+    "Legacy first-day cohorts differ from visits and failed attempts."
+  ]
+}

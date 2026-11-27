@@ -1,0 +1,29 @@
+{
+  "tower375": {
+    "source": "Native Chrome Guest, actual staging game ended with a numeric key; DOM observed with temporary MutationObserver.",
+    "keyToDOM": 10.4,
+    "finishToDOM": 8.7,
+    "finishToTwoAnimationFrames": 35.5,
+    "keyToTwoAnimationFrames": 36.0,
+    "marks": {
+      "keyAt": 198239.29999999702,
+      "finishAt": 198239.79999999702
+    },
+    "save": "accepted guest",
+    "limit": "Single sample, no CPU throttling. A separate qa-key-paint measure was invalidated by additional QA key presses; excluded, derived paint uses the stable App finish mark."
+  },
+  "towerTimeout375": {
+    "finishToDOM": 12.3,
+    "finishToTwoAnimationFrames": 22.7,
+    "save": "accepted guest"
+  },
+  "blitz1280": {
+    "source": "Actual staging, 60s timer completion; desktop pointer, viewport1280x812.",
+    "finishToDOM": 12.8,
+    "finishToTwoAnimationFrames": 30.9,
+    "viewportWidth": 1280,
+    "documentScrollWidth": 1280,
+    "save": "accepted guest",
+    "limit": "Clock completion, not a key-triggered finish. Single sample, no CPU throttling."
+  }
+}

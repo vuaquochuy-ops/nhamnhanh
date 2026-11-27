@@ -1,0 +1,116 @@
+<title>Cỡ chữ nấc X8.2</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: ba khung iPhone 375pt đặt cạnh nhau, đúng tỉ lệ 1:1, bảng số liệu dưới mỗi khung */
+:root{
+  --paper:#F4F6FB; --grid:#E3E8F2; --ink:#1C2A4A; --inkSoft:#5E6B86; --red:#D6362F; --tick:#2F8F5B; --hl:#FFE66B; --card:#FFFFFF; --line:#C9D1E0;
+  --sys:-apple-system,"SF Pro Display","SF Pro Text",BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --ui:"Be Vietnam Pro",var(--sys);
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#121826;--grid:#1D2638;--ink:#E8ECF5;--inkSoft:#9AA6BF;--card:#1A2232;--line:#33405A;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#121826;--grid:#1D2638;--ink:#E8ECF5;--inkSoft:#9AA6BF;--card:#1A2232;--line:#33405A;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--ui);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+h1{font-size:26px;margin:0;text-wrap:balance}
+.lead{max-width:70ch;color:var(--inkSoft);line-height:1.55;margin:0;font-size:15px}
+.lead b{color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.opt{display:flex;flex-direction:column;gap:12px;width:375px;max-width:100%}
+.tag{display:flex;align-items:baseline;gap:10px}
+.tag .k{font-size:13px;font-weight:800;background:var(--ink);color:var(--paper);border-radius:6px;padding:2px 8px}
+.tag h2{font-size:18px;margin:0}
+.phone{width:375px;max-width:100%;height:560px;border:2.5px solid var(--ink);border-radius:34px;overflow:hidden;position:relative;
+  background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;display:flex;flex-direction:column}
+.bar{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-size:13px;font-weight:800;color:var(--inkSoft)}
+.bar .c{color:var(--ink);font-size:15px}
+.goal{margin:0 12px;border:2px solid var(--ink);border-radius:12px;background:var(--card);padding:6px 8px 4px}
+.cells{display:grid;grid-template-columns:repeat(20,1fr);gap:2px}
+.cells i{height:14px;border:1.3px solid var(--line);border-radius:3px}
+.cells i.g{background:var(--tick);border-color:var(--tick)}
+.marks{font-size:10px;font-weight:800;color:var(--red);text-align:right;margin-top:3px}
+.speed{margin:18px 24px 0;display:flex;align-items:center;gap:8px;font-size:10px;font-weight:800;color:var(--inkSoft)}
+.speed span{border:1.5px solid var(--line);border-radius:4px;padding:1px 4px}
+.speed i{flex:1;height:6px;border-radius:3px;background:var(--red)}
+.board{flex:1;padding:0 24px;display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:0}
+.q{font-family:var(--sys);font-weight:800;letter-spacing:-0.0156em;white-space:nowrap;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}
+.eq{display:flex;align-items:center;gap:10px;font-family:var(--sys);font-weight:800;font-size:40px;color:var(--inkSoft)}
+.eq i{width:30px;border-bottom:3px solid var(--ink);height:34px}
+.guide{position:relative}
+.guide::after{content:"";position:absolute;right:-24px;top:-4px;bottom:-4px;width:24px;background:repeating-linear-gradient(45deg,rgba(214,54,47,.12) 0 4px,transparent 4px 8px)}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px 10px 14px}
+.pad b{height:44px;border:2px solid var(--ink);border-radius:10px;background:var(--card);display:flex;align-items:center;justify-content:center;font-family:var(--sys);font-size:22px;font-weight:800}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px;line-height:1.45;margin:0}
+.facts dt{color:var(--inkSoft)}
+.facts dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 8px}
+.pill.ok{background:rgba(47,143,91,.16);color:var(--tick)}
+.pill.warn{background:rgba(214,54,47,.14);color:var(--red)}
+.note{border-left:3px solid var(--hl);padding:2px 0 2px 12px;font-size:14px;line-height:1.55;max-width:75ch;color:var(--inkSoft)}
+.note b{color:var(--ink)}
+.samples{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--inkSoft)}
+.samples .q{font-size:inherit}
+</style>
+
+<div class="wrap">
+  <h1>Nấc X8.2 “Căn cộng bình phương rồi trừ”: chọn cỡ chữ</h1>
+  <p class="lead">Mỗi khung dưới đây là màn chơi Học Hành rộng đúng <b>375pt như iPhone thường</b>, câu là <b>câu dài nhất</b> của phương án, ở đúng cỡ chữ app sẽ chọn. Quy tắc game: cỡ chữ câu hỏi xuống tới bậc cuối 40pt; câu dài hơn thì co tiếp cho vừa. Nấc X8.2 có ở màn 318, 320, 322 (Giáo sư).</p>
+
+  <div class="row">
+    <section class="opt">
+      <div class="tag"><span class="k">A</span><h2>Giữ nguyên</h2></div>
+      <div class="phone">
+        <div class="bar"><span>‹ &nbsp;Chơi lại</span><span class="c">Câu 7/20</span><span>♫</span></div>
+        <div class="goal"><div class="cells"><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="marks">8 đạt &nbsp; 9 &nbsp; 10</div></div>
+        <div class="speed"><span>NGU</span><i></i></div>
+        <div class="board"><div class="q" style="font-size:38.2px">√100 + 10² − 100</div><div class="eq">= <i></i><i></i></div></div>
+        <div class="pad"><b>7</b><b>8</b><b>9</b><b>4</b><b>5</b><b>6</b><b>1</b><b>2</b><b>3</b></div>
+      </div>
+      <dl class="facts">
+        <dt>Cỡ chữ câu dài nhất</dt><dd>38,2pt <span class="pill warn">dưới 40pt</span></dd>
+        <dt>iPhone SE / Android 360</dt><dd>36pt (đúng bậc SE) / 40pt</dd>
+        <dt>Kho câu</dt><dd>8.520 câu</dd>
+        <dt>Câu bị co dưới 40pt</dt><dd>303 câu (3,6%)</dd>
+        <dt>Phạm vi</dt><dd>√1…√144, 3²…12², trừ 1…156</dd>
+      </dl>
+    </section>
+
+    <section class="opt">
+      <div class="tag"><span class="k">B</span><h2>Số trừ cuối tối đa 99</h2></div>
+      <div class="phone">
+        <div class="bar"><span>‹ &nbsp;Chơi lại</span><span class="c">Câu 7/20</span><span>♫</span></div>
+        <div class="goal"><div class="cells"><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="marks">8 đạt &nbsp; 9 &nbsp; 10</div></div>
+        <div class="speed"><span>NGU</span><i></i></div>
+        <div class="board"><div class="q" style="font-size:40px">√100 + 10² − 10</div><div class="eq">= <i></i><i></i><i></i></div></div>
+        <div class="pad"><b>7</b><b>8</b><b>9</b><b>4</b><b>5</b><b>6</b><b>1</b><b>2</b><b>3</b></div>
+      </div>
+      <dl class="facts">
+        <dt>Cỡ chữ câu dài nhất</dt><dd>40pt <span class="pill ok">đủ bậc</span></dd>
+        <dt>iPhone SE / Android 360</dt><dd>40pt / 45pt</dd>
+        <dt>Kho câu</dt><dd>7.470 câu (bớt 12%)</dd>
+        <dt>Câu bị co dưới 40pt</dt><dd>0</dd>
+        <dt>Phạm vi</dt><dd>√1…√144, 3²…12², trừ 1…99</dd>
+      </dl>
+    </section>
+
+    <section class="opt">
+      <div class="tag"><span class="k">C</span><h2>Căn tối đa √81</h2></div>
+      <div class="phone">
+        <div class="bar"><span>‹ &nbsp;Chơi lại</span><span class="c">Câu 7/20</span><span>♫</span></div>
+        <div class="goal"><div class="cells"><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="marks">8 đạt &nbsp; 9 &nbsp; 10</div></div>
+        <div class="speed"><span>NGU</span><i></i></div>
+        <div class="board"><div class="q" style="font-size:40px">√16 + 10² − 100</div><div class="eq">= <i></i></div></div>
+        <div class="pad"><b>7</b><b>8</b><b>9</b><b>4</b><b>5</b><b>6</b><b>1</b><b>2</b><b>3</b></div>
+      </div>
+      <dl class="facts">
+        <dt>Cỡ chữ câu dài nhất</dt><dd>40pt <span class="pill ok">đủ bậc</span></dd>
+        <dt>iPhone SE / Android 360</dt><dd>40pt / 45pt</dd>
+        <dt>Kho câu</dt><dd>6.255 câu (bớt 27%)</dd>
+        <dt>Câu bị co dưới 40pt</dt><dd>0</dd>
+        <dt>Phạm vi</dt><dd>√1…√81, 3²…12², trừ 1…156</dd>
+      </dl>
+    </section>
+  </div>
+
+  <p class="note"><b>Để so sánh:</b> các nấc spec đã cho phép co nhẹ đang chạy ở 37,5–39,9pt, ví dụ X5a “(10 + 10) × 2 + 10” ở <b>37,5pt</b>, P7 “75% của ? là 300” ở 39,7pt. Phương án A (38,2pt) nằm trong khoảng đó. B và C đưa X8.2 về đủ 40pt nhưng bớt câu: B bỏ các số trừ 100–156, C bỏ √100, √121, √144.</p>
+  <p class="note"><b>Lưu ý:</b> trang này vẽ bằng font hệ thống của trình duyệt nên nét chữ gần giống, không trùng từng điểm ảnh với app. Cỡ chữ (38,2 / 40pt) là con số app tính bằng bảng độ rộng ký tự thật.</p>
+</div>

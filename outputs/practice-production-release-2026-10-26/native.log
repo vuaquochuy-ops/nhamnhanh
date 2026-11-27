@@ -1,0 +1,5 @@
+
+> test:native-client
+> node nativeclienttest.cjs
+
+PASS: native khởi động không DOM; tracking nền/hiện giữ đúng thời gian, dọn listener và dữ liệu người tự xóa.

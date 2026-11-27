@@ -1,0 +1,10 @@
+{"event":"account_request","requestId":"s90813fd6c2abe583","at":1793872344411,"status":200,"outcome":"finished","totalMs":4.52,"stages":{"session":1.01,"preferences":0.34,"records":0.48,"rating":0.62,"serialize":0.06}}
+{"event":"account_request","requestId":"sbfb4ba0fbccefeb1","at":1793872344518,"status":200,"outcome":"finished","totalMs":3.07,"stages":{"session":0.53,"preferences":0.35,"records":0.79,"rating":0.28,"serialize":0.05}}
+{"event":"account_request","requestId":"s5a3bdd0b150a89aa","at":1793872344818,"status":200,"outcome":"finished","totalMs":0.51,"stages":{"session":0.21,"serialize":0.11}}
+{"event":"account_request","requestId":"s541fd0164fa05791","at":1793872344820,"status":200,"outcome":"finished","totalMs":0.7,"stages":{"session":0.18,"preferences":0.1,"records":0.22,"rating":0.02,"serialize":0.02}}
+✓ Yêu cầu tên gần đúng/SĐT, chống trùng/retry, giới hạn, danh sách riêng tư có phân trang
+✓ Chỉ quản trị đã xác nhận mới cấp; cấp đồng thời/cấp lại không chồng; mật khẩu băm, không tự gửi tin
+✓ Mật khẩu mới đăng nhập đúng người; phiên/link cũ thu hồi; kỷ lục/NQ/người khác giữ nguyên; tracking không có thông tin riêng
+(node:24902) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[report] {"kind":"research-cache","reason":"failed","heapMiB":768,"elapsedMs":986}

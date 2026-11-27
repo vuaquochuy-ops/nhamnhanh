@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kết quả Cháy Não · Leo Tháp</title>
+<style>
+:root{--paper:#EEF2F7;--gridLine:#DCE4EE;--gridMajor:#C6D3E3;--ink:#1C2A4A;--inkSoft:#5B6B8C;--red:#D6362F;--hl:#FFE45C;--tick:#1E8C6E;--key:#fff;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);color:var(--ink);background:#E3E8EF;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit;cursor:pointer}
+.rv{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #d5dbe4;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;font-size:13px}
+.rv select{padding:5px 8px;border:1px solid #c9d1dc;border-radius:8px;background:#fff;max-width:100%}
+.seg{display:inline-flex;border:1px solid #c9d1dc;border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:6px 10px}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.rv .mut{color:#6b7689}
+.stage{display:grid;gap:20px;padding:20px 16px 30px;justify-content:center;grid-template-columns:repeat(var(--cols),minmax(0,var(--fw,640px)))}
+.frameHead{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#6b7689;margin-bottom:6px}
+.frame{height:var(--fh,860px);border:1px solid #c6d0dc;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.grid{background-color:var(--paper);background-image:linear-gradient(var(--gridMajor) 1px,transparent 1px),linear-gradient(90deg,var(--gridMajor) 1px,transparent 1px),linear-gradient(var(--gridLine) 1px,transparent 1px),linear-gradient(90deg,var(--gridLine) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.bar{min-height:56px;border-bottom:2px solid var(--ink);background:var(--paper);display:flex;align-items:center;gap:8px;padding:0 20px;overflow:hidden;white-space:nowrap}
+.brand{font-size:18px;font-weight:900}
+.nav{font-size:13px;font-weight:600;color:var(--inkSoft);display:flex;gap:12px}
+.nav b{color:var(--ink)}
+.scroller{flex:1;overflow-y:auto;scrollbar-width:thin}
+.col{max-width:560px;margin:0 auto;padding:24px}
+.foot{border-top:1px solid var(--gridMajor);background:var(--paper)}
+.footIn{max-width:560px;margin:0 auto;padding:8px 24px}
+.mob .col{padding:16px}.mob .footIn{padding:8px 16px}.mob .bar{padding:0 12px}.mob .nav span{display:none}
+/* Theo ResultScreen.tsx */
+.mode{font-size:17px;font-weight:700;color:var(--inkSoft)}
+.hero{margin-top:30px;margin-bottom:24px}
+.mainLabel{font-size:15px;color:var(--inkSoft)}
+.mainLabel small{font-size:13px}
+.main{font-size:72px;line-height:1.15;font-weight:900;letter-spacing:-2px}
+.mob .main{font-size:60px}
+.stamp{display:inline-block;margin-top:6px;border:2px solid var(--inkSoft);padding:4px 10px;transform:rotate(-2deg);font-size:15px;font-weight:700;color:var(--inkSoft)}
+.stamp.new{border-color:var(--red);color:var(--red)}
+.pbLine{color:var(--inkSoft);font-size:15px;font-weight:700;margin-bottom:12px}
+.titleBlock{margin-top:30px}
+.label{font-size:13px;font-weight:800;color:var(--inkSoft);letter-spacing:.6px;text-transform:uppercase}
+.titleWrap{position:relative;display:inline-block;margin-top:6px}
+.titleWrap:before{content:"";position:absolute;left:-6px;right:-6px;bottom:6px;height:18px;background:var(--hl);transform:rotate(-1deg)}
+.titleText{position:relative;font-size:40px;line-height:48px;font-weight:900;letter-spacing:-1px}
+.elite{display:inline-block;margin-top:8px;border:4px solid var(--red);border-radius:12px;padding:2px 14px;transform:rotate(-3deg)}
+.elite span{font-size:40px;line-height:50px;font-weight:900;color:var(--red);letter-spacing:-1px}
+.caption{margin-top:8px;font-size:16px;line-height:23px;color:var(--inkSoft)}
+.nextTrack{margin-top:12px;height:6px;border-radius:3px;background:var(--gridMajor);overflow:hidden}
+.nextFill{height:6px;background:var(--ink)}
+.nextText{margin-top:6px;font-size:14px;color:var(--inkSoft)}.nextText b{color:var(--ink)}
+.saved{background:#fff;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;margin:24px 0 18px}
+.saved .m{font-weight:700;font-size:15px}.saved .l{color:var(--red);font-weight:800;font-size:15px}
+.nq{margin-bottom:24px;border:3px solid var(--ink);border-radius:14px;background:#fff;padding:12px 16px}
+.pill{border:1.5px solid var(--inkSoft);border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700;color:var(--inkSoft)}
+.nqVal{font-size:64px;line-height:70px;font-weight:900;letter-spacing:-2px;background:linear-gradient(transparent 60%,var(--hl) 60%);display:inline-block}
+.tiers{margin-bottom:24px}.tierRow{display:flex;gap:8px;margin-top:8px}
+.tierCell{flex:1;border:2px solid var(--gridMajor);border-radius:12px;padding:8px 0;text-align:center;background:#fff}
+.tierCell.e{border-color:var(--red)}.tierCell .c{font-size:26px;font-weight:900}.tierCell .n{font-size:12px;font-weight:700;color:var(--inkSoft)}.tierCell.e .c,.tierCell.e .n{color:var(--red)}
+.stats{border-top:2px solid var(--ink)}
+.statRow{display:flex;justify-content:space-between;align-items:center;height:42px;border-bottom:1px solid rgba(91,107,140,.5)}
+.statRow .k{font-size:16px}.statRow .v{font-size:19px;font-weight:800}.statRow .v small{font-size:13px;color:var(--inkSoft)}
+.actions{margin-top:24px;display:flex;flex-direction:column;gap:10px}
+.btn{height:58px;border-radius:14px;background:var(--ink);color:var(--paper);font-size:19px;font-weight:800;border:0;width:100%}
+.btn.hl{background:var(--hl);color:var(--ink)}
+.btn.sec{height:54px;border:2px solid var(--ink);background:#fff;color:var(--ink);font-size:16px}
+.quiet{min-height:44px;color:var(--inkSoft);font-size:16px;font-weight:600;background:none;border:0;width:100%}
+.feedback{font-size:13px;color:var(--inkSoft);margin-top:8px}
+/* Đề xuất */
+.roast{margin-top:10px;font-size:19px;line-height:26px;font-weight:800}.roast i{font-style:normal;color:var(--red)}
+.pos{margin-top:22px}.posLine{font-size:17px;line-height:23px;font-weight:700}
+.track{position:relative;margin-top:34px;height:12px;border-radius:6px;background:#fff;border:1.5px solid var(--ink)}
+.ahead{position:absolute;top:0;bottom:0;right:0;border-radius:0 5px 5px 0;background:var(--ink)}
+.pin{position:absolute;top:-31px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.pin.r{transform:translateX(calc(-100% + 2px));align-items:flex-end}.pin.l{transform:translateX(-2px);align-items:flex-start}
+.pin .tag{background:var(--paper);border:2px solid var(--red);color:var(--red);font-size:13px;font-weight:900;padding:1px 7px;transform:rotate(-2deg)}
+.pin .stick{width:3px;height:22px;background:var(--red);margin-top:1px;border-radius:2px}
+.trackEnds{display:flex;justify-content:space-between;margin-top:6px;font-size:12px;font-weight:700;color:var(--inkSoft)}
+.floorName{display:inline-block;margin-top:4px;font-size:22px;font-weight:900;background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 4px}
+.hearts{font-size:15px;color:var(--inkSoft);margin-top:8px}
+.floorTag{display:inline-block;margin-left:8px;font-size:16px;font-weight:800;color:var(--inkSoft);vertical-align:middle}
+.detailHead{margin-top:48px;padding-top:14px;border-top:2px dashed var(--gridMajor);margin-bottom:14px}
+.savedSlim{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:10px 14px;margin:18px 0;font-size:14px}
+.savedSlim a{color:var(--red);font-weight:800;white-space:nowrap}
+.twoBtns{display:flex;gap:10px}.twoBtns .btn{flex:1}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:6px 0 10px}
+.goals .g{display:flex;flex-direction:column;gap:1px;padding-left:10px;border-left:3px solid var(--gridMajor)}
+.goals .g.near{border-left-color:var(--hl)}
+.goals .g.near .gv{font-weight:800}
+.goals .gl{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--inkSoft)}
+.goals .gv{font-size:14px;line-height:19px}.goals .gv b{font-weight:900;white-space:nowrap}
+.goals .g.near .gv b{background:linear-gradient(transparent 55%,var(--hl) 55%)}
+.notes{max-width:1300px;margin:0 auto 40px;padding:0 16px;font-size:14px;line-height:1.55;color:#3c475c}
+.notes h2{font-size:15px;margin:14px 0 6px}.notes li{margin:3px 0 3px 18px}
+.notes table{border-collapse:collapse;width:100%;background:#fff;font-size:13px}.notes td,.notes th{border:1px solid #e1e6ee;padding:5px 8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<div class="rv">
+  <b>Prototype kết quả · Cháy Não & Leo Tháp</b>
+  <span class="seg" id="modeSeg"><button data-v="blitz" aria-pressed="true">Cháy Não</button><button data-v="zen" aria-pressed="false">Leo Tháp</button></span>
+  <label>Ván mẫu <select id="sc"></select></label>
+  <span class="seg" id="view"><button data-v="both" aria-pressed="true">So sánh</button><button data-v="prop" aria-pressed="false">Đề xuất</button><button data-v="cur" aria-pressed="false">Hiện tại</button></span>
+  <span class="seg" id="lay"><button data-v="desk" aria-pressed="true">Máy tính</button><button data-v="mob" aria-pressed="false">Điện thoại</button></span>
+  <span class="mut">Số liệu giả lập · Draft chưa duyệt</span>
+</div>
+<div class="stage" id="stage"></div>
+<div class="notes" id="notes"></div>
+
+<script>
+const TITLES=['Học sinh lớp 1','Học sinh lớp 2','Học sinh lớp 3','Học sinh lớp 4','Học sinh lớp 5','Học sinh lớp 6','Học sinh lớp 7','Học sinh lớp 8','Học sinh lớp 9','Học sinh lớp 10','Học sinh lớp 11','Học sinh lớp 12','Thủ khoa','Thần đồng','Máy tính người'];
+const CAPS=['Mới làm quen với phép tính. Chơi thêm vài ván là lên lớp ngay!','Ôn lại bảng cửu chương một chút nhé 😄','Đã vững cộng trừ, giờ tăng tốc thôi.','Tiến bộ rõ rệt. Cố giữ combo lâu hơn!','Đủ sức thi học sinh giỏi cấp trường.','Nhẩm nhanh hơn khối người rồi đấy.','Tay nhanh, đầu còn nhanh hơn.','Bắt đầu có dáng dân chuyên Toán.','Đầu óc nhạy bén thật sự.','Nhẩm như máy, sai rất ít.','Hiếm ai theo kịp tốc độ này.','Chỉ còn một bước nữa là Thủ khoa.','Đứng đầu cả khối. Bạn bè nên dè chừng.','Tốc độ này không phải ai cũng tin.','Có chắc bạn không phải là máy tính?'];
+const FLOORS=['Lớp học','Thư viện','Phòng thi','Học viện','Đài quan sát','Phòng thí nghiệm','Đỉnh trí tuệ','Thiên hà','Vũ trụ','Huyền thoại'];
+const floorName=f=>FLOORS[Math.min(f,10)-1]+(f>10?` +${f-10}`:'');
+const nf=n=>Math.round(n).toLocaleString('vi-VN');
+const short=t=>t.replace('Học sinh ','');
+
+/* ---------- Ván mẫu (giả lập) ---------- */
+const BLITZ=[
+ {id:'b-first',label:'Ván đầu · lớp 5 · 2.140 điểm',score:2140,pen:120,wrong:3,skip:0,correct:19,title:4,prog:.4,pb:{isNew:true,prev:null},behind:78,roast:['Khởi đầu khiêm tốn.','Rất khiêm tốn.'],cls:{q:3,to:5},rec:null,nq:{v:84,prov:true},tiers:[4,9,5,1],combo:6},
+ {id:'b-grit',label:'Ván 4 · lớp 5 · vẫn thấp',score:2360,pen:80,wrong:2,skip:0,correct:20,title:4,prog:.55,pb:{isNew:false,prev:2610},behind:75,roast:['Hệ Never Give Up.','Nhanh thì chưa, lì thì có.'],cls:{q:2,to:5},rec:250,nq:{v:86,prov:true,d:1},tiers:[5,10,4,1],combo:7},
+ {id:'b-worse',label:'Kém ván trước · lớp 6',score:3010,pen:200,wrong:5,skip:0,correct:24,title:5,prog:.3,pb:{isNew:false,prev:3920},behind:61,roast:['Ủa,','cháy ngược à?'],cls:{q:3,to:6},rec:910,nq:{v:95,prov:false,d:-3},tiers:[8,10,5,1],combo:9},
+ {id:'b-up',label:'Vừa lên lớp 8',score:4480,pen:40,wrong:1,skip:0,correct:31,title:7,prog:.05,pb:{isNew:true,prev:3920},behind:39,titleUp:true,roast:['Ơ,','tưởng chỉ được thế thôi.'],cls:{q:4,to:8},rec:null,nq:{v:108,prov:false,d:6},tiers:[14,12,4,1],combo:15},
+ {id:'b-top',label:'Thủ khoa · hơn 94%',score:7920,pen:0,wrong:0,skip:0,correct:44,title:12,prog:.4,pb:{isNew:true,prev:7410},behind:6,roast:['Được.','Cho gáy một ván.'],cls:{q:5,to:13},rec:null,nq:{v:131,prov:false,d:4},tiers:[30,12,2,0],combo:44},
+];
+const TOWER=[
+ {id:'t-first',label:'Ván đầu · ngã tầng 2',floor:2,prog:3,score:1180,hearts:0,correct:12,wrong:2,ngu:1,bosses:1,pb:{isNew:true,prev:null},behind:72,roast:['Mới tới thư viện','đã hết hơi.'],nq:{v:82,prov:true},tiers:[2,6,3,1],combo:6},
+ {id:'t-grit',label:'Ván 5 · vẫn tầng 2',floor:2,prog:6,score:1420,hearts:0,correct:15,wrong:2,ngu:1,bosses:1,pb:{isNew:false,prev:2650},behind:69,roast:['Hệ Never Give Up.','Ngã nhiều, vẫn leo.'],nq:{v:85,prov:true,d:1},tiers:[3,7,4,1],combo:7},
+ {id:'t-ngu',label:'Chết vì đứng hình · tầng 4',floor:4,prog:2,score:3890,hearts:0,correct:29,wrong:0,ngu:3,bosses:3,pb:{isNew:false,prev:4210},behind:48,roast:['Không sai câu nào.','Chỉ đứng hình đến chết.'],nq:{v:97,prov:false,d:0},tiers:[6,12,8,3],combo:18},
+ {id:'t-pb',label:'Kỷ lục mới · tầng 7',floor:7,prog:5,score:9640,hearts:0,correct:59,wrong:2,ngu:1,bosses:6,pb:{isNew:true,prev:7980},behind:12,roast:['Leo cao hơn rồi.','Nóc vẫn còn xa.'],nq:{v:121,prov:false,d:5},tiers:[24,26,8,1],combo:27},
+ {id:'t-legend',label:'Huyền thoại · tầng 12',floor:12,prog:1,score:21400,hearts:0,correct:100,wrong:1,ngu:2,bosses:11,pb:{isNew:true,prev:19800},behind:0.5,roast:['Tháp này','nhỏ quá rồi.'],nq:{v:148,prov:false,d:3},tiers:[60,32,7,1],combo:61},
+];
+
+/* ---------- Chung ---------- */
+function shell(inner,foot,mob){return `<div class="bar"><span class="brand">Nhẩm Nhanh</span><span class="nav"><b>Chơi đơn</b><span>Đấu 1v1</span><span>Đua nhóm</span><span>Ngôi đền não to</span></span></div><div class="scroller grid">${inner}</div><div class="foot"><div class="footIn">${foot}</div></div>`;}
+function titleHTML(i){return i>=12?`<div class="elite"><span>${TITLES[i]}</span></div>`:`<div class="titleWrap"><span class="titleText">${TITLES[i]}</span></div>`;}
+function tiersHTML(t){const n=['Thần đồng','Cấp 3','Cấp 2','NGU'];return `<div class="tiers"><div class="label">Tốc độ từng câu</div><div class="tierRow">${t.map((c,i)=>`<div class="tierCell${i===0?' e':''}"><div class="c num">${c}</div><div class="n">${n[i]}</div></div>`).join('')}</div></div>`;}
+function statsHTML(rows){return `<div class="stats">${rows.map(([k,v])=>`<div class="statRow"><span class="k">${k}</span><span class="v num">${v}</span></div>`).join('')}</div>`;}
+function posHTML(behind,modeName,ends){
+  const p=behind>50?`Bạn kém hơn ${Math.min(99,Math.ceil(behind))}% người chơi ${modeName}.`:behind<1?`Bạn hơn 99% người chơi ${modeName}.`:`Bạn hơn ${Math.min(99,Math.floor(100-behind))}% người chơi ${modeName}.`;
+  const m=Math.max(0,Math.min(100,100-behind));const cls=m>85?'r':m<15?'l':'';
+  return `<div class="pos"><div class="posLine">${p}</div><div class="track"><div class="ahead" style="left:${m}%"></div><div class="pin ${cls}" style="left:${m}%"><span class="tag">Bạn</span><span class="stick"></span></div></div><div class="trackEnds"><span>Never Give Up nhất</span><span>${ends}</span></div></div>`;}
+const goalsHTML=g=>`<div class="goals">${g.map(x=>`<div class="g${x.near?' near':''}"><span class="gl">${x.label}</span><span class="gv">${x.value}</span></div>`).join('')}</div>`;
+const nqCurrent=nq=>`<div class="nq"><div style="display:flex;gap:8px;align-items:center"><span class="label">Chỉ số nhẩm · NQ</span>${nq.prov?'<span class="pill">đang ước lượng</span>':''}</div><div class="nqVal num">${nq.v}</div><div style="font-size:15px;color:var(--inkSoft)">${nq.prov?'Chơi thêm vài ván để có xếp hạng %.':'Top 40% người chơi'}</div><div style="font-size:12px;color:var(--inkSoft);margin-top:6px">Chỉ số của game, không phải IQ. Tăng dần khi bạn luyện tập.</div></div>`;
+const nqRow=nq=>['Chỉ số nhẩm · NQ',`${nq.v} <small>${nq.prov?'đang ước lượng':nq.d?(nq.d>0?'▲ +'+nq.d:'▼ −'+(-nq.d)):''}</small>`];
+const curActions=`<div class="actions"><button class="btn">Khoe &amp; thách bạn bè</button><button class="btn">Xem lại bài vừa chơi</button><button class="btn hl">Luyện các dạng vừa vướng</button><div class="feedback">Góp ý cho Nhẩm Nhanh ›</div></div>`;
+function propDetails(tiers,rows,shareUp){return `<div class="detailHead"><span class="label">Chi tiết ván</span></div>${tiersHTML(tiers)}${statsHTML(rows)}<div class="savedSlim"><span>Ván khách đang lưu trên máy này.</span><a>Đăng nhập để giữ →</a></div><div class="actions" style="margin-top:6px"><button class="btn hl">Luyện các dạng vừa vướng</button><div class="twoBtns">${shareUp?'':'<button class="btn sec">Khoe &amp; thách</button>'}<button class="btn sec">Xem lại bài vừa chơi</button></div><div class="feedback">Góp ý cho Nhẩm Nhanh ›</div></div>`;}
+const footer=(goals)=>`${goals?goalsHTML(goals):''}<button class="btn">Chơi lại</button><button class="quiet">Về màn hình chính</button>`;
+const stamp=(pb,unit)=>pb.isNew?`<span class="stamp new">${pb.prev===null?'Kỷ lục đầu tiên của bạn':`Kỷ lục mới — cũ là ${nf(pb.prev)}${unit}`}</span>`:`<span class="stamp">Kỷ lục ${nf(pb.prev)}${unit} · kém ${nf(pb.diff)}${unit}</span>`;
+
+/* ---------- Cháy Não ---------- */
+function blitzCur(r){
+  const best=r.pb.isNew?r.score:r.pb.prev;
+  const rec=r.pb.isNew?(r.pb.prev===null?'Kỷ lục đầu tiên của bạn':`Vãi! Kỷ lục mới — cũ là ${nf(r.pb.prev)}`):`Kém kỷ lục ${nf(r.pb.prev-r.score)} điểm`;
+  const inner=`<div class="col"><div class="mode">Cháy Não</div>
+  <div class="hero"><div class="mainLabel">Điểm</div><div class="main num">${nf(r.score)}</div><span class="stamp${r.pb.isNew?' new':''}">${rec}</span></div>
+  <div class="pbLine">Kỷ lục của bạn: ${nf(best)} điểm</div>
+  <div class="titleBlock"><div class="label">Danh hiệu</div>${titleHTML(r.title)}<div class="caption">${CAPS[r.title]}</div>
+  <div class="nextTrack"><div class="nextFill" style="width:${r.prog*100}%"></div></div><div class="nextText">Còn ${Math.max(1,Math.round((1-r.prog)*100))}% nữa lên <b>${TITLES[r.title+1]}</b></div></div>
+  <div class="saved"><div class="m">Đã giữ ván khách trên máy này.</div><div class="l">Đăng ký / đăng nhập để giữ các ván đã chơi →</div></div>
+  ${nqCurrent(r.nq)}${tiersHTML(r.tiers)}
+  ${statsHTML([['Thời gian','1:00.00'],['Câu đúng / phút',r.correct.toFixed(1)],['Chính xác',Math.round(r.correct/(r.correct+r.wrong)*100)+'%'],['Combo dài nhất',r.combo],['Độ khó cao nhất','Khó'],...(r.pen?[['Điểm bị trừ',`−${r.pen} (${r.wrong} sai)`]]:[])])}
+  ${curActions}</div>`;
+  return shell(inner,footer(null));
+}
+function blitzProp(r){
+  const pb={...r.pb,diff:r.pb.isNew?0:r.pb.prev-r.score};
+  const shareUp=r.titleUp||r.behind<=10;
+  const recGap=r.pb.isNew?null:r.pb.prev-r.score;
+  // Ô gần hơn: so số câu cần đúng thêm (ước ~110 điểm/câu đúng ở mức này)
+  const recQ=recGap===null?null:Math.ceil(recGap/110);
+  const classNear=recQ===null||r.cls.q<=recQ;
+  const goals=[
+    {label:'Lên lớp',value:r.title>=14?'Đỉnh thang rồi. Còn mỗi kỷ lục.':`Đúng thêm <b>~${r.cls.q} câu</b> → <b>${short(TITLES[r.title+1])}</b>`,near:classNear},
+    r.pb.isNew?{label:'Kỷ lục',value:`<b>${nf(r.score)}</b> · vừa lập, giữ nhé`,near:false}:{label:'Phá kỷ lục',value:`Thêm <b>${nf(recGap)} điểm</b> (~${recQ} câu đúng)`,near:!classNear},
+  ];
+  const inner=`<div class="col"><div class="mode">Cháy Não · 60 giây</div>
+  <div class="hero" style="margin-top:22px;margin-bottom:0"><div class="mainLabel">Điểm${r.pen?` <small>· đã trừ ${r.pen} (${r.wrong} sai)</small>`:''}</div><div class="main num">${nf(r.score)}</div>${stamp(pb,'')}</div>
+  <div class="titleBlock"><div class="label">Danh hiệu</div>${titleHTML(r.title)}<div class="roast">${r.roast[0]} <i>${r.roast[1]}</i></div>
+  ${posHTML(r.behind,'Cháy Não','điểm cao nhất')}
+  ${shareUp?'<div style="margin-top:18px"><button class="btn sec">Khoe &amp; thách bạn bè</button></div>':''}</div>
+  ${propDetails(r.tiers,[['Câu đúng',r.correct],['Chính xác',Math.round(r.correct/(r.correct+r.wrong)*100)+'%'],['Combo dài nhất',r.combo],...(r.pen?[['Điểm bị trừ',`−${r.pen} (${r.wrong} sai)`]]:[]),nqRow(r.nq)],shareUp)}</div>`;
+  return shell(inner,footer(goals));
+}
+
+/* ---------- Leo Tháp ---------- */
+function towerCur(r){
+  const best=r.pb.isNew?r.score:r.pb.prev;
+  const rec=r.pb.isNew?(r.pb.prev===null?'Kỷ lục đầu tiên của bạn':`Vãi! Kỷ lục mới — cũ là ${nf(r.pb.prev)}`):`Kém kỷ lục ${nf(r.pb.prev-r.score)} điểm`;
+  const elite=r.floor>=10;
+  const inner=`<div class="col"><div class="mode">Leo Tới Nóc</div>
+  <div class="hero"><div class="mainLabel">Điểm</div><div class="main num">${nf(r.score)}</div><span class="stamp${r.pb.isNew?' new':''}">${rec}</span></div>
+  <div class="pbLine">Kỷ lục của bạn: ${nf(best)} điểm</div>
+  <div class="titleBlock"><div class="label">Danh hiệu</div>${elite?`<div class="elite"><span>Tầng ${r.floor}</span></div>`:`<div class="titleWrap"><span class="titleText">Tầng ${r.floor}</span></div>`}<div class="caption">Hết tim! Leo lại để vượt kỷ lục của bạn.</div></div>
+  <div class="saved"><div class="m">Đã giữ ván khách trên máy này.</div><div class="l">Đăng ký / đăng nhập để giữ các ván đã chơi →</div></div>
+  ${nqCurrent(r.nq)}${tiersHTML(r.tiers)}
+  ${statsHTML([['Tầng đạt được',r.floor],['Câu đúng',r.correct],['Tim còn lại','0/3'],['Thời gian','3:12.40'],['Câu đúng / phút','18.4'],['Chính xác',Math.round(r.correct/(r.correct+r.wrong)*100)+'%'],['Combo dài nhất',r.combo],['Độ khó cao nhất','Rất khó'],['Chạm NGU',r.ngu+' lần'],['Câu trùm đã hạ',r.bosses+' 👑']])}
+  ${curActions}</div>`;
+  return shell(inner,footer(null));
+}
+function towerProp(r){
+  const pb={...r.pb,diff:r.pb.isNew?0:r.pb.prev-r.score};
+  const shareUp=r.pb.isNew&&r.pb.prev!==null||r.behind<=10;
+  const left=9-r.prog; // mỗi tầng 9 câu, câu cuối là trùm
+  const recGap=r.pb.isNew?null:r.pb.prev-r.score;
+  const recQ=recGap===null?null:Math.ceil(recGap/150);
+  const floorNear=recQ===null||left<=recQ;
+  const goals=[
+    {label:`Lên tầng ${r.floor+1}`,value:`Còn <b>${left} câu</b>, câu cuối là <b>trùm 👑</b>`,near:floorNear},
+    r.pb.isNew?{label:'Kỷ lục',value:`<b>${nf(r.score)} điểm</b> · vừa lập, giữ nhé`,near:false}:{label:'Phá kỷ lục',value:`Thêm <b>${nf(recGap)} điểm</b> (~${recQ} câu đúng)`,near:!floorNear},
+  ];
+  const lost=[r.wrong?`${r.wrong} sai`:'',r.ngu?`${r.ngu} lần NGU`:''].filter(Boolean).join(' + ');
+  const inner=`<div class="col"><div class="mode">Leo Tới Nóc</div>
+  <div class="hero" style="margin-top:22px;margin-bottom:0"><div class="mainLabel">Điểm <small>· hạ ${r.bosses} trùm</small></div>
+  <div class="main num">${nf(r.score)}</div>${stamp(pb,' điểm')}<div class="hearts">Hết 3 tim vì ${lost}</div></div>
+  <div class="titleBlock"><div class="label">Leo tới</div>${r.floor>=10?`<div class="elite"><span>Tầng ${r.floor}</span></div>`:`<div class="titleWrap"><span class="titleText">Tầng ${r.floor}</span></div>`} <span class="floorTag">${floorName(r.floor)}</span>
+  <div class="roast">${r.roast[0]} <i>${r.roast[1]}</i></div>
+  ${posHTML(r.behind,'Leo Tháp','lên nóc')}
+  ${shareUp?'<div style="margin-top:18px"><button class="btn sec">Khoe &amp; thách bạn bè</button></div>':''}</div>
+  ${propDetails(r.tiers,[['Câu đúng',r.correct],['Chính xác',Math.round(r.correct/(r.correct+r.wrong)*100)+'%'],['Combo dài nhất',r.combo],['Chạm NGU',r.ngu+' lần'],['Câu trùm đã hạ',r.bosses+' 👑'],['Thời gian','3:12.40'],nqRow(r.nq)],shareUp)}</div>`;
+  return shell(inner,footer(goals));
+}
+
+/* ---------- Ghi chú ---------- */
+const NOTES={
+ blitz:`<h2>Cháy Não — đề xuất</h2><ul>
+ <li>Cùng khung Nước Rút: <b>Điểm</b> (đã trừ phạt ghi ở nhãn) + một con dấu kỷ lục; bỏ dòng “Kỷ lục của bạn”.</li>
+ <li><b>Danh hiệu</b> giữ (Cháy Não dùng chung thang lớp), câu khịa thay dòng mô tả; dùng chung ngân hàng câu đã duyệt cho Nước Rút, riêng câu “kém ván trước” đổi thành “Ủa, cháy ngược à?”.</li>
+ <li><b>Vị trí</b>: “Bạn kém hơn X% / hơn Y% người chơi Cháy Não” — so với kỷ lục điểm mỗi người ở luật hiện hành; hai đầu thanh “Never Give Up nhất” · “điểm cao nhất”.</li>
+ <li><b>Hai mục tiêu</b>: Lên lớp (“đúng thêm ~k câu”, vì 60 s cố định nên không nói bằng giây) | Phá kỷ lục (“thêm N điểm (~k câu)”). Ô cần ít câu hơn được tô.</li>
+ <li>NQ, tốc độ từng câu, chỉ số, lưu ván, luyện/xem lại xuống Chi tiết ván.</li></ul>`,
+ zen:`<h2>Leo Tháp — đề xuất</h2><ul>
+ <li><b>Huy chốt giữ Điểm làm số lớn</b> (31/10). Ô danh hiệu đổi nhãn thành “Leo tới”: <b>Tầng 7</b> (từ tầng 10 thành con dấu đỏ) + tên tầng nhỏ bên cạnh; con dấu kỷ lục theo điểm.</li>
+ <li>Dòng “Hết 3 tim vì 2 sai + 1 lần NGU” — cho biết thua vì đâu.</li>
+ <li><b>Câu khịa riêng cho Leo Tháp</b> (nháp, cần duyệt) thay “Hết tim! Leo lại…”.</li>
+ <li><b>Vị trí</b>: “Bạn kém hơn X% / hơn Y% người chơi Leo Tháp” theo kỷ lục điểm mỗi người ở luật t4; đầu thanh “lên nóc”.</li>
+ <li><b>Hai mục tiêu</b>: Lên tầng kế (“còn k câu, câu cuối là trùm 👑”) | Phá kỷ lục (“thêm N điểm”).</li></ul>
+ <h2>Câu khịa Leo Tháp (nháp)</h2><table><tr><th>Tình huống</th><th>Câu</th></tr>
+ <tr><td>Tầng 1–2, ván đầu</td><td>Mới tới thư viện <i>đã hết hơi.</i> (tầng 1: “Mới ra khỏi lớp học đã hết hơi.”)</td></tr>
+ <tr><td>Tầng 1–2, từ ván 2</td><td>Hệ Never Give Up. <i>Ngã nhiều, vẫn leo.</i></td></tr>
+ <tr><td>Tầng 3–4</td><td>Leo được nửa cầu thang. <i>Thở đi rồi leo tiếp.</i></td></tr>
+ <tr><td>Tầng 5–6</td><td>Cao rồi đấy. <i>Đừng nhìn xuống.</i></td></tr>
+ <tr><td>Tầng 7–9</td><td>Gió trên này mạnh. <i>Giữ tim cho chắc.</i></td></tr>
+ <tr><td>Tầng 10+</td><td>Tháp này <i>nhỏ quá rồi.</i></td></tr>
+ <tr><td>Kỷ lục mới (chưa tới 10)</td><td>Leo cao hơn rồi. <i>Nóc vẫn còn xa.</i></td></tr>
+ <tr><td>Kém ván trước</td><td>Ủa, <i>tháp thấp đi à?</i></td></tr>
+ <tr><td>Mất tim chủ yếu vì NGU, 0 sai</td><td>Không sai câu nào. <i>Chỉ đứng hình đến chết.</i></td></tr>
+ <tr><td>5 ván không cải thiện</td><td>Quen tầng này quá <i>không nỡ leo à?</i></td></tr></table>`,
+};
+
+/* ---------- Điều khiển ---------- */
+let st={mode:'blitz',id:null,view:innerWidth<1100?'prop':'both',lay:'desk'};
+const sel=document.getElementById('sc');
+function fill(){const list=st.mode==='blitz'?BLITZ:TOWER;sel.innerHTML=list.map(s=>`<option value="${s.id}">${s.label}</option>`).join('');if(!list.some(s=>s.id===st.id))st.id=list[0].id;sel.value=st.id;}
+function render(){
+  fill();const list=st.mode==='blitz'?BLITZ:TOWER;const r=list.find(s=>s.id===st.id);
+  const views=st.view==='both'?['cur','prop']:[st.view];const mob=st.lay==='mob';
+  const stage=document.getElementById('stage');stage.style.setProperty('--cols',views.length);stage.style.setProperty('--fw',mob?'390px':'640px');
+  stage.innerHTML=views.map(v=>`<div><div class="frameHead">${v==='cur'?'Hiện tại · web c2e6ebf':'Đề xuất · Draft'}</div><div class="frame${mob?' mob':''}">${st.mode==='blitz'?(v==='cur'?blitzCur(r):blitzProp(r)):(v==='cur'?towerCur(r):towerProp(r))}</div></div>`).join('');
+  document.getElementById('notes').innerHTML=NOTES[st.mode];
+  for(const [id,key] of [['modeSeg','mode'],['view','view'],['lay','lay']])document.querySelectorAll('#'+id+' button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st[key]));
+}
+for(const [id,key] of [['modeSeg','mode'],['view','view'],['lay','lay']])document.getElementById(id).onclick=e=>{const v=e.target.dataset.v;if(v){st[key]=v;if(key==='mode')st.id=null;render();}};
+sel.onchange=()=>{st.id=sel.value;render();};
+render();
+</script>
+</body>
+</html>

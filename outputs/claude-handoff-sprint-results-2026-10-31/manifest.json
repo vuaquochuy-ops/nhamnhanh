@@ -1,0 +1,213 @@
+{
+  "purpose": "Huy-requested Claude handoff; all proposed UI remains Draft",
+  "sourceHead": "c2e6ebf4273cfef3f49f4a42f46fa9f9abe37c9c",
+  "sourceCleanAtPackaging": true,
+  "files": [
+    {
+      "path": "CLAUDE_HANDOFF.md",
+      "bytes": 15125,
+      "sha256": "273d011350a0855740368b742527fd416894bdd1816a89663c6fc084b56fb96f"
+    },
+    {
+      "path": "PROMPT_CHO_CLAUDE.txt",
+      "bytes": 1332,
+      "sha256": "dc2f4a2c60a8cb513cde92a3498030490ab8c2bb95ed8c86c9cec8eb1c6f31dc"
+    },
+    {
+      "path": "analysis/sprint-journey-2026-10-31/README.md",
+      "bytes": 15704,
+      "sha256": "4a139a60992d74550358090aee1b07a59b3669982ba45c18be662181d8b5e40e"
+    },
+    {
+      "path": "analysis/sprint-journey-2026-10-31/aggregates.json",
+      "bytes": 57541,
+      "sha256": "7427706a384172ce47b78fa437ea713030b78fb99d1cd4b225ab4ec0a0afee26"
+    },
+    {
+      "path": "analysis/sprint-tiers-review-2026-10-31/README.md",
+      "bytes": 13163,
+      "sha256": "c66f0db507752acc416a18e3b067355e863525b896b3762a7e373685a91a09ff"
+    },
+    {
+      "path": "analysis/sprint-tiers-review-2026-10-31/aggregates.json",
+      "bytes": 57541,
+      "sha256": "dfe718432b0e36e2c19ebbd3e38b3cc99366d23e0ef5a8a46991dfa319faa6c1"
+    },
+    {
+      "path": "current-web-source/server/leaderboard.ts",
+      "bytes": 3211,
+      "sha256": "3a68bc04ae167f39bbffd0e58ce00b45801705ae5470a57b3db0815b9957dca1"
+    },
+    {
+      "path": "current-web-source/server/runStorage.ts",
+      "bytes": 18454,
+      "sha256": "ff0f043ed632f34e04cb7577dad2a27206571eb1c3e986cd90f0a4d8ecda450e"
+    },
+    {
+      "path": "current-web-source/src/components/GridPaper.tsx",
+      "bytes": 1937,
+      "sha256": "2985bc8186c67f5eb5d057c714d2e4a31c03eec632a82239690531fdfa6a35b0"
+    },
+    {
+      "path": "current-web-source/src/components/NqCard.tsx",
+      "bytes": 4645,
+      "sha256": "9ef8168d9dfad156d8ec69599c09d9c9962ca8af2bce0b308cd3ce08f9cfa4f9"
+    },
+    {
+      "path": "current-web-source/src/components/SprintMasteryCard.tsx",
+      "bytes": 4907,
+      "sha256": "c8b5d87edd2befdf859724adcb680e99e005aaaaa5eb96888468173ab82da9a2"
+    },
+    {
+      "path": "current-web-source/src/components/layout.tsx",
+      "bytes": 7852,
+      "sha256": "f81a1c4ef34b418421d4c4e0627e2e85afe5a710c1c0d73b9d67560244a95df7"
+    },
+    {
+      "path": "current-web-source/src/engine/modes.ts",
+      "bytes": 9240,
+      "sha256": "81a030c7035d0ecb74aa488c7144a152caaa7c8759989dac7fc2989ce2007ea6"
+    },
+    {
+      "path": "current-web-source/src/engine/rank.ts",
+      "bytes": 4403,
+      "sha256": "444b621cf82b923c3ad24caee7af43c70fc5589fffeac9750dd940ff975af75e"
+    },
+    {
+      "path": "current-web-source/src/engine/rating.ts",
+      "bytes": 6613,
+      "sha256": "32845d3e9bbc0c8f4c0141f7913f8ddef6aa2a2df2eef5b9bd4b51067f9b4c32"
+    },
+    {
+      "path": "current-web-source/src/engine/sprintMastery.ts",
+      "bytes": 5374,
+      "sha256": "5b026a55223a61fcb2c05aef7ca9e09a089c87e61dba89e17cb7513049ed9f89"
+    },
+    {
+      "path": "current-web-source/src/screens/LeaderboardScreen.tsx",
+      "bytes": 21904,
+      "sha256": "0560576ebf9bb37c7e608b580c6c599e98bda3a4a566315926d2600d9c7b1b82"
+    },
+    {
+      "path": "current-web-source/src/screens/ResultScreen.tsx",
+      "bytes": 24837,
+      "sha256": "72b8c4bdb3d21218dd2702229ef89b7fc7a5d0495245d24045e5969a2ad58f7c"
+    },
+    {
+      "path": "current-web-source/src/theme.ts",
+      "bytes": 512,
+      "sha256": "f8631bed6b83312e619bb135ba9e5a16904af717d3e55b2e2210e868a578a192"
+    },
+    {
+      "path": "preview-source/sprint-web-result-aligned-2026-10-31/README.md",
+      "bytes": 3730,
+      "sha256": "e11f84e9ca2d03a5edb4d7a08659f05abf55bb30f349101d1d686aaf17b0a5fa"
+    },
+    {
+      "path": "preview-source/sprint-web-result-aligned-2026-10-31/ResultScreen.preview.tsx",
+      "bytes": 25528,
+      "sha256": "b5841b11b1e04b40695a6845d429028589430c239b7dc43f07ddd1efba1ad41a"
+    },
+    {
+      "path": "preview-source/sprint-web-result-aligned-2026-10-31/build.cjs",
+      "bytes": 5858,
+      "sha256": "78232a09bf55a15ab50289e5c98cecc93586af1473cc972f3a1754b20cd213a2"
+    },
+    {
+      "path": "preview-source/sprint-web-result-aligned-2026-10-31/fragment.html",
+      "bytes": 1713,
+      "sha256": "ccb166f883e7e171d06b58aea512a7e05a354b0f554104877bdccd2bd9f1cccf"
+    },
+    {
+      "path": "preview-source/sprint-web-result-aligned-2026-10-31/preview.tsx",
+      "bytes": 4456,
+      "sha256": "508f1f4abf6cd28f9dc1b7d7b9db14e3a49eae018051334ba4af3ad7813ca985"
+    },
+    {
+      "path": "preview-source/sprint-web-result-aligned-2026-10-31/source-manifest.json",
+      "bytes": 864,
+      "sha256": "774dc2f4da6f6e9cf04a3b4efb24e35c031c0d7fe20b9343067c308b86b52ae1"
+    },
+    {
+      "path": "preview-source/sprint-web-result-simple-2026-10-31/README.md",
+      "bytes": 3427,
+      "sha256": "2904b2d12ad88f77872b8f1de8307faa161eb44638c51b2d7beabb0d9f2b82b3"
+    },
+    {
+      "path": "preview-source/sprint-web-result-simple-2026-10-31/ResultScreen.preview.tsx",
+      "bytes": 29623,
+      "sha256": "b5fcb70d9a61b7bda1640ccdbcb4e6b10179de9d0a4e5cd43f71b50840b3ee1f"
+    },
+    {
+      "path": "preview-source/sprint-web-result-simple-2026-10-31/build.cjs",
+      "bytes": 6945,
+      "sha256": "aea4e9c7c141c4ae278e5115a7f63f9911e8d634c8e59a336d1fbad1020b9fe2"
+    },
+    {
+      "path": "preview-source/sprint-web-result-simple-2026-10-31/fragment.html",
+      "bytes": 1710,
+      "sha256": "71a0a311a03d7e8815912b56f3034eeab8a10c8abec4ac59718f269ced6d1e7a"
+    },
+    {
+      "path": "preview-source/sprint-web-result-simple-2026-10-31/preview.tsx",
+      "bytes": 5736,
+      "sha256": "715cd9d2db0e057018844b500ee2889302baed7da12415c3da383af973ae4481"
+    },
+    {
+      "path": "preview-source/sprint-web-result-simple-2026-10-31/simplify.cjs",
+      "bytes": 3966,
+      "sha256": "edd12d30cf91db64a387182e099b0b70a35bb7ea009638d5e06b2ebbe393cd33"
+    },
+    {
+      "path": "preview-source/sprint-web-result-simple-2026-10-31/source-manifest.json",
+      "bytes": 1103,
+      "sha256": "159444ea451345c748b12fd5d3a62496161d50624c630e03f01f47b75faebee0"
+    },
+    {
+      "path": "preview-source/sprint-web-roast-prototype-2026-10-31/README.md",
+      "bytes": 6485,
+      "sha256": "99f85efbe407088440b2672f0cdca1e51cc9a1642e94eafaecb60a51cf7cba4a"
+    },
+    {
+      "path": "preview-source/sprint-web-roast-prototype-2026-10-31/ResultScreen.preview.tsx",
+      "bytes": 26308,
+      "sha256": "6e0bc66b364d9629d4241228e2fb9d66e71f28292ebbfced97c35c0f51f9b100"
+    },
+    {
+      "path": "preview-source/sprint-web-roast-prototype-2026-10-31/build.cjs",
+      "bytes": 6926,
+      "sha256": "3b7869c70abaec58bf580f959ca6afdd63257860b4c66ff2d98dcda64aa2408d"
+    },
+    {
+      "path": "preview-source/sprint-web-roast-prototype-2026-10-31/fragment.html",
+      "bytes": 1692,
+      "sha256": "6f54de1fce6de61587224e624a9fb0b4c83dba6c989edc506e36cfae0860a993"
+    },
+    {
+      "path": "preview-source/sprint-web-roast-prototype-2026-10-31/preview.tsx",
+      "bytes": 5725,
+      "sha256": "7aaec075881b6707220d325660f59144065c58040d0a8e54910055ffb5d83a19"
+    },
+    {
+      "path": "preview-source/sprint-web-roast-prototype-2026-10-31/source-manifest.json",
+      "bytes": 1131,
+      "sha256": "57b46ca7a0d8a8990137c6232a22f6e37f6259295383755a3642111c4e6a696b"
+    },
+    {
+      "path": "prototypes/aligned-existing.html",
+      "bytes": 939562,
+      "sha256": "86d42752617ac3a26b7b27bc8228a2452c7dcf4e61b3f6327511721f44f3ab33"
+    },
+    {
+      "path": "prototypes/roast-ranked-v3.html",
+      "bytes": 941951,
+      "sha256": "ecb343f9097b0c856813460d4f2ba66c870b4e294274cb20f487778175445c30"
+    },
+    {
+      "path": "prototypes/simple-unapproved-v4.html",
+      "bytes": 945479,
+      "sha256": "b0b6d39205acbfc06a949b3966e430dcc6c1e8413c2f40bfa2472a69315c1791"
+    }
+  ],
+  "excluded": "No raw SQLite, credentials, account exports, raw player records, dependencies or git history."
+}

@@ -1,0 +1,33 @@
+{
+  "atVN": "2026-11-01T00:41:49.786927+07:00",
+  "statuses": [
+    {
+      "context": "Vercel",
+      "state": "success",
+      "description": "Deployment has completed",
+      "target_url": "https://vercel.com/huys-projects-aeb16828/nham-nhanh/Ce8yoCFZdnEP8jQc7eYMTAXCHyGG",
+      "updated_at": "2026-10-31T17:40:08Z"
+    },
+    {
+      "context": "remarkable-quietude - nham-nhanh-giai-doan-1",
+      "state": "success",
+      "description": "Success - nham-nhanh-giai-doan-1-production.up.railway.app",
+      "target_url": "https://railway.com/project/5421b64d-f4b2-4d31-b03a-1f8ddf87ea05/service/8ed91cc7-20d5-47a5-9285-aea52533b4b6?id=86cd3287-24ee-40c1-a367-f151b2ba8090&environmentId=0d13a721-4d3d-4474-be69-abc11739f754",
+      "updated_at": "2026-10-31T17:40:16Z"
+    }
+  ],
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "dbReady": true,
+    "dbWritable": true,
+    "backup": {
+      "lastSuccessAt": 1793468504706,
+      "bytes": 457363045,
+      "file": "nham-backup-20261031T174013815Z.sqlite.gz"
+    },
+    "error": null
+  },
+  "bundle": "/_expo/static/js/web/index-9b8c39ad55be2d0317ade0af1889b435.js"
+}

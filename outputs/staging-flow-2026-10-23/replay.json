@@ -1,0 +1,212 @@
+{
+  "kind": "Local copy of frozen staging replay; no new player analysis, no shared account changes",
+  "cases": 12,
+  "guidedPathsCompleted": 17,
+  "paths": [
+    {
+      "profile": "Hồ sơ 01",
+      "form": "Phần trăm",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "S2",
+        "S4",
+        "S6",
+        "mixed"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 01",
+      "form": "Cộng hai số không nhớ",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "A"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 02",
+      "form": "Phần trăm",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "S4",
+        "S2",
+        "S6",
+        "mixed"
+      ],
+      "probes": 2,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 02",
+      "form": "Nhân hai chữ số có nhớ",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "A"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 03",
+      "form": "Nhân hai chữ số có nhớ",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "A"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 04",
+      "form": "Nhân trước, cộng trừ sau",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 04",
+      "form": "Trừ hai số có mượn",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 05",
+      "form": "Nhân 11",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "A",
+        "B"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 05",
+      "form": "Nhân hai chữ số có nhớ",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "A"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 06",
+      "form": "Cộng hai số có nhớ",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "B"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 06",
+      "form": "Cộng qua hàng chục",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "A",
+        "B"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 07",
+      "form": "Tìm số thiếu với hai chữ số",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "B"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 07",
+      "form": "Cộng hai số có nhớ",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "B"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 08",
+      "form": "Bình phương 3–12",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [
+        "A"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Hồ sơ 08",
+      "form": "Bảng nhân 6–9",
+      "source": "real",
+      "goal": "accuracy",
+      "steps": [],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Mô phỏng C8",
+      "form": "Cộng qua hàng trăm",
+      "source": "synthetic",
+      "goal": "speed",
+      "steps": [
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed"
+      ],
+      "probes": 0,
+      "completed": true
+    },
+    {
+      "profile": "Mô phỏng P2",
+      "form": "Phần trăm",
+      "source": "synthetic",
+      "goal": "speed",
+      "steps": [
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed",
+        "speed"
+      ],
+      "probes": 0,
+      "completed": true
+    }
+  ]
+}

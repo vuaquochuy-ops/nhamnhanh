@@ -1,0 +1,26 @@
+{
+  "snapshotAt": 1792743915494,
+  "lastReceivedAt": 1792743915268,
+  "threshold": 0.05,
+  "rule": "Wilson90 accuracy + revised tail-area speed, max(A,T), at most2 distinct skills",
+  "status": "read-only simulation; threshold chosen, speed/cross-objective formula under review",
+  "source_accounts_screened": 153,
+  "excluded_unclear_practice_completion_accounts": 15,
+  "sample_accounts": 6,
+  "sample_plays": 17,
+  "sample_N_after_available_dedup": 503,
+  "sample_wrong_or_skip": 19,
+  "sample_repeated_expressions_excluded": 8,
+  "sample_matched_server_logs": 6,
+  "sample_accounts_with_2_directions": 4,
+  "sample_accounts_with_1_direction": 2,
+  "sample_direction_counts": {
+    "over_budget": 1,
+    "accuracy": 5,
+    "optimize": 4
+  },
+  "sample_accounts_all_selected_plays_in_research_clock_subset": 6,
+  "research_flags_count": 0,
+  "representative_sample": false,
+  "validation": "independent SQL counts, alternate Wilson expression and sorted-deficit speed integration match all A/T/P below1e-12"
+}

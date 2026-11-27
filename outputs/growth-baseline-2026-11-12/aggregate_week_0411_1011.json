@@ -1,0 +1,145 @@
+{
+ "snapshot_vn": "2026-11-11T14:13:51.531000+07:00",
+ "week": [
+  "2026-11-04",
+  "2026-11-10"
+ ],
+ "web": {
+  "avg_dau": 372.1,
+  "peak_dau": 918,
+  "daily_dau": {
+   "2026-11-04": 918,
+   "2026-11-05": 469,
+   "2026-11-06": 335,
+   "2026-11-07": 300,
+   "2026-11-08": 210,
+   "2026-11-09": 153,
+   "2026-11-10": 220
+  },
+  "wau": 1872,
+  "mau_30d": 12949,
+  "dau_mau_pct": 2.87,
+  "new_players": 1168,
+  "d1": {
+   "n": 130,
+   "den": 1079,
+   "pct": 12.05
+  },
+  "d3": {
+   "n": 43,
+   "den": 936,
+   "pct": 4.59
+  },
+  "d7": {
+   "n": 0,
+   "den": 0,
+   "pct": null
+  },
+  "plays": 29453,
+  "finish_pct": 54.61,
+  "sessions_per_player_day": {
+   "n": 2594,
+   "mean": 1.36,
+   "median": 1.0
+  },
+  "minutes_per_player_day": {
+   "n": 2605,
+   "mean": 9.31,
+   "median": 3.55
+  },
+  "session_minutes": {
+   "n": 3533,
+   "mean": 6.86,
+   "median": 3.1
+  },
+  "plays_per_session": {
+   "n": 3533,
+   "mean": 8.34,
+   "median": 3
+  },
+  "new_ge2_plays_day1": {
+   "n": 881,
+   "den": 1168,
+   "pct": 75.43
+  },
+  "new_ge5_plays_day1": {
+   "n": 438,
+   "den": 1168,
+   "pct": 37.5
+  },
+  "first_play_finished": {
+   "n": 910,
+   "den": 1168,
+   "pct": 77.91
+  }
+ },
+ "native": {
+  "avg_dau": 67,
+  "peak_dau": 137,
+  "daily_dau": {
+   "2026-11-04": 6,
+   "2026-11-05": 5,
+   "2026-11-06": 8,
+   "2026-11-07": 137,
+   "2026-11-08": 116,
+   "2026-11-09": 99,
+   "2026-11-10": 98
+  },
+  "wau": 270,
+  "mau_30d": 284,
+  "dau_mau_pct": 23.59,
+  "new_players": 265,
+  "d1": {
+   "n": 99,
+   "den": 234,
+   "pct": 42.31
+  },
+  "d3": {
+   "n": 41,
+   "den": 144,
+   "pct": 28.47
+  },
+  "d7": {
+   "n": 0,
+   "den": 0,
+   "pct": null
+  },
+  "plays": 6443,
+  "finish_pct": 50.89,
+  "sessions_per_player_day": {
+   "n": 468,
+   "mean": 1.75,
+   "median": 1.0
+  },
+  "minutes_per_player_day": {
+   "n": 469,
+   "mean": 10.16,
+   "median": 4.13
+  },
+  "session_minutes": {
+   "n": 819,
+   "mean": 5.82,
+   "median": 2.88
+  },
+  "plays_per_session": {
+   "n": 819,
+   "mean": 7.87,
+   "median": 3
+  },
+  "new_ge2_plays_day1": {
+   "n": 224,
+   "den": 265,
+   "pct": 84.53
+  },
+  "new_ge5_plays_day1": {
+   "n": 146,
+   "den": 265,
+   "pct": 55.09
+  },
+  "first_play_finished": {
+   "n": 159,
+   "den": 265,
+   "pct": 60.0
+  }
+ }
+}

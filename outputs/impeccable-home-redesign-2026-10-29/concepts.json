@@ -1,0 +1,16 @@
+{
+  "status":"Draft preview, no selected structure",
+  "seed":"seed:c48dfa7756200609",
+  "mode":"operate",
+  "rankedStructures":[
+    {"index":1,"id":"open-paper","name":"Mặt giấy thoáng","structure":"No enclosing hero card; large mode title directly on paper, stats on one ruled line, middle CTA, other modes as compact rows."},
+    {"index":2,"id":"all-modes","name":"Ba chế độ ngang hàng","structure":"A compact vertical menu with one expanded recent row."},
+    {"index":3,"id":"practice-first","name":"Luyện trước, chơi sau","structure":"Practice task leads, recent game remains directly reachable; risks changing current task priority."},
+    {"index":4,"id":"mode-carousel","name":"Lướt chế độ","structure":"Horizontal expanded mode carousel with record summary underneath."},
+    {"index":5,"id":"thumb-first","name":"Chơi trong tầm tay","structure":"Navy selected-mode work area; primary yellow CTA docked above bottom tabs, compact alternatives and practice above it."},
+    {"index":6,"id":"journey-first","name":"Hành trình 5 bậc","structure":"Tier journey leads as the primary progress area; current mode and CTA underneath; alternate modes form a flat list."},
+    {"index":7,"id":"split-play-practice","name":"Hai lối chơi và luyện","structure":"Explicit play/practice split without adding a new top-level navigation destination."}
+  ],
+  "dealt":["thumb-first","open-paper","journey-first"],
+  "scope":"New compositions inside the inherited graph-paper identity. No new visual world, product rules or app source changes."
+}

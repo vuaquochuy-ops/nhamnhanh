@@ -1,0 +1,29 @@
+{
+  "status": "deployed-and-report-verified",
+  "sourceCommit": "d36f57b6311328baa19863a85183b489f56ca99d",
+  "baseMain": "89cd7a4e3ef9089b54037fdb1bd1844e12077a34",
+  "deployed": true,
+  "pushed": true,
+  "predeployRegression": "PASS",
+  "serverTypecheck": "PASS",
+  "existingFullBackupRestoreCheck": "PASS",
+  "freshAnalyticsSnapshotVN": "2026-10-28T13:33:28.460+07:00",
+  "freshFullBackupConfirmed": true,
+  "manualBackupApiResult": {
+    "status": 400,
+    "elapsedMs": 120409,
+    "error": "Ch\u01b0a t\u1ea1o \u0111\u01b0\u1ee3c b\u1ea3n sao l\u01b0u nh\u1ea5t qu\u00e1n."
+  },
+  "freshBackup": "nham-backup-20261028T064429240Z.sqlite.gz",
+  "freshBackupRestoreCheck": "PASS",
+  "railwayDeployment": "b564e00f-8d89-466d-a26c-dae3b9aca85f",
+  "railwayStatus": "SUCCESS",
+  "railwaySuccessAtVN": "2026-10-28T13:46:49.127+07:00",
+  "reportUiSuccessAtVN": "2026-10-28T13:49:17+07:00",
+  "reportHttpStatus": 200,
+  "reportHttpDurationMs": 44451,
+  "fullBackupParity": "2/2 PASS",
+  "historicalTablesVerified": 9,
+  "oldRecordsMissingOrChanged": 0,
+  "finalHealth": "PASS"
+}

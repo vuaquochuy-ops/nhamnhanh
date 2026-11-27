@@ -1,0 +1,85 @@
+{
+  "branch": "codex/app-1.0.1-20261104",
+  "head": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+  "appBase": "119240b",
+  "firstWeb": "98b7ff0",
+  "webMerged": "a236f21a99e574179347356e07d328b5685766df",
+  "merge": "14fb07ce0e392badb19c5b65dc4132e5929052d3",
+  "ios": {
+    "version": "1.0.1",
+    "build": 32,
+    "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+    "signing": "Apple Development",
+    "installedDevices": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "build": 30,
+        "installedAck": "keyboard-iphone30-install-retry.json",
+        "verified": "keyboard-iphone30-installed-version-final.txt",
+        "launch": "keyboard-iphone30-launch-final.log",
+        "launchStatus": "Not verified: final CoreDevice launch timeout; readback30 succeeded",
+        "source": "818b51f9a61093eaf1f34a3be339d0f42dbb7d72"
+      },
+      {
+        "device": "iPad Air 3 / iPadOS 18.7.8",
+        "build": 32,
+        "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+        "installedAck": "../ipad-practice-2026-11-05/qa/ipad-install32.json",
+        "verified": "../ipad-practice-2026-11-05/qa/ipad-version32.json",
+        "launch": "../ipad-practice-2026-11-05/qa/ipad-launch32-retry.json",
+        "launchStatus": "Launched; processIdentifier 2364; 2026-11-05 18:49 VN"
+      }
+    ],
+    "sha256": {
+      "executable": "ab20a5a5c03b7e35489dcca912b8cc86e2b1e0e8d189c9c8fc17a2a8c74d62e7",
+      "jsBundle": "5d1524461a34598942b5d18765fb698face9a625f59b0a6d5eafa8fb7cbf40d3"
+    },
+    "verification": "../ipad-practice-2026-11-05/qa/final-build-results.json"
+  },
+  "android": {
+    "version": "1.0.1",
+    "build": 10,
+    "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+    "signing": "local debug",
+    "sha256": "30fd937af69c19e30f028803573d5d92e5dbf825f6d44746daaf6dd2f3ebdec6",
+    "installed": false,
+    "verification": "../ipad-practice-2026-11-05/qa/final-build-results.json",
+    "elf16KB": "../ipad-practice-2026-11-05/qa/android10-elf.json",
+    "previousInstall": "Pixel_8 last verified build9 from 374feaf; build10 installation not yet checked"
+  },
+  "upload": false,
+  "deploy": false,
+  "releaseEntrypoint": "index.ts",
+  "screenshotFixtureExcluded": true,
+  "keyboard": {
+    "testSuites": 184,
+    "allHavePassEvidence": true,
+    "tests": "keyboard-tests-summary.json",
+    "screenshots": 90,
+    "gallery": "keyboard-screens/index.html",
+    "report": "KEYBOARD_FIX_2026-11-05.md",
+    "physicalKeyboardFloatingScribbleAndAndroidPhysical": "pending",
+    "source": "818b51f9a61093eaf1f34a3be339d0f42dbb7d72",
+    "orientationTests": [
+      "keyboard-orientation-portrait.log",
+      "keyboard-orientation-safe-area-landscape.log"
+    ]
+  },
+  "previousMetadata": "final-local-builds-before-ipad.json",
+  "ipadPractice": {
+    "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+    "spec": "../ipad-practice-2026-11-05/FIX-PLAN.md",
+    "report": "../ipad-practice-2026-11-05/STATUS.md",
+    "gallery": "../ipad-practice-2026-11-05/REVIEW.html",
+    "testSuites": 185,
+    "allHavePassEvidence": true,
+    "realDevicePracticeAcceptance": "pending Huy; install+launch only verified",
+    "orientationTests": {
+      "count": 2,
+      "passed": 2,
+      "log": "../ipad-practice-2026-11-05/qa/fix2-rotation-installed-bridge.log"
+    },
+    "phonePixelComparison": "../ipad-practice-2026-11-05/qa/phone-pixels.json",
+    "finalQATimeVN": "2026-11-05 19:02"
+  }
+}

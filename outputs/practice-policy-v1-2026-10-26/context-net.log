@@ -1,0 +1,7 @@
+
+> test:training-library-context-net
+> node --import tsx traininglibrarycontextnettest.ts
+
+(node:98179) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"status":"PASS","requests":134,"checks":["current evidence only","guided entry idempotency","reload and next phase preserve origin","real pass retires need","new evidence reactivates","explicit free pass grants no cutoff","stale tab rejected","owner isolation"]}

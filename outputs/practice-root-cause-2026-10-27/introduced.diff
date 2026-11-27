@@ -1,0 +1,233 @@
+diff --git a/server/training.ts b/server/training.ts
+index f1b9983..de14b3a 100644
+--- a/server/training.ts
++++ b/server/training.ts
+@@ -439,7 +439,15 @@ export function trainingRequest(
+     }
+     const o = getOwner();
+     if ((c as any).policyVersion===LIBRARY_POLICY) {
+-      const lc=c as any;libraryCommand(o,lc,now,lc.source==='guided'?operationGoals(o):{});
++      const lc=c as any;
++      // 27/10: steps the player already saw arrive together, in order, in this one transaction (all or nothing).
++      // Only the first step carries the revision; each later one continues from the state the previous left.
++      const steps=lc.batch===undefined?[lc]:Array.isArray(lc.batch)&&lc.batch.length>0&&lc.batch.length<=24&&lc.batch.every((x:any)=>x&&typeof x==='object'&&!Array.isArray(x))?lc.batch:fail('Thao tác luyện không hợp lệ.');
++      steps.forEach((step:any,i:number)=>{
++        const run=(o as any).libraryV2?.sessions?.[lc.courseId];
++        const x=lc.batch===undefined?lc:{...step,policyVersion:LIBRARY_POLICY,courseId:lc.courseId,revision:i?run?.revision:lc.revision,epoch:i?run?.epoch:lc.epoch};
++        libraryCommand(o,x,now,x.source==='guided'?operationGoals(o):{});
++      });
+     } else if ((c as unknown as OperationCommand).policyVersion === OPERATION_POLICY) {
+       const oc=c as unknown as OperationCommand;
+       const goals=oc.source==='guided'?operationGoals(o)[oc.targetGame==='zen'?'zen':oc.targetGame==='blitz'?'blitz':'sprint']:[];
+diff --git a/server/trainingLibrary.ts b/server/trainingLibrary.ts
+index a27aa47..cb63aef 100644
+--- a/server/trainingLibrary.ts
++++ b/server/trainingLibrary.ts
+@@ -92,7 +92,7 @@ export function libraryState(o:LibraryOwner,courseId?:string){
+  const s=o.libraryV2,completion=libraryCompletion(o);
+  return {policyVersion:LIBRARY_POLICY,contentVersion:LIBRARY_CONTENT,assessmentPolicyVersion:SMALL_DOMAIN_POLICY,completion,sessions:Object.fromEntries(Object.entries(s?.sessions??{}).filter(([id])=>id===courseId).map(([id,x])=>[id,{state:{...x.state,completion},revision:x.revision,epoch:x.epoch,origin:x.context?{source:'guided',targetGame:x.context.mode,target:x.context.target?Object.fromEntries(Object.entries(x.context.target).filter(([,value])=>value!==undefined)):null}:{source:'free'}}]))};
+ }
+-const allowed=new Set(['RESUME_RUN','START','SUBMIT','CHOOSE','CHOOSE_MULTIPLE','NEXT','BEGIN','PAUSE','HINT','MICRO','EXPAND','DIRECT','EXPLORE_MODEL','PREP','TIMEOUT','REPAIR','EXAM_NEXT']);
++const allowed=new Set(['RESUME_RUN','START','SUBMIT','CHOOSE','CHOOSE_MULTIPLE','NEXT','BEGIN','PAUSE','HINT','MICRO','EXPAND','DIRECT','EXPLORE_MODEL','PREP','TIMEOUT','REPAIR','EXAM_NEXT','FINISH']);
+ // Choose within the selected course only. This is exposure in practice, never game evidence or a selector.
+ export function libraryQuestionOrder(content:any,phase:'practice'|'exam',seen:Record<string,number>,previous:number[]|null=null,random= Math.random){
+  const size=content[phase==='practice'?'practiceIndices':'examIndices'].length;
+@@ -160,7 +160,7 @@ export function libraryCommand(o:LibraryOwner,c:any,now:number,goals:Partial<Rec
+    event.questionOrder=libraryQuestionOrder(content,c.phase,run.seenFacts!,previous);
+   }
+  }
+- if(state.hasSession&&(c.action==='RESUME_RUN'||state.view==='run'&&['BEGIN','SUBMIT','CHOOSE','CHOOSE_MULTIPLE','NEXT','EXAM_NEXT','HINT','MICRO','EXPAND','DIRECT','EXPLORE_MODEL','REPAIR'].includes(c.action)))delete run.nextStartFree;
++ if(state.hasSession&&(c.action==='RESUME_RUN'||state.view==='run'&&['BEGIN','SUBMIT','CHOOSE','CHOOSE_MULTIPLE','NEXT','EXAM_NEXT','HINT','MICRO','EXPAND','DIRECT','EXPLORE_MODEL','REPAIR','FINISH'].includes(c.action)))delete run.nextStartFree;
+  if(c.action==='SUBMIT'){
+   if(typeof c.answer!=='string'||!/^\d{1,9}$/.test(c.answer))fail('Nhập đáp án bằng số.');event.answer=c.answer;
+   if(state.phase==='exam'&&state.active&&!state.result){
+@@ -173,7 +173,8 @@ export function libraryCommand(o:LibraryOwner,c:any,now:number,goals:Partial<Rec
+  if(c.action==='PAUSE'){state.interrupted=state.interrupted||state.phase==='exam';event.elapsed=Number.isFinite(c.elapsed)?Math.max(0,c.elapsed):state.elapsed;}
+  if(c.action==='PREP'&&state.phase==='exam'&&state.active){state=E.reduce(libraryData,state,{type:'PAUSE',elapsed:Math.max(0,now-(run.beganAt??now))});}
+  if(c.action==='TIMEOUT'){
+-  if(run.beganAt===null||now-run.beganAt<E.timing(libraryData,state).budget-100)fail('Câu chưa hết giờ.',409);
++  // Same 2s allowance as SUBMIT: the client's clock for a question starts a moment before the server hears BEGIN.
++  if(run.beganAt===null||now-run.beganAt<E.timing(libraryData,state).budget-2000)fail('Câu chưa hết giờ.',409);
+  }
+  const next=E.reduce(libraryData,state,event);
+  if(next.view==='run'&&((c.action==='START'&&next.phase!=='exam')||(c.action==='NEXT'&&next.index!==state.index)||(c.action==='BEGIN'&&!state.active&&next.active)))noteSeen(run,E.question(libraryData,next),now);
+diff --git a/src/training/library/App.jsx b/src/training/library/App.jsx
+index 27417fe..4ee09a1 100644
+--- a/src/training/library/App.jsx
++++ b/src/training/library/App.jsx
+@@ -14,11 +14,12 @@ import{chainTaskLabel,ChainExplanation}from'./ChainStages.jsx';
+ import{scale25TaskLabel}from'./Scale25Plan.jsx';
+ import{useStepMotion,useArmedAction,useIso}from'./motion.js';
+ import{PRAISE,SOLVED,pick,wrongText,examText}from'./feedback-voice.js';
+-import{PassCelebration}from'./celebrate.jsx';
++import{PassCelebration,EntryCountdown,playGo}from'./celebrate.jsx';
+ import{modelKind,modelStatus,MODEL_STATUS_LABELS,batchIds,previewModelState,visualReviewVersion,visualReviewStatus}from'./visual-models.js';
+ // Audit 26/10: clearer wording for step labels that read as jargon or repeat the instruction (display only).
+ const STEP_COPY={'Nhớ và tự trả lời':'Nhớ kết quả (chỉnh hình để kiểm tra)','Ghép các tích thành phần':'Cộng hai tích lại','Ghép hai phần tích':'Cộng hai tích lại','Tìm ứng viên căn chính phương':'Số nào nhân chính nó ra số này?','Cộng hai phần thương':'Cộng hai kết quả chia','Kiểm tra độ chênh với mốc':'Mỗi số cách mốc bao nhiêu?','Hoàn thành ngoặc':'Tính xong trong ngoặc','Hoàn thành cụm nhân 25':'Nhân 100 để xong phần ×25','Tìm phần hơn mốc chục':'Số này hơn mốc chục bao nhiêu?','Ghép ô vuông mốc và dải bên phải':'Cộng ô vuông mốc với dải bên phải','Đưa về tích tròn':'Nhân để ra số tròn','Lấy số phần theo tử số':'Lấy đủ số phần ở tử số','Tìm một phần theo mẫu số':'Chia ra một phần theo mẫu số'};
+-const ADVANCE_MS={solved:950,qualified:850,miss:1700};
++// Huy 27/10: a test answer moves on almost at once, right or wrong; mistakes are read in the review afterwards.
++const ADVANCE_MS={solved:800,qualified:250,miss:450};
+ const STORAGE='nham-library-review-v1:',NOTES='nham-library-feedback-v1';
+ const labels={qualified:'Đúng, kịp!',wrong:'Chưa đúng',slow:'Đúng nhưng chậm',timeout:'Hết thời gian',assisted:'Đã dùng gợi ý',interrupted:'Đã tạm dừng'};
+ const feedbackLabels={unreviewed:'Chưa review',reviewing:'Đang xem',changes:'Cần sửa',approved:'Đồng ý bản thử'};
+@@ -178,6 +179,8 @@ export function CoursePlayer({data,id,onBack,notes,setNotes,startingState,persis
+  const guard=useArmedAction(`${s.phase}:${s.index}:${s.result?'result':s.solved?'solved':exam&&!s.active&&!s.paused?'begin':'entry'}`);
+  const hint=()=>send({type:'HINT',elapsed:now()});
+  const geo=useGameGeometry(),[helpOpen,setHelpOpen]=useState(false);
++ // "Kết thúc" asks once more; the question disarms it after a few seconds.
++ const[finishArmed,setFinishArmed]=useState(false);useEffect(()=>{if(!finishArmed)return;const timer=setTimeout(()=>setFinishArmed(false),3000);return()=>clearTimeout(timer)},[finishArmed]);useEffect(()=>setFinishArmed(false),[s.view,s.phase]);
+  // Game bounded pad (PlaySurface minimumBoardHeight): once a model would shrink too far, keys drop toward 44px for the rest of this lesson.
+  const[tightPad,setTightPad]=useState(false),keyH=tightPad?44:geo.key;
+  const[mounted,setMounted]=useState(false);useEffect(()=>setMounted(true),[]);
+@@ -189,10 +192,13 @@ export function CoursePlayer({data,id,onBack,notes,setNotes,startingState,persis
+  // model stay on screen for a beat. A missed exam answer stays a little longer so the correct answer is read.
+  useEffect(()=>{if(!running||helpOpen||reviewOpen)return;let timer;
+   if(s.solved&&!exam)timer=setTimeout(()=>send({type:'NEXT'}),ADVANCE_MS.solved);
+-  else if(exam&&s.result&&!s.repair)timer=setTimeout(()=>send({type:'EXAM_NEXT'}),s.result.qualified?ADVANCE_MS.qualified:ADVANCE_MS.miss);
+-  return()=>clearTimeout(timer)},[running,exam,s.solved,s.result,s.repair,s.index,s.phase,helpOpen,reviewOpen]);
++  else if(exam&&s.result&&!s.repair&&!finishArmed)timer=setTimeout(()=>send({type:'EXAM_NEXT'}),s.result.qualified?ADVANCE_MS.qualified:ADVANCE_MS.miss);
++  return()=>clearTimeout(timer)},[running,exam,s.solved,s.result,s.repair,s.index,s.phase,helpOpen,reviewOpen,finishArmed]);
+  // After the first question of a test the next one starts straight away, like Nước Rút (never while hidden or paused).
+  useEffect(()=>{if(running&&exam&&s.index>0&&!s.active&&!s.paused&&!s.result&&!s.interrupted&&!helpOpen&&!reviewOpen&&!document.hidden)send({type:'BEGIN'})},[running,exam,s.index,s.active,s.paused,s.result,s.interrupted,helpOpen,reviewOpen]);
++ // Like the game modes: entering a test counts 3-2-1 and starts by itself (no ready button).
++ const[count,setCount]=useState(0),countReady=running&&exam&&s.index===0&&!s.active&&!s.paused&&!s.result&&!s.interrupted&&!helpOpen&&!reviewOpen;
++ useEffect(()=>{if(!countReady){setCount(0);return}let n=3;setCount(n);const timer=setInterval(()=>{n--;if(n>0){setCount(n);return}clearInterval(timer);setCount(0);if(document.hidden)return;playGo();send({type:'BEGIN'})},1000);return()=>clearInterval(timer)},[countReady,s.runId]);
+  const openHelp=()=>{if(s.active)send({type:'PAUSE',elapsed:now()});setHelpOpen(true)};
+  // Like Nước Rút: a single exact answer is graded as soon as all its digits are typed. A free choice
+  // (any valid multiple) has no fixed length and keeps the explicit check.
+@@ -239,8 +245,9 @@ export function CoursePlayer({data,id,onBack,notes,setNotes,startingState,persis
+   if(raceCount>before.count)setRace(r=>({key:r.key+1,kind:raceCount>=raceTarget&&before.count<raceTarget?'leap':'hop'}));
+   else if(miss&&miss!==before.miss)setRace(r=>({key:r.key+1,kind:'trip'}));
+  },[raceCount,s.result,s.mistakes,s.index,showStrip]);
+- const missing18=c.assessment.pending?0:Math.max(0,c.assessment.minQualified-qualified);
+- const resultLine=c.assessment.pending?'Xong bài ngắn rồi đấy.':!missing18?'Gáy được rồi đấy!':missing18<=2?`Suýt! Thiếu đúng ${missing18} câu.`:missing18<=5?`Gáy hơi sớm. Thiếu ${missing18} câu.`:`Còn non lắm, thiếu ${missing18} câu.`;
++ const passNow=!s.endedEarly&&qualified>=c.assessment.minQualified;
++ const missing18=c.assessment.pending?0:Math.max(s.endedEarly?1:0,c.assessment.minQualified-qualified);
++ const resultLine=s.endedEarly?`Kết thúc sớm sau ${s.examRows.length}/${c.assessment.count} câu.`:c.assessment.pending?'Xong bài ngắn rồi đấy.':!missing18?'Gáy được rồi đấy!':missing18<=2?`Suýt! Thiếu đúng ${missing18} câu.`:missing18<=5?`Gáy hơi sớm. Thiếu ${missing18} câu.`:`Còn non lắm, thiếu ${missing18} câu.`;
+  // Practice summary badge (game speed-tier names) by the share of questions done cleanly (no fix, no help).
+  const cleanCount=s.rows.filter(r=>!r.mistakes&&!r.helps).length,cleanTotal=Math.max(1,s.rows.length),cleanShare=cleanCount/cleanTotal;
+  const badge=cleanShare>=1?{tier:'gold',name:'Thần đồng',icon:'🧠',line:'Tự làm sạch cả bộ. Gáy được rồi đấy!'}:cleanShare>=.75?{tier:'silver',name:'Học sinh cấp 3',icon:'🎓',line:'Ngon, chỉ vấp vài câu.'}:cleanShare>=.5?{tier:'bronze',name:'Học sinh cấp 2',icon:'📘',line:'Cũng được đấy, tập thêm cho sạch.'}:{tier:'ngu',name:'NGU',icon:'🐢',line:'Còn vấp nhiều lắm, tập lại phát nữa đi.'};
+@@ -251,7 +258,7 @@ export function CoursePlayer({data,id,onBack,notes,setNotes,startingState,persis
+  const done=s.completion[id]??{},recommended=!done.learn?'learn':!done.practice?'practice':!done.exam?'exam':'practice';
+  const nextLink=null;
+  const assessText=c.assessment.pending?`${c.assessment.count} câu · luyện tự do, chưa tính master`:`${c.assessment.count} câu · cần ${c.assessment.minQualified} câu đạt`;
+- return <div className={'app tp-app tp-grow-app sp-app lib-player'+(sequence?' lib-sequence-player':'')}><header><button className="text-button" onClick={s.view==='prep'?onBack:back}>{s.view==='prep'?catalogLabel:'Về lộ trình'}</button><strong>{c.title}</strong>{running?<button className="text-button" onClick={openHelp}>Trợ giúp</button>:<span className="lp-header-spacer" aria-hidden="true"/>}</header>
++ return <div className={'app tp-app tp-grow-app sp-app lib-player'+(sequence?' lib-sequence-player':'')}><header><button className="text-button" onClick={s.view==='prep'?onBack:back}>{s.view==='prep'?catalogLabel:'Về lộ trình'}</button><strong>{c.title}</strong>{running?<span className="lp-header-actions">{exam&&<button className={'text-button lp-finish'+(finishArmed?' is-armed':'')} onClick={()=>{if(finishArmed){setFinishArmed(false);send({type:'FINISH'})}else setFinishArmed(true)}}>{finishArmed?'Chắc chắn kết thúc?':'Kết thúc'}</button>}{!finishArmed&&<button className="text-button" onClick={openHelp}>Trợ giúp</button>}</span>:<span className="lp-header-spacer" aria-hidden="true"/>}</header>{count>0&&<EntryCountdown value={count}/>}
+  {<>
+  {s.view==='prep'&&<main className="page tp-prep"><div className="page-heading"><span className="eyebrow">{id} · {E.GROUPS[c.group]}</span><h1><mark>{c.title}</mark></h1></div><section className="sp-overview"><h2>{targetText(intro.prompt)}</h2><p>{introCopy}</p>{modelKind(id)?<><VisualModel data={data} state={previewModelState(data,s)} preview/><details className="lib-model-reference"><summary>Xem các phép tính trong ví dụ</summary>{id==='C12-chain'?<ChainExplanation c={progressiveState(data,introState,true)}/>:<ol className="lib-intro-steps">{explainAt(intro).map((line,i)=><li key={i}>{line}</li>)}</ol>}</details></>:<ol className="lib-intro-steps">{explainAt(intro).map((line,i)=><li key={i}>{line}</li>)}</ol>}</section>
+  {c.assessment.pending&&<p className="lib-draft-note">Dạng luyện tự do: tự làm {c.assessment.count} câu để theo dõi tiến bộ, chưa tính master.</p>}
+@@ -278,12 +285,12 @@ export function CoursePlayer({data,id,onBack,notes,setNotes,startingState,persis
+  {s.result?<div className="gm-prompt sp-exam-result"><div className="lp-question">{q.prompt}</div><div className="lp-answer-row"><AnswerSlots text={s.repair&&!s.repairDone?s.input:s.result.typed??''} count={slotCount} wrong={!s.result.correct&&!(s.repair&&!s.repairDone)||!!s.error} good={s.result.correct&&!s.repair} missing={missing} label={s.repair?'Đáp án sửa':'Đáp án đã nhập'}/></div>
+   <p className="lp-result-line" role="status"><strong className={s.result.qualified?'sp-qualified':'sp-not-qualified'}>{labels[s.result.kind]}</strong> Đáp án {q.answer} · {(s.result.elapsed/1000).toFixed(2)} giây</p>
+   {s.repair?<p className="lp-error" role="alert">{s.repairDone?'Đã sửa đúng. Điểm lần đầu được giữ.':s.error??'Nhập lại đáp án, không tính giờ.'}</p>:null}
+-  <div className="lp-actions">{!s.result.qualified&&!s.repair&&<Button secondary onClick={()=>{send({type:'REPAIR'});setHelpOpen(true)}}>Dừng lại xem cách làm</Button>}{s.repair&&<Button onClick={guard(()=>send({type:'EXAM_NEXT'}))}>{s.index===n-1?'Xem kết quả':'Câu tiếp theo'}</Button>}</div></div>
++  <div className="lp-actions">{s.repair&&<Button onClick={guard(()=>send({type:'EXAM_NEXT'}))}>{s.index===n-1?'Xem kết quả':'Câu tiếp theo'}</Button>}</div></div>
+  :<div className="gm-prompt">
+   {!exam&&t?.role==='select'?<div className="sp-select">{(s.index%2?[...t.options].reverse():t.options).map(o=><button key={o.id} onClick={()=>send({type:'CHOOSE',id:o.id,token:s.runId})}>{o.label}</button>)}</div>
+   :choosingMultiple?<div className="lib-multiple-choices" role="group" aria-label="Chọn một tích đã tìm được">{t.options.map(o=><button key={o.id} aria-label={o.label} onClick={()=>send({type:'CHOOSE_MULTIPLE',id:o.id,token:s.runId})}><span>{q.config.b} × {o.factor}</span><strong>= {o.value}</strong></button>)}</div>
+   :s.solved?<>{(solvedText=><div className="lp-question lp-solved" style={{fontSize:fitFont(solvedText)+'px'}}>{solvedText}</div>)(`${q.prompt.includes('=')||q.prompt.includes('?')?'Đáp án':q.prompt} = ${q.answer}`)}<div className="lp-advance" aria-hidden="true"><i/></div></>
+-  :exam&&!s.active&&!s.paused?<><div className="lp-question">Sẵn sàng?</div><div className="lp-actions"><Button onClick={guard(()=>send({type:'BEGIN'}))}>Bắt đầu câu {s.index+1}</Button></div></>
++  :exam&&!s.active&&!s.paused?(count?<div className="lp-question lp-get-ready" aria-hidden="true">{"\u00a0"}</div>:<><div className="lp-question">Sẵn sàng?</div><div className="lp-actions"><Button onClick={guard(()=>send({type:'BEGIN'}))}>Bắt đầu câu {s.index+1}</Button></div></>)
+   :exam&&s.paused?<div className="sp-pause"><h2>{s.assisted?'Đã xem cách làm':'Đang tạm dừng'}</h2><p>Câu này không tính đạt độc lập vì đã {s.assisted?'được trợ giúp':'gián đoạn'}.</p><div className="lp-actions">{s.assisted&&<Button secondary onClick={()=>setHelpOpen(true)}>Xem lại cách làm</Button>}<Button onClick={()=>{setHelpOpen(false);send({type:'BEGIN'})}}>Tiếp tục</Button></div></div>
+   :<>{!exam&&prefix&&prefix.length>1&&<p className="lib-pattern-question">{prefix}</p>}<div className="lp-question">{questionText}</div><div className="lp-answer-row"><AnswerSlots text={s.input} count={slotCount} wrong={!!s.error} missing={missing} label="Đáp án đang nhập"/>{manualCheck&&<button className="lp-check" disabled={!s.input} onClick={guard(submit)}>Kiểm tra</button>}</div>{s.error&&<p className="lp-error-sr" role="alert">{s.error}</p>}</>}
+  </div>}
+@@ -298,8 +305,8 @@ export function CoursePlayer({data,id,onBack,notes,setNotes,startingState,persis
+ </section></div>}
+  </section></main>}
+  {(s.view==='learnDone'||s.view==='practiceDone')&&<main className="page tp-transition"><section className="result-hero"><span className="eyebrow">{s.view==='learnDone'?'ĐÃ HIỂU VÍ DỤ':'XONG PHẦN TẬP LÀM'}</span>{s.view==='practiceDone'&&<div className={'lp-badge is-'+badge.tier} role="img" aria-label={`Huy hiệu ${badge.name}: ${cleanCount}/${cleanTotal} câu tự làm sạch`}><div className="lp-badge-medal"><span className="lp-badge-ribbon" aria-hidden="true"/><span className="lp-badge-icon" aria-hidden="true">{badge.icon}</span></div><strong>{badge.name}</strong><span className="lp-badge-count"><b>{cleanCount}</b>/{cleanTotal} câu tự làm sạch</span><small>{badge.line}</small></div>}<h1>{s.view==='learnDone'?'Giờ tự làm thêm một chút.':'Tập xong rồi. Giờ tự làm thôi!'}</h1><p>{s.view==='learnDone'?`${c.practiceIndices.length} câu tiếp theo để tập trong cùng cấu trúc, rồi tự giữ nhiều phần hơn trong đầu.`:(m=>m.length?m.join(' · ')+'.':'Không câu nào phải sửa hay dùng trợ giúp.')([s.rows.filter(r=>r.mistakes).length&&`${s.rows.filter(r=>r.mistakes).length} câu phải sửa`,s.rows.filter(r=>r.helps).length&&`${s.rows.filter(r=>r.helps).length} câu dùng trợ giúp`].filter(Boolean))}</p>{s.view==='practiceDone'&&<p>Đạt bài tự làm {c.assessment.pending?c.assessment.count+' câu':c.assessment.minQualified+'/'+c.assessment.count+' câu'} để {c.assessment.pending?'xem mình đã nhanh tới đâu':'master dạng này'}.</p>}<Button onClick={()=>start(s.view==='learnDone'?'practice':'exam')}>{s.view==='learnDone'?`Tập ${c.practiceIndices.length} câu`:'Thử tự làm'}</Button><Button secondary onClick={()=>start(s.view==='learnDone'?'learn':'practice')}>Thử lại phần này</Button><button className="text-button" onClick={back}>Về lộ trình</button>{s.view==='practiceDone'&&mastery&&<MasteryStrip m={mastery} href={masteryHref} onOpen={data.serverChooseFree}/>}</section>{nextLink}</main>}
+- {s.view==='result'&&<main className="page result-page"><section className={'result-hero lp-result '+(c.assessment.pending?'is-done':qualified>=c.assessment.minQualified?'is-pass':'is-fail')}>{!c.assessment.pending&&qualified>=c.assessment.minQualified&&<PassCelebration enabled={!!s.freshPass}/>}<span className="eyebrow">KẾT QUẢ</span><h1>{resultLine}</h1><div className="lp-score-wrap"><div className="score">{qualified}<span>/{c.assessment.count}</span></div><span className="lp-result-stamp" aria-hidden="true">{c.assessment.pending?'XONG':qualified>=c.assessment.minQualified?'ĐẠT':'TRƯỢT'}</span>{!c.assessment.pending&&qualified>=c.assessment.minQualified&&<span className="lp-result-confetti" aria-hidden="true">{Array.from({length:14},(_,n)=><i key={n} style={{'--a':`${n*26}deg`,'--d':`${60+n%4*14}px`,'--c':['#ffe45c','#1e8c6e','#d6362f','#439cff','#956aff'][n%5]}}/>)}</span>}</div><p>{c.assessment.pending?'Số câu đúng và kịp mốc. Dạng này luyện tự do, chưa tính master.':`Câu tự làm đúng và kịp mốc · cần ${c.assessment.minQualified} câu.`}</p>{!c.assessment.pending&&qualified>=c.assessment.minQualified?<>{mastery&&<MasteryStrip m={mastery} justMastered={!s.simulated} href={masteryHref} onOpen={data.serverChooseFree} primary/>}<Button secondary onClick={()=>start('exam')}>Làm lại bài tự làm</Button></>:<><Button onClick={()=>start('exam')}>Thử lại bài tự làm</Button><Button secondary onClick={()=>start('practice')}>Quay lại tập có hỗ trợ</Button>{mastery&&<MasteryStrip m={mastery} href={masteryHref} onOpen={data.serverChooseFree}/>}</>}</section><section className="result-review lp-review">{(()=>{const rows=s.examRows,cnt=k=>rows.filter(r=>r.kind===k).length,miss=rows.filter(r=>!r.qualified).length;return <>
+-  <div className="lp-review-head"><h2>Xem lại {rows.length} câu</h2><p>{miss===0?'Không câu nào trượt mốc. Gáy đi!':`${miss} câu chưa đúng hoặc chưa kịp mốc. Chạm để xem cách làm.`}</p></div>
++ {s.view==='result'&&<main className="page result-page"><section className={'result-hero lp-result '+(c.assessment.pending?'is-done':passNow?'is-pass':'is-fail')}>{!c.assessment.pending&&passNow&&<PassCelebration enabled={!!s.freshPass}/>}<span className="eyebrow">KẾT QUẢ</span><h1>{resultLine}</h1><div className="lp-score-wrap"><div className="score">{qualified}<span>/{c.assessment.count}</span></div><span className="lp-result-stamp" aria-hidden="true">{c.assessment.pending?'XONG':passNow?'ĐẠT':'TRƯỢT'}</span>{!c.assessment.pending&&passNow&&<span className="lp-result-confetti" aria-hidden="true">{Array.from({length:14},(_,n)=><i key={n} style={{'--a':`${n*26}deg`,'--d':`${60+n%4*14}px`,'--c':['#ffe45c','#1e8c6e','#d6362f','#439cff','#956aff'][n%5]}}/>)}</span>}</div><p>{c.assessment.pending?'Số câu đúng và kịp mốc. Dạng này luyện tự do, chưa tính master.':`Câu tự làm đúng và kịp mốc · cần ${c.assessment.minQualified} câu.`}</p>{!c.assessment.pending&&passNow?<>{mastery&&<MasteryStrip m={mastery} justMastered={!s.simulated} href={masteryHref} onOpen={data.serverChooseFree} primary/>}<Button secondary onClick={()=>start('exam')}>Làm lại bài tự làm</Button></>:<><Button onClick={()=>start('exam')}>Thử lại bài tự làm</Button><Button secondary onClick={()=>start('practice')}>Quay lại tập có hỗ trợ</Button>{mastery&&<MasteryStrip m={mastery} href={masteryHref} onOpen={data.serverChooseFree}/>}</>}</section><section className="result-review lp-review">{(()=>{const rows=s.examRows,cnt=k=>rows.filter(r=>r.kind===k).length,miss=rows.filter(r=>!r.qualified).length;return <>
++  <div className="lp-review-head"><h2>Xem lại {rows.length} câu</h2><p>{s.endedEarly?`Kết thúc sớm, ${c.assessment.count-rows.length} câu chưa làm. `:''}{miss===0?(s.endedEarly?'Các câu đã làm đều kịp mốc.':'Không câu nào trượt mốc. Gáy đi!'):`${miss} câu chưa đúng hoặc chưa kịp mốc. Chạm để xem cách làm.`}</p></div>
+   <ol className="lp-review-dots" aria-label="Kết quả từng câu">{rows.map((r,i)=><li key={i}><button className={'is-'+r.kind+(filter==='q'+i?' active':'')} aria-label={`Câu ${i+1}: ${labels[r.kind]}`} onClick={()=>setFilter(filter==='q'+i?null:'q'+i)}>{i+1}</button></li>)}</ol>
+   <div className="lp-review-tiles">{[['wrong','✗'],['timeout','⏱'],['slow','🐢']].map(([kind,icon])=><button key={kind} className={'is-'+kind+(cnt(kind)?'':' is-zero')+(filter===kind?' active':'')} disabled={!cnt(kind)} onClick={()=>setFilter(filter===kind?null:kind)}><i aria-hidden="true">{icon}</i><strong>{cnt(kind)}</strong><span>{labels[kind]}</span></button>)}</div>
+   <button className={'lp-review-all'+(filter==='all'?' active':'')} onClick={()=>setFilter(filter==='all'?null:'all')}>{filter==='all'?'Thu gọn':`Xem tất cả ${rows.length} câu`}</button>
+diff --git a/src/training/library/backend.jsx b/src/training/library/backend.jsx
+index 4434b00..e564b5b 100644
+--- a/src/training/library/backend.jsx
++++ b/src/training/library/backend.jsx
+@@ -10,32 +10,73 @@ export function ServerLibrary({children,owner,onExit}){
+  useEffect(()=>{alive.current=true;void load().catch(()=>{});return()=>{alive.current=false}},[owner]);
+  const accept=r=>{if(!alive.current)return;latest.current={...latest.current,...r,libraryV2:{...latest.current?.libraryV2,...r.libraryV2,sessions:{...latest.current?.libraryV2?.sessions,...r.libraryV2?.sessions}}};setSnapshot(latest.current);setError('');};
+  async function load(){try{const r=await api('training?hub=1');accept(r);return r}catch(e){if(alive.current)setError(e.message);throw e}}
+- async function request(command){const f=latest.current?.fixture,payload={policyVersion:POLICY,requestId:uid(),...command,...(f?{fixtureCase:f.selected,fixtureRevision:f.revision??0}:{})};pending.current=payload;
+-  try{const r=await api('training',payload);if(!alive.current)return null;pending.current=null;accept(r);return r}catch(e){if(alive.current)setError(e.message);throw e}}
++ // quiet: the caller retries by itself (a TIMEOUT that reached the server a little early), so no banner.
++ async function request(command,quiet=false){const f=latest.current?.fixture,payload={policyVersion:POLICY,requestId:uid(),...command,...(f?{fixtureCase:f.selected,fixtureRevision:f.revision??0}:{})};if(!quiet)pending.current=payload;
++  try{const r=await api('training',payload);if(!alive.current)return null;if(!quiet)pending.current=null;accept(r);return r}catch(e){if(alive.current&&!quiet)setError(e.message);throw e}}
+  async function retry(){try{if(pending.current){const r=await api('training',pending.current);pending.current=null;accept(r)}else await load()}catch(e){if(alive.current)setError(e.message)}}
+  if(!snapshot)return <div className="practice-library-v2"><div role="status" className="lp-server-loading">{error||'Đang tải tiến độ luyện tập…'}<button onClick={()=>void retry()}>Tải lại</button><button onClick={onExit}>Quay lại</button></div></div>;
+  const takeEntry=id=>{const selected=entry.current;entry.current=null;return selected?.courseId===id?{source:selected.source,...(selected.targetGame?{targetGame:selected.targetGame}:{})}:{}};
+  const data={...children.props.data,serverCompletion:snapshot.libraryV2?.completion??{},serverDirections:snapshot.libraryHome?.directions??[],serverUnavailable:snapshot.libraryHome?.unavailable??[],serverChooseGoal:row=>{entry.current={courseId:row.id,source:'guided',targetGame:row.chosenMode??row.modes[0]}},serverChooseFree:id=>{entry.current={courseId:id,source:'free'}},serverExit:onExit};
+  return <Backend.Provider value={{request,load,snapshot,takeEntry,error}}><div className="practice-library-v2">{error&&<div className="lp-server-error" role="alert">{error}<button onClick={()=>void retry()}>Thử lại</button><button onClick={()=>{const id=pending.current?.courseId;pending.current=null;void load().then(()=>id?request({action:'OPEN',courseId:id}):null).catch(()=>{})}}>Tải lại tiến độ</button></div>}{React.cloneElement(children,{data})}</div></Backend.Provider>;
+ }
++// Huy 27/10: answers felt slow on production because every step waited for a round trip to the server.
++// Steps whose result the shared engine can compute are applied at once and synced in order behind the
++// screen, several per request when they pile up; the server stays authoritative (same reducer, same
++// revision/token/timing checks) and wins on any difference. Starting, resuming, leaving, pausing and
++// repairing still wait for the server.
++const OPTIMISTIC=new Set(['SUBMIT','CHOOSE','CHOOSE_MULTIPLE','NEXT','EXAM_NEXT','BEGIN','HINT','MICRO','EXPAND','DIRECT','EXPLORE_MODEL','TIMEOUT','FINISH']);
++const shape=s=>JSON.stringify([s.view,s.phase,s.index,s.runId,!!s.solved,!!s.active,!!s.paused,!!s.repair,!!s.hasSession,s.mistakes,s.result?.kind??null,s.examRows?.length,Object.keys(s.values??{}).length]);
++const wait=ms=>new Promise(r=>setTimeout(r,ms));
++const step=(a,before)=>({action:a.type,token:before.runId,typedInput:before.input,...(a.phase?{phase:a.phase}:{}),...(a.id?{id:a.id}:{}),...(a.elapsed!==undefined?{elapsed:a.elapsed}:{}),...(a.type==='SUBMIT'?{answer:a.answer===undefined?before.input:String(a.answer)}:{})});
+ export function useServerPlayer(data,id){
+  const backend=useContext(Backend),[state,setState]=useState(()=>E.initial(id)),[busy,setBusy]=useState(true);const current=useRef(state),record=useRef(null),locked=useRef(true),alive=useRef(true);
++ const steps=useRef([]),flight=useRef(false),broken=useRef(false);
+  const apply=s=>{current.current=s;setState(s)};
+- useEffect(()=>{alive.current=true;locked.current=true;setBusy(true);backend.request({action:'OPEN',courseId:id,...backend.takeEntry(id)}).then(r=>{if(!alive.current||!r)return;record.current=r.libraryV2.sessions[id];apply(record.current.state);locked.current=false;setBusy(false)}).catch(()=>{if(alive.current){locked.current=false;setBusy(false)}});return()=>{alive.current=false}},[id]);
++ useEffect(()=>{alive.current=true;locked.current=true;setBusy(true);steps.current=[];backend.request({action:'OPEN',courseId:id,...backend.takeEntry(id)}).then(r=>{if(!alive.current||!r)return;record.current=r.libraryV2.sessions[id];apply(record.current.state);locked.current=false;setBusy(false)}).catch(()=>{if(alive.current){locked.current=false;setBusy(false)}});return()=>{alive.current=false}},[id]);
+  // Retried idempotent commands and explicit reloads are server authority too.
+- useEffect(()=>{const next=backend.snapshot.libraryV2?.sessions?.[id];if(!next||record.current&&next.revision===record.current.revision&&next.epoch===record.current.epoch)return;record.current=next;apply(next.state);locked.current=false;setBusy(false)},[backend.snapshot,id]);
++ useEffect(()=>{const next=backend.snapshot.libraryV2?.sessions?.[id];if(!next||(flight.current||steps.current.length)&&!broken.current||record.current&&next.revision===record.current.revision&&next.epoch===record.current.epoch)return;record.current=next;broken.current=false;apply(next.state);locked.current=false;setBusy(false)},[backend.snapshot,id]);
++ const feedback=(before,after)=>{
++  if(after.mistakes>before.mistakes||after.result&&!before.result&&!after.result.qualified){play('wrongClear',{priority:4});haptic('error')}
++  else if(Object.keys(after.values).some(k=>!Object.hasOwn(before.values,k))||after.result?.qualified&&!before.result){playCorrect(after.index+1);haptic('light')}
++ };
++ const passed=(a,after)=>a.type==='EXAM_NEXT'&&after.view==='result'&&!after.simulated&&!E.course(data,after).assessment.pending&&after.examRows.filter(x=>x.qualified).length>=E.course(data,after).assessment.minQualified;
++ // One request at a time, built from the newest confirmed revision; waiting steps are sent together.
++ function pump(){
++  if(flight.current||!alive.current)return;
++  if(broken.current){steps.current.splice(0).forEach(x=>x.settle?.());return}
++  if(!steps.current.length){const server=record.current?.state,local=current.current;if(!server)return;
++   if(shape(server)!==shape(local))apply(server);else if(local.completion!==server.completion)apply({...local,completion:server.completion});return}
++  let n=0;if(steps.current[0].settle)n=1;else while(n<steps.current.length&&n<24&&!steps.current[n].settle)n++;
++  const group=steps.current.splice(0,n);flight.current=true;
++  void(async()=>{const timeout=group.some(x=>x.body.action==='TIMEOUT');
++   try{let tries=0,response;
++    for(;;){const r=record.current,command={courseId:id,revision:r.revision,epoch:r.epoch,...(group.length===1?group[0].body:{action:'BATCH',batch:group.map(x=>x.body)})};
++     try{response=await backend.request(command,timeout&&tries<12);break}
++     // The server's clock for this question started a moment after ours; ask again shortly.
++     catch(e){if(!timeout||e?.status!==409||++tries>12)throw e;await wait(350)}}
++    if(!alive.current||!response)return;
++    record.current=response.libraryV2.sessions[id];group.forEach(x=>x.done?.(record.current.state));
++    if(group.some(x=>x.leaves))void backend.load().catch(()=>{});
++   }catch{broken.current=true}
++   finally{group.forEach(x=>x.settle?.());flight.current=false;pump()}
++  })();
++ }
+  function send(a){
+   if(locked.current||backend.error)return;
+   if(a.type==='KEY'){const next=E.reduce(data,current.current,a);if(next.input!==current.current.input)play('key',{volume:.35});apply(next);return;}
+   if(!record.current)return;
+-  const before=current.current,r=record.current,payload={action:a.type,courseId:id,revision:r.revision,epoch:r.epoch,token:before.runId,typedInput:before.input,...(a.phase?{phase:a.phase}:{}),...(a.id?{id:a.id}:{}),...(a.elapsed!==undefined?{elapsed:a.elapsed}:{}),...(a.type==='SUBMIT'?{answer:a.answer===undefined?before.input:String(a.answer)}:{})};
++  const before=current.current,body=step(a,before);
++  // A test hint pauses the clock on the server first; that one waits for the server.
++  if(OPTIMISTIC.has(a.type)&&!(a.type==='HINT'&&before.phase==='exam'&&before.active)){
++   const after=E.reduce(data,before,a.type==='SUBMIT'?{...a,answer:body.answer}:a);
++   if(after===before)return;
++   const pass=passed(a,after);feedback(before,after);if(pass)play('win');
++   apply({...after,freshPass:pass});
++   steps.current.push({body,leaves:after.view!=='run'});pump();
++   return;
++  }
+   locked.current=true;setBusy(true);
+-  void backend.request(payload).then(response=>{if(!alive.current||!response)return;const next=response.libraryV2.sessions[id];record.current=next;const after=next.state;
+-   if(after.mistakes>before.mistakes||after.result&&!before.result&&!after.result.qualified){play('wrongClear',{priority:4});haptic('error')}
+-   else if(Object.keys(after.values).some(k=>!Object.hasOwn(before.values,k))||after.result?.qualified&&!before.result){playCorrect(after.index+1);haptic('light')}
+-   apply({...after,freshPass:a.type==='EXAM_NEXT'&&after.view==='result'&&!E.course(data,after).assessment.pending&&after.examRows.filter(x=>x.qualified).length>=E.course(data,after).assessment.minQualified});
+-   if(['NEXT','EXAM_NEXT','PREP'].includes(a.type))void backend.load().catch(()=>{});
+-  }).catch(()=>{}).finally(()=>{if(alive.current){locked.current=false;setBusy(false)}});
++  steps.current.push({body,done:after=>{feedback(current.current,after);apply(after);if(after.view!=='run')void backend.load().catch(()=>{})},settle:()=>{if(alive.current){locked.current=false;setBusy(false)}}});pump();
+  }
+  return [state,send,busy||!!backend.error];
+ }

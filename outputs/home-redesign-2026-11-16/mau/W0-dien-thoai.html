@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>W0 – web điện thoại, giữ design hiện tại</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.pg{width:390px;height:1440px;box-sizing:border-box;background-color:#EEF2F7;background-image:linear-gradient(#DCE4EE 1px,transparent 1px),linear-gradient(90deg,#DCE4EE 1px,transparent 1px);background-size:24px 24px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:#1C2A4A;overflow:hidden;position:relative;padding:0 24px}
+.sec{font-size:15px;font-weight:600;color:#5B6B8C;margin-bottom:6px}
+.row{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:2px solid #1C2A4A}
+.name{font-size:28px;font-weight:800}
+.desc{font-size:15px;line-height:21px;color:#5B6B8C;margin-top:2px}
+.pb{text-align:right}
+.pbl{font-size:13px;color:#5B6B8C}.pbv{font-size:20px;font-weight:800}
+.vs{background:#1C2A4A;border-radius:16px;padding:16px 18px;margin-bottom:24px;color:#EEF2F7}
+.vs b{display:block;font-size:30px;font-weight:900}
+.vs span{display:block;font-size:15px;line-height:21px;color:#C6D3E3;margin-top:2px}
+.fold{position:absolute;left:0;right:0;border-top:2px dashed #D6362F;z-index:3}
+.fold span{position:absolute;right:8px;top:-22px;font-size:11px;font-weight:800;color:#D6362F;background:#fff;padding:2px 6px;border-radius:4px}
+.chg{position:absolute;right:-14px;font-size:10px;font-weight:900;color:#fff;background:#D6362F;border-radius:5px;padding:2px 6px;z-index:2}
+.gone{border:2px dashed #D6362F;border-radius:10px;padding:8px 10px;margin:4px 0 16px;font-size:13px;line-height:18px;color:#D6362F;text-decoration:line-through;opacity:.75}
+</style>
+</helmet>
+<div class="pg">
+  <div class="fold" style="top:664px"><span>Hết màn đầu (Safari, ~664px)</span></div>
+  <div style="display:flex;align-items:center;gap:8px;padding:10px 0;height:44px">
+    <span style="flex:1;font-size:14px;font-weight:700;color:#5B6B8C">Đăng nhập</span>
+    <span style="font-size:14px;font-weight:700;color:#5B6B8C">Bảng xếp hạng</span>
+    <span style="font-size:13px;font-weight:800;border:2px solid #1C2A4A;border-radius:7px;padding:3px 7px;background:#FFE45C">123 ↔ 789</span>
+  </div>
+  <div style="margin:4px 0 20px">
+    <div style="font-size:40px;line-height:48px;font-weight:900;letter-spacing:-2px">Nhẩm Nhanh</div>
+    <div style="margin-top:12px;font-size:20px;font-weight:700;color:#D6362F;transform:rotate(-3deg);display:inline-block">7 × 8 = 56</div>
+  </div>
+
+  <div class="sec">Chơi một mình</div>
+  <div style="border-top:2px solid #1C2A4A">
+    <div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:3px">
+      <div style="display:flex;align-items:center;gap:12px"><div style="flex:1;display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="name">Nước Rút</span><span style="background:#FFE45C;border-radius:5px;padding:3px 7px;font-size:12px;font-weight:800">Bậc 1/5</span></div><div class="pb"><div class="pbl">Kỷ lục</div><div class="pbv">—</div></div></div>
+      <div style="font-size:14px;line-height:20px;color:#5B6B8C">20 câu khó dần, nhẩm nhanh về đích!</div>
+      <div style="font-size:13px;line-height:19px;font-weight:800">Lên bậc 2: ≤45s · Đã đạt 0/2</div>
+      <div style="font-size:12px;line-height:17px;color:#5B6B8C">Đạt 2 trong 3 lượt gần nhất, tính cả phạt.</div>
+    </div></div>
+    <div class="row" style="background:#FFE45C;padding-left:12px;padding-right:12px"><div style="flex:1"><div class="name">Cháy Não</div><div class="desc" style="color:#5B6B8C">60 giây cháy hết mình! Nhanh và đúng để nhân điểm</div></div><div class="pb"><div class="pbl">Kỷ lục</div><div class="pbv">—</div></div></div>
+    <div class="row"><div style="flex:1"><div class="name">Leo Tới Nóc</div><div class="desc">3 tim, leo tầng hạ trùm. Não còn tỉnh, tháp còn cao!</div></div><div class="pb"><div class="pbl">Kỷ lục</div><div class="pbv">—</div></div></div>
+  </div>
+
+  <div style="position:relative;display:grid;grid-template-columns:3fr 1fr;gap:10px;margin:16px 0 8px">
+    <span class="chg" style="top:-10px">ĐỔI</span>
+    <a href="#" style="position:relative;text-decoration:none;color:#1C2A4A;border:2.5px solid #1C2A4A;background:#FFE45C;border-radius:16px;box-shadow:3px 4px 0 #1C2A4A;padding:12px 12px 12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0">
+      <span style="font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase">Học Hành</span>
+      <span style="font-size:22px;font-weight:900;letter-spacing:-.02em;line-height:1">Lớp 1</span>
+      <span style="font-size:13px;font-weight:800">Màn 1 · Thành thạo</span>
+      <span style="display:block;height:7px;border-radius:4px;background:#fff;border:1.5px solid #1C2A4A;overflow:hidden"><span style="display:block;width:0%;height:100%;background:#1E8C6E"></span></span>
+      <span style="position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:#1C2A4A;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="#FFE45C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2.5L9.5 7 5 11.5"></path></svg></span>
+    </a>
+    <a href="#" style="text-decoration:none;color:#1C2A4A;border:2.5px solid #1C2A4A;background:#fff;border-radius:16px;box-shadow:3px 4px 0 #1C2A4A;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px 4px;font-size:12px;font-weight:900;text-align:center">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5.5C5.5 4 9 4 12 6.5c3-2.5 6.5-2.5 9.5-1v13c-3-1.5-6.5-1.5-9.5 1-3-2.5-6.5-2.5-9.5-1z"></path><path d="M12 6.5v12.5"></path></svg>
+      Luyện tập
+    </a>
+  </div>
+
+  <div class="sec" style="margin-top:18px">Đối đầu</div>
+  <div style="background:#122442;border-radius:14px;padding:18px;margin-bottom:12px;display:flex;align-items:center;gap:12px">
+    <div style="flex:1"><div style="color:#F3F5FC;font-size:30px;font-weight:900">Đấu hạng</div><div style="color:#C4CEE1;font-size:14px;line-height:21px;margin-top:4px">1626 điểm · Lớp 10</div></div>
+    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#F4EEFB" stroke="#9A7CD0" stroke-width="3" stroke-dasharray="3 3"></circle><circle cx="32" cy="32" r="21" fill="none" stroke="#9A7CD0" stroke-width="2"></circle><text x="32" y="39" text-anchor="middle" font-size="19" font-weight="900" fill="#6B4BA8">10</text></svg>
+  </div>
+  <div class="vs"><b>Đấu 1v1</b><span>Tạo phòng, gửi mã cho bạn bè và đua xem ai nhẩm nhanh hơn</span></div>
+  <div class="vs" style="margin-bottom:12px"><b>Đua nhóm</b><span>2–8 người · 3 tim · chạm NGU mất tim · đua về đích!</span></div>
+
+  <div class="gone">Hành trình trước đây: Tập sự · Cấp 1. Thành tích đã được giữ lại. — BỎ dòng này</div>
+
+  <div style="background:#FFE45C;border:2px solid #1C2A4A;border-radius:16px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between"><span style="font-size:20px;font-weight:900">Cho tôi xin góp ý!</span><span style="font-size:20px;font-weight:800">→</span></div>
+  <div style="margin-top:22px;text-align:center;font-size:15px;font-weight:600;color:#5B6B8C">Nhạc: bật &nbsp;·&nbsp; Âm thanh: bật</div>
+  <div style="margin-top:8px;text-align:center;font-size:12px;color:#5B6B8C">Quyền riêng tư</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1440}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

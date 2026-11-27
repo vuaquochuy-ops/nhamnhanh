@@ -1,0 +1,17 @@
+{
+  "policy": "tower-target-selection-v1",
+  "sourceRef": "cebb172",
+  "snapshotAtVN": "24/10/2026 13:09:44",
+  "lastReceivedAtVN": "24/10/2026 13:09:43",
+  "specSha256": "1da408691c939e933ebf7344e736a9af7591240ee2d91d4edf5497b14e58539e",
+  "scriptsSha256": {
+    "check-seed-replay.cjs": "9dee6918d4b8339354d2c900c0c1d41514cfc1bd0763a1af2e8af21f441bb3ae",
+    "resolve-content.cjs": "b6c8d8616cd6b3b7e4b85f6bace0476c572c5bc08035a379d91e43bec3915e29",
+    "validate.py": "2544d3f8731cc0acec5a44d2cebc7bc21f89910987a034be896329c81eafc846",
+    "extract.py": "46b544154a7618668ae0e8591d8b73e8ee404deacd82af1da92a1b6b55588d7f",
+    "report.py": "85160caacad85058cffb0bd46ff6118dae97d2772819d4c72504da0a99dff5dd",
+    "analyze.py": "477484b1944411780d55a59c7b9e5ff8b7d42e2654271851cd57b71b68fb7137"
+  },
+  "rawData": "private local files excluded from Git; no raw database, full IDs or credentials in deliverables",
+  "writesToGameOrAccounts": false
+}

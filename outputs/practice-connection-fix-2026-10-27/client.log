@@ -1,0 +1,17 @@
+PASS GET retries transient failures with a bounded backoff and stable request arguments
+PASS transport, timeout, invalid response and temporary HTTP codes retry; validation/conflicts do not
+PASS three failures exhaust the retry budget rather than looping forever
+PASS unmount cancels an in-progress backoff and never sends the next attempt
+PASS hub loads dedupe and use the compact endpoint; transient failure stays out of the hard-error banner
+PASS command retries reuse id, body, revision and batch when the response was lost after commit
+PASS quiet clock-conflict requests do not hide exhausted transport errors
+PASS cancelled owner lifetime cannot accept or retry late responses into another account
+PASS changing course cancels old commands and prevents old errors from blocking the new course
+PASS a failed command remains pending when a background hub GET succeeds
+PASS online/visible wake dedupes retries; explicit reload returns a recovery version even without a revision change
+PASS progress reload preserves the selected guided origin when the initial OPEN failed before commit
+PASS a late hub response cannot erase a newer confirmed completion and is revalidated
+PASS actual hooks: START failure → same-revision reload → START sends again, with queue/lock recovered
+PASS actual hooks: manual retry resends the failed request id and unblocks the player
+PASS actual hooks: an old in-flight START failure cannot break the queue after switching course
+{"status":"PASS","checks":16,"scope":"real retry/connection module and React player hooks; controlled transport; no production accounts"}

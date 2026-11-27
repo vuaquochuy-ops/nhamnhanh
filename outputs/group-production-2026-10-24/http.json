@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-10-24T07:59:53.288972+00:00",
+  "rootStatus": 200,
+  "bundleStatus": 200,
+  "bundle": "/_expo/static/js/web/index-3ac07712e81d693ca544c1fe8b5340d2.js",
+  "bundleSha256": "d6b02b1c4768ebe6fa9040e713451d0225a391e93727b6f85f96a8e46d420afc",
+  "byteIdenticalToLocalBuild": true,
+  "healthStatus": 200,
+  "health": {
+    "ok": true,
+    "storageReady": true,
+    "towerRules": "t4",
+    "versusRules": "vs7",
+    "versusExperiment": "versus-combat-v1",
+    "versusStudy": {
+      "version": "versus-pairs-v1",
+      "phase": "pilot",
+      "started": 1792162972057
+    },
+    "database": {
+      "ready": true,
+      "checkedAt": 1792828782227,
+      "writable": true,
+      "freeBytes": 3139891200,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1792828577236,
+        "bytes": 161288263,
+        "file": "nham-backup-20261024T075548214Z.sqlite.gz"
+      },
+      "eventLoopMaxMs": 38185,
+      "heapBytes": 20561640
+    },
+    "rooms": 0,
+    "players": 1
+  },
+  "note": "Minifier escapes Vietnamese characters; byte equality verifies the exact tested bundle."
+}

@@ -1,0 +1,50 @@
+{
+  "feature": "fa013a9",
+  "staging": "1cf7665f48ccd9335fc25b125f67d6ab0cdb43d9",
+  "mainUnchanged": "8647a26ff0ade8978c9b8b9c6ecfa1dcb3552096",
+  "appTsc": true,
+  "serverTsc": true,
+  "i18nUIRenders": 248,
+  "fixtureMatrix": {
+    "375": {
+      "pass": 48,
+      "total": 48
+    },
+    "1280": {
+      "pass": 48,
+      "total": 48
+    }
+  },
+  "fullRegressionInitial": {
+    "pass": 129,
+    "fail": 6
+  },
+  "rerunPass": [
+    "analytics",
+    "versus-entry-net"
+  ],
+  "remainingKnownFailures": [
+    "tower-client",
+    "tower-screen-qa",
+    "practice-client",
+    "copy442"
+  ],
+  "liveStaging": {
+    "accountQATiers": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validReplays": 9,
+    "loginLogoutIsolation": true,
+    "guestMe": null,
+    "viewports": [
+      375,
+      1280
+    ]
+  },
+  "localStagingExport": "ENOSPC; cloud build passed; no local byte match claim",
+  "realDeviceQA": false
+}

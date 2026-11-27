@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Threads TestFlight</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1C2A4A;
+    --paper: #EEF2F7;
+    --grid: #D3DDEA;
+    --yellow: #FFE45C;
+    --red: #D6362F;
+    --green: #1E8C6E;
+    --muted: #5B6B8C;
+    --blue: #1A8CFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+    color: var(--ink);
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid) 2px, transparent 2px),
+      linear-gradient(90deg, var(--grid) 2px, transparent 2px);
+    background-size: 60px 60px;
+  }
+
+  /* Tiêu đề */
+  .head { position: absolute; left: 72px; top: 76px; right: 72px; }
+  .kicker {
+    display: inline-flex; align-items: center; gap: 12px;
+    background: var(--yellow); border: 4px solid var(--ink); border-radius: 999px;
+    padding: 8px 26px; font-weight: 800; font-size: 28px;
+    box-shadow: 0 5px 0 var(--ink); transform: rotate(-2.5deg);
+  }
+  .kicker img { width: 40px; height: 40px; border-radius: 10px; border: 3px solid var(--ink); }
+  h1 {
+    margin-top: 34px; font-size: 114px; line-height: 1; font-weight: 900; letter-spacing: -3.5px;
+  }
+  h1 .hl {
+    position: relative; z-index: 0; white-space: nowrap;
+  }
+  h1 .hl::before {
+    content: ""; position: absolute; z-index: -1;
+    left: -10px; right: -14px; bottom: 6px; height: 46px;
+    background: var(--yellow); border-radius: 10px; transform: rotate(-1.2deg);
+  }
+  .sub { margin-top: 28px; font-size: 36px; font-weight: 600; color: var(--muted); line-height: 1.3; }
+  .sub b { color: var(--ink); }
+
+  /* Các bước */
+  .steps { position: absolute; left: 72px; top: 680px; width: 580px; display: flex; flex-direction: column; gap: 30px; }
+  .step { display: flex; align-items: center; gap: 26px; }
+  .key {
+    flex: none; width: 96px; height: 96px; border-radius: 26px;
+    background: #fff; border: 5px solid var(--ink); box-shadow: 0 7px 0 var(--ink);
+    display: grid; place-items: center; font-size: 54px; font-weight: 900;
+  }
+  .step:nth-child(2) .key { background: var(--yellow); }
+  .step h3 { white-space: nowrap; font-size: 38px; font-weight: 800; line-height: 1.1; letter-spacing: -.5px; }
+  .step p { white-space: nowrap; font-size: 26px; font-weight: 600; color: var(--muted); margin-top: 6px; }
+
+  .cta {
+    position: absolute; left: 72px; bottom: 72px;
+    display: inline-flex; align-items: center; gap: 16px;
+    background: var(--ink); color: #fff; border-radius: 999px;
+    padding: 20px 36px; font-size: 36px; font-weight: 800;
+    box-shadow: 0 7px 0 #0B1428;
+  }
+  .cta span { color: var(--yellow); }
+
+  /* Điện thoại */
+  .phone {
+    position: absolute; left: 630px; top: 530px; width: 380px; height: 760px;
+    background: var(--ink); border-radius: 64px; padding: 16px;
+    transform: rotate(6deg);
+    box-shadow: 18px 22px 0 rgba(28,42,74,.18);
+  }
+  .screen {
+    width: 100%; height: 100%; border-radius: 50px; overflow: hidden;
+    background-color: #F4F7FB;
+    background-image:
+      linear-gradient(#DCE4EE 1.5px, transparent 1.5px),
+      linear-gradient(90deg, #DCE4EE 1.5px, transparent 1.5px);
+    background-size: 30px 30px;
+    display: flex; flex-direction: column; padding: 22px 22px 26px;
+  }
+  .notch { width: 120px; height: 32px; background: var(--ink); border-radius: 999px; margin: 0 auto 22px; }
+  .hud { display: flex; justify-content: space-between; align-items: center; font-weight: 800; font-size: 20px; }
+  .hud .mode { background: #fff; border: 3px solid var(--ink); border-radius: 999px; padding: 4px 14px; }
+  .hud .time { color: var(--muted); }
+  .bar { height: 14px; border-radius: 999px; background: #DCE4EE; margin-top: 14px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 62%; background: var(--green); border-radius: 999px; }
+  .combo {
+    align-self: center; margin-top: 26px;
+    background: var(--yellow); border: 3px solid var(--ink); border-radius: 12px;
+    padding: 4px 16px; font-weight: 900; font-size: 22px; transform: rotate(-4deg);
+  }
+  .q { text-align: center; font-size: 76px; font-weight: 900; letter-spacing: -2px; margin-top: 18px; }
+  .a {
+    align-self: center; margin-top: 10px; min-width: 150px; text-align: center;
+    font-size: 64px; font-weight: 900; color: var(--blue);
+    border-bottom: 5px solid var(--ink); padding: 0 12px;
+  }
+  .pad { margin-top: auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .pad b {
+    height: 58px; border-radius: 16px; background: #fff;
+    border: 3px solid var(--ink); box-shadow: 0 4px 0 var(--ink);
+    display: grid; place-items: center; font-size: 30px; font-weight: 800;
+  }
+  .pad b.on { background: #E3EAF3; transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+
+  /* Nhãn dán trang trí */
+  .tile {
+    position: absolute; display: grid; place-items: center;
+    background: #fff; border: 5px solid var(--ink); border-radius: 22px;
+    box-shadow: 0 7px 0 var(--ink); font-weight: 900;
+  }
+  .appicon {
+    position: absolute; left: 852px; top: 150px; width: 164px;
+    display: flex; flex-direction: column; align-items: center; gap: 14px;
+    transform: rotate(7deg);
+  }
+  .appicon img {
+    width: 164px; height: 164px; border-radius: 38px; display: block;
+    border: 6px solid var(--ink); box-shadow: 0 10px 0 var(--ink);
+  }
+  .appicon span { font-size: 25px; font-weight: 800; white-space: nowrap; }
+</style>
+</head>
+<body>
+  <div class="appicon">
+    <img src="icon.png" alt="Biểu tượng app Nhẩm Nhanh">
+    <span>Nhẩm Nhanh</span>
+  </div>
+
+  <div class="head">
+    <span class="kicker">BẢN THỬ · iPhone &amp; iPad</span>
+    <h1>Nhẩm Nhanh<br>có <span class="hl">app</span> rồi!</h1>
+    <p class="sub">Cài bản thử qua <b>TestFlight</b> — miễn phí, 2 phút xong.</p>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <div class="key">1</div>
+      <div><h3>Tải TestFlight</h3><p>App của Apple, có trên App Store</p></div>
+    </div>
+    <div class="step">
+      <div class="key">2</div>
+      <div><h3>Bấm link mời</h3><p>Link nằm trong bài viết này</p></div>
+    </div>
+    <div class="step">
+      <div class="key">3</div>
+      <div><h3>Chấp nhận → Cài đặt</h3><p>Rồi chơi và góp ý cho mình nha</p></div>
+    </div>
+  </div>
+
+  <div class="cta"><span>↓</span> Link ở bài viết</div>
+
+  <div class="phone">
+    <div class="screen">
+      <div class="notch"></div>
+      <div class="hud"><span class="mode">Nước Rút</span><span class="time">00:18</span></div>
+      <div class="bar"><i></i></div>
+      <div class="combo">COMBO 7</div>
+      <div class="q">38 + 47</div>
+      <div class="a">85</div>
+      <div class="pad">
+        <b>7</b><b class="on">8</b><b>9</b>
+        <b>4</b><b class="on">5</b><b>6</b>
+        <b>1</b><b>2</b><b>3</b>
+        <b style="font-size:20px">Xoá</b><b>0</b><b>⌫</b>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

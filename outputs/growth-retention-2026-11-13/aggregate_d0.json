@@ -1,0 +1,249 @@
+{
+ "snapshot_vn": "2026-11-13T14:40:51.319000+07:00",
+ "window": [
+  "2026-10-14",
+  "2026-11-11"
+ ],
+ "journey_threads_to_sprint": {
+  "n": 8282,
+  "D1": 6.4,
+  "features": {
+   "first_play_finished": {
+    "True": {
+     "n": 4897,
+     "pct_of_group": 59.1,
+     "D1": 6.6
+    },
+    "False": {
+     "n": 3385,
+     "pct_of_group": 40.9,
+     "D1": 6.1
+    }
+   },
+   "sprint_first_finish_time": {
+    "<40s": {
+     "n": 338,
+     "pct_of_group": 6.9,
+     "D1": 11.5
+    },
+    "40-55s": {
+     "n": 1856,
+     "pct_of_group": 37.9,
+     "D1": 7.0
+    },
+    "55-75s": {
+     "n": 1748,
+     "pct_of_group": 35.7,
+     "D1": 5.7
+    },
+    "75s+": {
+     "n": 955,
+     "pct_of_group": 19.5,
+     "D1": 6.0
+    }
+   },
+   "sprint_first_finish_wrong": {
+    "0": {
+     "n": 417,
+     "pct_of_group": 8.5,
+     "D1": 7.4
+    },
+    "1-2": {
+     "n": 2291,
+     "pct_of_group": 46.8,
+     "D1": 6.9
+    },
+    "3+": {
+     "n": 2189,
+     "pct_of_group": 44.7,
+     "D1": 6.2
+    }
+   },
+   "replay_after_first_play": {
+    "replay<=2min": {
+     "n": 5341,
+     "pct_of_group": 64.5,
+     "D1": 7.7
+    },
+    "no_fast_replay": {
+     "n": 2941,
+     "pct_of_group": 35.5,
+     "D1": 4.1
+    }
+   },
+   "finished_plays_in_first_15min": {
+    "0-1": {
+     "n": 4333,
+     "pct_of_group": 52.3,
+     "D1": 3.4
+    },
+    "2": {
+     "n": 1414,
+     "pct_of_group": 17.1,
+     "D1": 6.2
+    },
+    "3": {
+     "n": 799,
+     "pct_of_group": 9.6,
+     "D1": 8.5
+    },
+    "4+": {
+     "n": 1736,
+     "pct_of_group": 21.0,
+     "D1": 13.1
+    }
+   },
+   "modes_finished_day0": {
+    "0": {
+     "n": 1689,
+     "pct_of_group": 20.4,
+     "D1": 2.3
+    },
+    "1": {
+     "n": 5007,
+     "pct_of_group": 60.5,
+     "D1": 4.5
+    },
+    "2": {
+     "n": 939,
+     "pct_of_group": 11.3,
+     "D1": 12.2
+    },
+    "3": {
+     "n": 647,
+     "pct_of_group": 7.8,
+     "D1": 23.6
+    }
+   },
+   "sessions_day0": {
+    "1": {
+     "n": 7580,
+     "pct_of_group": 91.5,
+     "D1": 4.6
+    },
+    "2": {
+     "n": 547,
+     "pct_of_group": 6.6,
+     "D1": 22.9
+    },
+    "3": {
+     "n": 155,
+     "pct_of_group": 1.9,
+     "D1": 38.1
+    }
+   },
+   "hour_first_input": {
+    "0": {
+     "n": 1140,
+     "pct_of_group": 13.8,
+     "D1": 3.6
+    },
+    "6": {
+     "n": 1815,
+     "pct_of_group": 21.9,
+     "D1": 5.2
+    },
+    "12": {
+     "n": 3279,
+     "pct_of_group": 39.6,
+     "D1": 5.9
+    },
+    "18": {
+     "n": 2048,
+     "pct_of_group": 24.7,
+     "D1": 9.9
+    }
+   },
+   "device": {
+    "mobile": {
+     "n": 7002,
+     "pct_of_group": 84.5,
+     "D1": 5.6
+    },
+    "desktop": {
+     "n": 1280,
+     "pct_of_group": 15.5,
+     "D1": 10.8
+    }
+   },
+   "first_result_action": {
+    "none": {
+     "n": 4099,
+     "pct_of_group": 49.5,
+     "D1": 0.9
+    },
+    "retry": {
+     "n": 3233,
+     "pct_of_group": 39.0,
+     "D1": 10.9
+    },
+    "menu": {
+     "n": 569,
+     "pct_of_group": 6.9,
+     "D1": 12.8
+    },
+    "ready": {
+     "n": 120,
+     "pct_of_group": 1.4,
+     "D1": 20.8
+    },
+    "account": {
+     "n": 113,
+     "pct_of_group": 1.4,
+     "D1": 23.9
+    },
+    "practice": {
+     "n": 57,
+     "pct_of_group": 0.7,
+     "D1": 8.8
+    },
+    "review": {
+     "n": 38,
+     "pct_of_group": 0.5,
+     "D1": 13.2
+    },
+    "leave": {
+     "n": 25,
+     "pct_of_group": 0.3,
+     "D1": 16.0
+    },
+    "share_detail": {
+     "n": 19,
+     "pct_of_group": 0.2,
+     "D1": 5.3
+    },
+    "leaderboard": {
+     "n": 5,
+     "pct_of_group": 0.1,
+     "D1": 40.0
+    },
+    "share_up": {
+     "n": 4,
+     "pct_of_group": 0.0,
+     "D1": 25.0
+    }
+   },
+   "sprint_beat_own_first_time_day0": {
+    "n/a_<2_sprint": {
+     "n": 4739,
+     "pct_of_group": 57.2,
+     "D1": 3.7
+    },
+    "beat_first": {
+     "n": 2562,
+     "pct_of_group": 30.9,
+     "D1": 11.0
+    },
+    "not_beat": {
+     "n": 981,
+     "pct_of_group": 11.8,
+     "D1": 7.4
+    }
+   }
+  }
+ },
+ "all_web": {
+  "n": 12854,
+  "D1": 8.7
+ }
+}

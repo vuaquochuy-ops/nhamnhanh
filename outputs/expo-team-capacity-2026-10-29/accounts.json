@@ -1,0 +1,498 @@
+{
+  "checkedAt": "2026-10-28T19:30:29.887Z",
+  "scope": "Read-only account subscription and build usage; no transfer/build/upload",
+  "accounts": [
+    {
+      "name": "huyinin219",
+      "permission": {
+        "id": "2cb9c14b-8342-4b20-9136-3c5d5a1e6ec7:52dcb61b-29c1-4080-9913-0a0b8d40441f",
+        "permissions": [
+          "OWN",
+          "ADMIN",
+          "PUBLISH_PROTECTED",
+          "PUBLISH",
+          "RUN",
+          "VIEW"
+        ],
+        "effectivePermissions": [
+          "OWN",
+          "ADMIN",
+          "PUBLISH_PROTECTED",
+          "PUBLISH",
+          "RUN",
+          "VIEW"
+        ],
+        "__typename": "ViewerUserPermission"
+      },
+      "period": {
+        "start": "2026-10-01T00:00:00.000Z",
+        "end": "2026-11-01T00:00:00.000Z"
+      },
+      "usage": {
+        "id": "2cb9c14b-8342-4b20-9136-3c5d5a1e6ec7",
+        "name": "huyinin219",
+        "subscription": {
+          "id": "si_defaultplan",
+          "name": "Free",
+          "status": null,
+          "nextInvoice": null,
+          "nextInvoiceAmountDueCents": null,
+          "recurringCents": null,
+          "price": 0,
+          "concurrencies": {
+            "total": 5,
+            "android": 5,
+            "ios": 1,
+            "__typename": "Concurrencies"
+          },
+          "addons": [],
+          "upcomingInvoice": null,
+          "__typename": "SubscriptionDetails"
+        },
+        "billingPeriod": {
+          "id": "2026-10-01T00:00:00.000Z",
+          "start": "2026-10-01T00:00:00.000Z",
+          "end": "2026-11-01T00:00:00.000Z",
+          "anchor": "1900-01-01T00:00:00.000Z",
+          "__typename": "BillingPeriod"
+        },
+        "usageMetrics": {
+          "MEDIUM_ANDROID_BUILDS": [
+            {
+              "id": "f1289e45-5e7c-5b48-b3f2-37e23d315c52",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "LARGE_ANDROID_BUILDS": [
+            {
+              "id": "f0633119-35d3-57ce-8a1b-6296ed70d525",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "MEDIUM_IOS_BUILDS": [
+            {
+              "id": "fc3a76b3-047b-566b-87d8-c67b9b401467",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 15,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "LARGE_IOS_BUILDS": [
+            {
+              "id": "534f0822-3df6-5259-8eb2-108faed407e9",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "EAS_BUILD": {
+            "id": "24f78d87-3eec-50c3-8eb6-40f6ef62cb0f",
+            "billingPeriod": {
+              "id": "2026-10-01T00:00:00.000Z",
+              "start": "2026-10-01T00:00:00.000Z",
+              "end": "2026-11-01T00:00:00.000Z",
+              "anchor": "1900-01-01T00:00:00.000Z",
+              "__typename": "BillingPeriod"
+            },
+            "planMetrics": [
+              {
+                "id": "e93365a9-d595-5d40-bbd7-a3460fbe1b66",
+                "service": "BUILDS",
+                "serviceMetric": "BUILDS",
+                "metricType": "BUILD",
+                "value": 15,
+                "limit": 30,
+                "platformBreakdown": {
+                  "ios": {
+                    "value": 15,
+                    "limit": 15,
+                    "__typename": "EstimatedUsagePlatformDetail"
+                  },
+                  "android": {
+                    "value": 0,
+                    "limit": 15,
+                    "__typename": "EstimatedUsagePlatformDetail"
+                  },
+                  "__typename": "EstimatedUsagePlatformBreakdown"
+                },
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              },
+              {
+                "id": "9645f28a-c3d0-54bc-be82-668f5f158361",
+                "service": "BUILDS",
+                "serviceMetric": "LOCAL_BUILDS",
+                "metricType": "BUILD",
+                "value": 0,
+                "limit": 10,
+                "platformBreakdown": null,
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              }
+            ],
+            "overageMetrics": [
+              {
+                "id": "64cb5b86-1d53-5d5e-8753-5704fcfa6176",
+                "service": "BUILDS",
+                "serviceMetric": "BUILDS",
+                "metricType": "BUILD",
+                "value": 1,
+                "limit": 10,
+                "totalCost": 0,
+                "metadata": {
+                  "billingResourceClass": null,
+                  "platform": null,
+                  "__typename": "AccountUsageEASBuildMetadata"
+                },
+                "__typename": "EstimatedOverageAndCost"
+              }
+            ],
+            "totalCost": 0,
+            "__typename": "UsageMetricTotal"
+          },
+          "EAS_UPDATE": {
+            "id": "869f4e10-de24-5a4e-811f-ab525a52ff71",
+            "billingPeriod": {
+              "id": "2026-10-01T00:00:00.000Z",
+              "start": "2026-10-01T00:00:00.000Z",
+              "end": "2026-11-01T00:00:00.000Z",
+              "anchor": "1900-01-01T00:00:00.000Z",
+              "__typename": "BillingPeriod"
+            },
+            "planMetrics": [
+              {
+                "id": "d220e078-9801-56d9-b452-515553d2fa56",
+                "service": "UPDATES",
+                "serviceMetric": "UNIQUE_UPDATERS",
+                "metricType": "UPDATE",
+                "value": 0,
+                "limit": 1000,
+                "platformBreakdown": null,
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              },
+              {
+                "id": "c0cafe92-12cd-5c9d-8121-be8f1c881775",
+                "service": "UPDATES",
+                "serviceMetric": "BANDWIDTH_USAGE",
+                "metricType": "BANDWIDTH",
+                "value": 0,
+                "limit": 107374182400,
+                "platformBreakdown": null,
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              }
+            ],
+            "overageMetrics": [
+              {
+                "id": "d9f60936-d851-5478-b419-2c1b0f30d8ba",
+                "service": "UPDATES",
+                "serviceMetric": "UNIQUE_UPDATERS",
+                "metricType": "UPDATE",
+                "value": 0,
+                "limit": 1000,
+                "totalCost": 0,
+                "metadata": null,
+                "__typename": "EstimatedOverageAndCost"
+              },
+              {
+                "id": "b760f039-1bb4-5fc2-a5ed-e13be3c544df",
+                "service": "UPDATES",
+                "serviceMetric": "BANDWIDTH_USAGE",
+                "metricType": "BANDWIDTH",
+                "value": 0,
+                "limit": 107374182400,
+                "totalCost": 0,
+                "metadata": null,
+                "__typename": "EstimatedOverageAndCost"
+              }
+            ],
+            "totalCost": 0,
+            "__typename": "UsageMetricTotal"
+          },
+          "EAS_SIMULATOR": {
+            "unavailableServiceUsageMetrics": [],
+            "id": "ba88f937-d572-5b55-a0c2-1774161f9234",
+            "billingPeriod": {
+              "id": "2026-10-01T00:00:00.000Z",
+              "start": "2026-10-01T00:00:00.000Z",
+              "end": "2026-11-01T00:00:00.000Z",
+              "anchor": "1900-01-01T00:00:00.000Z",
+              "__typename": "BillingPeriod"
+            },
+            "planMetrics": [],
+            "overageMetrics": [],
+            "totalCost": 0,
+            "__typename": "UsageMetricTotal"
+          },
+          "IOS_SIMULATOR_MINUTES": [
+            {
+              "id": "727c51b9-dd7a-541d-a896-0b78e3125c88",
+              "serviceMetric": "SIMULATOR_USAGE",
+              "metricType": "MINUTE",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "ANDROID_SIMULATOR_MINUTES": [
+            {
+              "id": "d105eaa4-60d9-5e93-b35b-2ef2c495bd2c",
+              "serviceMetric": "SIMULATOR_USAGE",
+              "metricType": "MINUTE",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "__typename": "AccountUsageMetrics"
+        },
+        "__typename": "Account"
+      }
+    },
+    {
+      "name": "huyinin219s-team",
+      "permission": {
+        "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee:52dcb61b-29c1-4080-9913-0a0b8d40441f",
+        "permissions": [
+          "OWN",
+          "ADMIN",
+          "PUBLISH_PROTECTED",
+          "PUBLISH",
+          "VIEW",
+          "RUN"
+        ],
+        "effectivePermissions": [
+          "OWN",
+          "ADMIN",
+          "PUBLISH_PROTECTED",
+          "PUBLISH",
+          "VIEW",
+          "RUN"
+        ],
+        "__typename": "ViewerUserPermission"
+      },
+      "period": {
+        "start": "2026-10-01T00:00:00.000Z",
+        "end": "2026-11-01T00:00:00.000Z"
+      },
+      "usage": {
+        "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+        "name": "huyinin219s-team",
+        "subscription": {
+          "id": "si_defaultplan",
+          "name": "Free",
+          "status": null,
+          "nextInvoice": null,
+          "nextInvoiceAmountDueCents": null,
+          "recurringCents": null,
+          "price": 0,
+          "concurrencies": {
+            "total": 5,
+            "android": 5,
+            "ios": 1,
+            "__typename": "Concurrencies"
+          },
+          "addons": [],
+          "upcomingInvoice": null,
+          "__typename": "SubscriptionDetails"
+        },
+        "billingPeriod": {
+          "id": "2026-10-01T00:00:00.000Z",
+          "start": "2026-10-01T00:00:00.000Z",
+          "end": "2026-11-01T00:00:00.000Z",
+          "anchor": "1900-01-01T00:00:00.000Z",
+          "__typename": "BillingPeriod"
+        },
+        "usageMetrics": {
+          "MEDIUM_ANDROID_BUILDS": [
+            {
+              "id": "6bf7ddd5-3f7d-563a-90b0-30fc0b03b927",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "LARGE_ANDROID_BUILDS": [
+            {
+              "id": "f0a0354f-bcd9-56e0-9d63-96451a7cd563",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "MEDIUM_IOS_BUILDS": [
+            {
+              "id": "d7f4883d-fa78-559f-892a-1df930f99f4d",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "LARGE_IOS_BUILDS": [
+            {
+              "id": "55ea61a2-e4e0-531d-b630-b3ece462ba56",
+              "serviceMetric": "BUILDS",
+              "metricType": "BUILD",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "EAS_BUILD": {
+            "id": "b7a276b3-32b9-59ee-9f1f-9b59d8e55a83",
+            "billingPeriod": {
+              "id": "2026-10-01T00:00:00.000Z",
+              "start": "2026-10-01T00:00:00.000Z",
+              "end": "2026-11-01T00:00:00.000Z",
+              "anchor": "1900-01-01T00:00:00.000Z",
+              "__typename": "BillingPeriod"
+            },
+            "planMetrics": [
+              {
+                "id": "1c229b20-4820-578f-a37a-46aeed5b91a0",
+                "service": "BUILDS",
+                "serviceMetric": "BUILDS",
+                "metricType": "BUILD",
+                "value": 0,
+                "limit": 30,
+                "platformBreakdown": {
+                  "ios": {
+                    "value": 0,
+                    "limit": 15,
+                    "__typename": "EstimatedUsagePlatformDetail"
+                  },
+                  "android": {
+                    "value": 0,
+                    "limit": 15,
+                    "__typename": "EstimatedUsagePlatformDetail"
+                  },
+                  "__typename": "EstimatedUsagePlatformBreakdown"
+                },
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              },
+              {
+                "id": "f6a3fdf9-452f-5608-86fc-3b5a09a45cea",
+                "service": "BUILDS",
+                "serviceMetric": "LOCAL_BUILDS",
+                "metricType": "BUILD",
+                "value": 0,
+                "limit": 10,
+                "platformBreakdown": null,
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              }
+            ],
+            "overageMetrics": [],
+            "totalCost": 0,
+            "__typename": "UsageMetricTotal"
+          },
+          "EAS_UPDATE": {
+            "id": "59e52520-87de-5e6d-a389-dfec77e6bd14",
+            "billingPeriod": {
+              "id": "2026-10-01T00:00:00.000Z",
+              "start": "2026-10-01T00:00:00.000Z",
+              "end": "2026-11-01T00:00:00.000Z",
+              "anchor": "1900-01-01T00:00:00.000Z",
+              "__typename": "BillingPeriod"
+            },
+            "planMetrics": [
+              {
+                "id": "b43eb2db-98fc-51ea-ab79-e7c5f78bd92e",
+                "service": "UPDATES",
+                "serviceMetric": "UNIQUE_UPDATERS",
+                "metricType": "UPDATE",
+                "value": 0,
+                "limit": 1000,
+                "platformBreakdown": null,
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              },
+              {
+                "id": "3afa4bb0-cf9a-5d6c-a42f-452c5e8df0e4",
+                "service": "UPDATES",
+                "serviceMetric": "BANDWIDTH_USAGE",
+                "metricType": "BANDWIDTH",
+                "value": 0,
+                "limit": 107374182400,
+                "platformBreakdown": null,
+                "jobTypeBreakdown": null,
+                "__typename": "EstimatedUsage"
+              }
+            ],
+            "overageMetrics": [
+              {
+                "id": "05e82e8e-e84f-5e69-b1bf-d2b0f5798236",
+                "service": "UPDATES",
+                "serviceMetric": "UNIQUE_UPDATERS",
+                "metricType": "UPDATE",
+                "value": 0,
+                "limit": 1000,
+                "totalCost": 0,
+                "metadata": null,
+                "__typename": "EstimatedOverageAndCost"
+              },
+              {
+                "id": "0ef79805-54ed-5153-8858-29e8eec42012",
+                "service": "UPDATES",
+                "serviceMetric": "BANDWIDTH_USAGE",
+                "metricType": "BANDWIDTH",
+                "value": 0,
+                "limit": 107374182400,
+                "totalCost": 0,
+                "metadata": null,
+                "__typename": "EstimatedOverageAndCost"
+              }
+            ],
+            "totalCost": 0,
+            "__typename": "UsageMetricTotal"
+          },
+          "EAS_SIMULATOR": {
+            "unavailableServiceUsageMetrics": [],
+            "id": "4bcb6e24-0f15-57ba-aa70-c26acc63ef87",
+            "billingPeriod": {
+              "id": "2026-10-01T00:00:00.000Z",
+              "start": "2026-10-01T00:00:00.000Z",
+              "end": "2026-11-01T00:00:00.000Z",
+              "anchor": "1900-01-01T00:00:00.000Z",
+              "__typename": "BillingPeriod"
+            },
+            "planMetrics": [],
+            "overageMetrics": [],
+            "totalCost": 0,
+            "__typename": "UsageMetricTotal"
+          },
+          "IOS_SIMULATOR_MINUTES": [
+            {
+              "id": "06ee14ae-1134-5638-9bf2-800ad6c62d9b",
+              "serviceMetric": "SIMULATOR_USAGE",
+              "metricType": "MINUTE",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "ANDROID_SIMULATOR_MINUTES": [
+            {
+              "id": "b3bc2424-ef36-5e5e-8a34-5e89048343c1",
+              "serviceMetric": "SIMULATOR_USAGE",
+              "metricType": "MINUTE",
+              "value": 0,
+              "__typename": "AccountUsageMetric"
+            }
+          ],
+          "__typename": "AccountUsageMetrics"
+        },
+        "__typename": "Account"
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "pass": [
+    "1. Rớt kết nối, đếm 10 phút, chủ phòng quay lại",
+    "2. Link còn vào được khi chủ phòng đã ra ngoài",
+    "3. Phòng đóng còn tên, mở phòng mới có vé mời",
+    "4. Tab mới nhận chỗ, tab cũ về Home",
+    "5. Phòng đầy có tên hai người, mở Đua nhóm và chia sẻ",
+    "6. Chơi đủ Nước Rút, giữ ghế, trở về và vào trận",
+    "7. Mất kết nối giữa trận vẫn kết thúc theo luật cũ",
+    "Bổ sung. Tạo phòng mới khi đối thủ vắng",
+    "Browser đã gửi đủ các sự kiện cần đọc lại từ DB"
+  ],
+  "events": [
+    {
+      "action": "invite_shown"
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_auto"
+    },
+    {
+      "action": "invite_join_ok"
+    },
+    {
+      "action": "host_away_shown",
+      "awaySec": 0
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_auto"
+    },
+    {
+      "action": "seat_moved",
+      "samePage": false,
+      "role": "host"
+    },
+    {
+      "action": "host_returned",
+      "awaySec": 2
+    },
+    {
+      "action": "invite_join_ok"
+    },
+    {
+      "action": "invite_shown"
+    },
+    {
+      "action": "invite_shown"
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_auto"
+    },
+    {
+      "action": "invite_join_failed",
+      "failDetail": "host_left",
+      "closeReason": "host_left",
+      "roomAgeSec": 0,
+      "inviteError": "not_found"
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_auto"
+    },
+    {
+      "action": "invite_join_ok"
+    },
+    {
+      "action": "host_away_shown",
+      "awaySec": 3
+    },
+    {
+      "action": "closed_action",
+      "choice": "new_room"
+    },
+    {
+      "action": "invite_shown"
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_auto"
+    },
+    {
+      "action": "seat_moved",
+      "samePage": false,
+      "role": "guest"
+    },
+    {
+      "action": "invite_join_ok"
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_manual"
+    },
+    {
+      "action": "invite_join_failed",
+      "failDetail": "other_person",
+      "inviteError": "full"
+    },
+    {
+      "action": "full_action",
+      "choice": "group_room"
+    },
+    {
+      "action": "host_away_shown",
+      "awaySec": 0
+    },
+    {
+      "action": "host_away_action",
+      "choice": "solo"
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_auto"
+    },
+    {
+      "action": "seat_moved",
+      "samePage": false,
+      "role": "host"
+    },
+    {
+      "action": "host_returned",
+      "awaySec": 1
+    },
+    {
+      "action": "invite_join_ok"
+    },
+    {
+      "action": "invite_shown"
+    },
+    {
+      "action": "invite_open"
+    },
+    {
+      "action": "invite_join_auto"
+    },
+    {
+      "action": "invite_join_ok"
+    },
+    {
+      "action": "host_away_shown",
+      "awaySec": 0
+    },
+    {
+      "action": "host_away_action",
+      "choice": "new_room"
+    },
+    {
+      "action": "invite_shown"
+    }
+  ],
+  "errors": []
+}

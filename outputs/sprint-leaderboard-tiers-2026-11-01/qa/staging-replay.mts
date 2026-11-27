@@ -1,0 +1,12 @@
+import {randomBytes} from 'node:crypto';import {writeFileSync} from 'node:fs';import {createRun,applyAnswer} from '../../../work/sprint-result-20261031/src/engine/run';import {MASTERY_VERSION} from '../../../work/sprint-result-20261031/src/engine/sprintMastery';
+const base='https://nham-practice-web-staging.up.railway.app/api/',jar=new Map<string,string>();const username='qa_tiers_'+randomBytes(4).toString('hex'),password=randomBytes(16).toString('hex');
+async function api(path:string,data?:any){const r=await fetch(base+path,{method:data===undefined?'GET':'POST',headers:{'X-Nham-Client':'1','Content-Type':'application/json',Cookie:[...jar].map(([k,v])=>k+'='+v).join('; ')},body:data===undefined?undefined:JSON.stringify(data)});for(const c of r.headers.getSetCookie()){const[k,v]=c.split(';')[0].split('=');jar.set(k,v);}const b=await r.json();if(!r.ok)throw Error(r.status+': '+JSON.stringify(b));return b;}
+const reg=await api('register',{username,password,name:'QA Tier Staging',email:username+'@example.com'});writeFileSync('/private/tmp/nham-tier-staging-login.json',JSON.stringify({username,password,id:reg.user.id}),{mode:0o600});
+const evidence:any[]=[];
+for(let game=0;game<9;game++){
+ const t=await api('start',{mode:'sprint',masteryVersion:MASTERY_VERSION});await api('sprint-mastery-activate',{ticket:t.id});const run=createRun(t.seed,'sprint',t.sprintTier,t.masteryVersion),log:any[]=[];let at=0;
+ for(let i=0;i<20;i++){const q=run.question;at+=100;applyAnswer(run,String(q.answer),100);log.push({q:q.text,typed:q.answer,correct:true,ms:100,t:at});}
+ await new Promise(r=>setTimeout(r,2100));const receipt=await api('runs',{ticket:t.id,result:{mode:'sprint',seed:t.seed,rules:t.rules,sprintTier:t.sprintTier,masteryVersion:t.masteryVersion,durationMs:at,correct:20,wrong:0,skipped:0,penalty:0,bestCombo:run.bestCombo,score:run.score,maxLevel:run.maxLevel,log}});
+ const b=await api('leaderboard?mode=sprint&tier='+t.sprintTier);if(b.me?.value!==2000)throw Error('PB did not refresh');evidence.push({tier:t.sprintTier,saved:receipt.status,rank:b.me.rank,rankedTier:b.viewer.rankedTier,currentTier:b.viewer.currentTier});console.log('Replay saved tier',t.sprintTier,'rank',b.me.rank);
+}
+const all=await api('leaderboard?mode=sprint&tier=all');evidence.push({overall:{tier:all.me.tier,rank:all.me.rank,counts:all.counts,rules:all.rules}});writeFileSync(new URL('../staging-account-qa.json',import.meta.url),JSON.stringify(evidence,null,2));console.log('PASS real staging account, 5 tiers, post-finish cache, promoted fallback, overall');

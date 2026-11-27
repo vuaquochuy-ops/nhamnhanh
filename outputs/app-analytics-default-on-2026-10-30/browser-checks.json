@@ -1,0 +1,36 @@
+{
+  "layouts": [
+    {
+      "lang": "vi",
+      "w": 390,
+      "h": 844,
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "lang": "en",
+      "w": 320,
+      "h": 568,
+      "viewport": 320,
+      "content": 320
+    },
+    {
+      "lang": "en",
+      "w": 820,
+      "h": 1180,
+      "viewport": 820,
+      "content": 820
+    }
+  ],
+  "checks": [
+    "default on",
+    "unknown is not consent",
+    "no consent card/buttons",
+    "no overflow",
+    "settings switch",
+    "opt-out survives reload",
+    "re-enable",
+    "local VI/EN policy with qualified legitimate-interests text"
+  ],
+  "errors": []
+}

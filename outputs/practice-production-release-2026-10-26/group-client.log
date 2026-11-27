@@ -1,0 +1,25 @@
+
+> test:group-connection-client
+> node groupconnectionclienttest.cjs
+
+PASS click while connecting waits for identity, sends once and enters on ack
+PASS initial connection retries automatically without a saved room
+PASS queued join survives repeated transport failures without another click
+PASS socket opening without identity still times out and retries
+PASS stalled storage or safety ticket cannot bypass the connection deadline
+PASS lost room ack retries only join and ignores late state from old socket
+PASS retry budget stops after three retries and manual retry retains intent
+PASS server rejection ends pending join and does not retry invalid rooms
+PASS cancel before identity prevents join, delayed old messages and resume
+PASS cancel after send allows a different code and ignores old room ack
+PASS new invitation overrides a saved room and suppresses unrelated snapshots
+PASS new join during resume waits for old response without entering the old room
+PASS resume rejection does not discard a new pending join
+PASS existing room reconnect resumes instead of replaying join
+PASS another-tab close is terminal and does not enter a reconnect fight
+PASS unmount cancels queued join and timers
+PASS leave while queued cannot revive pending intent
+PASS valid code can be submitted directly from offline without separate retry
+PASS actual screen accepts a six-digit code while connecting and shows cancel/pending
+PASS actual invitation screen queues before online and cancel does not autojoin again
+PASS 20 group connection journeys

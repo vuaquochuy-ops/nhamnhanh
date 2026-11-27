@@ -1,0 +1,47 @@
+{
+  "total": 185,
+  "initialFullRun": {
+    "pass": 182,
+    "fail": [
+      "test:i18n-ui",
+      "test:practice-screen",
+      "test:training-operation-review"
+    ],
+    "timeout": 0
+  },
+  "reruns": {
+    "test:i18n-ui": {
+      "pass": true,
+      "log": "i18n-ui-rerun.log",
+      "reason": "Host StyleSheet mock lacked flatten"
+    },
+    "test:practice-screen": {
+      "pass": true,
+      "log": "practice-screen-rerun.log",
+      "reason": "Host Platform/style/window mock extended; old tablet scale=phone assertion replaced by approved tablet scale and keypad checks"
+    },
+    "test:training-operation-review": {
+      "pass": true,
+      "log": "operation-review-rerun.log",
+      "reason": "Shared geometry hook isolated from unrelated SVG presentation imports"
+    }
+  },
+  "allSuitesHavePassEvidence": true,
+  "baselineFailuresExempted": false,
+  "tabletStaticChecks": true,
+  "phoneDesktopNativeSSRComparisons": 6,
+  "phoneDesktopLibrarySSRComparisons": 747,
+  "visualDeviceAcceptance": false,
+  "buildIOS": {
+    "status": "blocked_before_xcode",
+    "exit": 78,
+    "freeGiB": 6.48,
+    "minimumGiB": 8
+  },
+  "buildAndroid": {
+    "status": "blocked_before_gradle",
+    "exit": 78,
+    "freeGiB": 6.48,
+    "minimumGiB": 8
+  }
+}

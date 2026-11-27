@@ -1,0 +1,386 @@
+{
+ "snapshot_vn": "2026-11-13T14:40:51.319000+07:00",
+ "last_received_vn": "2026-11-13T14:40:49.417000+07:00",
+ "handoff_redeemed_pairs": 474,
+ "excluded": 52,
+ "cohort_0111_0311_merged": {
+  "all": {
+   "n": 4783,
+   "D1": 7.3
+  },
+  "web-chrome": {
+   "n": 1322,
+   "D1": 8.5
+  },
+  "web-other": {
+   "n": 1205,
+   "D1": 1.2
+  },
+  "inapp-threads": {
+   "n": 940,
+   "D1": 4.6
+  },
+  "web-safari": {
+   "n": 881,
+   "D1": 13.3
+  },
+  "inapp-facebook": {
+   "n": 171,
+   "D1": 9.9
+  },
+  "web-edge": {
+   "n": 126,
+   "D1": 9.5
+  },
+  "inapp-zalo": {
+   "n": 63,
+   "D1": 14.3
+  },
+  "pwa": {
+   "n": 45,
+   "D1": 55.6
+  },
+  "inapp-instagram": {
+   "n": 14,
+   "D1": 0.0
+  },
+  "inapp-other": {
+   "n": 8,
+   "D1": 0.0
+  },
+  "web-firefox": {
+   "n": 4,
+   "D1": 25.0
+  },
+  "native": {
+   "n": 2,
+   "D1": 50.0
+  },
+  "unknown": {
+   "n": 2,
+   "D1": 0.0
+  }
+ },
+ "cohort_0411_1111_merged": {
+  "all": {
+   "n": 1463,
+   "D1": 18.3
+  },
+  "web-chrome": {
+   "n": 385,
+   "D1": 13.0
+  },
+  "web-safari": {
+   "n": 285,
+   "D1": 12.6
+  },
+  "native": {
+   "n": 282,
+   "D1": 42.2
+  },
+  "inapp-facebook": {
+   "n": 190,
+   "D1": 7.9
+  },
+  "inapp-zalo": {
+   "n": 125,
+   "D1": 11.2
+  },
+  "web-edge": {
+   "n": 67,
+   "D1": 6.0
+  },
+  "pwa": {
+   "n": 57,
+   "D1": 43.9
+  },
+  "inapp-threads": {
+   "n": 33,
+   "D1": 6.1
+  },
+  "inapp-instagram": {
+   "n": 16,
+   "D1": 6.2
+  },
+  "inapp-other": {
+   "n": 11,
+   "D1": 0.0
+  },
+  "web-firefox": {
+   "n": 8,
+   "D1": 25.0
+  },
+  "web-other": {
+   "n": 4,
+   "D1": 0.0
+  }
+ },
+ "cohort_0411_1111_destinations_counted_as_new_unmerged": {
+  "all": {
+   "n": 1463,
+   "D1": 18.3
+  },
+  "web-chrome": {
+   "n": 385,
+   "D1": 13.0
+  },
+  "web-safari": {
+   "n": 285,
+   "D1": 12.6
+  },
+  "native": {
+   "n": 282,
+   "D1": 42.2
+  },
+  "inapp-facebook": {
+   "n": 190,
+   "D1": 7.9
+  },
+  "inapp-zalo": {
+   "n": 125,
+   "D1": 11.2
+  },
+  "web-edge": {
+   "n": 67,
+   "D1": 6.0
+  },
+  "pwa": {
+   "n": 57,
+   "D1": 43.9
+  },
+  "inapp-threads": {
+   "n": 33,
+   "D1": 6.1
+  },
+  "inapp-instagram": {
+   "n": 16,
+   "D1": 6.2
+  },
+  "inapp-other": {
+   "n": 11,
+   "D1": 0.0
+  },
+  "web-firefox": {
+   "n": 8,
+   "D1": 25.0
+  },
+  "web-other": {
+   "n": 4,
+   "D1": 0.0
+  }
+ },
+ "destination_visitors_with_first_input_0411_1111": 0,
+ "inapp_funnel_0411_1111": {
+  "inapp-facebook": {
+   "arrived": 380,
+   "first_input": 189,
+   "prompt_shown": 55,
+   "handoff_created": 144,
+   "handoff_failed": 20,
+   "moved_redeemed": 44,
+   "auto_attempt": 77,
+   "d1_n": 189,
+   "d1_ret": 15,
+   "d1_n_stay": 151,
+   "d1_ret_stay": 11,
+   "d1_n_moved": 38,
+   "d1_ret_moved": 4
+  },
+  "inapp-zalo": {
+   "arrived": 169,
+   "first_input": 125,
+   "prompt_shown": 46,
+   "handoff_created": 80,
+   "handoff_failed": 17,
+   "moved_redeemed": 27,
+   "auto_attempt": 33,
+   "d1_n": 125,
+   "d1_ret": 14,
+   "d1_n_stay": 98,
+   "d1_ret_stay": 8,
+   "d1_n_moved": 27,
+   "d1_ret_moved": 6
+  },
+  "inapp-threads": {
+   "arrived": 55,
+   "first_input": 32,
+   "prompt_shown": 17,
+   "handoff_created": 28,
+   "handoff_failed": 3,
+   "moved_redeemed": 7,
+   "auto_attempt": 9,
+   "d1_n": 32,
+   "d1_ret": 2,
+   "d1_n_stay": 26,
+   "d1_ret_stay": 2,
+   "d1_n_moved": 6,
+   "d1_ret_moved": 0
+  },
+  "inapp-instagram": {
+   "arrived": 30,
+   "first_input": 16,
+   "prompt_shown": 6,
+   "handoff_created": 10,
+   "handoff_failed": 1,
+   "moved_redeemed": 3,
+   "auto_attempt": 4,
+   "d1_n": 16,
+   "d1_ret": 1,
+   "d1_n_moved": 3,
+   "d1_ret_moved": 0,
+   "d1_n_stay": 13,
+   "d1_ret_stay": 1
+  },
+  "inapp-other": {
+   "arrived": 27,
+   "first_input": 11,
+   "prompt_shown": 2,
+   "handoff_created": 6,
+   "handoff_failed": 2,
+   "moved_redeemed": 2,
+   "auto_attempt": 4,
+   "d1_n": 11,
+   "d1_ret": 0,
+   "d1_n_stay": 9,
+   "d1_ret_stay": 0,
+   "d1_n_moved": 2,
+   "d1_ret_moved": 0
+  }
+ },
+ "invitees": {
+  "group_invite": {
+   "n": 190,
+   "D1_all": 5.8,
+   "played_solo_day1": {
+    "n": 27,
+    "D1": 18.5
+   },
+   "only_multiplayer_day1": {
+    "n": 157,
+    "D1": 3.8
+   },
+   "no_finished_play_day1": {
+    "n": 6,
+    "D1": 0.0
+   },
+   "finished_plays_day1_median": 2.0,
+   "inapp_share_pct": 47.9
+  },
+  "versus_invite": {
+   "n": 176,
+   "D1_all": 14.2,
+   "played_solo_day1": {
+    "n": 54,
+    "D1": 29.6
+   },
+   "only_multiplayer_day1": {
+    "n": 115,
+    "D1": 7.8
+   },
+   "no_finished_play_day1": {
+    "n": 7,
+    "D1": 0.0
+   },
+   "finished_plays_day1_median": 3.0,
+   "inapp_share_pct": 46.0
+  }
+ },
+ "native": {
+  "n": 282,
+  "d1_n": 282,
+  "zero_finish_day1": {
+   "n": 38,
+   "D1": 34.2
+  },
+  "one_finish_day1": {
+   "n": 49,
+   "D1": 28.6
+  },
+  "ge2_finish_day1": {
+   "n": 195,
+   "D1": 47.2
+  },
+  "first_play_unfinished": 122,
+  "retried_within_5min": 91,
+  "unfinished_by_reason": {
+   "restart": 15,
+   "navigation": 76,
+   "background": 27,
+   "opponent_left": 1,
+   "none": 2,
+   "leave": 1
+  },
+  "unfinished_modes": {
+   "sprint": 113,
+   "blitz": 7,
+   "versus": 2
+  }
+ },
+ "web_chrome_safari_for_comparison": {
+  "n": 670,
+  "d1_n": 670,
+  "zero_finish_day1": {
+   "n": 51,
+   "D1": 9.8
+  },
+  "one_finish_day1": {
+   "n": 122,
+   "D1": 4.9
+  },
+  "ge2_finish_day1": {
+   "n": 497,
+   "D1": 15.1
+  },
+  "first_play_unfinished": 165,
+  "retried_within_5min": 120,
+  "unfinished_by_reason": {
+   "navigation": 58,
+   "restart": 42,
+   "none": 48,
+   "opponent_left": 9,
+   "leave": 7,
+   "disconnect": 1
+  },
+  "unfinished_modes": {
+   "blitz": 43,
+   "sprint": 96,
+   "versus": 16,
+   "group": 4,
+   "zen": 6
+  }
+ },
+ "native_cohort_by_day": {
+  "2026-11-04": {
+   "n": 3,
+   "D1": 66.7
+  },
+  "2026-11-05": {
+   "n": 1,
+   "D1": 100.0
+  },
+  "2026-11-06": {
+   "n": 5,
+   "D1": 20.0
+  },
+  "2026-11-07": {
+   "n": 135,
+   "D1": 43.0
+  },
+  "2026-11-08": {
+   "n": 54,
+   "D1": 42.6
+  },
+  "2026-11-09": {
+   "n": 36,
+   "D1": 38.9
+  },
+  "2026-11-10": {
+   "n": 31,
+   "D1": 41.9
+  },
+  "2026-11-11": {
+   "n": 17,
+   "D1": 41.2
+  }
+ }
+}

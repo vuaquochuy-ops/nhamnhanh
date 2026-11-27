@@ -1,0 +1,47 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "info",
+      "apps",
+      "--device",
+      "00008020-001103261104003A",
+      "--bundle-id",
+      "com.nhamnhanh.app",
+      "--json-output",
+      "../../outputs/ipad-practice-2026-11-05/qa/ipad-version32.json"
+    ],
+    "commandType" : "devicectl.device.info.apps",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "apps" : [
+      {
+        "appClip" : false,
+        "builtByDeveloper" : true,
+        "bundleIdentifier" : "com.nhamnhanh.app",
+        "bundleVersion" : "32",
+        "containerAccessible" : true,
+        "defaultApp" : false,
+        "hidden" : false,
+        "internalApp" : false,
+        "name" : "Nhẩm Nhanh",
+        "removable" : true,
+        "url" : "file:///private/var/containers/Bundle/Application/3572D0DA-06D2-43D9-AB17-6C0BD8253B2B/NhmNhanh.app/",
+        "version" : "1.0.1"
+      }
+    ],
+    "defaultAppsIncluded" : false,
+    "deviceIdentifier" : "0232BBDC-A30D-576B-A26D-DE49F235FE2E",
+    "hiddenAppsIncluded" : false,
+    "internalAppsIncluded" : false,
+    "matchingBundleIdentifier" : "com.nhamnhanh.app",
+    "removableAppsIncluded" : true
+  }
+}

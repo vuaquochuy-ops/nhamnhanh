@@ -1,0 +1,45 @@
+{
+  "atVN": "2026-11-01T16:23:00.602900+07:00",
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "towerRules": "t4",
+    "versusRules": "vs6",
+    "versusExperiment": null,
+    "versusStudy": {
+      "version": "versus-pairs-v1",
+      "phase": "stopped",
+      "started": 1792162972057,
+      "stoppedAt": 1793072247895,
+      "rules": "vs6"
+    },
+    "database": {
+      "ready": true,
+      "checkedAt": 1793524978957,
+      "writable": true,
+      "freeBytes": 441004032,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1793524324915,
+        "bytes": 466525462,
+        "file": "nham-backup-20261101T091031858Z.sqlite.gz"
+      },
+      "eventLoopMaxMs": 155,
+      "heapBytes": 102173936,
+      "reports": {
+        "active": false,
+        "cachedSnapshots": 1,
+        "lastCompletedAt": 1793524463801,
+        "lastDurationMs": 132545,
+        "lastFailureAt": null
+      }
+    },
+    "rooms": 0,
+    "players": 0
+  },
+  "bundle": "/_expo/static/js/web/index-0b25443c4dfd80a1ff48da39f53f3db3.js",
+  "bytes": 4993383,
+  "sha256": "2224f2ac22b48dd093313506bd10329769ce0db4b759839de0bd5d98ae89ce4e",
+  "version": true
+}

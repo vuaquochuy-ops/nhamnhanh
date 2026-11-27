@@ -1,0 +1,290 @@
+{
+  "version": "visual-batch2-v1",
+  "status": "local draft; browser/mobile visual QA blocked",
+  "sourceHub": {
+    "branch": "main",
+    "head": "962ba190134c01d267e9232a84b1211482688934",
+    "committed": false
+  },
+  "sourceChat": "01a171ab-db3a-74c1-a520-592332eb060f",
+  "updated": [
+    {
+      "id": "C3",
+      "title": "Cộng qua hàng chục",
+      "modelKind": "bridge",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#C3"
+    },
+    {
+      "id": "C4",
+      "title": "Trừ qua hàng chục",
+      "modelKind": "bridge",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#C4"
+    },
+    {
+      "id": "M8",
+      "title": "Nhân các số gần 100",
+      "modelKind": "compensate",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#M8"
+    },
+    {
+      "id": "M5-25",
+      "title": "Nhân 25 bằng chia trước",
+      "modelKind": "scale",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#M5-25"
+    },
+    {
+      "id": "M5-5",
+      "title": "Nhân 5 bằng chia trước",
+      "modelKind": "scale",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#M5-5"
+    },
+    {
+      "id": "P1-10",
+      "title": "Lấy một phần mười",
+      "modelKind": "portion",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#P1-10"
+    },
+    {
+      "id": "P1-50",
+      "title": "Lấy một nửa",
+      "modelKind": "portion",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#P1-50"
+    },
+    {
+      "id": "P2-25",
+      "title": "Lấy một phần tư",
+      "modelKind": "portion",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#P2-25"
+    },
+    {
+      "id": "P2-75",
+      "title": "Lấy ba phần tư",
+      "modelKind": "portion",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#P2-75"
+    },
+    {
+      "id": "P2-20",
+      "title": "Lấy một phần năm",
+      "modelKind": "portion",
+      "url": "http://127.0.0.1:65436/library.html?batch=2#P2-20"
+    }
+  ],
+  "previousBatch": [
+    "C2",
+    "C5",
+    "C5a",
+    "C5b",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C9a",
+    "C10",
+    "C11",
+    "C12-add",
+    "C13",
+    "C14",
+    "M3",
+    "M4",
+    "M4a",
+    "M6",
+    "M7",
+    "M9",
+    "M10",
+    "M11",
+    "M12"
+  ],
+  "existingDivision": [
+    "D4",
+    "D4a",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "pending": [
+    {
+      "id": "C1",
+      "title": "Cộng một chữ số"
+    },
+    {
+      "id": "C12-chain",
+      "title": "Cộng rồi trừ trong chuỗi ba số"
+    },
+    {
+      "id": "M1",
+      "title": "Bảng nhân 2–5"
+    },
+    {
+      "id": "M2",
+      "title": "Bảng nhân 6–9"
+    },
+    {
+      "id": "D1",
+      "title": "Chia hết theo bảng 2–5"
+    },
+    {
+      "id": "D2",
+      "title": "Chia hết theo bảng 6–9"
+    },
+    {
+      "id": "D3",
+      "title": "Tìm số dư"
+    },
+    {
+      "id": "P4-5",
+      "title": "Tìm 5% từ 10%"
+    },
+    {
+      "id": "P4-15",
+      "title": "Ghép 10% và 5%"
+    },
+    {
+      "id": "P3",
+      "title": "Tìm phân số của một số"
+    },
+    {
+      "id": "P5",
+      "title": "Tìm phần trăm là bội của 5%"
+    },
+    {
+      "id": "P6-up",
+      "title": "Tìm giá trị sau khi tăng"
+    },
+    {
+      "id": "P6-down",
+      "title": "Tìm giá trị sau khi giảm"
+    },
+    {
+      "id": "P7",
+      "title": "Tìm số gốc khi biết một tỷ lệ"
+    },
+    {
+      "id": "S1",
+      "title": "Nhớ bình phương 3–12"
+    },
+    {
+      "id": "S3",
+      "title": "Nhớ lũy thừa của 2"
+    },
+    {
+      "id": "S5",
+      "title": "Nhớ lập phương 3–10"
+    },
+    {
+      "id": "SQ13-19",
+      "title": "Bình phương 13–19"
+    },
+    {
+      "id": "SQ20-29",
+      "title": "Bình phương 20–29"
+    },
+    {
+      "id": "SQ30-39",
+      "title": "Bình phương 30–39"
+    },
+    {
+      "id": "SQ40-50",
+      "title": "Bình phương 40–50"
+    },
+    {
+      "id": "S9-square",
+      "title": "Bình phương 51–99"
+    },
+    {
+      "id": "ROOT6-12",
+      "title": "Căn chính phương, căn 6–12"
+    },
+    {
+      "id": "ROOT13-19",
+      "title": "Căn chính phương, căn 13–19"
+    },
+    {
+      "id": "ROOT20-25",
+      "title": "Căn chính phương, căn 20–25"
+    },
+    {
+      "id": "ROOT26-35",
+      "title": "Căn chính phương, căn 26–35"
+    },
+    {
+      "id": "ROOT36-50",
+      "title": "Căn chính phương, căn 36–50"
+    },
+    {
+      "id": "S9-root",
+      "title": "Căn chính phương, căn 51–99"
+    },
+    {
+      "id": "X1",
+      "title": "Tìm số hạng còn thiếu một chữ số"
+    },
+    {
+      "id": "X3",
+      "title": "Tìm số hạng còn thiếu hai chữ số"
+    },
+    {
+      "id": "X4",
+      "title": "Tìm thừa số còn thiếu"
+    },
+    {
+      "id": "X2-add",
+      "title": "Nhân trước, cộng sau"
+    },
+    {
+      "id": "X2-sub",
+      "title": "Nhân trước, trừ sau"
+    },
+    {
+      "id": "X5-add",
+      "title": "Tính ngoặc cộng rồi nhân"
+    },
+    {
+      "id": "X5-sub",
+      "title": "Tính ngoặc trừ rồi nhân"
+    },
+    {
+      "id": "X5a-add",
+      "title": "Ngoặc, nhân, rồi cộng"
+    },
+    {
+      "id": "X5a-sub",
+      "title": "Ngoặc, nhân, rồi trừ"
+    },
+    {
+      "id": "X6-add",
+      "title": "Nhân và chia rồi cộng"
+    },
+    {
+      "id": "X6-sub",
+      "title": "Nhân và chia rồi trừ"
+    },
+    {
+      "id": "X7",
+      "title": "Nhân hai số cách đều một mốc"
+    },
+    {
+      "id": "X8-square-root",
+      "title": "Bình phương rồi trừ căn"
+    },
+    {
+      "id": "X8-root-square",
+      "title": "Căn cộng bình phương rồi trừ"
+    },
+    {
+      "id": "X9",
+      "title": "Căn trong ngoặc rồi nhân"
+    },
+    {
+      "id": "T1-times25-root",
+      "title": "Nhân 25 cộng căn lớn"
+    },
+    {
+      "id": "T1-square-product",
+      "title": "Bình phương lớn trừ một tích"
+    }
+  ],
+  "unchangedSourceFiles": {
+    "src/library/engine.js": "81310222778671f4f0eb07d5d4cc75685a5222213b3a24fbeb23fa23fe4f6800",
+    "public/learning-library.json": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+  }
+}

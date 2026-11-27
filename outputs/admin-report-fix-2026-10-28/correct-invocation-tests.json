@@ -1,0 +1,140 @@
+[
+  {
+    "test": "test:versus-entry-net",
+    "exit": 1,
+    "seconds": 3.34,
+    "reason": "isolated startup retry"
+  },
+  {
+    "test": "test:training-blitz",
+    "exit": 0,
+    "seconds": 4.36,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library",
+    "exit": 0,
+    "seconds": 10.57,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-blitz-net",
+    "exit": 0,
+    "seconds": 7.69,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-tower-net",
+    "exit": 0,
+    "seconds": 3.94,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-tower",
+    "exit": 0,
+    "seconds": 2.95,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-target",
+    "exit": 0,
+    "seconds": 3.29,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-evidence",
+    "exit": 0,
+    "seconds": 3.0,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-context",
+    "exit": 0,
+    "seconds": 3.5,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-context-net",
+    "exit": 0,
+    "seconds": 6.69,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-policy",
+    "exit": 0,
+    "seconds": 3.75,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-policy-net",
+    "exit": 0,
+    "seconds": 6.26,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-production",
+    "exit": 0,
+    "seconds": 6.47,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-history",
+    "exit": 0,
+    "seconds": 3.01,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-operations",
+    "exit": 0,
+    "seconds": 41.41,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-operations-net",
+    "exit": 0,
+    "seconds": 6.19,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-operation-retry",
+    "exit": 0,
+    "seconds": 23.75,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-operation-goals",
+    "exit": 0,
+    "seconds": 4.95,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-operation-flow",
+    "exit": 0,
+    "seconds": 3.39,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-v2",
+    "exit": 0,
+    "seconds": 3.32,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-logic-fixes",
+    "exit": 0,
+    "seconds": 3.4,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-batch",
+    "exit": 0,
+    "seconds": 4.53,
+    "reason": "preserve declared loader"
+  },
+  {
+    "test": "test:training-library-v2-net",
+    "exit": 0,
+    "seconds": 15.77,
+    "reason": "preserve declared loader"
+  }
+]

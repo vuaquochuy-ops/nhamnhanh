@@ -1,0 +1,4 @@
+{"event":"account_request","requestId":"sd42928e298240c4f","at":1793881098282,"status":200,"outcome":"finished","totalMs":0.17,"stages":{"session":0.03,"serialize":0.02}}
+PASS homescreen HTTP: same guest via new cookie, stronger tier preserved, new tickets use canonical owner, one-use/independent codes/owner-only refresh, manifest/query/no redirect, tracking whitelist, R6 username hint without login or session transfer
+(node:57641) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

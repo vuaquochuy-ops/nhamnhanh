@@ -1,0 +1,41 @@
+{
+  "atVN": "2026-11-06T22:40:53+07:00",
+  "ok": true,
+  "environment": "production",
+  "ready": true,
+  "writable": true,
+  "error": null,
+  "rssBytes": 180297728,
+  "containerMemory": {
+    "currentBytes": 8919543808,
+    "anonymousBytes": 1015341056,
+    "fileBytes": 7794511872,
+    "inactiveFileBytes": 7781773312
+  },
+  "backup": {
+    "lastSuccessAt": 1793979605394,
+    "bytes": 1261529278,
+    "file": "nham-backup-20261106T153638454Z.sqlite.gz",
+    "cacheAdvice": {
+      "supported": true,
+      "files": 3,
+      "bytes": 3737306607,
+      "residentBeforeBytes": 1261531136,
+      "residentAfterBytes": 0,
+      "failures": 0,
+      "elapsedMs": 2900
+    }
+  },
+  "reports": {
+    "active": true,
+    "cachedSnapshots": 0,
+    "lastCompletedAt": null,
+    "lastDurationMs": null,
+    "lastFailureAt": null,
+    "discardedJobs": 0,
+    "lastDiscardedAt": null,
+    "heapMiB": 8192,
+    "lastResources": null
+  },
+  "verified": true
+}

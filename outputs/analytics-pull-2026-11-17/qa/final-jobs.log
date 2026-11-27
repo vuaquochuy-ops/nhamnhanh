@@ -1,0 +1,6 @@
+(node:99154) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS ownership, bounded concurrency, space preflight, progress, checksum and completed-job recovery
+PASS timeout/crash cleanup, expiration and active-download pinning
+PASS schema drift is reported explicitly without leaking SQL or paths
+PASS interrupted-job recovery, successful retry and source untouched

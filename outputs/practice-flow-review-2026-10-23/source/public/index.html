@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Không cho phóng to khi gõ phím nhanh liên tục trên điện thoại -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Nhẩm Nhanh — game tính nhẩm tốc độ</title>
+    <meta name="description" content="Game tính nhẩm tốc độ: Cháy Não, Nước Rút, Leo Tới Nóc và đấu cùng bạn bè." />
+    <meta name="theme-color" content="#EEF2F7" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Nhẩm Nhanh" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta property="og:title" content="Nhẩm Nhanh" />
+    <meta property="og:description" content="Ai nhẩm nhanh hơn? Vào đấu thử 1v1." />
+    <style id="expo-reset">
+      html, body { height: 100%; margin: 0; background: #DCE4EE; }
+      body { overflow: hidden; overscroll-behavior: none; }
+      #root { display: flex; height: 100%; height: var(--app-height, 100dvh); flex: 1; }
+      /* Chạm nhanh không bị phóng to, không bôi đen chữ, không hiện ô xám khi chạm */
+      * { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+      button, [role="button"] { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+      input { user-select: text; -webkit-user-select: text; }
+      /* Giấy kẻ ô: một lớp duy nhất (ô nhỏ 24px, đường đậm mỗi 5 ô) */
+      [data-grid="1"] {
+        background-image:
+          linear-gradient(to right, #C6D3E3 1px, transparent 1px),
+          linear-gradient(to bottom, #C6D3E3 1px, transparent 1px),
+          linear-gradient(to right, #E1E8F0 1px, transparent 1px),
+          linear-gradient(to bottom, #E1E8F0 1px, transparent 1px);
+        background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+        transform: translateZ(0);
+      }
+      /* Tách thành lớp riêng để hoạt ảnh không bắt vẽ lại cả màn hình */
+      [data-perf="layer"] { will-change: transform; }
+      [data-perf="fade"] { will-change: opacity; }
+    </style>
+  </head>
+  <body>
+    <noscript>Bạn cần bật JavaScript để chơi Nhẩm Nhanh.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

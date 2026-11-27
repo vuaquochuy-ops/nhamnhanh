@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-10-28T19:38:15.240Z",
+  "status": "PASS",
+  "sameCertificateSerialAndExpiry": true,
+  "sameProfileUuidAndExpiry": true,
+  "sameSubmissionKeyIdentifier": true,
+  "certificateExpires": "2027-10-16T04:15:43.000Z",
+  "profileExpires": "2027-10-16T04:15:43.000Z",
+  "profileStatus": "active",
+  "accountEnvironmentCounts": {
+    "sourceVariables": 0,
+    "sourceLegacySecrets": 0,
+    "destinationVariables": 0,
+    "destinationLegacySecrets": 0
+  },
+  "accountEnvironmentNames": {
+    "source": [],
+    "destination": []
+  },
+  "usage": {
+    "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+    "name": "huyinin219s-team",
+    "subscription": {
+      "id": "si_defaultplan",
+      "name": "Free",
+      "__typename": "SubscriptionDetails"
+    },
+    "usageMetrics": {
+      "EAS_BUILD": {
+        "id": "b7a276b3-32b9-59ee-9f1f-9b59d8e55a83",
+        "planMetrics": [
+          {
+            "id": "1c229b20-4820-578f-a37a-46aeed5b91a0",
+            "serviceMetric": "BUILDS",
+            "value": 0,
+            "limit": 30,
+            "__typename": "EstimatedUsage"
+          },
+          {
+            "id": "f6a3fdf9-452f-5608-86fc-3b5a09a45cea",
+            "serviceMetric": "LOCAL_BUILDS",
+            "value": 0,
+            "limit": 10,
+            "__typename": "EstimatedUsage"
+          }
+        ],
+        "overageMetrics": [],
+        "totalCost": 0,
+        "__typename": "UsageMetricTotal"
+      },
+      "__typename": "AccountUsageMetrics"
+    },
+    "__typename": "Account"
+  },
+  "period": {
+    "start": "2026-10-01T00:00:00.000Z",
+    "end": "2026-11-01T00:00:00.000Z"
+  }
+}

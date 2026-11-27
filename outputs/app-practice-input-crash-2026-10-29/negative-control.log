@@ -1,0 +1,16 @@
+Received an empty string for a boolean attribute `inert`. This will treat the attribute as if it were false. Either pass `false` to silence this warning, or pass `true` if you used an empty string in earlier versions of React to indicate this attribute is true.
+Error: C1/learn/vi: pick2 is not a function
+    at click (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-key-fix-20261029/server/practiceinputcrashtest.cjs:30:197)
+    at async /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-key-fix-20261029/server/practiceinputcrashtest.cjs:37:44 {
+  cause: TypeError: pick2 is not a function
+      at evalmachine.<anonymous>:5904:99
+      at Object.react_stack_bottom_frame (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:25989:20)
+      at runWithFiberInDEV (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:871:30)
+      at commitHookEffectListMount (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:13249:29)
+      at commitHookLayoutEffects (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:13213:11)
+      at commitLayoutEffectOnFiber (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:13951:13)
+      at recursivelyTraverseLayoutEffects (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:15159:11)
+      at commitLayoutEffectOnFiber (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:14165:11)
+      at recursivelyTraverseLayoutEffects (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:15159:11)
+      at commitLayoutEffectOnFiber (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/game-ios/node_modules/react-dom/cjs/react-dom-client.development.js:13954:11)
+}

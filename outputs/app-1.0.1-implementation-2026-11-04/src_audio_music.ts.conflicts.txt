@@ -1,0 +1,44 @@
+
+HUNK 0 APP:
+let musicOn = true;
+let preferenceRevision=0;
+WEB:
+
+
+HUNK 1 APP:
+export function initMusic():Promise<void>{
+  initialization ??= initializeMusic();return initialization;
+}
+async function initializeMusic() {
+  const revision=preferenceRevision;
+  try {
+    const saved=(await AsyncStorage.getItem(SETTING_KEY)) !== 'off';
+    if(revision===preferenceRevision)musicOn=saved;
+  } catch { /* Keep the current choice if preference restoration fails. */ }
+  publishAudioPreferences({music:musicOn});
+WEB:
+export async function initMusic() {
+  await musicPreference.init();
+  applyMix();
+
+
+HUNK 2 APP:
+  preferenceRevision++;
+  musicOn = on;
+  publishAudioPreferences({music:on});
+  recoveryAttempts=0;cancelRecovery();
+  if(on&&!IS_WEB&&!isOff('music')){
+    // Do not delay saving this toggle behind session setup: an immediate second
+    // toggle must not be overwritten by the first one's late continuation.
+    void recoverNativeMusic().catch(scheduleRecovery);
+  }
+  applyMix(true);
+  try {
+    await AsyncStorage.setItem(SETTING_KEY, on ? 'on' : 'off');
+  } catch {
+    // bỏ qua
+  }
+WEB:
+  const saved = musicPreference.set(on);
+  applyMix();
+  await saved;

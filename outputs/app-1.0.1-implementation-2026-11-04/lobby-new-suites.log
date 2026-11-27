@@ -1,0 +1,54 @@
+PASS group lobby: all heading stages, 8 seats, reconnect/spectate, name order/joins/expiry/first snapshot, closed-room detection, scoped handoff keys, note eligibility and EN names
+▲ [WARNING] Duplicate key "test:practice-localization" in object literal [duplicate-object-key]
+
+    package.json:189:4:
+      189 │     "test:practice-localization": "node practicelocalizationtest....
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  The original key "test:practice-localization" is here:
+
+    package.json:126:4:
+      126 │     "test:practice-localization": "node practicelocalizationtest....
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+▲ [WARNING] Duplicate key "test:result-prompt-budget" in object literal [duplicate-object-key]
+
+    package.json:190:4:
+      190 │     "test:result-prompt-budget": "node resultpromptbudgettest.cjs",
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  The original key "test:result-prompt-budget" is here:
+
+    package.json:187:4:
+      187 │     "test:result-prompt-budget": "node resultpromptbudgettest.cjs",
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+PASS copy: clipboard success, rejected API -> execCommand, actual fallback failure, focus cleanup, native
+▲ [WARNING] Duplicate key "test:practice-localization" in object literal [duplicate-object-key]
+
+    package.json:189:4:
+      189 │     "test:practice-localization": "node practicelocalizationtest....
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  The original key "test:practice-localization" is here:
+
+    package.json:126:4:
+      126 │     "test:practice-localization": "node practicelocalizationtest....
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+▲ [WARNING] Duplicate key "test:result-prompt-budget" in object literal [duplicate-object-key]
+
+    package.json:190:4:
+      190 │     "test:result-prompt-budget": "node resultpromptbudgettest.cjs",
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  The original key "test:result-prompt-budget" is here:
+
+    package.json:187:4:
+      187 │     "test:result-prompt-budget": "node resultpromptbudgettest.cjs",
+          ╵     ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+PASS Safari note: no auto popup, eligible only in-app/mobile, one shown event, click marks escape prompted, scoped link, Later increments shared dismiss counter
+(node:48214) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS F1 HTTP + real WS: same room/player/name/session points, source closes 4001, one-use capsule; F2 HTTP versus/history retained; signed-in Safari room/history retention, expired-room/name retention, scoped rejection and telemetry allowlist/privacy

@@ -1,0 +1,38 @@
+{
+  "test:hardening": {
+    "pass": false,
+    "evidence": "keyboard-final-rerun-hardening.log"
+  },
+  "test:analytics": {
+    "pass": true,
+    "evidence": "keyboard-final-rerun-analytics.log"
+  },
+  "test:report-performance": {
+    "pass": false,
+    "evidence": "keyboard-final-rerun-report-performance.log"
+  },
+  "test:safety-net": {
+    "pass": false,
+    "evidence": "keyboard-final-rerun-safety-net.log"
+  },
+  "test:training-blitz-net": {
+    "pass": true,
+    "evidence": "keyboard-final-rerun-training-blitz-net.log"
+  },
+  "test:practice-localization": {
+    "pass": true,
+    "evidence": "keyboard-final-rerun-practice-localization.log"
+  },
+  "test:practice-input-crash": {
+    "pass": true,
+    "evidence": "keyboard-final-rerun-practice-input-crash.log"
+  },
+  "test:report-cache-net": {
+    "pass": true,
+    "evidence": "keyboard-final-rerun-report-cache-net.log"
+  },
+  "test:versus-invite-net": {
+    "pass": true,
+    "evidence": "keyboard-final-rerun-versus-invite-net.log"
+  }
+}

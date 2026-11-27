@@ -1,0 +1,62 @@
+[
+  {
+    "http_code": 0,
+    "remote_ip": "69.46.46.99",
+    "time_namelookup": 0.062146,
+    "time_connect": 0.162337,
+    "time_appconnect": 0.225684,
+    "time_starttransfer": 0.0,
+    "time_total": 15.006469,
+    "size_download": 0,
+    "exitcode": 28,
+    "errormsg": "Operation timed out after 15006 milliseconds with 0 bytes received",
+    "atVN": "2026-10-27T18:06:16.248652+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/",
+    "error": "curl: (28) Operation timed out after 15006 milliseconds with 0 bytes received"
+  },
+  {
+    "http_code": 0,
+    "remote_ip": "69.46.46.99",
+    "time_namelookup": 0.062119,
+    "time_connect": 0.162309,
+    "time_appconnect": 0.224881,
+    "time_starttransfer": 0.0,
+    "time_total": 15.007143,
+    "size_download": 0,
+    "exitcode": 28,
+    "errormsg": "Operation timed out after 15007 milliseconds with 0 bytes received",
+    "atVN": "2026-10-27T18:06:16.250401+07:00",
+    "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+    "error": "curl: (28) Operation timed out after 15007 milliseconds with 0 bytes received"
+  },
+  {
+    "http_code": 0,
+    "remote_ip": "64.29.17.67",
+    "time_namelookup": 0.002086,
+    "time_connect": 0.011392,
+    "time_appconnect": 0.163562,
+    "time_starttransfer": 0.0,
+    "time_total": 15.008392,
+    "size_download": 0,
+    "exitcode": 28,
+    "errormsg": "Operation timed out after 15008 milliseconds with 0 bytes received",
+    "atVN": "2026-10-27T18:06:16.252223+07:00",
+    "url": "https://nham-nhanh.vercel.app/api/me",
+    "error": "curl: (28) Operation timed out after 15008 milliseconds with 0 bytes received"
+  },
+  {
+    "http_code": 200,
+    "remote_ip": "64.29.17.67",
+    "time_namelookup": 0.001919,
+    "time_connect": 0.012963,
+    "time_appconnect": 0.205007,
+    "time_starttransfer": 0.740017,
+    "time_total": 0.740556,
+    "size_download": 2838,
+    "exitcode": 0,
+    "errormsg": null,
+    "atVN": "2026-10-27T18:06:16.252416+07:00",
+    "url": "https://nham-nhanh.vercel.app/",
+    "error": ""
+  }
+]

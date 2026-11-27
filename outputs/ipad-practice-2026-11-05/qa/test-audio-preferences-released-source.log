@@ -1,0 +1,8 @@
+
+> test:audio-preferences
+> node audiopreferencetest.cjs
+
+PASS hydration + mounted controls + one-click enable + synchronization across controls
+PASS delayed/missing/failed reads preserve user choices, including choices before init
+PASS ordered persistence + independent music/SFX + unsubscribe
+PASS unavailable storage defaults + failed write does not poison subsequent saves

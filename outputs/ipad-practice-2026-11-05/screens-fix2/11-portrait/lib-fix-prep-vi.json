@@ -1,0 +1,87 @@
+{
+  "source": "c967387",
+  "device": "7031F774-4D34-4382-86AB-DA991B66960A",
+  "model": "11-portrait",
+  "scene": "lib-fix-prep",
+  "language": "vi",
+  "ready": {
+    "scene": "lib-fix-prep",
+    "language": "vi",
+    "serial": "1793874309328388000",
+    "active": "active",
+    "window": {
+      "scale": 2,
+      "width": 820,
+      "height": 1180,
+      "fontScale": 1
+    }
+  },
+  "dom": {
+    "scene": "lib-fix-prep",
+    "w": 820,
+    "h": 1148,
+    "bodyH": 1148,
+    "question": null,
+    "pad": null,
+    "key": null,
+    "guide": [],
+    "prep": [
+      {
+        "x": 50,
+        "y": 161.296875,
+        "w": 720,
+        "h": 322.0625,
+        "right": 770,
+        "bottom": 483.359375,
+        "font": 16,
+        "display": "block",
+        "text": "85 − 66 = ?Bớt 60 trước, rồi bớt 6. Kết quả bước trước dùng để tính tiếp.−66=−60−6Bớt 60, "
+      },
+      {
+        "x": 50,
+        "y": 513.359375,
+        "w": 720,
+        "h": 462.390625,
+        "right": 770,
+        "bottom": 975.75,
+        "font": 16,
+        "display": "flex",
+        "text": "1Hiểu cách làmTới lượtMột ví dụ tự điền, có hướng dẫn.2Tập làm11 câu không tính giờ. Bớt h"
+      },
+      {
+        "x": 50,
+        "y": 989.75,
+        "w": 720,
+        "h": 84,
+        "right": 770,
+        "bottom": 1073.75,
+        "font": 16,
+        "display": "block",
+        "text": "Bước 1 · Cùng làm một câu"
+      }
+    ],
+    "checks": {
+      "modelInside": true,
+      "expectedGuide": true,
+      "expectedChips": true,
+      "noScroll": true,
+      "inside": true,
+      "guidance": true,
+      "questionRatio": true,
+      "key": true,
+      "prepWidth": true
+    },
+    "column": {
+      "x": 50,
+      "y": 0,
+      "w": 720,
+      "h": 1128,
+      "right": 770,
+      "bottom": 1128,
+      "font": 16,
+      "display": "flex",
+      "text": "←Chuẩn bịC7 · Quy trìnhTrừ hai số có mượn85 − 66 = ?Bớt 60 trước, rồi bớt 6. Kết quả bước "
+    },
+    "text": "C7 · Quy trìnhTrừ hai số có mượn85 − 66 = ?Bớt 60 trước, rồi bớt 6. Kết quả bước trước dùng để tính tiếp.−66=−60−6Bớt 60, rồi bớt 6.185 − 60 =25225 − 6 =19Xem các phép tính trong ví dụ85 − 60 = 2525 − 6 = 191Hiểu cách làmTới lượtMột ví dụ tự điền, có hướng dẫn.2Tập làm11 câu không tính giờ. Bớt hỗ trợ từng lớp, kết thúc bằng tính thẳng.Làm thử →3Tự làm20 câu · cần 18 câu đạtCó dùng trợ giúp hoặc t"
+  }
+}

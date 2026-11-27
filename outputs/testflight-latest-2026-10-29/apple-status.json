@@ -1,0 +1,171 @@
+{
+  "checkedAt": "2026-10-28T20:17:38.284Z",
+  "app": {
+    "id": "6823474910",
+    "name": "Nhẩm Nhanh",
+    "bundleId": "com.nhamnhanh.app"
+  },
+  "builds": [
+    {
+      "id": "7bc05b18-3142-4899-8eb3-0c05c8f944d8",
+      "number": "17",
+      "uploadedDate": "2026-10-20T05:28:21-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      }
+    },
+    {
+      "id": "2de5b234-cb0a-4e16-b749-a2b5c55fa4e7",
+      "number": "16",
+      "uploadedDate": "2026-10-19T21:44:12-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      }
+    },
+    {
+      "id": "2e675a71-a319-4d7c-a8d6-843defb9e0b1",
+      "number": "14",
+      "uploadedDate": "2026-10-19T20:58:07-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      }
+    },
+    {
+      "id": "1ff4fb80-8f83-49c7-b70b-0b3697235ed0",
+      "number": "13",
+      "uploadedDate": "2026-10-19T11:15:40-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      }
+    },
+    {
+      "id": "332267de-0ef3-4796-b66e-a8346e73809d",
+      "number": "12",
+      "uploadedDate": "2026-10-19T11:01:59-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      }
+    }
+  ],
+  "groupBuilds": [
+    {
+      "id": "5bb7292b-6e50-4631-aca6-e351fddd7ea1",
+      "name": "Team (Expo)",
+      "isInternalGroup": true,
+      "builds": [
+        {
+          "id": "7bc05b18-3142-4899-8eb3-0c05c8f944d8",
+          "number": "17",
+          "processingState": "VALID"
+        },
+        {
+          "id": "2de5b234-cb0a-4e16-b749-a2b5c55fa4e7",
+          "number": "16",
+          "processingState": "VALID"
+        },
+        {
+          "id": "2e675a71-a319-4d7c-a8d6-843defb9e0b1",
+          "number": "14",
+          "processingState": "VALID"
+        },
+        {
+          "id": "1ff4fb80-8f83-49c7-b70b-0b3697235ed0",
+          "number": "13",
+          "processingState": "VALID"
+        },
+        {
+          "id": "332267de-0ef3-4796-b66e-a8346e73809d",
+          "number": "12",
+          "processingState": "VALID"
+        },
+        {
+          "id": "fb2c7cac-ac9d-4149-8576-60322f43c946",
+          "number": "10",
+          "processingState": "VALID"
+        },
+        {
+          "id": "8ebf3d59-70f7-4d7f-aa60-6cfa83b8d561",
+          "number": "9",
+          "processingState": "VALID"
+        },
+        {
+          "id": "c768b1e8-b2b2-4c73-86e6-d821916e88cf",
+          "number": "8",
+          "processingState": "VALID"
+        },
+        {
+          "id": "da60c4e7-7ef4-4d4e-98a2-8f3d4bd5926e",
+          "number": "6",
+          "processingState": "VALID"
+        },
+        {
+          "id": "a13a3a8d-cb52-46fa-b57c-1d57fd74d615",
+          "number": "5",
+          "processingState": "VALID"
+        },
+        {
+          "id": "02adbf66-3ca5-440c-bcaa-36968e768667",
+          "number": "4",
+          "processingState": "VALID"
+        },
+        {
+          "id": "379494ba-ad7d-421a-bc93-a4b817259cd2",
+          "number": "3",
+          "processingState": "VALID"
+        },
+        {
+          "id": "59fac626-0429-4eac-87f3-bcc730418412",
+          "number": "2",
+          "processingState": "VALID"
+        }
+      ]
+    },
+    {
+      "id": "d6fe775c-93f4-47df-81a6-4c516f812a4f",
+      "name": "Bạn",
+      "isInternalGroup": false,
+      "builds": [
+        {
+          "id": "fb2c7cac-ac9d-4149-8576-60322f43c946",
+          "number": "10",
+          "processingState": "VALID"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "5bb7292b-6e50-4631-aca6-e351fddd7ea1",
+      "name": "Team (Expo)",
+      "isInternalGroup": true,
+      "publicLinkEnabled": null
+    },
+    {
+      "id": "d6fe775c-93f4-47df-81a6-4c516f812a4f",
+      "name": "Bạn",
+      "isInternalGroup": false,
+      "publicLinkEnabled": true
+    }
+  ],
+  "errors": []
+}

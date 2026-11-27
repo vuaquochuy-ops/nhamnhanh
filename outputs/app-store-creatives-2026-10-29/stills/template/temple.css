@@ -1,0 +1,43 @@
+/* Theme riêng cho ảnh Ngôi đền não to: đêm thần thoại Hy Lạp, đá cẩm thạch + vàng, chữ serif như tiêu đề trong app. */
+.frame.temple {
+  --gold: #D9B86A; --gold-deep: #A9853A; --ivory: #F4EAD2; --night: #070C1C;
+  background-color: var(--night);
+  background-image:
+    radial-gradient(ellipse 46% 40% at 50% 34%, rgba(217,184,106,.30) 0%, rgba(217,184,106,0) 70%),
+    linear-gradient(180deg, rgba(255,240,200,.10) 0%, rgba(255,240,200,0) 55%),
+    radial-gradient(1.6px 1.6px at 12% 18%, #fff 50%, transparent 52%),
+    radial-gradient(1.4px 1.4px at 82% 12%, #fff 50%, transparent 52%),
+    radial-gradient(2px 2px at 68% 26%, #F4EAD2 50%, transparent 52%),
+    radial-gradient(1.2px 1.2px at 24% 40%, #fff 50%, transparent 52%),
+    radial-gradient(1.8px 1.8px at 90% 44%, #F4EAD2 50%, transparent 52%),
+    radial-gradient(1.3px 1.3px at 6% 58%, #fff 50%, transparent 52%),
+    radial-gradient(1.5px 1.5px at 40% 8%, #fff 50%, transparent 52%),
+    radial-gradient(ellipse 120% 70% at 50% 120%, #16213F 0%, #070C1C 70%);
+  background-size: auto;
+}
+/* tia sáng từ đỉnh xuống */
+.frame.temple::after {
+  content: ""; position: absolute; left: 50%; top: 0; width: 70%; height: 70%; transform: translateX(-50%);
+  background: conic-gradient(from 160deg at 50% 0%, transparent 0deg, rgba(244,234,210,.09) 12deg, transparent 22deg,
+    rgba(244,234,210,.07) 30deg, transparent 40deg); pointer-events: none;
+}
+/* viền hoa văn meander (Hy Lạp) trên và dưới */
+.frame.temple .meander { position: absolute; left: 0; right: 0; height: var(--mh, 46px); z-index: 3;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30' viewBox='0 0 60 30'%3E%3Cpath d='M0 27H52V3H12V19H36V11H24' fill='none' stroke='%23D9B86A' stroke-width='3.2'/%3E%3C/svg%3E") repeat-x;
+  background-size: auto 100%; opacity: .9; }
+.frame.temple .logo .word { color: var(--ivory); }
+.frame.temple .logo img { box-shadow: 0 0 0 6px var(--gold), 0 0 50px rgba(217,184,106,.45); }
+.frame.temple .phone, .frame.temple .tablet { background: linear-gradient(160deg, #3A3220, #0E1222 60%); box-shadow: 0 0 0 4px var(--gold-deep), 0 40px 90px rgba(0,0,0,.6), 0 0 120px rgba(217,184,106,.18); }
+.frame.temple .pop { background: #0B1124; border-color: var(--gold);
+  box-shadow: 0 0 0 7px #2A2210, 0 0 0 13px var(--gold-deep), 0 40px 90px rgba(0,0,0,.6), 0 0 140px 40px rgba(217,184,106,.35); }
+.frame.temple .burst { background: var(--gold); }
+.frame.temple .tag { background: linear-gradient(180deg, #F1D893, #C9A04F); color: #2A1E08; border-color: #2A1E08;
+  font-family: ui-serif, "Times New Roman", serif; letter-spacing: 3px; box-shadow: 0 10px 30px rgba(0,0,0,.5); }
+.frame.temple .tag.red { background: linear-gradient(180deg, #FFF3C4, #E2BC5F 55%, #B88A30); }
+.frame.temple .tag.mini { background: linear-gradient(180deg, #EDEFF5, #B9C0CF); color: #1C2440; }
+.frame.temple .wave svg path:first-child { fill: #0A1022; }
+.frame.temple .wave svg path:last-child { stroke: var(--gold); }
+.frame.temple .caption h1 { font-family: ui-serif, "Times New Roman", serif; font-weight: 600; letter-spacing: 6px;
+  color: var(--gold); text-shadow: 0 0 40px rgba(217,184,106,.45), 0 4px 0 #2A2210; }
+.frame.temple .caption p { color: var(--ivory); font-family: ui-serif, "Times New Roman", serif; font-weight: 500; }
+.frame.temple .caption p em { color: var(--gold); }

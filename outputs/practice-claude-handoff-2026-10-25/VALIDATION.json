@@ -1,0 +1,21 @@
+{
+  "checkedAtVN": "2026-10-25T21:43:48+07:00",
+  "execution": "Isolated copy under /private/tmp, existing local dependencies linked for testing; dependencies excluded from deliverable",
+  "build": "PASS",
+  "mjsTests": {
+    "pass": 214,
+    "fail": 0
+  },
+  "focusedCjsTests": {
+    "pass": 50,
+    "fail": 0
+  },
+  "courses": 83,
+  "sourceIds": 65,
+  "targetQuestions": 2932,
+  "pendingAssessments": 12,
+  "sourceHashes": "All 1625 copied files match recorded source hashes; no source drift at verification",
+  "browserQA": "Not performed; task is source/context packaging. Historical browser limits remain in original reports.",
+  "services": "No deployment, player data, external service or live staging/Figma verification",
+  "firstAttempt": "Packaging tests initially started concurrently with build and one failed for missing dist/client/index.html. Build completed; suite rerun in correct order, all214passed."
+}

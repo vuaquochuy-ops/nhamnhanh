@@ -1,0 +1,71 @@
+{
+  "fullSuiteInitial": {
+    "passed": 181,
+    "failed": 5,
+    "total": 186
+  },
+  "failedCasesSubsequentlyPassed": [
+    "group-persistence (readiness 30s)",
+    "safety-net (readiness 30s)",
+    "auth-feedback-client (keep UI opener lightweight)",
+    "training-net (provide local export)",
+    "training-library-v2-net (provide local export)"
+  ],
+  "additionalNewClientSuite": "PASS",
+  "totalSuitesCoveredIncludingReruns": 187,
+  "typesApp": "PASS",
+  "typesServer": "PASS",
+  "copy": "2581 keys, 0 missing",
+  "webExport": "PASS",
+  "browserLocal": [
+    "sign in to locked fixture shows notice",
+    "appeal input disabled while too short",
+    "submit appeal displays received status",
+    "reload final bundle restores notice with received status"
+  ],
+  "physicalDevice": false,
+  "productionDeployed": false,
+  "realAccountsLocked": 0,
+  "priorValidationCommit": "9fa5801",
+  "releaseHold": "Huy explicitly requests local-only work; no push, production deploy, real locks or hiding until a new production push order.",
+  "leaderboardUpdate": {
+    "commit": "3ae7e3d",
+    "branch": "codex/fairplay-appeals-20261117",
+    "checkedAtVN": "2026-11-17T18:42:55.164585+07:00",
+    "testsPassed": [
+      "fairplay-leaderboards",
+      "fairplay",
+      "sprint-leaderboard",
+      "rating",
+      "ranked",
+      "accounts",
+      "guest",
+      "server-package"
+    ],
+    "typechecks": {
+      "app": "PASS",
+      "server": "PASS"
+    },
+    "fixtures": {
+      "accounts": 56,
+      "locked": 3
+    },
+    "coverage": [
+      "all solo modes and historical rules",
+      "NQ board and own standing",
+      "all 5 sprint tiers and overall",
+      "ranked board",
+      "top 50 refill",
+      "counts/ranks/ties/next/near",
+      "warm-cache invalidation",
+      "appealed/upheld stay hidden",
+      "unlock restores visibility",
+      "records/NQ/mastery/ranked data unchanged",
+      "HTTP guest/owner/unrelated readers"
+    ],
+    "fullSuiteRerun": false,
+    "frontendChanged": false,
+    "realAccountsHidden": 0,
+    "productionDeployed": false
+  }
+}

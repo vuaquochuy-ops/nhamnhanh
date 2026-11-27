@@ -1,0 +1,31 @@
+diff --git a/app.json b/app.json
+index 8120636..dcad8b7 100644
+--- a/app.json
++++ b/app.json
+@@ -99,6 +99,6 @@
+         "projectId": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0"
+       }
+     },
+-    "owner": "huyinin219"
++    "owner": "huyinin219s-team"
+   }
+ }
+diff --git a/src/training/native.css b/src/training/native.css
+index 24b2911..b58cbe7 100644
+--- a/src/training/native.css
++++ b/src/training/native.css
+@@ -45,9 +45,12 @@ html,body{background-color:#eef2f7}
+ /* Nút ghim đáy màn chuẩn bị: sát mép dưới, nền giấy đặc kéo qua vùng home indicator,
+    không để lộ mép thẻ phía sau hay khoảng trống bên dưới nút. */
+ .practice-library-v2 .tp-grow-app:has(>.tp-prep){padding-bottom:0}
+-.practice-library-v2 .tp-prep{padding-bottom:0}
+ @media(max-width:899px){
+- .practice-library-v2 .tp-prep .lp-prep-cta{background:var(--paper);border-top:1px solid var(--grid-major);margin:12px -17px 0;padding:12px 17px calc(12px + var(--app-bottom,0px))}
++ /* Ghi đè padding 22px của .tp-grow-app>.page; nếu không, sticky dock bị nhấc khỏi đáy. */
++ .practice-library-v2 .tp-grow-app>.page.tp-prep{display:flex;flex-direction:column;padding-bottom:0}
++ .practice-library-v2 .tp-prep>*{flex-shrink:0}
++ .practice-library-v2 .tp-prep>.tp-route{margin-bottom:12px}
++ .practice-library-v2 .tp-prep .lp-prep-cta{background:var(--paper);border-top:1px solid var(--grid-major);margin:auto -17px 0;padding:12px 17px calc(12px + var(--app-bottom,0px))}
+  .practice-library-v2 .tp-prep .lp-prep-cta .button{box-shadow:0 3px 0 var(--edge)}
+ }
+ 

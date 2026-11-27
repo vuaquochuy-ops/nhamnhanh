@@ -1,0 +1,702 @@
+[
+  {
+    "name": "test",
+    "exit": 0,
+    "seconds": 6.57
+  },
+  {
+    "name": "test:hardening",
+    "exit": 0,
+    "seconds": 4.87
+  },
+  {
+    "name": "test:survival",
+    "exit": 0,
+    "seconds": 0.15
+  },
+  {
+    "name": "test:group",
+    "exit": 0,
+    "seconds": 41.29
+  },
+  {
+    "name": "test:accounts",
+    "exit": 0,
+    "seconds": 1.97
+  },
+  {
+    "name": "test:recovery",
+    "exit": 0,
+    "seconds": 2.62
+  },
+  {
+    "name": "test:feedback",
+    "exit": 0,
+    "seconds": 2.1
+  },
+  {
+    "name": "test:skills",
+    "exit": 0,
+    "seconds": 0.87
+  },
+  {
+    "name": "test:rating",
+    "exit": 0,
+    "seconds": 0.69
+  },
+  {
+    "name": "test:research",
+    "exit": 0,
+    "seconds": 0.26
+  },
+  {
+    "name": "test:analytics",
+    "exit": 0,
+    "seconds": 3.57
+  },
+  {
+    "name": "test:input",
+    "exit": 0,
+    "seconds": 0.13
+  },
+  {
+    "name": "test:input-net",
+    "exit": 0,
+    "seconds": 6.51
+  },
+  {
+    "name": "test:guest",
+    "exit": 0,
+    "seconds": 2.49
+  },
+  {
+    "name": "test:queue",
+    "exit": 0,
+    "seconds": 0.1
+  },
+  {
+    "name": "test:survey",
+    "exit": 0,
+    "seconds": 0.2
+  },
+  {
+    "name": "test:survey-client",
+    "exit": 0,
+    "seconds": 0.11
+  },
+  {
+    "name": "test:temple",
+    "exit": 0,
+    "seconds": 0.09
+  },
+  {
+    "name": "test:password-reset",
+    "exit": 0,
+    "seconds": 2.1
+  },
+  {
+    "name": "test:feel",
+    "exit": 0,
+    "seconds": 0.2
+  },
+  {
+    "name": "test:engagement",
+    "exit": 0,
+    "seconds": 0.22
+  },
+  {
+    "name": "test:versus-history",
+    "exit": 0,
+    "seconds": 0.14
+  },
+  {
+    "name": "test:versus-results",
+    "exit": 0,
+    "seconds": 13.62
+  },
+  {
+    "name": "test:report-performance",
+    "exit": 0,
+    "seconds": 10.88
+  },
+  {
+    "name": "test:report-optimization",
+    "exit": 0,
+    "seconds": 2.39
+  },
+  {
+    "name": "test:report-events",
+    "exit": 0,
+    "seconds": 1.22
+  },
+  {
+    "name": "test:activation",
+    "exit": 0,
+    "seconds": 0.22
+  },
+  {
+    "name": "test:activation-client",
+    "exit": 0,
+    "seconds": 0.16
+  },
+  {
+    "name": "test:manual-recovery",
+    "exit": 0,
+    "seconds": 2.04
+  },
+  {
+    "name": "test:return-survey",
+    "exit": 0,
+    "seconds": 0.22
+  },
+  {
+    "name": "test:mastery",
+    "exit": 0,
+    "seconds": 2.0
+  },
+  {
+    "name": "test:sprint-result",
+    "exit": 0,
+    "seconds": 0.29
+  },
+  {
+    "name": "test:sprint-result-client",
+    "exit": 0,
+    "seconds": 0.1
+  },
+  {
+    "name": "test:questions",
+    "exit": 0,
+    "seconds": 1.85
+  },
+  {
+    "name": "test:question-tickets",
+    "exit": 0,
+    "seconds": 1.66
+  },
+  {
+    "name": "test:question-net",
+    "exit": 0,
+    "seconds": 3.91
+  },
+  {
+    "name": "test:mastery-tracking",
+    "exit": 0,
+    "seconds": 0.22
+  },
+  {
+    "name": "test:mastery-tracking-client",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:delete-account",
+    "exit": 0,
+    "seconds": 1.95
+  },
+  {
+    "name": "test:sprint-entry-client",
+    "exit": 0,
+    "seconds": 0.21
+  },
+  {
+    "name": "test:native-client",
+    "exit": 0,
+    "seconds": 0.17
+  },
+  {
+    "name": "test:native-audio",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:library-measure",
+    "exit": 0,
+    "seconds": 2.5
+  },
+  {
+    "name": "test:library-measure-client",
+    "exit": 0,
+    "seconds": 0.06
+  },
+  {
+    "name": "test:library-measure-net",
+    "exit": 0,
+    "seconds": 3.54
+  },
+  {
+    "name": "test:audio-preferences",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:throne-share-client",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:group-throne",
+    "exit": 0,
+    "seconds": 0.12
+  },
+  {
+    "name": "test:group-session",
+    "exit": 0,
+    "seconds": 0.1
+  },
+  {
+    "name": "test:group-session-net",
+    "exit": 0,
+    "seconds": 21.17
+  },
+  {
+    "name": "test:group-tracking-client",
+    "exit": 0,
+    "seconds": 0.06
+  },
+  {
+    "name": "test:group-persistence",
+    "exit": 0,
+    "seconds": 6.79
+  },
+  {
+    "name": "test:versus-combat",
+    "exit": 0,
+    "seconds": 0.34
+  },
+  {
+    "name": "test:versus-combat-net",
+    "exit": 0,
+    "seconds": 4.03
+  },
+  {
+    "name": "test:versus-entry-client",
+    "exit": 0,
+    "seconds": 0.06
+  },
+  {
+    "name": "test:versus-entry-net",
+    "exit": 0,
+    "seconds": 5.7
+  },
+  {
+    "name": "test:versus-client",
+    "exit": 0,
+    "seconds": 0.06
+  },
+  {
+    "name": "test:group-feedback-client",
+    "exit": 0,
+    "seconds": 0.07
+  },
+  {
+    "name": "test:group-connection-client",
+    "exit": 0,
+    "seconds": 0.08
+  },
+  {
+    "name": "test:duel-feedback",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:versus-pairs",
+    "exit": 0,
+    "seconds": 0.2
+  },
+  {
+    "name": "test:versus-pairs-net",
+    "exit": 0,
+    "seconds": 4.31
+  },
+  {
+    "name": "test:tower",
+    "exit": 0,
+    "seconds": 1.43
+  },
+  {
+    "name": "test:tower-net",
+    "exit": 0,
+    "seconds": 2.0
+  },
+  {
+    "name": "test:tower-tracking",
+    "exit": 0,
+    "seconds": 0.2
+  },
+  {
+    "name": "test:tower-client",
+    "exit": 1,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:tower-report-v2",
+    "exit": 0,
+    "seconds": 0.21
+  },
+  {
+    "name": "test:tower-report-performance",
+    "exit": 0,
+    "seconds": 0.27
+  },
+  {
+    "name": "test:tower-screen-qa",
+    "exit": 1,
+    "seconds": 0.06
+  },
+  {
+    "name": "test:i18n",
+    "exit": 0,
+    "seconds": 0.28
+  },
+  {
+    "name": "test:language-account",
+    "exit": 0,
+    "seconds": 1.99
+  },
+  {
+    "name": "test:copy",
+    "exit": 1,
+    "seconds": 0.34
+  },
+  {
+    "name": "test:i18n-ui",
+    "exit": 0,
+    "seconds": 0.31
+  },
+  {
+    "name": "test:link-entry",
+    "exit": 0,
+    "seconds": 0.2
+  },
+  {
+    "name": "test:safety",
+    "exit": 0,
+    "seconds": 0.11
+  },
+  {
+    "name": "test:safety-net",
+    "exit": 0,
+    "seconds": 2.42
+  },
+  {
+    "name": "test:safety-client",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:practice",
+    "exit": 0,
+    "seconds": 0.14
+  },
+  {
+    "name": "test:practice-client",
+    "exit": 1,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:practice-screen",
+    "exit": 0,
+    "seconds": 0.11
+  },
+  {
+    "name": "test:practice-history",
+    "exit": 0,
+    "seconds": 2.07
+  },
+  {
+    "name": "test:server-package",
+    "exit": 0,
+    "seconds": 2.27
+  },
+  {
+    "name": "test:practice-cache",
+    "exit": 0,
+    "seconds": 0.06
+  },
+  {
+    "name": "test:practice-performance",
+    "exit": 0,
+    "seconds": 0.84
+  },
+  {
+    "name": "test:account-session-client",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:auth-feedback-client",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:connection-timing",
+    "exit": 0,
+    "seconds": 1.7
+  },
+  {
+    "name": "test:practice-tracking-client",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:practice-tracking",
+    "exit": 0,
+    "seconds": 0.29
+  },
+  {
+    "name": "test:training",
+    "exit": 0,
+    "seconds": 6.06
+  },
+  {
+    "name": "test:training-net",
+    "exit": 0,
+    "seconds": 2.11
+  },
+  {
+    "name": "test:training-fixtures",
+    "exit": 0,
+    "seconds": 4.09
+  },
+  {
+    "name": "test:training-explanations",
+    "exit": 0,
+    "seconds": 1.79
+  },
+  {
+    "name": "test:training-journey",
+    "exit": 0,
+    "seconds": 3.17
+  },
+  {
+    "name": "test:training-blitz",
+    "exit": 0,
+    "seconds": 2.41
+  },
+  {
+    "name": "test:training-library",
+    "exit": 0,
+    "seconds": 5.54
+  },
+  {
+    "name": "test:training-blitz-net",
+    "exit": 0,
+    "seconds": 4.48
+  },
+  {
+    "name": "test:training-tower-net",
+    "exit": 0,
+    "seconds": 1.85
+  },
+  {
+    "name": "test:training-tower",
+    "exit": 0,
+    "seconds": 1.89
+  },
+  {
+    "name": "test:training-library-target",
+    "exit": 0,
+    "seconds": 1.96
+  },
+  {
+    "name": "test:training-library-evidence",
+    "exit": 0,
+    "seconds": 2.14
+  },
+  {
+    "name": "test:training-library-context",
+    "exit": 0,
+    "seconds": 2.16
+  },
+  {
+    "name": "test:training-library-context-net",
+    "exit": 0,
+    "seconds": 4.2
+  },
+  {
+    "name": "test:training-library-policy",
+    "exit": 0,
+    "seconds": 2.12
+  },
+  {
+    "name": "test:training-library-policy-net",
+    "exit": 0,
+    "seconds": 4.1
+  },
+  {
+    "name": "test:training-library-policy-ui",
+    "exit": 0,
+    "seconds": 0.27
+  },
+  {
+    "name": "test:training-connection-client",
+    "exit": 0,
+    "seconds": 0.05
+  },
+  {
+    "name": "test:training-connection-net",
+    "exit": 0,
+    "seconds": 11.01
+  },
+  {
+    "name": "test:training-production",
+    "exit": 0,
+    "seconds": 3.7
+  },
+  {
+    "name": "test:training-history",
+    "exit": 0,
+    "seconds": 1.81
+  },
+  {
+    "name": "test:history-query-performance",
+    "exit": 0,
+    "seconds": 2.33
+  },
+  {
+    "name": "test:training-feature-client",
+    "exit": 0,
+    "seconds": 0.07
+  },
+  {
+    "name": "test:training-operations",
+    "exit": 0,
+    "seconds": 26.9
+  },
+  {
+    "name": "test:training-operations-net",
+    "exit": 0,
+    "seconds": 3.25
+  },
+  {
+    "name": "test:training-operation-retry",
+    "exit": 0,
+    "seconds": 17.65
+  },
+  {
+    "name": "test:training-operation-hub",
+    "exit": 0,
+    "seconds": 0.35
+  },
+  {
+    "name": "test:training-operation-presentation",
+    "exit": 0,
+    "seconds": 3.73
+  },
+  {
+    "name": "test:training-operation-goals",
+    "exit": 0,
+    "seconds": 3.26
+  },
+  {
+    "name": "test:training-operation-flow",
+    "exit": 0,
+    "seconds": 2.69
+  },
+  {
+    "name": "test:training-operation-review",
+    "exit": 0,
+    "seconds": 0.27
+  },
+  {
+    "name": "test:training-library-v2",
+    "exit": 0,
+    "seconds": 2.42
+  },
+  {
+    "name": "test:training-library-logic-fixes",
+    "exit": 0,
+    "seconds": 2.25
+  },
+  {
+    "name": "test:training-library-batch",
+    "exit": 0,
+    "seconds": 2.31
+  },
+  {
+    "name": "test:training-library-v2-net",
+    "exit": 0,
+    "seconds": 9.98
+  },
+  {
+    "name": "test:training-library-journal",
+    "exit": 0,
+    "seconds": 1.68
+  },
+  {
+    "name": "test:training-journal-client",
+    "exit": 0,
+    "seconds": 1.86
+  },
+  {
+    "name": "test:report-cache",
+    "exit": 0,
+    "seconds": 3.81
+  },
+  {
+    "name": "test:report-cache-net",
+    "exit": 0,
+    "seconds": 20.12
+  },
+  {
+    "name": "test:report-cache-client",
+    "exit": 0,
+    "seconds": 0.17
+  },
+  {
+    "name": "test:sixseven-client",
+    "exit": 0,
+    "seconds": 6.87
+  },
+  {
+    "name": "test:sixseven-audio",
+    "exit": 0,
+    "seconds": 0.08
+  },
+  {
+    "name": "test:sixseven-visual",
+    "exit": 0,
+    "seconds": 0.09
+  },
+  {
+    "name": "test:solo-result",
+    "exit": 0,
+    "seconds": 0.24
+  },
+  {
+    "name": "test:solo-result-client",
+    "exit": 0,
+    "seconds": 0.1
+  },
+  {
+    "name": "test:sprint-leaderboard",
+    "exit": 0,
+    "seconds": 0.47
+  },
+  {
+    "name": "test:sprint-leaderboard-client",
+    "exit": 0,
+    "seconds": 0.11
+  },
+  {
+    "name": "test:auth-policy",
+    "exit": 0,
+    "seconds": 0.19
+  },
+  {
+    "name": "test:auth-flow",
+    "exit": 0,
+    "seconds": 3.94
+  },
+  {
+    "name": "test:auth-prompt",
+    "exit": 0,
+    "seconds": 0.06
+  },
+  {
+    "name": "test:account-mail",
+    "exit": 0,
+    "seconds": 0.11
+  }
+]

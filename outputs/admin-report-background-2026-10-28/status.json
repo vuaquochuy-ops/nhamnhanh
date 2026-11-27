@@ -1,0 +1,79 @@
+{
+  "sourceCommit": "0b9453c8547f251dc1e727ec73b8601ab8ff5676",
+  "baseMain": "76e20d7",
+  "branch": "codex/admin-report-background-20261028",
+  "pushed": true,
+  "deployed": true,
+  "blockedBy": null,
+  "serverTypecheck": "PASS",
+  "tests": [
+    "report-cache",
+    "report-cache-net",
+    "report-cache-client",
+    "research",
+    "engagement",
+    "survey",
+    "return-survey",
+    "report-optimization",
+    "hardening"
+  ],
+  "realFullJsonParity": "PASS",
+  "realBackupAtVN": "2026-10-28T13:44:29.240+07:00",
+  "realDatabaseUnchanged": true,
+  "productionStill": null,
+  "railwayDeployment": "4477cdcd-d2ba-4a0e-b226-d01ec4324b29",
+  "railwaySuccessAtVN": "2026-10-28T14:36:46+07:00",
+  "vercelSuccessAtVN": "2026-10-28T14:36:41+07:00",
+  "productionCommit": "0b9453c",
+  "htmlVerification": {
+    "checkedAt": "2026-10-28T07:39:09.300Z",
+    "httpStatus": 200,
+    "exactHtmlMatch": true,
+    "expectedSha256": "68e9d24d58108cd398c31fa48874a8f5b483e685265460ac8b6990b3709602c7",
+    "actualSha256": "68e9d24d58108cd398c31fa48874a8f5b483e685265460ac8b6990b3709602c7"
+  },
+  "finalHealth": {
+    "checkedAt": "2026-10-28T07:42:22.406Z",
+    "httpStatus": 200,
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "towerRules": "t4",
+    "versusRules": "vs6",
+    "versusExperiment": null,
+    "versusStudy": {
+      "version": "versus-pairs-v1",
+      "phase": "stopped",
+      "started": 1792162972057,
+      "stoppedAt": 1793072247895,
+      "rules": "vs6"
+    },
+    "database": {
+      "ready": true,
+      "checkedAt": 1793173329745,
+      "writable": true,
+      "freeBytes": 1981026304,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1793173054647,
+        "bytes": 276136229,
+        "file": "nham-backup-20261028T073643913Z.sqlite.gz"
+      },
+      "eventLoopMaxMs": 610,
+      "heapBytes": 94850456,
+      "reports": {
+        "active": false,
+        "cachedSnapshots": 1,
+        "lastCompletedAt": 1793173106877,
+        "lastDurationMs": 46111,
+        "lastFailureAt": null
+      }
+    },
+    "rooms": 0,
+    "players": 0
+  },
+  "backgroundReportCompleted": true,
+  "backgroundReportDurationMs": 46111,
+  "liveAuthenticatedUiVerified": false,
+  "uiLimit": "Safari native AX/control repeatedly timed out20–60s while user switches tabs; old tab observed with45s timeout and retained13:49 report. Must full reload to receive async client."
+}

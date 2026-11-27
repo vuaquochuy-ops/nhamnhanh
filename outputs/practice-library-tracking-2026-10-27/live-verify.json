@@ -1,0 +1,54 @@
+{
+  "at_vn": "2026-10-27T17:05:25.459123+07:00",
+  "commit": "51577a9f8e63a398897bca8f6e73b3e34ebeaa9a",
+  "state": "success",
+  "statuses": [
+    {
+      "context": "Vercel",
+      "state": "success",
+      "target_url": "https://vercel.com/huys-projects-aeb16828/nham-nhanh/DtjX1rbFULg2Gq2oNAfEdFqrJ2fE",
+      "updated_at": "2026-10-27T10:04:34Z"
+    },
+    {
+      "context": "remarkable-quietude - nham-nhanh-giai-doan-1",
+      "state": "success",
+      "target_url": "https://railway.com/project/5421b64d-f4b2-4d31-b03a-1f8ddf87ea05/service/8ed91cc7-20d5-47a5-9285-aea52533b4b6?id=03913df3-1a23-4404-816c-116456a039b7&environmentId=0d13a721-4d3d-4474-be69-abc11739f754",
+      "updated_at": "2026-10-27T10:04:42Z"
+    }
+  ],
+  "expected_bundle": "index-267f1c3afa888a07d403b9eb9d1ee604.js",
+  "expected_sha256": "ec29c3fc6eaccb7d0df584e3eed070ea507b118e2500fddb19678cfc759929c1",
+  "admin": [
+    {
+      "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/admin",
+      "sha256": "6a7398ad7d3ec135f8f555360ea5285450e0f1abd647cfab8cfae36152a5fe23",
+      "exact_match": true,
+      "library_report_present": true
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/admin",
+      "sha256": "6a7398ad7d3ec135f8f555360ea5285450e0f1abd647cfab8cfae36152a5fe23",
+      "exact_match": true,
+      "library_report_present": true
+    }
+  ],
+  "web": {
+    "url": "https://nham-nhanh.vercel.app/_expo/static/js/web/index-267f1c3afa888a07d403b9eb9d1ee604.js",
+    "sha256": "ec29c3fc6eaccb7d0df584e3eed070ea507b118e2500fddb19678cfc759929c1",
+    "exact_match": true,
+    "bytes": 4925586
+  },
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "versusRules": "vs6",
+    "versusExperiment": null
+  },
+  "database": {
+    "ready": true,
+    "writable": true,
+    "error": null
+  },
+  "pass": true
+}

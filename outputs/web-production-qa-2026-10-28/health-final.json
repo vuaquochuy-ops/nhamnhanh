@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-10-28T08:53:45.100216+00:00",
+  "scope": "GET only, no cookies or account changes",
+  "rows": [
+    {
+      "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+      "status": 200,
+      "elapsedMs": 211,
+      "ok": true,
+      "database": {
+        "ready": true,
+        "writable": true,
+        "error": null
+      },
+      "rooms": 0,
+      "eventLoopMaxMs": null
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/api/me",
+      "status": 200,
+      "elapsedMs": 727,
+      "userIsNull": true,
+      "recordsCount": 0
+    }
+  ]
+}

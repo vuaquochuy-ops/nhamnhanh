@@ -1,0 +1,1082 @@
+{
+  "commit": "bc4405d1dd522f24e727a9f6b682f7f3f6cd62d9",
+  "specSha256": "89dee8e76d4d4e04667b282c1efb88ac95583568168e5a5595ade6e91f76308c",
+  "comparisonScope": "Static ordered learning-stage IDs and required type-ID sets only; no player data",
+  "forms": [
+    {
+      "skill": "C1",
+      "title": "Cộng trong 20",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Cộng hai số một chữ số",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C2",
+      "title": "Cộng thêm số nhỏ",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Giữ chục, cộng đơn vị",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C3",
+      "title": "Cộng qua hàng chục",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C4",
+      "title": "Trừ qua hàng chục",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Bớt qua một chục",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C5",
+      "title": "Cộng hai số không nhớ",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Cộng chục và đơn vị",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C5a",
+      "title": "Trừ hai số không mượn",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Trừ chục và đơn vị",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Cộng có nhớ",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 2,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C6",
+      "title": "Cộng hai số có nhớ",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C7",
+      "title": "Trừ hai số có mượn",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Trừ có mượn",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C8",
+      "title": "Cộng qua hàng trăm",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Cộng chưa qua trăm",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Cộng qua trăm",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "C9",
+      "title": "Trừ qua hàng trăm",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "B3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Trừ chưa qua trăm",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Trừ qua trăm",
+          "types": [
+            "B1",
+            "B2",
+            "B3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 5,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "M1",
+      "title": "Bảng nhân 2–5",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4, 5",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "M2",
+      "title": "Bảng nhân 6–9",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 6, 7, 8, 9",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "M4",
+      "title": "Nhân 11",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Nhân 11 không nhớ",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Nhân 11 có nhớ",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "M4a",
+      "title": "Nhân số nhỏ với 3 hoặc 4",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 3 hoặc 4",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 2,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "M5",
+      "title": "Nhân 25 và nhân 5",
+      "specRoutes": [
+        "25-A → 25-B",
+        "5-A → 5-B"
+      ],
+      "specLearningTypes": [
+        "25-A1",
+        "25-A2",
+        "25-B1",
+        "25-B2",
+        "25-B3",
+        "5-A1",
+        "5-B1",
+        "5-B2",
+        "5-B3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "25-A",
+          "title": "Nhân 25 thuận tính",
+          "types": [
+            "25-A1",
+            "25-A2"
+          ]
+        },
+        {
+          "id": "25-B",
+          "title": "Nhân 25 với số còn lại",
+          "types": [
+            "25-B1",
+            "25-B2",
+            "25-B3"
+          ]
+        },
+        {
+          "id": "5-A",
+          "title": "Nhân 5 thuận tính",
+          "types": [
+            "5-A1"
+          ]
+        },
+        {
+          "id": "5-B",
+          "title": "Nhân 5 với số còn lại",
+          "types": [
+            "5-B1",
+            "5-B2",
+            "5-B3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 4,
+      "learningTypeCount": 9,
+      "learningRowsRenderedByCurrentTimeline": 2,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Nhân và giữ số nhớ",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 6,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "D1",
+      "title": "Chia cho 2–5",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 2–5",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "D2",
+      "title": "Chia cho 6–9",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 6–9",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "P1",
+      "title": "10% và 50%",
+      "specRoutes": [
+        "10-A",
+        "50-A → 50-B"
+      ],
+      "specLearningTypes": [
+        "10-A1",
+        "10-A2",
+        "50-A1",
+        "50-A2",
+        "50-B1",
+        "50-B2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "10-A",
+          "title": "Tìm 10%",
+          "types": [
+            "10-A1",
+            "10-A2"
+          ]
+        },
+        {
+          "id": "50-A",
+          "title": "50% thuận tính",
+          "types": [
+            "50-A1",
+            "50-A2"
+          ]
+        },
+        {
+          "id": "50-B",
+          "title": "50% với số còn lại",
+          "types": [
+            "50-B1",
+            "50-B2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 3,
+      "learningTypeCount": 6,
+      "learningRowsRenderedByCurrentTimeline": 2,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "P2",
+      "title": "Phần trăm",
+      "specRoutes": [
+        "S1 → S2",
+        "S3 → S4",
+        "S5 → S6"
+      ],
+      "specLearningTypes": [
+        "S1.1",
+        "S1.2",
+        "S1.3",
+        "S1.4",
+        "S2.1",
+        "S2.2",
+        "S2.3",
+        "S2.4",
+        "S3.1",
+        "S3.2",
+        "S3.3",
+        "S3.4",
+        "S4.1",
+        "S4.2",
+        "S4.3",
+        "S4.4",
+        "S4.5",
+        "S4.6",
+        "S5.1",
+        "S5.2",
+        "S5.3",
+        "S5.4",
+        "S5.5",
+        "S5.6",
+        "S6.1",
+        "S6.2",
+        "S6.3",
+        "S6.4",
+        "S6.5",
+        "S6.6"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "S1",
+          "title": "25% thuận tính",
+          "types": [
+            "S1.1",
+            "S1.2",
+            "S1.3",
+            "S1.4"
+          ]
+        },
+        {
+          "id": "S2",
+          "title": "25% với các số còn lại",
+          "types": [
+            "S2.1",
+            "S2.2",
+            "S2.3",
+            "S2.4"
+          ]
+        },
+        {
+          "id": "S3",
+          "title": "75% thuận tính",
+          "types": [
+            "S3.1",
+            "S3.2",
+            "S3.3",
+            "S3.4"
+          ]
+        },
+        {
+          "id": "S4",
+          "title": "75% với các số còn lại",
+          "types": [
+            "S4.1",
+            "S4.2",
+            "S4.3",
+            "S4.4",
+            "S4.5",
+            "S4.6"
+          ]
+        },
+        {
+          "id": "S5",
+          "title": "20% số tận cùng 0",
+          "types": [
+            "S5.1",
+            "S5.2",
+            "S5.3",
+            "S5.4",
+            "S5.5",
+            "S5.6"
+          ]
+        },
+        {
+          "id": "S6",
+          "title": "20% số tận cùng 5",
+          "types": [
+            "S6.1",
+            "S6.2",
+            "S6.3",
+            "S6.4",
+            "S6.5",
+            "S6.6"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 6,
+      "learningTypeCount": 30,
+      "learningRowsRenderedByCurrentTimeline": 3,
+      "fixedBatchStages": [
+        "mixed"
+      ]
+    },
+    {
+      "skill": "P3",
+      "title": "Phân số của một số",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Tìm phân số của một số",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 10,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "S1",
+      "title": "Bình phương 3–12",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Bình phương từ 3 đến 12",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 3,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "S2",
+      "title": "Căn bậc hai",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Căn bậc hai của số chính phương",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 2,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": [
+        "mixed"
+      ]
+    },
+    {
+      "skill": "X1",
+      "title": "Tìm số thiếu trong phép cộng",
+      "specRoutes": [
+        "A"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Tìm số hạng còn thiếu",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 1,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "X2",
+      "title": "Nhân trước, cộng trừ sau",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "B1",
+        "B2"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Phép nhân rồi phép cộng",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Phép nhân rồi phép trừ",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "X3",
+      "title": "Tìm số thiếu với hai chữ số",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "B1",
+        "B2",
+        "B3"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Tìm số thiếu, không mượn",
+          "types": [
+            "A1"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Tìm số thiếu, có mượn",
+          "types": [
+            "B1",
+            "B2",
+            "B3"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 4,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    },
+    {
+      "skill": "X5",
+      "title": "Biểu thức có ngoặc",
+      "specRoutes": [
+        "A → B"
+      ],
+      "specLearningTypes": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "runtimeLearningStages": [
+        {
+          "id": "A",
+          "title": "Tính trong ngoặc, không nhớ",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Tính trong ngoặc và nhân",
+          "types": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "stageIdsMatchSpec": true,
+      "typeIdsMatchSpec": true,
+      "learningStageCount": 2,
+      "learningTypeCount": 6,
+      "learningRowsRenderedByCurrentTimeline": 1,
+      "fixedBatchStages": []
+    }
+  ]
+}

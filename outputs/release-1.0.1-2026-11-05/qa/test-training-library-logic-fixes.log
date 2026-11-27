@@ -1,0 +1,11 @@
+PASS all210 division facts accept whole amount at each supported level, keep partial paths and reject invalid amounts
+PASS six exact trial options finish immediately, including630÷21; nonzero remainder path960−940 stays correct
+PASS multiple input has fixed capacity, accepts shorter answers, no extra slot; exact answer lengths unchanged
+PASS all83 course pools are reachable across retries, never duplicate facts in a batch; sizes/thresholds unchanged
+PASS unseen first, then oldest; reserve only revealed questions and ignore forged client questionOrder/history
+PASS server-pinned order survives pause/reload, wrong answers, help, next question and JSON persistence; legacy run unchanged
+PASS HTTP transaction persists shuffled lists/idempotent START and account claim merges exposure history
+PASS client/server engine and choices match; immutable bank remains unchanged
+{"status":"PASS","checks":8,"courses":83,"facts":2932}
+(node:56516) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

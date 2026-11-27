@@ -1,0 +1,35 @@
+Error: Packaged server exited 1: (node:45467) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Server Nhẩm Nhanh đang chạy ở cổng 39161
+  ws://192.168.102.3:39161
+Để server chạy trong lúc chơi. Nhấn Ctrl + C để dừng.
+
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EPERM: operation not permitted 0.0.0.0:39161
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at <anonymous> (/private/var/folders/s1/2dztcn116155ffl9ycl48zcm0000gn/T/nham-package-D9dV08/server/index.ts:515:6)
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:691:26)
+    at async <anonymous> (/private/var/folders/s1/2dztcn116155ffl9ycl48zcm0000gn/T/nham-package-D9dV08/server/boot.ts:8:1)
+Emitted 'error' event on WebSocketServer instance at:
+    at Server.emit (node:events:508:28)
+    at emitErrorNT (node:net:1976:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 39161
+}
+
+Node.js v24.10.0
+
+    at ChildProcess.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/practice-journal-sync-20261027/server/serverpackagetest.cjs:24:102)
+    at ChildProcess.emit (node:events:508:28)
+    at ChildProcess._handle.onexit (node:internal/child_process:294:12)

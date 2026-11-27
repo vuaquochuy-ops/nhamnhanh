@@ -1,0 +1,18 @@
+[
+  {
+    "finding": "home suggestion survives owner change while session not ready",
+    "actualAfterOwnerChange": "Nhân với 11",
+    "expected": "hidden or loading for new owner"
+  },
+  {
+    "finding": "English Home suggestion retains untranslated course title",
+    "actual": "Suggested for you: Nhân với 11",
+    "expectedCourseTitle": "Multiply by 11"
+  },
+  {
+    "finding": "prep selected radio and primary continue action disagree for resumed exam",
+    "selectedRadio": "practice",
+    "continuedPhase": "exam",
+    "expected": "selected radio matches the session continued by the CTA"
+  }
+]

@@ -1,0 +1,1265 @@
+{
+  "snapshot_vn": "2026-11-17T16:59:23.569000+07:00",
+  "last_received_vn": "2026-11-17T16:55:17.376000+07:00",
+  "missing": [],
+  "qa_identities": 209,
+  "excluded_visitors": 116,
+  "mixed_platform_visitors": 0,
+  "no_browser_core_visitors": 1979,
+  "app": {
+    "seen": 3691,
+    "visit": 3691,
+    "started": 3626,
+    "players": 3618,
+    "accounts": 1004,
+    "funnel": {
+      "started": {
+        "n": 3626,
+        "den": 3691,
+        "pct": 98.24
+      },
+      "input": {
+        "n": 3618,
+        "den": 3691,
+        "pct": 98.02
+      },
+      "finished_ge1": {
+        "n": 3320,
+        "den": 3691,
+        "pct": 89.95
+      },
+      "finished_ge2": {
+        "n": 2875,
+        "den": 3691,
+        "pct": 77.89
+      }
+    },
+    "retention": {
+      "D1": {
+        "n": 1405,
+        "den": 3166,
+        "pct": 44.38
+      },
+      "D7": {
+        "n": 38,
+        "den": 253,
+        "pct": 15.02
+      }
+    },
+    "day0": {
+      "finished_ge1": {
+        "n": 3137,
+        "den": 3513,
+        "pct": 89.3
+      },
+      "finished_ge2": {
+        "n": 2530,
+        "den": 3513,
+        "pct": 72.02
+      },
+      "finished_ge5": {
+        "n": 1481,
+        "den": 3513,
+        "pct": 42.16
+      }
+    },
+    "cohorts": [
+      {
+        "day": "2026-10-16",
+        "new_players": 1,
+        "D1": {
+          "n": 0,
+          "den": 1,
+          "pct": 0.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 1,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-20",
+        "new_players": 2,
+        "D1": {
+          "n": 0,
+          "den": 2,
+          "pct": 0.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 2,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-29",
+        "new_players": 7,
+        "D1": {
+          "n": 2,
+          "den": 7,
+          "pct": 28.57
+        },
+        "D7": {
+          "n": 0,
+          "den": 7,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-30",
+        "new_players": 5,
+        "D1": {
+          "n": 0,
+          "den": 5,
+          "pct": 0.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 5,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-31",
+        "new_players": 2,
+        "D1": {
+          "n": 0,
+          "den": 2,
+          "pct": 0.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 2,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-11-03",
+        "new_players": 2,
+        "D1": {
+          "n": 1,
+          "den": 2,
+          "pct": 50.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 2,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-11-04",
+        "new_players": 3,
+        "D1": {
+          "n": 2,
+          "den": 3,
+          "pct": 66.67
+        },
+        "D7": {
+          "n": 0,
+          "den": 3,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-11-05",
+        "new_players": 1,
+        "D1": {
+          "n": 1,
+          "den": 1,
+          "pct": 100.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 1,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-11-06",
+        "new_players": 5,
+        "D1": {
+          "n": 1,
+          "den": 5,
+          "pct": 20.0
+        },
+        "D7": {
+          "n": 1,
+          "den": 5,
+          "pct": 20.0
+        }
+      },
+      {
+        "day": "2026-11-07",
+        "new_players": 135,
+        "D1": {
+          "n": 58,
+          "den": 135,
+          "pct": 42.96
+        },
+        "D7": {
+          "n": 21,
+          "den": 135,
+          "pct": 15.56
+        }
+      },
+      {
+        "day": "2026-11-08",
+        "new_players": 54,
+        "D1": {
+          "n": 23,
+          "den": 54,
+          "pct": 42.59
+        },
+        "D7": {
+          "n": 9,
+          "den": 54,
+          "pct": 16.67
+        }
+      },
+      {
+        "day": "2026-11-09",
+        "new_players": 36,
+        "D1": {
+          "n": 14,
+          "den": 36,
+          "pct": 38.89
+        },
+        "D7": {
+          "n": 7,
+          "den": 36,
+          "pct": 19.44
+        }
+      },
+      {
+        "day": "2026-11-10",
+        "new_players": 31,
+        "D1": {
+          "n": 13,
+          "den": 31,
+          "pct": 41.94
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-11",
+        "new_players": 17,
+        "D1": {
+          "n": 8,
+          "den": 17,
+          "pct": 47.06
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-12",
+        "new_players": 23,
+        "D1": {
+          "n": 13,
+          "den": 23,
+          "pct": 56.52
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-13",
+        "new_players": 23,
+        "D1": {
+          "n": 8,
+          "den": 23,
+          "pct": 34.78
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-14",
+        "new_players": 1482,
+        "D1": {
+          "n": 690,
+          "den": 1482,
+          "pct": 46.56
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-15",
+        "new_players": 1337,
+        "D1": {
+          "n": 571,
+          "den": 1337,
+          "pct": 42.71
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-16",
+        "new_players": 347,
+        "D1": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-17",
+        "new_players": 105,
+        "D1": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      }
+    ],
+    "daily": [
+      {
+        "day": "2026-11-03",
+        "partial": false,
+        "opened": 7,
+        "players": 2,
+        "new_opened": 5,
+        "new_players": 2
+      },
+      {
+        "day": "2026-11-04",
+        "partial": false,
+        "opened": 7,
+        "players": 6,
+        "new_opened": 3,
+        "new_players": 3
+      },
+      {
+        "day": "2026-11-05",
+        "partial": false,
+        "opened": 6,
+        "players": 5,
+        "new_opened": 1,
+        "new_players": 1
+      },
+      {
+        "day": "2026-11-06",
+        "partial": false,
+        "opened": 14,
+        "players": 8,
+        "new_opened": 11,
+        "new_players": 5
+      },
+      {
+        "day": "2026-11-07",
+        "partial": false,
+        "opened": 147,
+        "players": 137,
+        "new_opened": 145,
+        "new_players": 135
+      },
+      {
+        "day": "2026-11-08",
+        "partial": false,
+        "opened": 127,
+        "players": 116,
+        "new_opened": 54,
+        "new_players": 54
+      },
+      {
+        "day": "2026-11-09",
+        "partial": false,
+        "opened": 106,
+        "players": 99,
+        "new_opened": 35,
+        "new_players": 36
+      },
+      {
+        "day": "2026-11-10",
+        "partial": false,
+        "opened": 108,
+        "players": 98,
+        "new_opened": 32,
+        "new_players": 31
+      },
+      {
+        "day": "2026-11-11",
+        "partial": false,
+        "opened": 106,
+        "players": 88,
+        "new_opened": 23,
+        "new_players": 17
+      },
+      {
+        "day": "2026-11-12",
+        "partial": false,
+        "opened": 107,
+        "players": 85,
+        "new_opened": 24,
+        "new_players": 23
+      },
+      {
+        "day": "2026-11-13",
+        "partial": false,
+        "opened": 96,
+        "players": 80,
+        "new_opened": 23,
+        "new_players": 23
+      },
+      {
+        "day": "2026-11-14",
+        "partial": false,
+        "opened": 1588,
+        "players": 1553,
+        "new_opened": 1504,
+        "new_players": 1482
+      },
+      {
+        "day": "2026-11-15",
+        "partial": false,
+        "opened": 2186,
+        "players": 2087,
+        "new_opened": 1363,
+        "new_players": 1337
+      },
+      {
+        "day": "2026-11-16",
+        "partial": false,
+        "opened": 1494,
+        "players": 1411,
+        "new_opened": 341,
+        "new_players": 347
+      },
+      {
+        "day": "2026-11-17",
+        "partial": true,
+        "opened": 872,
+        "players": 797,
+        "new_opened": 102,
+        "new_players": 105
+      }
+    ],
+    "hoc_only": 0,
+    "retention_since_1107": {
+      "D1": {
+        "n": 1398,
+        "den": 3138,
+        "pct": 44.55
+      },
+      "D7": {
+        "n": 37,
+        "den": 225,
+        "pct": 16.44
+      }
+    },
+    "retention_same_cohorts_1107_1109": {
+      "D1": {
+        "n": 95,
+        "den": 225,
+        "pct": 42.22
+      },
+      "D7": {
+        "n": 37,
+        "den": 225,
+        "pct": 16.44
+      }
+    }
+  },
+  "web": {
+    "seen": 25376,
+    "visit": 25301,
+    "started": 18640,
+    "players": 16962,
+    "accounts": 1200,
+    "funnel": {
+      "started": {
+        "n": 18640,
+        "den": 25376,
+        "pct": 73.46
+      },
+      "input": {
+        "n": 16962,
+        "den": 25376,
+        "pct": 66.84
+      },
+      "finished_ge1": {
+        "n": 14254,
+        "den": 25376,
+        "pct": 56.17
+      },
+      "finished_ge2": {
+        "n": 9894,
+        "den": 25376,
+        "pct": 38.99
+      }
+    },
+    "retention": {
+      "D1": {
+        "n": 1476,
+        "den": 16268,
+        "pct": 9.07
+      },
+      "D7": {
+        "n": 208,
+        "den": 12873,
+        "pct": 1.62
+      }
+    },
+    "day0": {
+      "finished_ge1": {
+        "n": 13970,
+        "den": 16787,
+        "pct": 83.22
+      },
+      "finished_ge2": {
+        "n": 9389,
+        "den": 16787,
+        "pct": 55.93
+      },
+      "finished_ge5": {
+        "n": 4070,
+        "den": 16787,
+        "pct": 24.24
+      }
+    },
+    "cohorts": [
+      {
+        "day": "2026-10-09",
+        "new_players": 7,
+        "D1": {
+          "n": 1,
+          "den": 7,
+          "pct": 14.29
+        },
+        "D7": {
+          "n": 2,
+          "den": 7,
+          "pct": 28.57
+        }
+      },
+      {
+        "day": "2026-10-10",
+        "new_players": 19,
+        "D1": {
+          "n": 2,
+          "den": 19,
+          "pct": 10.53
+        },
+        "D7": {
+          "n": 3,
+          "den": 19,
+          "pct": 15.79
+        }
+      },
+      {
+        "day": "2026-10-11",
+        "new_players": 2,
+        "D1": {
+          "n": 1,
+          "den": 2,
+          "pct": 50.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 2,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-12",
+        "new_players": 1,
+        "D1": {
+          "n": 1,
+          "den": 1,
+          "pct": 100.0
+        },
+        "D7": {
+          "n": 0,
+          "den": 1,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-13",
+        "new_players": 17,
+        "D1": {
+          "n": 6,
+          "den": 17,
+          "pct": 35.29
+        },
+        "D7": {
+          "n": 0,
+          "den": 17,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-14",
+        "new_players": 2392,
+        "D1": {
+          "n": 227,
+          "den": 2392,
+          "pct": 9.49
+        },
+        "D7": {
+          "n": 52,
+          "den": 2392,
+          "pct": 2.17
+        }
+      },
+      {
+        "day": "2026-10-15",
+        "new_players": 368,
+        "D1": {
+          "n": 66,
+          "den": 368,
+          "pct": 17.93
+        },
+        "D7": {
+          "n": 9,
+          "den": 368,
+          "pct": 2.45
+        }
+      },
+      {
+        "day": "2026-10-16",
+        "new_players": 150,
+        "D1": {
+          "n": 8,
+          "den": 150,
+          "pct": 5.33
+        },
+        "D7": {
+          "n": 1,
+          "den": 150,
+          "pct": 0.67
+        }
+      },
+      {
+        "day": "2026-10-17",
+        "new_players": 106,
+        "D1": {
+          "n": 10,
+          "den": 106,
+          "pct": 9.43
+        },
+        "D7": {
+          "n": 1,
+          "den": 106,
+          "pct": 0.94
+        }
+      },
+      {
+        "day": "2026-10-18",
+        "new_players": 42,
+        "D1": {
+          "n": 4,
+          "den": 42,
+          "pct": 9.52
+        },
+        "D7": {
+          "n": 1,
+          "den": 42,
+          "pct": 2.38
+        }
+      },
+      {
+        "day": "2026-10-19",
+        "new_players": 64,
+        "D1": {
+          "n": 6,
+          "den": 64,
+          "pct": 9.38
+        },
+        "D7": {
+          "n": 0,
+          "den": 64,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-20",
+        "new_players": 62,
+        "D1": {
+          "n": 10,
+          "den": 62,
+          "pct": 16.13
+        },
+        "D7": {
+          "n": 1,
+          "den": 62,
+          "pct": 1.61
+        }
+      },
+      {
+        "day": "2026-10-21",
+        "new_players": 236,
+        "D1": {
+          "n": 30,
+          "den": 236,
+          "pct": 12.71
+        },
+        "D7": {
+          "n": 8,
+          "den": 236,
+          "pct": 3.39
+        }
+      },
+      {
+        "day": "2026-10-22",
+        "new_players": 74,
+        "D1": {
+          "n": 11,
+          "den": 74,
+          "pct": 14.86
+        },
+        "D7": {
+          "n": 3,
+          "den": 74,
+          "pct": 4.05
+        }
+      },
+      {
+        "day": "2026-10-23",
+        "new_players": 67,
+        "D1": {
+          "n": 8,
+          "den": 67,
+          "pct": 11.94
+        },
+        "D7": {
+          "n": 6,
+          "den": 67,
+          "pct": 8.96
+        }
+      },
+      {
+        "day": "2026-10-24",
+        "new_players": 64,
+        "D1": {
+          "n": 5,
+          "den": 64,
+          "pct": 7.81
+        },
+        "D7": {
+          "n": 0,
+          "den": 64,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-25",
+        "new_players": 34,
+        "D1": {
+          "n": 2,
+          "den": 34,
+          "pct": 5.88
+        },
+        "D7": {
+          "n": 0,
+          "den": 34,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-10-26",
+        "new_players": 29,
+        "D1": {
+          "n": 7,
+          "den": 29,
+          "pct": 24.14
+        },
+        "D7": {
+          "n": 2,
+          "den": 29,
+          "pct": 6.9
+        }
+      },
+      {
+        "day": "2026-10-27",
+        "new_players": 494,
+        "D1": {
+          "n": 46,
+          "den": 494,
+          "pct": 9.31
+        },
+        "D7": {
+          "n": 14,
+          "den": 494,
+          "pct": 2.83
+        }
+      },
+      {
+        "day": "2026-10-28",
+        "new_players": 1846,
+        "D1": {
+          "n": 109,
+          "den": 1846,
+          "pct": 5.9
+        },
+        "D7": {
+          "n": 13,
+          "den": 1846,
+          "pct": 0.7
+        }
+      },
+      {
+        "day": "2026-10-29",
+        "new_players": 518,
+        "D1": {
+          "n": 37,
+          "den": 518,
+          "pct": 7.14
+        },
+        "D7": {
+          "n": 11,
+          "den": 518,
+          "pct": 2.12
+        }
+      },
+      {
+        "day": "2026-10-30",
+        "new_players": 225,
+        "D1": {
+          "n": 22,
+          "den": 225,
+          "pct": 9.78
+        },
+        "D7": {
+          "n": 4,
+          "den": 225,
+          "pct": 1.78
+        }
+      },
+      {
+        "day": "2026-10-31",
+        "new_players": 122,
+        "D1": {
+          "n": 12,
+          "den": 122,
+          "pct": 9.84
+        },
+        "D7": {
+          "n": 6,
+          "den": 122,
+          "pct": 4.92
+        }
+      },
+      {
+        "day": "2026-11-01",
+        "new_players": 51,
+        "D1": {
+          "n": 3,
+          "den": 51,
+          "pct": 5.88
+        },
+        "D7": {
+          "n": 1,
+          "den": 51,
+          "pct": 1.96
+        }
+      },
+      {
+        "day": "2026-11-02",
+        "new_players": 93,
+        "D1": {
+          "n": 11,
+          "den": 93,
+          "pct": 11.83
+        },
+        "D7": {
+          "n": 1,
+          "den": 93,
+          "pct": 1.08
+        }
+      },
+      {
+        "day": "2026-11-03",
+        "new_players": 4711,
+        "D1": {
+          "n": 335,
+          "den": 4711,
+          "pct": 7.11
+        },
+        "D7": {
+          "n": 49,
+          "den": 4711,
+          "pct": 1.04
+        }
+      },
+      {
+        "day": "2026-11-04",
+        "new_players": 507,
+        "D1": {
+          "n": 60,
+          "den": 507,
+          "pct": 11.83
+        },
+        "D7": {
+          "n": 8,
+          "den": 507,
+          "pct": 1.58
+        }
+      },
+      {
+        "day": "2026-11-05",
+        "new_players": 202,
+        "D1": {
+          "n": 31,
+          "den": 202,
+          "pct": 15.35
+        },
+        "D7": {
+          "n": 4,
+          "den": 202,
+          "pct": 1.98
+        }
+      },
+      {
+        "day": "2026-11-06",
+        "new_players": 124,
+        "D1": {
+          "n": 17,
+          "den": 124,
+          "pct": 13.71
+        },
+        "D7": {
+          "n": 5,
+          "den": 124,
+          "pct": 4.03
+        }
+      },
+      {
+        "day": "2026-11-07",
+        "new_players": 103,
+        "D1": {
+          "n": 9,
+          "den": 103,
+          "pct": 8.74
+        },
+        "D7": {
+          "n": 2,
+          "den": 103,
+          "pct": 1.94
+        }
+      },
+      {
+        "day": "2026-11-08",
+        "new_players": 77,
+        "D1": {
+          "n": 7,
+          "den": 77,
+          "pct": 9.09
+        },
+        "D7": {
+          "n": 0,
+          "den": 77,
+          "pct": 0.0
+        }
+      },
+      {
+        "day": "2026-11-09",
+        "new_players": 66,
+        "D1": {
+          "n": 6,
+          "den": 66,
+          "pct": 9.09
+        },
+        "D7": {
+          "n": 1,
+          "den": 66,
+          "pct": 1.52
+        }
+      },
+      {
+        "day": "2026-11-10",
+        "new_players": 89,
+        "D1": {
+          "n": 12,
+          "den": 89,
+          "pct": 13.48
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-11",
+        "new_players": 61,
+        "D1": {
+          "n": 7,
+          "den": 61,
+          "pct": 11.48
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-12",
+        "new_players": 43,
+        "D1": {
+          "n": 5,
+          "den": 43,
+          "pct": 11.63
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-13",
+        "new_players": 44,
+        "D1": {
+          "n": 4,
+          "den": 44,
+          "pct": 9.09
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-14",
+        "new_players": 916,
+        "D1": {
+          "n": 161,
+          "den": 916,
+          "pct": 17.58
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-15",
+        "new_players": 2242,
+        "D1": {
+          "n": 177,
+          "den": 2242,
+          "pct": 7.89
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-16",
+        "new_players": 519,
+        "D1": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      },
+      {
+        "day": "2026-11-17",
+        "new_players": 175,
+        "D1": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        },
+        "D7": {
+          "n": 0,
+          "den": 0,
+          "pct": null
+        }
+      }
+    ],
+    "daily": [
+      {
+        "day": "2026-11-03",
+        "partial": false,
+        "opened": 6481,
+        "players": 4869,
+        "new_opened": 6223,
+        "new_players": 4711
+      },
+      {
+        "day": "2026-11-04",
+        "partial": false,
+        "opened": 1680,
+        "players": 918,
+        "new_opened": 908,
+        "new_players": 507
+      },
+      {
+        "day": "2026-11-05",
+        "partial": false,
+        "opened": 868,
+        "players": 469,
+        "new_opened": 363,
+        "new_players": 202
+      },
+      {
+        "day": "2026-11-06",
+        "partial": false,
+        "opened": 634,
+        "players": 335,
+        "new_opened": 249,
+        "new_players": 124
+      },
+      {
+        "day": "2026-11-07",
+        "partial": false,
+        "opened": 562,
+        "players": 300,
+        "new_opened": 217,
+        "new_players": 103
+      },
+      {
+        "day": "2026-11-08",
+        "partial": false,
+        "opened": 392,
+        "players": 210,
+        "new_opened": 152,
+        "new_players": 77
+      },
+      {
+        "day": "2026-11-09",
+        "partial": false,
+        "opened": 354,
+        "players": 154,
+        "new_opened": 151,
+        "new_players": 66
+      },
+      {
+        "day": "2026-11-10",
+        "partial": false,
+        "opened": 415,
+        "players": 220,
+        "new_opened": 195,
+        "new_players": 89
+      },
+      {
+        "day": "2026-11-11",
+        "partial": false,
+        "opened": 280,
+        "players": 143,
+        "new_opened": 121,
+        "new_players": 61
+      },
+      {
+        "day": "2026-11-12",
+        "partial": false,
+        "opened": 246,
+        "players": 125,
+        "new_opened": 91,
+        "new_players": 43
+      },
+      {
+        "day": "2026-11-13",
+        "partial": false,
+        "opened": 227,
+        "players": 115,
+        "new_opened": 83,
+        "new_players": 44
+      },
+      {
+        "day": "2026-11-14",
+        "partial": false,
+        "opened": 1355,
+        "players": 1013,
+        "new_opened": 1201,
+        "new_players": 916
+      },
+      {
+        "day": "2026-11-15",
+        "partial": false,
+        "opened": 4236,
+        "players": 2488,
+        "new_opened": 3777,
+        "new_players": 2242
+      },
+      {
+        "day": "2026-11-16",
+        "partial": false,
+        "opened": 1448,
+        "players": 829,
+        "new_opened": 835,
+        "new_players": 519
+      },
+      {
+        "day": "2026-11-17",
+        "partial": true,
+        "opened": 638,
+        "players": 363,
+        "new_opened": 301,
+        "new_players": 175
+      }
+    ],
+    "hoc_only": 7,
+    "retention_since_1107": {
+      "D1": {
+        "n": 388,
+        "den": 3641,
+        "pct": 10.66
+      },
+      "D7": {
+        "n": 3,
+        "den": 246,
+        "pct": 1.22
+      }
+    },
+    "retention_same_cohorts_1107_1109": {
+      "D1": {
+        "n": 22,
+        "den": 246,
+        "pct": 8.94
+      },
+      "D7": {
+        "n": 3,
+        "den": 246,
+        "pct": 1.22
+      }
+    }
+  },
+  "accounts_both_platforms": 54,
+  "accounts_union": 2150
+}

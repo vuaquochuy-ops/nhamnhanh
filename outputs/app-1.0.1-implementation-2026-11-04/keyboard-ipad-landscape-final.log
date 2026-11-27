@@ -1,0 +1,44 @@
+simctl boot 7F7F492A-AFFE-477D-AAFE-34608094AE15
+simctl bootstatus 7F7F492A-AFFE-477D-AAFE-34608094AE15 -b
+simctl spawn 7F7F492A-AFFE-477D-AAFE-34608094AE15 defaults
+simctl install 7F7F492A-AFFE-477D-AAFE-34608094AE15 /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData-lobby-sim/Build/Products/Release-iphonesimulator/NhmNhanh.app
+simctl get_app_container 7F7F492A-AFFE-477D-AAFE-34608094AE15 com.nhamnhanh.app.keyboardqa.landscape
+simctl launch --terminate-running-process 7F7F492A-AFFE-477D-AAFE-34608094AE15
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape login gap= 122 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape register gap= 123.5 keyboard= {'width': 1376, 'screenX': 0, 'height': 542, 'screenY': 490} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape forgot gap= 216.5 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape support gap= 103.5 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape reset gap= 113 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape recovery gap= 227.5 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape recovery-sheet gap= 292.5 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape group gap= 111 keyboard= {'width': 1376, 'screenX': 0, 'height': 542, 'screenY': 490} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape spectator gap= 103.5 keyboard= {'width': 1376, 'screenX': 0, 'height': 542, 'screenY': 490} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape versus gap= 105 keyboard= {'width': 1376, 'screenX': 0, 'height': 542, 'screenY': 490} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape invite gap= 152 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape friends gap= 377.5 keyboard= {'width': 1376, 'screenX': 0, 'height': 542, 'screenY': 490} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape result gap= 27 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape feedback gap= 122 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape feedback-short gap= 184 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape return gap= 414 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape report gap= 216 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl io 7F7F492A-AFFE-477D-AAFE-34608094AE15 screenshot
+ipad-landscape delete gap= 107 keyboard= {'width': 1376, 'screenX': 0, 'height': 498, 'screenY': 534} error= None
+simctl terminate 7F7F492A-AFFE-477D-AAFE-34608094AE15 com.nhamnhanh.app.keyboardqa.landscape
+simctl shutdown 7F7F492A-AFFE-477D-AAFE-34608094AE15

@@ -1,0 +1,61 @@
+<div id="cs-challenge-demo"><div id="cs-story-root"></div></div>
+<style>
+#cs-challenge-demo{--cs-paper:#EEF2F7;--cs-ink:#1C2A4A;--cs-soft:#5B6B8C;--cs-grid:#DCE4EE;--cs-line:#C6D3E3;--cs-yellow:#FFE45C;--cs-green:#1E8C6E;--cs-white:#FFFFFF;--cs-red:#D6362F;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--cs-ink);color-scheme:light}
+#cs-challenge-demo *{box-sizing:border-box}
+#cs-challenge-demo .cs-story{max-width:480px;margin-inline:auto}
+#cs-challenge-demo .cs-context{font-size:14px;line-height:21px;color:var(--cs-soft);padding:4px 24px 14px 0;min-height:40px}
+#cs-challenge-demo .cs-window{border:1px solid var(--cs-line);border-radius:16px;overflow:hidden;background:var(--cs-paper)}
+#cs-challenge-demo .cs-appbar{height:58px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 22px;border-bottom:2px solid var(--cs-ink);background:var(--cs-paper)}
+#cs-challenge-demo .cs-appbar strong{font-size:21px;font-weight:900;letter-spacing:-.6px;white-space:nowrap}
+#cs-challenge-demo .cs-appbar>span{font-size:12px;line-height:17px;color:var(--cs-soft);text-align:right}
+#cs-challenge-demo .cs-screen{height:680px;display:flex;position:relative;background-image:linear-gradient(to right,var(--cs-grid) 1px,transparent 1px),linear-gradient(to bottom,var(--cs-grid) 1px,transparent 1px);background-size:24px 24px}
+#cs-challenge-demo .cs-screen>div{flex:1;min-height:0}
+#cs-challenge-demo .cs-score{color:var(--cs-ink);padding-block:8px}
+#cs-challenge-demo .cs-score-owner{font-size:15px;line-height:22px;color:var(--cs-soft);font-weight:600}
+#cs-challenge-demo .cs-time{display:flex;align-items:baseline;gap:12px;font-size:72px;font-weight:900;line-height:1.15;letter-spacing:-2px;font-variant-numeric:tabular-nums;flex-wrap:wrap;margin-top:8px}
+#cs-challenge-demo .cs-time span{font-size:20px;letter-spacing:0;font-weight:600}
+#cs-challenge-demo .cs-record{align-self:flex-start;border:2px solid var(--cs-green);border-radius:5px;padding:7px 10px;color:var(--cs-green);font-size:15px;font-weight:800;transform:rotate(-2deg);background:var(--cs-paper)}
+#cs-challenge-demo .cs-share-sheet{display:flex;flex-direction:column;gap:20px;padding:20px;background:var(--cs-white);border:2px solid var(--cs-ink);border-radius:14px}
+#cs-challenge-demo .cs-message-text{font-size:20px;font-weight:600;line-height:30px;color:var(--cs-ink)}
+#cs-challenge-demo .cs-compact-card{display:flex;flex-direction:column;gap:6px;padding-top:16px;border-top:1px solid var(--cs-line);font-size:15px;line-height:22px;color:var(--cs-soft)}
+#cs-challenge-demo .cs-compact-card strong{font-size:17px;color:var(--cs-ink)}
+#cs-challenge-demo .cs-chat{height:100%;min-height:0;display:flex;flex-direction:column;gap:24px;padding:24px;background:var(--cs-paper);overflow:auto}
+#cs-challenge-demo .cs-chat-head{display:flex;align-items:center;gap:12px;font-size:18px}
+#cs-challenge-demo .cs-chat-avatar{height:40px;width:40px;display:flex;align-items:center;justify-content:center;border-radius:20px;background:var(--cs-yellow);color:var(--cs-ink);font-weight:800}
+#cs-challenge-demo .cs-chat-bubble{padding:20px;background:var(--cs-white);border:1px solid var(--cs-line);border-radius:0 16px 16px 16px}
+#cs-challenge-demo .cs-chat-bubble>p{font-size:17px;line-height:26px;margin:0 0 20px}
+#cs-challenge-demo .cs-link-preview{display:flex;flex-direction:column;gap:12px;border-top:1px solid var(--cs-line);padding-top:18px}
+#cs-challenge-demo .cs-link-preview>span{font-size:13px;font-weight:600;color:var(--cs-soft)}
+#cs-challenge-demo .cs-link-preview>strong{font-size:25px;line-height:32px;font-weight:800;letter-spacing:-.5px}
+#cs-challenge-demo .cs-message-time{font-size:42px;line-height:50px;font-weight:900;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+#cs-challenge-demo .cs-message-time small{font-size:14px;line-height:20px;font-weight:600;letter-spacing:0;white-space:nowrap}
+#cs-challenge-demo .cs-link-preview>p{font-size:14px;line-height:21px;color:var(--cs-soft);margin:0 0 4px}
+#cs-challenge-demo .cs-chat-hint{font-size:12px;line-height:18px;color:var(--cs-soft);text-align:center;margin:0}
+#cs-challenge-demo .cs-game-top{display:flex;justify-content:space-between;gap:12px;padding:16px 20px;font-size:17px;color:var(--cs-ink);font-variant-numeric:tabular-nums}
+#cs-challenge-demo .cs-game-top span{font-weight:700}
+#cs-challenge-demo .cs-race{display:flex;flex-direction:column;gap:9px;padding:0 20px 12px;border-bottom:1px solid var(--cs-line)}
+#cs-challenge-demo .cs-race-line{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:10px;font-size:13px;font-weight:700;line-height:20px}
+#cs-challenge-demo .cs-track{height:8px;border-radius:4px;overflow:hidden;background:var(--cs-line)}
+#cs-challenge-demo .cs-track>span{display:block;height:100%;background:var(--cs-ink);transition:width .18s ease-out}
+#cs-challenge-demo .cs-ghost .cs-track>span{background:var(--cs-soft)}
+#cs-challenge-demo .cs-ghost{color:var(--cs-soft)}
+#cs-challenge-demo .cs-race-caption{font-size:12px;line-height:18px;color:var(--cs-soft);text-align:center}
+#cs-challenge-demo .cs-demo-jump{font-size:11px;line-height:16px;color:var(--cs-soft);text-align:center;padding:9px 12px 0}
+#cs-challenge-demo .cs-verdict{padding:13px 15px;border-radius:10px;background:var(--cs-white);font-size:18px;font-weight:800;line-height:27px}
+#cs-challenge-demo .cs-verdict.cs-won{background:var(--cs-yellow)}
+#cs-challenge-demo .cs-duel{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid var(--cs-line);border-bottom:1px solid var(--cs-line);padding-block:15px}
+#cs-challenge-demo .cs-duel>div{display:flex;flex-direction:column;gap:6px}
+#cs-challenge-demo .cs-duel>div:last-child{text-align:right}
+#cs-challenge-demo .cs-duel span{font-size:13px;line-height:20px;color:var(--cs-soft)}
+#cs-challenge-demo .cs-duel strong{font-size:24px;line-height:30px;font-variant-numeric:tabular-nums}
+#cs-challenge-demo .cs-duel .cs-duel-word{font-size:12px}
+#cs-challenge-demo .cs-review-footer{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-top:12px;font-size:12px;line-height:18px;color:var(--cs-soft)}
+#cs-challenge-demo .cs-review-footer>span{max-width:280px}
+#cs-challenge-demo .cs-review-footer>button{font:inherit;color:var(--cs-soft);background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;padding:8px 0;min-height:40px;white-space:nowrap}
+#cs-challenge-demo input{caret-color:var(--cs-ink)}
+#cs-challenge-demo ::selection{background:var(--cs-yellow);color:var(--cs-ink)}
+#cs-challenge-demo .cs-screen *{scrollbar-color:var(--cs-line) var(--cs-paper);scrollbar-width:thin}
+@media(max-width:420px){#cs-challenge-demo .cs-time{font-size:62px}#cs-challenge-demo .cs-chat{padding:18px;gap:20px}#cs-challenge-demo .cs-chat-bubble{padding:16px}#cs-challenge-demo .cs-screen{height:680px}#cs-challenge-demo .cs-message-time{font-size:36px;line-height:44px}#cs-challenge-demo .cs-message-time small{white-space:normal}#cs-challenge-demo .cs-appbar{padding-inline:18px}#cs-challenge-demo .cs-share-sheet{padding:16px}#cs-challenge-demo .cs-message-text{font-size:18px;line-height:27px}}
+@media(prefers-reduced-motion:reduce){#cs-challenge-demo *{animation:none!important;transition:none!important}}
+</style>
+<script>/* STORY_BUNDLE */</script>

@@ -1,0 +1,5 @@
+PASS pagination bounds DOM rows to 150, preserves all rows and visitor/source action indices on every page.
+PASS legacy stats loads only after explicitly opening/reloading its section.
+PASS client polls pending jobs, displays snapshot cutoff, retains same snapshot DOM, shows refresh failure and clears invalidated data before replacement.
+PASS source edits pause automatic refresh, including an already in-flight response; explicit refresh remains available.
+PASS inline distribute save/clear, double-click guard, VN timestamp, error/retry controls and no report reload.

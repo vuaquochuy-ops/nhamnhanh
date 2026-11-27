@@ -1,0 +1,415 @@
+{
+  "variant": "compare-rows",
+  "actualConnection": true,
+  "at": "2026-10-27T04:31:01.816Z",
+  "source": "9755d0c",
+  "scenario": "real optimistic React player hook + real production command handler + temporary SQLite",
+  "course": "M3",
+  "prompt": "12 × 3",
+  "targetMs": 3432,
+  "budgetMs": 5720,
+  "answerElapsedMs": 2300,
+  "optimistic": "20/20 local rows",
+  "confirmed": "qualified",
+  "trace": [
+    {
+      "at": 1000000,
+      "id": "1793075461792-a0b8fdh2c6v",
+      "action": "OPEN"
+    },
+    {
+      "at": 1000000,
+      "id": "1793075461794-kzb3ejka8u",
+      "action": "START"
+    },
+    {
+      "at": 1000000,
+      "id": "1793075461795-q1inhaucnl",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1000500,
+      "id": "1793075461795-vhp8r4y6yu",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1000750,
+      "id": "1793075461795-e2oxnde6wdu",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1003300,
+      "id": "1793075461796-luh18hj2qjo",
+      "action": "BATCH",
+      "steps": [
+        {
+          "action": "BEGIN"
+        },
+        {
+          "action": "SUBMIT",
+          "elapsed": 2300
+        },
+        {
+          "action": "EXAM_NEXT"
+        }
+      ]
+    },
+    {
+      "at": 1005850,
+      "id": "1793075461796-abk82bvd0b4",
+      "action": "BATCH",
+      "steps": [
+        {
+          "action": "BEGIN"
+        },
+        {
+          "action": "SUBMIT",
+          "elapsed": 2300
+        },
+        {
+          "action": "EXAM_NEXT"
+        }
+      ]
+    },
+    {
+      "at": 1008400,
+      "id": "1793075461796-834nxprqdvp",
+      "action": "BATCH",
+      "steps": [
+        {
+          "action": "BEGIN"
+        },
+        {
+          "action": "SUBMIT",
+          "elapsed": 2300
+        },
+        {
+          "action": "EXAM_NEXT"
+        }
+      ]
+    },
+    {
+      "at": 1008400,
+      "id": "1793075461797-nh9lpu3jbzj",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1008900,
+      "id": "1793075461797-syxo5gpqumo",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1008900,
+      "id": "1793075461797-zspt9sb2v1q",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1008900,
+      "id": "1793075461797-ttbfodz95vj",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1009400,
+      "id": "1793075461798-necl72qulog",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1009400,
+      "id": "1793075461798-cy73afemdja",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1009400,
+      "id": "1793075461798-y8z3hcyuv8",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1009900,
+      "id": "1793075461798-3qcz51cxg6a",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1009900,
+      "id": "1793075461799-yi7s7djetc",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1009900,
+      "id": "1793075461799-83m7fk2jxyv",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1010400,
+      "id": "1793075461799-kcia76r8hs",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1010400,
+      "id": "1793075461799-uvitmtsheqq",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1010400,
+      "id": "1793075461800-7gx1zf4xfkj",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1010900,
+      "id": "1793075461800-z4ufvn1y1f",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1010900,
+      "id": "1793075461800-59op92ws3oc",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1010900,
+      "id": "1793075461801-zmy85gw6y4s",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1011400,
+      "id": "1793075461801-vjhcere4am8",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1011400,
+      "id": "1793075461801-ncc9al0ap7m",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1011400,
+      "id": "1793075461801-y8ft8firgi",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1011900,
+      "id": "1793075461802-fo0vamrnnln",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1011900,
+      "id": "1793075461802-npx019y7ll9",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1011900,
+      "id": "1793075461802-6z2rsrbmfar",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1012400,
+      "id": "1793075461803-84fxeapbmv8",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1012400,
+      "id": "1793075461803-x8bivfrajfk",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1012400,
+      "id": "1793075461803-tb3e2d6px5m",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1012900,
+      "id": "1793075461804-n7a02h2v1eq",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1012900,
+      "id": "1793075461804-eo29pgn3q0r",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1012900,
+      "id": "1793075461804-a0dooqc9oks",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1013400,
+      "id": "1793075461805-n3qcoat5nfj",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1013400,
+      "id": "1793075461805-i44wx9yqhjj",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1013400,
+      "id": "1793075461805-sa6ihmg2yo",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1013900,
+      "id": "1793075461806-axtu9v61qtl",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1013900,
+      "id": "1793075461806-fgefw0vy5y",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1013900,
+      "id": "1793075461806-li5g55st1f",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1014400,
+      "id": "1793075461807-9d7x9mwimol",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1014400,
+      "id": "1793075461807-6qtdx8kjwnq",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1014400,
+      "id": "1793075461807-o90h9bxqzgs",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1014900,
+      "id": "1793075461808-rqdu7zuhxf",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1014900,
+      "id": "1793075461808-6xghpijvu13",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1014900,
+      "id": "1793075461808-vlcr4am7mk",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1015400,
+      "id": "1793075461809-cx8rd7xwqgj",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1015400,
+      "id": "1793075461809-spk1h0ak1v",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1015400,
+      "id": "1793075461809-ezjf235zess",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1015900,
+      "id": "1793075461810-syjcl9atd3q",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1015900,
+      "id": "1793075461810-i6z4mjxi63",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1015900,
+      "id": "1793075461811-qbvkj5oyu39",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1016400,
+      "id": "1793075461812-psnk5fi82k",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1016400,
+      "id": "1793075461813-a7run05rmii",
+      "action": "EXAM_NEXT",
+      "result": "qualified"
+    }
+  ],
+  "sounds": [],
+  "expected": "qualified",
+  "clientQualified": 17,
+  "serverQualified": 17,
+  "clientCompletion": {
+    "M3": {
+      "exam": false
+    }
+  },
+  "serverCompletion": {
+    "M3": {
+      "exam": false
+    }
+  },
+  "freshPass": false,
+  "winSounds": 0,
+  "clientRows": [
+    "qualified",
+    "interrupted",
+    "interrupted",
+    "interrupted",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified"
+  ],
+  "serverRows": [
+    "qualified",
+    "interrupted",
+    "interrupted",
+    "interrupted",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified"
+  ],
+  "connection": {
+    "error": "",
+    "pending": null,
+    "activeCourse": "M3"
+  }
+}

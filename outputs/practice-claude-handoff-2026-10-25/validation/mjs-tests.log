@@ -1,0 +1,875 @@
+✔ exactly 10 new scopes; older 23 and 5 division scopes keep their identity (1.983ms)
+✔ C3 gap, remainder and reached ten remain in separate stable slots (0.766667ms)
+✔ C4 goes backwards; zero gap is a real committed answer and does not disappear (0.178791ms)
+✔ near100 handles both adding and removing the adjustment without revealing the gap (0.2765ms)
+✔ scaling preserves halves and quarters before multiplying by100 or10 (0.194084ms)
+✔ 75% derives a quarter before selecting three quarters of the same original whole (0.16775ms)
+✔ 20% keeps doubling first then dividing; original whole never becomes the doubled value (0.106375ms)
+✔ 400 source facts: model only reads accepted values, wrong input and reload preserve them (47.574375ms)
+✔ reduced support keeps identify tasks, compacts intermediates, direct hides and expand restores (0.492292ms)
+✔ old approvals and text remain stored; changed families require current model review (0.130792ms)
+Batch question models checked: 944
+✔ batch1 has exactly14additive and9product scopes, tracks other model families truthfully (2.815125ms)
+✔ C6 keeps59then99then100 in separate stable locations; only active destination advances (1.224ms)
+✔ C2 preserves tens while only unit result is entered then merged (0.137917ms)
+✔ M4 uses the same operand order as main question and retains two products before merge (0.236375ms)
+✔ M4 given×1at level1 is not presented as a learner-completed operation (0.135458ms)
+✔ all batch questions match their decomposition and never reveal an unsubmitted intermediate (121.439209ms)
+✔ subtraction keeps minus operations and preserves large multi-part results (0.1525ms)
+✔ compact level keeps decomposition but only final answer is committed; direct hides model (0.19425ms)
+✔ preview uses introductory fact even if the saved page was in another question or exam (0.091916ms)
+✔ restore retains accepted slots and wrong input cannot change them (0.246625ms)
+✔ old approval is preserved but cannot approve a changed model implicitly (0.111416ms)
+✔ 83 independent scopes, source facts/d/timing and12pending contracts; no silently merged skills (15.393958ms)
+✔ Every compiled question actually solves through its dependency graph, including alternative division paths (115.427542ms)
+✔ C1 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.060083ms)
+✔ C2 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.497417ms)
+✔ C3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.908875ms)
+✔ C4 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.857834ms)
+✔ C5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.457125ms)
+✔ C5a — learn, reduced practice, wrong/hint/reopen, exam and repair (0.434041ms)
+✔ C5b — learn, reduced practice, wrong/hint/reopen, exam and repair (0.452417ms)
+✔ C6 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.492417ms)
+✔ C7 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.813791ms)
+✔ C8 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.465292ms)
+✔ C9 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.482292ms)
+✔ C9a — learn, reduced practice, wrong/hint/reopen, exam and repair (0.476584ms)
+✔ C10 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.788791ms)
+✔ C11 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.650583ms)
+✔ C12-add — learn, reduced practice, wrong/hint/reopen, exam and repair (0.673ms)
+✔ C12-chain — learn, reduced practice, wrong/hint/reopen, exam and repair (3.107792ms)
+✔ C13 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.926042ms)
+✔ C14 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.858875ms)
+✔ M1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.210833ms)
+✔ M2 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.203959ms)
+✔ M3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.654375ms)
+✔ M4 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.6865ms)
+✔ M4a — learn, reduced practice, wrong/hint/reopen, exam and repair (0.683916ms)
+✔ M5-25 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.6675ms)
+✔ M5-5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.463375ms)
+✔ M6 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.786041ms)
+✔ M7 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.743292ms)
+✔ M8 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.162416ms)
+✔ M9 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.223583ms)
+✔ M10 — learn, reduced practice, wrong/hint/reopen, exam and repair (4.713708ms)
+✔ M11 — learn, reduced practice, wrong/hint/reopen, exam and repair (4.137666ms)
+✔ M12 — learn, reduced practice, wrong/hint/reopen, exam and repair (6.305208ms)
+✔ D1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.231125ms)
+✔ D2 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.216959ms)
+✔ D3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.788667ms)
+✔ D4 — learn, reduced practice, wrong/hint/reopen, exam and repair (2.099416ms)
+✔ D4a — learn, reduced practice, wrong/hint/reopen, exam and repair (1.91475ms)
+✔ D5 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.836625ms)
+✔ D6 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.753834ms)
+✔ D7 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.644042ms)
+✔ P1-10 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.293208ms)
+✔ P1-50 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.278583ms)
+✔ P2-25 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.450417ms)
+✔ P2-75 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.685667ms)
+✔ P2-20 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.493542ms)
+✔ P4-5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.4915ms)
+✔ P4-15 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.71575ms)
+✔ P3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.517583ms)
+✔ P5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.923375ms)
+✔ P6-up — learn, reduced practice, wrong/hint/reopen, exam and repair (0.674583ms)
+✔ P6-down — learn, reduced practice, wrong/hint/reopen, exam and repair (0.680666ms)
+✔ P7 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.799208ms)
+✔ S1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.218542ms)
+✔ S3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.697625ms)
+✔ S5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.895542ms)
+✔ SQ13-19 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.888625ms)
+✔ SQ20-29 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.635417ms)
+✔ SQ30-39 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.280084ms)
+✔ SQ40-50 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.084709ms)
+✔ S9-square — learn, reduced practice, wrong/hint/reopen, exam and repair (1.184459ms)
+✔ ROOT6-12 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.182209ms)
+✔ ROOT13-19 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.191333ms)
+✔ ROOT20-25 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.155416ms)
+✔ ROOT26-35 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.288708ms)
+✔ ROOT36-50 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.302583ms)
+✔ S9-root — learn, reduced practice, wrong/hint/reopen, exam and repair (0.327ms)
+✔ X1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.361166ms)
+✔ X3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.407084ms)
+✔ X4 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.370292ms)
+✔ X2-add — learn, reduced practice, wrong/hint/reopen, exam and repair (0.713833ms)
+✔ X2-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (0.71975ms)
+✔ X5-add — learn, reduced practice, wrong/hint/reopen, exam and repair (0.685458ms)
+✔ X5-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (0.756ms)
+✔ X5a-add — learn, reduced practice, wrong/hint/reopen, exam and repair (4.428ms)
+✔ X5a-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (3.625625ms)
+✔ X6-add — learn, reduced practice, wrong/hint/reopen, exam and repair (1.011375ms)
+✔ X6-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (1.020041ms)
+✔ X7 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.743041ms)
+✔ X8-square-root — learn, reduced practice, wrong/hint/reopen, exam and repair (1.031541ms)
+✔ X8-root-square — learn, reduced practice, wrong/hint/reopen, exam and repair (1.354917ms)
+✔ X9 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.069459ms)
+✔ T1-times25-root — learn, reduced practice, wrong/hint/reopen, exam and repair (1.432209ms)
+✔ T1-square-product — learn, reduced practice, wrong/hint/reopen, exam and repair (2.516958ms)
+✔ Pattern answers never appear in symbolic model before finding them (0.304417ms)
+✔ Two independent expression branches are both valid selections and replacement stays in expression (0.203208ms)
+✔ Free multiple implies its factor without a redundant division, compound hides remainder until answered (0.054916ms)
+✔ Last2start direct, reopen is local to question, fixed length ends and no duplicate next (0.058834ms)
+✔ Help/pause/timeout/equality are separate, first score immutable, restore interrupts timing, stale event ignored (0.384625ms)
+✔ All 10 scored stages: 20 distinct questions, exact source times, correct guides (171.594792ms)
+✔ All authored lessons and guided tasks: arithmetic and content coverage (0.843917ms)
+✔ Guided learning for all stages: wrong → guide → retry → correct → finish (1.733042ms)
+✔ 18/20 passes; 17/20 fails; all stages; replay failure preserves prior pass (2.379625ms)
+✔ Assistance cannot qualify; repair preserves first answer; strict benchmark and timeout (0.133458ms)
+✔ Duplicate submit ignored; pause invalidates timing; next unpassed stage selected (0.12625ms)
+✔ Simulated wrong / timeout / slow show intended states and never award completion (0.171041ms)
+✔ Source contract and continue a saved in-memory round (0.117416ms)
+✔ Fast 18/20 and 17/20 result previews retain grade distinction and cannot save pass (0.305958ms)
+✔ Visible whole-method explanations: correct arithmetic and a purpose for every drill (0.158458ms)
+✔ Every visual method/family references a real asset and correct visible equations (0.281834ms)
+{"sampledQuestions":10000,"checkedEquations":48336}
+253 server-rendered states passed; not browser/visual verification.
+Error:   Failed to scan for dependencies from entries:
+  /private/tmp/nham-claude-handoff-check-kbe0b84i/bundle/outputs/practice-four-prototype-2026-10-24/index.html
+/private/tmp/nham-claude-handoff-check-kbe0b84i/bundle/outputs/practice-four-prototype-2026-10-24/three-part.html
+/private/tmp/nham-claude-handoff-check-kbe0b84i/bundle/outputs/practice-four-prototype-2026-10-24/library.html
+
+  [31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/App.jsx:8:25:
+[37m      8 │ import{DivisionModel}from[32m'./DivisionModel.jsx'[37m;
+        ╵                          [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/library/App.jsx:7:39:
+[37m      7 │ import{bridgeIntro,bridgeTaskLabel}from[32m'./BridgeSequence.jsx'[37m;
+        ╵                                        [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/App.jsx:9:61:
+[37m      9 │ ...nModel,isGrowing,modelLevel,MODEL_LEVELS}from[32m'./division-model.js'[37m;
+        ╵                                                 [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/library/App.jsx:8:28:
+[37m      8 │ import{progressiveState}from[32m'./progressive-state.js'[37m;
+        ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/App.jsx:10:27:
+[37m      10 │ import{GuidedWorksheet}from[32m'./GuidedWorksheet.jsx'[37m;
+         ╵                            [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/library/App.jsx:9:44:
+[37m      9 │ import{usesReviewedLayout,reviewedIntro}from[32m'./review-scope.js'[37m;
+        ╵                                             [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/App.jsx:11:135:
+[37m      11 │ ...entTask,tasks,band,bandName,msFor,solution,nice}from[32m'./engine.js'[37m;
+         ╵                                                        [32m~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/library/App.jsx:10:24:
+[37m      10 │ import{DETAILED_IDS}from[32m'./lesson-program.js'[37m;
+         ╵                         [32m~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/library/App.jsx:11:43:
+[37m      11 │ import{chainTaskLabel,ChainExplanation}from[32m'./ChainStages.jsx'[37m;
+         ╵                                            [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/library/App.jsx:12:28:
+[37m      12 │ import{scale25TaskLabel}from[32m'./Scale25Plan.jsx'[37m;
+         ╵                             [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/adaptive-practice.js:3:33:
+[37m      3 │ import{trialTasks,trialReady}from[32m'./division-trials.js'[37m;
+        ╵                                  [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/GrowingDivisionModel.jsx:5:28:
+[37m      5 │ import{currentTask,nice}from[32m'./engine.js'[37m;
+        ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/GrowingDivisionModel.jsx:6:35:
+[37m      6 │ import{TRIAL_GROUPS,usesTrials}from[32m'./division-trials.js'[37m;
+        ╵                                    [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe server is being restarted or closed. Request is outdated[0m [1m[35m[plugin vite:dep-scan][0m
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:27:
+[37m      1217 │         let result = await [32m[37mcallback({
+           ╵                            [32m^[0m
+
+    at throwClosedServerError (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42080:15)
+    at EnvironmentPluginContainer.resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:42259:9)
+    at resolveId (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14314:40)
+    at resolve (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14325:28)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14534:34
+    at requestCallbacks.on-resolve (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1217:28)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+
+  This error came from the "onResolve" callback registered here:
+
+    ../../../../../../Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14529:13)
+    at handlePlugins (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:14266:24)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/vite/dist/node/chunks/dep-Dq2t6Dq0.js:47039:28
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    src/threepart/GrowingDivisionModel.jsx:7:24:
+[37m      7 │ import{growingScene}from[32m'./growing-scene.js'[37m;
+        ╵                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1467:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:926:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:1307:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:924:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:936:9
+    at new Promise (<anonymous>)
+    at requestCallbacks.on-end (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:935:54)
+    at handleRequest (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/node_modules/esbuild/lib/main.js:581:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+✔ tests/render.test.mjs (708.567041ms)
+✔ serves existing static assets without a fallback (13.865ms)
+✔ falls back to index.html for an unknown app route (1.978792ms)
+✔ does not turn missing API or write requests into the app shell (0.82275ms)
+✔ emits the files required by Sites packaging (6.605416ms)
+✔ clean8question round actually changes scaffolds at questions3/5/7 and finishes at8 (2.739708ms)
+✔ wrong answer or hint interrupts consecutive success and8questionsstill end on time (2.443666ms)
+✔ frequent assistance keeps support full but never extends a round past8questions (0.614625ms)
+✔ next round resumes saved level and streak, rotates questions and does not restart learning (2.23425ms)
+✔ level1allows learner chosen smaller round base and asks product rather than prescribing20 (0.561375ms)
+✔ level2requires only two portions of quotient and final, without entering intermediate quantities (0.197208ms)
+✔ opening full diagram after a partial compact answer preserves existing work and asks missing quantities (0.146708ms)
+✔ direct failure can reopen fully guided trials for the same question and never demotes stored level (0.104125ms)
+✔ dirty partial question cannot be abandoned and restarted to retain a clean streak (0.090042ms)
+✔ learning example and timed20question18pass exam are unchanged in length and qualification (0.571917ms)
+✔ demo review reaches all4levels without earning checkpoint or completion (0.154541ms)
+✔ legacy20question prototypes and C3 keep their contract (0.052167ms)
+✔ repeated next events after the last question cannot duplicate a completed round (0.192666ms)
+✔ guided learner selects180or360as amounts; both valid choices retain explicit divisions (3.206209ms)
+✔ free selection accepts240for648÷24then408,10,17,27 exactly as Huy expects (0.70975ms)
+✔ screenshot case keeps168visible and explicitly asks168÷24; wrong168does not erase prior work (0.191375ms)
+✔ eight clean questions only remove trial instructions; no automatic switch to hidden quantities or direct mode (0.676167ms)
+✔ direct mode requires explicit choice after eligibility; plain Next retains the complete calculation path (0.418583ms)
+✔ optional direct mode proves only real independent direct work and leaves exam completion separate (2.048042ms)
+✔ reopening direct returns to explicit amount-based calculations and remains supported next question (0.369459ms)
+✔ amount errors and overflow candidates keep completed trials and the total bar untouched (0.453ms)
+✔ checkpoint resumes stable amount-based mode; old compact progress is conservatively mapped with no erased marks (1.807667ms)
+✔ summary direct option starts a fresh8question round only after explicit action and is idempotent in run state (1.338625ms)
+✔ exam explanation uses valid parts across the existing12–49quotient domain (0.186125ms)
+✔ bar example fills five locations without a separate next-step action (1.845458ms)
+✔ wrong amounts and group counts stay in their own location and preserve prior work (0.712208ms)
+✔ learner may choose another valid split; all downstream answers follow it (0.111667ms)
+✔ ready locations are selectable; unready and completed locations cannot be edited (0.113959ms)
+✔ support fades only after independent successes, not practice question index (0.5245ms)
+✔ help and wrong entries interrupt streak; hints do not grant independent completion (0.207708ms)
+✔ compact and direct versions keep same target and only require retained locations (0.426833ms)
+✔ expand a partial compact answer without losing it; resumed amount matches prior choice (0.389417ms)
+✔ direct question can reopen whole structure and still finish same question (0.510042ms)
+✔ reviewer level switches restart just current question and never count toward automatic fading (0.3435ms)
+✔ bar session restoration preserves entered locations, active location and progress (0.472125ms)
+✔ bar variant exam stays direct, timed, independent and has no diagram tasks (0.868667ms)
+✔ the picture begins as one total, then parts, then groups; no future layers required to read (2.49975ms)
+✔ typing and wrong answers never create parts or groups in the picture (0.174375ms)
+✔ another valid split still builds the same target answer and correct visual amounts (0.124292ms)
+✔ all twenty questions retain full support; the earlier three-success fading is suspended here (2.485458ms)
+✔ partial picture survives state restoration and the exam keeps the old direct timing rule (0.563166ms)
+✔ review always starts fresh and follows two full, two multiple, two compound, two optional and two direct questions (4.418084ms)
+✔ chosen540immediately includes factor20and never asks540÷27 (0.282625ms)
+✔ guided selection retains an already-known factor and proceeds to subtract then remaining division (0.16025ms)
+✔ compound stage hides only the subtraction entry and reveals108only after4has been worked out (0.119042ms)
+✔ smaller multiples are valid and every derived amount/factor follows the chosen number (0.072916ms)
+✔ wrong answers preserve accumulated picture, and help does not block the fixed review sequence (0.331041ms)
+✔ question7can switch to direct only by choice; normal input keeps the diagram (0.10975ms)
+✔ explicit choice after question6opens direct for7and8; no promotion happens without that action (0.27ms)
+✔ restore one support layer keeps the known multiple and returns the subtraction question (0.142291ms)
+✔ direct mode can reopen the complete calculation path in the same question (0.114334ms)
+✔ fresh review ignores old checkpoints while raw review reload keeps current work (0.155833ms)
+✔ review does not alter exam20questions18pass benchmark or grant exam pass by finishing practice (1.643584ms)
+✔ two appended questions always start direct even when the learner kept the diagram at7and8 (0.745875ms)
+✔ a saved completed8question review continues at9without repeating or dropping previous answers (1.002125ms)
+✔ guided pilot examples and practice bank are bracketed by exactly 10/20/30 groups (1.247416ms)
+✔ start is a specified multiply-by-10 calculation, not an unexplained open search for360 (2.597542ms)
+✔ three correct trial products remain scratch work until the learner chooses a portion (2.089625ms)
+✔ picking20commits its known product and group count; no redundant request for20later (0.598875ms)
+✔ 30overshoots;10is acknowledged valid but does not meet the explicit maximum-choice task (0.332167ms)
+✔ wrong products and retries preserve earlier trial results without putting them on the bar (0.221541ms)
+✔ stale or repeated choice clicks cannot answer the next arithmetic question (0.282125ms)
+✔ guided practice completes20target questions with support, first-answer errors and hints (2.834667ms)
+✔ partial trials restore; legacy growing sessions retain the earlier sequence (0.316084ms)
+✔ D6 first practice roadmap matches teaching without revealing future answers (2.168333ms)
+✔ D6 roadmap uses lower chosen base and retains the calculated trials (1.61ms)
+✔ wrong input stays only in active row; trial products and chosen base remain (0.376208ms)
+✔ C3 middle and late levels do not reveal unreached round or split in roadmap (0.328166ms)
+✔ example D6 keeps all taught multiples as rows, no unentered results (0.298917ms)
+✔ exam has no guided worksheet or disclosure of its steps (0.497416ms)
+✔ D6 later practice hides trials but keeps the same base question and no inequalities (0.117584ms)
+✔ banks and regenerated exams match source domains and avoid teaching exposure (10.244208ms)
+✔ guided examples retain correct parts while repairing errors (1.491ms)
+✔ both full20question practice journeys with wrong/hint branches (1.717083ms)
+✔ C3 fades guidance and requests round/gap decisions (0.129375ms)
+✔ D6 rejects oversized/nonround base but accepts and follows lower valid base (0.156417ms)
+✔ D6 guided base10keeps valid14remaining groups (0.405ms)
+✔ strict benchmarks use existing d and equality is slow (0.275667ms)
+✔ 18/20pass and17/20fail for both courses (0.717541ms)
+✔ repair never edits first recorded answer or duplicates row (0.135958ms)
+✔ help, pause and timeout distinct; no timer before ready and no duplicate answer (0.185292ms)
+✔ restore preserves progress and invalidates interrupted exam timing (0.299959ms)
+✔ demo never persists pass; failed replay preserves earned pass (0.279167ms)
+✔ multi-digit input requires explicit submission; passed step cannot be overwritten (0.049541ms)
+✔ D6 learning and first six practice questions share the same decisions and gradual fade (0.548042ms)
+✔ D6 trial feedback connects multiplication to under/over total and repairs in place (0.344458ms)
+✔ saved older D6 attempts retain active step, answers and completion; new starts get trials (0.367625ms)
+ℹ tests 214
+ℹ suites 0
+ℹ pass 214
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 716.014958

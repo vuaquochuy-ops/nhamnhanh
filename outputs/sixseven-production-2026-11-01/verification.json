@@ -1,0 +1,84 @@
+{
+  "commit": "43f7cb721cc22e89d2582a35c931a5606c2cf53f",
+  "mainBefore": "25de3eb8971b7dd5ffe7997ae2049999d9eda5a0",
+  "web": {
+    "web": "https://nham-nhanh.vercel.app",
+    "commit": "43f7cb721cc22e89d2582a35c931a5606c2cf53f",
+    "bundle": "/_expo/static/js/web/index-9b8c39ad55be2d0317ade0af1889b435.js",
+    "bytes": 4968267,
+    "sha256": "9ecf3ea2c9dea2955ff2e56759159110ec3b57932328d7d016f5efe5cd0392a5",
+    "appLabel": true,
+    "systemSans": true,
+    "compactFallback": true,
+    "audioAsset": "/assets/assets/sounds/six-seven-f.37f8bd5307585e25e8f61a3bb4d44541.mp3",
+    "localByteMatch": false,
+    "audioVerification": {
+      "bytes": 24181,
+      "sha256": "6a20fbb5cc3d36638c9593681f20ecaa4cda05aa412c8d9014870f4f136f31f3",
+      "exactMatch": true
+    }
+  },
+  "rollout": {
+    "atVN": "2026-11-01T00:41:49.786927+07:00",
+    "statuses": [
+      {
+        "context": "Vercel",
+        "state": "success",
+        "description": "Deployment has completed",
+        "target_url": "https://vercel.com/huys-projects-aeb16828/nham-nhanh/Ce8yoCFZdnEP8jQc7eYMTAXCHyGG",
+        "updated_at": "2026-10-31T17:40:08Z"
+      },
+      {
+        "context": "remarkable-quietude - nham-nhanh-giai-doan-1",
+        "state": "success",
+        "description": "Success - nham-nhanh-giai-doan-1-production.up.railway.app",
+        "target_url": "https://railway.com/project/5421b64d-f4b2-4d31-b03a-1f8ddf87ea05/service/8ed91cc7-20d5-47a5-9285-aea52533b4b6?id=86cd3287-24ee-40c1-a367-f151b2ba8090&environmentId=0d13a721-4d3d-4474-be69-abc11739f754",
+        "updated_at": "2026-10-31T17:40:16Z"
+      }
+    ],
+    "health": {
+      "ok": true,
+      "environment": "production",
+      "storageReady": true,
+      "dbReady": true,
+      "dbWritable": true,
+      "backup": {
+        "lastSuccessAt": 1793468504706,
+        "bytes": 457363045,
+        "file": "nham-backup-20261031T174013815Z.sqlite.gz"
+      },
+      "error": null
+    },
+    "bundle": "/_expo/static/js/web/index-9b8c39ad55be2d0317ade0af1889b435.js"
+  },
+  "checks": {
+    "appTypeScript": "PASS",
+    "serverTypeScript": "PASS",
+    "actualHookReplayThreeModes": "PASS",
+    "audio": "PASS",
+    "preparedRenderer": "PASS",
+    "engagement": "PASS",
+    "dockerPackage": "PASS:130 dependencies/minimal filesystem boots",
+    "productionSprintWith67": "20/20 correct,100% accuracy,guest save accepted",
+    "productionInputLock": "PASS: correct 63+4=67 triggered effect; extra 1,2 during lock discarded; next question input empty; correct=3, wrong=0"
+  },
+  "scope": "Web solo T8 only. Native and staging configuration unchanged.",
+  "limits": [
+    "4 pre-existing full regression harness/copy failures retained from staging report",
+    "Physical iPhone test used full-ray presentation before compact fallback; final compact cold CPU6x sample passed at375px",
+    "Vercel bundle differs from local export bytes; source commit verified by deployment status, app label and asset checks",
+    "Backend returned502 during boot/backup; deployment status preceded health ready"
+  ],
+  "screenshots": [
+    "production-67.png",
+    "production-saved.png"
+  ],
+  "productionGuestResult": {
+    "correct": 20,
+    "wrong": 0,
+    "accuracyPercent": 100,
+    "combo": 20,
+    "finalTime": "1:41.34",
+    "serverSave": "Đã giữ ván khách"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "branch": "codex/app-1.0.1-20261104",
+  "head": "3bff2677601017e8e117d3e2b397b5a2baa64bd7",
+  "appBase": "119240b",
+  "firstWeb": "98b7ff0",
+  "webMerged": "a236f21a99e574179347356e07d328b5685766df",
+  "merge": "14fb07ce0e392badb19c5b65dc4132e5929052d3",
+  "ios": {
+    "version": "1.0.1",
+    "build": 29,
+    "source": "3bff2677601017e8e117d3e2b397b5a2baa64bd7",
+    "signing": "Apple Development",
+    "installedDevices": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "build": 29,
+        "verified": "keyboard-iphone29-installed-version.txt",
+        "launch": "keyboard-iphone29-launch.log"
+      },
+      {
+        "device": "iPad Air 3 / iPadOS 18.7.8",
+        "build": 29,
+        "verified": "keyboard-ipad29-installed-version.txt",
+        "launch": "keyboard-ipad29-launch.log"
+      }
+    ],
+    "sha256": {
+      "executable": "6c6ff686ef1337d714ea35b9655734dc884e186c33b6df4140d9e920fa4b3de6",
+      "jsBundle": "c0a248767eb3e24b0d664e0e462e35ba8739cf0885989a5de0667881bc8d089d"
+    },
+    "verification": "keyboard-ios29-verification.log"
+  },
+  "android": {
+    "version": "1.0.1",
+    "build": 7,
+    "source": "3bff2677601017e8e117d3e2b397b5a2baa64bd7",
+    "signing": "local debug",
+    "sha256": "b7025d05d766b9da533eb6c63079418002db47533df7e0360c288a5fc8b9d7cd",
+    "installedSha256": "b7025d05d766b9da533eb6c63079418002db47533df7e0360c288a5fc8b9d7cd",
+    "installed": "Pixel_8 / API 36 / arm64-v8a / gesture navigation",
+    "verification": "keyboard-android7-verification.log",
+    "elf16KB": "keyboard-android7-elf.json"
+  },
+  "upload": false,
+  "deploy": false,
+  "releaseEntrypoint": "index.ts",
+  "screenshotFixtureExcluded": true,
+  "keyboard": {
+    "testSuites": 184,
+    "allHavePassEvidence": true,
+    "tests": "keyboard-tests-summary.json",
+    "screenshots": 90,
+    "gallery": "keyboard-screens/index.html",
+    "report": "KEYBOARD_FIX_2026-11-05.md",
+    "physicalKeyboardFloatingScribbleAndAndroidPhysical": "pending"
+  },
+  "previousMetadata": "final-local-builds-before-keyboard.json"
+}

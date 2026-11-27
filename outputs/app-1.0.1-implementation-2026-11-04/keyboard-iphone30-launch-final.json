@@ -1,0 +1,33 @@
+{
+  "error" : {
+    "code" : 2,
+    "domain" : "ArgumentParserInternal.ExitCode",
+    "userInfo" : {
+
+    }
+  },
+  "errorSignature" : "(ArgumentParserInternal.ExitCode 2)",
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "--timeout",
+      "15",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+      "com.nhamnhanh.app",
+      "--json-output",
+      "../../outputs/app-1.0.1-implementation-2026-11-04/keyboard-iphone30-launch-final.json"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "details" : "Exceeded command timeout",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "timeout",
+    "version" : "651.13.5"
+  }
+}

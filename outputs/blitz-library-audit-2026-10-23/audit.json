@@ -1,0 +1,1924 @@
+{
+  "auditedAtVn": "2026-10-23 15:53:42",
+  "refs": {
+    "game": "a681f7c97c2290ed25bbb4d4088795c1c527087a",
+    "staging": "a0d2db20923c2ae6b5d9c0932a89a9697a88fe39"
+  },
+  "counts": {
+    "gameSkillCatalog": 65,
+    "practiceSkills": 29,
+    "shared": 29,
+    "missing": 36,
+    "stages": 49,
+    "types": 146,
+    "generatedQuestionsChecked": 580000,
+    "generatedQuestionsOutsidePractice": 0,
+    "enabledSprintSpeed": 27,
+    "sprintSpeedScopes": 78,
+    "blitzSpeedScopes": 0
+  },
+  "rows": [
+    {
+      "id": "C1",
+      "track": "C",
+      "name": "1 chữ số + 1 chữ số",
+      "d": 1.2,
+      "example": "3 + 8",
+      "covered": true,
+      "budgetMs": 3120,
+      "strictSpeedTargetMs": 1872,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Cộng hai số một chữ số",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/C1",
+          "targetMs": 810
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/C1",
+          "targetMs": 750
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/C1",
+          "targetMs": 850
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/C1",
+          "targetMs": 600
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/C1",
+          "targetMs": 740
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C2",
+      "track": "C",
+      "name": "2 chữ số + 1 chữ số, không nhớ",
+      "d": 1.5,
+      "example": "52 + 5",
+      "covered": true,
+      "budgetMs": 3900,
+      "strictSpeedTargetMs": 2340,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Giữ chục, cộng đơn vị",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/C2",
+          "targetMs": 1300
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/C2",
+          "targetMs": 1370
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/C2",
+          "targetMs": 1370
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C3",
+      "track": "C",
+      "name": "2 chữ số + 1 chữ số, có nhớ",
+      "d": 1.8,
+      "example": "43 + 9",
+      "covered": true,
+      "budgetMs": 4680,
+      "strictSpeedTargetMs": 2808,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/C3",
+          "targetMs": 1770
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/C3",
+          "targetMs": 1580
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/C3",
+          "targetMs": 1760
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/C3",
+          "targetMs": 1420
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C4",
+      "track": "C",
+      "name": "2 chữ số − 1 chữ số, có mượn",
+      "d": 2,
+      "example": "86 − 7",
+      "covered": true,
+      "budgetMs": 5200,
+      "strictSpeedTargetMs": 3120,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Bớt qua một chục",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/C4",
+          "targetMs": 2120
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/C4",
+          "targetMs": 1900
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C5",
+      "track": "C",
+      "name": "2 chữ số + 2 chữ số, không nhớ",
+      "d": 2.2,
+      "example": "45 + 54",
+      "covered": true,
+      "budgetMs": 5720,
+      "strictSpeedTargetMs": 3432,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Cộng chục và đơn vị",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/C5",
+          "targetMs": 2000
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/C5",
+          "targetMs": 2050
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/C5",
+          "targetMs": 2010
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/C5",
+          "targetMs": 2030
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C5a",
+      "track": "C",
+      "name": "2 chữ số − 2 chữ số, không mượn",
+      "d": 2.5,
+      "example": "35 − 21",
+      "covered": true,
+      "budgetMs": 6500,
+      "strictSpeedTargetMs": 3900,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Trừ chục và đơn vị",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/C5a",
+          "targetMs": 2060
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/C5a",
+          "targetMs": 2190
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/C5a",
+          "targetMs": 2240
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/C5a",
+          "targetMs": 2600
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C5b",
+      "track": "C",
+      "name": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+      "d": 2.8,
+      "example": "18 + 25",
+      "covered": true,
+      "budgetMs": 7280,
+      "strictSpeedTargetMs": 4368,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Cộng có nhớ",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 2,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/C5b",
+          "targetMs": 2500
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/C5b",
+          "targetMs": 2480
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/C5b",
+          "targetMs": 2550
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C6",
+      "track": "C",
+      "name": "2 chữ số + 2 chữ số, có nhớ",
+      "d": 3,
+      "example": "48 + 57",
+      "covered": true,
+      "budgetMs": 7800,
+      "strictSpeedTargetMs": 4680,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier2/C6",
+          "targetMs": 2920
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/C6",
+          "targetMs": 2630
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/C6",
+          "targetMs": 2260
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/C6",
+          "targetMs": 2050
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C7",
+      "track": "C",
+      "name": "2 chữ số − 2 chữ số, có mượn",
+      "d": 3.2,
+      "example": "92 − 25",
+      "covered": true,
+      "budgetMs": 8320,
+      "strictSpeedTargetMs": 4992,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Trừ có mượn",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier3/C7",
+          "targetMs": 2630
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/C7",
+          "targetMs": 2150
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/C7",
+          "targetMs": 1790
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C8",
+      "track": "C",
+      "name": "3 chữ số + 2 chữ số, có nhớ",
+      "d": 4,
+      "example": "251 + 39",
+      "covered": true,
+      "budgetMs": 10400,
+      "strictSpeedTargetMs": 6240,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Cộng chưa qua trăm",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Cộng qua trăm",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier4/C8",
+          "targetMs": 3670
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/C8",
+          "targetMs": 2950
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C9",
+      "track": "C",
+      "name": "3 chữ số − 2 chữ số, có mượn",
+      "d": 4.2,
+      "example": "230 − 28",
+      "covered": true,
+      "budgetMs": 10920,
+      "strictSpeedTargetMs": 6552,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Trừ chưa qua trăm",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Trừ qua trăm",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2",
+            "B3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 5,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier5/C9",
+          "targetMs": 3900
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "C9a",
+      "track": "C",
+      "name": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "d": 4.5,
+      "example": "238 + 97",
+      "covered": false,
+      "budgetMs": 11700,
+      "strictSpeedTargetMs": 7020
+    },
+    {
+      "id": "C10",
+      "track": "C",
+      "name": "3 chữ số + 3 chữ số, có nhớ",
+      "d": 5,
+      "example": "331 + 199",
+      "covered": false,
+      "budgetMs": 13000,
+      "strictSpeedTargetMs": 7800
+    },
+    {
+      "id": "C11",
+      "track": "C",
+      "name": "3 chữ số − 3 chữ số, có mượn",
+      "d": 5.5,
+      "example": "485 − 267",
+      "covered": false,
+      "budgetMs": 14300,
+      "strictSpeedTargetMs": 8580
+    },
+    {
+      "id": "C12",
+      "track": "C",
+      "name": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "d": 6.5,
+      "example": "327 + 200 − 388",
+      "covered": false,
+      "budgetMs": 16900,
+      "strictSpeedTargetMs": 10140
+    },
+    {
+      "id": "C13",
+      "track": "C",
+      "name": "4 chữ số + 4 chữ số, có nhớ",
+      "d": 7.5,
+      "example": "5166 + 3195",
+      "covered": false,
+      "budgetMs": 19500,
+      "strictSpeedTargetMs": 11700
+    },
+    {
+      "id": "C14",
+      "track": "C",
+      "name": "4 chữ số − 4 chữ số, có mượn",
+      "d": 8,
+      "example": "9670 − 3024",
+      "covered": false,
+      "budgetMs": 20800,
+      "strictSpeedTargetMs": 12480
+    },
+    {
+      "id": "M1",
+      "track": "M",
+      "name": "Bảng nhân 2–5",
+      "d": 1.2,
+      "example": "2 × 9",
+      "covered": true,
+      "budgetMs": 3120,
+      "strictSpeedTargetMs": 1872,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4, 5",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/M1",
+          "targetMs": 820
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/M1",
+          "targetMs": 740
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/M1",
+          "targetMs": 690
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/M1",
+          "targetMs": 680
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/M1",
+          "targetMs": 480
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "M2",
+      "track": "M",
+      "name": "Bảng nhân 6–9",
+      "d": 1.6,
+      "example": "5 × 7",
+      "covered": true,
+      "budgetMs": 4160,
+      "strictSpeedTargetMs": 2496,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 6, 7, 8, 9",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/M2",
+          "targetMs": 1300
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/M2",
+          "targetMs": 1230
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/M2",
+          "targetMs": 1180
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "M3",
+      "track": "M",
+      "name": "2 chữ số × 1 chữ số, không nhớ",
+      "d": 2.2,
+      "example": "23 × 3",
+      "covered": true,
+      "budgetMs": 5720,
+      "strictSpeedTargetMs": 3432,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/M3",
+          "targetMs": 1500
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/M3",
+          "targetMs": 1410
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/M3",
+          "targetMs": 1350
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/M3",
+          "targetMs": 1060
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "M4",
+      "track": "M",
+      "name": "×11 (hai chữ số)",
+      "d": 2.5,
+      "example": "96 × 11",
+      "covered": true,
+      "budgetMs": 6500,
+      "strictSpeedTargetMs": 3900,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Nhân 11 không nhớ",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Nhân 11 có nhớ",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/M4",
+          "targetMs": 2640
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/M4",
+          "targetMs": 2470
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/M4",
+          "targetMs": 2420
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "M4a",
+      "track": "M",
+      "name": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+      "d": 2.8,
+      "example": "24 × 4",
+      "covered": true,
+      "budgetMs": 7280,
+      "strictSpeedTargetMs": 4368,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Nhân với 3 hoặc 4",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 2,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/M4a",
+          "targetMs": 2940
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/M4a",
+          "targetMs": 2640
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/M4a",
+          "targetMs": 2650
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "M5",
+      "track": "M",
+      "name": "×25 hai chữ số / ×5 ba chữ số",
+      "d": 3,
+      "example": "706 × 5",
+      "covered": true,
+      "budgetMs": 7800,
+      "strictSpeedTargetMs": 4680,
+      "learningStages": [
+        {
+          "id": "25-A",
+          "title": "Nhân 25 thuận tính",
+          "kind": "distinct_types",
+          "types": [
+            "25-A1",
+            "25-A2"
+          ]
+        },
+        {
+          "id": "25-B",
+          "title": "Nhân 25 với số còn lại",
+          "kind": "distinct_types",
+          "types": [
+            "25-B1",
+            "25-B2",
+            "25-B3"
+          ]
+        },
+        {
+          "id": "5-A",
+          "title": "Nhân 5 thuận tính",
+          "kind": "distinct_types",
+          "types": [
+            "5-A1"
+          ]
+        },
+        {
+          "id": "5-B",
+          "title": "Nhân 5 với số còn lại",
+          "kind": "distinct_types",
+          "types": [
+            "5-B1",
+            "5-B2",
+            "5-B3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "25",
+        "5"
+      ],
+      "contentTypes": 9,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier4/M5",
+          "targetMs": 3520
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/M5",
+          "targetMs": 2320
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "M6",
+      "track": "M",
+      "name": "2 chữ số × 1 chữ số, có nhớ",
+      "d": 3.2,
+      "example": "83 × 7",
+      "covered": true,
+      "budgetMs": 8320,
+      "strictSpeedTargetMs": 4992,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Nhân và giữ số nhớ",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 6,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier3/M6",
+          "targetMs": 4220
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/M6",
+          "targetMs": 3010
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/M6",
+          "targetMs": 2010
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "M7",
+      "track": "M",
+      "name": "12–19 × 12–19",
+      "d": 4.5,
+      "example": "18 × 17",
+      "covered": false,
+      "budgetMs": 11700,
+      "strictSpeedTargetMs": 7020
+    },
+    {
+      "id": "M8",
+      "track": "M",
+      "name": "Số gần 100",
+      "d": 5,
+      "example": "105 × 91",
+      "covered": false,
+      "budgetMs": 13000,
+      "strictSpeedTargetMs": 7800
+    },
+    {
+      "id": "M9",
+      "track": "M",
+      "name": "3 chữ số × 1 chữ số",
+      "d": 5.5,
+      "example": "867 × 6",
+      "covered": false,
+      "budgetMs": 14300,
+      "strictSpeedTargetMs": 8580
+    },
+    {
+      "id": "M10",
+      "track": "M",
+      "name": "2 chữ số × 2 chữ số tổng quát",
+      "d": 7,
+      "example": "27 × 73",
+      "covered": false,
+      "budgetMs": 18200,
+      "strictSpeedTargetMs": 10920
+    },
+    {
+      "id": "M11",
+      "track": "M",
+      "name": "2 chữ số lớn × 2 chữ số lớn",
+      "d": 8,
+      "example": "84 × 62",
+      "covered": false,
+      "budgetMs": 20800,
+      "strictSpeedTargetMs": 12480
+    },
+    {
+      "id": "M12",
+      "track": "M",
+      "name": "3 chữ số × 2 chữ số",
+      "d": 11,
+      "example": "732 × 18",
+      "covered": false,
+      "budgetMs": 28600,
+      "strictSpeedTargetMs": 17160
+    },
+    {
+      "id": "D1",
+      "track": "D",
+      "name": "Chia hết cho 2–5",
+      "d": 1.5,
+      "example": "24 ÷ 4",
+      "covered": true,
+      "budgetMs": 3900,
+      "strictSpeedTargetMs": 2340,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 2–5",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/D1",
+          "targetMs": 970
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/D1",
+          "targetMs": 980
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/D1",
+          "targetMs": 950
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/D1",
+          "targetMs": 850
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "D2",
+      "track": "D",
+      "name": "Chia hết bảng 6–9",
+      "d": 2,
+      "example": "36 ÷ 6",
+      "covered": true,
+      "budgetMs": 5200,
+      "strictSpeedTargetMs": 3120,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 6–9",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/D2",
+          "targetMs": 1260
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/D2",
+          "targetMs": 1140
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "D3",
+      "track": "D",
+      "name": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "d": 3,
+      "example": "Dư của 30 ÷ 7",
+      "covered": false,
+      "budgetMs": 7800,
+      "strictSpeedTargetMs": 4680
+    },
+    {
+      "id": "D4",
+      "track": "D",
+      "name": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "d": 3.5,
+      "example": "184 ÷ 8",
+      "covered": false,
+      "budgetMs": 9100,
+      "strictSpeedTargetMs": 5460
+    },
+    {
+      "id": "D4a",
+      "track": "D",
+      "name": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "d": 4.5,
+      "example": "532 ÷ 7",
+      "covered": false,
+      "budgetMs": 11700,
+      "strictSpeedTargetMs": 7020
+    },
+    {
+      "id": "D5",
+      "track": "D",
+      "name": "3 chữ số ÷ 1 chữ số",
+      "d": 5,
+      "example": "798 ÷ 6",
+      "covered": false,
+      "budgetMs": 13000,
+      "strictSpeedTargetMs": 7800
+    },
+    {
+      "id": "D6",
+      "track": "D",
+      "name": "3 chữ số ÷ 2 chữ số",
+      "d": 7,
+      "example": "351 ÷ 27",
+      "covered": false,
+      "budgetMs": 18200,
+      "strictSpeedTargetMs": 10920
+    },
+    {
+      "id": "D7",
+      "track": "D",
+      "name": "4 chữ số ÷ 2 chữ số",
+      "d": 9,
+      "example": "2240 ÷ 32",
+      "covered": false,
+      "budgetMs": 23400,
+      "strictSpeedTargetMs": 14040
+    },
+    {
+      "id": "P1",
+      "track": "P",
+      "name": "10%, 50% của số tròn",
+      "d": 2,
+      "example": "10% của 850",
+      "covered": true,
+      "budgetMs": 5200,
+      "strictSpeedTargetMs": 3120,
+      "learningStages": [
+        {
+          "id": "10-A",
+          "title": "Tìm 10%",
+          "kind": "distinct_types",
+          "types": [
+            "10-A1",
+            "10-A2"
+          ]
+        },
+        {
+          "id": "50-A",
+          "title": "50% thuận tính",
+          "kind": "distinct_types",
+          "types": [
+            "50-A1",
+            "50-A2"
+          ]
+        },
+        {
+          "id": "50-B",
+          "title": "50% với số còn lại",
+          "kind": "distinct_types",
+          "types": [
+            "50-B1",
+            "50-B2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "10",
+        "50"
+      ],
+      "contentTypes": 6,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/P1",
+          "targetMs": 1650
+        },
+        {
+          "scope": "sprint-mastery-v3/tier2/P1",
+          "targetMs": 1580
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "P2",
+      "track": "P",
+      "name": "25%, 75%, 20%",
+      "d": 3,
+      "example": "75% của 80",
+      "covered": true,
+      "budgetMs": 7800,
+      "strictSpeedTargetMs": 4680,
+      "learningStages": [
+        {
+          "id": "S1",
+          "title": "25% thuận tính",
+          "kind": "distinct_types",
+          "types": [
+            "S1.1",
+            "S1.2",
+            "S1.3",
+            "S1.4"
+          ]
+        },
+        {
+          "id": "S2",
+          "title": "25% với các số còn lại",
+          "kind": "distinct_types",
+          "types": [
+            "S2.1",
+            "S2.2",
+            "S2.3",
+            "S2.4"
+          ]
+        },
+        {
+          "id": "S3",
+          "title": "75% thuận tính",
+          "kind": "distinct_types",
+          "types": [
+            "S3.1",
+            "S3.2",
+            "S3.3",
+            "S3.4"
+          ]
+        },
+        {
+          "id": "S4",
+          "title": "75% với các số còn lại",
+          "kind": "distinct_types",
+          "types": [
+            "S4.1",
+            "S4.2",
+            "S4.3",
+            "S4.4",
+            "S4.5",
+            "S4.6"
+          ]
+        },
+        {
+          "id": "S5",
+          "title": "20% số tận cùng 0",
+          "kind": "distinct_types",
+          "types": [
+            "S5.1",
+            "S5.2",
+            "S5.3",
+            "S5.4",
+            "S5.5",
+            "S5.6"
+          ]
+        },
+        {
+          "id": "S6",
+          "title": "20% số tận cùng 5",
+          "kind": "distinct_types",
+          "types": [
+            "S6.1",
+            "S6.2",
+            "S6.3",
+            "S6.4",
+            "S6.5",
+            "S6.6"
+          ]
+        },
+        {
+          "id": "mixed",
+          "title": "Trộn các tỷ lệ",
+          "kind": "fixed_batch",
+          "types": []
+        }
+      ],
+      "branchIds": [
+        "25",
+        "75",
+        "20"
+      ],
+      "contentTypes": 30,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier4/P2",
+          "targetMs": 3340
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/P2",
+          "targetMs": 2310
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "P3",
+      "track": "P",
+      "name": "Phân số của một số",
+      "d": 3.5,
+      "example": "2/5 của 235",
+      "covered": true,
+      "budgetMs": 9100,
+      "strictSpeedTargetMs": 5460,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Tìm phân số của một số",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5",
+            "A6",
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 10,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier5/P3",
+          "targetMs": 3350
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "P4",
+      "track": "P",
+      "name": "5%, 15%",
+      "d": 4,
+      "example": "15% của 300",
+      "covered": false,
+      "budgetMs": 10400,
+      "strictSpeedTargetMs": 6240
+    },
+    {
+      "id": "P5",
+      "track": "P",
+      "name": "x% tuỳ ý",
+      "d": 6,
+      "example": "40% của 520",
+      "covered": false,
+      "budgetMs": 15600,
+      "strictSpeedTargetMs": 9360
+    },
+    {
+      "id": "P6",
+      "track": "P",
+      "name": "Tăng/giảm x%",
+      "d": 6,
+      "example": "60 giảm 40%",
+      "covered": false,
+      "budgetMs": 15600,
+      "strictSpeedTargetMs": 9360
+    },
+    {
+      "id": "P7",
+      "track": "P",
+      "name": "Tìm số gốc",
+      "d": 8,
+      "example": "20% của ? là 108",
+      "covered": false,
+      "budgetMs": 20800,
+      "strictSpeedTargetMs": 12480
+    },
+    {
+      "id": "S1",
+      "track": "S",
+      "name": "n², n từ 3 đến 12",
+      "d": 1.5,
+      "example": "3²",
+      "covered": true,
+      "budgetMs": 3900,
+      "strictSpeedTargetMs": 2340,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Bình phương từ 3 đến 12",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 3,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier1/S1",
+          "targetMs": 1390
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "S2",
+      "track": "S",
+      "name": "√ số chính phương ≤ 144",
+      "d": 2.5,
+      "example": "√36",
+      "covered": true,
+      "budgetMs": 6500,
+      "strictSpeedTargetMs": 3900,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Căn bậc hai của số chính phương",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "mixed",
+          "title": "Bộ trộn 8 căn bậc hai",
+          "kind": "fixed_batch",
+          "types": []
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 2,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "S3",
+      "track": "S",
+      "name": "2^k, k từ 7 đến 11",
+      "d": 3.5,
+      "example": "2⁹",
+      "covered": false,
+      "budgetMs": 9100,
+      "strictSpeedTargetMs": 5460
+    },
+    {
+      "id": "S4",
+      "track": "S",
+      "name": "n², n từ 13 đến 25",
+      "d": 4,
+      "example": "23²",
+      "covered": false,
+      "budgetMs": 10400,
+      "strictSpeedTargetMs": 6240
+    },
+    {
+      "id": "S5",
+      "track": "S",
+      "name": "n³, n từ 3 đến 10",
+      "d": 4,
+      "example": "7³",
+      "covered": false,
+      "budgetMs": 10400,
+      "strictSpeedTargetMs": 6240
+    },
+    {
+      "id": "S6",
+      "track": "S",
+      "name": "√ số chính phương ≤ 625",
+      "d": 5,
+      "example": "√196",
+      "covered": false,
+      "budgetMs": 13000,
+      "strictSpeedTargetMs": 7800
+    },
+    {
+      "id": "S7",
+      "track": "S",
+      "name": "n², n từ 26 đến 50",
+      "d": 7,
+      "example": "44²",
+      "covered": false,
+      "budgetMs": 18200,
+      "strictSpeedTargetMs": 10920
+    },
+    {
+      "id": "S8",
+      "track": "S",
+      "name": "√ số chính phương ≤ 2500",
+      "d": 7,
+      "example": "√1849",
+      "covered": false,
+      "budgetMs": 18200,
+      "strictSpeedTargetMs": 10920
+    },
+    {
+      "id": "S9",
+      "track": "S",
+      "name": "n² (51–99) và √ 4 chữ số",
+      "d": 9,
+      "example": "√5329",
+      "covered": false,
+      "budgetMs": 23400,
+      "strictSpeedTargetMs": 14040
+    },
+    {
+      "id": "X1",
+      "track": "X",
+      "name": "Tìm ẩn cộng 1 chữ số",
+      "d": 1.5,
+      "example": "9 + ? = 12",
+      "covered": true,
+      "budgetMs": 3900,
+      "strictSpeedTargetMs": 2340,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Tìm số hạng còn thiếu",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2",
+            "A3",
+            "A4"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "X2",
+      "track": "X",
+      "name": "Thứ tự phép tính",
+      "d": 3,
+      "example": "28 + 3 × 6",
+      "covered": true,
+      "budgetMs": 7800,
+      "strictSpeedTargetMs": 4680,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Phép nhân rồi phép cộng",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Phép nhân rồi phép trừ",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier3/X2",
+          "targetMs": 2710
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/X2",
+          "targetMs": 2880
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/X2",
+          "targetMs": 1820
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "X3",
+      "track": "X",
+      "name": "Tìm ẩn cộng 2 chữ số",
+      "d": 3,
+      "example": "13 + ? = 34",
+      "covered": true,
+      "budgetMs": 7800,
+      "strictSpeedTargetMs": 4680,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Tìm số thiếu, không mượn",
+          "kind": "distinct_types",
+          "types": [
+            "A1"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Tìm số thiếu, có mượn",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2",
+            "B3"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 4,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier2/X3",
+          "targetMs": 3290
+        },
+        {
+          "scope": "sprint-mastery-v3/tier3/X3",
+          "targetMs": 2870
+        },
+        {
+          "scope": "sprint-mastery-v3/tier4/X3",
+          "targetMs": 2460
+        },
+        {
+          "scope": "sprint-mastery-v3/tier5/X3",
+          "targetMs": 2280
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "X4",
+      "track": "X",
+      "name": "Tìm ẩn nhân",
+      "d": 3.5,
+      "example": "? × 7 = 154",
+      "covered": false,
+      "budgetMs": 9100,
+      "strictSpeedTargetMs": 5460
+    },
+    {
+      "id": "X5",
+      "track": "X",
+      "name": "Có ngoặc",
+      "d": 4,
+      "example": "(43 − 36) × 7",
+      "covered": true,
+      "budgetMs": 10400,
+      "strictSpeedTargetMs": 6240,
+      "learningStages": [
+        {
+          "id": "A",
+          "title": "Tính trong ngoặc, không nhớ",
+          "kind": "distinct_types",
+          "types": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Tính trong ngoặc và nhân",
+          "kind": "distinct_types",
+          "types": [
+            "B1",
+            "B2",
+            "B3",
+            "B4"
+          ]
+        }
+      ],
+      "branchIds": [
+        "main"
+      ],
+      "contentTypes": 6,
+      "contentTypesWithoutStage": [],
+      "stageTypesWithoutContent": [],
+      "speedSlots": 8,
+      "blueprintTypesOutsideContent": [],
+      "sprintBenchmarks": [
+        {
+          "scope": "sprint-mastery-v3/tier5/X5",
+          "targetMs": 3290
+        }
+      ],
+      "sampled": 20000,
+      "missing": 0,
+      "missingExamples": []
+    },
+    {
+      "id": "X5a",
+      "track": "X",
+      "name": "Có ngoặc rồi cộng/trừ thêm",
+      "d": 4.5,
+      "example": "(32 + 20) × 5 − 22",
+      "covered": false,
+      "budgetMs": 11700,
+      "strictSpeedTargetMs": 7020
+    },
+    {
+      "id": "X6",
+      "track": "X",
+      "name": "Ba phép tính",
+      "d": 6,
+      "example": "5 × 3 − 15 ÷ 3",
+      "covered": false,
+      "budgetMs": 15600,
+      "strictSpeedTargetMs": 9360
+    },
+    {
+      "id": "X7",
+      "track": "X",
+      "name": "Hiệu hai bình phương",
+      "d": 6.5,
+      "example": "73 × 67",
+      "covered": false,
+      "budgetMs": 16900,
+      "strictSpeedTargetMs": 10140
+    },
+    {
+      "id": "X8",
+      "track": "X",
+      "name": "Hỗn hợp luỹ thừa/căn",
+      "d": 7,
+      "example": "9² − √64",
+      "covered": false,
+      "budgetMs": 18200,
+      "strictSpeedTargetMs": 10920
+    },
+    {
+      "id": "X9",
+      "track": "X",
+      "name": "Nhiều tầng",
+      "d": 9.5,
+      "example": "(√169 + 3) × 7",
+      "covered": false,
+      "budgetMs": 24700,
+      "strictSpeedTargetMs": 14820
+    },
+    {
+      "id": "T1",
+      "track": "T",
+      "name": "Chuỗi hai tầng",
+      "d": 12,
+      "example": "44² − 19 × 28",
+      "covered": false,
+      "budgetMs": 31200,
+      "strictSpeedTargetMs": 18720
+    }
+  ],
+  "caveats": [
+    "The full skill catalog is potential engine content, not evidence every skill appears in a normal 60-second play.",
+    "20,000 seeded generated questions per covered skill check compatibility, not exhaustive coverage of all possible random sequences.",
+    "S2 practice includes sqrt(169), beyond the current game S2 generator.",
+    "Eight slots represent content strata; one batch does not test all 146 types.",
+    "Sprint speed configurations are not Blitz configurations or a proof of learning benefit."
+  ],
+  "c8Example": {
+    "budgetMs": 10400,
+    "targetMs": 6240,
+    "sameCombo": 5,
+    "slowMs": 7000,
+    "fasterMs": 5000,
+    "slowPoints": 104,
+    "fasterPoints": 131
+  }
+}

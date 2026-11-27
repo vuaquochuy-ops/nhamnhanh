@@ -1,0 +1,104 @@
+{
+  "atVN": "2026-11-03T22:54:59.736006+07:00",
+  "assets": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 3550,
+      "sha256": "58ca0a4b4fd12251f9529a05437151d83aaca28804f2db1108d9713ad4f8e60d",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "status": 200,
+      "bytes": 484,
+      "sha256": "a0a2701faaf3bd16e5d5dbdea7fbb4be472807fa7312cdb2e7e9e1d582625350",
+      "type": "application/manifest+json; charset=utf-8"
+    },
+    {
+      "path": "/manifest-ios.webmanifest",
+      "status": 200,
+      "bytes": 449,
+      "sha256": "c49c36bbf6411c8266ffced00163dcfa61de25818e30e613c3fe40475be324b4",
+      "type": "application/manifest+json; charset=utf-8"
+    },
+    {
+      "path": "/apple-touch-icon.png",
+      "status": 200,
+      "bytes": 17503,
+      "sha256": "31d2baa20e86a9ec25d7337fd9c10b3342651a450b220dd89cc8588c1cd1bfe7",
+      "type": "image/png"
+    },
+    {
+      "path": "/icon-192.png",
+      "status": 200,
+      "bytes": 18706,
+      "sha256": "dd4cd62e932257e9547ab65ef747a6a98a5905b564e50ca720ac53a224613a2f",
+      "type": "image/png"
+    },
+    {
+      "path": "/icon-512.png",
+      "status": 200,
+      "bytes": 51946,
+      "sha256": "68fe3a8e05bd86901046ac9e9cedfe070afb0298217827849aedebd4638f03dd",
+      "type": "image/png"
+    },
+    {
+      "path": "/homescreen-sw.js",
+      "status": 200,
+      "bytes": 317,
+      "sha256": "7b382ff466c8a0b77d5b2b0b27758b26e87158a49433ca16f5d3698e0ed5719e",
+      "type": "application/javascript; charset=utf-8"
+    },
+    {
+      "path": "/privacy.html",
+      "status": 200,
+      "bytes": 8852,
+      "sha256": "2da8b1d1c104192b4a2aece90da2bf9f05397b02918799a66ccdae16544d1f17",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/privacy.en.html",
+      "status": 200,
+      "bytes": 7046,
+      "sha256": "6c8136b05ddbf8b9c018883677fdabfea8b5f296a0138a14e417c88c06a46dc9",
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/_expo/static/js/web/index-d119381eefa10a0b8cd2f0a466f52ad3.js",
+      "status": 200,
+      "bytes": 5080647,
+      "sha256": "5d2521fc823915f5e854c2ef9042123fe191ca4e2168f586765f334fa8e381d9",
+      "version": false,
+      "matchesLocalExport": false
+    },
+    {
+      "path": "www.nhamnhanh.com/",
+      "status": 200,
+      "finalUrl": "https://nham-nhanh.vercel.app/"
+    }
+  ],
+  "health": {
+    "status": 200,
+    "environment": "production",
+    "ready": true,
+    "writable": true,
+    "error": null,
+    "freeBytes": 1478340608,
+    "backup": {
+      "lastSuccessAt": 1793697326165,
+      "bytes": 647304654,
+      "file": "nham-backup-20261103T091310509Z.sqlite.gz"
+    },
+    "reports": {
+      "active": true,
+      "cachedSnapshots": 0,
+      "lastCompletedAt": 1793706170376,
+      "lastDurationMs": 246174,
+      "lastFailureAt": null,
+      "discardedJobs": 10,
+      "lastDiscardedAt": 1793721062684
+    },
+    "versusRules": "vs6"
+  }
+}

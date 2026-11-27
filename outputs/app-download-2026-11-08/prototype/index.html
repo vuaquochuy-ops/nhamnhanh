@@ -1,0 +1,314 @@
+<title>Tải app thay icon</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap">
+<style>
+/* Layout: điện thoại bên trái, ghi chú bên phải (xếp dọc trên điện thoại). Bảng màu cố định theo game (một giao diện sáng, cố ý không có dark). */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3; --ink:#1C2A4A; --inkSoft:#5B6B8C;
+  --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF; --desk:#E2E8F0;
+  --sys:#F2F2F7; --sysLine:#D1D1D6; --sysText:#111111; --sysSoft:#6E6E73; --sysBlue:#0A66D8; --gBlue:#0B57D0;
+  --newBg:#DDF3EA; --newFg:#11624C; --gone:#FBE3E1; --goneFg:#9B2620; --warnBg:#FFF6D6; --warnFg:#6B5300;
+  --scrim:rgba(17,24,39,.42); --bezel:#111827; --glass:rgba(255,255,255,.85);
+  --font:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --sysfont:-apple-system,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--desk);color:var(--ink);font-family:var(--font);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.top{max-width:1080px;margin:0 auto 14px}
+h1{font-size:22px;font-weight:900;margin:0 0 4px;text-wrap:balance}
+.sub{color:var(--inkSoft);font-size:14px;line-height:21px;margin:0;max-width:70ch}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:820px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.ctl{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.ctl .lbl{font-size:12px;font-weight:800;color:var(--inkSoft);min-width:70px}
+.ctl button{font:inherit;font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--gridMajor);background:var(--white);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ctl button.ver[aria-pressed="true"][data-v="new"]{background:var(--tick);border-color:var(--tick);color:#fff}
+button:focus-visible{outline:3px solid var(--sysBlue);outline-offset:2px}
+.nav{display:flex;gap:8px;align-items:center;margin:12px 0}
+.nav button{font:inherit;font-weight:800;font-size:14px;border-radius:10px;border:2px solid var(--ink);background:var(--white);color:var(--ink);padding:7px 12px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav .count{font-size:13px;color:var(--inkSoft);font-weight:700;font-variant-numeric:tabular-nums}
+.dots{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px}
+.dots button{font:700 12px var(--font);border:1px solid var(--gridMajor);background:var(--white);color:var(--inkSoft);border-radius:8px;padding:5px 8px;cursor:pointer;text-align:left}
+.dots button[aria-current="true"]{border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.notes{background:var(--white);border:1px solid var(--gridMajor);border-radius:14px;padding:16px 18px;min-width:0}
+.notes h2{margin:0 0 6px;font-size:18px;font-weight:900;line-height:24px;text-wrap:balance}
+.notes ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:21px;display:flex;flex-direction:column;gap:6px}
+.tag{display:inline-block;font:800 11px var(--font);letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:5px;margin-right:6px}
+.tag.new{background:var(--newBg);color:var(--newFg)}.tag.gone{background:var(--gone);color:var(--goneFg)}.tag.same{background:var(--sys);color:var(--sysSoft)}.tag.ask{background:var(--warnBg);color:var(--warnFg)}
+.who{font-size:12px;color:var(--inkSoft);font-weight:700}
+
+.device{width:100%;max-width:360px;aspect-ratio:9/19;max-height:760px;border-radius:44px;background:var(--bezel);padding:10px;position:relative}
+.screen{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.sb{flex:none;height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font:600 14px var(--sysfont);color:var(--sysText);position:relative;z-index:3;background:inherit}
+.sb.dark{color:#fff}
+.island{position:absolute;left:50%;top:9px;transform:translateX(-50%);width:96px;height:28px;border-radius:16px;background:#000}
+.homebar{position:absolute;left:50%;bottom:7px;transform:translateX(-50%);width:120px;height:5px;border-radius:3px;background:#111;opacity:.75;z-index:9}
+.homebar.light{background:#fff}
+.owner{position:absolute;top:13px;left:calc(50% + 54px);z-index:20;font:800 10px var(--font);letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:5px}
+.owner.game{background:var(--hl);color:var(--ink)}.owner.sys{background:#111;color:#fff}
+
+.gp{flex:1;position:relative;overflow:hidden;background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.gc{padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.brand{display:flex;justify-content:space-between;align-items:center}
+.brand b{font-size:20px;font-weight:900}
+.chip{font:800 12px var(--font);background:var(--white);border:1.5px solid var(--ink);border-radius:999px;padding:5px 10px;color:var(--ink)}
+.mode{background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:11px 12px;font-weight:800;display:flex;justify-content:space-between;font-size:15px}
+.mode small{font-weight:700;color:var(--inkSoft)}
+.res{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:10px}
+.res .m{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--inkSoft)}
+.res .t{font-size:56px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.pill{background:var(--hl);font-weight:800;padding:3px 10px;border-radius:6px;font-size:14px;transform:rotate(-2deg)}
+.ychip{background:var(--hl);border:2px solid var(--ink);border-radius:999px;padding:8px 12px;font:800 13.5px var(--font);text-align:center;align-self:center}
+.card{background:var(--white);border:1px solid var(--gridMajor);border-radius:14px;padding:12px;display:flex;gap:10px;align-items:center}
+.card.ok{border:2px solid var(--tick);flex-direction:column;align-items:stretch}
+.card .tt{font-size:15px;font-weight:800;line-height:20px}.card .ss{font-size:12.5px;color:var(--inkSoft);font-weight:700}
+.card .x{margin-left:auto;font-weight:800;color:var(--inkSoft);font-size:16px}
+.btn{background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:12px;font:800 15px var(--font);width:100%;text-align:center}
+.btn.ghost{background:var(--white);color:var(--ink);border:2px solid var(--ink)}
+.quiet{font:700 14px var(--font);color:var(--inkSoft);text-align:center;padding:6px}
+.link{font:700 13.5px var(--font);color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-align:center;padding:2px}
+.gscrim{position:absolute;inset:0;background:var(--scrim);display:flex;flex-direction:column;justify-content:flex-end;z-index:5}
+.gsheet{background:var(--paper);border-radius:20px 20px 0 0;padding:12px 16px 26px;display:flex;flex-direction:column;gap:10px}
+.grab{width:36px;height:5px;border-radius:3px;background:var(--gridMajor);align-self:center}
+.gsheet h3{margin:0;font-size:19px;line-height:25px;font-weight:900;text-wrap:balance}
+.hd{display:flex;gap:12px;align-items:center}
+.ic{border-radius:22%;display:block;flex:none}
+.pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:19px;font-weight:700}
+.pts li{display:flex;gap:8px}.pts li::before{content:"✓";color:var(--tick);font-weight:900}
+.info{font-size:12.5px;line-height:18px;border-radius:10px;padding:8px 10px;font-weight:700}
+.info.warn{background:var(--warnBg);color:var(--warnFg)}.info.ok{background:var(--newBg);color:var(--newFg)}
+.nb{display:flex;justify-content:center;align-items:center;gap:14px;background:#3D5A80;border-radius:14px;padding:12px;font:11px var(--sysfont);color:#fff}
+.nb span{display:flex;flex-direction:column;align-items:center;gap:5px}
+.nb .tk{width:52px;height:52px;border-radius:12px;background:#111;color:#fff;display:grid;place-items:center;font-style:normal;font-size:24px}
+.nb .plus{font:900 20px var(--font);color:var(--hl)}
+.lead{margin:2px 0 0;font-size:14.5px;line-height:21px;font-weight:700}
+.vip{flex:none;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);padding:8px 12px;font-family:var(--font);position:relative;z-index:3}
+.vip .x{color:var(--gridMajor);font-size:14px;font-weight:800}.vip b{display:block;font-size:14px;font-weight:900}.vip small{display:block;font-size:11.5px;color:var(--gridMajor);font-weight:700}
+.vip .go{margin-left:auto;background:var(--hl);color:var(--ink);font-weight:900;border-radius:999px;padding:6px 16px;font-size:13.5px}
+.rh{padding:0 16px;display:flex;flex-direction:column}
+.rh .nav{display:flex;align-items:center;gap:8px;height:52px;font-weight:800;font-size:13.5px;color:var(--inkSoft)}
+.rh .nav .kb{margin-left:auto;background:var(--hl);border:2px solid var(--ink);border-radius:10px;padding:4px 8px;text-align:center;color:var(--ink);font-size:11.5px;line-height:14px}
+.rh .ttl{font-size:34px;font-weight:900;letter-spacing:-.02em;line-height:40px;margin-top:6px}
+.rh .sum{color:var(--red);font-weight:800;font-size:20px;transform:rotate(-2deg);transform-origin:left;margin:2px 0 14px}
+.rh .sec{color:var(--inkSoft);font-weight:700;font-size:13.5px;margin-bottom:8px}
+.rh .burn{background:var(--hl);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:12px;font-weight:900;font-size:22px}
+.rh .burn small{display:block;font-weight:600;font-size:12px;color:var(--inkSoft)}
+.rh .row{border-bottom:2px solid var(--ink);padding:12px 0;font-weight:900;font-size:22px}
+.rh .row small{display:block;font-weight:600;font-size:12px;color:var(--inkSoft)}
+.k1{display:flex;align-items:center;gap:10px;border:1.5px solid var(--ink);background:var(--white);border-radius:14px;padding:9px 10px;margin:0 0 14px}
+.k1 b{display:block;font-size:13.5px;font-weight:800;line-height:18px}.k1 small{display:block;font-size:12px;color:var(--inkSoft);font-weight:600}
+.k1 .go{margin-left:auto;background:var(--hl);border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;font-weight:800;font-size:12.5px}
+.k1 .x,.k2 .x{color:var(--inkSoft);font-size:14px;padding:0 2px}
+.k2{display:flex;align-items:center;gap:8px;background:var(--hl);border-bottom:2px solid var(--ink);padding:7px 16px;font-weight:800;font-size:13px}
+.k2 .go{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+.k3{font-weight:800;font-size:13.5px;margin:-6px 0 14px;display:inline-flex;gap:6px;align-items:center}
+.k3 span.m{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 2px}
+.fine{margin:0;font-size:12.5px;line-height:17px;color:var(--inkSoft);font-weight:700}
+.step{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px;font-weight:700}
+.num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--hl);font-weight:900;font-size:13px;display:grid;place-items:center}
+
+.iab{flex:none;height:44px;background:#fff;border-bottom:1px solid #e5e5e5;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font:600 13px var(--sysfont);color:#111}
+.iab .dom{display:flex;flex-direction:column;align-items:center;line-height:15px}.iab .dom small{color:#888;font-weight:400}
+.sbtn{font-size:20px;width:36px;height:36px;display:grid;place-items:center;border-radius:10px}
+.sbtn.hot{background:var(--hl);outline:2px solid var(--ink)}
+.sysScrim{position:absolute;inset:0;background:rgba(0,0,0,.32);z-index:5}
+.sysSheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;padding:10px 0 28px;font:15px var(--sysfont);color:#111;z-index:6}
+.sysSheet .row{padding:13px 18px;display:flex;justify-content:space-between}
+.sysSheet .row.hot{background:#FFF6C2;font-weight:700}
+.sf26{flex:none;height:86px;padding:6px 10px 34px;display:flex;align-items:center;gap:8px;position:relative;z-index:4;background:var(--paper)}
+.sf26 .pa{flex:1;height:44px;border-radius:22px;background:var(--glass);box-shadow:0 2px 10px rgba(0,0,0,.12);display:grid;place-items:center;font:13px var(--sysfont);color:#333}
+.sf26 .rd{width:44px;height:44px;border-radius:22px;background:var(--glass);box-shadow:0 2px 10px rgba(0,0,0,.12);display:grid;place-items:center;font:18px var(--sysfont);color:#111}
+.sab{flex:none;display:flex;align-items:center;gap:9px;background:#F7F7F9;border-bottom:1px solid var(--sysLine);padding:8px 12px;font:12px var(--sysfont);color:#111;position:relative;z-index:3}
+.sab .x{color:#8e8e93;font-size:15px}.sab b{font-size:13.5px;display:block}.sab small{display:block;color:var(--sysSoft);font-size:11.5px;line-height:15px}
+.sab .get{margin-left:auto;background:#E5E5EA;color:var(--sysBlue);font-weight:700;border-radius:14px;padding:5px 14px;font-size:13px}
+.hot-ring{outline:3px solid var(--tick);outline-offset:-3px}
+.as{flex:1;background:#fff;font-family:var(--sysfont);color:#111;padding:6px 16px;display:flex;flex-direction:column;gap:14px}
+.as .bk{color:var(--sysBlue);font-size:15px}
+.as .row{display:flex;gap:14px;align-items:center}
+.as h4{margin:0;font-size:20px}.as .s{color:var(--sysSoft);font-size:13px}
+.as .get{background:var(--sysBlue);color:#fff;font-weight:700;border-radius:16px;padding:6px 20px;font-size:14px;display:inline-block;margin-top:8px}
+.as .meta{display:flex;justify-content:space-between;border-top:1px solid var(--sysLine);border-bottom:1px solid var(--sysLine);padding:10px 0;font-size:11px;color:var(--sysSoft);text-align:center}
+.as .meta b{display:block;font-size:15px;color:#555}
+.as .shots{display:flex;gap:8px}
+.as .shots div{flex:1;aspect-ratio:9/17;border-radius:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:12px 12px;border:1px solid var(--sysLine);display:grid;place-items:center;font:900 22px var(--font);color:var(--ink)}
+.hs{flex:1;background:#3D5A80;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px;padding:18px 16px;align-content:start}
+.hs span{display:flex;flex-direction:column;align-items:center;gap:5px;font:11px var(--sysfont);color:#fff}
+.hs i{width:56px;height:56px;border-radius:14px;background:rgba(255,255,255,.28);display:block}
+.hs .me img{outline:3px solid var(--hl);outline-offset:2px}
+.acc{display:flex;flex-direction:column;gap:10px}
+.accRow{background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:11px 12px;display:flex;gap:10px;align-items:center;font-weight:800;font-size:15px}
+.accRow small{display:block;font-size:12px;color:var(--inkSoft);font-weight:700}
+.small-line{font:700 13px var(--font);color:var(--ink);text-align:center;border-top:1px dashed var(--gridMajor);padding-top:10px}
+.crTop{flex:none;height:52px;background:#fff;display:flex;align-items:center;gap:8px;padding:0 10px;border-bottom:1px solid #e3e3e3;font:13px var(--sysfont);color:#333}
+.crTop .u{flex:1;background:#F1F3F4;border-radius:20px;height:36px;display:flex;align-items:center;padding:0 12px}
+.crSheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:22px 22px 0 0;padding:18px 18px 34px;z-index:6;font:14px var(--sysfont);color:#202124;display:flex;flex-direction:column;gap:14px}
+.crSheet .acts{display:flex;justify-content:flex-end;gap:10px}.crSheet .acts span{padding:9px 18px;border-radius:20px;font-weight:600}.crSheet .acts .pri{background:var(--gBlue);color:#fff}
+@media (prefers-reduced-motion:no-preference){.gsheet,.sysSheet,.crSheet{animation:up .28s ease-out}@keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}}
+</style>
+
+<div class="top">
+  <h1>Bỏ "thêm icon", thay bằng "tải app" · Đợt 1</h1>
+  <p class="sub">Cập nhật 08/11 chiều: nhóm iPhone · Safari theo phương án 1 (bỏ dải Apple; dải dáng Apple tự vẽ chỉ ở Home, bấm Tải mở thẳng App Store; không nút ở màn kết quả; đã lên staging `33f1848`). Prototype để so luồng hiện tại với đợt 1. Chọn nhóm người chơi và bản, rồi bấm Tiếp để đi từng màn (hoặc dùng phím ← →). Chỉ là bản xem, chưa code. Nhãn góc trên màn hình cho biết ai vẽ màn đó: GAME là mình làm, APPLE/THREADS/CHROME là màn của hệ thống.</p>
+</div>
+<div class="wrap">
+  <div>
+    <div class="ctl" role="group" aria-label="Nhóm người chơi"><span class="lbl">Nhóm</span>
+      <button data-s="A">iPhone · từ Threads</button><button data-s="B">iPhone · Safari</button><button data-s="C">Đã có icon</button><button data-s="D">Android</button><button data-s="H">Dải ở Home</button></div>
+    <div class="ctl" role="group" aria-label="Phiên bản"><span class="lbl">Bản</span>
+      <button class="ver" data-v="now">Hiện tại</button><button class="ver" data-v="new">Đợt 1</button></div>
+    <div class="ctl" role="group" aria-label="Người chơi"><span class="lbl">Người chơi</span>
+      <button data-u="guest">Khách</button><button data-u="user">Đã đăng nhập</button></div>
+    <div class="device"><div class="screen" id="screen"></div></div>
+  </div>
+  <div>
+    <div class="nav"><button id="prev">← Trước</button><button id="next">Tiếp →</button><span class="count" id="count"></span></div>
+    <div class="dots" id="dots"></div>
+    <div class="notes" id="notes" aria-live="polite"></div>
+  </div>
+</div>
+
+<script>
+const ICON='data:image/png;base64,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';
+const PB='37,29s';
+let st={s:'A',v:'new',u:'guest',i:0};
+try{const s=JSON.parse(localStorage.getItem('dl-proto')||'null');if(s)st={...st,...s,i:0};}catch(e){}
+const img=n=>`<img class="ic" src="${ICON}" width="${n}" height="${n}" alt="">`;
+const sb=(d)=>`<div class="sb${d?' dark':''}"><span>9:41</span><div class="island"></div><span>●●● 100</span></div>`;
+const owner=o=>`<div class="owner ${o==='GAME'?'game':'sys'}">${o}</div>`;
+const iab=()=>`<div class="iab"><span class="sbtn">✕</span><div class="dom">nhamnhanh.com<small>Threads</small></div><span class="sbtn">⋯</span></div>`;
+const iabHot=()=>`<div class="iab"><span class="sbtn">✕</span><div class="dom">nhamnhanh.com<small>Threads</small></div><span class="sbtn hot">⋯</span></div>`;
+const sf=()=>`<div class="sf26"><div class="rd">‹</div><div class="pa">nhamnhanh.com</div><div class="rd">⋯</div></div>`;
+const sab=(open)=>`<div class="sab"><span class="x">✕</span>${img(40)}<div><b>Nhẩm Nhanh</b><small>Toán nhẩm tốc độ</small><small>${open?'Mở trong ứng dụng':'Miễn phí · App Store'}</small></div><span class="get">${open?'Mở':'Xem'}</span></div>`;
+const gp=(inner,over='')=>`<div class="gp"><div class="gc">${inner}</div>${over}</div>`;
+const modes=`<div class="mode">Nước Rút<small>20 câu</small></div><div class="mode">Cháy Não<small>3 mạng</small></div><div class="mode">Leo Tháp<small>Tầng 1</small></div><div class="mode">Cùng bạn<small>1v1 · Đua nhóm</small></div>`;
+const home=(card='',acc='Tài khoản')=>gp(`<div class="brand"><b>Nhẩm Nhanh</b><span class="chip">${acc}</span></div>${card}${modes}`);
+const result=(chip='',over='',n=1)=>gp(`<div class="res"><span class="m">Nước Rút · ván ${n}</span><span class="t">${PB}</span><span class="pill">Kỷ lục mới!</span></div>${chip}<div class="btn">Chơi lại</div><div class="quiet">Về màn hình chính</div>`,over);
+const sheet=h=>`<div class="gscrim"><div class="gsheet"><div class="grab"></div>${h}</div></div>`;
+const user=()=>st.u==='user';
+const dlSheet=(late)=>sheet(`<div class="hd">${img(54)}<div><h3>Bớt lướt, thêm nhẩm</h3><p class="lead">Tải app, để ngay cạnh TikTok.</p></div></div>
+<p class="fine">${user()?'Đăng nhập trong app là có lại kỷ lục.':'Kỷ lục trên web không theo sang app. <u style="color:var(--ink)">Tạo tài khoản</u> để giữ.'}</p>
+<div class="btn">Tải app miễn phí</div>
+<div class="quiet">${late||'Để sau, chơi tiếp ở đây'}</div>`);
+const escSheet=()=>sheet(`<h3>Chơi trên Safari để giữ kỷ lục ${PB}</h3>
+<div class="step"><span class="num">1</span><span>Bấm ⋯ ở góc trên bên phải</span></div>
+<div class="step"><span class="num">2</span><span>Chọn “Mở trong trình duyệt”</span></div>
+<div class="quiet">Để sau, chơi tiếp ở đây</div>`);
+const hsGuide=()=>sheet(`<h3>Thêm vào màn hình chính</h3>
+<div class="step"><span class="num">1</span><span>Bấm ⋯ ở thanh dưới</span></div>
+<div class="step"><span class="num">2</span><span>Chọn Chia sẻ, rồi Xem thêm</span></div>
+<div class="step"><span class="num">3</span><span>Chọn Thêm vào MH chính, rồi bấm Thêm</span></div>
+<div class="quiet">Đóng</div>`);
+const c3=()=>sheet(`<div class="hd">${img(54)}<h3>Lưu Nhẩm Nhanh ra màn hình chính</h3></div><div class="btn">Xem cách thêm · 10 giây</div><div class="quiet">Để sau</div>`);
+const c4=`<div class="card">${img(36)}<div><div class="tt">Lưu ra màn hình chính</div><div class="ss">Mở 1 chạm như app</div></div><span class="x">✕</span></div>`;
+const welcome=`<div class="card ok"><div class="tt">Chào lại! Kỷ lục ${PB} vẫn còn</div><div class="ss">Tự ẩn sau 10 giây</div></div>`;
+const account=(entry)=>gp(`<div class="brand"><b>← Tài khoản</b></div><div class="acc">
+${user()?'<div class="accRow">huy<small style="margin-left:auto">Đã đăng nhập</small></div>':'<div class="accRow"><div>Đang chơi khách<small>Đăng nhập để giữ kỷ lục trên mọi máy</small></div></div><div class="btn">Đăng nhập</div>'}
+<div class="accRow">Ngôn ngữ<small style="margin-left:auto">Tiếng Việt</small></div>
+${entry}</div>`);
+const appStore=()=>`<div class="as"><span class="bk">‹ Quay lại</span><div class="row">${img(96)}<div><h4>Nhẩm Nhanh</h4><div class="s">Toán nhẩm tốc độ</div><span class="get">Nhận</span></div></div>
+<div class="meta"><span><b>4+</b>Tuổi</span><span><b>Giáo dục</b>Thể loại</span><span><b>VI</b>Ngôn ngữ</span></div>
+<div class="shots"><div>12×8</div><div>47+38</div><div>√169</div></div></div>`;
+const homescreen=()=>`<div class="hs"><span><i></i>Ảnh</span><span><i></i>Lịch</span><span><i></i>Threads</span><span><i></i>Zalo</span><span class="me">${img(56)}Nhẩm Nhanh</span><span><i></i>Safari</span><span><i></i>Nhạc</span><span><i></i>Cài đặt</span></div>`;
+const threadsMenu=()=>`<div class="sysScrim"></div><div class="sysSheet"><div class="row hot">Mở trong trình duyệt <span>↗</span></div><div class="row">Sao chép liên kết</div><div class="row">Chia sẻ qua…</div><div class="row">Báo cáo</div></div>`;
+const vipBar=()=>`<div class="vip"><span class="x">✕</span>${img(34)}<div><b>Lên đời bản app cho “víp”</b><small>Giao diện xịn hơn, mượt hơn web</small></div><span class="go">Tải</span></div>`;
+const play=(banner)=>gp(`<div style="display:flex;justify-content:space-between;font-weight:800;font-size:13px"><span>Kết thúc</span><span>Câu 7/20</span><span>0:18.40</span></div><div style="height:6px;border-radius:3px;background:var(--gridMajor)"><div style="width:62%;height:100%;border-radius:3px;background:var(--tick)"></div></div><div style="text-align:center;font-weight:900;font-size:${banner?42:56}px;padding:${banner?'10px 0 4px':'34px 0 10px'};font-variant-numeric:tabular-nums">47 × 8</div><div style="text-align:center;font-size:${banner?30:40}px;font-weight:900;color:var(--inkSoft)">= _</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:${banner?6:8}px;margin-top:${banner?6:14}px">${['7','8','9','4','5','6','1','2','3','Xoá','0','⌫'].map(k=>`<div style="background:var(--white);border:2px solid var(--ink);border-radius:10px;text-align:center;font-weight:800;font-size:${banner?17:20}px;padding:${banner?8:12}px 0">${k}</div>`).join('')}</div>`);
+const homeBarA=()=>`<div class="sab"><span class="x">✕</span>${img(40)}<div><b>Nhẩm Nhanh</b><small>Bớt lướt, thêm nhẩm</small><small>Miễn phí · App Store</small></div><span class="get">Tải</span></div>`;
+const homeBarB=()=>`<div style="padding:10px 12px 0;background:var(--paper)">${vipBar().replace('class="vip"','class="vip" style="border-radius:14px"')}</div>`;
+const rhome=({top='',under=''}={})=>gp(`${top}<div class="rh"><div class="nav"><span>Đăng nhập</span><span style="margin-left:auto">Bảng xếp hạng</span><span class="kb" style="margin-left:6px">Đổi bàn phím<br>123 ↔ 789</span></div><div class="ttl">Nhẩm Nhanh</div><div class="sum">7 × 8 = 56</div>${under}<div class="sec">Chơi một mình</div><div class="burn">Cháy Não<small>60 giây cháy hết mình!</small></div><div class="row">Nước Rút<small>20 câu khó dần, nhẩm nhanh về đích!</small></div><div class="row">Leo Tới Nóc<small>3 tim, leo tầng hạ trùm.</small></div></div>`).replace('<div class="gc">','<div class="gc" style="padding:0;gap:0">');
+const k1=`<div class="k1">${img(34)}<div><b>Tải app Nhẩm Nhanh</b><small>Bớt lướt, thêm nhẩm</small></div><span class="go">Tải</span><span class="x">✕</span></div>`;
+const k2=`<div class="k2">${img(22)}<span>Có app rồi · Bớt lướt, thêm nhẩm</span><span class="go">Tải ›</span><span class="x">✕</span></div>`;
+const k3=`<div class="k3">📱 <span class="m">Tải app, bớt lướt thêm nhẩm</span> ›</div>`;
+const stagingNow=`<div style="padding:8px 16px 0">${`<div class="sab" style="border:1px solid #D1D1D6;border-radius:14px">`+sab(false).slice('<div class="sab">'.length).replace('Toán nhẩm tốc độ','Bớt lướt, thêm nhẩm').replace('>Xem<','>Tải<')}</div>`;
+const yNow=`<div class="ychip">🔒 Chơi trên Safari để giữ kỷ lục</div>`;
+const yNew=`<div class="ychip">📱 Tải app Nhẩm Nhanh</div>`;
+
+const S={
+A:{name:'iPhone · mở link trong Threads / Facebook / Zalo',
+now:[
+ {t:'Kết quả ván 1: mời sang Safari',o:'GAME',v:()=>sb()+iab()+result(yNow,escSheet()),tag:'same',n:['Popup tự bật sau ván đầu, ở trong trình duyệt của Threads.','Người chơi phải tự tìm nút ⋯ của Threads. Nhiều người không tìm ra.','“Để sau” 1 lần thì popup thôi bật, nút vàng ở màn kết quả vẫn còn.']},
+ {t:'Bấm ⋯ → Mở trong trình duyệt',o:'THREADS',v:()=>sb()+iabHot()+result()+threadsMenu(),tag:'same',n:['Menu này do Threads vẽ, mình không điều khiển được.','Bước dễ rơi nhất. Khoảng 30% lượt tạo link chuyển từng bị lỗi (đã sửa một phần ngày 06/11).']},
+ {t:'Sang Safari, kỷ lục đi theo',o:'GAME',v:()=>sb()+result('',`<div style="position:absolute;left:16px;right:16px;top:12px;z-index:4" class="card ok"><div class="tt">Đã chuyển kỷ lục ${PB} sang Safari</div></div>`)+sf(),tag:'same',n:['Kỷ lục khách được mang sang bằng mã dùng 1 lần.','Người đã đăng nhập: tự đăng nhập luôn nếu trong 10 phút.']},
+ {t:'Từ ván 2: thẻ “Lưu ra màn hình chính”',o:'GAME',v:()=>sb()+home(c4)+sf(),tag:'same',n:['Người đi từ Threads sang không thấy popup thêm icon, chỉ thấy thẻ này ở Home.']},
+ {t:'Hướng dẫn 3 bước thêm icon',o:'GAME',v:()=>sb()+home(c4,'Tài khoản')+hsGuide().replace('class="gscrim"','class="gscrim" style="bottom:86px"')+sf(),tag:'same',n:['Safari 26 phải bấm thêm “Xem thêm” mới thấy mục Thêm vào MH chính.','Trang tự tải lại 1 lần để icon mang đúng mã kỷ lục.']},
+ {t:'Icon trên màn hình chính',o:'APPLE',v:()=>sb(true)+homescreen(),tag:'same',n:['Mở icon thì vào game toàn màn hình, thẻ “Chào lại” báo kỷ lục còn.','Tổng cộng: 2 lần chuyển (Threads → Safari → icon), khoảng 7–8 thao tác.']}
+],
+new:[
+ {t:'Kết quả ván 1: mời tải app',o:'GAME',v:()=>sb()+iab()+result(yNew,dlSheet()),tag:'new',n:['Thay popup “Chơi trên Safari”. Cùng chỗ, cùng lúc hiện (sau ván đầu), vẫn tính là popup duy nhất của lần chơi.','Bấm nút là sang thẳng App Store, không cần tìm nút ⋯.','Chữ bản 3 (Huy chọn thử): tiêu đề “Bớt lướt, thêm nhẩm”, một câu, một dòng nhỏ. Không khung cảnh báo, không link lưu tài khoản.','Dòng nhỏ đổi theo người chơi: khách thấy “Kỷ lục trên web không theo sang app. Tạo tài khoản để giữ.” (“Tạo tài khoản” là link mở form tạo tài khoản, tạo xong kỷ lục vào tài khoản, rồi quay lại popup), người đã đăng nhập thấy “Đăng nhập trong app là có lại kỷ lục.” Đổi nút “Người chơi” ở trên để xem.']},
+ {t:'Nếu bấm “Để sau”',o:'GAME',v:()=>sb()+iab()+result(yNew),tag:'new',n:['Giống luật hiện tại: “Để sau” 1 lần thì popup thôi bật.','Nút vàng ở màn kết quả đổi chữ thành “Tải app Nhẩm Nhanh”, luôn còn để tự bấm.']},
+ {t:'App Store',o:'APPLE',v:()=>sb()+appStore(),tag:'new',n:['Màn của Apple. Link có gắn nhãn nguồn (ví dụ web_inapp_popup) để App Store Connect đếm lượt tải từ web.','Cần thử máy thật: link App Store bấm trong Threads, Facebook, Zalo có mở được không.']},
+ {t:'Mở app lần đầu',o:'GAME',v:()=>sb()+home('',user()?'Đăng nhập':'Đăng nhập'),tag:'new',n:['Đợt 1 không đổi gì trong app. App mở như người mới.',user()?'Người đã đăng nhập: đăng nhập lại là có đủ kỷ lục, bậc, lịch sử.':'Khách: bắt đầu lại từ đầu, mất kỷ lục 1 ván. Đợt 2 (cần bản app mới) mới mang được kỷ lục khách sang.','Tổng cộng: 1 lần chuyển, khoảng 3 thao tác.']},
+ {t:'Dự phòng: app nào chặn App Store',o:'GAME',v:()=>sb()+iab()+result(yNow,escSheet()),tag:'ask',n:['Chỉ dùng nếu thử máy thật thấy một app (Threads/Facebook/Zalo…) không mở được App Store.','Riêng app đó giữ luồng Safari cũ như hiện tại.']}
+]},
+B:{name:'iPhone · mở thẳng bằng Safari',
+now:[
+ {t:'Sau ván 2: popup lưu ra màn hình chính',o:'GAME',v:()=>sb()+result('',c3(),2)+sf(),tag:'same',n:['Tối đa 1 lần cả đời trình duyệt.']},
+ {t:'Home: thẻ “Lưu ra màn hình chính”',o:'GAME',v:()=>sb()+home(c4)+sf(),tag:'same',n:['Hiện từ ván solo thứ 2. ✕ là ẩn luôn.']},
+ {t:'Tài khoản: nút thêm icon',o:'GAME',v:()=>sb()+account(`<div class="accRow">${img(28)}Thêm vào màn hình chính</div>`)+sf(),tag:'same',n:['Luôn có, kể cả khi đã ẩn thẻ ở Home.']},
+ {t:'Hướng dẫn 3 bước',o:'GAME',v:()=>sb()+home()+hsGuide().replace('class="gscrim"','class="gscrim" style="bottom:86px"')+sf(),tag:'same',n:['Kèm tải lại trang 1 lần, mã kỷ lục 30 ngày.']}
+],
+new:[
+ {t:'Home: dải tải app trên cùng (dáng Apple, Huy chọn)',o:'GAME',v:()=>sb()+homeBarA()+home()+sf(),tag:'new',n:['Dải do game tự vẽ nhưng theo dáng dải của Apple: nền xám nhạt, icon, tên, “Bớt lướt, thêm nhẩm”, nút “Tải”, ✕.','Chỉ ở Home. Vào ván là không còn, nên phép tính và bàn phím giữ đúng cỡ.','Bấm “Tải” mở thẳng trang Nhẩm Nhanh trên App Store (Huy chốt 08/11). ✕ là ẩn luôn.','Không có vòng xoay vì không phải Safari vẽ.']},
+ {t:'Trong ván: không có dải',o:'GAME',v:()=>sb()+play(false)+sf(),tag:'same',n:['Không có gì chen vào lúc đang chơi. Phép tính và bàn phím giữ đúng cỡ hiện tại.']},
+ {t:'Kết quả ván 1: không có lời mời',o:'GAME',v:()=>sb()+result()+sf(),tag:'same',n:['Bỏ nút vàng ở màn kết quả theo Huy.']},
+ {t:'Kết quả ván 2: popup tải app',o:'GAME',v:()=>sb()+result('',dlSheet('Để sau'),2)+sf(),tag:'new',n:['Giữ như bản staging: tự bật 1 lần duy nhất trên trình duyệt đó, sau ván 2.','Vẫn tính trong giới hạn 1 popup mỗi lần chơi.']},
+ {t:'Tài khoản: nút tải app',o:'GAME',v:()=>sb()+account(`<div class="accRow">${img(28)}<div>Tải app Nhẩm Nhanh<small>Bớt lướt, thêm nhẩm</small></div></div>`)+sf(),tag:'new',n:['Giữ như bản staging. Luôn có, kể cả khi đã ✕ dải ở Home.']},
+ {t:'Đã bỏ: dải Apple làm phép tính nhỏ lại',o:'APPLE',v:()=>sb()+sab(false)+play(true)+sf(),tag:'gone',n:['Lý do bỏ: dải Apple nằm cả trong ván, chiếm khoảng 80px nên phép tính và bàn phím phải thu nhỏ (Huy thấy khi thử 08/11).','Mất đi: nút “Mở” tự động khi máy đã cài app.']}
+]},
+C:{name:'Người đã thêm icon từ trước',
+now:[
+ {t:'Mở icon: thẻ Chào lại',o:'GAME',v:()=>sb()+home(welcome),tag:'same',n:['Icon cũ chạy như bình thường.']},
+ {t:'Tài khoản',o:'GAME',v:()=>sb()+account(''),tag:'same',n:['Không có lời mời gì thêm.']}
+],
+new:[
+ {t:'Mở icon: không đổi',o:'GAME',v:()=>sb()+home(welcome),tag:'same',n:['Icon cũ, mã 30 ngày cũ và thẻ “Chào lại” giữ nguyên. Không làm hỏng gì của người đã thêm.']},
+ {t:'Sau đó: dải “Lên đời bản app” trên cùng',o:'GAME',v:()=>sb()+vipBar()+home(),tag:'new',n:['Mở bằng icon thì Safari không hiện dải của Apple, nên đây là dải mình tự vẽ, nằm ngay dưới thanh trạng thái.','Chỉ hiện khi thẻ “Chào lại” đã ẩn, để không chồng hai thứ cùng lúc.','✕ là ẩn luôn. Không popup tự bật cho nhóm này.','Câu “giao diện xịn hơn” đúng vì app có bộ giao diện riêng đã refine (Home B, Tài khoản, kết quả…). Nếu sau này web và app giống hệt thì đổi câu.']},
+ {t:'Bấm “Tải”: mở popup tải app',o:'GAME',v:()=>sb()+vipBar()+home()+dlSheet('Để sau'),tag:'new',n:['Không nhảy thẳng App Store, mà mở đúng popup “Bớt lướt, thêm nhẩm”, để khách thấy dòng giữ kỷ lục và link Tạo tài khoản.','Người đã đăng nhập cũng qua popup này, dòng nhỏ báo đăng nhập trong app là có lại kỷ lục.']},
+ {t:'Tài khoản: nút tải app',o:'GAME',v:()=>sb()+account(`<div class="accRow">${img(28)}<div>Tải app Nhẩm Nhanh<small>Bớt lướt, thêm nhẩm</small></div></div>`),tag:'new',n:['Giống Safari. Luôn có, kể cả khi đã ✕ dải trên cùng.']}
+]},
+H:{name:'Dải tải app ở Home · chọn kiểu (Safari + Threads)',
+now:[
+ {t:'Staging 17:25: dải dáng Apple trên menu',o:'GAME',v:()=>sb()+rhome({top:stagingNow})+sf(),tag:'gone',n:['Huy: vị trí không ổn, trông “nhựa” (bắt chước iOS, lệch phong cách giấy ô ly + viền mực của game).']}
+],
+new:[
+ {t:'Kiểu 1 (khuyên): thẻ dưới tên game',o:'GAME',v:()=>sb()+rhome({under:k1})+sf(),tag:'new',n:['Đúng chỗ và đúng dáng thẻ “Lưu ra màn hình chính” cũ mà Huy đã duyệt: nền trắng, viền mực, nút vàng “Tải”, ✕.','Nằm trong luồng trang, không đè lên menu. Không hiện trong ván.','Bấm “Tải” mở thẳng App Store. ✕ là ẩn luôn.']},
+ {t:'Kiểu 2: dải vàng sát mép trên',o:'GAME',v:()=>sb()+rhome({top:k2})+sf(),tag:'ask',n:['Một dòng nền vàng dạ quang tràn hết chiều ngang, gạch mực dưới. Nổi bật nhất, tốn ít chỗ nhất (1 dòng).','Rủi ro: dễ trông như quảng cáo.']},
+ {t:'Kiểu 3: một dòng chữ tô dạ',o:'GAME',v:()=>sb()+rhome({under:k3})+sf(),tag:'ask',n:['Kín đáo nhất: một dòng chữ tô bút dạ dưới “7 × 8 = 56”. Không có ✕ (không chiếm chỗ đáng kể).','Rủi ro: ít người để ý.']},
+ {t:'Trong Threads (nếu bật): kiểu 1',o:'GAME',v:()=>sb()+iab()+rhome({under:k1}),tag:'ask',n:['Hiện chỉ Safari có dải; Threads dùng popup sau ván 1 + nút vàng ở kết quả.','Nếu Huy muốn, Threads cũng có cùng thẻ ở Home. Bấm “Tải” trong Threads mở App Store (tùy Threads có hỏi hay không).']}
+]},
+D:{name:'Android (chưa có trên Google Play)',
+now:[
+ {t:'Threads → tự sang Chrome',o:'GAME',v:()=>sb()+`<div class="crTop"><span>⌂</span><div class="u">nhamnhanh.com</div><span>⋮</span></div>`+home(),tag:'same',n:['Android tự mở Chrome ngay khi vào, mang theo kỷ lục.']},
+ {t:'Chrome: hộp cài ứng dụng',o:'CHROME',v:()=>sb()+`<div class="crTop"><span>⌂</span><div class="u">nhamnhanh.com</div><span>⋮</span></div>`+home()+`<div class="sysScrim"></div><div class="crSheet"><div style="display:flex;gap:12px;align-items:center">${img(44)}<div><b>Cài đặt ứng dụng</b><br>Nhẩm Nhanh · nhamnhanh.com</div></div><div class="acts"><span>Hủy</span><span class="pri">Cài đặt</span></div></div>`,tag:'same',n:['Hộp cài do Chrome vẽ, 1 chạm.']}
+],
+new:[
+ {t:'Không đổi gì',o:'GAME',v:()=>sb()+`<div class="crTop"><span>⌂</span><div class="u">nhamnhanh.com</div><span>⋮</span></div>`+home(),tag:'same',n:['Giữ nguyên toàn bộ luồng Chrome và hộp cài.','Khi app Android lên Google Play (cần 12 người test kín 14 ngày) thì làm giống iPhone.']}
+]}
+};
+
+const $=id=>document.getElementById(id);
+function list(){return S[st.s][st.v];}
+function render(){
+  const L=list();if(st.i>=L.length)st.i=L.length-1;const s=L[st.i];
+  document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===st.s));
+  document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st.v));
+  document.querySelectorAll('[data-u]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.u===st.u));
+  const dark=s.o==='APPLE'&&s.t.startsWith('Icon');
+  $('screen').innerHTML=owner(s.o)+s.v()+`<div class="homebar${dark?' light':''}"></div>`;
+  $('count').textContent=`Màn ${st.i+1}/${L.length}`;
+  $('prev').disabled=st.i===0;$('next').disabled=st.i===L.length-1;
+  $('dots').innerHTML=L.map((x,k)=>`<button data-i="${k}" aria-current="${k===st.i}">${k+1}. ${x.t}</button>`).join('');
+  const tg={new:['new','Mới / đổi'],gone:['gone','Bỏ'],same:['same','Giữ nguyên'],ask:['ask','Chờ chốt / dự phòng']}[s.tag];
+  $('notes').innerHTML=`<div class="who">${S[st.s].name} · ${st.v==='now'?'Hiện tại':'Đợt 1'}</div><h2>${s.t}</h2><span class="tag ${tg[0]}">${tg[1]}</span><ul>${s.n.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  try{localStorage.setItem('dl-proto',JSON.stringify({s:st.s,v:st.v,u:st.u}));}catch(e){}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.s){st.s=b.dataset.s;st.i=0;}else if(b.dataset.v){st.v=b.dataset.v;st.i=0;}else if(b.dataset.u){st.u=b.dataset.u;}
+  else if(b.dataset.i){st.i=+b.dataset.i;}else if(b.id==='prev'){st.i=Math.max(0,st.i-1);}else if(b.id==='next'){st.i=Math.min(list().length-1,st.i+1);}else return;render();});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){st.i=Math.min(list().length-1,st.i+1);render();}if(e.key==='ArrowLeft'){st.i=Math.max(0,st.i-1);render();}});
+render();
+</script>

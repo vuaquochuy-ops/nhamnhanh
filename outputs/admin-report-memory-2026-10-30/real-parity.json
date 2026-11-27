@@ -1,0 +1,26 @@
+{
+  "snapshotAtVN": "2026-10-30T22:18:37.406+07:00",
+  "lastReceivedAtVN": "2026-10-30T22:18:27.661+07:00",
+  "researchEvents": 1224406,
+  "dataJSONBytes": 1108130475,
+  "sameFullJSON": true,
+  "bytes": 4923235,
+  "sha256": "44a50306cc5b962a928311c873aec6f853249d66778cd7a016a8d014d18d32ab",
+  "before": {
+    "ms": 43022,
+    "heapMiB": 2179,
+    "maxRSSMiB": 2465,
+    "noWrites": true
+  },
+  "after": {
+    "ms": 67144,
+    "heapMiB": 1242,
+    "maxRSSMiB": 1791,
+    "noWrites": true
+  },
+  "notes": [
+    "Node24.10 macOS; read-only fresh analytics snapshot. Indexes reconstructed on a private clone for candidate, baseline ran on the original export. Full JSON equal despite index restoration.",
+    "Baseline used 4096 MiB heap solely to obtain a reference; candidate used existing production limit 2048 MiB. Candidate benchmark overlapped other local tests; these are not Railway latency estimates.",
+    "Payload cache is bounded by conservative byte accounting and row count; chronological event metadata still grows with history. No player-data deletion or history truncation."
+  ]
+}

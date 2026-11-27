@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nhẩm Nhanh — Chơi trong tầm tay</title>
+<style>
+:root{color-scheme:light;--paper:#EEF2F7;--grid:#DCE4EE;--line:#C6D3E3;--ink:#1C2A4A;--muted:#5B6B8C;--gold:#FFE45C;--white:#FFFFFF}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:14px;-webkit-font-smoothing:antialiased}
+button{font:inherit;cursor:pointer;color:inherit;-webkit-tap-highlight-color:var(--gold)}button:focus-visible{outline:3px solid #D6362F;outline-offset:3px}button:active{transform:translateY(1px)}::selection{background:var(--gold);color:var(--ink)}
+.app{height:100dvh;width:100%;max-width:560px;margin:0 auto;display:flex;flex-direction:column;background-color:var(--paper);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.top{flex:none;display:flex;align-items:center;justify-content:space-between;padding:14px 16px 5px}.brand{font-size:25px;letter-spacing:-.8px;font-weight:850}.brand span{color:#D6362F}.icon-button{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:13px;background:var(--white)}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}.scroll{flex:1;min-height:0;overflow:auto;padding:0 16px 12px;scrollbar-color:var(--line) var(--paper);scrollbar-width:thin}.greeting{margin:8px 0 19px;font-size:16px;font-weight:600;letter-spacing:-.3px}
+.work{background:var(--ink);color:var(--white);border-radius:20px;padding:18px 20px 16px}.mode-title{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px}.mode-title h1{font-size:30px;line-height:1.2;letter-spacing:-.9px;margin:0;font-weight:800}.mode-title .icon-button{position:absolute;right:-5px;top:-6px;color:var(--white);border:1px solid var(--muted);background:transparent;width:44px;height:44px}.help{font-size:20px;font-weight:600}.mode-meta{margin:3px 0 10px;color:var(--line);font-size:14px}.tier{display:inline-flex;align-items:baseline;gap:4px;color:var(--gold);font-weight:750}.tier span{color:var(--line);font-size:13px;font-weight:500}
+.numbers{display:grid;grid-template-columns:1fr 1fr;gap:16px}.numbers p{margin:0 0 5px;color:var(--line);font-size:12px}.numbers strong{font-size:30px;line-height:1.1;letter-spacing:-.8px;font-variant-numeric:tabular-nums;font-weight:750}.numbers .target strong{color:var(--gold)}.numbers strong small{font-size:18px;font-weight:650;letter-spacing:-.5px}.progress{display:flex;align-items:center;gap:8px;margin-top:12px}.slot{height:7px;flex:1;background:var(--muted);border-radius:4px}.slot.on{background:var(--gold)}.progress strong{font-size:13px;white-space:nowrap;margin-left:6px}.rule{font-size:12px;line-height:18px;color:var(--line);margin:6px 0 0}.penalties{display:flex;justify-content:space-between;align-items:center;padding-top:0;margin-top:8px;font-size:12px;color:var(--line)}.penalties b{color:var(--white);font-weight:650}
+.alternatives{margin-top:15px;display:flex;flex-direction:column}.mode{display:flex;align-items:center;gap:11px;width:100%;min-height:52px;background:transparent;border:0;border-bottom:1px solid var(--line);text-align:left;padding:8px 2px}.mode svg{width:22px;height:22px}.mode .name{flex:1;font-size:15px;font-weight:750}.mode .name small{font-size:12px;color:var(--muted);font-weight:500;margin-left:6px}.record{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}.chevron{font-size:21px;line-height:1;color:var(--muted)}
+.practice{width:100%;display:flex;align-items:center;text-align:left;gap:12px;padding:16px 2px;background:transparent;border:0}.practice div{flex:1}.practice strong{font-size:17px;letter-spacing:-.3px}.practice p{font-size:12px;color:var(--muted);margin:5px 0 0;line-height:17px}.practice svg{width:24px;height:24px}.feedback{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--white);font-size:12px;color:var(--muted)}.feedback strong{font-size:13px;color:var(--ink)}
+.dock{flex:none;background:var(--paper);padding:12px 16px 13px;border-top:1px solid var(--line)}.play{display:flex;align-items:center;justify-content:space-between;width:100%;height:56px;padding:0 20px;border:1.5px solid var(--ink);border-radius:14px;background:var(--gold);box-shadow:0 3px 0 var(--ink);font-weight:800;font-size:19px;letter-spacing:-.4px}.play svg{transform:rotate(180deg)}
+.tabs{display:flex;flex:none;background:var(--paper);border-top:1px solid var(--line);padding:6px 8px max(13px,env(safe-area-inset-bottom))}.tab{flex:1;min-height:56px;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;border:0;background:transparent;font-size:11px;color:var(--muted);font-weight:600}.tab .tab-icon{display:grid;place-items:center;width:44px;height:29px;border-radius:9px}.tab[aria-current]{color:var(--ink);font-weight:800}.tab[aria-current] .tab-icon{background:var(--gold)}.tab svg{width:23px;height:23px}
+@media(max-height:720px){.top{padding-top:7px}.greeting{margin:5px 0 13px}.work{padding:16px}.mode-meta{margin-bottom:17px}.progress{margin-top:12px}.dock{padding-top:10px;padding-bottom:12px}.tabs{padding-bottom:8px}}
+@media(max-width:350px){.brand{font-size:23px}.scroll{padding-left:12px;padding-right:12px}.top{padding-left:12px;padding-right:12px}.mode-title h1{font-size:28px}.numbers strong{font-size:28px}.mode .name small{margin-left:3px;font-size:11px}.mode .name{font-size:14px}.practice p{max-width:240px}.dock{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><div class="brand">Nhẩm Nhanh<span>.</span></div><button class="icon-button" aria-label="Tài khoản và cài đặt"><svg viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2Z"/><circle cx="12" cy="12" r="3"/></svg></button></header>
+<main class="scroll">
+<p class="greeting">Nhẩm tí cho đỡ thối não.</p>
+<section class="work" aria-label="Nước Rút đang chọn">
+<div class="mode-title"><h1>Nước Rút</h1><button class="icon-button help" aria-label="Cách chơi Nước Rút">?</button></div>
+<p class="mode-meta">20 câu <span aria-hidden="true">·</span> <span class="tier">Bậc 2 <span>/ 5</span></span></p>
+<div class="numbers"><div class="target"><p>Mốc lên bậc</p><strong>≤49<small>s</small></strong></div><div><p>Kỷ lục của bạn</p><strong>0:51.20</strong></div></div>
+<div class="progress" aria-label="1 trên 2 lượt đạt"><span class="slot on"></span><span class="slot"></span><strong>1/2 lượt đạt</strong></div>
+<p class="rule">Đạt mốc ở 2 trong 3 lượt gần nhất để lên bậc.</p>
+<div class="penalties"><span>Tính cả thời gian phạt</span><span><b>Sai +2s</b> · <b>Bỏ +3s</b></span></div>
+</section>
+<div class="alternatives" aria-label="Chọn chế độ khác">
+<button class="mode"><svg viewBox="0 0 24 24"><path d="M12 2c3 5-1 7 2 10 1-2 2-3 3-3 6 7 2 13-5 13S1 16 7 9c0 3 2 4 3 3 2-2-1-6 2-10Z"/></svg><span class="name">Cháy Não<small>60 giây</small></span><span class="record" aria-label="Chưa có kỷ lục">—</span><svg class="chevron" viewBox="0 0 24 24" style="width:18px;height:18px;transform:rotate(180deg)" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button>
+<button class="mode"><svg viewBox="0 0 24 24"><path d="m3 6 9-4 9 4-9 4-9-4Zm0 6 9 4 9-4M3 18l9 4 9-4"/></svg><span class="name">Leo Tháp<small>3 tim</small></span><span class="record" aria-label="Chưa có kỷ lục">—</span><svg class="chevron" viewBox="0 0 24 24" style="width:18px;height:18px;transform:rotate(180deg)" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></button>
+</div>
+<button class="practice"><div><strong>Góc luyện tập</strong><p>Hiểu cách làm, tập nhẩm rồi tự làm</p></div><svg viewBox="0 0 24 24" style="transform:rotate(180deg)"><path d="M20 12H5m6-6-6 6 6 6"/></svg></button>
+<button class="feedback"><strong>Cho tôi sin góp ý!</strong><span>Chê cũng được <span aria-hidden="true">›</span></span></button>
+</main>
+<div class="dock"><button class="play">Chơi bậc 2<svg viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></svg></button></div>
+<nav class="tabs" aria-label="Điều hướng chính">
+<button class="tab" aria-current="page"><span class="tab-icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="4"/><path d="M7 10v5m-2.5-2.5h5M16 11h.01M18 14h.01"/></svg></span>Chơi</button>
+<button class="tab"><span class="tab-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m3 10v-3a6 6 0 0 0-2-4"/></svg></span>Cùng bạn</button>
+<button class="tab"><span class="tab-icon"><svg viewBox="0 0 24 24"><path d="m2 8 10-6 10 6H2Zm1 13h18M4 10v8m5-8v8m6-8v8m5-8v8"/></svg></span>Ngôi đền</button>
+</nav>
+</div>
+</body>
+</html>

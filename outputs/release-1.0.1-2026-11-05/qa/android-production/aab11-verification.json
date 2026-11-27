@@ -1,0 +1,1703 @@
+{
+  "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+  "buildId": "f827d0a8-b352-43d3-b8d5-f950bde8620c",
+  "file": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/release-1.0.1-2026-11-05/android/nham-nhanh-1.0.1-vc11.aab",
+  "bytes": 75446679,
+  "sha256": "4a0935bcddb52028cef16c8627a6405f90bf31e31a3c4b9cf523b9de7565d152",
+  "metadata": {
+    "package": "com.nhamnhanh.app",
+    "versionCode": "11",
+    "versionName": "1.0.1",
+    "minSdk": "24",
+    "targetSdk": "36",
+    "debuggable": "false",
+    "testOnly": "false",
+    "cleartext": "false"
+  },
+  "checks": {
+    "manifest": true,
+    "signature": true,
+    "bundleRequests16KB": true,
+    "nativeBundleMatchesQAReference": true,
+    "elf16KB": true,
+    "embeddedWebBundlesMatchQAReference": true,
+    "productionAPI": true,
+    "productionSite": true,
+    "noQAHarnessMarkers": true,
+    "noCredentialsPackaged": true
+  },
+  "pass": true,
+  "bundle": {
+    "hbcMagic": "c61fbc03c103191f",
+    "hbcVersion": 98,
+    "hbcSourceHash": "a85ecf3576ad30cf41d997f8eea6778045bc6e7b",
+    "localReferenceSHA1": "a85ecf3576ad30cf41d997f8eea6778045bc6e7b",
+    "normalization": {
+      "localURI": "file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/src/training/PracticeDom.tsx",
+      "cloudURI": "file:///home/expo/workingdir/build/src/training/PracticeDom.tsx",
+      "localHTML": "d92429320f99b3b9f83d71446a7337b9.html",
+      "cloudHTML": "19ecb8627886466a5cb5df3ba57afa31.html",
+      "localDebugIdVerified": true,
+      "localDebugId": "f426e7aa-849d-4643-a5df-a95be27824bc",
+      "cloudDebugId": "eb71a3ff-dac0-4a2e-a4c5-527bca41e582",
+      "normalizedSHA1": "a85ecf3576ad30cf41d997f8eea6778045bc6e7b",
+      "changes": [
+        "DOM HTML filename = MD5(file URI), derived from Expo exportDomComponents.js; local Mac root versus EAS cloud root",
+        "sourceMappingURL basename = RN Gradle packager map basename",
+        "debugId recomputed using installed Expo serializer getExportPathForDependencyWithOptions/stringToUUID; metadata comment only"
+      ],
+      "applicationCodeChanged": false
+    },
+    "matches": true
+  },
+  "embeddedWebAssets": [
+    {
+      "path": "base/assets/www.bundle/homescreen-sw.js",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/index.html",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/support-form.js",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/apple-touch-icon.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/manifest-ios.webmanifest",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/support.html",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/icon-192.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/legal-language.js",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/privacy.en.html",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/legal.css",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/manifest.webmanifest",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/support.en.html",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/19ecb8627886466a5cb5df3ba57afa31.html",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/privacy.html",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/icon-512.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/.well-known/apple-app-site-association",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/division-parts.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/square-difference.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/c3-bridge-16-7.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/d6-groups-432.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/power-doubling.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/power-cube.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/multiply-eleven.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/practice-v2-assets/assets/power-square.png",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/_expo/static/css/native-c535a72923772457d9c10eb1ff400a6d.css",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/_expo/static/css/scoped-1a8ca276bb3a3764488c9897cec88253.css",
+      "match": true
+    },
+    {
+      "path": "base/assets/www.bundle/_expo/static/js/web/entry-e4e797681f9ca572526818829bc1510f.js",
+      "match": true
+    }
+  ],
+  "qaMarkerHits": [],
+  "forbiddenEntries": [],
+  "nativeLibraries": [
+    {
+      "file": "base/lib/arm64-v8a/libappmodules.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libc++_shared.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libexpo-modules-core.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libfbjni.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libgifimage.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libhermestooling.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libhermesvm.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libimagepipeline.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libjsi.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libnative-filters.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libnative-imagetranscoder.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libreact_codegen_RNKC.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libreact_codegen_rnsvg.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libreact_codegen_safeareacontext.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libreactnative.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libreanimated.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libstatic-webp.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libworklets.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/arm64-v8a/libzstd-kmp.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libappmodules.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libc++_shared.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libexpo-modules-core.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libfbjni.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libgifimage.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libhermestooling.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libhermesvm.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libimagepipeline.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libjsi.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libnative-filters.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libnative-imagetranscoder.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libreact_codegen_RNKC.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libreact_codegen_rnsvg.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libreact_codegen_safeareacontext.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libreactnative.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libreanimated.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libstatic-webp.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libworklets.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/armeabi-v7a/libzstd-kmp.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libappmodules.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libc++_shared.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libexpo-modules-core.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libfbjni.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libgifimage.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libhermestooling.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libhermesvm.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libimagepipeline.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libjsi.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libnative-filters.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libnative-imagetranscoder.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libreact_codegen_RNKC.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libreact_codegen_rnsvg.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libreact_codegen_safeareacontext.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libreactnative.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libreanimated.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libstatic-webp.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libworklets.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 4096,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86/libzstd-kmp.so",
+      "bits": 32,
+      "requires16KB": false,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": null
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libappmodules.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libc++_shared.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libexpo-modules-core.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libfbjni.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libgifimage.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libhermestooling.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libhermesvm.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libimagepipeline.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libjsi.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libnative-filters.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libnative-imagetranscoder.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libreact_codegen_RNKC.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libreact_codegen_rnsvg.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libreact_codegen_safeareacontext.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libreactnative.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libreanimated.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libstatic-webp.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libworklets.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "file": "base/lib/x86_64/libzstd-kmp.so",
+      "bits": 64,
+      "requires16KB": true,
+      "segments": [
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        },
+        {
+          "alignment": 16384,
+          "congruent16KB": true
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+
+HUNK 0 APP:
+  if(locale==='en')text=text.replace(/\{(\w+)\} (penalty questions|first places|questions|games|seconds|minutes|players|hearts|points|matches|times|runs|brains)\b/g,(all,name,unit)=>String(values[name])==='1'?`{${name}} ${single[unit]}`:all);
+WEB:
+  // A tier label is not the quantity of the following unit (e.g. Tier 1 players).
+  if(locale==='en')text=text.replace(/\{(\w+)\} (penalty questions|first places|questions|games|seconds|minutes|players|hearts|points|matches|times|runs|brains)\b/g,(all,name,unit,offset)=>text.slice(Math.max(0,offset-5),offset)==='Tier '?all:String(values[name])==='1'?`{${name}} ${single[unit]}`:all);
+
+
+HUNK 1 APP:
+WEB:
+  'Bạn là người đầu tiên ở {0}.':['0'],
+  'Chưa ai ở {0} hơn bạn.':['0'],
+  '{0}/{1} người chơi {2} hơn bạn.':['2'],
+  'Bạn hơn {0}/{1} người chơi {2}.':['2'],
+  'Bạn kém hơn {0}% người chơi {1}.':['1'],
+  'Bạn hơn {0}% người chơi {1}.':['1'],

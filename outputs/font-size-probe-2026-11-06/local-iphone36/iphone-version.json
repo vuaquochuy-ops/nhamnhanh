@@ -1,0 +1,47 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "info",
+      "apps",
+      "--device",
+      "00008110-000E504201A0401E",
+      "--bundle-id",
+      "com.nhamnhanh.app",
+      "--json-output",
+      "iphone-version.json"
+    ],
+    "commandType" : "devicectl.device.info.apps",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "apps" : [
+      {
+        "appClip" : false,
+        "builtByDeveloper" : true,
+        "bundleIdentifier" : "com.nhamnhanh.app",
+        "bundleVersion" : "36",
+        "containerAccessible" : true,
+        "defaultApp" : false,
+        "hidden" : false,
+        "internalApp" : false,
+        "name" : "Nhẩm Nhanh",
+        "removable" : true,
+        "url" : "file:///private/var/containers/Bundle/Application/25C0F64A-7F4F-45EE-8EBC-E9185921F6A1/NhmNhanh.app/",
+        "version" : "1.0.1"
+      }
+    ],
+    "defaultAppsIncluded" : false,
+    "deviceIdentifier" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+    "hiddenAppsIncluded" : false,
+    "internalAppsIncluded" : false,
+    "matchingBundleIdentifier" : "com.nhamnhanh.app",
+    "removableAppsIncluded" : true
+  }
+}

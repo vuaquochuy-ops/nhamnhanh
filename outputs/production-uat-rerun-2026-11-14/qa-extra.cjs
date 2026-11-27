@@ -1,0 +1,16 @@
+const {chromium,devices}=require('/Users/danghuy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const site=process.env.QA_SITE||'https://staging.nhamnhanh.com',records=[];
+(async()=>{const b=await chromium.launch({channel:'chrome',headless:true});try{
+ for(const [label,ua,returning,query,code] of [['07-threads',devices['iPhone 13'].userAgent+' Barcelona/1',false,'','A2'],['06-chrome-first',devices['iPhone 13'].userAgent+' CriOS/131',false,'','A1'],['08-direct',devices['iPhone 13'].userAgent,true,'?mode=sprint','B2']]){
+ const id=crypto.randomBytes(16).toString('hex');fs.appendFileSync('/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics/qa-test-identities.txt','\n# 14/11 production UAT qa-extra\n'+id+'\n');
+ const c=await b.newContext({...devices['iPhone 13'],viewport:{width:390,height:844},locale:'vi-VN',userAgent:ua});try{
+ await c.addInitScript(id=>{if(!localStorage.getItem('visitor:v1'))localStorage.setItem('visitor:v1',id);},id);
+ await c.addInitScript(returning=>{if(returning&&!localStorage.getItem('qa-seeded')){localStorage.setItem('qa-seeded','1');localStorage.setItem('activation:session:v1',JSON.stringify({session:'b'.repeat(32),firstSession:'a'.repeat(32),firstAt:Date.now()-86400000,lastActivity:Date.now()}));}},returning);
+ const p=await c.newPage(),events=[];p.on('request',r=>{if(r.url().includes('/research/events'))try{events.push(...r.postDataJSON().events);}catch{}});await p.goto(site+query,{waitUntil:'networkidle'});await p.waitForTimeout(900);assert.equal(await p.getByText('Lên đời bản xịn: app Nhẩm Nhanh',{exact:true}).count(),0);
+ if(!query)await p.getByRole('button',{name:/Nước Rút/}).first().click();await p.waitForTimeout(3500);
+ for(let i=0;i<60;i++){
+ if(await p.getByRole('button',{name:'Về màn hình chính',exact:true}).count())break;const body=await p.locator('body').innerText();const line=body.split('\n').find(s=>/[+−–×÷√²³⁴⁵⁶⁷⁸⁹%]/.test(s)&&/^[\d\s+−–×÷√²³⁴⁵⁶⁷⁸⁹%().,của-]+$/.test(s));assert(line,body);const expr=line.replace(/(\d+)%\s+của\s+(\d+)/g,'($1/100*$2)').replace(/√(\d+)/g,(_,n)=>String(Math.sqrt(+n))).replace(/([²³⁴⁵⁶⁷⁸⁹])/g,v=>'**'+('²³⁴⁵⁶⁷⁸⁹'.indexOf(v)+2)).replaceAll('×','*').replaceAll('÷','/').replace(/[−–]/g,'-').replaceAll(',','.').replaceAll('%','/100');assert(/^[\d\s.+*/()-]+$/.test(expr));for(const d of String(Function('return ('+expr+')')()))await p.getByRole('button',{name:d,exact:true}).click();await p.waitForTimeout(650);}
+ await p.getByText('Phá kỷ lục trên app xịn',{exact:true}).waitFor({timeout:20000});await p.waitForTimeout(1000);await p.screenshot({path:path.join(__dirname,'production-'+label+'.png'),fullPage:false});assert(events.some(e=>e.data?.action==='app_prompt_shown'&&e.data.caseCode===code));records.push({label,code,events:events.filter(e=>e.data?.action?.startsWith('app_prompt')).map(e=>e.data)});console.log('PASS',label,code);
+ }finally{await c.close();}}
+}finally{fs.writeFileSync(path.join(__dirname,'production-extra.json'),JSON.stringify(records,null,2));await b.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,313 @@
+Window: "Nhẩm Nhanh · Daily mental math", App: Google Chrome.
+0 standard window Nhẩm Nhanh · Daily mental math - Google Chrome (Guest), URL: nham-nhanh.vercel.app/, Secondary Actions: Raise
+	1 container Nhẩm Nhanh · Daily mental math - Google Chrome (Guest), URL: nham-nhanh.vercel.app/
+		2 container
+			3 toolbar
+				4 button Back
+				5 button (disabled) Forward
+				6 button Reload
+				7 container
+					8 pop up button View site information
+					9 text field (settable) Address and search bar, Value: nham-nhanh.vercel.app, Placeholder: Ask Google or type a URL
+				10 button Guest
+				11 pop up button Chrome
+			12 container
+				13 scroll area
+					14 HTML content DevTools, URL: devtools://devtools/bundled/devtools_app.html?remoteBase=https://chrome-devtools-frontend.appspot.com/serve_file/@d331de35ca8ab1358c7a17e4bd41627d55eaef51/&targetType=tab&can_dock=true&panel=console
+						15 container
+							16 container
+								17 container
+									18 toolbar
+										19 text Dimensions:
+										20 pop up button Device type, Value: Responsive
+											21 (selected) Responsive
+										22 stepper (settable, float) Width, Value: 375
+										23 text ×
+										24 stepper (settable, float) Height (leave empty for full), Value: 1100
+										25 pop up button Zoom, Value: Fit to window
+											26 (selected) Fit to window
+										27 pop up button Device type, Value: Desktop
+											28 (selected) Desktop
+										29 pop up button Throttling, Value: Presets: Offline
+											30 (selected) Presets: Offline
+										31 pop up button 'Save-Data': default
+											32 (selected) 'Save-Data': default
+										33 button Rotate
+									34 toolbar
+										35 button More options
+									36 container
+								37 container
+									38 container Main toolbar
+										39 toolbar
+											40 container Select an element in the page to inspect it, Help: Select an element in the page to inspect it - ⌘ ⇧ C
+												41 toggle button Select an element in the page to inspect it - ⌘ ⇧ C, Value: 0
+											42 container Toggle device toolbar, Help: Toggle device toolbar - ⌘ ⇧ M
+												43 toggle button Toggle device toolbar - ⌘ ⇧ M, Value: 1
+										44 container
+											45 tab group Panels
+												46 tab (settable, integer) Elements, Value: 0
+												47 tab (selected) Console, Value: 1
+												48 tab (settable, integer) Sources, Value: 0
+											49 pop up button More tabs
+										50 toolbar
+											51 container Open Console to view 1 error, 1 warning
+												52 button Open Console to view 1 error, 1 warning
+											53 button Page: Main
+											54 button  AI assistance, Help: Open AI assistance panel
+											55 container Settings, Help: Settings - F1 - ⇧ ?
+												56 button Settings - F1 - ⇧ ?
+											57 pop up button Customize and control DevTools
+												58 button Customize and control DevTools
+											59 container Close
+												60 button Close
+									61 container Console panel
+										62 container console
+											63 container
+												64 toolbar
+													65 container Show Console sidebar
+														66 button Show Console sidebar
+													67 container Clear console, Help: Clear console - Ctrl L - ⌘ K
+														68 button Clear console - Ctrl L - ⌘ K
+													69 container Collapse all
+														70 button Collapse all
+													71 button JavaScript context: top
+													72 container Create live expression
+														73 button Create live expression
+													74 text entry area (settable) Filter
+														75 text Filter
+													76 pop up button Log level: Default levels
+														77 text Default levels
+													78 container Some problems no longer generate console messages, but are surfaced in the Issues tab Click to go to the Issues tab
+														79 button Some problems no longer generate console messages, but are surfaced in the Issues tab Click to go to the Issues tab
+													80 container Console settings
+														81 toggle button Console settings, Value: 0
+													82 container 0 messages in console
+												83 container
+													84 container
+														85 container
+															86 text [... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . textContent === 'Accept challenge' ). click ()
+														87 container undefined Stack table collapsed
+															88 text undefined
+														89 container Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md
+															90 container
+																91 container Warning
+																92 container  Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: https://github.com/react-native-community/cli/blob/master/docs/autolinking.md Stack table collapsed
+																	93 container
+																		94 link index-0b25443c4dfd80…da39f53f3db3.js:324, Help: https://nham-nhanh.vercel.app/_expo/static/js/web/index-0b25443c4dfd80a1ff48da39f53f3db3.js:324
+																			95 text index-0b25443c4dfd80
+																			96 text …
+																			97 text da39f53f3db3.js:324
+																		98 text Animated: `useNativeDriver` is not supported because the native animated module is missing. Falling back to JS-based animation. To resolve this, add `RCTAnimation` module to this app, or remove `useNativeDriver`. Make sure to run `bundle exec pod install` first. Read more about autolinking: 
+																		99 link https://github.com/react-native-community/cli/blob/master/docs/autolinking.md
+																			100 text https://github.com/react-native-community/cli/blob/master/docs/autolinking.md
+														101 container
+															102 text for ( var n of  [ '3' , '0' ])[... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . textContent === n ). click ()
+														103 container undefined Stack table collapsed
+															104 text undefined
+														105 container
+															106 text for ( var n of  [ '1' , '4' ])[... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . textContent === n ). click ()
+														107 container undefined Stack table collapsed
+															108 text undefined
+														109 container
+															110 text window . qa67 =[]; var clock =()=> document . body . innerText . match ( /[0-9]+:[0-9]{2}[.][0-9]{2}/ )?.[ 0 ]; for ( var n of  [ '6' , '7' ])[... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . textContent === n ). click (); setTimeout (()=> window . qa67 . push ({ at : 100 , clock : clock (), visible : getComputedStyle ( document . getElementById ( 'nn-sixseven' )). visibility }), 100 ); setTimeout (()=>{[... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . textContent === '1' ). click (); window . qa67 . push ({ at : 700 , clock : clock ()})}, 700 ); setTimeout (()=>{ window . qa67 . push ({ at : 1800 , clock : clock (), visible : getComputedStyle ( document . getElementById ( 'nn-sixseven' )). visibility }); console . log ( 'QA_67' , JSON . stringify ( window . qa67 ))}, 1800 )
+														111 container 44 Stack table collapsed
+															112 text 44
+														113 container QA_67
+															114 container  QA_67 [{"at":100,"clock":"0:54.59","visible":"visible"},{"at":700,"clock":"0:54.59"},{"at":1800,"clock":"0:54.81","visible":"hidden"}] Stack table collapsed
+																115 container
+																	116 link VM1028:1, Help: debugger:///VM1028:1
+																		117 text VM1028:1
+																	118 text QA_67 [{"at":100,"clock":"0:54.59","visible":"visible"},{"at":700,"clock":"0:54.59"},{"at":1800,"clock":"0:54.81","visible":"hidden"}]
+														119 container
+															120 text [... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . getAttribute ( 'aria-label' )=== 'Exit to home' ). click ()
+														121 container undefined Stack table collapsed
+															122 text undefined
+														123 container
+															124 text [... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . textContent === 'Brain Temple' ). click ()
+														125 container undefined Stack table collapsed
+															126 text undefined
+														127 container
+															128 text [... document . querySelectorAll ( '[role=button],button' )]. find ( e => e . getAttribute ( 'aria-label' )=== 'Refresh the Brain Temple' ). click ()
+														129 container undefined Stack table collapsed
+															130 text undefined
+														131 container Failed to load resource: net::ERR_INTERNET_DISCONNECTED
+															132 container
+																133 container Error
+																134 container  GET https://nham-nhanh.vercel.app/api/leaderboard?mode=sprint&tier=1 net::ERR_INTERNET_DISCONNECTED Stack table collapsed
+																	135 container
+																		136 link index-0b25443c4dfd80…da39f53f3db3.js:209, Help: https://nham-nhanh.vercel.app/_expo/static/js/web/index-0b25443c4dfd80a1ff48da39f53f3db3.js:209
+																			137 text index-0b25443c4dfd80
+																			138 text …
+																			139 text da39f53f3db3.js:209
+																		140 button Click to open the Network panel and show request for URL: https://nham-nhanh.vercel.app/api/leaderboard?mode=sprint&tier=1
+																		141 text GET 
+																		142 link https://nham-nhanh.vercel.app/api/leaderboard?mode=sprint&tier=1
+																			143 text https://nham-nhanh.vercel.app/api/leaderboard?mode=sprint&tier=1
+																		144 text net::ERR_INTERNET_DISCONNECTED
+													145 container
+														146 container
+															147 text entry area (settable) Console prompt, Value: 
+
+							148 text Console cleared
+				149 scroll area
+					150 HTML content Nhẩm Nhanh · Daily mental math, URL: nham-nhanh.vercel.app/
+						151 container
+							152 container
+								153 button ← Play
+								154 button Refresh the Brain Temple
+								155 text ✦ NHẨM NHANH · WHERE BIG BRAINS GET THEIR MOMENT ✦
+								156 container
+									157 heading Brain Temple, Value: 1
+										158 text Brain Temple
+									159 text 🧠
+								160 text Quick thinking. Records worth keeping.
+								161 tab (settable, integer) Brain Burn, Value: 0
+									162 text Brain Burn
+								163 tab (selected) Sprint, Value: 1
+									164 text Sprint
+								165 tab (settable, integer) Tower Climb, Value: 0
+									166 text Tower Climb
+								167 tab (settable, integer) NQ, Value: 0
+									168 text NQ
+								169 tab group
+									170 tab (settable, integer) Overall, Value: 0
+										171 text Overall
+										172 text 338
+									173 tab (selected) Tier 1, Value: 1
+										174 text Tier 1
+										175 text 338
+									176 tab (settable, integer) Tier 2, Value: 0
+										177 text Tier 2
+										178 text 139
+									179 tab (settable, integer) Tier 3, Value: 0
+										180 text Tier 3
+										181 text 73
+									182 tab (settable, integer) Tier 4, Value: 0
+										183 text Tier 4
+										184 text 37
+									185 tab (settable, integer) Tier 5, Value: 0
+										186 text Tier 5
+										187 text 14
+								188 text 20 questions · Lower time wins, including penalties Accounts only · Current question set · One personal best per tier
+								189 container
+									190 text YOUR BIG-BRAIN RECORD
+								191 text 5 guest games saved
+								192 text Sign up or sign in to move your guest games into your account.
+								193 button Sign up / Sign in →
+								194 text Could not reach the server.  · Showing the saved leaderboard.
+								195 button Player safety
+								196 heading Brains at the top, Value: 1
+									197 text Brains at the top
+								198 container
+									199 text ✦  Sprint  ✦
+								200 container Top three in the Brain Temple
+									201 container
+										202 text IM
+										203 container Imlaggs
+											204 text Imlaggs
+										205 text B1
+										206 text 0:20.97
+										207 text time
+										208 container
+											209 text # 2
+									210 container
+										211 text 👑
+										212 text HU
+										213 container huang
+											214 text huang
+										215 text B1
+										216 text 0:04.38
+										217 text time
+										218 container
+											219 text # 1
+									220 container
+										221 text TH
+										222 container Thuw
+											223 text Thuw
+										224 text B1
+										225 text 0:21.12
+										226 text time
+										227 container
+											228 text # 3
+								229 text BRAIN TEMPLE · YOUR RECORDS LIVE HERE
+								230 text Brains to reckon with
+								231 container
+									232 text # 4
+								233 container
+									234 text Lanlatui @ nn_dc54393f3bd10b84  ·  2  games
+								235 container
+									236 text B1 0:23.03
+								237 container
+									238 text # 5
+								239 container
+									240 text cuongtiktok57@gm @ nn_fce560aa2b89a701  ·  2  games
+								241 container
+									242 text B1 0:24.62
+								243 container
+									244 text # 6
+								245 container
+									246 text nudlikenuts @ nn_f29fcc502125af35  ·  2  games
+								247 container
+									248 text B1 0:24.81
+								249 container
+									250 text # 7
+								251 container
+									252 text ddson2111 @ ddson2111  ·  2  games
+								253 container
+									254 text B1 0:25.42
+								255 container
+									256 text # 8
+								257 container
+									258 text Echvaodoi07 @ echvaodoi07  ·  2  games
+								259 container
+									260 text B1 0:25.69
+								261 container
+									262 text # 9
+								263 container
+									264 text Trung.417688 @ nn_68b933a96cb15db2  ·  2  games
+								265 container
+									266 text B1 0:25.79
+								267 container
+									268 text # 10
+								269 container
+									270 text hoang @ nn_9d87ea37cad71d46  ·  3  games
+								271 container
+									272 text B1 0:26.24
+								273 container
+									274 text # 11
+								275 container
+									276 text Ngoavchu.vu @ vupro2003sss  ·  2  games
+								277 container
+									278 text B1 0:26.64
+								279 container
+									280 text # 12
+								281 container
+									282 text Minh-142857 @ nn_df749df6af8f0ca2  ·  2  games
+								283 container
+									284 text B1 0:27.23
+			285 pop up button Tab search
+			286 container
+				287 tab group
+					288 tab (settable, boolean) Nhẩm Nhanh · Tính nhẩm mỗi ngày - Memory usage - 146 MB, Value: off
+						289 button Close
+					290 tab (settable, boolean) Nhẩm Nhanh · Tính nhẩm mỗi ngày - Memory usage - 141 MB, Value: off
+						291 button Close
+					292 tab (settable, boolean) Nhẩm Nhanh · Tính nhẩm mỗi ngày - Memory usage - 144 MB, Value: off
+						293 button Close
+					294 tab (selected, settable, boolean) Nhẩm Nhanh · Daily mental math - Memory usage - 198 MB, Value: on
+						295 button Close
+			296 button New Tab
+	297 menu button Window sharing
+298 menu bar
+	299 Chrome
+	300 File
+	301 Edit
+	302 View
+	303 History
+	304 Bookmarks
+	305 Profiles
+	306 Tab
+	307 Window
+	308 Help
+
+The focused UI element is 147 text entry area (settable) Console prompt, Value: 

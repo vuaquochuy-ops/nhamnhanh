@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "courses": 83,
+  "scenarios": 83,
+  "checks": 747,
+  "commands": 46760,
+  "answers": 13951,
+  "failures": [],
+  "batchClock": {
+    "course": "M3",
+    "prompt": "14 × 2",
+    "targetMs": 3432,
+    "budgetMs": 5720,
+    "elapsedMs": 2300,
+    "result": {
+      "kind": "interrupted",
+      "correct": true,
+      "qualified": false,
+      "typed": "28",
+      "elapsed": 5720,
+      "question": {
+        "prompt": "14 × 2",
+        "answer": 28,
+        "source": "M3",
+        "targetMs": 3432,
+        "d": 2.2,
+        "intro": "Tách một thừa số theo hàng. Nhân từng phần với thừa số còn lại rồi cộng các tích; giữ đúng giá trị chục, trăm.",
+        "nodes": [
+          {
+            "id": "n1",
+            "op": "mul",
+            "args": [
+              10,
+              2
+            ],
+            "dependsOn": [],
+            "expression": "10 × 2",
+            "value": 20,
+            "label": "Nhân phần 10",
+            "why": "Tính số lần của cùng một phần.",
+            "role": "compute",
+            "trivial": false
+          },
+          {
+            "id": "n2",
+            "op": "mul",
+            "args": [
+              4,
+              2
+            ],
+            "dependsOn": [],
+            "expression": "4 × 2",
+            "value": 8,
+            "label": "Nhân phần 4",
+            "why": "Tính số lần của cùng một phần.",
+            "role": "compute",
+            "trivial": false
+          },
+          {
+            "id": "n3",
+            "op": "add",
+            "args": [
+              "n1",
+              "n2"
+            ],
+            "dependsOn": [
+              "n1",
+              "n2"
+            ],
+            "expression": "{n1} + {n2}",
+            "value": 28,
+            "label": "Ghép các tích thành phần",
+            "why": "Gộp đúng các phần vừa tìm được.",
+            "role": "compute",
+            "trivial": false
+          }
+        ],
+        "kind": "steps",
+        "config": {},
+        "model": null,
+        "factKey": "M3:14 × 2"
+      }
+    },
+    "expected": "qualified",
+    "actual": "interrupted"
+  }
+}
+(node:36286) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

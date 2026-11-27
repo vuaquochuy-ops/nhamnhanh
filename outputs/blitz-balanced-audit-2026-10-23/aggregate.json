@@ -1,0 +1,61 @@
+{
+  "snapshotAt": 1792741384972,
+  "lastReceivedAt": 1792741259249,
+  "manifest_missing": [],
+  "flags_count": 0,
+  "screened_accounts": 153,
+  "excluded_any_practice_complete": 15,
+  "audit_accounts": 138,
+  "selected_plays": 478,
+  "research_clock_subset_plays": 278,
+  "timing_ms_missing_or_invalid": 0,
+  "thresholds": {
+    "0.05": {
+      "accounts_0": 3,
+      "accounts_1": 26,
+      "accounts_2": 109,
+      "cards_by_focus": {
+        "accuracy": 178,
+        "optimize": 42,
+        "over_budget": 24
+      },
+      "accounts_with_single_accuracy_top1": 49
+    },
+    "0.1": {
+      "accounts_0": 17,
+      "accounts_1": 47,
+      "accounts_2": 74,
+      "cards_by_focus": {
+        "accuracy": 141,
+        "optimize": 35,
+        "over_budget": 19
+      },
+      "accounts_with_single_accuracy_top1": 49
+    },
+    "0.125": {
+      "accounts_0": 33,
+      "accounts_1": 46,
+      "accounts_2": 59,
+      "cards_by_focus": {
+        "optimize": 34,
+        "accuracy": 117,
+        "over_budget": 13
+      },
+      "accounts_with_single_accuracy_top1": 49
+    },
+    "0.15": {
+      "accounts_0": 37,
+      "accounts_1": 53,
+      "accounts_2": 48,
+      "cards_by_focus": {
+        "optimize": 24,
+        "accuracy": 114,
+        "over_budget": 11
+      },
+      "accounts_with_single_accuracy_top1": 49
+    }
+  },
+  "accounts_changed_by_formula_at_0125": 9,
+  "accounts_changed_between_010_and_0125": 33,
+  "accounts_with_research_timing": 117
+}

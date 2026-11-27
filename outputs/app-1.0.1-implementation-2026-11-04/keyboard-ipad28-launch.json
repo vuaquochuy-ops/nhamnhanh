@@ -1,0 +1,56 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "00008020-001103261104003A",
+      "com.nhamnhanh.app",
+      "--json-output",
+      "../../outputs/app-1.0.1-implementation-2026-11-04/keyboard-ipad28-launch.json"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "0232BBDC-A30D-576B-A26D-DE49F235FE2E",
+    "launchOptions" : {
+      "activatedWhenStarted" : true,
+      "arguments" : [
+
+      ],
+      "environmentVariables" : {
+        "TERM" : "dumb"
+      },
+      "platformSpecificOptions" : {
+
+      },
+      "startStopped" : false,
+      "terminateExistingInstances" : false,
+      "user" : {
+        "active" : true
+      }
+    },
+    "process" : {
+      "auditToken" : [
+        4294967295,
+        501,
+        501,
+        501,
+        501,
+        1282,
+        0,
+        3558
+      ],
+      "executable" : "file:///private/var/containers/Bundle/Application/98D82474-84FE-416B-9E48-62F88E54B152/NhmNhanh.app/NhmNhanh",
+      "processIdentifier" : 1282
+    }
+  }
+}

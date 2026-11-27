@@ -1,0 +1,179 @@
+{
+ "snapshot_vn": "2026-11-13T14:40:51.319000+07:00",
+ "since_vn": "2026-11-10 01:20",
+ "days": {
+  "2026-11-10": {
+   "web_active": 211,
+   "by_kind": {
+    "safari-ios": 38,
+    "android-or-other": 49,
+    "inapp-ios": 29,
+    "inapp-android": 7,
+    "native": 94,
+    "desktop": 52,
+    "icon": 36
+   },
+   "inapp_ios_eligible": 29,
+   "inapp_ios_shown": 11,
+   "safari_eligible": 32,
+   "safari_dismissed_before": 0,
+   "safari_shown": 20,
+   "any_shown_all": 32,
+   "store_open_all": 5,
+   "shown_by_source": {
+    "inapp": 11,
+    "result": 21
+   },
+   "store_by_source": {
+    "result": 1,
+    "banner": 3,
+    "inapp": 1
+   },
+   "bar_or_banner_shown": {
+    "app_bar_shown": 158,
+    "app_entry_shown": 9
+   },
+   "suppressed": {
+    "suppressed:survey_a:invite_same_screen": 84,
+    "suppressed:return_survey:invite_same_screen": 40,
+    "suppressed:return_survey:budget": 181,
+    "suppressed:return_survey:seen_today": 138,
+    "suppressed:return_survey:standalone_first": 1,
+    "suppressed:survey_a:seen_today_source": 19,
+    "suppressed:return_survey:escape_arrival": 1
+   }
+  },
+  "2026-11-11": {
+   "web_active": 142,
+   "by_kind": {
+    "native": 88,
+    "android-or-other": 31,
+    "desktop": 43,
+    "icon": 22,
+    "inapp-android": 8,
+    "inapp-ios": 16,
+    "safari-ios": 22
+   },
+   "inapp_ios_eligible": 16,
+   "inapp_ios_shown": 3,
+   "safari_eligible": 17,
+   "safari_dismissed_before": 2,
+   "safari_shown": 5,
+   "any_shown_all": 9,
+   "store_open_all": 1,
+   "shown_by_source": {
+    "inapp": 4,
+    "result": 5
+   },
+   "store_by_source": {
+    "bar": 2
+   },
+   "bar_or_banner_shown": {
+    "app_bar_shown": 101,
+    "app_entry_shown": 3
+   },
+   "suppressed": {
+    "suppressed:return_survey:seen_today": 149,
+    "suppressed:survey_a:invite_same_screen": 33,
+    "suppressed:return_survey:budget": 174,
+    "suppressed:return_survey:escape_arrival": 22,
+    "suppressed:return_survey:invite_same_screen": 10,
+    "suppressed:return_survey:standalone_first": 9,
+    "suppressed:homescreen_sheet:budget": 3
+   }
+  },
+  "2026-11-12": {
+   "web_active": 125,
+   "by_kind": {
+    "native": 84,
+    "android-or-other": 18,
+    "safari-ios": 27,
+    "icon": 26,
+    "inapp-ios": 13,
+    "inapp-android": 5,
+    "desktop": 36
+   },
+   "inapp_ios_eligible": 12,
+   "inapp_ios_shown": 5,
+   "safari_eligible": 24,
+   "safari_dismissed_before": 2,
+   "safari_shown": 12,
+   "any_shown_all": 17,
+   "store_open_all": 4,
+   "shown_by_source": {
+    "result": 12,
+    "inapp": 5
+   },
+   "store_by_source": {
+    "result": 3,
+    "banner": 1
+   },
+   "bar_or_banner_shown": {
+    "app_bar_shown": 85,
+    "app_entry_shown": 6
+   },
+   "suppressed": {
+    "suppressed:survey_a:invite_same_screen": 36,
+    "suppressed:return_survey:invite_same_screen": 12,
+    "suppressed:return_survey:budget": 209,
+    "suppressed:return_survey:seen_today": 69,
+    "suppressed:return_survey:standalone_first": 10,
+    "suppressed:return_survey:escape_arrival": 8
+   }
+  },
+  "2026-11-13": {
+   "web_active": 63,
+   "by_kind": {
+    "native": 42,
+    "desktop": 22,
+    "inapp-ios": 8,
+    "icon": 13,
+    "android-or-other": 11,
+    "safari-ios": 8,
+    "inapp-android": 1
+   },
+   "inapp_ios_eligible": 8,
+   "inapp_ios_shown": 1,
+   "safari_eligible": 8,
+   "safari_dismissed_before": 4,
+   "safari_shown": 2,
+   "any_shown_all": 3,
+   "store_open_all": 1,
+   "shown_by_source": {
+    "result": 3
+   },
+   "store_by_source": {
+    "inapp": 1
+   },
+   "bar_or_banner_shown": {
+    "app_bar_shown": 27,
+    "app_entry_shown": 3
+   },
+   "suppressed": {
+    "suppressed:return_survey:budget": 69,
+    "suppressed:return_survey:seen_today": 25,
+    "suppressed:survey_a:invite_same_screen": 7,
+    "suppressed:return_survey:invite_same_screen": 5,
+    "suppressed:return_survey:escape_arrival": 1,
+    "suppressed:return_survey:standalone_first": 1
+   }
+  }
+ },
+ "totals": {
+  "web_active": 541,
+  "inapp_ios_eligible": 65,
+  "inapp_ios_shown": 20,
+  "safari_eligible": 81,
+  "safari_dismissed_before": 8,
+  "safari_shown": 39,
+  "any_shown_all": 61,
+  "store_open_all": 11,
+  "kind:safari-ios": 95,
+  "kind:android-or-other": 109,
+  "kind:inapp-ios": 66,
+  "kind:inapp-android": 21,
+  "kind:native": 308,
+  "kind:desktop": 153,
+  "kind:icon": 97
+ }
+}

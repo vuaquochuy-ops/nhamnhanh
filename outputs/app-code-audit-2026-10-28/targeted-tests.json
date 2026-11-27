@@ -1,0 +1,46 @@
+[
+  {
+    "suite": "test:i18n-ui",
+    "returncode": 0
+  },
+  {
+    "suite": "test:copy",
+    "returncode": 0
+  },
+  {
+    "suite": "test:practice-localization",
+    "returncode": 0,
+    "initialFailure": "audit workspace setup: output directory missing",
+    "rerun": "PASS after correcting audit environment; source unchanged"
+  },
+  {
+    "suite": "test:native-practice-flow-client",
+    "returncode": 0
+  },
+  {
+    "suite": "test:native-practice-flow-nav",
+    "returncode": 0
+  },
+  {
+    "suite": "test:versus-entry-client",
+    "returncode": 0
+  },
+  {
+    "suite": "test:native-result-motion",
+    "returncode": 0
+  },
+  {
+    "suite": "test:native-stability",
+    "returncode": 0
+  },
+  {
+    "suite": "test:native-audio",
+    "returncode": 0
+  },
+  {
+    "suite": "test:training-journal-client",
+    "returncode": 0,
+    "initialFailure": "tsx CLI IPC sandbox restriction",
+    "rerun": "PASS after correcting audit environment; source unchanged"
+  }
+]

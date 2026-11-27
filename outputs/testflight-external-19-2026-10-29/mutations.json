@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-10-28T20:44:19.163Z",
+  "mutations": [
+    {
+      "method": "PATCH",
+      "path": "/v1/betaBuildLocalizations/d3206ed8-2d29-4de6-aa4f-a6a136c77de6",
+      "status": 200,
+      "recordId": "d3206ed8-2d29-4de6-aa4f-a6a136c77de6"
+    },
+    {
+      "method": "PATCH",
+      "path": "/v1/betaAppLocalizations/c99f50d9-9bf0-4968-8423-a650b806c4ec",
+      "status": 200,
+      "recordId": "c99f50d9-9bf0-4968-8423-a650b806c4ec"
+    },
+    {
+      "method": "PATCH",
+      "path": "/v1/betaAppReviewDetails/6823474910",
+      "status": 200,
+      "recordId": "6823474910"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/betaGroups/d6fe775c-93f4-47df-81a6-4c516f812a4f/relationships/builds",
+      "status": 204
+    },
+    {
+      "method": "POST",
+      "path": "/v1/betaAppReviewSubmissions",
+      "status": 201,
+      "recordId": "1e72c374-fa63-4c4c-adde-e099b2963a89"
+    }
+  ]
+}

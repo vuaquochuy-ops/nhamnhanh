@@ -1,0 +1,63 @@
+{
+  "branch": "codex/app-1.0.1-20261104",
+  "head": "12d5269",
+  "appBase": "119240b",
+  "firstWeb": "98b7ff0",
+  "webMerged": "a236f21a99e574179347356e07d328b5685766df",
+  "merge": "14fb07ce0e392badb19c5b65dc4132e5929052d3",
+  "ios": {
+    "version": "1.0.1",
+    "build": 26,
+    "signing": "Apple Development",
+    "installed": "iPad (iPadOS 18.7.8)",
+    "sha256": [
+      "34fcae9a997564ff0ea3d72f649ab8e19de654735ccd9062047852a606561292  /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app/NhmNhanh",
+      "29569f5746900c144328abdae102bd6f5f411541a236564075b21a90986262dc  /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app/main.jsbundle"
+    ],
+    "iphonePreviouslyInstalledSha256": [
+      "239871c16eda37ab67cd81bad82a107f181547cfbf5cf44044ef8af618f56681  /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app/NhmNhanh",
+      "29569f5746900c144328abdae102bd6f5f411541a236564075b21a90986262dc  /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app/main.jsbundle"
+    ],
+    "installedDevices": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "build": 24,
+        "source": "f8a0a7c"
+      },
+      {
+        "device": "iPad (iPadOS 18.7.8)",
+        "build": 26,
+        "source": "12d5269"
+      }
+    ],
+    "ipadProfile": "4de0ced9-4c44-4d8d-9a0f-743c578ca808",
+    "ipadVerification": "ipad-audio26-installed-version.txt",
+    "jsBundleUnchangedAfterIpadSigning": true,
+    "build24Sha256": [
+      "31fc1dfaf8a11ed37c51cd1b65f620eb60fbe7b175b7c443f4ff26964d770a01  /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app/NhmNhanh",
+      "29569f5746900c144328abdae102bd6f5f411541a236564075b21a90986262dc  /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app/main.jsbundle"
+    ],
+    "source": "12d5269",
+    "diagnosticProbeAbsent": true,
+    "ipadUserAudioQa": {
+      "build": 26,
+      "confirmedBy": "Huy",
+      "correctAndComboAfterHome10Seconds": true,
+      "dateVN": "2026-11-05",
+      "lockControlCenterAndMuteQa": "pending"
+    }
+  },
+  "android": {
+    "version": "1.0.1",
+    "build": 5,
+    "signing": "local debug",
+    "sha256": "8e3ec5a589b1a34f4558d35f10119f8ea92ef26dd8dfbe09e5dca4b97b9047cc",
+    "installed": "Pixel_8 API 36",
+    "installedSha256": "8e3ec5a589b1a34f4558d35f10119f8ea92ef26dd8dfbe09e5dca4b97b9047cc",
+    "source": "f8a0a7c"
+  },
+  "upload": false,
+  "deploy": false,
+  "releaseEntrypoint": "index.ts",
+  "screenshotFixtureExcluded": true
+}

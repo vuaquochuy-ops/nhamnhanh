@@ -1,0 +1,12 @@
+✔ M1 starts with24 small cells and an adjacent live total; all row/column combinations have exact cell counts (100.277208ms)
+✔ row and column controls change independent dimensions and respect1..12 limits (1.118292ms)
+✔ only M1 changes renderer/version; exploration keeps the question, answers, notes and saved state contract (1.827459ms)
+✔ live exploration starts from1x1 for every M1 fact; reset cannot reveal the source dimensions (0.406667ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 432.424416

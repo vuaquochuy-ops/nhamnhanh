@@ -1,0 +1,20 @@
+{
+  "timeUtc": "2026-10-26T16:25:03.978Z",
+  "base": "https://nham-nhanh-giai-doan-1-production.up.railway.app",
+  "requests": 30,
+  "status": "PASS",
+  "environment": "production",
+  "assessmentPolicy": "small-domains-20261026-v1",
+  "checks": [
+    "fresh synthetic guest",
+    "OPEN idempotency",
+    "fresh full 7/7 small-domain Master",
+    "persisted completion",
+    "owner isolation",
+    "fixture/reset/import closed"
+  ],
+  "qualified": 7,
+  "questionCount": 7,
+  "rankedGameWrites": 0,
+  "limitation": "API QA only; no seeded production goals or player data; no browser/device acceptance"
+}

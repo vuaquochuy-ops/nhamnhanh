@@ -1,0 +1,77 @@
+{
+  "verified_via": "Railway browser console, DatabaseSync readOnly:true; screenshot observed 04/11/2026 approx 23:32 VN",
+  "qaFlags": 3,
+  "events": [
+    {
+      "type": "escape_flow",
+      "action": "handoff_redeemed",
+      "loginCarried": 1,
+      "loginSkip": null
+    },
+    {
+      "type": "escape_flow",
+      "action": "handoff_redeemed",
+      "loginCarried": 0,
+      "loginSkip": "revoked"
+    },
+    {
+      "type": "homescreen_flow",
+      "action": "standalone_restore_ok",
+      "loginCarried": 1,
+      "loginSkip": null
+    },
+    {
+      "type": "homescreen_flow",
+      "action": "standalone_restore_ok",
+      "loginCarried": 0,
+      "loginSkip": "revoked"
+    }
+  ],
+  "ledger": [
+    {
+      "flow": "escape",
+      "login_source": null,
+      "login_carried": null,
+      "login_skip": null,
+      "n": 1
+    },
+    {
+      "flow": "escape",
+      "login_source": 1,
+      "login_carried": 0,
+      "login_skip": "revoked",
+      "n": 1
+    },
+    {
+      "flow": "escape",
+      "login_source": 1,
+      "login_carried": 1,
+      "login_skip": null,
+      "n": 1
+    },
+    {
+      "flow": "homescreen",
+      "login_source": null,
+      "login_carried": null,
+      "login_skip": null,
+      "n": 1
+    },
+    {
+      "flow": "homescreen",
+      "login_source": 1,
+      "login_carried": 0,
+      "login_skip": "revoked",
+      "n": 1
+    },
+    {
+      "flow": "homescreen",
+      "login_source": 1,
+      "login_carried": 1,
+      "login_skip": null,
+      "n": 1
+    }
+  ],
+  "reportAvailable": true,
+  "reportFlows": 2,
+  "rawPlayerRecordsRead": false
+}

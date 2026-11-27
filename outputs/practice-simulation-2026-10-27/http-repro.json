@@ -1,0 +1,33 @@
+{
+  "at": "2026-10-27T04:20:03.203Z",
+  "source": "9755d0c",
+  "scope": "Production flags, real HTTP server and disposable synthetic SQLite only",
+  "checks": [
+    {
+      "scenario": "BEGIN+correct SUBMIT in batch",
+      "status": 200,
+      "elapsed": 2300,
+      "targetMs": 3432,
+      "actual": "interrupted",
+      "expected": "qualified"
+    },
+    {
+      "scenario": "BEGIN+TIMEOUT retry 1",
+      "status": 409,
+      "error": "Câu chưa hết giờ.",
+      "transactionUnchanged": true
+    },
+    {
+      "scenario": "BEGIN+TIMEOUT retry 2",
+      "status": 409,
+      "error": "Câu chưa hết giờ.",
+      "transactionUnchanged": true
+    },
+    {
+      "scenario": "BEGIN+TIMEOUT retry 3",
+      "status": 409,
+      "error": "Câu chưa hết giờ.",
+      "transactionUnchanged": true
+    }
+  ]
+}

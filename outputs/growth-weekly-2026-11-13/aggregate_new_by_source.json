@@ -1,0 +1,136 @@
+{
+ "snapshot_vn": "2026-11-13T14:40:51.319000+07:00",
+ "window": [
+  "2026-11-06",
+  "2026-11-12"
+ ],
+ "new_players": 864,
+ "by_segment": {
+  "all": {
+   "n": 864,
+   "source": {
+    "friend:versus_invite": 68,
+    "threads-link": 122,
+    "other-link": 45,
+    "friend:group_invite": 114,
+    "none": 515
+   },
+   "first_mode": {
+    "zen": 38,
+    "versus": 101,
+    "sprint": 429,
+    "group": 125,
+    "blitz": 171
+   },
+   "d1": {
+    "friend:versus_invite": {
+     "n": 68,
+     "ret": 8,
+     "pct": 11.8
+    },
+    "threads-link": {
+     "n": 113,
+     "ret": 17,
+     "pct": 15.0
+    },
+    "other-link": {
+     "n": 43,
+     "ret": 7,
+     "pct": 16.3
+    },
+    "friend:group_invite": {
+     "n": 102,
+     "ret": 4,
+     "pct": 3.9
+    },
+    "none": {
+     "n": 472,
+     "ret": 138,
+     "pct": 29.2
+    }
+   }
+  },
+  "web": {
+   "n": 563,
+   "source": {
+    "friend:versus_invite": 65,
+    "threads-link": 122,
+    "other-link": 44,
+    "friend:group_invite": 109,
+    "none": 223
+   },
+   "first_mode": {
+    "zen": 30,
+    "versus": 96,
+    "sprint": 154,
+    "group": 124,
+    "blitz": 159
+   },
+   "d1": {
+    "friend:versus_invite": {
+     "n": 65,
+     "ret": 6,
+     "pct": 9.2
+    },
+    "threads-link": {
+     "n": 113,
+     "ret": 17,
+     "pct": 15.0
+    },
+    "other-link": {
+     "n": 42,
+     "ret": 6,
+     "pct": 14.3
+    },
+    "friend:group_invite": {
+     "n": 97,
+     "ret": 2,
+     "pct": 2.1
+    },
+    "none": {
+     "n": 203,
+     "ret": 27,
+     "pct": 13.3
+    }
+   }
+  },
+  "native": {
+   "n": 301,
+   "source": {
+    "none": 292,
+    "friend:group_invite": 5,
+    "friend:versus_invite": 3,
+    "other-link": 1
+   },
+   "first_mode": {
+    "sprint": 275,
+    "blitz": 12,
+    "zen": 8,
+    "group": 1,
+    "versus": 5
+   },
+   "d1": {
+    "none": {
+     "n": 269,
+     "ret": 111,
+     "pct": 41.3
+    },
+    "friend:group_invite": {
+     "n": 5,
+     "ret": 2,
+     "pct": 40.0
+    },
+    "friend:versus_invite": {
+     "n": 3,
+     "ret": 2,
+     "pct": 66.7
+    },
+    "other-link": {
+     "n": 1,
+     "ret": 1,
+     "pct": 100.0
+    }
+   }
+  }
+ }
+}

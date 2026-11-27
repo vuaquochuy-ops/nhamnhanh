@@ -1,0 +1,1022 @@
+PASS test
+PASS test:hardening
+PASS test:survival
+PASS test:group
+PASS test:accounts
+PASS test:recovery
+PASS test:feedback
+PASS test:skills
+PASS test:rating
+PASS test:research
+PASS test:analytics
+PASS test:input
+PASS test:input-net
+PASS test:guest
+PASS test:queue
+PASS test:survey
+PASS test:temple
+PASS test:password-reset
+PASS test:feel
+PASS test:engagement
+PASS test:versus-history
+PASS test:versus-results
+PASS test:report-performance
+PASS test:activation
+FAIL test:activation-client
+ReferenceError: AbortController is not defined
+    at evalmachine.<anonymous>:1217:26
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+PASS test:manual-recovery
+PASS test:return-survey
+PASS test:mastery
+PASS test:questions
+PASS test:question-tickets
+PASS test:question-net
+PASS test:mastery-tracking
+FAIL test:mastery-tracking-client
+ReferenceError: AbortController is not defined
+    at evalmachine.<anonymous>:1223:26
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+PASS test:delete-account
+FAIL test:sprint-entry-client
+ReferenceError: appOwner is not defined
+    at Object.play (evalmachine.<anonymous>:4:53)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/sprintentryclienttest.cjs:27:43
+    at Object.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/sprintentryclienttest.cjs:46:3)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:244:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+
+FAIL test:native-client
+evalmachine.<anonymous>:2
+    if (account.sessionState !== 'ready')
+    ^
+
+ReferenceError: account is not defined
+    at evalmachine.<anonymous>:2:5
+    at evalmachine.<anonymous>:24:3
+    at Script.runInContext (node:vm:149:12)
+    at Script.runInNewContext (node:vm:154:17)
+    at Object.runInNewContext (node:vm:310:38)
+    at visit (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/nativeclienttest.cjs:9:66)
+    at visitNode2 (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/typescript/lib/typescript.js:32449:18)
+    at forEachChildInExpressionStatement (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/typescript/lib/typescript.js:32679:12)
+    at Object.forEachChild (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/typescript/lib/typescript.js:32970:35)
+    at visit (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/nativeclienttest.cjs:10:7)
+
+FAIL test:native-audio
+✘ [ERROR] No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+
+    ../src/audio/sounds.ts:15:19:
+      15 │   sixSeven:require('../../assets/sounds/six-seven-f.mp3'),
+         ╵                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/audio/sounds.ts:15:19: ERROR: No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+FAIL test:native-stability
+✘ [ERROR] No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+
+    ../src/audio/sounds.ts:15:19:
+      15 │   sixSeven:require('../../assets/sounds/six-seven-f.mp3'),
+         ╵                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/audio/sounds.ts:15:19: ERROR: No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:native-pad
+FAIL test:native-parity
+✘ [ERROR] No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+
+    ../src/audio/sounds.ts:15:19:
+      15 │   sixSeven:require('../../assets/sounds/six-seven-f.mp3'),
+         ╵                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/audio/sounds.ts:15:19: ERROR: No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:native-effects
+PASS test:native-result-motion
+PASS test:native-ui-audit-fixes
+PASS test:throne-share-client
+PASS test:group-throne
+PASS test:group-session
+PASS test:group-session-net
+FAIL test:group-tracking-client
+ReferenceError: AbortController is not defined
+    at evalmachine.<anonymous>:1220:26
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+PASS test:group-persistence
+PASS test:versus-combat
+PASS test:versus-combat-net
+FAIL test:versus-client
+✘ [ERROR] No matching export in "mock:react-native" for import "AppState"
+
+    ../src/net/useVersus.ts:2:8:
+      2 │ import {AppState, Platform} from 'react-native';
+        ╵         ~~~~~~~~
+
+✘ [ERROR] No matching export in "mock:../account/track" for import "optionalVisitorId"
+
+    ../src/net/useVersus.ts:21:72:
+      21 │ ...gement, setPlayIntent, optionalVisitorId} from '../account/track';
+         ╵                           ~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 2 errors:
+../src/net/useVersus.ts:2:8: ERROR: No matching export in "mock:react-native" for import "AppState"
+../src/net/useVersus.ts:21:72: ERROR: No matching export in "mock:../account/track" for import "optionalVisitorId"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:group-feedback-client
+PASS test:duel-feedback
+PASS test:versus-pairs
+PASS test:versus-pairs-net
+PASS test:tower
+PASS test:tower-net
+PASS test:tower-tracking
+PASS test:tower-client
+PASS test:tower-report-v2
+PASS test:tower-report-performance
+FAIL test:tower-screen-qa
+✘ [ERROR] Expected "from" but found "{"
+
+    ../../android-20261103/node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12:
+      13 │ import type {HostComponent} from '../../src/private/types/HostComp...
+         │             ^
+         ╵             from
+
+Error: Build failed with 1 error:
+../../android-20261103/node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12: ERROR: Expected "from" but found "{"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+FAIL test:pencil
+✘ [ERROR] No matching export in "fixture:react-native" for import "Platform"
+
+    ../src/training/featureFlag.ts:1:8:
+      1 │ import {Platform} from 'react-native';
+        ╵         ~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/training/featureFlag.ts:1:8: ERROR: No matching export in "fixture:react-native" for import "Platform"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:i18n
+PASS test:language-account
+FAIL test:copy
+2266 copy keys; 7 untranslated
+"Bậc 2–5 có bảng riêng và bảng Tổng. Không cộng NQ." src/native/NativeTempleScreen.tsx
+"Tổng · Bậc cao hơn xếp trước" src/native/NativeTempleScreen.tsx
+"Bậc {0} · Thời gian sau phạt" src/native/NativeTempleScreen.tsx
+"Gần bạn" src/native/NativeTempleScreen.tsx
+"Top đầu" src/native/NativeTempleScreen.tsx
+"Đứng đầu bậc 1" src/native/NativeTempleScreen.tsx
+"Chơi một ván để xem những người gần hạng của bạn." src/native/NativeTempleScreen.tsx
+node:child_process:964
+    throw err;
+    ^
+
+Error: Command failed: /opt/homebrew/Cellar/node/24.10.0/bin/node /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/scripts/localization-copy.cjs --check
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execFileSync (node:child_process:961:15)
+    at Object.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/localizationcopytest.cjs:2:1)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14) {
+  status: 1,
+  signal: null,
+  output: [ null, null, null ],
+  pid: 22921,
+  stdout: null,
+  stderr: null
+}
+
+Node.js v24.10.0
+
+FAIL test:i18n-ui
+✘ [ERROR] No matching export in "copy-screen:../audio/androidLatency" for import "beginAudioLatencyProbe"
+
+    ../src/components/NumPad.tsx:1:8:
+      1 │ import {beginAudioLatencyProbe} from '../audio/androidLatency';
+        ╵         ~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No matching export in "copy-screen:react-native" for import "BackHandler"
+
+    ../src/native/useAndroidBack.ts:2:8:
+      2 │ import {BackHandler, Platform} from 'react-native';
+        ╵         ~~~~~~~~~~~
+
+✘ [ERROR] No matching export in "copy-screen:react-native" for import "Switch"
+
+    ../src/components/AnalyticsPrivacy.tsx:2:27:
+      2 │ import {Linking,StyleSheet,Switch,View} from 'react-native';
+        ╵                            ~~~~~~
+
+Error: Build failed with 3 errors:
+../src/components/AnalyticsPrivacy.tsx:2:27: ERROR: No matching export in "copy-screen:react-native" for import "Switch"
+../src/components/NumPad.tsx:1:8: ERROR: No matching export in "copy-screen:../audio/androidLatency" for import "beginAudioLatencyProbe"
+../src/native/useAndroidBack.ts:2:8: ERROR: No matching export in "copy-screen:react-native" for import "BackHandler"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:app-links
+PASS test:link-entry
+PASS test:result-share
+PASS test:result-image-hook
+PASS test:analytics-consent
+PASS test:safety
+PASS test:safety-net
+PASS test:safety-client
+FAIL test:buffered-feedback
+✘ [ERROR] No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+
+    ../src/audio/sounds.ts:15:19:
+      15 │   sixSeven:require('../../assets/sounds/six-seven-f.mp3'),
+         ╵                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/audio/sounds.ts:15:19: ERROR: No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+FAIL test:audio-preferences
+✘ [ERROR] No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+
+    ../src/audio/sounds.ts:15:19:
+      15 │   sixSeven:require('../../assets/sounds/six-seven-f.mp3'),
+         ╵                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/audio/sounds.ts:15:19: ERROR: No loader is configured for ".mp3" files: ../assets/sounds/six-seven-f.mp3
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:music-recovery
+FAIL test:account-session-client
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'Đã đăng nhập. Thiết bị chưa cập nhật hết thành tích cục bộ; hãy thử mở lại ứng dụng.'
+- ''
+
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/accountsessionclienttest.cjs:38:473
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'Đã đăng nhập. Thiết bị chưa cập nhật hết thành tích cục bộ; hãy thử mở lại ứng dụng.',
+  expected: '',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+PASS test:connection-timing
+FAIL test:survey-client
+✘ [ERROR] No matching export in "survey-host:react" for import "useSyncExternalStore"
+
+    ../src/account/useAnalyticsConsent.ts:1:8:
+      1 │ import {useSyncExternalStore} from 'react';
+        ╵         ~~~~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/account/useAnalyticsConsent.ts:1:8: ERROR: No matching export in "survey-host:react" for import "useSyncExternalStore"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:account-api-client
+FAIL test:group-connection-client
+✘ [ERROR] Expected "from" but found "{"
+
+    ../../android-20261103/node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12:
+      13 │ import type {HostComponent} from '../../src/private/types/HostComp...
+         │             ^
+         ╵             from
+
+Error: Build failed with 1 error:
+../../android-20261103/node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12: ERROR: Expected "from" but found "{"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+FAIL test:versus-entry-client
+✘ [ERROR] No matching export in "audit:react-native" for import "AppState"
+
+    ../src/net/useVersus.ts:2:8:
+      2 │ import {AppState, Platform} from 'react-native';
+        ╵         ~~~~~~~~
+
+✘ [ERROR] No matching export in "audit:../account/track" for import "optionalVisitorId"
+
+    ../src/net/useVersus.ts:21:72:
+      21 │ ...gement, setPlayIntent, optionalVisitorId} from '../account/track';
+         ╵                           ~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 2 errors:
+../src/net/useVersus.ts:2:8: ERROR: No matching export in "audit:react-native" for import "AppState"
+../src/net/useVersus.ts:21:72: ERROR: No matching export in "audit:../account/track" for import "optionalVisitorId"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:versus-entry-net
+PASS test:versus-entry-storage
+PASS test:native-practice-ui
+PASS test:native-practice-bridge
+PASS test:native-practice-screen
+PASS test:training
+FAIL test:training-net
+(node:23067) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ null
+- 'noindex, nofollow'
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingnettest.ts:219:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: null,
+  expected: 'noindex, nofollow',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:training-fixtures
+PASS test:training-explanations
+PASS test:training-journey
+PASS test:training-blitz
+PASS test:training-library
+PASS test:training-blitz-net
+PASS test:training-tower-net
+PASS test:training-tower
+PASS test:training-library-target
+PASS test:training-library-evidence
+PASS test:training-library-context
+PASS test:training-library-context-net
+PASS test:training-library-policy
+PASS test:training-library-policy-net
+PASS test:training-history
+PASS test:training-operation-goals
+PASS test:training-library-v2
+PASS test:training-library-logic-fixes
+PASS test:training-library-batch
+FAIL test:training-library-v2-net
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+503 !== 200
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/traininglibraryv2nettest.ts:16:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 503,
+  expected: 200,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:training-production
+PASS test:native-practice-flow-net
+PASS test:native-practice-flow-client
+FAIL test:native-practice-flow-nav
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'game' !== 'result'
+
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/nativepracticeflownavtest.cjs:17:69 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'game',
+  expected: 'result',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+evalmachine.<anonymous>:11
+    void recordSoloCompletion(game.ticket?.id ?? result.telemetryPlay ?? `${result.mode}:${result.seed}:${Date.now()}`);
+    ^
+
+ReferenceError: recordSoloCompletion is not defined
+    at Object.finish (evalmachine.<anonymous>:11:5)
+
+Node.js v24.10.0
+
+FAIL test:practice-localization
+</h2></div><p>8 câu không tính giờ. Gợi nhớ trước, rồi tự nhớ lại.</p><button type="button" class="text-button lp-step-link" data-phase="practice">Làm thử →</button></li><li class="lp-step"><div class="row"><h2><span class="lp-step-mark" aria-hidden="true">3</span>Tự làm</h2></div><p>20 câu · cần 18 câu đạt</p><p class="fine">Có dùng trợ giúp hoặc tạm dừng thì câu đó không tính đạt.</p><button type="button" class="text-button lp-step-link" data-phase="exam">Làm thử →</button></li></ol><div class="lp-prep-cta"><button class="button">Bước 1 · Cùng làm một câu</button></div></main></div>...',
+  expected: ' class="vm-scene vm-kind-recall pr-scene vm-preview" data-visual-model="recall" data-support-level="0" data-progressive="true" aria-label="Các dữ kiện và kết quả đã tìm"><div class="as-sequence c1-counters"><div class="c1-before" data-counter-stage="before"><small class="c1-stage-label">Ban đầu</small><div class="c1-source-groups"><div role="img" aria-label="8 chấm xanh"><div class="c1-dot-group"><span class="c1-counter c1-counter-green" data-counter-color="green"></span><span class="c1-counter c1-counter-green" data-counter-color="green"></span><span class="c1-counter c1-counter-green" data-counter-color="green"></span><span class="c1-counter c1-counter-green" data-counter-color="green"></span><span class="c1-counter c1-counter-green" data-counter-color="green"></span><span class="c1-counter c1-counter-green" data-counter-color="green"></span><span class="c1-counter c1-counter-green" data-counter-color="green"></span><span class="c1-counter c1-counter-green" data-counter-color="green"></span></div><small>8 chấm xanh</small></div><span class="c1-plus">+</span><div role="img" aria-label="7 chấm vàng"><div class="c1-dot-group"><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span></div><small>7 chấm vàng</small></div></div></div><p class="rv-copy c1-move-caption">Chuyển 2 chấm vàng vào khung, ghép đủ 10.</p><div class="c1-arranged" data-counter-stage="arranged"><div class="c1-frame-group"><div class="rv-ten-frame c1-frame" role="img" aria-label="8 chấm xanh và 2 chấm vàng trong khung 10"><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-known c1-counter c1-counter-green" data-counter-color="green"></span><span class="rv-dot-added c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="rv-dot-added c1-counter c1-counter-yellow" data-counter-color="yellow"></span></div><small>Đủ 10 chấm</small></div><div class="c1-outside" role="img" aria-label="5 chấm vàng còn ở ngoài khung"><div class="c1-dot-group"><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span><span class="c1-counter c1-counter-yellow" data-counter-color="yellow"></span></div><small>Còn 5 chấm vàng</small></div></div><div class="as-worked-steps"><div class="as-worked-step" data-memory-part="c1_gap"><span class="as-step-number">1</span><div class="as-complete-equation"><span>8 + </span><output class="vm-value vm-done" data-model-node="c1_gap" data-model-status="done" aria-label="Tìm phần để làm đầy 10: 2"><span>2</span></output><span> = 10</span></div></div><div class="as-worked-step" data-memory-part="c1_rest"><span class="as-step-number">2</span><div class="as-complete-equation"><span>7 − 2 =</span><output class="vm-value vm-done" data-model-node="c1_rest" data-model-status="done" aria-label="Tìm phần còn lại: 5"><span>5</span></output></div></div><div class="as-worked-step" data-memory-part="n1"><span class="as-step-number">3</span><div class="as-complete-equation"><span>10 + 5 =</span><output class="vm-value vm-done vm-final-value" data-model-node="n1" data-model-status="done" aria-label="Cộng phần còn lại vào 10: 15"><span>15</span></output></div></div></div></div></section><details class="lib-model-reference"><summary>Xem các phép tính trong ví dụ</summary><ol class="lib-intro-steps"><li>8 + 2 = 10</li><li>7 − 2 = 5</li><li>10 + 5 = 15</li></ol></details></section><div class="tp-route"><section aria-current="step"><div class="row"><h2>1 · Hiểu cách làm</h2></div><p>Một ví dụ tự điền, có hướng dẫn.</p><button class="button">Cùng làm một câu</button></section><section><div class="row"><h2>2 · Tập làm</h2></div><p>8 câu không tính giờ. Gợi nhớ trước, rồi tự nhớ lại.</p><button class="button secondary">Tập 8 câu</button></section><section><div class="row"><h2>3 · Tự làm</h2></div><p>20 câu · cần 18 câu đạt</p><p class="fine">Có dùng trợ giúp hoặc tạm dừng thì câu đó không tính đạt.</p><button class="button secondary">Thử tự làm</button></section></div><div class="lp-prep-cta"><button class="button">Cùng làm một câu</button></div></main></div>...',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+PASS test:training-library-journal
+FAIL test:training-journal-client
+(node:23739) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+0 !== 1
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingjournalclienttest.cjs:44:126)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async scenario (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingjournalclienttest.cjs:36:7)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingjournalclienttest.cjs:38:2) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+PASS test:practice-input-crash
+PASS test:android-phase-a
+PASS test:game-background
+PASS test:android-audio-fallback
+PASS test:report-optimization
+PASS test:report-events
+PASS test:sprint-result
+FAIL test:sprint-result-client
+✘ [ERROR] No matching export in "mock:react-native" for import "TurboModuleRegistry"
+
+    ../../android-20261103/node_modules/expo-modules-core/src/requireNativeModule.ts:1:9:
+      1 │ import { TurboModuleRegistry } from 'react-native';
+        ╵          ~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No matching export in "mock:react-native" for import "NativeEventEmitter"
+
+    ../../android-20261103/node_modules/expo-modules-core/src/LegacyEventEmitter.ts:2:9:
+      2 │ import { NativeEventEmitter, Platform } from 'react-native';
+        ╵          ~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No matching export in "mock:react-native" for import "AppState"
+
+    ../../android-20261103/node_modules/expo-sharing/build/useIncomingShare.js:2:9:
+      2 │ import { AppState } from 'react-native';
+        ╵          ~~~~~~~~
+
+Error: Build failed with 3 errors:
+../../android-20261103/node_modules/expo-modules-core/src/LegacyEventEmitter.ts:2:9: ERROR: No matching export in "mock:react-native" for import "NativeEventEmitter"
+../../android-20261103/node_modules/expo-modules-core/src/requireNativeModule.ts:1:9: ERROR: No matching export in "mock:react-native" for import "TurboModuleRegistry"
+../../android-20261103/node_modules/expo-sharing/build/useIncomingShare.js:2:9: ERROR: No matching export in "mock:react-native" for import "AppState"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:library-measure
+FAIL test:library-measure-client
+PASS actual hook lifecycle: exposure duration/visibility/dedupe, accepted input, checkpoints, bfcache, cleanup and owner isolation
+SyntaxError: "undefined" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/librarymeasureclienttest.cjs:47:96
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+PASS test:library-measure-net
+PASS test:practice
+PASS test:practice-client
+FAIL test:practice-screen
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(realMobile.includes(`${key}: mobileSoloLayout.${key}`))
+
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/practicescreentest.cjs:55:56
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+PASS test:practice-history
+PASS test:server-package
+PASS test:practice-cache
+PASS test:practice-performance
+FAIL test:auth-feedback-client
+equire('../../assets/sounds/key.wav'),
+         ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/wrong-clear.wav
+
+    ../src/audio/sounds.ts:30:22:
+      30 │   wrongClear: require('../../assets/sounds/wrong-clear.wav'),
+         ╵                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/attack.wav
+
+    ../src/audio/sounds.ts:46:18:
+      46 │   attack: require('../../assets/sounds/attack.wav'),
+         ╵                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/hit.wav
+
+    ../src/audio/sounds.ts:47:15:
+      47 │   hit: require('../../assets/sounds/hit.wav'),
+         ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/stamp.wav
+
+    ../src/audio/sounds.ts:53:17:
+      53 │   stamp: require('../../assets/sounds/stamp.wav'),
+         ╵                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/count.wav
+
+    ../src/audio/sounds.ts:44:17:
+      44 │   count: require('../../assets/sounds/count.wav'),
+         ╵                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/go.wav
+
+    ../src/audio/sounds.ts:45:14:
+      45 │   go: require('../../assets/sounds/go.wav'),
+         ╵               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/duel-danger.wav
+
+    ../src/audio/sounds.ts:23:21:
+      23 │   duelDanger:require('../../assets/sounds/duel-danger.wav'),
+         ╵                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/correct0.wav
+
+    ../src/audio/sounds.ts:33:20:
+      33 │   correct0: require('../../assets/sounds/correct0.wav'),
+         ╵                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/alarm.wav
+
+    ../src/audio/sounds.ts:56:17:
+      56 │   alarm: require('../../assets/sounds/alarm.wav'),
+         ╵                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/levelup.wav
+
+    ../src/audio/sounds.ts:55:19:
+      55 │   levelup: require('../../assets/sounds/levelup.wav'),
+         ╵                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/combo-break.wav
+
+    ../src/audio/sounds.ts:31:22:
+      31 │   comboBreak: require('../../assets/sounds/combo-break.wav'),
+         ╵                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/correct1.wav
+
+    ../src/audio/sounds.ts:34:20:
+      34 │   correct1: require('../../assets/sounds/correct1.wav'),
+         ╵                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/win.wav
+
+    ../src/audio/sounds.ts:48:15:
+      48 │   win: require('../../assets/sounds/win.wav'),
+         ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/vai.wav
+
+    ../src/audio/sounds.ts:57:15:
+      57 │   vai: require('../../assets/sounds/vai.wav'),
+         ╵                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/heat.wav
+
+    ../src/audio/sounds.ts:52:16:
+      52 │   heat: require('../../assets/sounds/heat.wav'),
+         ╵                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+✘ [ERROR] No loader is configured for ".wav" files: ../assets/sounds/tick.wav
+
+    ../src/audio/sounds.ts:54:16:
+      54 │   tick: require('../../assets/sounds/tick.wav'),
+         ╵                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 49 errors:
+../../android-20261103/node_modules/react-native/Libraries/Utilities/codegenNativeComponent.js:13:12: ERROR: Expected "from" but found "{"
+../src/audio/music.ts:23:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-a.wav
+../src/audio/music.ts:24:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-b.wav
+../src/audio/music.ts:25:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-c.wav
+../src/audio/music.ts:26:10: ERROR: No loader is configured for ".wav" files: ../assets/music/music-d.wav
+...
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:practice-tracking-client
+PASS test:practice-tracking
+PASS test:training-library-policy-ui
+FAIL test:training-connection-client
+PASS GET retries transient failures with a bounded backoff and stable request arguments
+PASS transport, timeout, invalid response and temporary HTTP codes retry; validation/conflicts do not
+PASS three failures exhaust the retry budget rather than looping forever
+PASS unmount cancels an in-progress backoff and never sends the next attempt
+PASS hub loads dedupe and use the compact endpoint; transient failure stays out of the hard-error banner
+PASS command retries reuse id, body, revision and batch when the response was lost after commit
+PASS quiet clock-conflict requests do not hide exhausted transport errors
+PASS cancelled owner lifetime cannot accept or retry late responses into another account
+PASS changing course cancels old commands and prevents old errors from blocking the new course
+PASS a failed command remains pending when a background hub GET succeeds
+PASS online/visible wake dedupes retries; explicit reload returns a recovery version even without a revision change
+PASS progress reload preserves the selected guided origin when the initial OPEN failed before commit
+PASS a late hub response cannot erase a newer confirmed completion and is revalidated
+TypeError: Cannot read properties of undefined (reading 'resolve')
+    at setup (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingconnectionclienttest.cjs:66:144)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingconnectionclienttest.cjs:76:17
+    at test (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingconnectionclienttest.cjs:13:49)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingconnectionclienttest.cjs:75:8
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+FAIL test:training-connection-net
+(node:24949) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24951) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Server Nhẩm Nhanh đang chạy ở cổng 0
+  ws://192.168.102.19:0
+  ws://169.254.78.55:0
+Để server chạy trong lúc chơi. Nhấn Ctrl + C để dừng.
+
+Kiểm thử ở cổng 56029
+
+Error: Practice bridge is not ready
+    at api (evalmachine.<anonymous>:37:20)
+    at trainingRetry (evalmachine.<anonymous>:87:20)
+    at LibraryConnection.transport (evalmachine.<anonymous>:141:23)
+    at LibraryConnection.load (evalmachine.<anonymous>:168:25)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingconnectionnettest.cjs:20:35
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+PASS test:history-query-performance
+FAIL test:training-feature-client
+nviteCode?:string }\n' +
+  '  | { name: "challenge"; challenge: Challenge }\n' +
+  '  | {\n' +
+  '      name: "game";\n' +
+  '      owner:string|null;ownerEpoch:number;\n' +
+  '      mode: ModeId;\n' +
+  '      key: number;\n' +
+  '      seed?: number;\n' +
+  '      ticket?: StartTicket;\n' +
+  '      mastery?: MasteryPlayContext;\n' +
+  '      skipRules?: boolean;\n' +
+  '      challenge?: Challenge | null;\n' +
+  '      /** Kỷ lục điểm cần phá khi bắt đầu ván (null nếu chưa có) — để hiện hiệu ứng "VÃI" đúng lúc phá kỷ lục */\n' +
+  '      best?: number | null;\n' +
+  '      practiceLink?:PracticeTransfer;\n' +
+  "      resultContext?: { recalled: Omit<RecalledField,'fieldSource'> & { fieldSource: RecalledField['fieldSource'] | 'ticket' }; history: SprintHistory };\n" +
+  '    }\n' +
+  '  | {\n' +
+  '      name: "result";\n' +
+  '      reviewOwner:string|null;\n' +
+  '      result: RunResult;\n' +
+  '      record: { isNew: boolean; previous: number | null };\n' +
+  '      challenge?: Challenge | null;\n' +
+  '      /** NQ sau ván này (Blitz): từ server nếu ván được lưu, ước tính trên máy nếu là khách */\n' +
+  '      rating?: RatingView | null;\n' +
+  '      /** Đang chờ server tính NQ */\n' +
+  '      ratingPending?: boolean;\n' +
+  '      saved?: SaveOutcome;\n' +
+  '      /** Vị trí/câu khịa Nước Rút, tính trên máy lúc kết thúc ván */\n' +
+  '      sprint?: SprintInsight;\n' +
+  '      solo?: ScoreInsight;\n' +
+  '    };\n' +
+  '\n' +
+  "function mapResult(screen:Screen,update:(result:Extract<Screen,{name:'result'}>)=>Extract<Screen,{name:'result'}>):Screen {\n" +
+  "  if(screen.name==='result')return update(screen);\n" +
+  "  if(screen.name==='practice'&&screen.returnTo)return {...screen,returnTo:update(screen.returnTo)};\n" +
+  '  return screen;\n' +
+  '}\n' +
+  '\n' +
+  'export default function App() {\n' +
+  '  return (\n' +
+  '    <BrowserEscapeGate><HomescreenGate><AccountProvider>\n' +
+  '      <LanguageLifecycle />\n' +
+  '      <GameApp />\n' +
+  '    </AccountProvider></HomescreenGate></BrowserEscapeGate>\n' +
+  '  );\n' +
+  '}\n' +
+  '\n' +
+  'function GameApp() {\n' +
+  '  useLanguage();\n' +
+  '  const account = useAccount();\n' +
+  '  const appOwner=useRef({id:account.user?.id??null,epoch:0});\n' +
+  '  if(appOwner.current.id!==(account.user?.id??null))appOwner.current={id:account.user?.id??null,epoch:appOwner.current.epoch+1};\n' +
+  '  const [mastery,setMastery]=useState<SprintMasteryState>(emptyMastery);\n' +
+  '  const [masteryLoaded,setMasteryLoaded]=useState(false);\n' +
+  '  const [masteryRefresh,setMasteryRefresh]=useState(0);\n' +
+  '  const [masteryOwner,setMasteryOwner]=useState<string|null|undefined>(undefined);\n' +
+  '  const [cachedMastery,setCachedMastery]=useState<{owner:string|null;state:SprintMasteryState}|null>(null);\n' +
+  '  const displayOwner=account.user?.id??account.displayProfile?.user.id??null;\n' +
+  '  useEffect(()=>{let alive=true;void readCachedMastery(displayOwner).then(state=>{if(alive)setCachedMastery({owner:displayOwner,state});});return()=>{alive=false;};},[displayOwner]);\n' +
+  '  useEffect(()=>{\n' +
+  "    if(account.sessionState!=='ready')return;\n" +
+  '    let alive=true;\n' +
+  '    let request=0;\n' +
+  '    const owner=account.user?.id??null;\n' +
+  '    const reload=()=>{const current=++request;void loadMastery(owner,()=>alive&&current===request).then(s=>{if(alive&&current===request){setMastery(s);setMasteryOwner(owner);setMasteryLoaded(true);}});};\n' +
+  '    reload();\n' +
+  "    // A game saved on another device changes mastery without changing this tab's account or queue.\n" +
+  '    const onVisible=()=>{if(!document.hidden)reload();};\n' +
+  "    if(Platform.OS==='web'){document.addEventListener('visibilitychange',onVisible);window.addEventListener('focus',onVisible);}\n" +
+  "    return()=>{alive=false;if(Platform.OS==='web'){document.removeEventListener('visibilitychange',onVisible);window.removeEventListener('focus',onVisible);}};\n" +
+  '  },[account.user?.id,account.sessionState,account.queuedRuns.length,masteryRefresh]);\n' +
+  "  const native=Platform.OS!=='web';\n" +
+  '  useEffect(()=>{\n' +
+  "    if(Platform.OS==='android'&&process.env.EXPO_PUBLIC_AUDIO_LATENCY_LOG==='1')\n" +
+  "      console.info('[android-capabilities]',JSON.stringify({bufferedFeedbackAvailable,pencilAvailable}));\n" +
+  '  },[]);\n' +
+  '  const appLinks=useAppLinks();\n' +
+  '  const [entryRequest,setEntryRequest]=useState(0);\n' +
+  '  const shownMastery=masteryLoaded&&masteryOwner===(account.user?.id??null)?mastery:undefined;\n' +
+  '  const menuMas'... 28851 more characters
+
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/trainingfeatureclienttest.cjs:10:170
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: "import {SixSevenNative} from './src/effects/SixSevenNative';\n" +
+    "import {bufferedFeedbackAvailable} from './src/audio/bufferedFeedback';\n" +
+    "import {pencilAvailable} from './src/pencil/native';\n" +
+    "import {AndroidBackContext, useAndroidBack} from './src/native/useAndroidBack';\n" +
+    "import {practiceVisit, type PracticeEntry, type PracticeReturn} from './src/training/practiceJourney';\n" +
+    "import {reviewFor, type Match} from './src/practice/model';\n" +
+    "import {currentResultPlay, linkPracticePlay, trackPractice, trackEngagement, captureEntry, captureLinkEntry, initTracking, setTrackingAccount, trackInteraction, trackScreen, setPlayIntent, trackResultView, trackResultAction} from './src/account/track';\n" +
+    "import {NativePracticeScreen} from './src/training/NativePracticeScreen';\n" +
+    "import {Pressable, View, AppState, Platform, ScrollView, Linking} from 'react-native';\n" +
+    "import {Text} from './src/i18n/ui';\n" +
+    '...',
+  expected: /if\(trainingLibraryEnabled\)result.trainingTimingValid/,
+  operator: 'match',
+  diff: 'simple'
+}
+
+PASS test:training-operations
+PASS test:training-operations-net
+PASS test:training-operation-retry
+PASS test:training-operation-hub
+PASS test:training-operation-presentation
+PASS test:training-operation-flow
+PASS test:training-operation-review
+PASS test:report-cache
+PASS test:report-cache-net
+PASS test:report-cache-client
+PASS test:sixseven-client
+PASS test:sixseven-audio
+PASS test:sixseven-visual
+PASS test:solo-result
+PASS test:solo-result-client
+PASS test:sprint-leaderboard
+FAIL test:sprint-leaderboard-client
+AssertionError [ERR_ASSERTION]: prefetch before entering the temple
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/sprintleaderboardclienttest.cjs:15:86
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+PASS test:escape
+PASS test:escape-client
+PASS test:auth-policy
+PASS test:auth-flow
+PASS test:auth-prompt
+PASS test:account-mail
+PASS test:homescreen
+PASS test:homescreen-client
+PASS test:homescreen-http
+PASS test:homescreen-guide
+PASS test:channel-tracking
+PASS test:versus-invite-pair
+FAIL test:versus-invite-client
+✘ [ERROR] No matching export in "host:react" for import "createContext"
+
+    ../src/native/useAndroidBack.ts:1:8:
+      1 │ import {createContext, useContext, useEffect, useLayoutEffect, useR...
+        ╵         ~~~~~~~~~~~~~
+
+✘ [ERROR] No matching export in "host:react" for import "useContext"
+
+    ../src/native/useAndroidBack.ts:1:23:
+      1 │ import {createContext, useContext, useEffect, useLayoutEffect, useR...
+        ╵                        ~~~~~~~~~~
+
+✘ [ERROR] No matching export in "host:react" for import "useLayoutEffect"
+
+    ../src/native/useAndroidBack.ts:1:46:
+      1 │ ...text, useContext, useEffect, useLayoutEffect, useRef} from 'react';
+        ╵                                 ~~~~~~~~~~~~~~~
+
+✘ [ERROR] No matching export in "host:react-native" for import "BackHandler"
+
+    ../src/native/useAndroidBack.ts:2:8:
+      2 │ import {BackHandler, Platform} from 'react-native';
+        ╵         ~~~~~~~~~~~
+
+Error: Build failed with 4 errors:
+../src/native/useAndroidBack.ts:1:8: ERROR: No matching export in "host:react" for import "createContext"
+../src/native/useAndroidBack.ts:1:23: ERROR: No matching export in "host:react" for import "useContext"
+../src/native/useAndroidBack.ts:1:46: ERROR: No matching export in "host:react" for import "useLayoutEffect"
+../src/native/useAndroidBack.ts:2:8: ERROR: No matching export in "host:react-native" for import "BackHandler"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:versus-invite-net
+PASS test:result-prompt-budget
+Các test chưa qua: test:activation-client, test:mastery-tracking-client, test:sprint-entry-client, test:native-client, test:native-audio, test:native-stability, test:native-parity, test:group-tracking-client, test:versus-client, test:tower-screen-qa, test:pencil, test:copy, test:i18n-ui, test:buffered-feedback, test:audio-preferences, test:account-session-client, test:survey-client, test:group-connection-client, test:versus-entry-client, test:training-net, test:training-library-v2-net, test:native-practice-flow-nav, test:practice-localization, test:training-journal-client, test:sprint-result-client, test:library-measure-client, test:practice-screen, test:auth-feedback-client, test:training-connection-client, test:training-connection-net, test:training-feature-client, test:sprint-leaderboard-client, test:versus-invite-client

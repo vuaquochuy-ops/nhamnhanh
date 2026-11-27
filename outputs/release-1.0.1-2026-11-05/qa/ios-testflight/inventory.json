@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-11-05T17:14:25.644Z",
+  "app": {
+    "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+    "fullName": "@huyinin219s-team/nham-nhanh"
+  },
+  "usage": {
+    "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+    "subscription": {
+      "id": "si_defaultplan",
+      "name": "Free",
+      "__typename": "SubscriptionDetails"
+    },
+    "billingPeriod": {
+      "id": "2026-11-01T00:00:00.000Z",
+      "start": "2026-11-01T00:00:00.000Z",
+      "end": "2026-12-01T00:00:00.000Z",
+      "__typename": "BillingPeriod"
+    },
+    "usageMetrics": {
+      "EAS_BUILD": {
+        "id": "b7a276b3-32b9-59ee-9f1f-9b59d8e55a83",
+        "planMetrics": [
+          {
+            "id": "1c02e8cf-453d-5179-953f-dceed92285f7",
+            "serviceMetric": "BUILDS",
+            "metricType": "BUILD",
+            "value": 2,
+            "limit": 30,
+            "platformBreakdown": {
+              "ios": {
+                "value": 0,
+                "limit": 15,
+                "__typename": "EstimatedUsagePlatformDetail"
+              },
+              "android": {
+                "value": 2,
+                "limit": 15,
+                "__typename": "EstimatedUsagePlatformDetail"
+              },
+              "__typename": "EstimatedUsagePlatformBreakdown"
+            },
+            "__typename": "EstimatedUsage"
+          },
+          {
+            "id": "8ce1be9f-c694-590d-b2d5-1bdb73673529",
+            "serviceMetric": "LOCAL_BUILDS",
+            "metricType": "BUILD",
+            "value": 0,
+            "limit": 10,
+            "platformBreakdown": null,
+            "__typename": "EstimatedUsage"
+          }
+        ],
+        "__typename": "UsageMetricTotal"
+      },
+      "__typename": "AccountUsageMetrics"
+    },
+    "__typename": "Account"
+  },
+  "credentials": [
+    {
+      "appleTeam": null,
+      "appleAppIdentifier": {
+        "bundleIdentifier": "com.nhamnhanh.app",
+        "__typename": "AppleAppIdentifier"
+      },
+      "appStoreConnectApiKeyForSubmissions": {
+        "id": "12cdccd6-736d-4b44-8427-3ed817b481dd",
+        "__typename": "AppStoreConnectApiKey"
+      },
+      "iosAppBuildCredentialsList": [
+        {
+          "iosDistributionType": "APP_STORE",
+          "distributionCertificate": {
+            "serialNumber": "215246C75F1144E1108CBFC50C74545D",
+            "validityNotAfter": "2027-10-16T04:15:43.000Z",
+            "__typename": "AppleDistributionCertificate"
+          },
+          "provisioningProfile": {
+            "expiration": "2027-10-16T04:15:43.000Z",
+            "status": "active",
+            "developerPortalIdentifier": "Y6VN9ZR3GJ",
+            "__typename": "AppleProvisioningProfile"
+          },
+          "__typename": "IosAppBuildCredentials"
+        }
+      ],
+      "__typename": "IosAppCredentials"
+    }
+  ]
+}

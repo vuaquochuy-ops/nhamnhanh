@@ -1,0 +1,365 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "practice-library",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "outputs/practice-claude-handoff-v2-2026-10-25/outputs/practice-four-prototype-2026-10-24",
+        "run",
+        "dev",
+        "--",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "65437",
+        "--strictPort"
+      ],
+      "port": 65437
+    },
+    {
+      "name": "practice-baseline",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/3ba64bfa-f15f-4825-baff-e834a22dd62a/scratchpad/baseline-v2/practice-claude-handoff-v2-2026-10-25/outputs/practice-four-prototype-2026-10-24",
+        "run",
+        "dev",
+        "--",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "65438",
+        "--strictPort"
+      ],
+      "port": 65438
+    },
+    {
+      "name": "staging-fix-server",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/practice-claude-staging-fix/server && APP_ENV=staging DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/6aaa55a4-1532-4ecb-8c91-87735c92c81f/scratchpad/audit.sqlite npm run dev"
+      ],
+      "port": 3001
+    },
+    {
+      "name": "staging-fix-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/practice-claude-staging-fix && BROWSER=none CI=1 EXPO_PUBLIC_APP_ENV=staging EXPO_PUBLIC_SERVER_URL=ws://localhost:3001 npx expo start --web --clear --port 8099"
+      ],
+      "port": 8099
+    },
+    {
+      "name": "prod-fix-server",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/practice-prod-fixes-20261027/server && PORT=3011 TRAINING_LIBRARY_ENABLED=1 DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/e3f16def-b786-4d5f-8297-b0b91965545e/scratchpad/prod-fix.sqlite npm run dev"
+      ],
+      "port": 3011
+    },
+    {
+      "name": "prod-fix-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/practice-prod-fixes-20261027 && BROWSER=none CI=1 EXPO_PUBLIC_TRAINING_LIBRARY_ENABLED=1 EXPO_PUBLIC_SERVER_URL=ws://localhost:3011 npx expo start --web --clear --port 8111"
+      ],
+      "port": 8111
+    },
+    {
+      "name": "result-fixture-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/result-cham-bai-20261027 && BROWSER=none EXPO_PUBLIC_SERVER_URL=ws://localhost:3999 npx expo start --web --port 8123"
+      ],
+      "port": 8123
+    },
+    {
+      "name": "result-release-server",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/result-cham-bai-20261027/server && PORT=3001 NODE_ENV=development ADMIN_TOKEN=local-test-only DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/10132b63-f0fe-45e1-9171-b245a15e01e0/scratchpad/release-qa.sqlite node --import tsx index.ts"
+      ],
+      "port": 3001
+    },
+    {
+      "name": "result-release-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/result-cham-bai-20261027 && BROWSER=none CI=1 npx expo start --web --port 8125"
+      ],
+      "port": 8125
+    },
+    {
+      "name": "ios-result-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd work/ios-result-cham-bai-20261027 && CI=1 npx expo start --web --port 8097"
+      ],
+      "port": 8097
+    },
+    {
+      "name": "home-b-fixture-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-home-b-20261028 && BROWSER=none EXPO_PUBLIC_SERVER_URL=ws://localhost:3999 npx expo start --web --port 8131"
+      ],
+      "port": 8131
+    },
+    {
+      "name": "temple-polish-home-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/temple-polish-20261029 && BROWSER=none EXPO_PUBLIC_SERVER_URL=ws://localhost:3999 npx expo start --web --port 8141"
+      ],
+      "port": 8141
+    },
+    {
+      "name": "temple-polish-server",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/temple-polish-20261029/server && TRAINING_LIBRARY_ENABLED=1 DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/6ca8be95-3737-4cb4-b5dd-ff87e155e73d/scratchpad/devdb/dev.sqlite PORT=3999 npx tsx index.ts"
+      ],
+      "port": 3999
+    },
+    {
+      "name": "sprint-result-static",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8155",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "outputs"
+      ],
+      "port": 8155
+    },
+    {
+      "name": "sprint-result-server",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/sprint-result-20261031/server && PORT=3077 NODE_ENV=development DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/4c603f27-4764-4f7e-90d6-b81c2ed7e876/scratchpad/sprint-qa.sqlite node --import tsx index.ts"
+      ],
+      "port": 3077
+    },
+    {
+      "name": "sprint-result-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/sprint-result-20261031 && BROWSER=none CI=1 EXPO_PUBLIC_SERVER_URL=ws://localhost:3077 npx expo start --web --port 8161"
+      ],
+      "port": 8161
+    },
+    {
+      "name": "font-probe-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/08f637b8-b33a-41b2-baaa-027c6b40a191/scratchpad/font-probe && BROWSER=none CI=1 EXPO_PUBLIC_SERVER_URL=ws://localhost:3999 npx expo start --web --clear --port 8177"
+      ],
+      "port": 8177
+    },
+    {
+      "name": "app-download-staging-local",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-download-20261108/server && APP_ENV=staging STAGING_WEB_ROOT=/private/tmp/claude-501/-Users-danghuy--claude-spares-spare-FQhtC1/e77944aa-dc88-4a48-936a-3a42b4773dbf/scratchpad/dist PORT=3001 NODE_ENV=development ADMIN_TOKEN=local-test-only DB_PATH=/private/tmp/claude-501/-Users-danghuy--claude-spares-spare-FQhtC1/e77944aa-dc88-4a48-936a-3a42b4773dbf/scratchpad/qa2.sqlite node --import tsx index.ts"
+      ],
+      "port": 3001
+    },
+    {
+      "name": "ranked-width-server",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/ranked-game-width-20261116/server && DB_PATH=/private/tmp/claude-501/-Users-danghuy--claude-spares-spare-iWn0ny/ab7074fb-2dfd-4ff2-b3a9-bebba8f9abae/scratchpad/qa-ranked.sqlite PORT=3171 npx tsx index.ts"
+      ],
+      "port": 3171
+    },
+    {
+      "name": "ranked-width-web",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8171",
+        "-d",
+        "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/ranked-game-width-20261116/dist-local"
+      ],
+      "port": 8171
+    },
+    {
+      "name": "hoc-hanh-server",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/.codex/worktrees/hoc-hanh-20261116/game/server && APP_ENV=staging PORT=3191 NODE_ENV=development ADMIN_TOKEN=local-test-only DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/0f255715-ce9a-4301-9885-2f8d09b0e821/scratchpad/hh-qa.sqlite node --import tsx index.ts"
+      ],
+      "port": 3191
+    },
+    {
+      "name": "hoc-hanh-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/.codex/worktrees/hoc-hanh-20261116/game && BROWSER=none CI=1 EXPO_PUBLIC_APP_ENV=staging EXPO_PUBLIC_SERVER_URL=ws://localhost:3191 npx expo start --web --clear --port 8191"
+      ],
+      "port": 8191
+    },
+    {
+      "name": "home-redesign-web",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8201",
+        "--bind",
+        "127.0.0.1",
+        "-d",
+        "/private/tmp/claude-501/-Users-danghuy--claude-spares-spare-cEF9tv/97743c52-9a59-4396-9ab7-df49737ed208/scratchpad/web-dist"
+      ],
+      "port": 8201
+    },
+    {
+      "name": "hoc-hanh-stg-local",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/.codex/worktrees/hoc-hanh-staging-20261116/game/server && APP_ENV=staging STAGING_WEB_ROOT=/Users/danghuy/.codex/worktrees/hoc-hanh-staging-20261116/game/dist PORT=3192 NODE_ENV=development ADMIN_TOKEN=local-test-only DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/0f255715-ce9a-4301-9885-2f8d09b0e821/scratchpad/stg-qa.sqlite node --import tsx index.ts"
+      ],
+      "port": 3192
+    },
+    {
+      "name": "viet-tay-local",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8790",
+        "--bind",
+        "0.0.0.0",
+        "-d",
+        "outputs/handwriting-2026-11-16"
+      ],
+      "port": 8790
+    },
+    {
+      "name": "keypad-local-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-keypad-20261116/server && DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/46d6b84b-8bab-4c81-8fc0-f75bedead0bc/scratchpad/keypad-qa.sqlite PORT=3001 NODE_ENV=development ADMIN_TOKEN=local-qa-only NHAM_TEST_LOOPBACK=1 TRAINING_LIBRARY_ENABLED=1 exec node --import tsx index.ts"
+      ],
+      "port": 3001
+    },
+    {
+      "name": "keypad-web",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-keypad-20261116 && exec npx expo start --web --port 8091"
+      ],
+      "port": 8091
+    },
+    {
+      "name": "staging-qa-local",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/staging-qa-20261116/server && APP_ENV=staging HOC_HANH_ENABLED=1 STAGING_WEB_ROOT=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/457ce9d3-7a54-4e32-89f2-62a888b14db6/scratchpad/qa/dist PORT=3851 NODE_ENV=development ADMIN_TOKEN=local-test-only DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/457ce9d3-7a54-4e32-89f2-62a888b14db6/scratchpad/qa/qa.sqlite node --import tsx index.ts"
+      ],
+      "port": 3851
+    },
+    {
+      "name": "staging-qa2-local",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/staging-qa2-20261117/server && APP_ENV=staging HOC_HANH_ENABLED=1 STAGING_WEB_ROOT=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/32235ddf-bba5-4b09-a19f-bd63bbf5926c/scratchpad/qa/dist PORT=3852 NODE_ENV=development ADMIN_TOKEN=local-test-only DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/32235ddf-bba5-4b09-a19f-bd63bbf5926c/scratchpad/qa/qa.sqlite node --import tsx index.ts"
+      ],
+      "port": 3852
+    },
+    {
+      "name": "prod-port-api",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/web-production-20261116/server && HOC_HANH_ENABLED=1 PORT=3853 NODE_ENV=development ADMIN_TOKEN=local-test-only DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/15e7637c-4863-461b-a1c2-a49bc0a1bade/scratchpad/prod/prod.sqlite node --import tsx index.ts"
+      ],
+      "port": 3853
+    },
+    {
+      "name": "prod-port-web",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/15e7637c-4863-461b-a1c2-a49bc0a1bade/scratchpad/prod/dist && python3 -m http.server 8853 --bind 127.0.0.1"
+      ],
+      "port": 8853,
+      "url": "http://localhost:8853"
+    },
+    {
+      "name": "staging-qa3-local",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd work/staging-qa3-20261117/server && APP_ENV=staging STAGING_WEB_ROOT=/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/34842f2c-c7c1-42a8-a54e-ac7a05f1b477/scratchpad/dist-qa3 DB_PATH=/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/34842f2c-c7c1-42a8-a54e-ac7a05f1b477/scratchpad/qa3db/nham.sqlite PORT=3863 npx tsx index.ts"
+      ],
+      "port": 3863
+    },
+    {
+      "name": "qa2-web-b",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/15e7637c-4863-461b-a1c2-a49bc0a1bade/scratchpad/dist2 && python3 -m http.server 8862 --bind 127.0.0.1"
+      ],
+      "port": 8862,
+      "url": "http://127.0.0.1:8862"
+    },
+    {
+      "name": "staging-fp-local",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd work/staging-fairplay-20261117/server && APP_ENV=staging NODE_ENV=development ADMIN_TOKEN=local-test-only STAGING_WEB_ROOT=/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/34842f2c-c7c1-42a8-a54e-ac7a05f1b477/scratchpad/dist-fp DB_PATH=/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/34842f2c-c7c1-42a8-a54e-ac7a05f1b477/scratchpad/fpdb/nham.sqlite PORT=3864 npx tsx index.ts"
+      ],
+      "port": 3864
+    },
+    {
+      "name": "ranked-ui-old",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/web-qa40-staging-20261118/server && APP_ENV=staging NODE_ENV=development ADMIN_TOKEN=local-test-only STAGING_WEB_ROOT=/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/web-qa40-staging-20261118/dist DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/848c89ad-335d-433a-b2c0-c598048a1334/scratchpad/db-old/nham.sqlite PORT=3871 exec node --import tsx index.ts"
+      ],
+      "port": 3871
+    },
+    {
+      "name": "ranked-ui-new",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/ranked-board-ui-20261118/server && APP_ENV=staging NODE_ENV=development ADMIN_TOKEN=local-test-only STAGING_WEB_ROOT=/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/ranked-board-ui-20261118/dist DB_PATH=/private/tmp/claude-501/-Users-danghuy-Documents-Codex-2026-10-22-hi-n-outputs-nham-nhanh/848c89ad-335d-433a-b2c0-c598048a1334/scratchpad/db-new/nham.sqlite PORT=3872 exec node --import tsx index.ts"
+      ],
+      "port": 3872
+    }
+  ]
+}

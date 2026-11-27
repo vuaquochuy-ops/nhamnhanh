@@ -1,0 +1,7 @@
+✓ Năm tình huống từng sai: retention đúng chế độ, giữ người cũ khi lọc ngày, loại ván khác nhãn, replay ≤30s và giữ nhãn app cũ
+✓ Replay thật và mẫu chờ 30s/D1, bộ lọc, cửa sổ tuần và lịch sử thời gian chưa đo
+✓ Đồng hồ thao tác chặn idle sau 30s, tách thời gian hiện và không tính tab ẩn
+✓ Snapshot trước/sau bất biến khi retry, 1/2→lên bậc→thử bậc mới, đã thấy/chưa thấy, không đọc tương lai và không bịa lịch sử
+✓ Người bỏ ván chưa nhập vẫn vào cohort khi chơi thật, cửa sổ 7 ngày không đọc kết quả/thời gian sau mép phải
+(node:25090) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

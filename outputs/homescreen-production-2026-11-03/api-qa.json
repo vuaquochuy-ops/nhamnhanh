@@ -1,0 +1,50 @@
+[
+  {
+    "name": "guest profile through production rewrite",
+    "pass": true
+  },
+  {
+    "name": "escape create",
+    "pass": true
+  },
+  {
+    "name": "escape redeem with separate browser jar",
+    "pass": true
+  },
+  {
+    "name": "escape replay rejected",
+    "pass": true
+  },
+  {
+    "name": "homescreen create 30 day expiry",
+    "pass": true
+  },
+  {
+    "name": "source can confirm ready",
+    "pass": true
+  },
+  {
+    "name": "other browser cannot confirm source readiness",
+    "pass": true
+  },
+  {
+    "name": "dynamic manifest retains query through production rewrite",
+    "pass": true
+  },
+  {
+    "name": "icon redeem with separate browser jar",
+    "pass": true
+  },
+  {
+    "name": "icon replay rejected",
+    "pass": true
+  },
+  {
+    "name": "source progress retained and install flag set",
+    "pass": true
+  },
+  {
+    "name": "icon guest remains signed out",
+    "pass": true
+  }
+]

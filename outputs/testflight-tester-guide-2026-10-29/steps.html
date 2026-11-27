@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Các bước cài TestFlight</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1C2A4A;
+    --paper: #EEF2F7;
+    --grid: #D3DDEA;
+    --yellow: #FFE45C;
+    --muted: #5B6B8C;
+    --blue: #1A8CFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; overflow: hidden; }
+  body {
+    font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+    color: var(--ink);
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid) 2px, transparent 2px),
+      linear-gradient(90deg, var(--grid) 2px, transparent 2px);
+    background-size: 60px 60px;
+    padding: 60px 60px 56px;
+    display: flex; flex-direction: column;
+  }
+
+  /* Đầu trang */
+  header { display: flex; align-items: center; gap: 32px; }
+  header > img {
+    width: 136px; height: 136px; border-radius: 32px; flex: none;
+    border: 5px solid var(--ink); box-shadow: 0 8px 0 var(--ink);
+  }
+  .kicker {
+    display: inline-block; background: var(--yellow);
+    border: 4px solid var(--ink); border-radius: 999px;
+    padding: 4px 20px; font-weight: 800; font-size: 24px;
+    transform: rotate(-2deg);
+  }
+  h1 { font-size: 62px; line-height: 1.05; font-weight: 900; letter-spacing: -1.5px; margin-top: 10px; white-space: nowrap; }
+  h1 em { font-style: normal; color: var(--blue); }
+
+  /* Các bước */
+  .steps { flex: 1; display: flex; flex-direction: column; justify-content: space-between; margin-top: 40px; }
+  .step {
+    display: flex; align-items: center; gap: 28px;
+    background: #fff; border: 5px solid var(--ink); border-radius: 30px;
+    box-shadow: 0 8px 0 var(--ink);
+    padding: 26px 30px;
+  }
+  .num {
+    flex: none; width: 84px; height: 84px; border-radius: 24px;
+    background: var(--yellow); border: 5px solid var(--ink); box-shadow: 0 5px 0 var(--ink);
+    display: grid; place-items: center; font-size: 48px; font-weight: 900;
+  }
+  .body { flex: 1; min-width: 0; }
+  .step h2 { font-size: 40px; font-weight: 800; line-height: 1.12; letter-spacing: -.5px; }
+  .step p { font-size: 26px; font-weight: 500; color: var(--muted); margin-top: 8px; line-height: 1.38; }
+  .step p b { color: var(--ink); font-weight: 700; }
+  .aside { flex: none; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .aside img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 0 2px rgba(28,42,74,.12); }
+  .aside .cap { font-size: 20px; font-weight: 700; color: var(--muted); }
+
+  .link {
+    margin-top: 14px; display: inline-flex; align-items: center; gap: 12px;
+    background: #E8F1FF; border: 3px solid var(--blue); border-radius: 16px;
+    padding: 8px 18px; font-size: 26px; font-weight: 800; color: var(--blue); white-space: nowrap;
+  }
+  .link svg { flex: none; }
+
+  .pills { display: flex; flex-direction: column; gap: 8px; align-items: center; }
+  .pill {
+    border-radius: 999px; padding: 10px 28px; white-space: nowrap;
+    font-size: 28px; font-weight: 800; color: #fff; background: var(--blue);
+  }
+  .pill.ghost { background: #E8F1FF; color: var(--blue); }
+  .arrow { font-size: 26px; font-weight: 800; color: var(--muted); line-height: 1; }
+  .link.zalo { color: #0068FF; border-color: #0068FF; background: #E6F0FF; }
+</style>
+</head>
+<body>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <span class="kicker">BẢN THỬ · iPhone &amp; iPad</span>
+      <h1>Cài Nhẩm Nhanh<br>qua <em>TestFlight</em> nha!</h1>
+    </div>
+  </header>
+
+  <section class="steps">
+    <div class="step">
+      <div class="num">1</div>
+      <div class="body">
+        <h2>Tải app TestFlight</h2>
+        <p>Mở <b>App Store</b>, tìm <b>“TestFlight”</b> (app của Apple, có biểu tượng cánh quạt xanh) rồi bấm <b>Nhận</b>.</p>
+      </div>
+      <div class="aside">
+        <img src="testflight-icon.png" alt="Biểu tượng TestFlight">
+        <span class="cap">TestFlight</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">2</div>
+      <div class="body">
+        <h2>Bấm link mời</h2>
+        <p>Bấm link ở bài viết <b>trên chính iPhone/iPad</b>. Nếu ra trang web, bấm <b>Xem trong TestFlight</b> (View in TestFlight).</p>
+        <span class="link">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>
+          testflight.apple.com/join/wSQ95nAs
+        </span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <div class="body">
+        <h2>Chấp nhận → Cài đặt</h2>
+        <p>Bấm <b>Chấp nhận</b> (Accept), rồi <b>Cài đặt</b> (Install). Xong là mở <b>Nhẩm Nhanh</b> ra chơi!</p>
+      </div>
+      <div class="aside pills">
+        <span class="pill">Chấp nhận</span>
+        <span class="arrow">↓</span>
+        <span class="pill ghost">Cài đặt</span>
+      </div>
+    </div>
+
+  <div class="step">
+      <div class="num">4</div>
+      <div class="body">
+        <h2>Gặp lỗi? Báo vào nhóm Zalo</h2>
+        <p><b>Chụp màn hình</b> chỗ bị lỗi, gửi vào nhóm kèm tên máy (VD: iPhone 13).</p>
+        <span class="link zalo">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>
+          zalo.me/g/3bnzgnggyumambgx9o2t
+        </span>
+      </div>
+      <div class="aside">
+        <img src="zalo-icon.png" alt="Biểu tượng Zalo">
+        <span class="cap">Nhóm Zalo</span>
+      </div>
+    </div>
+    </section>
+</body>
+</html>

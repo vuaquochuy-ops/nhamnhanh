@@ -1,0 +1,39 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "install",
+      "app",
+      "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/NhamReleaseQA-device.app",
+      "--device",
+      "00008020-001103261104003A",
+      "--timeout",
+      "30",
+      "--json-output",
+      "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/release-1.0.1-2026-11-05/qa/ipad-qa-install.json"
+    ],
+    "commandType" : "devicectl.device.install.app",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "0232BBDC-A30D-576B-A26D-DE49F235FE2E",
+    "installedApplications" : [
+      {
+        "bundleID" : "com.nhamnhanh.app",
+        "databaseSequenceNumber" : 3360,
+        "databaseUUID" : "96FA4997-0985-4A98-AEA5-4036722C931D",
+        "installationURL" : "file:///private/var/containers/Bundle/Application/02141867-8350-4042-A239-E6C8ECCF7900/NhamReleaseQA-device.app/",
+        "launchServicesIdentifier" : "unknown",
+        "options" : {
+
+        }
+      }
+    ]
+  }
+}

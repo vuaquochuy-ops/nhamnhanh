@@ -1,0 +1,1923 @@
+{
+ "snapshotAtVN": "2026-11-13T14:40:51.319000+07:00",
+ "lastReceivedAtVN": "2026-11-13T14:40:49.417000+07:00",
+ "unit": "câu (lần trả lời đầu của mỗi câu trong một play), người = tài khoản hoặc visitor",
+ "excluded_identities": 3,
+ "question_keys": {
+  "n": 1032415,
+  "ms": 1032415,
+  "outcome": 1032415,
+  "skill": 1032415,
+  "level": 1032415,
+  "d": 1032415
+ },
+ "skills": {
+  "C1": {
+   "d": 1.2,
+   "all": {
+    "n": 45148,
+    "players": 5375,
+    "acc": 0.588,
+    "skip": 0.081,
+    "p50_ms_correct": 1482,
+    "p75_ms_correct": 2096
+   },
+   "95-104": {
+    "n": 1735,
+    "players": 116,
+    "acc": 0.511,
+    "skip": 0.091,
+    "p50_ms_correct": 1464,
+    "p75_ms_correct": 2034
+   },
+   "105-114": {
+    "n": 1563,
+    "players": 127,
+    "acc": 0.697,
+    "skip": 0.058,
+    "p50_ms_correct": 1118,
+    "p75_ms_correct": 1423
+   },
+   "<80": {
+    "n": 628,
+    "players": 40,
+    "acc": 0.643,
+    "skip": 0.056,
+    "p50_ms_correct": 1986,
+    "p75_ms_correct": 2624
+   },
+   "115-124": {
+    "n": 968,
+    "players": 75,
+    "acc": 0.664,
+    "skip": 0.021,
+    "p50_ms_correct": 1020,
+    "p75_ms_correct": 1240
+   },
+   "80-94": {
+    "n": 850,
+    "players": 92,
+    "acc": 0.54,
+    "skip": 0.044,
+    "p50_ms_correct": 1655,
+    "p75_ms_correct": 2296
+   },
+   "135+": {
+    "n": 614,
+    "players": 17,
+    "acc": 0.44,
+    "skip": 0.052,
+    "p50_ms_correct": 811,
+    "p75_ms_correct": 907
+   },
+   "125-134": {
+    "n": 406,
+    "players": 27,
+    "acc": 0.791,
+    "skip": 0.0,
+    "p50_ms_correct": 902,
+    "p75_ms_correct": 1057
+   }
+  },
+  "M1": {
+   "d": 1.2,
+   "all": {
+    "n": 44534,
+    "players": 5335,
+    "acc": 0.588,
+    "skip": 0.081,
+    "p50_ms_correct": 1416,
+    "p75_ms_correct": 2016
+   },
+   "95-104": {
+    "n": 1691,
+    "players": 120,
+    "acc": 0.509,
+    "skip": 0.097,
+    "p50_ms_correct": 1325,
+    "p75_ms_correct": 1898
+   },
+   "<80": {
+    "n": 628,
+    "players": 39,
+    "acc": 0.619,
+    "skip": 0.054,
+    "p50_ms_correct": 1801,
+    "p75_ms_correct": 2434
+   },
+   "105-114": {
+    "n": 1558,
+    "players": 122,
+    "acc": 0.725,
+    "skip": 0.055,
+    "p50_ms_correct": 1096,
+    "p75_ms_correct": 1406
+   },
+   "115-124": {
+    "n": 899,
+    "players": 71,
+    "acc": 0.725,
+    "skip": 0.021,
+    "p50_ms_correct": 1034,
+    "p75_ms_correct": 1241
+   },
+   "80-94": {
+    "n": 869,
+    "players": 86,
+    "acc": 0.547,
+    "skip": 0.039,
+    "p50_ms_correct": 1558,
+    "p75_ms_correct": 2149
+   },
+   "135+": {
+    "n": 612,
+    "players": 18,
+    "acc": 0.459,
+    "skip": 0.056,
+    "p50_ms_correct": 840,
+    "p75_ms_correct": 965
+   },
+   "125-134": {
+    "n": 408,
+    "players": 29,
+    "acc": 0.833,
+    "skip": 0.0,
+    "p50_ms_correct": 903,
+    "p75_ms_correct": 1071
+   }
+  },
+  "C2": {
+   "d": 1.5,
+   "all": {
+    "n": 22186,
+    "players": 5312,
+    "acc": 0.853,
+    "skip": 0.005,
+    "p50_ms_correct": 1926,
+    "p75_ms_correct": 2523
+   },
+   "95-104": {
+    "n": 852,
+    "players": 123,
+    "acc": 0.822,
+    "skip": 0.001,
+    "p50_ms_correct": 1918,
+    "p75_ms_correct": 2487
+   },
+   "<80": {
+    "n": 262,
+    "players": 35,
+    "acc": 0.832,
+    "skip": 0.011,
+    "p50_ms_correct": 2274,
+    "p75_ms_correct": 3106
+   },
+   "115-124": {
+    "n": 591,
+    "players": 64,
+    "acc": 0.773,
+    "skip": 0.002,
+    "p50_ms_correct": 1403,
+    "p75_ms_correct": 1712
+   },
+   "80-94": {
+    "n": 510,
+    "players": 90,
+    "acc": 0.888,
+    "skip": 0.004,
+    "p50_ms_correct": 2097,
+    "p75_ms_correct": 2667
+   },
+   "135+": {
+    "n": 250,
+    "players": 16,
+    "acc": 0.728,
+    "skip": 0.0,
+    "p50_ms_correct": 1048,
+    "p75_ms_correct": 1200
+   },
+   "105-114": {
+    "n": 1013,
+    "players": 123,
+    "acc": 0.788,
+    "skip": 0.003,
+    "p50_ms_correct": 1483,
+    "p75_ms_correct": 1966
+   },
+   "125-134": {
+    "n": 298,
+    "players": 26,
+    "acc": 0.735,
+    "skip": 0.0,
+    "p50_ms_correct": 1200,
+    "p75_ms_correct": 1520
+   }
+  },
+  "D1": {
+   "d": 1.5,
+   "all": {
+    "n": 23113,
+    "players": 5351,
+    "acc": 0.754,
+    "skip": 0.005,
+    "p50_ms_correct": 1349,
+    "p75_ms_correct": 1907
+   },
+   "95-104": {
+    "n": 895,
+    "players": 116,
+    "acc": 0.705,
+    "skip": 0.006,
+    "p50_ms_correct": 1353,
+    "p75_ms_correct": 1905
+   },
+   "105-114": {
+    "n": 1064,
+    "players": 114,
+    "acc": 0.707,
+    "skip": 0.003,
+    "p50_ms_correct": 1034,
+    "p75_ms_correct": 1359
+   },
+   "<80": {
+    "n": 245,
+    "players": 34,
+    "acc": 0.743,
+    "skip": 0.004,
+    "p50_ms_correct": 1963,
+    "p75_ms_correct": 2716
+   },
+   "115-124": {
+    "n": 626,
+    "players": 75,
+    "acc": 0.74,
+    "skip": 0.0,
+    "p50_ms_correct": 968,
+    "p75_ms_correct": 1207
+   },
+   "135+": {
+    "n": 231,
+    "players": 16,
+    "acc": 0.714,
+    "skip": 0.004,
+    "p50_ms_correct": 760,
+    "p75_ms_correct": 832
+   },
+   "80-94": {
+    "n": 497,
+    "players": 91,
+    "acc": 0.793,
+    "skip": 0.002,
+    "p50_ms_correct": 1478,
+    "p75_ms_correct": 1996
+   },
+   "125-134": {
+    "n": 317,
+    "players": 27,
+    "acc": 0.653,
+    "skip": 0.003,
+    "p50_ms_correct": 825,
+    "p75_ms_correct": 952
+   }
+  },
+  "S1": {
+   "d": 1.5,
+   "all": {
+    "n": 8218,
+    "players": 3321,
+    "acc": 0.691,
+    "skip": 0.019,
+    "p50_ms_correct": 1888,
+    "p75_ms_correct": 2531
+   },
+   "<80": {
+    "n": 119,
+    "players": 32,
+    "acc": 0.639,
+    "skip": 0.0,
+    "p50_ms_correct": 2170,
+    "p75_ms_correct": 2755
+   },
+   "95-104": {
+    "n": 286,
+    "players": 78,
+    "acc": 0.741,
+    "skip": 0.014,
+    "p50_ms_correct": 1871,
+    "p75_ms_correct": 2533
+   },
+   "115-124": {
+    "n": 76,
+    "players": 24,
+    "acc": 0.789,
+    "skip": 0.013,
+    "p50_ms_correct": 1532,
+    "p75_ms_correct": 1979
+   },
+   "80-94": {
+    "n": 213,
+    "players": 75,
+    "acc": 0.751,
+    "skip": 0.014,
+    "p50_ms_correct": 2104,
+    "p75_ms_correct": 2783
+   },
+   "125-134": {
+    "n": 9,
+    "players": 6,
+    "acc": 0.889,
+    "skip": 0.0,
+    "p50_ms_correct": 1454,
+    "p75_ms_correct": 1538
+   },
+   "105-114": {
+    "n": 144,
+    "players": 53,
+    "acc": 0.688,
+    "skip": 0.021,
+    "p50_ms_correct": 1583,
+    "p75_ms_correct": 1996
+   },
+   "135+": {
+    "n": 2,
+    "players": 2,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 1514,
+    "p75_ms_correct": 1634
+   }
+  },
+  "X1": {
+   "d": 1.5,
+   "all": {
+    "n": 9,
+    "players": 9,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 1453,
+    "p75_ms_correct": 1907
+   }
+  },
+  "M2": {
+   "d": 1.6,
+   "all": {
+    "n": 72086,
+    "players": 7235,
+    "acc": 0.709,
+    "skip": 0.009,
+    "p50_ms_correct": 1832,
+    "p75_ms_correct": 2568
+   },
+   "95-104": {
+    "n": 2677,
+    "players": 144,
+    "acc": 0.727,
+    "skip": 0.007,
+    "p50_ms_correct": 1809,
+    "p75_ms_correct": 2490
+   },
+   "105-114": {
+    "n": 2431,
+    "players": 149,
+    "acc": 0.722,
+    "skip": 0.004,
+    "p50_ms_correct": 1555,
+    "p75_ms_correct": 2134
+   },
+   "<80": {
+    "n": 723,
+    "players": 39,
+    "acc": 0.613,
+    "skip": 0.01,
+    "p50_ms_correct": 2135,
+    "p75_ms_correct": 2974
+   },
+   "115-124": {
+    "n": 1585,
+    "players": 90,
+    "acc": 0.778,
+    "skip": 0.002,
+    "p50_ms_correct": 1357,
+    "p75_ms_correct": 1779
+   },
+   "135+": {
+    "n": 338,
+    "players": 17,
+    "acc": 0.577,
+    "skip": 0.003,
+    "p50_ms_correct": 955,
+    "p75_ms_correct": 1129
+   },
+   "80-94": {
+    "n": 1921,
+    "players": 106,
+    "acc": 0.751,
+    "skip": 0.004,
+    "p50_ms_correct": 2010,
+    "p75_ms_correct": 2734
+   },
+   "125-134": {
+    "n": 531,
+    "players": 29,
+    "acc": 0.761,
+    "skip": 0.0,
+    "p50_ms_correct": 1099,
+    "p75_ms_correct": 1546
+   }
+  },
+  "C3": {
+   "d": 1.8,
+   "all": {
+    "n": 140018,
+    "players": 9924,
+    "acc": 0.831,
+    "skip": 0.005,
+    "p50_ms_correct": 2333,
+    "p75_ms_correct": 3096
+   },
+   "95-104": {
+    "n": 6481,
+    "players": 179,
+    "acc": 0.852,
+    "skip": 0.002,
+    "p50_ms_correct": 2346,
+    "p75_ms_correct": 3028
+   },
+   "105-114": {
+    "n": 6461,
+    "players": 189,
+    "acc": 0.834,
+    "skip": 0.002,
+    "p50_ms_correct": 2085,
+    "p75_ms_correct": 2688
+   },
+   "115-124": {
+    "n": 4284,
+    "players": 106,
+    "acc": 0.802,
+    "skip": 0.0,
+    "p50_ms_correct": 1837,
+    "p75_ms_correct": 2320
+   },
+   "<80": {
+    "n": 676,
+    "players": 39,
+    "acc": 0.756,
+    "skip": 0.01,
+    "p50_ms_correct": 3008,
+    "p75_ms_correct": 3803
+   },
+   "80-94": {
+    "n": 3629,
+    "players": 137,
+    "acc": 0.845,
+    "skip": 0.004,
+    "p50_ms_correct": 2685,
+    "p75_ms_correct": 3431
+   },
+   "135+": {
+    "n": 1051,
+    "players": 20,
+    "acc": 0.737,
+    "skip": 0.0,
+    "p50_ms_correct": 1211,
+    "p75_ms_correct": 1464
+   },
+   "125-134": {
+    "n": 1834,
+    "players": 33,
+    "acc": 0.811,
+    "skip": 0.0,
+    "p50_ms_correct": 1579,
+    "p75_ms_correct": 2016
+   }
+  },
+  "C4": {
+   "d": 2.0,
+   "all": {
+    "n": 37348,
+    "players": 7539,
+    "acc": 0.718,
+    "skip": 0.006,
+    "p50_ms_correct": 2766,
+    "p75_ms_correct": 3698
+   },
+   "95-104": {
+    "n": 1814,
+    "players": 166,
+    "acc": 0.743,
+    "skip": 0.002,
+    "p50_ms_correct": 3006,
+    "p75_ms_correct": 3858
+   },
+   "105-114": {
+    "n": 1921,
+    "players": 178,
+    "acc": 0.74,
+    "skip": 0.004,
+    "p50_ms_correct": 2625,
+    "p75_ms_correct": 3530
+   },
+   "<80": {
+    "n": 151,
+    "players": 34,
+    "acc": 0.662,
+    "skip": 0.026,
+    "p50_ms_correct": 3267,
+    "p75_ms_correct": 4358
+   },
+   "115-124": {
+    "n": 1264,
+    "players": 97,
+    "acc": 0.75,
+    "skip": 0.0,
+    "p50_ms_correct": 2318,
+    "p75_ms_correct": 3085
+   },
+   "80-94": {
+    "n": 862,
+    "players": 124,
+    "acc": 0.695,
+    "skip": 0.002,
+    "p50_ms_correct": 3051,
+    "p75_ms_correct": 4054
+   },
+   "135+": {
+    "n": 330,
+    "players": 20,
+    "acc": 0.7,
+    "skip": 0.0,
+    "p50_ms_correct": 1594,
+    "p75_ms_correct": 2067
+   },
+   "125-134": {
+    "n": 535,
+    "players": 30,
+    "acc": 0.736,
+    "skip": 0.0,
+    "p50_ms_correct": 2121,
+    "p75_ms_correct": 2784
+   }
+  },
+  "D2": {
+   "d": 2.0,
+   "all": {
+    "n": 35940,
+    "players": 7480,
+    "acc": 0.797,
+    "skip": 0.004,
+    "p50_ms_correct": 1600,
+    "p75_ms_correct": 2297
+   },
+   "95-104": {
+    "n": 1723,
+    "players": 162,
+    "acc": 0.775,
+    "skip": 0.001,
+    "p50_ms_correct": 1737,
+    "p75_ms_correct": 2422
+   },
+   "105-114": {
+    "n": 1745,
+    "players": 173,
+    "acc": 0.838,
+    "skip": 0.001,
+    "p50_ms_correct": 1388,
+    "p75_ms_correct": 1934
+   },
+   "<80": {
+    "n": 124,
+    "players": 34,
+    "acc": 0.742,
+    "skip": 0.016,
+    "p50_ms_correct": 2666,
+    "p75_ms_correct": 3581
+   },
+   "115-124": {
+    "n": 1242,
+    "players": 96,
+    "acc": 0.841,
+    "skip": 0.0,
+    "p50_ms_correct": 1192,
+    "p75_ms_correct": 1536
+   },
+   "80-94": {
+    "n": 845,
+    "players": 117,
+    "acc": 0.788,
+    "skip": 0.0,
+    "p50_ms_correct": 1872,
+    "p75_ms_correct": 2563
+   },
+   "135+": {
+    "n": 281,
+    "players": 20,
+    "acc": 0.826,
+    "skip": 0.004,
+    "p50_ms_correct": 849,
+    "p75_ms_correct": 995
+   },
+   "125-134": {
+    "n": 507,
+    "players": 28,
+    "acc": 0.801,
+    "skip": 0.0,
+    "p50_ms_correct": 1030,
+    "p75_ms_correct": 1285
+   }
+  },
+  "P1": {
+   "d": 2.0,
+   "all": {
+    "n": 35260,
+    "players": 7446,
+    "acc": 0.702,
+    "skip": 0.029,
+    "p50_ms_correct": 2199,
+    "p75_ms_correct": 3348
+   },
+   "95-104": {
+    "n": 1694,
+    "players": 162,
+    "acc": 0.736,
+    "skip": 0.032,
+    "p50_ms_correct": 2153,
+    "p75_ms_correct": 3281
+   },
+   "105-114": {
+    "n": 1806,
+    "players": 173,
+    "acc": 0.755,
+    "skip": 0.018,
+    "p50_ms_correct": 1945,
+    "p75_ms_correct": 3111
+   },
+   "115-124": {
+    "n": 1230,
+    "players": 100,
+    "acc": 0.731,
+    "skip": 0.011,
+    "p50_ms_correct": 1882,
+    "p75_ms_correct": 2954
+   },
+   "<80": {
+    "n": 128,
+    "players": 31,
+    "acc": 0.562,
+    "skip": 0.094,
+    "p50_ms_correct": 3288,
+    "p75_ms_correct": 4225
+   },
+   "80-94": {
+    "n": 805,
+    "players": 118,
+    "acc": 0.639,
+    "skip": 0.077,
+    "p50_ms_correct": 2262,
+    "p75_ms_correct": 3516
+   },
+   "135+": {
+    "n": 286,
+    "players": 18,
+    "acc": 0.65,
+    "skip": 0.0,
+    "p50_ms_correct": 1453,
+    "p75_ms_correct": 2041
+   },
+   "125-134": {
+    "n": 572,
+    "players": 29,
+    "acc": 0.712,
+    "skip": 0.0,
+    "p50_ms_correct": 1617,
+    "p75_ms_correct": 2568
+   }
+  },
+  "C5": {
+   "d": 2.2,
+   "all": {
+    "n": 110654,
+    "players": 8796,
+    "acc": 0.868,
+    "skip": 0.002,
+    "p50_ms_correct": 2538,
+    "p75_ms_correct": 3223
+   },
+   "95-104": {
+    "n": 5220,
+    "players": 181,
+    "acc": 0.877,
+    "skip": 0.002,
+    "p50_ms_correct": 2539,
+    "p75_ms_correct": 3190
+   },
+   "105-114": {
+    "n": 6269,
+    "players": 198,
+    "acc": 0.873,
+    "skip": 0.001,
+    "p50_ms_correct": 2355,
+    "p75_ms_correct": 2950
+   },
+   "115-124": {
+    "n": 4706,
+    "players": 106,
+    "acc": 0.858,
+    "skip": 0.0,
+    "p50_ms_correct": 2068,
+    "p75_ms_correct": 2545
+   },
+   "<80": {
+    "n": 256,
+    "players": 34,
+    "acc": 0.812,
+    "skip": 0.012,
+    "p50_ms_correct": 2980,
+    "p75_ms_correct": 3836
+   },
+   "80-94": {
+    "n": 2172,
+    "players": 133,
+    "acc": 0.882,
+    "skip": 0.002,
+    "p50_ms_correct": 2904,
+    "p75_ms_correct": 3700
+   },
+   "135+": {
+    "n": 1205,
+    "players": 22,
+    "acc": 0.759,
+    "skip": 0.001,
+    "p50_ms_correct": 1489,
+    "p75_ms_correct": 1894
+   },
+   "125-134": {
+    "n": 1945,
+    "players": 32,
+    "acc": 0.831,
+    "skip": 0.001,
+    "p50_ms_correct": 1851,
+    "p75_ms_correct": 2358
+   }
+  },
+  "M3": {
+   "d": 2.2,
+   "all": {
+    "n": 111025,
+    "players": 8730,
+    "acc": 0.886,
+    "skip": 0.001,
+    "p50_ms_correct": 1884,
+    "p75_ms_correct": 2616
+   },
+   "105-114": {
+    "n": 6205,
+    "players": 194,
+    "acc": 0.893,
+    "skip": 0.001,
+    "p50_ms_correct": 1691,
+    "p75_ms_correct": 2317
+   },
+   "95-104": {
+    "n": 5256,
+    "players": 183,
+    "acc": 0.882,
+    "skip": 0.0,
+    "p50_ms_correct": 1969,
+    "p75_ms_correct": 2617
+   },
+   "115-124": {
+    "n": 4676,
+    "players": 103,
+    "acc": 0.89,
+    "skip": 0.0,
+    "p50_ms_correct": 1483,
+    "p75_ms_correct": 1981
+   },
+   "<80": {
+    "n": 258,
+    "players": 31,
+    "acc": 0.826,
+    "skip": 0.0,
+    "p50_ms_correct": 2634,
+    "p75_ms_correct": 3462
+   },
+   "80-94": {
+    "n": 2166,
+    "players": 133,
+    "acc": 0.881,
+    "skip": 0.001,
+    "p50_ms_correct": 2268,
+    "p75_ms_correct": 3057
+   },
+   "135+": {
+    "n": 1184,
+    "players": 21,
+    "acc": 0.86,
+    "skip": 0.001,
+    "p50_ms_correct": 1087,
+    "p75_ms_correct": 1389
+   },
+   "125-134": {
+    "n": 1909,
+    "players": 33,
+    "acc": 0.885,
+    "skip": 0.0,
+    "p50_ms_correct": 1266,
+    "p75_ms_correct": 1682
+   }
+  },
+  "C5a": {
+   "d": 2.5,
+   "all": {
+    "n": 67108,
+    "players": 7110,
+    "acc": 0.872,
+    "skip": 0.001,
+    "p50_ms_correct": 2370,
+    "p75_ms_correct": 3148
+   },
+   "95-104": {
+    "n": 2693,
+    "players": 176,
+    "acc": 0.857,
+    "skip": 0.001,
+    "p50_ms_correct": 2774,
+    "p75_ms_correct": 3533
+   },
+   "105-114": {
+    "n": 5272,
+    "players": 200,
+    "acc": 0.861,
+    "skip": 0.001,
+    "p50_ms_correct": 2430,
+    "p75_ms_correct": 3140
+   },
+   "115-124": {
+    "n": 5966,
+    "players": 108,
+    "acc": 0.877,
+    "skip": 0.0,
+    "p50_ms_correct": 2072,
+    "p75_ms_correct": 2600
+   },
+   "80-94": {
+    "n": 816,
+    "players": 109,
+    "acc": 0.857,
+    "skip": 0.002,
+    "p50_ms_correct": 3207,
+    "p75_ms_correct": 4202
+   },
+   "135+": {
+    "n": 3180,
+    "players": 23,
+    "acc": 0.866,
+    "skip": 0.0,
+    "p50_ms_correct": 1465,
+    "p75_ms_correct": 1844
+   },
+   "125-134": {
+    "n": 3807,
+    "players": 33,
+    "acc": 0.892,
+    "skip": 0.0,
+    "p50_ms_correct": 1807,
+    "p75_ms_correct": 2304
+   },
+   "<80": {
+    "n": 80,
+    "players": 21,
+    "acc": 0.838,
+    "skip": 0.0,
+    "p50_ms_correct": 3301,
+    "p75_ms_correct": 4226
+   }
+  },
+  "M4": {
+   "d": 2.5,
+   "all": {
+    "n": 70989,
+    "players": 7663,
+    "acc": 0.702,
+    "skip": 0.025,
+    "p50_ms_correct": 2871,
+    "p75_ms_correct": 4100
+   },
+   "105-114": {
+    "n": 5308,
+    "players": 203,
+    "acc": 0.801,
+    "skip": 0.01,
+    "p50_ms_correct": 3028,
+    "p75_ms_correct": 3996
+   },
+   "95-104": {
+    "n": 2843,
+    "players": 176,
+    "acc": 0.682,
+    "skip": 0.019,
+    "p50_ms_correct": 3572,
+    "p75_ms_correct": 4724
+   },
+   "115-124": {
+    "n": 5945,
+    "players": 105,
+    "acc": 0.872,
+    "skip": 0.002,
+    "p50_ms_correct": 2456,
+    "p75_ms_correct": 3178
+   },
+   "<80": {
+    "n": 89,
+    "players": 26,
+    "acc": 0.461,
+    "skip": 0.056,
+    "p50_ms_correct": 4275,
+    "p75_ms_correct": 5822
+   },
+   "80-94": {
+    "n": 944,
+    "players": 119,
+    "acc": 0.599,
+    "skip": 0.025,
+    "p50_ms_correct": 4151,
+    "p75_ms_correct": 5767
+   },
+   "135+": {
+    "n": 3175,
+    "players": 23,
+    "acc": 0.907,
+    "skip": 0.001,
+    "p50_ms_correct": 1564,
+    "p75_ms_correct": 2027
+   },
+   "125-134": {
+    "n": 3828,
+    "players": 32,
+    "acc": 0.914,
+    "skip": 0.002,
+    "p50_ms_correct": 1987,
+    "p75_ms_correct": 2567
+   }
+  },
+  "S2": {
+   "d": 2.5,
+   "all": {
+    "n": 67474,
+    "players": 7220,
+    "acc": 0.933,
+    "skip": 0.002,
+    "p50_ms_correct": 1050,
+    "p75_ms_correct": 1368
+   },
+   "105-114": {
+    "n": 5389,
+    "players": 201,
+    "acc": 0.954,
+    "skip": 0.001,
+    "p50_ms_correct": 1018,
+    "p75_ms_correct": 1220
+   },
+   "95-104": {
+    "n": 2678,
+    "players": 175,
+    "acc": 0.913,
+    "skip": 0.001,
+    "p50_ms_correct": 1201,
+    "p75_ms_correct": 1562
+   },
+   "115-124": {
+    "n": 6042,
+    "players": 107,
+    "acc": 0.971,
+    "skip": 0.0,
+    "p50_ms_correct": 934,
+    "p75_ms_correct": 1056
+   },
+   "<80": {
+    "n": 83,
+    "players": 22,
+    "acc": 0.855,
+    "skip": 0.0,
+    "p50_ms_correct": 1434,
+    "p75_ms_correct": 1942
+   },
+   "80-94": {
+    "n": 887,
+    "players": 115,
+    "acc": 0.868,
+    "skip": 0.009,
+    "p50_ms_correct": 1384,
+    "p75_ms_correct": 1852
+   },
+   "135+": {
+    "n": 2938,
+    "players": 23,
+    "acc": 0.968,
+    "skip": 0.001,
+    "p50_ms_correct": 769,
+    "p75_ms_correct": 868
+   },
+   "125-134": {
+    "n": 3782,
+    "players": 33,
+    "acc": 0.974,
+    "skip": 0.0,
+    "p50_ms_correct": 834,
+    "p75_ms_correct": 935
+   }
+  },
+  "C5b": {
+   "d": 2.8,
+   "all": {
+    "n": 29677,
+    "players": 3147,
+    "acc": 0.895,
+    "skip": 0.0,
+    "p50_ms_correct": 2403,
+    "p75_ms_correct": 3215
+   },
+   "105-114": {
+    "n": 2574,
+    "players": 177,
+    "acc": 0.889,
+    "skip": 0.001,
+    "p50_ms_correct": 2874,
+    "p75_ms_correct": 3582
+   },
+   "115-124": {
+    "n": 3011,
+    "players": 107,
+    "acc": 0.891,
+    "skip": 0.0,
+    "p50_ms_correct": 2504,
+    "p75_ms_correct": 3106
+   },
+   "95-104": {
+    "n": 941,
+    "players": 133,
+    "acc": 0.874,
+    "skip": 0.0,
+    "p50_ms_correct": 3318,
+    "p75_ms_correct": 4162
+   },
+   "80-94": {
+    "n": 159,
+    "players": 52,
+    "acc": 0.849,
+    "skip": 0.0,
+    "p50_ms_correct": 4201,
+    "p75_ms_correct": 5400
+   },
+   "135+": {
+    "n": 4113,
+    "players": 23,
+    "acc": 0.933,
+    "skip": 0.0,
+    "p50_ms_correct": 1309,
+    "p75_ms_correct": 1621
+   },
+   "125-134": {
+    "n": 3024,
+    "players": 32,
+    "acc": 0.924,
+    "skip": 0.0,
+    "p50_ms_correct": 2048,
+    "p75_ms_correct": 2535
+   },
+   "<80": {
+    "n": 17,
+    "players": 3,
+    "acc": 0.882,
+    "skip": 0.0,
+    "p50_ms_correct": 3060,
+    "p75_ms_correct": 3901
+   }
+  },
+  "M4a": {
+   "d": 2.8,
+   "all": {
+    "n": 31329,
+    "players": 3255,
+    "acc": 0.754,
+    "skip": 0.005,
+    "p50_ms_correct": 2902,
+    "p75_ms_correct": 4097
+   },
+   "105-114": {
+    "n": 2771,
+    "players": 183,
+    "acc": 0.704,
+    "skip": 0.003,
+    "p50_ms_correct": 3551,
+    "p75_ms_correct": 4562
+   },
+   "95-104": {
+    "n": 989,
+    "players": 127,
+    "acc": 0.655,
+    "skip": 0.011,
+    "p50_ms_correct": 4225,
+    "p75_ms_correct": 5421
+   },
+   "115-124": {
+    "n": 3200,
+    "players": 104,
+    "acc": 0.777,
+    "skip": 0.003,
+    "p50_ms_correct": 3100,
+    "p75_ms_correct": 4056
+   },
+   "80-94": {
+    "n": 184,
+    "players": 49,
+    "acc": 0.473,
+    "skip": 0.027,
+    "p50_ms_correct": 5209,
+    "p75_ms_correct": 6496
+   },
+   "135+": {
+    "n": 4163,
+    "players": 23,
+    "acc": 0.901,
+    "skip": 0.0,
+    "p50_ms_correct": 1316,
+    "p75_ms_correct": 1858
+   },
+   "125-134": {
+    "n": 3065,
+    "players": 32,
+    "acc": 0.844,
+    "skip": 0.0,
+    "p50_ms_correct": 2540,
+    "p75_ms_correct": 3421
+   },
+   "<80": {
+    "n": 19,
+    "players": 4,
+    "acc": 0.579,
+    "skip": 0.0,
+    "p50_ms_correct": 3413,
+    "p75_ms_correct": 4490
+   }
+  },
+  "C6": {
+   "d": 3.0,
+   "all": {
+    "n": 15201,
+    "players": 1006,
+    "acc": 0.747,
+    "skip": 0.012,
+    "p50_ms_correct": 3035,
+    "p75_ms_correct": 3957
+   },
+   "105-114": {
+    "n": 2856,
+    "players": 122,
+    "acc": 0.702,
+    "skip": 0.03,
+    "p50_ms_correct": 3259,
+    "p75_ms_correct": 4173
+   },
+   "115-124": {
+    "n": 1512,
+    "players": 92,
+    "acc": 0.735,
+    "skip": 0.001,
+    "p50_ms_correct": 2998,
+    "p75_ms_correct": 3806
+   },
+   "95-104": {
+    "n": 1049,
+    "players": 40,
+    "acc": 0.765,
+    "skip": 0.001,
+    "p50_ms_correct": 3552,
+    "p75_ms_correct": 4585
+   },
+   "125-134": {
+    "n": 664,
+    "players": 28,
+    "acc": 0.824,
+    "skip": 0.0,
+    "p50_ms_correct": 2732,
+    "p75_ms_correct": 3374
+   },
+   "135+": {
+    "n": 1136,
+    "players": 21,
+    "acc": 0.88,
+    "skip": 0.0,
+    "p50_ms_correct": 1856,
+    "p75_ms_correct": 2356
+   },
+   "80-94": {
+    "n": 156,
+    "players": 6,
+    "acc": 0.756,
+    "skip": 0.013,
+    "p50_ms_correct": 3499,
+    "p75_ms_correct": 4205
+   },
+   "<80": {
+    "n": 10,
+    "players": 1,
+    "acc": 0.7,
+    "skip": 0.0,
+    "p50_ms_correct": 3829,
+    "p75_ms_correct": 14173
+   }
+  },
+  "D3": {
+   "d": 3.0,
+   "all": {
+    "n": 2685,
+    "players": 452,
+    "acc": 0.845,
+    "skip": 0.005,
+    "p50_ms_correct": 2216,
+    "p75_ms_correct": 3284
+   },
+   "105-114": {
+    "n": 80,
+    "players": 37,
+    "acc": 0.713,
+    "skip": 0.0,
+    "p50_ms_correct": 3507,
+    "p75_ms_correct": 4677
+   },
+   "115-124": {
+    "n": 246,
+    "players": 56,
+    "acc": 0.821,
+    "skip": 0.012,
+    "p50_ms_correct": 2982,
+    "p75_ms_correct": 4057
+   },
+   "135+": {
+    "n": 920,
+    "players": 21,
+    "acc": 0.897,
+    "skip": 0.0,
+    "p50_ms_correct": 1703,
+    "p75_ms_correct": 2363
+   },
+   "95-104": {
+    "n": 16,
+    "players": 8,
+    "acc": 0.938,
+    "skip": 0.0,
+    "p50_ms_correct": 2912,
+    "p75_ms_correct": 3488
+   },
+   "125-134": {
+    "n": 424,
+    "players": 28,
+    "acc": 0.835,
+    "skip": 0.0,
+    "p50_ms_correct": 2416,
+    "p75_ms_correct": 3704
+   },
+   "<80": {
+    "n": 1,
+    "players": 1,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 3693,
+    "p75_ms_correct": 3693
+   }
+  },
+  "M5": {
+   "d": 3.0,
+   "all": {
+    "n": 6999,
+    "players": 485,
+    "acc": 0.621,
+    "skip": 0.128,
+    "p50_ms_correct": 3690,
+    "p75_ms_correct": 5522
+   },
+   "105-114": {
+    "n": 707,
+    "players": 44,
+    "acc": 0.504,
+    "skip": 0.29,
+    "p50_ms_correct": 4632,
+    "p75_ms_correct": 6493
+   },
+   "115-124": {
+    "n": 1152,
+    "players": 68,
+    "acc": 0.497,
+    "skip": 0.187,
+    "p50_ms_correct": 4572,
+    "p75_ms_correct": 6476
+   },
+   "135+": {
+    "n": 1223,
+    "players": 20,
+    "acc": 0.811,
+    "skip": 0.061,
+    "p50_ms_correct": 2339,
+    "p75_ms_correct": 3156
+   },
+   "125-134": {
+    "n": 748,
+    "players": 28,
+    "acc": 0.666,
+    "skip": 0.06,
+    "p50_ms_correct": 3442,
+    "p75_ms_correct": 5202
+   },
+   "95-104": {
+    "n": 30,
+    "players": 5,
+    "acc": 0.533,
+    "skip": 0.033,
+    "p50_ms_correct": 5558,
+    "p75_ms_correct": 6022
+   },
+   "<80": {
+    "n": 3,
+    "players": 1,
+    "acc": 0.667,
+    "skip": 0.0,
+    "p50_ms_correct": 13130,
+    "p75_ms_correct": 14481
+   },
+   "80-94": {
+    "n": 2,
+    "players": 1,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 20586,
+    "p75_ms_correct": 22517
+   }
+  },
+  "P2": {
+   "d": 3.0,
+   "all": {
+    "n": 7243,
+    "players": 508,
+    "acc": 0.598,
+    "skip": 0.117,
+    "p50_ms_correct": 3730,
+    "p75_ms_correct": 5478
+   },
+   "105-114": {
+    "n": 803,
+    "players": 50,
+    "acc": 0.496,
+    "skip": 0.187,
+    "p50_ms_correct": 4464,
+    "p75_ms_correct": 6178
+   },
+   "115-124": {
+    "n": 1080,
+    "players": 68,
+    "acc": 0.562,
+    "skip": 0.078,
+    "p50_ms_correct": 4519,
+    "p75_ms_correct": 6284
+   },
+   "135+": {
+    "n": 1185,
+    "players": 20,
+    "acc": 0.721,
+    "skip": 0.066,
+    "p50_ms_correct": 2510,
+    "p75_ms_correct": 3834
+   },
+   "95-104": {
+    "n": 93,
+    "players": 5,
+    "acc": 0.333,
+    "skip": 0.226,
+    "p50_ms_correct": 5750,
+    "p75_ms_correct": 6968
+   },
+   "125-134": {
+    "n": 873,
+    "players": 28,
+    "acc": 0.633,
+    "skip": 0.116,
+    "p50_ms_correct": 3882,
+    "p75_ms_correct": 5670
+   },
+   "<80": {
+    "n": 5,
+    "players": 1,
+    "acc": 0.6,
+    "skip": 0.0,
+    "p50_ms_correct": 3675,
+    "p75_ms_correct": 4597
+   },
+   "80-94": {
+    "n": 5,
+    "players": 1,
+    "acc": 0.8,
+    "skip": 0.0,
+    "p50_ms_correct": 5176,
+    "p75_ms_correct": 6490
+   }
+  },
+  "X2": {
+   "d": 3.0,
+   "all": {
+    "n": 9071,
+    "players": 627,
+    "acc": 0.774,
+    "skip": 0.005,
+    "p50_ms_correct": 2920,
+    "p75_ms_correct": 4008
+   },
+   "115-124": {
+    "n": 1250,
+    "players": 78,
+    "acc": 0.78,
+    "skip": 0.013,
+    "p50_ms_correct": 3137,
+    "p75_ms_correct": 4218
+   },
+   "135+": {
+    "n": 1170,
+    "players": 20,
+    "acc": 0.82,
+    "skip": 0.0,
+    "p50_ms_correct": 1965,
+    "p75_ms_correct": 2584
+   },
+   "125-134": {
+    "n": 765,
+    "players": 28,
+    "acc": 0.865,
+    "skip": 0.0,
+    "p50_ms_correct": 2775,
+    "p75_ms_correct": 3763
+   },
+   "95-104": {
+    "n": 315,
+    "players": 17,
+    "acc": 0.679,
+    "skip": 0.003,
+    "p50_ms_correct": 3583,
+    "p75_ms_correct": 4763
+   },
+   "105-114": {
+    "n": 1234,
+    "players": 73,
+    "acc": 0.694,
+    "skip": 0.006,
+    "p50_ms_correct": 3465,
+    "p75_ms_correct": 4635
+   },
+   "80-94": {
+    "n": 87,
+    "players": 2,
+    "acc": 0.207,
+    "skip": 0.0,
+    "p50_ms_correct": 3797,
+    "p75_ms_correct": 5090
+   },
+   "<80": {
+    "n": 7,
+    "players": 1,
+    "acc": 0.429,
+    "skip": 0.0,
+    "p50_ms_correct": 5676,
+    "p75_ms_correct": 7178
+   }
+  },
+  "X3": {
+   "d": 3.0,
+   "all": {
+    "n": 16891,
+    "players": 1014,
+    "acc": 0.707,
+    "skip": 0.013,
+    "p50_ms_correct": 3258,
+    "p75_ms_correct": 4474
+   },
+   "105-114": {
+    "n": 3061,
+    "players": 122,
+    "acc": 0.691,
+    "skip": 0.019,
+    "p50_ms_correct": 3624,
+    "p75_ms_correct": 4868
+   },
+   "115-124": {
+    "n": 2186,
+    "players": 93,
+    "acc": 0.765,
+    "skip": 0.002,
+    "p50_ms_correct": 3502,
+    "p75_ms_correct": 4552
+   },
+   "135+": {
+    "n": 1360,
+    "players": 21,
+    "acc": 0.743,
+    "skip": 0.001,
+    "p50_ms_correct": 2037,
+    "p75_ms_correct": 2700
+   },
+   "125-134": {
+    "n": 844,
+    "players": 29,
+    "acc": 0.838,
+    "skip": 0.001,
+    "p50_ms_correct": 2888,
+    "p75_ms_correct": 3923
+   },
+   "95-104": {
+    "n": 972,
+    "players": 37,
+    "acc": 0.63,
+    "skip": 0.003,
+    "p50_ms_correct": 4008,
+    "p75_ms_correct": 5537
+   },
+   "80-94": {
+    "n": 131,
+    "players": 5,
+    "acc": 0.595,
+    "skip": 0.0,
+    "p50_ms_correct": 3294,
+    "p75_ms_correct": 4732
+   },
+   "<80": {
+    "n": 10,
+    "players": 1,
+    "acc": 0.6,
+    "skip": 0.0,
+    "p50_ms_correct": 4210,
+    "p75_ms_correct": 5118
+   }
+  },
+  "C7": {
+   "d": 3.2,
+   "all": {
+    "n": 4800,
+    "players": 323,
+    "acc": 0.79,
+    "skip": 0.019,
+    "p50_ms_correct": 2871,
+    "p75_ms_correct": 3985
+   },
+   "115-124": {
+    "n": 804,
+    "players": 53,
+    "acc": 0.795,
+    "skip": 0.0,
+    "p50_ms_correct": 3116,
+    "p75_ms_correct": 4168
+   },
+   "125-134": {
+    "n": 327,
+    "players": 22,
+    "acc": 0.737,
+    "skip": 0.138,
+    "p50_ms_correct": 2767,
+    "p75_ms_correct": 3886
+   },
+   "105-114": {
+    "n": 846,
+    "players": 46,
+    "acc": 0.8,
+    "skip": 0.004,
+    "p50_ms_correct": 3552,
+    "p75_ms_correct": 4641
+   },
+   "95-104": {
+    "n": 166,
+    "players": 10,
+    "acc": 0.771,
+    "skip": 0.0,
+    "p50_ms_correct": 3457,
+    "p75_ms_correct": 4745
+   },
+   "135+": {
+    "n": 403,
+    "players": 16,
+    "acc": 0.859,
+    "skip": 0.0,
+    "p50_ms_correct": 1518,
+    "p75_ms_correct": 2065
+   },
+   "80-94": {
+    "n": 15,
+    "players": 2,
+    "acc": 0.867,
+    "skip": 0.0,
+    "p50_ms_correct": 3526,
+    "p75_ms_correct": 3884
+   },
+   "<80": {
+    "n": 5,
+    "players": 1,
+    "acc": 0.6,
+    "skip": 0.0,
+    "p50_ms_correct": 3675,
+    "p75_ms_correct": 3792
+   }
+  },
+  "M6": {
+   "d": 3.2,
+   "all": {
+    "n": 5313,
+    "players": 315,
+    "acc": 0.698,
+    "skip": 0.035,
+    "p50_ms_correct": 4094,
+    "p75_ms_correct": 5482
+   },
+   "115-124": {
+    "n": 836,
+    "players": 51,
+    "acc": 0.708,
+    "skip": 0.037,
+    "p50_ms_correct": 4490,
+    "p75_ms_correct": 5854
+   },
+   "105-114": {
+    "n": 825,
+    "players": 45,
+    "acc": 0.638,
+    "skip": 0.006,
+    "p50_ms_correct": 4809,
+    "p75_ms_correct": 6067
+   },
+   "125-134": {
+    "n": 384,
+    "players": 20,
+    "acc": 0.799,
+    "skip": 0.016,
+    "p50_ms_correct": 4328,
+    "p75_ms_correct": 5982
+   },
+   "95-104": {
+    "n": 191,
+    "players": 10,
+    "acc": 0.592,
+    "skip": 0.005,
+    "p50_ms_correct": 4864,
+    "p75_ms_correct": 6344
+   },
+   "135+": {
+    "n": 423,
+    "players": 16,
+    "acc": 0.865,
+    "skip": 0.0,
+    "p50_ms_correct": 2638,
+    "p75_ms_correct": 3274
+   },
+   "80-94": {
+    "n": 18,
+    "players": 2,
+    "acc": 0.667,
+    "skip": 0.0,
+    "p50_ms_correct": 5240,
+    "p75_ms_correct": 5983
+   },
+   "<80": {
+    "n": 4,
+    "players": 1,
+    "acc": 0.5,
+    "skip": 0.0,
+    "p50_ms_correct": 7678,
+    "p75_ms_correct": 8531
+   }
+  },
+  "D4": {
+   "d": 3.5,
+   "all": {
+    "n": 41,
+    "players": 1,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 60,
+    "p75_ms_correct": 61
+   }
+  },
+  "P3": {
+   "d": 3.5,
+   "all": {
+    "n": 2530,
+    "players": 65,
+    "acc": 0.665,
+    "skip": 0.083,
+    "p50_ms_correct": 4866,
+    "p75_ms_correct": 6927
+   },
+   "125-134": {
+    "n": 364,
+    "players": 8,
+    "acc": 0.788,
+    "skip": 0.025,
+    "p50_ms_correct": 4927,
+    "p75_ms_correct": 7324
+   },
+   "135+": {
+    "n": 272,
+    "players": 12,
+    "acc": 0.562,
+    "skip": 0.162,
+    "p50_ms_correct": 3948,
+    "p75_ms_correct": 5294
+   },
+   "115-124": {
+    "n": 213,
+    "players": 7,
+    "acc": 0.732,
+    "skip": 0.042,
+    "p50_ms_correct": 5716,
+    "p75_ms_correct": 7892
+   },
+   "105-114": {
+    "n": 67,
+    "players": 2,
+    "acc": 0.701,
+    "skip": 0.075,
+    "p50_ms_correct": 6035,
+    "p75_ms_correct": 9254
+   }
+  },
+  "S3": {
+   "d": 3.5,
+   "all": {
+    "n": 5,
+    "players": 1,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 76,
+    "p75_ms_correct": 95
+   }
+  },
+  "X4": {
+   "d": 3.5,
+   "all": {
+    "n": 43,
+    "players": 1,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 60,
+    "p75_ms_correct": 61
+   }
+  },
+  "C8": {
+   "d": 4.0,
+   "all": {
+    "n": 4554,
+    "players": 191,
+    "acc": 0.836,
+    "skip": 0.006,
+    "p50_ms_correct": 3996,
+    "p75_ms_correct": 5022
+   },
+   "105-114": {
+    "n": 717,
+    "players": 22,
+    "acc": 0.848,
+    "skip": 0.0,
+    "p50_ms_correct": 4012,
+    "p75_ms_correct": 4917
+   },
+   "115-124": {
+    "n": 892,
+    "players": 35,
+    "acc": 0.849,
+    "skip": 0.0,
+    "p50_ms_correct": 4207,
+    "p75_ms_correct": 5268
+   },
+   "125-134": {
+    "n": 372,
+    "players": 17,
+    "acc": 0.874,
+    "skip": 0.0,
+    "p50_ms_correct": 4111,
+    "p75_ms_correct": 5291
+   },
+   "135+": {
+    "n": 152,
+    "players": 13,
+    "acc": 0.855,
+    "skip": 0.0,
+    "p50_ms_correct": 3409,
+    "p75_ms_correct": 4050
+   },
+   "95-104": {
+    "n": 38,
+    "players": 2,
+    "acc": 0.842,
+    "skip": 0.0,
+    "p50_ms_correct": 4282,
+    "p75_ms_correct": 5538
+   },
+   "<80": {
+    "n": 3,
+    "players": 1,
+    "acc": 1.0,
+    "skip": 0.0,
+    "p50_ms_correct": 6155,
+    "p75_ms_correct": 10114
+   },
+   "80-94": {
+    "n": 6,
+    "players": 1,
+    "acc": 0.833,
+    "skip": 0.0,
+    "p50_ms_correct": 6390,
+    "p75_ms_correct": 6424
+   }
+  },
+  "X5": {
+   "d": 4.0,
+   "all": {
+    "n": 2092,
+    "players": 62,
+    "acc": 0.66,
+    "skip": 0.031,
+    "p50_ms_correct": 4667,
+    "p75_ms_correct": 6741
+   },
+   "125-134": {
+    "n": 300,
+    "players": 8,
+    "acc": 0.713,
+    "skip": 0.027,
+    "p50_ms_correct": 4940,
+    "p75_ms_correct": 8275
+   },
+   "135+": {
+    "n": 221,
+    "players": 13,
+    "acc": 0.656,
+    "skip": 0.005,
+    "p50_ms_correct": 3576,
+    "p75_ms_correct": 4601
+   },
+   "115-124": {
+    "n": 181,
+    "players": 6,
+    "acc": 0.624,
+    "skip": 0.006,
+    "p50_ms_correct": 5025,
+    "p75_ms_correct": 6700
+   },
+   "105-114": {
+    "n": 51,
+    "players": 2,
+    "acc": 0.647,
+    "skip": 0.02,
+    "p50_ms_correct": 5863,
+    "p75_ms_correct": 8522
+   }
+  },
+  "C9": {
+   "d": 4.2,
+   "all": {
+    "n": 2831,
+    "players": 65,
+    "acc": 0.79,
+    "skip": 0.0,
+    "p50_ms_correct": 3987,
+    "p75_ms_correct": 5069
+   },
+   "125-134": {
+    "n": 314,
+    "players": 8,
+    "acc": 0.901,
+    "skip": 0.0,
+    "p50_ms_correct": 4366,
+    "p75_ms_correct": 5394
+   },
+   "135+": {
+    "n": 220,
+    "players": 13,
+    "acc": 0.795,
+    "skip": 0.0,
+    "p50_ms_correct": 3801,
+    "p75_ms_correct": 4757
+   },
+   "115-124": {
+    "n": 308,
+    "players": 8,
+    "acc": 0.705,
+    "skip": 0.0,
+    "p50_ms_correct": 5018,
+    "p75_ms_correct": 6207
+   },
+   "105-114": {
+    "n": 70,
+    "players": 2,
+    "acc": 0.8,
+    "skip": 0.0,
+    "p50_ms_correct": 3948,
+    "p75_ms_correct": 5594
+   }
+  }
+ }
+}

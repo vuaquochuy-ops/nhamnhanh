@@ -1,0 +1,42 @@
+✔ all58 nonempty change notes mapped; all23 approved versions and the source bank are preserved (2.274542ms)
+✖ subtraction uses signed decomposition for every source example and keeps normal subtraction work (4.641459ms)
+✔ C3/C4 have three distinct questions and no duplicate worked row, including zero gaps and old saves (2.122667ms)
+✔ multiplication starts with a mathematically correct full rewrite; scale examples have inline equations (8.352542ms)
+✔ 293 detailed source facts: all2626 new learning steps have coherent arithmetic, dependencies and safe restore (1369.709291ms)
+✔ old credited source operations are retained and their new internal work is not asked again (2.428542ms)
+✔ D3 has a plain largest-factor question; five division previews remove only the repeated quotient card (1.79525ms)
+✔ arrays, cube layers, square areas and root exploration are present without pre-crediting an answer (2.729458ms)
+✔ inverse stays one input and expression diagrams use source shapes; all58 prep pages retain notes (19.761375ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 8
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1729.024041
+
+✖ failing tests:
+
+test at tests/library-feedback-review.cjs:17:1
+✖ subtraction uses signed decomposition for every source example and keeps normal subtraction work (4.641459ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'class="as-plan" aria-label="11 gồm 10 và 1"> −11 = − 10 − 1'
+  - '−11 = − 10 − 1'
+  
+      at TestContext.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/tests/library-feedback-review.cjs:20:10)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'class="as-plan" aria-label="11 gồm 10 và 1"> −11 = − 10 − 1',
+    expected: '−11 = − 10 − 1',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

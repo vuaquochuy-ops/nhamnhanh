@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bạn đã vào phòng</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1C2A4A}a:hover{color:#5B6B8C}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background-color: #EEF2F7; background-image: linear-gradient(#DCE4EE 1px, transparent 1px), linear-gradient(90deg, #DCE4EE 1px, transparent 1px); background-size: 24px 24px; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1C2A4A; display: flex; flex-direction: column">
+  <div style="flex-grow: 1; padding: 18px 20px 0; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; flex-direction: column; gap: 2px">
+      <div style="font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #5B6B8C">ĐẤU 1V1 · PHÒNG 482 913</div>
+      <div style="display: flex; align-items: center; gap: 8px">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E8C6E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+        <div style="font-size: 30px; line-height: 36px; font-weight: 900; letter-spacing: -1px">An đã vào phòng</div>
+      </div>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 8px">
+      <div style="flex: 1; min-width: 0; background: #FFFFFF; border: 2px solid #1C2A4A; border-radius: 16px; padding: 14px 10px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+        <div style="width: 52px; height: 52px; border-radius: 26px; background: #FFE45C; border: 2px solid #1C2A4A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">H</div>
+        <div style="font-size: 18px; font-weight: 800">Huy</div>
+        <div style="font-size: 12px; font-weight: 700; color: #5B6B8C; background: #EEF2F7; border-radius: 999px; padding: 3px 10px">Bạn · Chưa sẵn sàng</div>
+      </div>
+      <div style="width: 46px; height: 46px; flex-shrink: 0; border-radius: 23px; background: #1C2A4A; color: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 900; transform: rotate(-8deg)">VS</div>
+      <div style="flex: 1; min-width: 0; background: #FFFFFF; border: 2px solid #1C2A4A; border-radius: 16px; padding: 14px 10px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+        <div style="width: 52px; height: 52px; border-radius: 26px; background: #1C2A4A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">A</div>
+        <div style="font-size: 18px; font-weight: 800">An</div>
+        <div style="font-size: 12px; font-weight: 800; color: #FFFFFF; background: #1E8C6E; border-radius: 999px; padding: 3px 10px">Sẵn sàng</div>
+      </div>
+    </div>
+
+    <sc-if value="{{hasHistory}}" hint-placeholder-val="{{ true }}">
+      <div style="background: #FFFFFF; border: 2px solid #1C2A4A; border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; align-items: baseline; justify-content: space-between">
+          <div style="font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #5B6B8C">LỊCH SỬ ĐỐI ĐẦU</div>
+          <div style="font-size: 12px; color: #5B6B8C">12 trận · từ 12/10</div>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 14px">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 2px; width: 80px">
+            <div style="font-size: 44px; line-height: 48px; font-weight: 900; font-variant-numeric: tabular-nums">7</div>
+            <div style="font-size: 13px; font-weight: 700; color: #5B6B8C">Huy</div>
+          </div>
+          <div style="font-size: 28px; font-weight: 900; color: #C6D3E3">–</div>
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 2px; width: 80px">
+            <div style="font-size: 44px; line-height: 48px; font-weight: 900; font-variant-numeric: tabular-nums">5</div>
+            <div style="font-size: 13px; font-weight: 700; color: #5B6B8C">An</div>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #DCE4EE; padding-top: 12px">
+          <div style="font-size: 13px; font-weight: 700; color: #5B6B8C">5 trận gần nhất của bạn</div>
+          <div style="display: flex; gap: 5px" role="img" aria-label="Thắng, thắng, thua, thắng, thua">
+            <div style="width: 26px; height: 26px; border-radius: 13px; background: #1E8C6E; color: #FFFFFF; font-size: 12px; font-weight: 900; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+            <div style="width: 26px; height: 26px; border-radius: 13px; background: #1E8C6E; color: #FFFFFF; font-size: 12px; font-weight: 900; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+            <div style="width: 26px; height: 26px; border-radius: 13px; background: #D6362F; color: #FFFFFF; font-size: 12px; font-weight: 900; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></div>
+            <div style="width: 26px; height: 26px; border-radius: 13px; background: #1E8C6E; color: #FFFFFF; font-size: 12px; font-weight: 900; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></div>
+            <div style="width: 26px; height: 26px; border-radius: 13px; background: #D6362F; color: #FFFFFF; font-size: 12px; font-weight: 900; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></div>
+          </div>
+        </div>
+        <div style="font-size: 14px; line-height: 20px; background: #FFE45C; border-radius: 10px; padding: 8px 10px; font-weight: 700">Trận trước An thắng. Gỡ lại nào!</div>
+      </div>
+    </sc-if>
+    <sc-if value="{{firstTime}}" hint-placeholder-val="{{ false }}">
+      <div style="background: #FFFFFF; border: 2px dashed #1C2A4A; border-radius: 18px; padding: 18px 16px; display: flex; flex-direction: column; gap: 6px; align-items: center">
+        <div style="font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #5B6B8C">LỊCH SỬ ĐỐI ĐẦU</div>
+        <div style="font-size: 20px; font-weight: 900">Lần đầu hai bạn đối đầu</div>
+        <div style="font-size: 14px; color: #5B6B8C">Trận này mở tỷ số!</div>
+      </div>
+    </sc-if>
+  </div>
+  <div style="padding: 12px 20px 18px; display: flex; flex-direction: column; gap: 2px">
+    <button style="height: 56px; border: none; border-radius: 14px; background: #1C2A4A; color: #FFFFFF; font-family: inherit; font-size: 18px; font-weight: 800">Sẵn sàng</button>
+    <a href="#" style="min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600; color: #5B6B8C; text-decoration: none">Rời phòng</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;hasHistory&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+class Component extends DCLogic {
+  renderVals() {
+    const has = this.props.hasHistory ?? true;
+    return { hasHistory: has, firstTime: !has };
+  }
+}
+</script>
+</body>
+</html>

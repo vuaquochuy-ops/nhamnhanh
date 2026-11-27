@@ -1,0 +1,26 @@
+{
+  "checkedAtVN": "2026-10-25T13:43:16.958640+07:00",
+  "checks": [
+    {
+      "path": "/library.html?batch=1",
+      "status": 200,
+      "matchesNewC2": true
+    },
+    {
+      "path": "/src/library/VisualModels.jsx",
+      "status": 200,
+      "matchesNewC2": true
+    },
+    {
+      "path": "/src/library/visual-models.js",
+      "status": 200,
+      "matchesNewC2": true
+    },
+    {
+      "path": "/src/library/visual-models.css",
+      "status": 200,
+      "matchesNewC2": true
+    }
+  ],
+  "limit": "HTTP/module verification, not browser visual QA"
+}

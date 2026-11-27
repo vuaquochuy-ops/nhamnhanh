@@ -1,0 +1,44 @@
+{
+  "id": "ec566ae3-6c90-4fb2-8fe5-4064c946d58e",
+  "status": "IN_PROGRESS",
+  "platform": "IOS",
+  "fingerprint": {
+    "id": "01a1af8f-bc85-7b31-97fa-341518bd31c8",
+    "hash": "9752af772aff178859440b543148ea1991d140f7"
+  },
+  "initiatingActor": {
+    "id": "52dcb61b-29c1-4080-9913-0a0b8d40441f",
+    "displayName": "huyinin219"
+  },
+  "app": {
+    "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+    "name": "nham-nhanh",
+    "slug": "nham-nhanh",
+    "ownerAccount": {
+      "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+      "name": "huyinin219s-team"
+    }
+  },
+  "updateChannel": {
+    "id": "01a1afc1-9306-7c14-b9c6-6b1b2581083b",
+    "name": "production"
+  },
+  "distribution": "STORE",
+  "buildProfile": "production",
+  "appIdentifier": "com.nhamnhanh.app",
+  "sdkVersion": "57.0.0",
+  "appVersion": "1.0.1",
+  "appBuildVersion": "36",
+  "runtime": {
+    "id": "01a1af8f-bc5b-77ea-aead-5a3870607fee",
+    "version": "9752af772aff178859440b543148ea1991d140f7"
+  },
+  "gitCommitHash": "e242378a9f8db6ded647ee79d58162e9b24e5027",
+  "gitCommitMessage": "Hide decorative floor names on native tower results",
+  "priority": "NORMAL",
+  "createdAt": "2026-11-06T07:28:22.290Z",
+  "updatedAt": "2026-11-06T07:28:35.757Z",
+  "message": "iOS 1.0.1 (36) - tested font fit and Tower result e242378",
+  "expirationDate": "2026-12-06T07:28:22.345Z",
+  "isForIosSimulator": false
+}

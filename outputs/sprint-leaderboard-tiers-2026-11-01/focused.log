@@ -1,0 +1,116 @@
+
+> test:sprint-leaderboard
+> tsx sprintleaderboardtest.ts
+
+(node:58712) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS tier/overall ordering, ties, current-only accounts, counts/plays, every top bracket, near, promoted fallback, cache finish/claim, VI/EN; 4005 accounts cold 38.1ms / 100 warm 1.7ms
+
+> test:sprint-leaderboard-client
+> node sprintleaderboardclienttest.cjs
+
+PASS synchronous/reload rank cache, owner/tier/version isolation, deduplicated background request, late account change, broken storage fallback, App preload
+
+> test:mastery
+> tsx sprintmasterytest.ts
+
+(node:58757) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"event":"account_request","requestId":"s8d67c93c4424af46","at":1793522489462,"status":200,"outcome":"finished","totalMs":0.74,"stages":{"session":0.15,"preferences":0.07,"records":0.19,"rating":0.09,"serialize":0.02}}
+{"event":"account_request","requestId":"sfc5892692abb8bce","at":1793522489511,"status":200,"outcome":"finished","totalMs":0.75,"stages":{"session":0.15,"preferences":0.1,"records":0.23,"rating":0.11,"serialize":0.03}}
+✓ 5 bậc: cấu trúc 15/12/9/6, mốc 45/49/53/55/60, migration v1/v2→v3, replay v1/v2, PB/hoàn thành tách phiên bản, replay sai, giữ bậc 1, hai trong ba, bỏ dở, chống giả bậc, idempotent, khách→tài khoản, cô lập bảng/NQ, baseline và ván đầu
+
+> test:sprint-entry-client
+> node sprintentryclienttest.cjs
+
+✓ Link Sprint → ticket đúng bậc → GamePlay trực tiếp; menu vào game trực tiếp, restart/offline/challenge và entry một lần.
+
+> test:temple
+> tsx templetest.ts
+
+✓ Ngôi đền: điểm cao / thời gian thấp, ván đủ câu, đúng chủ tài khoản và kỷ lục khách qua đăng ký
+
+> test:solo-result
+> tsx soloresulttest.ts
+
+(node:58824) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS solo results: 11 tower roasts/priorities, minimum question goals, actual t4 boss slots, strict score positions, share ties, EN, mixed guest/account fields, claim/self/test/rules, nonblocking cache
+
+> test:solo-result-client
+> node soloresultclienttest.cjs
+
+PASS solo result client: bundled/cache offline distribution, owner/mode/rules history and title isolation, broken storage, pre-countdown reads, no result await/network
+
+> test:sprint-result
+> tsx sprintresulttest.ts
+
+(node:58868) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS sprint result: vị trí mọi trường hợp, câu khịa, mục tiêu, phân phối server
+
+> test:sprint-result-client
+> node sprintresultclienttest.cjs
+
+PASS sprint result client: bundle/cache/storage failure/version, EN, tier cards, tracking and challenge isolation
+
+> test:engagement
+> tsx engagementtest.ts
+
+(node:58914) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Giữ dữ liệu cũ; chống trùng mốc mới; lọc thiết bị/mode; tách kết thúc; D1/D7 đủ thời gian; gom câu; bỏ dữ liệu riêng tư; dashboard hợp lệ
+
+> test:safety
+> tsx safetytest.ts
+
+(node:58936) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Names, stable subjects, one-use safety tickets, symmetric blocks, private reports, moderation actions, safe archives, support receipts/replies and deletion
+
+> test:i18n
+> node i18ntest.cjs
+
+PASS: Vietnamese default on web+iOS for all device/browser languages, manual English/Vi restore, legacy auto migration, static page defaults, account isolation/offline/stale responses, text/SVG/accessibility/input preservation, all catalog placeholders.
+
+> test:i18n-ui
+> node localizationuitest.cjs
+
+PASS: 248 actual screen renders in English/Vietnamese across four sizes, including names, web Home, Account, mastery, keys, question, desktop and results. Host rendering only; device layout QA still required.
+
+> test:server-package
+> node serverpackagetest.cjs
+
+PASS Dockerfile package: 131 runtime dependencies covered by Docker COPY; minimal packaged filesystem starts successfully.
+
+> test:analytics
+> tsx analyticstest.ts
+
+(node:59026) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Read key is separate from admin/player credentials, expires, denies mutations and arbitrary queries.
+✓ Explicit export excludes credentials, live rooms and future private columns/tables; counts match source.
+✓ Real HTTP→gzip→SQLite CLI refresh includes updates/deletions; revoked access fails without overwriting old snapshot.
+✓ One bounded export worker, safe CLI failures, admin UI script syntax and no token logging.
+
+> test:versus-entry-net
+> tsx versusentrynettest.ts
+
+(node:59111) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Server must start on isolated ephemeral port
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/sprint-result-20261031/server/versusentrynettest.ts:33:47) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0

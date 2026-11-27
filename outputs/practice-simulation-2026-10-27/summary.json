@@ -1,0 +1,23 @@
+{
+  "source": "9755d0c1db7b814787ae776db9a068e7bbd6fb2a",
+  "scope": "headless simulation; synthetic data on temporary SQLite/HTTP only; live checks read-only",
+  "sourceLiveAt": "2026-10-27T04:20:23.697Z",
+  "courses": 83,
+  "matrixChecks": 747,
+  "commands": 46760,
+  "answers": 13951,
+  "routineRegressionsPassed": 6,
+  "temporaryHttpRequestsCovered": 253,
+  "findings": [
+    "P1 incorrect interrupted grade when BEGIN+SUBMIT>2s share batch",
+    "P1 BEGIN+TIMEOUT batch cannot succeed across 13 retries",
+    "P1 client result rows can remain qualified while authoritative server rejects mastery"
+  ],
+  "applicationFilesChanged": false,
+  "pushedOrDeployed": false,
+  "limitations": [
+    "Not a browser or physical-device test",
+    "Synthetic network schedules; no estimate of frequency in production",
+    "Unbounded content/visual/audio/learning effectiveness not claimed"
+  ]
+}

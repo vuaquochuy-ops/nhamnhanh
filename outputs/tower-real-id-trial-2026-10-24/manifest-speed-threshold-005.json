@@ -1,0 +1,11 @@
+{
+  "policy": "tower-target-selection-v1.1",
+  "comparison": "same 10 accounts, same frozen snapshot as original trial",
+  "errorThreshold": 0.05,
+  "speedThreshold": 0.05,
+  "specSha256": "f10f0396861982f597edb6702bed04e7913434daecc91e97ae54801bc982013f",
+  "result": "results-speed-threshold-005.json",
+  "report": "speed-threshold-005.md",
+  "verification": "verification-speed-threshold-005.json",
+  "runtimeChanged": false
+}

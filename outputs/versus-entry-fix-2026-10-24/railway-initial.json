@@ -1,0 +1,20 @@
+{
+  "id": "eb337dbf-fb12-4cd1-bda9-1a960ee22143",
+  "status": "SUCCESS",
+  "createdAt": "2026-10-24T16:31:33.803Z",
+  "updatedAt": "2026-10-24T16:32:08.097Z",
+  "serviceId": "8ed91cc7-20d5-47a5-9285-aea52533b4b6",
+  "environmentId": "0d13a721-4d3d-4474-be69-abc11739f754",
+  "url": null,
+  "canRollback": true,
+  "canRedeploy": true,
+  "regions": [
+    "asia-southeast1-eqsg3a"
+  ],
+  "meta": {
+    "reason": "deploy",
+    "commitMessage": "Fix 1v1 entry retries and recover waiting rooms safely",
+    "commitHash": "6f6e67fe6364cf47922558f0f21d058f353151c7",
+    "branch": "main"
+  }
+}

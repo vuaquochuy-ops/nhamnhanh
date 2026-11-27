@@ -1,0 +1,1291 @@
+{
+  "pdf": "output/pdf/Nham-Nhanh-1.0.2-42-Update-Review.pdf",
+  "pages": 5,
+  "app_source_commit": "144470202e534ad092667b02baf61b4403533568",
+  "binary_42_capture": false,
+  "image_policy": "Existing simulator/Expo Go QA captures on staging only; original files unchanged. Privacy masks and crops recorded below. No staging notice removed by retouching.",
+  "build_42_image_review": {
+    "new_captures": [],
+    "pencil": "No existing Pencil capture; Expo Go lacks custom NhamPencil module, so available is false. Added labelled schematic.",
+    "replaced": [
+      {
+        "file": "1v1-bo-cuoc-hoi.png",
+        "reason": "Underlying 1v1 question typography changed in ecf368f; replaced whole in-match capture with a Give up schematic."
+      }
+    ],
+    "retained": "Other shown screens unaffected by ffddb89..1444702. Học Hành See how is a separate component from Play. No old in-match Học Hành or Ranked screenshot used."
+  },
+  "screenshots": [
+    {
+      "page": 1,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/dh-sanh.png",
+      "sha256": "bbc60cc89c4356f4f807d9b8bc662f9fe52d39dda9ce776282593b419299a3d1",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        41.273620545715545,
+        283,
+        154.54462242562929,
+        336.0
+      ]
+    },
+    {
+      "page": 1,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/dh-tim-thay.png",
+      "sha256": "012d9cf39701b83be07efc3be4c1bfb52ebafa01b0cc6cbe81fc83b9527edfd2",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [
+        [
+          770,
+          775,
+          1110,
+          908
+        ]
+      ],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        220.36548406277592,
+        283,
+        154.54462242562929,
+        336.0
+      ]
+    },
+    {
+      "page": 1,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/dh-ket-qua.png",
+      "sha256": "561afb2c4780da0af7a1eedcc8e7cbad3e67a0dc6371a0c1e9991f373bf2c9b8",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [
+        [
+          25,
+          730,
+          1180,
+          965
+        ]
+      ],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        399.4573475798363,
+        283,
+        154.54462242562929,
+        336.0
+      ]
+    },
+    {
+      "page": 2,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/dh-lich-su.png",
+      "sha256": "1cef5e82aef057634deebb9793c5ab1390ae1795e9e714fd145aa3519abd68df",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [
+        [
+          320,
+          940,
+          850,
+          1075
+        ]
+      ],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        43.8033688294684,
+        282,
+        149.48512585812358,
+        325.0
+      ]
+    },
+    {
+      "page": 2,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/den-dau-hang.png",
+      "sha256": "c77d3cd82aac48d45b252434d42bb562159e7b8c45c46f468b4a73e0092f1a63",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [
+        [
+          500,
+          1885,
+          720,
+          2030
+        ]
+      ],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        222.89523234652876,
+        282,
+        149.48512585812358,
+        325.0
+      ]
+    },
+    {
+      "page": 3,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/hh-en-home.png",
+      "sha256": "038e7f842a819705e26582d420a492fd58dbe5f8759c401fdf43bab1d140ab08",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        42.42350612923957,
+        292,
+        152.24485125858124,
+        331.0
+      ]
+    },
+    {
+      "page": 3,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/hh-en-ban-do.png",
+      "sha256": "3f51d4ef6b5ae5ab226bc979700a0bce03d60decc37532800e7842b316deb0a5",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        221.51536964629994,
+        292,
+        152.24485125858124,
+        331.0
+      ]
+    },
+    {
+      "page": 3,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/hh-see-how-khong-staging.png",
+      "sha256": "f1e9b687bb9d777baed1007a030082f8ff13c0ffdcfcb470a80f95eeb527c46e",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        400.6072331633603,
+        292,
+        152.24485125858124,
+        331.0
+      ]
+    },
+    {
+      "page": 4,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/xem-lai-nut.png",
+      "sha256": "80187c3157fa027856a13a12c926acaa709075a77186fd0d5daf4b42195662ea",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": [
+        0,
+        820,
+        1206,
+        1900
+      ],
+      "redactions_source_px": [],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        36.0,
+        291,
+        165.09186351706037,
+        147.84345986602423
+      ]
+    },
+    {
+      "page": 4,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/xem-lai-trang.png",
+      "sha256": "fe06956839e3358b5d1edbad1849caad38e50ff04ab3dabc87d44020c68e903e",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": [
+        0,
+        145,
+        1206,
+        1120
+      ],
+      "redactions_source_px": [],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        43.712085604684034,
+        496,
+        149.6676923076923,
+        121.0
+      ]
+    },
+    {
+      "page": 4,
+      "file": "outputs/app-1.0.2-2026-11-16/screens/1v1-bo-cuoc-ket-qua.png",
+      "sha256": "d1d2cdfa0e15ea508f2f5e7b057cc7e2a491567d01498e990037606de3b1663d",
+      "source_dimensions_px": [
+        1206,
+        2622
+      ],
+      "crop": null,
+      "redactions_source_px": [],
+      "source": "Earlier iOS simulator QA, Expo Go connected to staging; shown UI unchanged in build 42; not a binary-42 capture",
+      "ui_compatibility": "Checked changed files in ffddb89..1444702; shown screen retained",
+      "source_record": "outputs/app-1.0.2-2026-11-16/FEEDBACK-APP.md",
+      "placement_top_pt": [
+        404.74682126404684,
+        304,
+        143.96567505720824,
+        313.0
+      ]
+    }
+  ],
+  "schematics": [
+    {
+      "page": 1,
+      "title": "LIVE MATCH",
+      "lines": [
+        "Countdown &gt; arithmetic questions &gt; enter answers.",
+        "Two progress strips show the race to 20 correct answers. Combos send penalty questions."
+      ],
+      "source": "Navigation / expected behavior read from 1444702; not a screenshot"
+    },
+    {
+      "page": 2,
+      "title": "YOUR ANSWERS",
+      "lines": [
+        "Wrong / Slow / All",
+        "Review the question, your answer, the correct answer and elapsed time."
+      ],
+      "source": "Navigation / expected behavior read from 1444702; not a screenshot"
+    },
+    {
+      "page": 2,
+      "title": "TIERS",
+      "lines": [
+        "Lobby &gt; Tiers",
+        "Browse tier groups, find your current tier and the points to the next tier."
+      ],
+      "source": "Navigation / expected behavior read from 1444702; not a screenshot"
+    },
+    {
+      "page": 3,
+      "title": "PLAY > PASS > UNLOCK",
+      "lines": [
+        "Play level N &gt; answer the level&apos;s 8-20 questions &gt; result &gt; return to the map.",
+        "Meet the displayed accuracy and time requirements to pass; the next level unlocks.",
+        "Complete every level in Grade 1 to unlock its Certificate of merit. Later grades have certificates or other in-game awards."
+      ],
+      "source": "Navigation / expected behavior read from 1444702; not a screenshot"
+    },
+    {
+      "page": 4,
+      "title": "GIVE UP",
+      "lines": [
+        "<b>Device 1:</b> Give up",
+        "Confirmation: Leaving counts as a loss.",
+        "<b>Leave match</b> confirms; <b>Keep playing</b> cancels.",
+        "<b>Both devices:</b> match result.",
+        "The result is illustrated at right."
+      ],
+      "source": "Navigation / expected behavior read from 1444702; not a screenshot"
+    },
+    {
+      "page": 4,
+      "title": "PRACTICE KEYPAD",
+      "lines": [
+        "<b>Path:</b> Home gear &gt; Number pad layout &gt; 123 or 789; Home &gt; Practice &gt; start a question.",
+        "<b>See:</b> top row 1 2 3 or 7 8 9, matching the setting. Repeat with the other layout."
+      ],
+      "source": "Navigation / expected behavior read from 1444702; not a screenshot"
+    },
+    {
+      "page": 5,
+      "title": "Apple Pencil answer area and control row",
+      "source": "src/hocHanh/Play.tsx + src/pencil/PencilAnswer.tsx at 1444702; schematic, not a screenshot",
+      "controls": [
+        "Use number pad",
+        "Skip"
+      ],
+      "writing_area": "Beside equation",
+      "original_question_example": "12 + 3"
+    }
+  ],
+  "text_blocks": [
+    {
+      "page": 1,
+      "text": "UPDATE REVIEW  /  1.0.2 (42)",
+      "rect_top_pt": [
+        47,
+        42,
+        190,
+        11.22
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Ranked Duel",
+      "rect_top_pt": [
+        36,
+        80,
+        523.2755905511812,
+        30.360000000000003
+      ]
+    },
+    {
+      "page": 1,
+      "text": "New in 1.0.2: match by rating, complete placement, then progress through tiers.",
+      "rect_top_pt": [
+        36,
+        113,
+        523.2755905511812,
+        12.276000000000002
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Nhẩm Nhanh  |  Changes since 1.0.1  |  Earlier QA captures, not build 42 captures",
+      "rect_top_pt": [
+        36,
+        809.8897637795277,
+        485.27559055118115,
+        9.24
+      ]
+    },
+    {
+      "page": 1,
+      "text": "1 / 5",
+      "rect_top_pt": [
+        530.2755905511812,
+        809.8897637795277,
+        32,
+        9.9
+      ]
+    },
+    {
+      "page": 1,
+      "text": "<b>Path:</b> Ranked Duel tab &gt; Find match. One device is enough: an empty queue offers a computer opponent after about 10-15 seconds; a busy queue can take up to 25 seconds.",
+      "rect_top_pt": [
+        36,
+        153,
+        523.2755905511812,
+        25.080000000000002
+      ]
+    },
+    {
+      "page": 1,
+      "text": "1. Find match",
+      "rect_top_pt": [
+        36,
+        211,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Enter your name if needed. The lobby shows 0/3 placement matches.",
+      "rect_top_pt": [
+        36,
+        233,
+        165.09186351706037,
+        22.968
+      ]
+    },
+    {
+      "page": 1,
+      "text": "2. Opponent found",
+      "rect_top_pt": [
+        215.09186351706037,
+        211,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 1,
+      "text": "You see two badges and a countdown, then the live match begins.",
+      "rect_top_pt": [
+        215.09186351706037,
+        233,
+        165.09186351706037,
+        22.968
+      ]
+    },
+    {
+      "page": 1,
+      "text": "3. Finish the match",
+      "rect_top_pt": [
+        394.18372703412075,
+        211,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 1,
+      "text": "See WIN / LOSS / DRAW and your rating or placement progress.",
+      "rect_top_pt": [
+        394.18372703412075,
+        233,
+        165.09186351706037,
+        22.968
+      ]
+    },
+    {
+      "page": 1,
+      "text": "QA capture, simulator; UI unchanged in build 42. English.",
+      "rect_top_pt": [
+        36,
+        626.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 1,
+      "text": "QA capture, simulator; UI unchanged in build 42. English. Opponent details masked.",
+      "rect_top_pt": [
+        215.09186351706037,
+        626.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 1,
+      "text": "QA capture, simulator; UI unchanged in build 42. English. Opponent details masked.",
+      "rect_top_pt": [
+        394.18372703412075,
+        626.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 1,
+      "text": "SCHEMATIC - LIVE MATCH",
+      "rect_top_pt": [
+        48,
+        679,
+        229.63779527559058,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Countdown &gt; arithmetic questions &gt; enter answers.<br/>Two progress strips show the race to 20 correct answers. Combos send penalty questions.",
+      "rect_top_pt": [
+        48,
+        698.86,
+        229.63779527559058,
+        36.432
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Give up > loss result",
+      "rect_top_pt": [
+        317.6377952755906,
+        679,
+        229.63779527559058,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 1,
+      "text": "During a match: <b>Give up &gt; Leave match</b>. You should see a saving state, then LOSS. Finish 3 placement matches to reveal your tier and badge.",
+      "rect_top_pt": [
+        317.6377952755906,
+        698.86,
+        229.63779527559058,
+        36.828
+      ]
+    },
+    {
+      "page": 2,
+      "text": "UPDATE REVIEW  /  1.0.2 (42)",
+      "rect_top_pt": [
+        47,
+        42,
+        190,
+        11.22
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Review, tiers and the Temple",
+      "rect_top_pt": [
+        36,
+        80,
+        523.2755905511812,
+        30.360000000000003
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Ranked Duel continues: inspect completed matches, then open the new leaderboard.",
+      "rect_top_pt": [
+        36,
+        113,
+        523.2755905511812,
+        12.276000000000002
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Nhẩm Nhanh  |  Changes since 1.0.1  |  Earlier QA captures, not build 42 captures",
+      "rect_top_pt": [
+        36,
+        809.8897637795277,
+        485.27559055118115,
+        9.24
+      ]
+    },
+    {
+      "page": 2,
+      "text": "2 / 5",
+      "rect_top_pt": [
+        530.2755905511812,
+        809.8897637795277,
+        32,
+        9.9
+      ]
+    },
+    {
+      "page": 2,
+      "text": "<b>Path:</b> Match result &gt; scroll to <b>Your answers</b>; tap <b>History</b> for Match history. In the lobby, tap <b>Tiers</b> or the tier badge; tap <b>(i)</b> for Ranked rules.",
+      "rect_top_pt": [
+        36,
+        153,
+        523.2755905511812,
+        25.080000000000002
+      ]
+    },
+    {
+      "page": 2,
+      "text": "4. Match history",
+      "rect_top_pt": [
+        36,
+        213,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Open a row to revisit its result. The chart tracks rating changes.",
+      "rect_top_pt": [
+        36,
+        236,
+        165.09186351706037,
+        22.968
+      ]
+    },
+    {
+      "page": 2,
+      "text": "QA capture, simulator; UI unchanged in build 42. English; one opponent name masked.",
+      "rect_top_pt": [
+        36,
+        614.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 2,
+      "text": "5. Temple > Ranked Duel",
+      "rect_top_pt": [
+        215.09186351706037,
+        213,
+        165.09186351706037,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 2,
+      "text": "The board shows tier badges and ratings. An empty board is valid.",
+      "rect_top_pt": [
+        215.09186351706037,
+        236,
+        165.09186351706037,
+        22.968
+      ]
+    },
+    {
+      "page": 2,
+      "text": "QA capture, simulator; UI unchanged in build 42. English; one board name masked.",
+      "rect_top_pt": [
+        215.09186351706037,
+        614.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 2,
+      "text": "SCHEMATIC - YOUR ANSWERS",
+      "rect_top_pt": [
+        406.18372703412075,
+        293,
+        141.09186351706037,
+        27.720000000000002
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Wrong / Slow / All<br/>Review the question, your answer, the correct answer and elapsed time.",
+      "rect_top_pt": [
+        406.18372703412075,
+        326.72,
+        141.09186351706037,
+        48.576
+      ]
+    },
+    {
+      "page": 2,
+      "text": "SCHEMATIC - TIERS",
+      "rect_top_pt": [
+        406.18372703412075,
+        456,
+        141.09186351706037,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Lobby &gt; Tiers<br/>Browse tier groups, find your current tier and the points to the next tier.",
+      "rect_top_pt": [
+        406.18372703412075,
+        475.86,
+        141.09186351706037,
+        48.576
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Leaderboard eligibility",
+      "rect_top_pt": [
+        48,
+        681,
+        499.27559055118115,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Guests can view the board. To be listed, use an account with at least 5 matches and activity within 14 days. Three placement matches reveal a tier; they do not by themselves qualify an account for the board.",
+      "rect_top_pt": [
+        48,
+        700.86,
+        499.27559055118115,
+        24.552000000000003
+      ]
+    },
+    {
+      "page": 2,
+      "text": "<b>New tab bar:</b> Play · Ranked Duel · Friends · Temple. It is visible in the lobby and Temple captures above.",
+      "rect_top_pt": [
+        36,
+        758,
+        523.2755905511812,
+        11.88
+      ]
+    },
+    {
+      "page": 3,
+      "text": "UPDATE REVIEW  /  1.0.2 (42)",
+      "rect_top_pt": [
+        47,
+        42,
+        190,
+        11.22
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Học Hành",
+      "rect_top_pt": [
+        36,
+        80,
+        523.2755905511812,
+        30.360000000000003
+      ]
+    },
+    {
+      "page": 3,
+      "text": "New in 1.0.2: a grade-by-grade learning path with worked examples and unlockable levels.",
+      "rect_top_pt": [
+        36,
+        113,
+        523.2755905511812,
+        12.276000000000002
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Nhẩm Nhanh  |  Changes since 1.0.1  |  Earlier QA captures, not build 42 captures",
+      "rect_top_pt": [
+        36,
+        809.8897637795277,
+        485.27559055118115,
+        9.24
+      ]
+    },
+    {
+      "page": 3,
+      "text": "3 / 5",
+      "rect_top_pt": [
+        530.2755905511812,
+        809.8897637795277,
+        32,
+        9.9
+      ]
+    },
+    {
+      "page": 3,
+      "text": "<b>Path:</b> Home &gt; Học Hành &gt; open learning level &gt; Details &gt; See how. Return to the map and tap <b>Play level N</b>. Guest progress can transfer when signing in.",
+      "rect_top_pt": [
+        36,
+        153,
+        523.2755905511812,
+        25.080000000000002
+      ]
+    },
+    {
+      "page": 3,
+      "text": "6. Home tile",
+      "rect_top_pt": [
+        36,
+        214,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 3,
+      "text": "The tile shows your grade and next level.",
+      "rect_top_pt": [
+        36,
+        237,
+        165.09186351706037,
+        11.484
+      ]
+    },
+    {
+      "page": 3,
+      "text": "7. Level map",
+      "rect_top_pt": [
+        215.09186351706037,
+        214,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Select an open level. Details shows its requirements and See how.",
+      "rect_top_pt": [
+        215.09186351706037,
+        237,
+        165.09186351706037,
+        22.968
+      ]
+    },
+    {
+      "page": 3,
+      "text": "8. See how",
+      "rect_top_pt": [
+        394.18372703412075,
+        214,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Try the example using the game number pad. Test levels have no See how.",
+      "rect_top_pt": [
+        394.18372703412075,
+        237,
+        165.09186351706037,
+        22.968
+      ]
+    },
+    {
+      "page": 3,
+      "text": "QA capture, simulator; UI unchanged in build 42. English.",
+      "rect_top_pt": [
+        36,
+        630.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 3,
+      "text": "QA capture, simulator; UI unchanged in build 42. English.",
+      "rect_top_pt": [
+        215.09186351706037,
+        630.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 3,
+      "text": "QA capture, simulator; UI unchanged in build 42. English.",
+      "rect_top_pt": [
+        394.18372703412075,
+        630.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 3,
+      "text": "SCHEMATIC - PLAY > PASS > UNLOCK",
+      "rect_top_pt": [
+        48,
+        685,
+        499.27559055118115,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 3,
+      "text": "Play level N &gt; answer the level&apos;s 8-20 questions &gt; result &gt; return to the map.<br/>Meet the displayed accuracy and time requirements to pass; the next level unlocks.<br/>Complete every level in Grade 1 to unlock its Certificate of merit. Later grades have certificates or other in-game awards.",
+      "rect_top_pt": [
+        48,
+        704.86,
+        499.27559055118115,
+        36.432
+      ]
+    },
+    {
+      "page": 4,
+      "text": "UPDATE REVIEW  /  1.0.2 (42)",
+      "rect_top_pt": [
+        47,
+        42,
+        190,
+        11.22
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Other changes to review",
+      "rect_top_pt": [
+        36,
+        80,
+        523.2755905511812,
+        30.360000000000003
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Solo answer review, the Practice number pad, 1v1 exits and smaller results improvements.",
+      "rect_top_pt": [
+        36,
+        113,
+        523.2755905511812,
+        12.276000000000002
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Nhẩm Nhanh  |  Changes since 1.0.1  |  Earlier QA captures, not build 42 captures",
+      "rect_top_pt": [
+        36,
+        809.8897637795277,
+        485.27559055118115,
+        9.24
+      ]
+    },
+    {
+      "page": 4,
+      "text": "4 / 5",
+      "rect_top_pt": [
+        530.2755905511812,
+        809.8897637795277,
+        32,
+        9.9
+      ]
+    },
+    {
+      "page": 4,
+      "text": "9. Solo answer review",
+      "rect_top_pt": [
+        36,
+        155,
+        165.09186351706037,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 4,
+      "text": "<b>Path:</b> finish Sprint, Brain Burn or Tower Climb &gt; Review answers &gt; Wrong / Slow / All.<br/><b>See:</b> your answers and correct answers, with time per question.",
+      "rect_top_pt": [
+        36,
+        180,
+        165.09186351706037,
+        56.760000000000005
+      ]
+    },
+    {
+      "page": 4,
+      "text": "QA capture, simulator; UI unchanged in build 42. English; results crop.",
+      "rect_top_pt": [
+        36,
+        443.8434598660242,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 4,
+      "text": "QA capture, simulator; UI unchanged in build 42. English; answer list crop.",
+      "rect_top_pt": [
+        36,
+        622.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 4,
+      "text": "10. 1v1: two devices",
+      "rect_top_pt": [
+        215.09186351706037,
+        155,
+        344.18372703412075,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 4,
+      "text": "<b>Path:</b> Friends &gt; 1v1 &gt; create a room; device 2 joins with its room code (guest or different account). Start the match, then <b>Give up &gt; Leave match</b>.",
+      "rect_top_pt": [
+        215.09186351706037,
+        180,
+        344.18372703412075,
+        22.704
+      ]
+    },
+    {
+      "page": 4,
+      "text": "<b>See:</b> both devices show the result. <b>Win it back / Play again</b> requests a rematch; the other device accepts. Invite links now use nhamnhanh.com and also work in a browser.",
+      "rect_top_pt": [
+        215.09186351706037,
+        237,
+        344.18372703412075,
+        22.704
+      ]
+    },
+    {
+      "page": 4,
+      "text": "SCHEMATIC - GIVE UP",
+      "rect_top_pt": [
+        227.09186351706037,
+        315,
+        141.09186351706037,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 4,
+      "text": "<b>Device 1:</b> Give up<br/>Confirmation: Leaving counts as a loss.<br/><b>Leave match</b> confirms; <b>Keep playing</b> cancels.<br/><b>Both devices:</b> match result.<br/>The result is illustrated at right.",
+      "rect_top_pt": [
+        227.09186351706037,
+        334.86,
+        141.09186351706037,
+        85.008
+      ]
+    },
+    {
+      "page": 4,
+      "text": "QA capture, simulator; UI unchanged in build 42. English; two QA devices.",
+      "rect_top_pt": [
+        394.18372703412075,
+        622.0,
+        165.09186351706037,
+        19.008000000000003
+      ]
+    },
+    {
+      "page": 4,
+      "text": "SCHEMATIC - PRACTICE KEYPAD",
+      "rect_top_pt": [
+        48,
+        684,
+        229.63779527559058,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 4,
+      "text": "<b>Path:</b> Home gear &gt; Number pad layout &gt; 123 or 789; Home &gt; Practice &gt; start a question.<br/><b>See:</b> top row 1 2 3 or 7 8 9, matching the setting. Repeat with the other layout.",
+      "rect_top_pt": [
+        48,
+        703.86,
+        229.63779527559058,
+        48.576
+      ]
+    },
+    {
+      "page": 4,
+      "text": "11. Results and account notice",
+      "rect_top_pt": [
+        317.6377952755906,
+        684,
+        229.63779527559058,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 4,
+      "text": "Finish a solo run: inspect the compact footer. In Tower Climb, let a question time out to see the falling timeout effect.<br/><b>Account notice / Appeal</b> appears only for an account with a fair-play case; the entry is hidden otherwise.",
+      "rect_top_pt": [
+        317.6377952755906,
+        703.86,
+        229.63779527559058,
+        44.88
+      ]
+    },
+    {
+      "page": 5,
+      "text": "UPDATE REVIEW  /  1.0.2 (42)",
+      "rect_top_pt": [
+        47,
+        42,
+        190,
+        11.22
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Apple Pencil in Học Hành",
+      "rect_top_pt": [
+        36,
+        80,
+        523.2755905511812,
+        30.360000000000003
+      ]
+    },
+    {
+      "page": 5,
+      "text": "New in this update: handwriting answers in Học Hành on iPad with Apple Pencil.",
+      "rect_top_pt": [
+        36,
+        113,
+        523.2755905511812,
+        12.276000000000002
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Nhẩm Nhanh  |  Changes since 1.0.1  |  Earlier QA captures, not build 42 captures",
+      "rect_top_pt": [
+        36,
+        809.8897637795277,
+        485.27559055118115,
+        9.24
+      ]
+    },
+    {
+      "page": 5,
+      "text": "5 / 5",
+      "rect_top_pt": [
+        530.2755905511812,
+        809.8897637795277,
+        32,
+        9.9
+      ]
+    },
+    {
+      "page": 5,
+      "text": "<b>Path:</b> iPad Home &gt; <b>Number pad · Input method</b> &gt; Account &gt; <b>Write with Apple Pencil on iPad</b> &gt; <b>Apple Pencil</b>. Wait for the handwriting model to be ready, then Home &gt; Học Hành &gt; select a level &gt; Play level N.",
+      "rect_top_pt": [
+        36,
+        155,
+        523.2755905511812,
+        26.400000000000002
+      ]
+    },
+    {
+      "page": 5,
+      "text": "<b>What you should see:</b> a writing area beside the question replaces the number pad. Write the answer, lift the Pencil and pause briefly to submit. First-time model preparation needs internet; Wi-Fi is recommended.",
+      "rect_top_pt": [
+        36,
+        232,
+        523.2755905511812,
+        26.400000000000002
+      ]
+    },
+    {
+      "page": 5,
+      "text": "SCHEMATIC - HỌC HÀNH / APPLE PENCIL",
+      "rect_top_pt": [
+        50,
+        331,
+        495.27559055118115,
+        12.144
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Question",
+      "rect_top_pt": [
+        60,
+        379,
+        150,
+        12.540000000000001
+      ]
+    },
+    {
+      "page": 5,
+      "text": "12 + 3 =",
+      "rect_top_pt": [
+        60,
+        406,
+        220,
+        39.6
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Write here",
+      "rect_top_pt": [
+        306,
+        398,
+        180,
+        17.16
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Writing area",
+      "rect_top_pt": [
+        306,
+        459,
+        180,
+        11.22
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Use number pad",
+      "rect_top_pt": [
+        60,
+        520,
+        230,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Skip",
+      "rect_top_pt": [
+        485.27559055118115,
+        520,
+        55,
+        14.520000000000001
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Controls share one row below the question area.",
+      "rect_top_pt": [
+        50,
+        550,
+        495.27559055118115,
+        11.22
+      ]
+    },
+    {
+      "page": 5,
+      "text": "SCHEMATIC, not an app capture. Positions show the relationship between controls; proportions are illustrative.",
+      "rect_top_pt": [
+        36,
+        578,
+        523.2755905511812,
+        10.56
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Switch back during a level",
+      "rect_top_pt": [
+        48,
+        630,
+        499.27559055118115,
+        13.860000000000001
+      ]
+    },
+    {
+      "page": 5,
+      "text": "<b>Use number pad</b> returns to keys without leaving the level. <b>Skip</b> is on the same control row. Use a compatible iPad with Apple Pencil to review handwriting.",
+      "rect_top_pt": [
+        48,
+        649.86,
+        499.27559055118115,
+        24.552000000000003
+      ]
+    },
+    {
+      "page": 5,
+      "text": "Without an Apple Pencil, Học Hành uses the number pad as usual.",
+      "rect_top_pt": [
+        36,
+        720,
+        523.2755905511812,
+        13.200000000000001
+      ]
+    },
+    {
+      "page": 5,
+      "text": "This new handwriting path applies to Học Hành. The earlier pages still apply when reviewing with the number pad.",
+      "rect_top_pt": [
+        36,
+        750,
+        523.2755905511812,
+        12.144
+      ]
+    }
+  ]
+}

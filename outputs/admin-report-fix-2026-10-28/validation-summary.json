@@ -1,0 +1,193 @@
+{
+  "fullRunner": {
+    "pass": 94,
+    "fail": 28,
+    "failedTests": [
+      "test:sprint-entry-client",
+      "test:versus-entry-net",
+      "test:tower-client",
+      "test:tower-screen-qa",
+      "test:copy",
+      "test:practice-client",
+      "test:training-blitz",
+      "test:training-library",
+      "test:training-blitz-net",
+      "test:training-tower-net",
+      "test:training-tower",
+      "test:training-library-target",
+      "test:training-library-evidence",
+      "test:training-library-context",
+      "test:training-library-context-net",
+      "test:training-library-policy",
+      "test:training-library-policy-net",
+      "test:training-production",
+      "test:training-history",
+      "test:training-operations",
+      "test:training-operations-net",
+      "test:training-operation-retry",
+      "test:training-operation-goals",
+      "test:training-operation-flow",
+      "test:training-library-v2",
+      "test:training-library-logic-fixes",
+      "test:training-library-batch",
+      "test:training-library-v2-net"
+    ]
+  },
+  "correctInvocation": [
+    {
+      "test": "test:versus-entry-net",
+      "exit": 1,
+      "seconds": 3.34,
+      "reason": "isolated startup retry"
+    },
+    {
+      "test": "test:training-blitz",
+      "exit": 0,
+      "seconds": 4.36,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library",
+      "exit": 0,
+      "seconds": 10.57,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-blitz-net",
+      "exit": 0,
+      "seconds": 7.69,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-tower-net",
+      "exit": 0,
+      "seconds": 3.94,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-tower",
+      "exit": 0,
+      "seconds": 2.95,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-target",
+      "exit": 0,
+      "seconds": 3.29,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-evidence",
+      "exit": 0,
+      "seconds": 3.0,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-context",
+      "exit": 0,
+      "seconds": 3.5,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-context-net",
+      "exit": 0,
+      "seconds": 6.69,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-policy",
+      "exit": 0,
+      "seconds": 3.75,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-policy-net",
+      "exit": 0,
+      "seconds": 6.26,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-production",
+      "exit": 0,
+      "seconds": 6.47,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-history",
+      "exit": 0,
+      "seconds": 3.01,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-operations",
+      "exit": 0,
+      "seconds": 41.41,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-operations-net",
+      "exit": 0,
+      "seconds": 6.19,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-operation-retry",
+      "exit": 0,
+      "seconds": 23.75,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-operation-goals",
+      "exit": 0,
+      "seconds": 4.95,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-operation-flow",
+      "exit": 0,
+      "seconds": 3.39,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-v2",
+      "exit": 0,
+      "seconds": 3.32,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-logic-fixes",
+      "exit": 0,
+      "seconds": 3.4,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-batch",
+      "exit": 0,
+      "seconds": 4.53,
+      "reason": "preserve declared loader"
+    },
+    {
+      "test": "test:training-library-v2-net",
+      "exit": 0,
+      "seconds": 15.77,
+      "reason": "preserve declared loader"
+    }
+  ],
+  "effectivePassed": 116,
+  "remaining": [
+    "test:copy",
+    "test:practice-client",
+    "test:sprint-entry-client",
+    "test:tower-client",
+    "test:tower-screen-qa",
+    "test:versus-entry-net"
+  ],
+  "remainingAlsoFailOnBaseline": true,
+  "startupDiagnostic10sPassed": true,
+  "serverTypecheckPassed": true,
+  "appTypecheckErrors": 15,
+  "appTypecheckSameAsBaseline": true,
+  "commit": "d36f57b6311328baa19863a85183b489f56ca99d",
+  "serverTypecheckFinalPassed": true,
+  "newRegressionNode22Passed": true
+}

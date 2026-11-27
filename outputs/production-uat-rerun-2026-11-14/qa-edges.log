@@ -1,0 +1,12 @@
+locator.waitFor: Timeout 4000ms exceeded.
+Call log:
+[2m  - waiting for getByText('Lên đời bản xịn: app Nhẩm Nhanh', { exact: true }) to be hidden[22m
+[2m    12 × locator resolved to visible <h1 dir="auto" role="heading" class="css-146c3p1 r-127ohxe r-adyw6z r-1vr29t4 r-eaezby">Lên đời bản xịn: app Nhẩm Nhanh</h1>[22m
+
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/production-uat-rerun-2026-11-14/qa-edges.cjs:6:517 {
+  log: [
+    "  - waiting for getByText('Lên đời bản xịn: app Nhẩm Nhanh', { exact: true }) to be hidden",
+    '    12 × locator resolved to visible <h1 dir="auto" role="heading" class="css-146c3p1 r-127ohxe r-adyw6z r-1vr29t4 r-eaezby">Lên đời bản xịn: app Nhẩm Nhanh</h1>'
+  ],
+  name: 'TimeoutError'
+}

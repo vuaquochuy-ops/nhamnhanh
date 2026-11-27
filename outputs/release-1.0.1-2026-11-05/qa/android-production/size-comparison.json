@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-05T23:58:41.797344+07:00",
+  "oldArtifact": "EAS production 1.0.0 vc2, 67b54ddc-d527-40e3-a077-5979e331a44e",
+  "oldBytes": 58950259,
+  "newArtifact": "EAS production 1.0.1 vc11, f827d0a8-b352-43d3-b8d5-f950bde8620c",
+  "newBytes": 75446679,
+  "deltaBytes": 16496420,
+  "newPracticePNGs": [
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/c3-bridge-16-7.png",
+      "compressedBytes": 940222,
+      "uncompressedBytes": 1163207
+    },
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/d6-groups-432.png",
+      "compressedBytes": 933296,
+      "uncompressedBytes": 1158791
+    },
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/division-parts.png",
+      "compressedBytes": 946189,
+      "uncompressedBytes": 1169651
+    },
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/multiply-eleven.png",
+      "compressedBytes": 1002544,
+      "uncompressedBytes": 1225360
+    },
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/power-cube.png",
+      "compressedBytes": 952183,
+      "uncompressedBytes": 1167616
+    },
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/power-doubling.png",
+      "compressedBytes": 990952,
+      "uncompressedBytes": 1209242
+    },
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/power-square.png",
+      "compressedBytes": 941769,
+      "uncompressedBytes": 1176073
+    },
+    {
+      "file": "base/assets/www.bundle/practice-v2-assets/assets/square-difference.png",
+      "compressedBytes": 998183,
+      "uncompressedBytes": 1213425
+    }
+  ],
+  "deltaBreakdownCompressedBytes": {
+    "practicePNGs": 7705338,
+    "nativeLibrariesAllABIs": 3483412,
+    "nativeCrashSymbols": 4564487,
+    "remainingIncludingZipHeaders": 743183
+  },
+  "user27MB": "Unconfirmed measurement type; do not equate to historical vc2 AAB file size or assert exact new Play download size.",
+  "notes": [
+    "AAB contains four ABIs. Play serves matching splits, not the whole AAB.",
+    "BUNDLE-METADATA is not packaged into delivered APKs.",
+    "No file/source/signature/tag changed for this size inspection.",
+    "No direct image filename/reference found in app source or bundled JS during targeted scan; this is a candidate packaging overhead, not proof against every possible dynamic reference."
+  ]
+}

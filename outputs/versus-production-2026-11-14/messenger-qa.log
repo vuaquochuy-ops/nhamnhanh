@@ -1,0 +1,5 @@
+PASS Gửi link mời chuyển URL phòng riêng vào hộp chia sẻ
+PASS Preview Meta của link mới, link bỏ query và link cũ đều trỏ về phòng
+PASS Chrome giả UA Messenger, bỏ toàn bộ query, vào đúng phòng
+PASS Link cũ vẫn vào đúng phòng và chuyển ghế cùng trình duyệt
+PASS Link dạng mới kèm fbclid vào đúng màn phòng đóng

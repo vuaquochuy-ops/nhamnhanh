@@ -1,0 +1,56 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "00008110-000E504201A0401E",
+      "com.nhamnhanh.app",
+      "--json-output",
+      "../../outputs/app-1.0.1-implementation-2026-11-04/keyboard-iphone29-launch.json"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+    "launchOptions" : {
+      "activatedWhenStarted" : true,
+      "arguments" : [
+
+      ],
+      "environmentVariables" : {
+        "TERM" : "dumb"
+      },
+      "platformSpecificOptions" : {
+
+      },
+      "startStopped" : false,
+      "terminateExistingInstances" : false,
+      "user" : {
+        "active" : true
+      }
+    },
+    "process" : {
+      "auditToken" : [
+        4294967295,
+        501,
+        501,
+        501,
+        501,
+        4907,
+        0,
+        13329
+      ],
+      "executable" : "file:///private/var/containers/Bundle/Application/4D86E642-69D1-452D-8AB3-0E73E95EE8E3/NhmNhanh.app/NhmNhanh",
+      "processIdentifier" : 4907
+    }
+  }
+}

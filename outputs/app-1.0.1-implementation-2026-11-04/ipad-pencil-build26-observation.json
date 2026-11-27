@@ -1,0 +1,20 @@
+{
+  "dateVN": "2026-11-05",
+  "build": 26,
+  "source": "12d5269",
+  "reportedBehavior": "hang or white screen; before build 26",
+  "userRetest": "Chơi được, chưa bị lại",
+  "beforePid": 782,
+  "afterPid": 782,
+  "sameProcess": true,
+  "consoleWindowVN": "00:19:09–00:19:54",
+  "console": {
+    "pencilKitStrokeAndRecognitionEvents": true,
+    "appError": "nw_read_request_report [C79] Receive failed with error \"Socket is not connected\"",
+    "appFault": "-[MLKITx_SRLRegistry internalService:scopeTags:]: No binding was found for required, single-bound service: CCTPolicyVending_API",
+    "noObservedExitDuringRetest": true
+  },
+  "initialRootCause": "unconfirmed; earlier LLDB/start-stopped/relaunch may have contributed",
+  "debuggerDuringRetest": false,
+  "sourceChanged": false
+}

@@ -1,4 +1,4 @@
-# "Xem cách làm" 12 dạng mới (Draft, chờ Huy duyệt)
+# "Xem cách làm" 12 dạng mới (Huy đã duyệt 16/11)
 
 Cùng kiểu "Hiểu cách làm" của thư viện luyện tập: người chơi tự điền từng bước. {nX} là kết quả bước trước.
 

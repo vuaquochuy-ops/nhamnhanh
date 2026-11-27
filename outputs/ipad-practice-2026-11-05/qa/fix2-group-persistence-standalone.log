@@ -1,0 +1,9 @@
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/grouppersistencetest.ts:11
+async function boot(){child=spawn(process.execPath,['--import','tsx','index.ts'],{cwd:process.cwd(),env:{...process.env,DB_PATH:join(folder,'test.sqlite'),PORT:String(port),ADMIN_TOKEN:'restart-test-only'},stdio:'ignore'});for(let i=0;i<100;i++){try{const r=await fetch(`http://127.0.0.1:${port}/health`);if(r.ok)return;}catch{}await sleep(50);}throw Error('Không khởi động được server kiểm thử restart');}
+                                                                                                                                                                                                                                                                                                                                                               ^
+
+Error: Không khởi động được server kiểm thử restart
+    at boot (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/grouppersistencetest.ts:11:352)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/grouppersistencetest.ts:15:2)
+
+Node.js v24.10.0

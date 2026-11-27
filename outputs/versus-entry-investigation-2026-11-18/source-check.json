@@ -1,0 +1,22 @@
+{
+  "checkout": "work/web-qa40-20261118",
+  "branch": "claude/web-qa40-20261118",
+  "head": "d262bd4ca1ae048137f13d17e917b149f4e22486",
+  "fetchedMain": "e115899530c17af12b64aff91f304717ce64de8d",
+  "auditedFiles": [
+    "server/index.ts",
+    "src/net/useVersus.ts",
+    "src/screens/versus/VersusFlow.tsx",
+    "src/screens/versus/VersusInviteParts.tsx",
+    "src/account/browserEscape.ts"
+  ],
+  "auditedFileDiffFromFetchedMain": "",
+  "trackedStatus": "",
+  "tests": {
+    "entryClient": "21 journeys passed",
+    "inviteFlowClient": "passed",
+    "inviteProtocolIsolatedDatabase": "passed; initial sandbox run could not bind a port, rerun with network permission passed",
+    "additionalHookProbes": "two telemetry blind spots reproduced by reproduce.cjs"
+  },
+  "scope": "Investigation only; no game changes, deployment or production room creation."
+}

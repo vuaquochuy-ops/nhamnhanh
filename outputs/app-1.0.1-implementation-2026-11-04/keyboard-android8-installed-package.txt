@@ -1,0 +1,172 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        276a16e com.nhamnhanh.app/.MainActivity filter ac6700f
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        73c789c com.nhamnhanh.app/androidx.profileinstaller.ProfileInstallReceiver filter 183fe2b
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        73c789c com.nhamnhanh.app/androidx.profileinstaller.ProfileInstallReceiver filter 62712a5
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        73c789c com.nhamnhanh.app/androidx.profileinstaller.ProfileInstallReceiver filter 6ef667a
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        73c789c com.nhamnhanh.app/androidx.profileinstaller.ProfileInstallReceiver filter ce68288
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.nhamnhanh.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (64ba69d):
+    sourcePackage=com.nhamnhanh.app
+    uid=10218 gids=[] type=0 prot=signature
+    perm=PermissionInfo{477dee3 com.nhamnhanh.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.nhamnhanh.app/expo.modules.filesystem.FileSystemFileProvider:
+    Provider{38540e0 com.nhamnhanh.app/expo.modules.filesystem.FileSystemFileProvider}
+  com.nhamnhanh.app/expo.modules.clipboard.ClipboardFileProvider:
+    Provider{6c10f99 com.nhamnhanh.app/expo.modules.clipboard.ClipboardFileProvider}
+  com.nhamnhanh.app/androidx.startup.InitializationProvider:
+    Provider{c4a725e com.nhamnhanh.app/androidx.startup.InitializationProvider}
+  com.nhamnhanh.app/expo.modules.sharing.SharingFileProvider:
+    Provider{d3f863f com.nhamnhanh.app/expo.modules.sharing.SharingFileProvider}
+
+ContentProvider Authorities:
+  [com.nhamnhanh.app.SharingFileProvider]:
+    Provider{d3f863f com.nhamnhanh.app/expo.modules.sharing.SharingFileProvider}
+      applicationInfo=ApplicationInfo{2ad8b0c com.nhamnhanh.app}
+  [com.nhamnhanh.app.ClipboardFileProvider]:
+    Provider{6c10f99 com.nhamnhanh.app/expo.modules.clipboard.ClipboardFileProvider}
+      applicationInfo=ApplicationInfo{b8a0c55 com.nhamnhanh.app}
+  [com.nhamnhanh.app.androidx-startup]:
+    Provider{c4a725e com.nhamnhanh.app/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{847566a com.nhamnhanh.app}
+  [com.nhamnhanh.app.FileSystemFileProvider]:
+    Provider{38540e0 com.nhamnhanh.app/expo.modules.filesystem.FileSystemFileProvider}
+      applicationInfo=ApplicationInfo{2b0475b com.nhamnhanh.app}
+
+Key Set Manager:
+  [com.nhamnhanh.app]
+      Signing KeySets: 66
+
+Packages:
+  Package [com.nhamnhanh.app] (da1fe37):
+    appId=10218
+    pkg=Package{ef82fa4 com.nhamnhanh.app}
+    codePath=/data/app/~~Z1pj9K0jj44ocWUcMG8oOQ==/com.nhamnhanh.app-7jNsA4G5Sp41bgc5ae2qUA==
+    resourcePath=/data/app/~~Z1pj9K0jj44ocWUcMG8oOQ==/com.nhamnhanh.app-7jNsA4G5Sp41bgc5ae2qUA==
+    legacyNativeLibraryDir=/data/app/~~Z1pj9K0jj44ocWUcMG8oOQ==/com.nhamnhanh.app-7jNsA4G5Sp41bgc5ae2qUA==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=8 minSdk=24 targetSdk=36
+    minExtensionVersions=[]
+    versionName=1.0.1
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    queriesIntents=[Intent { act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https:/... }, Intent { act=android.intent.action.OPEN_DOCUMENT_TREE }, Intent { act=android.intent.action.SEND dat=content://*/... typ=*/* }]
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-11-05 02:38:26
+    lastUpdateTime=2026-11-05 02:38:30
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{21848c2 version:2, signatures:[51ed3f60], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.nhamnhanh.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      com.nhamnhanh.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.VIBRATE
+      android.permission.WAKE_LOCK
+    install permissions:
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      com.nhamnhanh.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=606229 deDataInode=401758 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/com.nhamnhanh.app
+      firstInstallTime=2026-11-03 14:33:14
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/EmulationPixel8/EmulationPixel8Overlay.apk
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      legacy overlay paths:
+        /product/overlay/EmulationPixel8/EmulationPixel8Overlay.apk
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      gids=[3003]
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.as.oss:
+      com.nhamnhanh.app
+    com.google.android.as:
+      com.nhamnhanh.app
+    com.google.android.settings.intelligence:
+      com.nhamnhanh.app
+    com.google.android.apps.accessibility.voiceaccess:
+      com.nhamnhanh.app
+    com.nhamnhanh.app:
+      [com.android.bluetooth,com.google.android.bluetooth]
+      com.google.android.documentsui
+      com.google.android.apps.messaging
+      com.google.android.googlequicksearchbox
+      com.android.chrome
+      com.google.android.apps.docs
+      com.google.android.apps.maps
+      com.google.android.apps.photos
+      com.google.android.youtube
+      com.google.android.gm
+      com.instagram.barcelona
+  queryable via interaction:
+    User 0:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.nhamnhanh.app]
+    path: /data/app/~~Z1pj9K0jj44ocWUcMG8oOQ==/com.nhamnhanh.app-7jNsA4G5Sp41bgc5ae2qUA==/base.apk
+      arm64: [status=verify] [reason=install] [primary-abi]
+        [location is /data/app/~~Z1pj9K0jj44ocWUcMG8oOQ==/com.nhamnhanh.app-7jNsA4G5Sp41bgc5ae2qUA==/oat/arm64/base.odex]
+
+Compiler stats:
+  [com.nhamnhanh.app]
+     base.apk - 2864

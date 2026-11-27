@@ -1,0 +1,15 @@
+{
+  "commit": "cf375ab12b600026395198f03d2bf6a62aba03b9",
+  "runner": "scripts/test-all.py",
+  "pass": 142,
+  "baselineFailures": [
+    "test:tower-client",
+    "test:tower-screen-qa",
+    "test:copy",
+    "test:practice-client"
+  ],
+  "newFailures": [],
+  "typescriptApp": true,
+  "typescriptServer": true,
+  "productionExport": true
+}

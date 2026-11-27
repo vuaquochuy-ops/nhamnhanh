@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phương án QA chat 2</title>
+<style>
+:root{--paper:#EEF3FA;--ink:#1C2A4A;--soft:#5B6B8A;--white:#fff;--red:#C8372D;--tick:#1F8A5B;--hl:#FFE36A;
+--d-bg:#0D1628;--d-panel:#15233D;--d-text:#EAF0FB;--d-muted:#9FB0CF;--d-accent:#7EA8FF;--gold:#F5CF5A;--win:#235D4F;--loss:#61333E}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 -apple-system,system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:21px;margin:40px 0 6px;border-top:2px solid var(--ink);padding-top:18px}
+.why{background:var(--white);border-radius:12px;padding:12px 16px;margin:10px 0}
+.why b{color:var(--red)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:12px}
+.opt{background:var(--white);border:2px solid var(--ink);border-radius:16px;padding:14px}
+.opt.rec{box-shadow:0 0 0 4px var(--hl)}
+.opt h3{margin:0 0 8px;font-size:17px}.tag{display:inline-block;background:var(--hl);font-weight:800;font-size:12px;border-radius:6px;padding:1px 8px;margin-left:6px}
+.opt p{margin:8px 0 0;font-size:14px}
+/* khung điện thoại / máy tính giả */
+.phone{width:260px;margin:0 auto;border:2px solid var(--ink);border-radius:26px;overflow:hidden;background:var(--paper);position:relative;height:470px}
+.desk{width:100%;border:2px solid var(--ink);border-radius:10px;overflow:hidden;background:var(--paper);position:relative;height:250px}
+.dark{background:var(--d-bg);color:var(--d-text)}
+/* Xem cách làm */
+.map-bg{position:absolute;inset:0;background:repeating-linear-gradient(0deg,#dfe8f5 0 1px,transparent 1px 18px),repeating-linear-gradient(90deg,#dfe8f5 0 1px,transparent 1px 18px)}
+.scrim{position:absolute;inset:0;background:rgba(28,42,74,.45)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--white);border-top:2px solid var(--ink);border-radius:20px 20px 0 0;padding:14px;display:flex;flex-direction:column;gap:8px;font-size:12px}
+.chip{align-self:flex-start;background:var(--paper);border-radius:999px;padding:1px 9px;font-weight:800;font-size:10.5px;color:var(--soft)}
+.ex{font-size:26px;font-weight:900}.ex span{color:var(--soft)}
+.tip{font-weight:700;background:linear-gradient(transparent 60%,var(--hl) 60%);display:inline}
+.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.steps li.later{opacity:.4}.steps .e{font-size:15px;font-weight:800}.steps .e b{color:var(--tick)}
+.box{display:inline-block;min-width:38px;height:24px;border:2px solid var(--ink);border-radius:6px;vertical-align:middle;text-align:center}
+.btns{display:flex;gap:8px}.btn{flex:1;height:34px;border:2px solid var(--ink);border-radius:10px;display:grid;place-items:center;font-weight:800;box-shadow:0 3px 0 var(--ink);background:var(--white);font-size:12px}
+.btn.y{background:var(--hl)}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;padding:6px}.pad i{height:24px;border:1.5px solid var(--ink);border-radius:7px;background:var(--white);box-shadow:0 2px 0 var(--ink)}
+.full{position:absolute;inset:0;display:flex;flex-direction:column}
+.card{background:var(--white);border:2px solid var(--ink);border-radius:14px;padding:10px;margin:8px}
+/* Đấu hạng */
+.scene{height:150px;background:linear-gradient(#253a66,#0f1a30);position:relative;display:grid;place-items:center}
+.cols{position:absolute;left:0;right:0;bottom:22px;height:44px;background:repeating-linear-gradient(90deg,#8ea7d4 0 16px,#1d2c4d 16px 26px);opacity:.55}
+.badge{width:62px;height:62px;border-radius:50%;background:radial-gradient(#fff8e6 55%,#2c56b8 56% 60%,#fff8e6 61%);display:grid;place-items:center;font-weight:900;color:#2c56b8;font-size:13px;position:relative;z-index:1}
+.badge.sm{width:40px;height:40px;font-size:10px}
+.stamp{position:absolute;z-index:2;transform:rotate(-8deg);border:2px solid;padding:1px 10px;font:700 17px Georgia,serif;letter-spacing:2px;background:#F4EBD6}
+.stamp.lose{color:#44576F;border-color:#44576F}.stamp.win{color:#B3261E;border-color:#B3261E}
+.dpanel{background:var(--d-panel);border-radius:10px;padding:9px;margin:8px;font-size:11.5px}
+.muted{color:var(--d-muted)}.big{font-size:26px;font-weight:800}
+.pill{display:inline-block;width:13px;height:18px;border-radius:3px;margin-right:2px;font-size:9px;font-weight:800;text-align:center;line-height:18px}
+.pw{background:var(--win);color:#AAF1CD}.pl{background:var(--loss);color:#FFC1C9}.pe{border:1px dashed #5f6f90}
+.gold{background:var(--gold);color:#142037;border-radius:9px;height:32px;display:grid;place-items:center;font-weight:800;margin:8px}
+.vs{display:flex;align-items:center;justify-content:space-around;padding:14px 6px}
+.q{width:62px;height:62px;border-radius:50%;border:2px dashed var(--d-muted);display:grid;place-items:center;font-size:24px;color:var(--d-muted)}
+.ring{width:84px;height:84px;border-radius:50%;border:5px solid #2a3b5e;border-top-color:var(--gold);display:grid;place-items:center;margin:0 auto;font-size:22px;font-weight:800}
+.radar{width:170px;height:170px;border-radius:50%;margin:16px auto;position:relative;background:repeating-radial-gradient(circle,transparent 0 26px,#2a3b5e 26px 27px);overflow:hidden}
+.radar:after{content:"";position:absolute;inset:0;background:conic-gradient(rgba(245,207,90,.45),transparent 25%)}
+.dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--d-accent)}
+table{width:100%;border-collapse:collapse;background:var(--white);border-radius:12px;overflow:hidden;margin-top:10px;font-size:14px}
+td,th{padding:8px 10px;border-bottom:1px solid #dde4ef;text-align:left;vertical-align:top}th{background:#e3eaf5}
+.bad{color:var(--red);font-weight:700}.good{color:var(--tick);font-weight:700}
+.ask{background:#FFF6CC;border:2px dashed var(--ink);border-radius:12px;padding:10px 14px;margin-top:12px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body{background:var(--paper)}}
+</style></head><body><main>
+<h1>Phương án QA staging, chat 2 (17/11)</h1>
+<p>7 mục Huy gửi. Mục 4 là lỗi nên em sửa luôn. Các mục còn lại cần Huy chọn A/B (khung vàng là phương án em khuyên). Mô tả ngắn, hình chỉ là phác thảo.</p>
+
+<!-- 1 -->
+<h2>1. Xem cách làm (Học Hành): xấu, máy tính bê nguyên bản điện thoại</h2>
+<div class="why">Nguyên nhân: bản code <b>không làm theo mẫu đã duyệt</b> (<code>ui.html</code>). Mẫu là tấm thẻ trượt lên từ dưới, có ví dụ lớn, câu mẹo tô vàng, các bước có ô điền, nút Kiểm tra / Chơi luôn. Code lại làm một trang trơn: chữ thường, bàn phím số chiếm nửa màn, và nhãn bước bị lặp ("Cộng phần còn lại vào 10" hiện hai lần). Trên máy tính trang này cũng bị kéo nguyên lên (<code>src/hocHanh/Howto.tsx</code>).<br>
+Thêm một <b>lỗi nội dung</b>: màn "Cộng 1 chữ số, tổng không quá 10" lại lấy ví dụ 8 + 7 (tổng 15, cách "làm tròn 10"). Lý do là các dạng cũ mượn bài của thư viện luyện tập theo nhóm cha C1. Cần một ví dụ đúng dạng, ví dụ 4 + 5.</div>
+<div class="opts">
+ <div class="opt rec"><h3>A. Đúng mẫu đã duyệt<span class="tag">Khuyên</span></h3>
+  <div class="phone"><div class="map-bg"></div><div class="scrim"></div><div class="sheet">
+   <span class="chip">Xem cách làm · Cộng qua 10</span>
+   <div class="ex">8 + 7 <span>= ?</span></div>
+   <div><span class="tip">Lấy 2 trong 7 để làm đầy 10 trước.</span></div>
+   <ol class="steps"><li><div>Làm đầy 10</div><div class="e">8 + 2 = <b>10</b></div></li><li><div>Phần còn lại</div><div class="e">7 − 2 = <span class="box"></span></div></li><li class="later"><div>Cộng vào 10</div><div class="e">10 + □</div></li></ol>
+   <div class="btns"><div class="btn">Đóng</div><div class="btn y">Kiểm tra</div></div>
+   <div class="pad"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div></div>
+  <p>Điện thoại: tấm thẻ phủ lên bản đồ, vẫn dùng bàn phím số của game (thu nhỏ, nằm trong thẻ). <b>Máy tính:</b> hộp giữa màn rộng khoảng 560px, gõ bằng bàn phím máy tính, Enter để kiểm tra, không có bàn phím số trên màn. Sửa luôn nhãn bị lặp và ví dụ sai dạng.</p></div>
+ <div class="opt"><h3>B. Trang riêng, làm đẹp lại</h3>
+  <div class="phone"><div class="full">
+   <div style="padding:10px 12px;font-weight:800">‹ Xem cách làm</div>
+   <div class="card"><span class="chip">Ví dụ</span><div class="ex">8 + 7 <span>= ?</span></div><span class="tip">Lấy 2 trong 7 để làm đầy 10.</span></div>
+   <div class="card" style="font-size:12px"><b>Bước 1</b> · 8 + 2 = <b style="color:var(--tick)">10</b></div>
+   <div class="card" style="font-size:12px;border-color:var(--gold)"><b>Bước 2</b> · 7 − 2 = <span class="box"></span></div>
+   <div style="flex:1"></div><div class="pad" style="background:var(--white)"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div></div>
+  <p>Giữ trang riêng như hiện tại nhưng mỗi bước là một thẻ vở ô li, bước đang làm viền vàng. Máy tính: hai cột (ví dụ + mẹo bên trái, các bước bên phải). Khác mẫu đã duyệt nên cần Huy duyệt lại.</p></div>
+</div>
+
+<!-- 2 -->
+<h2>2. Màn chờ tìm trận: xấu, chán</h2>
+<div class="why">Hiện tại chỉ có số giây, hai dòng chữ và nút Hủy trên nền tối trơn. Mockup cũ cũng chỉ ghi "đồng hồ, Hủy" nên chưa ai thiết kế màn này. Theo spec, màn này <b>không hiện số người đang tìm</b> (để không lộ Máy).</div>
+<div class="opts">
+ <div class="opt rec"><h3>A. "Lên sàn đấu"<span class="tag">Khuyên</span></h3>
+  <div class="phone dark"><div class="scene" style="height:120px"><div class="cols"></div><span style="position:relative;font:700 15px Georgia,serif">Đang tìm đối thủ…</span></div>
+   <div class="vs"><div style="text-align:center"><div class="badge">Lớp 6</div><div style="font-size:11px;margin-top:4px">Bạn · 1466</div></div><b style="font:700 22px Georgia,serif;color:var(--gold)">VS</b><div style="text-align:center"><div class="q">?</div><div class="muted" style="font-size:11px;margin-top:4px">Nhím? viet? …</div></div></div>
+   <div class="ring">12<small style="font-size:10px">s</small></div>
+   <p class="muted" style="text-align:center;font-size:11.5px;margin:10px 16px">💡 Mẹo: 25 × 4 = 100, nhân 25 là chia 4 rồi thêm hai số 0</p>
+   <p style="text-align:center;color:var(--d-accent);font-weight:700;font-size:12px">Hủy tìm trận</p></div>
+  <p>Cảnh đấu trường của bậc mình ở trên. Huy hiệu của mình đối diện ô "?", trong ô liên tục lướt qua avatar và tên ngẫu nhiên như vòng quay. Đồng hồ vòng có nhịp nhẹ. Dưới cùng là một mẹo nhẩm, đổi sau mỗi 5 giây. Khi tìm thấy, ô "?" dừng ở đối thủ thật, nối liền sang thẻ "Tìm thấy đối thủ". Có tiếng tích nhẹ mỗi giây, tắt theo nút âm thanh; tôn trọng chế độ giảm chuyển động.</p></div>
+ <div class="opt"><h3>B. Radar quét</h3>
+  <div class="phone dark"><div style="padding:16px;text-align:center;font:700 15px Georgia,serif">Đang quét sân đấu…</div>
+   <div class="radar"><div class="badge sm" style="position:absolute;left:65px;top:65px">6</div><span class="dot" style="left:30px;top:40px"></span><span class="dot" style="left:120px;top:110px;opacity:.5"></span></div>
+   <div style="text-align:center" class="big">12s</div>
+   <p class="muted" style="text-align:center;font-size:11.5px;margin:8px 16px">"Đang mài bút chì cho đối thủ…"</p>
+   <p style="text-align:center;color:var(--d-accent);font-weight:700;font-size:12px">Hủy tìm trận</p></div>
+  <p>Vòng radar quay quanh huy hiệu, thỉnh thoảng có chấm sáng lóe lên rồi tắt. Câu đùa đổi theo thời gian. Vui hơn nhưng ít "chất đấu trường", và chấm lóe lên có thể khiến người chơi tưởng có người đang tìm.</p></div>
+</div>
+
+<!-- 3 -->
+<h2>3. Kết quả khi xuống lớp: không biết thắng hay thua</h2>
+<div class="why">Nguyên nhân: khi có đổi bậc, con dấu to <b>thay hẳn</b> chữ THẮNG/THUA bằng XUỐNG LỚP, LÊN LỚP hoặc ĐÃ XẾP LỚP. Spec hiện tại đang ghi như vậy. Đã xếp lớp cũng vậy: ảnh Huy gửi là trận thắng nhưng không có chữ THẮNG nào. Màn kết quả cũng không có tỉ số; phải đọc bảng "Câu đúng" mới đoán ra.</div>
+<div class="opts">
+ <div class="opt rec"><h3>A. Con dấu luôn là THẮNG/THUA, bậc là dòng phụ<span class="tag">Khuyên</span></h3>
+  <div class="phone dark"><div class="scene"><div class="cols"></div><div class="badge">Lớp 7</div><span class="stamp lose" style="top:88px">THUA</span></div>
+   <div style="text-align:center;margin-top:8px"><span style="background:#2a3b5e;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:700">▼ Xuống Lớp 7</span></div>
+   <p class="muted" style="text-align:center;font-size:11.5px;margin:6px 14px">Thua Nhím <b style="color:var(--d-text)">9 – 20</b> câu đúng · Thêm 12 điểm là về lại Lớp 8</p>
+   <div class="dpanel"><span class="big">1454</span> <span style="color:#C56879;font-weight:700">−12</span></div><div class="gold">Tìm trận tiếp</div></div>
+  <p>Con dấu to luôn trả lời câu "thắng hay thua". Ngay dưới là một chip nhỏ: ▼ Xuống Lớp 7, ▲ Lên Lớp 9 hoặc ✓ Đã xếp lớp. Thêm dòng tỉ số "Thua Nhím 9 – 20". Lên lớp và xếp lớp xong vẫn giữ màn riêng toàn màn hình như đã duyệt. Đây là thay đổi so với spec §9.5, em sẽ ghi lại quyết định.</p></div>
+ <div class="opt"><h3>B. Hai con dấu lần lượt</h3>
+  <div class="phone dark"><div class="scene"><div class="cols"></div><div class="badge">Lớp 7</div><span class="stamp lose" style="top:80px">THUA</span><span class="stamp lose" style="top:112px;font-size:11px;transform:rotate(6deg)">XUỐNG LỚP</span></div>
+   <p class="muted" style="text-align:center;font-size:11.5px;margin:8px 14px">Thua Nhím 9 – 20 câu đúng</p>
+   <div class="dpanel"><span class="big">1454</span> <span style="color:#C56879;font-weight:700">−12</span></div><div class="gold">Tìm trận tiếp</div></div>
+  <p>Con dấu THUA đóng trước, khoảng 0,8 giây sau một con dấu nhỏ XUỐNG LỚP đóng chồng xéo. Kịch tính hơn nhưng phần đầu màn chật, và hai con dấu cùng màu xám nên khó tách.</p></div>
+</div>
+
+<!-- 4 -->
+<h2>4. Tải lại trang giữa trận → ra Home <span class="tag" style="background:#d6f5e4">Lỗi: em sửa luôn</span></h2>
+<div class="why">Nguyên nhân: server đã tính đúng là <b>thua</b> (rời trận = thua, có ghi vào lịch sử). Nhưng web không nhớ là đang đấu hạng, nên khi tải lại thì mở về Home như mọi lần.<br>
+Cách sửa: lúc trận bắt đầu, web ghi lại "đang đấu trận X" trong tab. Khi tải lại, web thấy dấu này thì vào thẳng Đấu hạng và mở màn kết quả của trận X (THUA, điểm bị trừ, câu đã làm). Dấu được xoá khi trận kết thúc bình thường. Em làm trên staging rồi báo Huy thử lại.</div>
+
+<!-- 5 -->
+<h2>5. Trận gần đây chỉ có 3 trận, và phần Phong độ</h2>
+<div class="why">"Trận gần đây" ở máy tính bị cắt cố định còn 3 trận (điện thoại 5). Thẻ Phong độ có ở sảnh (vòng 50%, Gần đây B B, Cao nhất Lớp 6). Nhưng nó <b>bỏ các trận xếp lớp</b> theo spec, nên tài khoản mới chỉ có 2 ô, trông như bị thiếu. Còn checklist ĐH-08 ghi "Kết quả: … thẻ Phong độ", trong khi màn kết quả hiện <b>không có</b> thẻ này.</div>
+<div class="opts">
+ <div class="opt rec"><h3>A. 10 trận + Phong độ đủ 10 ô + thêm vào màn kết quả<span class="tag">Khuyên</span></h3>
+  <div class="desk dark" style="padding:10px"><div style="display:flex;gap:8px;height:100%">
+   <div class="dpanel" style="flex:1;margin:0"><b>Trận gần đây</b><div class="muted" style="line-height:1.9">THUA Nhím −72<br>THẮNG viet +94<br>THẮNG Máy A +31<br>THUA … −18<br>… (10 trận, cuộn trong khung)</div></div>
+   <div class="dpanel" style="flex:1.3;margin:0"><b>Phong độ</b><div style="margin-top:8px"><span class="pill pw">T</span><span class="pill pl">B</span><span class="pill pl">B</span><span class="pill pe"></span><span class="pill pe"></span><span class="pill pe"></span><span class="pill pe"></span><span class="pill pe"></span><span class="pill pe"></span><span class="pill pe"></span></div><div class="muted" style="margin-top:6px">Ô trống = trận chưa đánh, luôn đủ 10 ô</div></div>
+  </div></div>
+  <p>Sảnh máy tính: Trận gần đây hiện 10 trận, khung cao bằng hai thẻ bên cạnh. Phong độ luôn vẽ đủ 10 ô, ô chưa đánh để viền đứt nét. Màn kết quả có thêm một thẻ Phong độ gọn, ô của trận vừa xong sáng lên.</p></div>
+ <div class="opt"><h3>B. Chỉ tăng số trận</h3>
+  <p>Hiện 5 trận ở cả điện thoại và máy tính, kèm nút "Lịch sử ›". Giữ Phong độ như hiện tại (chỉ hiện số ô đã đánh), không thêm vào màn kết quả.</p></div>
+</div>
+<div class="ask"><b>Cần Huy nói rõ:</b> "Không có phần phong độ như đã chốt" là Huy mong thấy nó ở <b>màn kết quả</b> (như checklist ĐH-08), hay thẻ ở sảnh <b>khác với mẫu</b> Huy đã chốt? Nếu là sảnh thì chỗ nào khác ạ?</div>
+
+<!-- 6 -->
+<h2>6. Nút quay lại toàn đưa về Home</h2>
+<div class="why">Nguyên nhân: nút trên cùng bên trái của cả khu Đấu hạng luôn chạy <code>onExit → Home</code>, kể cả khi đang ở trang con (Các bậc, Lịch sử, Ngôi đền · Đấu hạng, một trận cũ). Ngôi đền (bảng xếp hạng chung) cũng luôn về Home. Trang con của Đấu hạng không được ghi vào lịch sử trình duyệt, nên nút Back của trình duyệt cũng nhảy ra khỏi Đấu hạng. Luyện tập mở từ màn kết quả thì quay về sảnh và mất màn kết quả.<br>
+<i>Lưu ý: chat 1 vừa đổi chữ nút này thành "← Về màn hình chính" (mục 2 của họ). Em sẽ làm tiếp trên bản đó, không đè lên.</i></div>
+<p><b>Đề xuất một luật chung: nút ← luôn về đúng màn vừa đến, và ghi rõ tên đích.</b> Back của trình duyệt và vuốt quay lại đi đúng như nút này.</p>
+<table><tr><th>Đang ở</th><th>Hiện tại</th><th>Đề xuất</th></tr>
+<tr><td>Sảnh Đấu hạng</td><td class="bad">Home</td><td class="good">Nơi vừa mở: Home / Đấu 1v1 / Ngôi đền ("← Ngôi đền")</td></tr>
+<tr><td>Các bậc · Lịch sử đấu · Ngôi đền·Đấu hạng</td><td class="bad">Home (nút trên); "← Sảnh" chỉ có ở dưới</td><td class="good">"← Sảnh Đấu hạng" ở trên cùng, bỏ nút trùng ở dưới</td></tr>
+<tr><td>Kết quả trận vừa đấu</td><td class="bad">Home</td><td class="good">"← Sảnh Đấu hạng"</td></tr>
+<tr><td>Một trận cũ mở từ Lịch sử</td><td class="bad">Home</td><td class="good">"← Lịch sử đấu"</td></tr>
+<tr><td>Luyện tập mở từ "Luyện →" ở kết quả</td><td class="bad">Sảnh (mất kết quả)</td><td class="good">Lại màn kết quả đó</td></tr>
+<tr><td>Ngôi đền mở từ sảnh Đấu hạng</td><td class="bad">Home</td><td class="good">"← Sảnh Đấu hạng"</td></tr>
+<tr><td>Ngôi đền mở từ Home</td><td>Home</td><td>Giữ nguyên</td></tr>
+</table>
+<p>Em sẽ rà thêm Học Hành, Đấu 1v1, Đua nhóm, Tài khoản theo cùng luật và ghi vào nhật ký những chỗ phải đổi. Ở đây không cần chọn A/B, Huy chỉ cần OK luật chung.</p>
+
+<!-- 7 -->
+<h2>7. Lời mời tạo tài khoản (khách): xấu</h2>
+<div class="why">Hiện tại là một thẻ tối với một dòng chữ trắng và một link xanh nhỏ "Create an account →". Không nói rõ khách đang mất gì, và không có lối "đã có tài khoản thì đăng nhập".</div>
+<div class="opts">
+ <div class="opt rec"><h3>A. Thẻ "điểm đang giữ tạm"<span class="tag">Khuyên</span></h3>
+  <div class="phone dark" style="height:auto;padding-bottom:10px"><div class="dpanel" style="border:1.5px dashed var(--gold);display:flex;gap:10px;align-items:center"><div class="badge sm">6</div><div><b style="font-size:12.5px">1466 điểm đang giữ tạm trên máy này</b><div class="muted">Tạo tài khoản để không mất điểm và có tên trên Ngôi đền.</div></div></div>
+   <div style="display:flex;gap:8px;margin:0 8px"><div class="gold" style="flex:1;margin:0;background:transparent;border:2px solid var(--gold);color:var(--gold)">Tạo tài khoản</div><div style="flex:1;display:grid;place-items:center;color:var(--d-accent);font-weight:700;font-size:12px">Đã có? Đăng nhập</div></div>
+   <div class="gold">Tìm trận tiếp</div></div>
+  <p>Có huy hiệu bậc và đúng số điểm của khách, viền vàng đứt nét (như phiếu giữ chỗ). Nút viền vàng để không tranh với nút "Tìm trận tiếp" vàng đặc. Thêm lối Đăng nhập. Dùng cùng một thẻ ở sảnh, màn kết quả và Ngôi đền·Đấu hạng.</p></div>
+ <div class="opt"><h3>B. Dải nhắc gọn trên nút chính</h3>
+  <div class="phone dark" style="height:auto;padding-bottom:10px"><div style="margin:8px;background:#2a3b5e;border-radius:9px;padding:8px 10px;font-size:11.5px;display:flex;justify-content:space-between"><span>🔒 Điểm chưa được lưu</span><b style="color:var(--gold)">Lưu điểm ›</b></div><div class="gold">Tìm trận tiếp</div></div>
+  <p>Một dòng mảnh ngay trên nút chính, bấm vào thì mở trang tạo tài khoản. Gọn, ít chiếm chỗ, nhưng dễ bị bỏ qua.</p></div>
+</div>
+
+<h2>Tóm tắt cần Huy chọn</h2>
+<p>1 A/B · 2 A/B · 3 A/B · 5 A/B (và trả lời câu hỏi Phong độ) · 6 OK luật chung · 7 A/B. Mục 4 em đang sửa.</p>
+</main></body></html>

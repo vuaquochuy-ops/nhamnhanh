@@ -1,0 +1,298 @@
+<title>Journey Người Chơi Bền</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Patrick+Hand&display=swap">
+<style>
+/* Layout: trang vở ô ly — một cột đọc dọc, mỗi chặng journey là một "dòng kẻ" với ghi chú bút đỏ bên lề */
+:root{
+  --paper:#f7f9fc; --grid:#e3e9f3; --ink:#18233a; --muted:#5b6780; --line:#cfd8e6;
+  --pen:#1f4fd1; --red:#d2402f; --card:#ffffff;
+  --S:#1f4fd1; --B:#e0662a; --T:#2e9a6a; --V:#8a4fd1; --G:#c2378a;
+  --good:#2e9a6a; --bad:#d2402f;
+  --f-body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-hand:"Patrick Hand","Comic Sans MS",cursive;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#11161f; --grid:#1b2230; --ink:#e6ebf5; --muted:#9aa6bd; --line:#2a3345;
+  --pen:#7da2ff; --red:#ff7a66; --card:#171e2b;
+  --S:#7da2ff; --B:#ff9a5c; --T:#5fd19c; --V:#b48cff; --G:#f07bbd; --good:#5fd19c; --bad:#ff7a66; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#11161f; --grid:#1b2230; --ink:#e6ebf5; --muted:#9aa6bd; --line:#2a3345;
+  --pen:#7da2ff; --red:#ff7a66; --card:#171e2b;
+  --S:#7da2ff; --B:#ff9a5c; --T:#5fd19c; --V:#b48cff; --G:#f07bbd; --good:#5fd19c; --bad:#ff7a66; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.6;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:22px 22px;}
+.wrap{max-width:980px;margin:0 auto;padding-block:40px 64px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.2}
+h1{font-size:clamp(28px,5vw,44px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(20px,3vw,26px);font-weight:700}
+h3{font-size:16px;font-weight:700}
+p{margin:0;max-width:68ch}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hand{font-family:var(--f-hand);color:var(--red);font-size:19px;line-height:1.3}
+.muted{color:var(--muted)}
+.num{font-variant-numeric:tabular-nums}
+header{display:flex;flex-direction:column;gap:14px}
+.thesis{font-size:18px;max-width:62ch}
+.thesis b{background:linear-gradient(transparent 60%,color-mix(in srgb,var(--B) 30%,transparent) 60%)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi{border-top:2px solid var(--ink);padding-top:8px;display:flex;flex-direction:column;gap:2px}
+.kpi .v{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+.kpi .l{color:var(--muted);font-size:13px}
+section{display:flex;flex-direction:column;gap:16px}
+/* journey rail */
+.rail{display:flex;flex-direction:column;gap:0;border-left:2px dashed var(--line);margin-left:10px}
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:20px;padding:18px 0 22px 26px}
+.stage::before{content:attr(data-step);position:absolute;left:-15px;top:18px;width:28px;height:28px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--pen);color:var(--pen);font:600 13px/24px var(--f-mono);text-align:center}
+.stage .body{display:flex;flex-direction:column;gap:10px;min-width:0}
+.stage .note{border-left:2px solid var(--red);padding-left:12px;align-self:start}
+@media (max-width:720px){.stage{grid-template-columns:minmax(0,1fr)}}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 16px;font-size:14px;align-items:baseline}
+.cmp .h{font-family:var(--f-mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.cmp .c{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.cmp .o{color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+/* chips */
+.legend{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+.strips{display:flex;flex-direction:column;gap:7px;overflow-x:auto;padding-bottom:4px}
+.strip{display:flex;gap:2px;align-items:center;min-height:18px}
+.chip{width:13px;height:16px;border-radius:2px;flex:none}
+.chip.q{opacity:.35}
+.chip.r{background:transparent!important;border:2px solid currentColor}
+.cardbox{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+svg text{fill:var(--muted);font-family:var(--f-mono);font-size:11px}
+svg .lab{fill:var(--ink);font-family:var(--f-body);font-size:12px}
+.chart{width:100%;height:auto;display:block}
+.bars{display:flex;flex-direction:column;gap:8px}
+.bar{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;align-items:center;font-size:13px}
+.stack{display:flex;height:22px;border-radius:3px;overflow:hidden}
+.stack div{display:flex;align-items:center;justify-content:center;color:#fff;font:600 11px var(--f-mono);white-space:nowrap;overflow:hidden}
+.ms{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.ms .m{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:2px}
+.ms .d{font-family:var(--f-mono);font-size:12px;color:var(--pen)}
+.ms .v{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+ol.recs{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px;max-width:72ch}
+footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Nhẩm Nhanh · snapshot 02/11/2026 09:40 VN · Draft</div>
+  <h1>Người chơi bền đi qua game như thế nào</h1>
+  <p class="thesis">111 visitor chơi ≥5 ngày khác nhau. Động lực thấy rõ trong dữ liệu là <b>đuổi kỷ lục cá nhân</b> (PB, personal best): chưa phá thì chơi lại ngay, phá được thì hay chuyển mode. Nước Rút hết cảm giác tiến bộ nhanh hơn Cháy Não. Dữ liệu chưa giải thích được vì sao họ dừng.</p>
+  <div class="kpis">
+    <div class="kpi"><span class="v">111</span><span class="l">visitor chơi ≥5 ngày (1,6% người chơi)</span></div>
+    <div class="kpi"><span class="v">20%</span><span class="l">tổng ván hoàn thành đến từ nhóm này</span></div>
+    <div class="kpi"><span class="v">12 ngày</span><span class="l">vòng đời trung vị, từ ngày chơi đầu đến cuối</span></div>
+    <div class="kpi"><span class="v">42%</span><span class="l">vẫn chơi trong 3 ngày gần nhất</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="eyebrow">Hành trình · so với người chỉ chơi 1 ngày (n = 5.955)</div>
+  <div class="rail">
+
+    <div class="stage" data-step="1">
+      <div class="body">
+        <h3>Vào cửa bằng Nước Rút từ link Threads</h3>
+        <p>74% đến trong tuần 14/10. Link Threads đưa thẳng vào Nước Rút, nhưng nhóm bền đã mở đầu bằng Cháy Não nhiều gấp đôi.</p>
+        <div class="cmp">
+          <span class="h"></span><span class="h">Bền</span><span class="h">1 ngày</span>
+          <span>Mode đầu tiên là Nước Rút</span><span class="c">50%</span><span class="o">68%</span>
+          <span>Mode đầu tiên là Cháy Não</span><span class="c">38%</span><span class="o">19%</span>
+          <span>Thời gian Nước Rút ván đầu (trung vị)</span><span class="c">44,6s</span><span class="o">56,2s</span>
+        </div>
+      </div>
+      <p class="note hand">Họ nhanh hơn từ đầu, nhưng tốc độ không quyết định ai ở lại: người chơi ván đầu &lt;45s quay lại trong 7 ngày 27%, người chậm &gt;70s vẫn 20%.</p>
+    </div>
+
+    <div class="stage" data-step="2">
+      <div class="body">
+        <h3>Ngày đầu: chơi dày và tự đi khám phá</h3>
+        <p>Trung vị 11 ván. Sau khoảng 3 ván, 71% tự chuyển sang mode khác. Mỗi dòng dưới là ngày đầu của một người bền (25 ván đầu).</p>
+        <div class="legend">
+          <span><i class="sw" style="background:var(--S)"></i>Nước Rút</span>
+          <span><i class="sw" style="background:var(--B)"></i>Cháy Não</span>
+          <span><i class="sw" style="background:var(--T)"></i>Leo Tháp</span>
+          <span><i class="sw" style="background:var(--G)"></i>Nhóm</span>
+          <span><i class="sw" style="background:var(--V)"></i>1v1</span>
+          <span><i class="sw" style="background:var(--muted);opacity:.35"></i>thoát giữa ván</span>
+        </div>
+        <div class="strips" id="strips" aria-label="Chuỗi ván ngày đầu của 12 người chơi bền"></div>
+        <div class="cmp">
+          <span class="h"></span><span class="h">Bền</span><span class="h">1 ngày</span>
+          <span>Đổi mode trong ngày đầu</span><span class="c">71%</span><span class="o">27%</span>
+          <span>≥5 ván hoàn thành ngày đầu</span><span class="c">69%</span><span class="o">19%</span>
+        </div>
+      </div>
+      <p class="note hand">Người chơi 1 ngày: 53% chỉ chạm Nước Rút rồi đi. Đây là khác biệt về mức hứng thú, chưa chứng minh ép thêm mode sẽ giữ được người.</p>
+    </div>
+
+    <div class="stage" data-step="3">
+      <div class="body">
+        <h3>Vòng lặp lõi: "suýt được, chơi lại"</h3>
+        <p>PB = ván có kết quả tốt nhất từ trước tới giờ của chính người đó trong mode đó (Nước Rút: thời gian thấp nhất; Cháy Não: điểm cao nhất). Biểu đồ: điều gì xảy ra trong 5 phút sau một ván hoàn thành (nhóm bền, 7.461 ván, bỏ ván đầu tiên vì ván đầu luôn là kỷ lục). Khi so cùng thứ tự ván (ví dụ ván thứ 6–15 của mọi người chơi): chơi lại cùng mode 69% sau PB và 79% khi không PB.</p>
+        <div class="bars" id="loop"></div>
+        <div class="legend">
+          <span><i class="sw" style="background:var(--pen)"></i>chơi lại cùng mode</span>
+          <span><i class="sw" style="background:var(--B)"></i>đổi mode</span>
+          <span><i class="sw" style="background:var(--muted)"></i>dừng</span>
+        </div>
+      </div>
+      <p class="note hand">Phá kỷ lục = "xong mode này", đi thử cái khác. Chưa phá = cay, bấm lại ngay.</p>
+    </div>
+
+    <div class="stage" data-step="4">
+      <div class="body">
+        <h3>Mỗi phiên: ngắn, nhiều ván, dừng giữa chừng</h3>
+        <p>Phiên = các ván cách nhau ≤30 phút. Phiên ngắn (khoảng 6 phút, 1–2 lần mỗi ngày), khớp với động cơ "giải lao, thay lướt mạng" trong khảo sát. 59% phiên kết thúc bằng ván không PB, nhưng 85% ván của họ vốn đã không PB, nên con số này không nói lên lý do dừng.</p>
+        <div class="cmp">
+          <span class="h"></span><span class="h">Bền</span><span class="h">1 ngày</span>
+          <span>Ván mỗi phiên (trung bình)</span><span class="c">9,3</span><span class="o">4,7</span>
+          <span>Phút mỗi phiên (trung vị)</span><span class="c">5,7</span><span class="o">2,5</span>
+          <span>Phiên mỗi ngày chơi</span><span class="c">1,75</span><span class="o">1,08</span>
+          <span>Phiên kết thúc bằng ván không PB</span><span class="c">59%</span><span class="o">51%</span>
+        </div>
+      </div>
+      <p class="note hand">Game được dùng như một "món ăn vặt" vài phút, không phải phiên dài.</p>
+    </div>
+
+    <div class="stage" data-step="5">
+      <div class="body">
+        <h3>Quay lại hằng ngày, chủ yếu bằng tab cũ</h3>
+        <p>Khoảng cách giữa hai ngày chơi trung vị 1 ngày. Người chơi cả hai mode (236 người) chia đều khoảng 50/50 giữa Cháy Não và Nước Rút. Khi tính kỷ lục trong cùng một bậc Nước Rút, tốc độ hết phá kỷ lục của hai mode gần như nhau (ván 6–15: Nước Rút bậc 1 18%, Cháy Não 23%). Người kẹt bậc cũng không chuyển sang Cháy Não: 85% chơi tiếp Nước Rút, chỉ 3–6% chuyển.</p>
+        <div class="cmp">
+          <span class="h">Ngày quay lại vào game bằng</span><span class="h">Tỷ lệ</span><span class="h"></span>
+          <span>Mở lại đúng tab/URL của lần đầu</span><span class="c">63%</span><span class="o"></span>
+          <span>Vào thẳng (bookmark, gõ địa chỉ)</span><span class="c">21%</span><span class="o"></span>
+          <span>Bấm link Threads mới trong ngày</span><span class="c">12%</span><span class="o"></span>
+          <span>Link mời bạn bè</span><span class="c">1%</span><span class="o"></span>
+        </div>
+        <div class="cardbox">
+          <div class="eyebrow">Ván mỗi ngày (cột) và tỷ lệ ván phá kỷ lục (đường) theo ngày chơi thứ N</div>
+          <svg class="chart" id="days" viewBox="0 0 640 250" role="img" aria-label="Biểu đồ ván mỗi ngày và tỷ lệ phá kỷ lục"></svg>
+        </div>
+      </div>
+      <p class="note hand">Game chưa có đường quay lại riêng. Người chơi quay lại vì tab còn mở, nên ai mở bằng trình duyệt trong app Threads gần như mất hẳn.</p>
+    </div>
+
+    <div class="stage" data-step="6">
+      <div class="body">
+        <h3>Ai đi tiếp, ai dừng: chưa rõ</h3>
+        <p>So người bền có ngày chơi thứ 5 trước 26/10: đi tiếp tới ngày chơi thứ 8+ (36 người) và dừng ở ngày 5–7 (44 người), chỉ dùng hành vi trong 5 ngày chơi đầu.</p>
+        <div class="cmp">
+          <span class="h"></span><span class="h">Đi tiếp</span><span class="h">Dừng</span>
+          <span>Ván trong 5 ngày chơi đầu (trung vị)</span><span class="c">77</span><span class="o">41</span>
+          <span>Tỷ lệ ván PB, 5 ngày đầu</span><span class="c">25%</span><span class="o">24%</span>
+          <span>Tỷ lệ ván PB, ngày 4–5</span><span class="c">18%</span><span class="o">18%</span>
+          <span>Bậc Nước Rút tới ngày 5 (trung vị)</span><span class="c">2</span><span class="o">2</span>
+          <span>Tỷ trọng Cháy Não</span><span class="c">43%</span><span class="o">36%</span>
+        </div>
+      </div>
+      <p class="note hand">Tiến bộ như nhau, chỉ khác lượng chơi. Muốn biết lý do dừng phải hỏi (khảo sát), dữ liệu hành vi không trả lời được.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Kết quả càng xa, càng dễ bỏ</div>
+  <h2>Nước Rút: kết quả ván và tỷ lệ dừng chơi</h2>
+  <div class="cardbox">
+    <svg class="chart" id="stop" viewBox="0 0 640 210" role="img" aria-label="Tỷ lệ dừng sau ván Nước Rút theo thời gian hoàn thành"></svg>
+    <p class="muted">Mọi nhóm gộp, luật s7, n = 11.537 ván. Mốc bậc 1 là 45s. Không thấy hiệu ứng "suýt đạt" riêng quanh 45s; người chơi bỏ dần theo khoảng cách.</p>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Các mốc phụ trong hành trình nhóm bền</div>
+  <h2>Thứ tự họ chạm từng tính năng</h2>
+  <div class="ms">
+    <div class="m"><span class="d">ngày chơi #1</span><span class="v">55%</span><span>tạo phòng</span></div>
+    <div class="m"><span class="d">ngày chơi #2</span><span class="v">67%</span><span>đăng nhập / đăng ký</span></div>
+    <div class="m"><span class="d">ngày chơi #3</span><span class="v">59%</span><span>lên bậc Nước Rút</span></div>
+    <div class="m"><span class="d">ngày chơi #5</span><span class="v">54%</span><span>mở luyện tập thật</span></div>
+    <div class="m"><span class="d">bất kỳ</span><span class="v">13%</span><span>chia sẻ kết quả</span></div>
+  </div>
+  <p class="muted">Tạo phòng sớm nhưng 1v1 và nhóm chỉ chiếm 14% số ván. Luyện tập đến muộn, ngay sau một ván bình thường; tỷ lệ PB sau đó không tăng (25% → 17%, n = 81), chưa đủ để nói luyện tập giúp hay không.</p>
+</section>
+
+<section>
+  <div class="eyebrow">Đề xuất · Draft, cần A/B</div>
+  <h2>Nên làm gì với pattern này</h2>
+  <ol class="recs">
+    <li><b>Đưa người chơi ra khỏi trình duyệt trong app.</b> Người mở từ trình duyệt trong app (khoảng 1/3 visitor mobile) có D1 3,6%, người mở bằng Safari 22,1% (ngang trung vị benchmark). Nhắc "Mở bằng Safari/Chrome để lưu tiến độ" và đo tỷ lệ chuyển.</li>
+    <li><b>Tạo đường quay lại thuộc về game:</b> nhắc thêm vào màn hình chính sau vài ván, phát hành app native, thử thách mỗi ngày kèm thông báo. Hiện chỉ 21% lần quay lại là chủ động vào thẳng.</li>
+    <li><b>Hạ bức tường bậc 1 Nước Rút.</b> 85% người thử bậc 1 chưa từng lên bậc; thời gian tốt nhất trung vị 53,7s so với mốc 45s. Cho người mới một mốc đầu đạt được ngay trong ngày đầu.</li>
+    <li><b>Dùng "≥5 ván và ≥2 mode ngày đầu" làm tín hiệu theo dõi</b>, không phải mục tiêu ép người chơi.</li>
+  </ol>
+</section>
+
+<footer>
+  <span>Nguồn: export analytics đầy đủ 02/11/2026 09:40:09 VN, 34 bảng, hash khớp. Telemetry <span class="num">research_events</span>; PB tính theo từng luật chơi (Nước Rút thời gian thấp hơn, Cháy Não điểm cao hơn, Leo Tháp tầng cao hơn), ván đầu mỗi luật không tính.</span>
+  <span>Giới hạn: đơn vị là visitor (trình duyệt/thiết bị), không phải người; bảng cờ test rỗng nên chưa loại thiết bị QA; mọi so sánh nhóm là tương quan, không nhân quả. Mã tái tính: plays.py, journey.py, journey2.py trong outputs/product-health-2026-11-02.</span>
+</footer>
+</div>
+
+<script>
+(function(){
+  var C={S:'var(--S)',B:'var(--B)',T:'var(--T)',G:'var(--G)',V:'var(--V)'};
+  var rows=["B✓ S✓ B✓×3 B← B✓×2 S✓ S← B✓×3 S✓×4 T✓ B✓×4","S✓×2 S←×2 S✓×2 B← B✓×5 S✓ T✓ B←×2 S✓×2 S← S✓",
+  "B✓×3 G✓×3 G· G✓ S✓ V✓","B←×10 B✓ B← S✓×2 B← T✓ B←×2 B✓ B← S← S✓ B←×2 B·","S← S↺ S← S✓ B✓","B✓×3 S✓×2 B← B✓×2 B← B✓×4 B← B✓×7 B← B✓×3",
+  "B✓×3 S✓×2 T✓","S✓×6","B✓ B← B✓×2 S←×2","B✓×7 B← B✓×3 S✓ S← S✓×4 B✓ S✓×2 T·","S· S✓×2","S✓"];
+  var box=document.getElementById('strips');
+  rows.forEach(function(r){
+    var d=document.createElement('div');d.className='strip';var n=0;
+    r.split(' ').forEach(function(t){
+      var m=t[0],o=t[1],k=+(t.split('×')[1]||1);
+      for(var i=0;i<k&&n<25;i++,n++){var c=document.createElement('span');c.className='chip'+(o==='✓'?'':' q');c.style.background=C[m];d.appendChild(c);}
+    });
+    box.appendChild(d);
+  });
+  // loop bars
+  var L=[['Sau ván phá kỷ lục',64,17,19],['Sau ván không PB',78,8,15],['Nước Rút, không PB',80,7,13],['Cháy Não, không PB',78,7,15]];
+  var lb=document.getElementById('loop');
+  L.forEach(function(r){
+    var b=document.createElement('div');b.className='bar';
+    b.innerHTML='<span>'+r[0]+'</span><div class="stack"><div style="width:'+r[1]+'%;background:var(--pen)">'+r[1]+'%</div><div style="width:'+r[2]+'%;background:var(--B)">'+r[2]+'%</div><div style="width:'+r[3]+'%;background:var(--muted)">'+r[3]+'%</div></div>';
+    lb.appendChild(b);
+  });
+  var NS='http://www.w3.org/2000/svg';
+  function el(svg,tag,a,txt){var e=document.createElementNS(NS,tag);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;svg.appendChild(e);return e;}
+  // days chart
+  var plays=[11,10,8,6,5,4,4,4,4.5,5.5],pb=[22,16,15,13,12,9,12,10,8,11],nn=[111,111,111,111,111,76,51,39,28,24];
+  var s=document.getElementById('days'),x0=44,x1=600,y0=200,y1=24,W=(x1-x0)/10;
+  var yP=function(v){return y0-(v/12)*(y0-y1)},yR=function(v){return y0-(v/25)*(y0-y1)};
+  [0,4,8,12].forEach(function(v){el(s,'line',{x1:x0,x2:x1,y1:yP(v),y2:yP(v),stroke:'var(--line)'});el(s,'text',{x:x0-8,y:yP(v)+4,'text-anchor':'end'},v);});
+  [0,10,20].forEach(function(v){el(s,'text',{x:x1+8,y:yR(v)+4,fill:'var(--red)',style:'fill:var(--red)'},v+'%');});
+  var pts=[];
+  plays.forEach(function(v,i){var cx=x0+W*i+W/2;
+    el(s,'rect',{x:cx-W*0.32,y:yP(v),width:W*0.64,height:y0-yP(v),fill:'var(--pen)',opacity:i<5?0.85:0.45,rx:2});
+    el(s,'text',{x:cx,y:y0+16,'text-anchor':'middle'},'#'+(i+1));
+    el(s,'text',{x:cx,y:y0+30,'text-anchor':'middle',style:'font-size:9px'},'n'+nn[i]);
+    pts.push(cx+','+yR(pb[i]));});
+  el(s,'polyline',{points:pts.join(' '),fill:'none',stroke:'var(--red)','stroke-width':2.5});
+  pb.forEach(function(v,i){var cx=x0+W*i+W/2;el(s,'circle',{cx:cx,cy:yR(v),r:i===0?5:3.5,fill:'var(--red)'});});
+  el(s,'text',{x:x0+W/2+10,y:yR(22)+4,class:'lab',style:'fill:var(--red)'},'22% PB');
+  el(s,'text',{x:x0,y:14},'ván/ngày (trung vị)');
+  el(s,'text',{x:x1,y:14,'text-anchor':'end',style:'fill:var(--red)'},'tỷ lệ ván PB');
+  // stop chart
+  var B=[['<40s',13,1274],['40–45s',15,1493],['45–50s',17,1847],['50–60s',18,3299],['60–80s',22,2689],['>80s',24,935]];
+  var t=document.getElementById('stop'),a0=44,a1=620,b0=170,b1=20,BW=(a1-a0)/B.length,yS=function(v){return b0-(v/30)*(b0-b1)};
+  [0,10,20,30].forEach(function(v){el(t,'line',{x1:a0,x2:a1,y1:yS(v),y2:yS(v),stroke:'var(--line)'});el(t,'text',{x:a0-8,y:yS(v)+4,'text-anchor':'end'},v+'%');});
+  B.forEach(function(r,i){var cx=a0+BW*i+BW/2;
+    el(t,'rect',{x:cx-BW*0.3,y:yS(r[1]),width:BW*0.6,height:b0-yS(r[1]),fill:i<2?'var(--good)':'var(--bad)',opacity:0.8,rx:2});
+    el(t,'text',{x:cx,y:yS(r[1])-6,'text-anchor':'middle',class:'lab'},r[1]+'%');
+    el(t,'text',{x:cx,y:b0+16,'text-anchor':'middle'},r[0]);
+    el(t,'text',{x:cx,y:b0+30,'text-anchor':'middle',style:'font-size:9px'},'n'+r[2].toLocaleString('vi-VN'));});
+  var xm=a0+BW*2;el(t,'line',{x1:xm,x2:xm,y1:b1,y2:b0,stroke:'var(--red)','stroke-dasharray':'4 4'});
+  el(t,'text',{x:xm+6,y:b1+10,style:'fill:var(--red)'},'mốc bậc 1 = 45s');
+})();
+</script>

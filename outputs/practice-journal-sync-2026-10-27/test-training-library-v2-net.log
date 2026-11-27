@@ -1,0 +1,6 @@
+Warning: Detected unsettled top-level await at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/practice-journal-sync-20261027/server/traininglibraryv2nettest.ts:18
+}finally{child.kill();await new Promise(r=>child.once('exit',r));rmSync(dir,{recursive:true,force:true})}
+                      ^
+
+
+

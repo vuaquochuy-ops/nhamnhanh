@@ -1,0 +1,722 @@
+PASS test
+PASS test:hardening
+PASS test:survival
+PASS test:group
+PASS test:accounts
+PASS test:recovery
+PASS test:feedback
+PASS test:skills
+PASS test:rating
+PASS test:research
+PASS test:analytics
+PASS test:input
+PASS test:input-net
+PASS test:guest
+PASS test:queue
+PASS test:survey
+PASS test:survey-client
+PASS test:temple
+PASS test:password-reset
+PASS test:feel
+PASS test:engagement
+PASS test:versus-history
+PASS test:versus-results
+PASS test:report-performance
+PASS test:activation
+PASS test:activation-client
+PASS test:manual-recovery
+PASS test:return-survey
+PASS test:mastery
+PASS test:questions
+PASS test:question-tickets
+PASS test:question-net
+PASS test:mastery-tracking
+PASS test:mastery-tracking-client
+FAIL test:delete-account
+(node:29444) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/versusPairStudy.ts:94
+ if(studyStoppedAt(db)!==null)throw Error('Thử nghiệm 1v1 đã dừng; các trận mới dùng luật cũ.');
+                                    ^
+
+Error: Thử nghiệm 1v1 đã dừng; các trận mới dùng luật cũ.
+    at enrollPair (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/versusPairStudy.ts:94:37)
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/deleteaccounttest.ts:34:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v24.10.0
+
+FAIL test:sprint-entry-client
+evalmachine.<anonymous>:1
+var rendered = (React.createElement(GameScreen, { key: screen.key, mode: screen.mode, mastery: screen.mastery, skipRules: screen.skipRules, seed: screen.seed, challenge: screen.challenge, best: screen.best, onFinish: (r) => finish(r, screen.challenge), onAbandon: trainingLibraryEnabled && screen.ticket && !screen.challenge ? (result) => { void api('training-game', { ticket: screen.ticket.id, result }, { keepalive: true }).catch(() => { }); } : undefined, onRestart: () => { void play(screen.mode, screen.challenge, true); }, onQuit: () => setScreen({ name: "menu" }) }));
+                                                                                                                                                                                                                                                                        ^
+
+ReferenceError: trainingLibraryEnabled is not defined
+    at evalmachine.<anonymous>:1:265
+    at Script.runInContext (node:vm:149:12)
+    at Object.runInContext (node:vm:301:6)
+    at Object.render (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/sprintentryclienttest.cjs:22:45)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/sprintentryclienttest.cjs:29:18
+
+PASS test:native-client
+PASS test:native-audio
+PASS test:throne-share-client
+PASS test:group-throne
+PASS test:group-session
+PASS test:group-session-net
+PASS test:group-tracking-client
+PASS test:group-persistence
+PASS test:versus-combat
+PASS test:versus-combat-net
+PASS test:versus-entry-client
+PASS test:versus-entry-net
+PASS test:versus-client
+PASS test:group-feedback-client
+PASS test:group-connection-client
+PASS test:duel-feedback
+PASS test:versus-pairs
+PASS test:versus-pairs-net
+PASS test:tower
+PASS test:tower-net
+PASS test:tower-tracking
+FAIL test:tower-client
+✘ [ERROR] No matching export in "mock:react-native" for import "Platform"
+
+    ../src/training/featureFlag.ts:1:8:
+      1 │ import {Platform} from 'react-native';
+        ╵         ~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/training/featureFlag.ts:1:8: ERROR: No matching export in "mock:react-native" for import "Platform"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:tower-report-v2
+PASS test:tower-report-performance
+FAIL test:tower-screen-qa
+evalmachine.<anonymous>:2179
+var trainingLibraryEnabled = Platform.OS === "web" && (process.env.EXPO_PUBLIC_APP_ENV === "staging" || process.env.EXPO_PUBLIC_TRAINING_LIBRARY_ENABLED === "1");
+                                                       ^
+
+ReferenceError: process is not defined
+    at evalmachine.<anonymous>:2179:56
+    at Script.runInContext (node:vm:149:12)
+    at Script.runInNewContext (node:vm:154:17)
+    at Object.runInNewContext (node:vm:310:38)
+    at session (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/towerscreenqatest.cjs:44:654)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/towerscreenqatest.cjs:74:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+PASS test:i18n
+PASS test:language-account
+FAIL test:copy
+có gợi ý." src/training/GuidedPracticeLesson.tsx
+"Làm câu mới →" src/training/GuidedPracticeLesson.tsx
+"Bước" src/training/GuidedPracticeLesson.tsx
+"Thử lại:" src/training/GuidedPracticeLesson.tsx
+"Xem cách nhẩm" src/training/GuidedPracticeLesson.tsx
+"Tự làm câu mới →" src/training/GuidedPracticeLesson.tsx
+"0–9 nhập · Delete xoá một số · Space xoá hết" src/training/GuidedPracticeLesson.tsx
+"Cộng & trừ" src/training/OperationCatalog.tsx
+"Nhân" src/training/OperationCatalog.tsx
+"% & phân số" src/training/OperationCatalog.tsx
+"Dạng khác" src/training/OperationCatalog.tsx
+"Cộng trong 20" src/training/OperationCatalog.tsx
+"Cộng thêm số nhỏ" src/training/OperationCatalog.tsx
+"Cộng qua hàng chục" src/training/OperationCatalog.tsx
+"Trừ qua hàng chục" src/training/OperationCatalog.tsx
+"Cộng hai số không nhớ" src/training/OperationCatalog.tsx
+"Trừ hai số không mượn" src/training/OperationCatalog.tsx
+"Cộng hai số nhỏ, có nhớ" src/training/OperationCatalog.tsx
+"Cộng hai số có nhớ" src/training/OperationCatalog.tsx
+"Trừ hai số có mượn" src/training/OperationCatalog.tsx
+"Cộng qua hàng trăm" src/training/OperationCatalog.tsx
+"Trừ qua hàng trăm" src/training/OperationCatalog.tsx
+"Cộng nhớ hai hàng" src/training/OperationCatalog.tsx
+"Cộng hai số ba chữ số" src/training/OperationCatalog.tsx
+"Trừ hai số ba chữ số" src/training/OperationCatalog.tsx
+"Cộng, trừ liên tiếp" src/training/OperationCatalog.tsx
+"Cộng số có bốn chữ số" src/training/OperationCatalog.tsx
+"Trừ số có bốn chữ số" src/training/OperationCatalog.tsx
+"Bảng nhân 2 đến 5" src/training/OperationCatalog.tsx
+"Bảng nhân 6 đến 9" src/training/OperationCatalog.tsx
+"Nhân từng phần, không nhớ" src/training/OperationCatalog.tsx
+"Nhân 11" src/training/OperationCatalog.tsx
+"Nhân số nhỏ, có nhớ" src/training/OperationCatalog.tsx
+"Nhân 25 hoặc nhân 5" src/training/OperationCatalog.tsx
+"Nhân từng phần, có nhớ" src/training/OperationCatalog.tsx
+"Nhân các số từ 12 đến 19" src/training/OperationCatalog.tsx
+"Nhân với số gần 100" src/training/OperationCatalog.tsx
+"Nhân số có ba chữ số" src/training/OperationCatalog.tsx
+"Nhân hai số có hai chữ số" src/training/OperationCatalog.tsx
+"Nhân hai số lớn" src/training/OperationCatalog.tsx
+"Nhân số có ba chữ số với hai chữ số" src/training/OperationCatalog.tsx
+"Chia theo bảng 2 đến 5" src/training/OperationCatalog.tsx
+"Chia theo bảng 6 đến 9" src/training/OperationCatalog.tsx
+"Tìm số dư" src/training/OperationCatalog.tsx
+"Chia từng phần" src/training/OperationCatalog.tsx
+"Chia từng phần với số lớn hơn" src/training/OperationCatalog.tsx
+"Chia số có ba chữ số" src/training/OperationCatalog.tsx
+"Chia cho số có hai chữ số" src/training/OperationCatalog.tsx
+"Chia số có bốn chữ số" src/training/OperationCatalog.tsx
+"Tìm 10% hoặc một nửa" src/training/OperationCatalog.tsx
+"Tìm 25%, 75% và 20%" src/training/OperationCatalog.tsx
+"Tìm một phần của một số" src/training/OperationCatalog.tsx
+"Tìm 5% và 15%" src/training/OperationCatalog.tsx
+"Tính phần trăm" src/training/OperationCatalog.tsx
+"Tăng, giảm phần trăm" src/training/OperationCatalog.tsx
+"Tìm số ban đầu" src/training/OperationCatalog.tsx
+"Bình phương và căn số lớn" src/training/OperationCatalog.tsx
+"Tìm số còn thiếu trong phép cộng" src/training/OperationCatalog.tsx
+"Tìm số còn thiếu với số lớn hơn" src/training/OperationCatalog.tsx
+"Tìm số còn thiếu trong phép nhân" src/training/OperationCatalog.tsx
+"Chọn dạng, rồi chọn cách luyện." src/training/OperationCatalog.tsx
+"dạng luyện" src/training/OperationCatalog.tsx
+"Xem ví dụ" src/training/OperationCatalog.tsx
+"✓ Đã hoàn thành" src/training/OperationCatalog.tsx
+"Đã đạt {0}/{1} bước" src/training/OperationCatalog.tsx
+"Đang luyện · Bước {0}" src/training/OperationCatalog.tsx
+"Luyện nhân 11" src/training/OperationHub.tsx
+"Luyện cộng, trừ" src/training/OperationHub.tsx
+"Luyện nhân" src/training/OperationHub.tsx
+"Luyện chia" src/training/OperationHub.tsx
+"Luyện phần trăm" src/training/OperationHub.tsx
+"Bắt đầu luyện" src/training/OperationHub.tsx
+"Còn nhầm, mình tập từng bước nhé." src/training/OperationHub.tsx
+"Bạn tính đúng, cần nhanh hơn." src/training/OperationHub.tsx
+"Chưa có gợi ý luyện tập lúc này" src/training/OperationHub.tsx
+"Gợi ý sẽ cập nhật từ kết quả chơi tiếp theo. Bạn vẫn có thể tự chọn dạng muốn giỏi hơn." src/training/OperationHub.tsx
+"Tự chọn dạng luyện" src/training/OperationHub.tsx
+"Tự chọn dạng khác →" src/training/OperationHub.tsx
+"Bài đang luyện" src/training/OperationHub.tsx
+"bài ·" src/training/OperationHub.tsx
+"Xem thêm" src/training/OperationHub.tsx
+"/20 câu" src/training/OperationHub.tsx
+"Tiếp tục →" src/training/OperationHub.tsx
+"Lưu và về luyện tập" src/training/OperationPlay.tsx
+"Tạm dừng bài luyện" src/training/OperationPlay.tsx
+"Mục tiêu: 18 câu đúng và đủ nhanh" src/training/OperationPlay.tsx
+"Đã đạt:" src/training/OperationPlay.tsx
+"Cách làm và các câu cần cải thiện sẽ hiện sau bài." src/training/OperationPlay.tsx
+"0–9 nhập · Delete xoá một số · Space xoá hết · Gõ đủ số, đáp án tự chấm." src/training/OperationPlay.tsx
+"/20 · Đạt" src/training/OperationPlay.tsx
+"Gõ đủ số, đáp án tự chấm." src/training/OperationPlay.tsx
+"Chưa lưu được bài luyện." src/training/OperationPracticeScreen.tsx
+"Chưa tải được bài luyện." src/training/OperationPracticeScreen.tsx
+"Chưa đổi được hồ sơ." src/training/OperationPracticeScreen.tsx
+"Tự tính nhân 11" src/training/OperationPracticeScreen.tsx
+Text chưa qua biên ngôn ngữ: src/training/GuidedPracticeLesson.tsx
+Text chưa qua biên ngôn ngữ: src/training/OperationCatalog.tsx
+Text chưa qua biên ngôn ngữ: src/training/OperationPlay.tsx
+Text chưa qua biên ngôn ngữ: src/training/OperationPracticeScreen.tsx
+Text chưa qua biên ngôn ngữ: src/training/OperationPrep.tsx
+Text chưa qua biên ngôn ngữ: src/training/OperationReview.tsx
+Text chưa qua biên ngôn ngữ: src/training/PracticePath.tsx
+Text chưa qua biên ngôn ngữ: src/training/PracticePresentation.tsx
+Text chưa qua biên ngôn ngữ: src/training/SuggestionEvidence.tsx
+Text chưa qua biên ngôn ngữ: src/training/TrainingFixtures.tsx
+node:child_process:964
+    throw err;
+    ^
+
+Error: Command failed: /opt/homebrew/Cellar/node/24.10.0/bin/node /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/scripts/localization-copy.cjs --check
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execFileSync (node:child_process:961:15)
+    at Object.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/localizationcopytest.cjs:2:1)
+    at Module._compile (node:internal/modules/cjs/loader:1760:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1480:32)
+    at Module._load (node:internal/modules/cjs/loader:1299:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14) {
+  status: 1,
+  signal: null,
+  output: [ null, null, null ],
+  pid: 29677,
+  stdout: null,
+  stderr: null
+}
+
+Node.js v24.10.0
+
+PASS test:i18n-ui
+PASS test:link-entry
+PASS test:safety
+PASS test:safety-net
+PASS test:safety-client
+PASS test:practice
+FAIL test:practice-client
+✘ [ERROR] No matching export in "host:react-native" for import "Platform"
+
+    ../src/training/featureFlag.ts:1:8:
+      1 │ import {Platform} from 'react-native';
+        ╵         ~~~~~~~~
+
+Error: Build failed with 1 error:
+../src/training/featureFlag.ts:1:8: ERROR: No matching export in "host:react-native" for import "Platform"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n/work/nham-nhanh/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:practice-screen
+PASS test:practice-history
+PASS test:server-package
+PASS test:practice-cache
+PASS test:practice-performance
+PASS test:account-session-client
+PASS test:connection-timing
+PASS test:practice-tracking-client
+PASS test:practice-tracking
+PASS test:training
+PASS test:training-net
+PASS test:training-fixtures
+PASS test:training-explanations
+PASS test:training-journey
+FAIL test:training-blitz
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingblitztest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/skills' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarytest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/skills'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-blitz-net
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingblitznettest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-tower-net
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/tower' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingtowernettest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/tower'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-tower
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/skills' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingtowertest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/skills'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-target
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/towerContent' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarytargettest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/engine/towerContent'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-evidence
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibraryevidencetest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-context
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarycontexttest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-context-net
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingLibrary' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarycontextnettest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingLibrary'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-policy
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarypolicytest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-policy-net
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarypolicynettest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine'
+}
+
+Node.js v24.10.0
+
+PASS test:training-library-policy-ui
+PASS test:training-connection-client
+PASS test:training-connection-net
+FAIL test:training-production
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingproductiontest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-history
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininghistorytest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training'
+}
+
+Node.js v24.10.0
+
+PASS test:training-feature-client
+FAIL test:training-operations
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingoperationtest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-operations-net
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/training/operationTypes' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingoperationnettest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/src/training/operationTypes'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-operation-retry
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingOperationsContent' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingoperationretrytest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingOperationsContent'
+}
+
+Node.js v24.10.0
+
+PASS test:training-operation-hub
+PASS test:training-operation-presentation
+FAIL test:training-operation-goals
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingOperationsContent' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingoperationgoaltest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingOperationsContent'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-operation-flow
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingOperations' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingoperationflowtest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingOperations'
+}
+
+Node.js v24.10.0
+
+PASS test:training-operation-review
+FAIL test:training-library-v2
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingLibrary' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibraryv2test.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingLibrary'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-logic-fixes
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarylogicfixtest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingEngine'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-batch
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibrarybatchtest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/training'
+}
+
+Node.js v24.10.0
+
+FAIL test:training-library-v2-net
+node:internal/modules/esm/resolve:274
+    throw new ERR_MODULE_NOT_FOUND(
+          ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingLibrary' imported from /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/traininglibraryv2nettest.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+    at moduleResolve (node:internal/modules/esm/resolve:864:10)
+    at defaultResolve (node:internal/modules/esm/resolve:990:11)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:757:20)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:734:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:317:38)
+    at #link (node:internal/modules/esm/module_job:208:49) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-b-20261027/server/trainingLibrary'
+}
+
+Node.js v24.10.0
+
+Các test chưa qua: test:delete-account, test:sprint-entry-client, test:tower-client, test:tower-screen-qa, test:copy, test:practice-client, test:training-blitz, test:training-library, test:training-blitz-net, test:training-tower-net, test:training-tower, test:training-library-target, test:training-library-evidence, test:training-library-context, test:training-library-context-net, test:training-library-policy, test:training-library-policy-net, test:training-production, test:training-history, test:training-operations, test:training-operations-net, test:training-operation-retry, test:training-operation-goals, test:training-operation-flow, test:training-library-v2, test:training-library-logic-fixes, test:training-library-batch, test:training-library-v2-net

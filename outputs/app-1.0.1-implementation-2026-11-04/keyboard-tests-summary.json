@@ -1,0 +1,744 @@
+{
+  "suites": 184,
+  "passed": 184,
+  "newFailures": 0,
+  "method": "full final run + individual reruns; timeouts under native build load retained in logs; final adapters/survey rerun after last UI change",
+  "results": {
+    "test": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:hardening": {
+      "pass": true,
+      "evidence": "keyboard-quiet-hardening.log"
+    },
+    "test:survival": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:accounts": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:recovery": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:feedback": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:skills": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:rating": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:research": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:analytics": {
+      "pass": true,
+      "evidence": "keyboard-final-rerun-analytics.log"
+    },
+    "test:input": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:input-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:guest": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:queue": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:survey": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:temple": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:password-reset": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:feel": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:engagement": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-history": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-results": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:report-performance": {
+      "pass": true,
+      "evidence": "keyboard-quiet-performance.log"
+    },
+    "test:activation": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:activation-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:manual-recovery": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:return-survey": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:mastery": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:questions": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:question-tickets": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:question-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:mastery-tracking": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:mastery-tracking-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:delete-account": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sprint-entry-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-audio": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-stability": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-pad": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-parity": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-effects": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-result-motion": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-ui-audit-fixes": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:throne-share-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-throne": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-session": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-session-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-tracking-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-persistence": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-combat": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-combat-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-feedback-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:duel-feedback": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-pairs": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-pairs-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:tower": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:tower-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:tower-tracking": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:tower-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:tower-report-v2": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:tower-report-performance": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:tower-screen-qa": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:pencil": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:i18n": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:language-account": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:copy": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:i18n-ui": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:app-links": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:link-entry": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:result-share": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:result-image-hook": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:analytics-consent": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:safety": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:safety-net": {
+      "pass": true,
+      "evidence": "keyboard-quiet-safety.log"
+    },
+    "test:safety-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:buffered-feedback": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:audio-preferences": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:music-recovery": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:account-session-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:connection-timing": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:survey-client": {
+      "pass": true,
+      "evidence": "keyboard-survey-retry.log"
+    },
+    "test:account-api-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-connection-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-entry-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-entry-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-entry-storage": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-practice-ui": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-practice-bridge": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-practice-screen": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-fixtures": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-explanations": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-journey": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-blitz": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-blitz-net": {
+      "pass": true,
+      "evidence": "keyboard-final-rerun-training-blitz-net.log"
+    },
+    "test:training-tower-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-tower": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-target": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-evidence": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-context": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-context-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-policy": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-policy-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-history": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operation-goals": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-v2": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-logic-fixes": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-batch": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-v2-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-production": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-practice-flow-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-practice-flow-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:native-practice-flow-nav": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-localization": {
+      "pass": true,
+      "evidence": "keyboard-final-rerun-practice-localization.log"
+    },
+    "test:training-library-journal": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-journal-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-input-crash": {
+      "pass": true,
+      "evidence": "keyboard-final-rerun-practice-input-crash.log"
+    },
+    "test:android-phase-a": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:game-background": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:android-audio-fallback": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:report-optimization": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:report-events": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sprint-result": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sprint-result-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:library-measure": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:library-measure-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:library-measure-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-screen": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-history": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:server-package": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-cache": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-performance": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:auth-feedback-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-tracking-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:practice-tracking": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-library-policy-ui": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-connection-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-connection-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:history-query-performance": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-feature-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operations": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operations-net": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operation-retry": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operation-hub": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operation-presentation": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operation-flow": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:training-operation-review": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:report-cache": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:report-cache-net": {
+      "pass": true,
+      "evidence": "keyboard-final-rerun-report-cache-net.log"
+    },
+    "test:report-cache-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sixseven-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sixseven-audio": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sixseven-visual": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:solo-result": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:solo-result-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sprint-leaderboard": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:sprint-leaderboard-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:escape": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:escape-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:auth-policy": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:auth-flow": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:auth-prompt": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:account-mail": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:homescreen": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:homescreen-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:homescreen-http": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:homescreen-guide": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:channel-tracking": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-invite-pair": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-invite-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:versus-invite-net": {
+      "pass": true,
+      "evidence": "keyboard-final-rerun-versus-invite-net.log"
+    },
+    "test:result-prompt-budget": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:app-1.0.1": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-lobby": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-copy": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:group-handoff": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:safari-note-client": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:ios-scenes": {
+      "pass": true,
+      "evidence": "keyboard-regression-final.log"
+    },
+    "test:keyboard-forms": {
+      "pass": true,
+      "evidence": "keyboard-contract.log"
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "snapshotAtVN": "2026-11-18T16:19:16.376000+07:00",
+  "lastReceivedAtVN": "2026-11-18T16:15:36.496000+07:00",
+  "missing": [],
+  "definition": "First play = first_input or hoc_hanh_start over full observed history; returned = same web visitor plays exactly VN date D0+30, and that date must be complete.",
+  "unit": "visitor/device, not unique people; web->app retention is not linked",
+  "eligibleThroughCohortVN": "2026-10-18",
+  "eligibleThroughReturnDateVN": "2026-11-17",
+  "qaIdentityCount": 209,
+  "excludedObservedVisitors": 116,
+  "web": {
+    "overall": {
+      "returned": 12,
+      "eligible": 3104,
+      "pct": 0.387
+    },
+    "cohorts": [
+      {
+        "cohort": "2026-10-09",
+        "d30_date": "2026-11-08",
+        "returned": 0,
+        "eligible": 7,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-10",
+        "d30_date": "2026-11-09",
+        "returned": 0,
+        "eligible": 19,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-11",
+        "d30_date": "2026-11-10",
+        "returned": 0,
+        "eligible": 2,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-12",
+        "d30_date": "2026-11-11",
+        "returned": 0,
+        "eligible": 1,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-13",
+        "d30_date": "2026-11-12",
+        "returned": 0,
+        "eligible": 17,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-14",
+        "d30_date": "2026-11-13",
+        "returned": 9,
+        "eligible": 2392,
+        "pct": 0.376
+      },
+      {
+        "cohort": "2026-10-15",
+        "d30_date": "2026-11-14",
+        "returned": 2,
+        "eligible": 368,
+        "pct": 0.543
+      },
+      {
+        "cohort": "2026-10-16",
+        "d30_date": "2026-11-15",
+        "returned": 1,
+        "eligible": 150,
+        "pct": 0.667
+      },
+      {
+        "cohort": "2026-10-17",
+        "d30_date": "2026-11-16",
+        "returned": 0,
+        "eligible": 106,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-18",
+        "d30_date": "2026-11-17",
+        "returned": 0,
+        "eligible": 42,
+        "pct": 0.0
+      }
+    ],
+    "notMaturePlayers": 14131,
+    "sameMatureCohorts": {
+      "D1": {
+        "returned": 326,
+        "eligible": 3104,
+        "pct": 10.503
+      },
+      "D7": {
+        "returned": 69,
+        "eligible": 3104,
+        "pct": 2.223
+      },
+      "D10": {
+        "returned": 35,
+        "eligible": 3104,
+        "pct": 1.128
+      },
+      "D30": {
+        "returned": 12,
+        "eligible": 3104,
+        "pct": 0.387
+      }
+    }
+  },
+  "historicalFirstInputOnly": {
+    "overall": {
+      "returned": 12,
+      "eligible": 3104,
+      "pct": 0.387
+    },
+    "cohorts": [
+      {
+        "cohort": "2026-10-09",
+        "d30_date": "2026-11-08",
+        "returned": 0,
+        "eligible": 7,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-10",
+        "d30_date": "2026-11-09",
+        "returned": 0,
+        "eligible": 19,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-11",
+        "d30_date": "2026-11-10",
+        "returned": 0,
+        "eligible": 2,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-12",
+        "d30_date": "2026-11-11",
+        "returned": 0,
+        "eligible": 1,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-13",
+        "d30_date": "2026-11-12",
+        "returned": 0,
+        "eligible": 17,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-14",
+        "d30_date": "2026-11-13",
+        "returned": 9,
+        "eligible": 2392,
+        "pct": 0.376
+      },
+      {
+        "cohort": "2026-10-15",
+        "d30_date": "2026-11-14",
+        "returned": 2,
+        "eligible": 368,
+        "pct": 0.543
+      },
+      {
+        "cohort": "2026-10-16",
+        "d30_date": "2026-11-15",
+        "returned": 1,
+        "eligible": 150,
+        "pct": 0.667
+      },
+      {
+        "cohort": "2026-10-17",
+        "d30_date": "2026-11-16",
+        "returned": 0,
+        "eligible": 106,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-18",
+        "d30_date": "2026-11-17",
+        "returned": 0,
+        "eligible": 42,
+        "pct": 0.0
+      }
+    ],
+    "notMaturePlayers": 14116,
+    "sameMatureCohorts": {
+      "D1": {
+        "returned": 326,
+        "eligible": 3104,
+        "pct": 10.503
+      },
+      "D7": {
+        "returned": 69,
+        "eligible": 3104,
+        "pct": 2.223
+      },
+      "D10": {
+        "returned": 35,
+        "eligible": 3104,
+        "pct": 1.128
+      },
+      "D30": {
+        "returned": 12,
+        "eligible": 3104,
+        "pct": 0.387
+      }
+    }
+  },
+  "limitations": [
+    "Only existing completed snapshot is used; no pull/export started.",
+    "App migrations, reset IDs, browser switches and lost telemetry can make web return unobserved.",
+    "Only exact day 30 is measured; non-return on D30 is not permanent churn.",
+    "Some unflagged internal/test devices may remain."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "reviewed_at_vn": "2026-11-17T23:34:52.096390+07:00",
+  "page_count": 4,
+  "page_sizes_pt": [
+    [
+      595.2756,
+      841.8898
+    ],
+    [
+      595.2756,
+      841.8898
+    ],
+    [
+      595.2756,
+      841.8898
+    ],
+    [
+      595.2756,
+      841.8898
+    ]
+  ],
+  "pdf_bytes": 4044695,
+  "pdf_md5": "5e70744c5b6b8daabf70d67648a05b8e",
+  "pdf_sha256": "54e1ed6153a0b25c133de37a3660a4623b38eb2ee5e0d37331a4a4aafb8e25b1",
+  "notes_characters": 2250,
+  "whats_new_characters": {
+    "vi": 548,
+    "en-US": 614
+  },
+  "bookmarks_top_level": 4,
+  "source_hashes_verified": true,
+  "app_head": "ffddb89a494843d3266a9309e76943c92f44bc8c",
+  "app_working_tree": "",
+  "visual_review": {
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "result": "Inspected rendered PNGs; no text clipping, overlapping text or broken Vietnamese glyphs. Opponent/board names masked; no staging banner in screenshots. Images are earlier QA, not binary-40 captures."
+  },
+  "limits": [
+    "No build-40 binary/device test in this task",
+    "Demo sign-in not attempted",
+    "No App Store Connect access or changes"
+  ],
+  "render": {
+    "tool": "pdftoppm",
+    "max_dimension_px": 1350,
+    "pages": [
+      {
+        "file": "page-1.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "3d14f73769d7ba51eb983a23cbfc17cac213323285e7cb41ad16b19717f034ca"
+      },
+      {
+        "file": "page-2.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "1f6cfb32a85d670a5f81fcc52a4206fbe4dd8cecf575696e141f58a664d09f36"
+      },
+      {
+        "file": "page-3.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "01e3e61ca5db80761c7e158c3fa4e0c534bb0ba6ca52c51fe80b956fc16f124f"
+      },
+      {
+        "file": "page-4.png",
+        "dimensions_px": [
+          955,
+          1350
+        ],
+        "sha256": "1253a795c0916256206713b6501e773d49953f8fe11bb995f19eeb51042a9c63"
+      }
+    ]
+  }
+}

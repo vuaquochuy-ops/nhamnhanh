@@ -1,0 +1,14 @@
+(node:72651) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"event":"account_request","requestId":"s67fe1d12bcff139f","at":1793808178171,"status":200,"outcome":"finished","totalMs":0.24,"stages":{"session":0.05,"preferences":0.03,"records":0.06,"rating":0.01,"serialize":0}}
+{"event":"account_request","requestId":"sf9af8ad02fc42a9a","at":1793808178171,"status":200,"outcome":"finished","totalMs":0.22,"stages":{"session":0.05,"preferences":0.04,"records":0.07,"rating":0.01,"serialize":0.01}}
+{"event":"account_request","requestId":"s0cb695c5142b084f","at":1793808178171,"status":200,"outcome":"finished","totalMs":0.16,"stages":{"session":0.04,"preferences":0.03,"records":0.05,"rating":0.01,"serialize":0}}
+{"event":"account_request","requestId":"s44f879dae1562566","at":1793808178171,"status":200,"outcome":"finished","totalMs":0.16,"stages":{"session":0.03,"preferences":0.02,"records":0.05,"rating":0.01,"serialize":0}}
+Handoff login failed; progress was preserved.
+PASS escape login HTTP matrix: fresh cookie/me/source, destination guest claim, same/other account, one-use, ten-minute boundary, logout/password reset, isolated DB error
+{"event":"account_request","requestId":"sab94993a8c56b8f4","at":1793808778171,"status":200,"outcome":"finished","totalMs":0.21,"stages":{"session":0.05,"preferences":0.04,"records":0.06,"rating":0.01,"serialize":0.01}}
+{"event":"account_request","requestId":"sbdc8cd0531619480","at":1793808778171,"status":200,"outcome":"finished","totalMs":0.15,"stages":{"session":0.03,"preferences":0.03,"records":0.05,"rating":0.01,"serialize":0}}
+{"event":"account_request","requestId":"sd47c5f6d6e76ef3a","at":1793808778171,"status":200,"outcome":"finished","totalMs":0.17,"stages":{"session":0.03,"preferences":0.03,"records":0.06,"rating":0.01,"serialize":0}}
+Handoff login failed; progress was preserved.
+PASS homescreen login HTTP matrix: fresh cookie/me/source, destination guest claim, same/other account, one-use, ten-minute boundary, logout/password reset, isolated DB error, refresh renewal/logout clearing
+PASS homescreen HTTP: same guest via new cookie, stronger tier preserved, new tickets use canonical owner, one-use/independent codes/owner-only refresh, manifest/query/no redirect, tracking whitelist, R6 username hint plus fresh login within ten minutes

@@ -1,0 +1,24 @@
+{
+  "snapshotAtVN": "2026-11-18T16:19:16.376000+07:00",
+  "lastReceivedAtVN": "2026-11-18T16:15:36.496000+07:00",
+  "unit": "visitor/device, first-invite day; first error; join_ok anywhere that day, not necessarily same room",
+  "no_join_ok": {
+    "full:other_person": 25,
+    "not_found:host_left": 13,
+    "expired:host_timeout": 1,
+    "not_found:host_timeout": 4,
+    "not_found:unknown": 11
+  },
+  "with_join_ok": {
+    "not_found:host_left": 22,
+    "not_found:host_timeout": 6,
+    "not_found:unknown": 8,
+    "full:None": 1,
+    "not_found:match_end": 4,
+    "full:other_person": 12,
+    "not_found:None": 1,
+    "full:same_browser": 2
+  },
+  "no_join_ok_total": 54,
+  "with_join_ok_total": 56
+}

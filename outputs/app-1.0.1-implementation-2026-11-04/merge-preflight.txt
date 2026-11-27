@@ -1,0 +1,331 @@
+d8c56c2eb09f4ebe3b6ffb9dffac7ab27061883c
+.gitignore
+App.tsx
+CLAUDE.md
+app.json
+docs/APP_STORE.md
+docs/VERSUS_CONNECTION.md
+index.ts
+public/privacy.en.html
+public/privacy.html
+scripts/localization-copy.cjs
+scripts/practice-copy-inventory.cjs
+server/accounts.ts
+server/accountsessionclienttest.cjs
+server/activationclienttest.cjs
+server/audiopreferencetest.cjs
+server/deleteAccount.ts
+server/groupconnectionclienttest.cjs
+server/grouptrackingclienttest.cjs
+server/i18ntest.cjs
+server/index.ts
+server/localizationLegacyMock.cjs
+server/localizationuitest.cjs
+server/masterytrackingclienttest.cjs
+server/nativeclienttest.cjs
+server/package.json
+server/practiceHistory.ts
+server/practicelocalizationtest.cjs
+server/recovery.ts
+server/research.ts
+server/researchAdmin.ts
+server/safety.ts
+server/safetytest.ts
+server/sprintentryclienttest.cjs
+server/survey.ts
+server/surveyclienttest.cjs
+server/towerclienttest.cjs
+server/towerscreenqatest.cjs
+server/training.ts
+server/trainingEngine.ts
+server/trainingExtended.ts
+server/trainingHistory.ts
+server/trainingLibrary.ts
+server/trainingOperations.ts
+server/trainingjournalclienttest.cjs
+server/traininglibrarytest.ts
+server/traininglibraryv2nettest.ts
+server/trainingnettest.ts
+server/trainingtest.ts
+server/versusclienttest.cjs
+server/versusentryclienttest.cjs
+server/versusentrynettest.ts
+src/account/AccountProvider.tsx
+src/account/api.ts
+src/account/sprintMastery.ts
+src/account/track.ts
+src/audio/music.ts
+src/audio/preferences.ts
+src/audio/sounds.ts
+src/audio/useAudioSettings.ts
+src/components/AudioToggle.tsx
+src/components/ForgotPasswordForm.tsx
+src/components/ManualRecoveryForm.tsx
+src/components/NumPad.tsx
+src/components/QuestionBoard.tsx
+src/components/RecordSlam.tsx
+src/components/ResearchCard.tsx
+src/components/ReturnSurvey.tsx
+src/components/VersusResultHero.tsx
+src/components/VersusResultParts.tsx
+src/components/layout.tsx
+src/engine/engagement.ts
+src/engine/publicName.ts
+src/engine/useGame.ts
+src/group/GroupResults.tsx
+src/i18n/core.ts
+src/i18n/en.json
+src/net/protocol.ts
+src/net/useVersus.ts
+src/net/versusEntrySession.ts
+src/safety/PlayerSafety.tsx
+src/screens/AccountScreen.tsx
+src/screens/DesktopGame.tsx
+src/screens/DesktopMenu.tsx
+src/screens/GameScreen.tsx
+src/screens/GroupScreen.tsx
+src/screens/LeaderboardScreen.tsx
+src/screens/MenuScreen.tsx
+src/screens/ResultScreen.tsx
+src/screens/versus/CombatGame.tsx
+src/screens/versus/CombatHealthBackground.tsx
+src/screens/versus/LobbyView.tsx
+src/screens/versus/RoomView.tsx
+src/screens/versus/VersusFlow.tsx
+src/share/shareCard.ts
+src/training/featureFlag.ts
+src/training/library/App.jsx
+src/training/library/backend.jsx
+src/training/library/celebrate.jsx
+src/training/library/connection.js
+src/training/library/motion.js
+src/training/library/scoped.css
+src/training/library/styles.css
+src/training/localized/en.json
+src/training/types.ts
+
+Auto-merging .gitignore
+CONFLICT (content): Merge conflict in .gitignore
+Auto-merging App.tsx
+CONFLICT (content): Merge conflict in App.tsx
+Auto-merging CLAUDE.md
+CONFLICT (content): Merge conflict in CLAUDE.md
+Auto-merging app.json
+CONFLICT (content): Merge conflict in app.json
+Auto-merging docs/APP_STORE.md
+CONFLICT (content): Merge conflict in docs/APP_STORE.md
+Auto-merging docs/VERSUS_CONNECTION.md
+CONFLICT (add/add): Merge conflict in docs/VERSUS_CONNECTION.md
+Auto-merging index.ts
+CONFLICT (content): Merge conflict in index.ts
+Auto-merging package-lock.json
+Auto-merging package.json
+Auto-merging public/privacy.en.html
+CONFLICT (add/add): Merge conflict in public/privacy.en.html
+Auto-merging public/privacy.html
+CONFLICT (content): Merge conflict in public/privacy.html
+Auto-merging scripts/localization-copy.cjs
+CONFLICT (add/add): Merge conflict in scripts/localization-copy.cjs
+Auto-merging scripts/practice-copy-inventory.cjs
+CONFLICT (add/add): Merge conflict in scripts/practice-copy-inventory.cjs
+Auto-merging scripts/test-all.py
+Auto-merging server/accounts.ts
+CONFLICT (content): Merge conflict in server/accounts.ts
+Auto-merging server/accountsessionclienttest.cjs
+CONFLICT (add/add): Merge conflict in server/accountsessionclienttest.cjs
+Auto-merging server/activationclienttest.cjs
+CONFLICT (content): Merge conflict in server/activationclienttest.cjs
+Auto-merging server/audiopreferencetest.cjs
+CONFLICT (add/add): Merge conflict in server/audiopreferencetest.cjs
+Auto-merging server/deleteAccount.ts
+CONFLICT (content): Merge conflict in server/deleteAccount.ts
+Auto-merging server/groupconnectionclienttest.cjs
+CONFLICT (add/add): Merge conflict in server/groupconnectionclienttest.cjs
+Auto-merging server/grouptrackingclienttest.cjs
+CONFLICT (content): Merge conflict in server/grouptrackingclienttest.cjs
+Auto-merging server/i18ntest.cjs
+CONFLICT (add/add): Merge conflict in server/i18ntest.cjs
+Auto-merging server/index.ts
+CONFLICT (content): Merge conflict in server/index.ts
+Auto-merging server/localizationLegacyMock.cjs
+CONFLICT (add/add): Merge conflict in server/localizationLegacyMock.cjs
+Auto-merging server/localizationuitest.cjs
+CONFLICT (add/add): Merge conflict in server/localizationuitest.cjs
+Auto-merging server/masterytrackingclienttest.cjs
+CONFLICT (content): Merge conflict in server/masterytrackingclienttest.cjs
+Auto-merging server/nativeaudiotest.cjs
+Auto-merging server/nativeclienttest.cjs
+CONFLICT (content): Merge conflict in server/nativeclienttest.cjs
+Auto-merging server/package.json
+CONFLICT (content): Merge conflict in server/package.json
+Auto-merging server/practiceHistory.ts
+CONFLICT (add/add): Merge conflict in server/practiceHistory.ts
+Auto-merging server/practicelocalizationtest.cjs
+CONFLICT (add/add): Merge conflict in server/practicelocalizationtest.cjs
+Auto-merging server/recovery.ts
+CONFLICT (content): Merge conflict in server/recovery.ts
+Auto-merging server/recoverytest.ts
+Auto-merging server/research.ts
+CONFLICT (content): Merge conflict in server/research.ts
+Auto-merging server/researchAdmin.ts
+CONFLICT (content): Merge conflict in server/researchAdmin.ts
+Auto-merging server/runStorage.ts
+Auto-merging server/safety.ts
+CONFLICT (add/add): Merge conflict in server/safety.ts
+Auto-merging server/safetytest.ts
+CONFLICT (add/add): Merge conflict in server/safetytest.ts
+Auto-merging server/sprintentryclienttest.cjs
+CONFLICT (content): Merge conflict in server/sprintentryclienttest.cjs
+Auto-merging server/survey.ts
+CONFLICT (content): Merge conflict in server/survey.ts
+Auto-merging server/surveyclienttest.cjs
+CONFLICT (add/add): Merge conflict in server/surveyclienttest.cjs
+Auto-merging server/surveytest.ts
+Auto-merging server/towerclienttest.cjs
+CONFLICT (content): Merge conflict in server/towerclienttest.cjs
+Auto-merging server/towerscreenqatest.cjs
+CONFLICT (content): Merge conflict in server/towerscreenqatest.cjs
+Auto-merging server/training.ts
+CONFLICT (add/add): Merge conflict in server/training.ts
+Auto-merging server/trainingEngine.ts
+CONFLICT (add/add): Merge conflict in server/trainingEngine.ts
+Auto-merging server/trainingExtended.ts
+CONFLICT (add/add): Merge conflict in server/trainingExtended.ts
+Auto-merging server/trainingHistory.ts
+CONFLICT (add/add): Merge conflict in server/trainingHistory.ts
+Auto-merging server/trainingLibrary.ts
+CONFLICT (add/add): Merge conflict in server/trainingLibrary.ts
+Auto-merging server/trainingOperations.ts
+CONFLICT (add/add): Merge conflict in server/trainingOperations.ts
+Auto-merging server/trainingjournalclienttest.cjs
+CONFLICT (add/add): Merge conflict in server/trainingjournalclienttest.cjs
+Auto-merging server/traininglibrarytest.ts
+CONFLICT (add/add): Merge conflict in server/traininglibrarytest.ts
+Auto-merging server/traininglibraryv2nettest.ts
+CONFLICT (add/add): Merge conflict in server/traininglibraryv2nettest.ts
+Auto-merging server/trainingnettest.ts
+CONFLICT (add/add): Merge conflict in server/trainingnettest.ts
+Auto-merging server/trainingtest.ts
+CONFLICT (add/add): Merge conflict in server/trainingtest.ts
+Auto-merging server/versusclienttest.cjs
+CONFLICT (content): Merge conflict in server/versusclienttest.cjs
+Auto-merging server/versusentryclienttest.cjs
+CONFLICT (add/add): Merge conflict in server/versusentryclienttest.cjs
+Auto-merging server/versusentrynettest.ts
+CONFLICT (add/add): Merge conflict in server/versusentrynettest.ts
+Auto-merging src/account/AccountProvider.tsx
+CONFLICT (content): Merge conflict in src/account/AccountProvider.tsx
+Auto-merging src/account/api.ts
+CONFLICT (content): Merge conflict in src/account/api.ts
+Auto-merging src/account/sprintMastery.ts
+CONFLICT (content): Merge conflict in src/account/sprintMastery.ts
+Auto-merging src/account/track.ts
+CONFLICT (content): Merge conflict in src/account/track.ts
+Auto-merging src/audio/music.ts
+CONFLICT (content): Merge conflict in src/audio/music.ts
+Auto-merging src/audio/preferences.ts
+CONFLICT (add/add): Merge conflict in src/audio/preferences.ts
+Auto-merging src/audio/sounds.ts
+CONFLICT (content): Merge conflict in src/audio/sounds.ts
+Auto-merging src/audio/useAudioSettings.ts
+CONFLICT (add/add): Merge conflict in src/audio/useAudioSettings.ts
+Auto-merging src/components/AudioToggle.tsx
+CONFLICT (content): Merge conflict in src/components/AudioToggle.tsx
+Auto-merging src/components/ComboFeedback.tsx
+Auto-merging src/components/ForgotPasswordForm.tsx
+CONFLICT (content): Merge conflict in src/components/ForgotPasswordForm.tsx
+Auto-merging src/components/GridPaper.tsx
+Auto-merging src/components/GroundSmash.tsx
+Auto-merging src/components/HeatBackground.tsx
+Auto-merging src/components/ManualRecoveryForm.tsx
+CONFLICT (content): Merge conflict in src/components/ManualRecoveryForm.tsx
+Auto-merging src/components/NumPad.tsx
+CONFLICT (content): Merge conflict in src/components/NumPad.tsx
+Auto-merging src/components/QuestionBoard.tsx
+CONFLICT (content): Merge conflict in src/components/QuestionBoard.tsx
+Auto-merging src/components/RecordSlam.tsx
+CONFLICT (content): Merge conflict in src/components/RecordSlam.tsx
+Auto-merging src/components/ResearchCard.tsx
+CONFLICT (content): Merge conflict in src/components/ResearchCard.tsx
+Auto-merging src/components/ReturnSurvey.tsx
+CONFLICT (content): Merge conflict in src/components/ReturnSurvey.tsx
+Auto-merging src/components/SpeedBar.tsx
+Auto-merging src/components/SprintMasterySummary.tsx
+Auto-merging src/components/VersusResultHero.tsx
+CONFLICT (content): Merge conflict in src/components/VersusResultHero.tsx
+Auto-merging src/components/VersusResultParts.tsx
+CONFLICT (add/add): Merge conflict in src/components/VersusResultParts.tsx
+Auto-merging src/components/layout.tsx
+CONFLICT (content): Merge conflict in src/components/layout.tsx
+Auto-merging src/components/live.tsx
+Auto-merging src/components/useWebMotion.tsx
+Auto-merging src/engine/engagement.ts
+CONFLICT (content): Merge conflict in src/engine/engagement.ts
+Auto-merging src/engine/publicName.ts
+CONFLICT (add/add): Merge conflict in src/engine/publicName.ts
+Auto-merging src/engine/survey.ts
+Auto-merging src/engine/useGame.ts
+CONFLICT (content): Merge conflict in src/engine/useGame.ts
+Auto-merging src/group/GroupResults.tsx
+CONFLICT (content): Merge conflict in src/group/GroupResults.tsx
+Auto-merging src/i18n/core.ts
+CONFLICT (add/add): Merge conflict in src/i18n/core.ts
+Auto-merging src/i18n/en.json
+CONFLICT (add/add): Merge conflict in src/i18n/en.json
+Auto-merging src/net/protocol.ts
+CONFLICT (content): Merge conflict in src/net/protocol.ts
+Auto-merging src/net/useVersus.ts
+CONFLICT (content): Merge conflict in src/net/useVersus.ts
+Auto-merging src/net/versusEntrySession.ts
+CONFLICT (add/add): Merge conflict in src/net/versusEntrySession.ts
+Auto-merging src/safety/PlayerSafety.tsx
+CONFLICT (add/add): Merge conflict in src/safety/PlayerSafety.tsx
+Auto-merging src/screens/AccountScreen.tsx
+CONFLICT (content): Merge conflict in src/screens/AccountScreen.tsx
+Auto-merging src/screens/DesktopGame.tsx
+CONFLICT (content): Merge conflict in src/screens/DesktopGame.tsx
+Auto-merging src/screens/DesktopMenu.tsx
+CONFLICT (content): Merge conflict in src/screens/DesktopMenu.tsx
+Auto-merging src/screens/GameScreen.tsx
+CONFLICT (content): Merge conflict in src/screens/GameScreen.tsx
+Auto-merging src/screens/GroupScreen.tsx
+CONFLICT (content): Merge conflict in src/screens/GroupScreen.tsx
+Auto-merging src/screens/LeaderboardScreen.tsx
+CONFLICT (content): Merge conflict in src/screens/LeaderboardScreen.tsx
+Auto-merging src/screens/MenuScreen.tsx
+CONFLICT (content): Merge conflict in src/screens/MenuScreen.tsx
+Auto-merging src/screens/ResultScreen.tsx
+CONFLICT (content): Merge conflict in src/screens/ResultScreen.tsx
+Auto-merging src/screens/versus/CombatGame.tsx
+CONFLICT (content): Merge conflict in src/screens/versus/CombatGame.tsx
+Auto-merging src/screens/versus/CombatHealthBackground.tsx
+CONFLICT (content): Merge conflict in src/screens/versus/CombatHealthBackground.tsx
+Auto-merging src/screens/versus/LobbyView.tsx
+CONFLICT (content): Merge conflict in src/screens/versus/LobbyView.tsx
+Auto-merging src/screens/versus/RoomView.tsx
+CONFLICT (content): Merge conflict in src/screens/versus/RoomView.tsx
+Auto-merging src/screens/versus/VersusFlow.tsx
+CONFLICT (content): Merge conflict in src/screens/versus/VersusFlow.tsx
+Auto-merging src/share/shareCard.ts
+CONFLICT (content): Merge conflict in src/share/shareCard.ts
+Auto-merging src/training/featureFlag.ts
+CONFLICT (add/add): Merge conflict in src/training/featureFlag.ts
+Auto-merging src/training/library/App.jsx
+CONFLICT (add/add): Merge conflict in src/training/library/App.jsx
+Auto-merging src/training/library/backend.jsx
+CONFLICT (add/add): Merge conflict in src/training/library/backend.jsx
+Auto-merging src/training/library/celebrate.jsx
+CONFLICT (add/add): Merge conflict in src/training/library/celebrate.jsx
+Auto-merging src/training/library/connection.js
+CONFLICT (add/add): Merge conflict in src/training/library/connection.js
+Auto-merging src/training/library/motion.js
+CONFLICT (add/add): Merge conflict in src/training/library/motion.js
+Auto-merging src/training/library/scoped.css
+CONFLICT (add/add): Merge conflict in src/training/library/scoped.css
+Auto-merging src/training/library/styles.css
+CONFLICT (add/add): Merge conflict in src/training/library/styles.css
+Auto-merging src/training/localized/en.json
+CONFLICT (add/add): Merge conflict in src/training/localized/en.json
+Auto-merging src/training/types.ts
+CONFLICT (add/add): Merge conflict in src/training/types.ts
+Auto-merging vercel.json

@@ -1,0 +1,71 @@
+{
+  "snapshotAt": 1793722008068,
+  "events": 2038942,
+  "ms": 102225.712916,
+  "steps": [
+    {
+      "part": "overview",
+      "prepareMs": 25704.923708,
+      "runMs": 293.06016699999964,
+      "elapsedMs": 25997.983874999998
+    },
+    {
+      "part": "retention",
+      "prepareMs": 0.8517910000009579,
+      "runMs": 734.6095000000023,
+      "elapsedMs": 26733.445166
+    },
+    {
+      "part": "versus",
+      "prepareMs": 0.13837499999863212,
+      "runMs": 2717.60325,
+      "elapsedMs": 29451.186791
+    },
+    {
+      "part": "tower",
+      "prepareMs": 0.10749999999825377,
+      "runMs": 2239.607667,
+      "elapsedMs": 31690.901958
+    },
+    {
+      "part": "mastery",
+      "prepareMs": 0.1514580000002752,
+      "runMs": 15092.678875000001,
+      "elapsedMs": 46783.732291
+    },
+    {
+      "part": "engagement",
+      "prepareMs": 0.140625,
+      "runMs": 34067.8395,
+      "elapsedMs": 80851.71241600001
+    },
+    {
+      "part": "practice",
+      "prepareMs": 2.068833999990602,
+      "runMs": 8330.572958000004,
+      "elapsedMs": 89184.354208
+    },
+    {
+      "part": "feel",
+      "prepareMs": 0.133125000007567,
+      "runMs": 12472.921957999992,
+      "elapsedMs": 101657.409291
+    },
+    {
+      "part": "channels",
+      "prepareMs": 0.9275840000045719,
+      "runMs": 497.40941599999496,
+      "elapsedMs": 102155.746291
+    },
+    {
+      "part": "details",
+      "prepareMs": 0.1047919999982696,
+      "runMs": 46.58162500000617,
+      "elapsedMs": 102202.43270800001
+    }
+  ],
+  "bytes": 7718053,
+  "sha256": "35df79e6a61de3093a2f8d7d93b4b8d4652fefa244a5acac7b815830778038d0",
+  "rss": 2020409344,
+  "heap": 1159011696
+}

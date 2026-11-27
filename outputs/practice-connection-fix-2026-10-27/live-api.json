@@ -1,0 +1,74 @@
+{
+  "timeUtc": "2026-10-26T18:00:25.205Z",
+  "status": "PASS",
+  "base": "https://nham-nhanh.vercel.app",
+  "requests": 9,
+  "rows": [
+    {
+      "operation": "training?hub=1&view=library-v2",
+      "status": 200,
+      "headersMs": 1118.9,
+      "totalMs": 1125.1,
+      "decodedBytes": 261,
+      "serverTiming": "session;dur=0.08, auth;dur=0.18, body;dur=0.06, history;dur=36.52, state;dur=0.42, selection;dur=438.97, serialize;dur=0.1, total;dur=476.36",
+      "requestIdPresent": true
+    },
+    {
+      "operation": "training?hub=1",
+      "status": 200,
+      "headersMs": 909.9,
+      "totalMs": 2101,
+      "decodedBytes": 284476,
+      "serverTiming": "session;dur=0.07, auth;dur=0.22, body;dur=0.05, history;dur=0.15, state;dur=0.05, selection;dur=412.65, serialize;dur=3.13, total;dur=416.35",
+      "requestIdPresent": true
+    },
+    {
+      "operation": "OPEN",
+      "status": 200,
+      "headersMs": 501.3,
+      "totalMs": 503,
+      "decodedBytes": 749,
+      "serverTiming": "session;dur=0.07, auth;dur=0.29, body;dur=0.23, history;dur=0.02, state;dur=0.14, command;dur=0.62, serialize;dur=8.56, total;dur=9.95",
+      "requestIdPresent": true
+    },
+    {
+      "operation": "OPEN",
+      "status": 200,
+      "headersMs": 522.6,
+      "totalMs": 523.9,
+      "decodedBytes": 749,
+      "serverTiming": "session;dur=0.06, auth;dur=0.23, body;dur=0.21, history;dur=0.01, serialize;dur=0.14, total;dur=0.68",
+      "requestIdPresent": true
+    },
+    {
+      "operation": "START",
+      "status": 200,
+      "headersMs": 521.9,
+      "totalMs": 523,
+      "decodedBytes": 851,
+      "serverTiming": "session;dur=0.08, auth;dur=0.21, body;dur=0.28, history;dur=0.01, state;dur=0.14, command;dur=0.34, serialize;dur=6.76, total;dur=7.90",
+      "requestIdPresent": true
+    },
+    {
+      "operation": "START",
+      "status": 200,
+      "headersMs": 525.7,
+      "totalMs": 528.5,
+      "decodedBytes": 851,
+      "serverTiming": "session;dur=0.08, auth;dur=0.25, body;dur=0.27, history;dur=0.02, serialize;dur=0.15, total;dur=0.79",
+      "requestIdPresent": true
+    }
+  ],
+  "checks": [
+    "compact production hub",
+    "legacy contract preserved",
+    "training phase timings/correlation",
+    "OPEN and START idempotent replay",
+    "guided example starts",
+    "new guest isolation",
+    "no inferred Master",
+    "fixture closed",
+    "health ready"
+  ],
+  "scope": "fresh synthetic guests only; no player account access or ranked results; fault injection tested on disposable local server"
+}

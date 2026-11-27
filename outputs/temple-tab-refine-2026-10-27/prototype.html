@@ -1,0 +1,235 @@
+<title>Ngôi đền Nhẩm Nhanh</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Bố cục: khung iPhone bên trái giữ nguyên bố cục đền đêm hiện tại, chỉ sửa 4 điểm; bảng điều khiển bên phải. Đền là giao diện tối cố ý. */
+:root{
+  --night:#090F20;--surface:#121D32;--edge:#384560;--line:#303A4D;--gold:#E6C887;--parch:#F0E7D2;--text:#E7E5E0;--muted:#A8B3C7;--stone:#A7B4C8;
+  --tabOn:#DED0AC;--sprint:#439CFF;--blitz:#F04F48;--zen:#956AFF;--nq:#E6C887;--hl:#FFE45C;--ink:#1C2A4A;--warn:#FFB5AE;
+  --page:#E3E9F1;--panelInk:#1C2A4A;--panelSoft:#5B6B8C;--white:#FFFFFF;
+  --font:-apple-system,"SF Pro Text","SF Pro Display",system-ui,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--page);color:var(--panelInk);font-family:var(--font);padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.stage{display:flex;gap:32px;justify-content:center;align-items:flex-start;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.phone{width:390px;max-width:100%;height:844px;border:2px solid var(--panelInk);border-radius:44px;background:var(--night);color:var(--text);position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--panelInk)}
+.phone.short{height:667px;border-radius:28px}
+.status{height:47px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 30px;font-size:15px;font-weight:600;color:var(--text)}
+.short .status{height:22px;font-size:12px;padding:0 18px}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;position:relative}
+.scroll::-webkit-scrollbar{display:none}
+.content{padding:0 18px 22px;display:flex;flex-direction:column;gap:12px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.eyebrow{font-size:10px;letter-spacing:1.7px;color:var(--gold)}
+.icons{display:flex}
+.icon{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:18px}
+.title{font-family:Georgia,"Times New Roman",serif;font-size:30px;line-height:37px;text-align:center;color:var(--parch);margin:0}
+.subtitle{font-size:12px;color:var(--muted);text-align:center;margin:-5px 0 6px}
+
+/* 1 · tab chế độ: thứ tự như home, chữ lớn hơn, màu chế độ */
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tab{min-height:48px;border:1.5px solid #35415A;border-radius:14px;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:14px;font-weight:700;color:var(--muted)}
+.tab i{width:18px;height:4px;border-radius:2px;background:var(--c)}
+.tab.on{background:var(--c);border-color:var(--c);color:#fff}
+.tab.on i{background:#fff}
+.tab.nq.on{color:var(--ink)}.tab.nq.on i{background:var(--ink)}
+.subtabs{display:flex;gap:10px}
+.subtab{flex:1;min-height:44px;border-bottom:2px solid transparent;font-size:13px;font-weight:600;color:var(--muted);text-align:center}
+.subtab.on{border-color:var(--gold);color:var(--gold)}
+.scope{font-size:12px;line-height:18px;color:var(--muted);text-align:center}
+
+/* bục */
+.temple{width:100%;height:auto;display:block}
+.self{padding:16px;border-radius:18px;background:var(--surface);border:1px solid var(--edge);display:flex;flex-direction:column;gap:10px}
+.selfv{font-size:32px;font-weight:800;color:var(--parch);font-variant-numeric:tabular-nums}
+.note{font-size:12px;line-height:18px;color:var(--muted)}
+.btn{min-height:52px;border-radius:14px;border:1.5px solid var(--ink);box-shadow:0 3px 0 #000;background:var(--hl);color:var(--ink);font-size:17px;font-weight:800;text-align:center;width:100%}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #000}
+.link{min-height:44px;font-size:13px;color:var(--gold);font-weight:600;display:flex;align-items:center}
+
+/* 3 · khoảng cách tới người kế trên */
+.chase{display:flex;flex-direction:column;gap:6px;padding:10px 12px;border-radius:12px;background:#E6C88712;border:1px solid #B49B5D66}
+.chase .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.chase b{font-size:20px;font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.chase .who{font-size:13px;color:var(--text)}
+.lane{position:relative;height:26px}
+.lane .rail{position:absolute;left:0;right:0;top:12px;height:4px;border-radius:2px;background:var(--line)}
+.lane .fill{position:absolute;left:0;top:12px;height:4px;border-radius:2px;background:var(--gold)}
+.lane .me,.lane .them{position:absolute;top:2px;transform:translateX(-50%);width:22px;height:22px;border-radius:11px;font-size:10px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.lane .me{background:var(--hl);color:var(--ink);border:1.5px solid var(--ink)}
+.lane .them{background:var(--surface);color:var(--text);border:1.5px solid var(--stone)}
+.section{font-size:11px;letter-spacing:1.5px;color:var(--muted);margin-top:5px}
+.row{display:flex;align-items:center;gap:9px;min-height:52px;padding:10px;border-bottom:1px solid var(--line)}
+.row.me{border:1px solid #B49B5D88;background:#E6C88710;border-radius:10px}
+.row.next{background:#ffffff08}
+.rank{font-size:12px;color:var(--muted);min-width:28px}
+.person{font-size:14px;line-height:19px;color:var(--text);flex:1}
+.person small{display:block;font-size:11px;color:var(--muted)}
+.value{font-size:13px;color:var(--text);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 2 · thẻ ghim đáy khi thẻ bạn cuộn khỏi màn */
+.pin{flex:none;border-top:1px solid var(--edge);background:var(--surface);padding:10px 14px 12px;display:flex;align-items:center;gap:10px;transform:translateY(100%);transition:transform .2s;position:absolute;left:0;right:0;bottom:0;z-index:3}
+.pin.show{transform:none}
+.pin .who{flex:1;min-width:0}
+.pin .who b{font-size:18px;font-weight:900;color:var(--parch);font-variant-numeric:tabular-nums}
+.pin .who span{display:block;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pin .btn{width:auto;padding:0 14px;min-height:44px;font-size:15px;flex:none}
+.tabsbar{flex:none;border-top:1.5px solid #2B374E;background:var(--night);display:flex;padding:6px 0 26px;position:relative;z-index:4}
+.short .tabsbar{padding-bottom:6px}
+.tb{flex:1;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;color:var(--muted)}
+.tb.on{color:var(--gold);font-weight:800}
+.tb .ti{border-radius:9px;padding:3px 10px;display:flex}.tb.on .ti{background:var(--gold);color:var(--ink)}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.screen{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
+
+/* 4 · sheet ⓘ gom chú thích */
+.overlay{position:absolute;inset:0;background:#00000088;display:flex;align-items:flex-end;z-index:9;animation:fade .2s}
+@keyframes fade{from{opacity:0}}
+.sheet{width:100%;max-height:85%;overflow:auto;background:var(--surface);border-top:1px solid var(--edge);border-radius:20px 20px 0 0;padding:12px 18px 26px;display:flex;flex-direction:column;gap:12px;animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(60px)}}
+.handle{width:36px;height:4px;border-radius:4px;background:var(--edge);align-self:center}
+.sheet h3{font-family:Georgia,serif;font-size:22px;font-weight:400;color:var(--parch);margin:0}
+.facts{display:flex;flex-direction:column;gap:0;margin:0;padding:0;list-style:none}
+.facts li{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:19px;color:var(--text)}
+.facts li small{display:block;color:var(--muted);font-size:12px}
+.facts li.warn{color:var(--warn)}
+.vers{display:flex;gap:6px;flex-wrap:wrap}
+.vers button{min-height:36px;padding:0 12px;border:1px solid #35415A;border-radius:10px;font-size:13px;color:var(--muted)}
+.vers button.on{background:var(--tabOn);color:#1A2539;border-color:var(--tabOn)}
+.badge{display:inline-block;min-width:16px;height:16px;border-radius:8px;background:var(--warn);color:var(--night);font-size:10px;font-weight:900;line-height:16px;text-align:center;position:absolute;top:8px;right:6px}
+.toast{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);background:var(--parch);color:var(--night);font-size:13px;font-weight:600;padding:10px 14px;border-radius:12px;z-index:10;white-space:nowrap}
+
+.panel{width:360px;max-width:100%;display:flex;flex-direction:column;gap:18px}
+.panel h1{font-size:22px;line-height:26px;font-weight:900;letter-spacing:-.6px;margin:0}
+.panel p{font-size:13px;line-height:20px;color:var(--panelSoft);margin:0}
+.group{display:flex;flex-direction:column;gap:8px}
+.group > span{font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--panelSoft)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1.5px solid var(--panelInk);border-radius:10px;background:var(--white);padding:7px 10px;font-size:13px;font-weight:600;color:var(--panelInk)}
+.seg button[aria-pressed="true"]{background:var(--panelInk);color:var(--white)}
+.changes{background:var(--white);border:1.5px solid var(--panelInk);border-radius:14px;padding:14px 16px}
+.changes ol{margin:6px 0 0;padding-left:20px;font-size:13px;line-height:20px}
+.changes li+li{margin-top:4px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="stage">
+  <div class="phone" id="phone">
+    <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="screen" id="screen"></div>
+    <nav class="tabsbar" aria-label="Điều hướng chính">
+      <button class="tb" data-toast="Về tab Chơi"><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></span>Chơi</button>
+      <button class="tb" data-toast="Về tab Cùng bạn"><span class="ti"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg></span>Cùng bạn</button>
+      <button class="tb on" aria-current="page"><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/></svg></span>Ngôi đền</button>
+    </nav>
+    <div id="layer"></div>
+  </div>
+
+  <aside class="panel" aria-label="Điều khiển prototype">
+    <div>
+      <h1>Ngôi đền · giữ bố cục hiện tại</h1>
+      <p>Prototype tương tác, chưa phải code app. Bố cục, đền đêm, bục, thẻ của bạn và danh sách giữ như bản hiện tại; chỉ sửa 4 điểm bên dưới. Tên, thành tích và hạng là ví dụ. Cuộn danh sách để thấy thẻ ghim.</p>
+    </div>
+    <div class="group"><span>Người chơi</span><div class="seg" data-key="user">
+      <button data-v="huy">Đã đăng nhập, có hạng</button><button data-v="guest">Khách, kỷ lục trên máy</button><button data-v="new">Chưa có thành tích</button></div></div>
+    <div class="group"><span>Ván chờ đồng bộ</span><div class="seg" data-key="pending">
+      <button data-v="0">Không có</button><button data-v="2">2 ván</button></div></div>
+    <div class="group"><span>Màn hình</span><div class="seg" data-key="device">
+      <button data-v="tall">iPhone 15 · 852pt</button><button data-v="short">iPhone SE · 667pt</button></div></div>
+    <div class="changes">
+      <b>Chỉ sửa 4 điểm</b>
+      <ol>
+        <li>Tab chế độ theo thứ tự home: Nước Rút, Cháy Não, Leo Tháp, NQ; chữ 14pt, có vạch màu chế độ, tab đang chọn đổ màu chế độ.</li>
+        <li>Thẻ của bạn giữ chỗ cũ; khi cuộn qua, một thanh ghim đáy hiện hạng, thành tích và nút chơi.</li>
+        <li>Khoảng cách tới người kế trên thành khối riêng: số lớn + đường đua bạn → người đó.</li>
+        <li>Chú thích (cách xếp, phiên bản luật, luật cũ, NQ, ván chờ đồng bộ) gom vào nút ⓘ; có chấm đỏ khi đang xem luật cũ hoặc có ván chờ.</li>
+      </ol>
+    </div>
+  </aside>
+</div>
+
+<script>
+const NAMES=['Minh','Tú','Lan','Khoa','Vy','Bảo','An','Phúc','Hà','Long','Nhi','Quân','Thảo','Duy','Hân','Kiệt','My','Sơn','Trâm','Việt','Yến','Đạt','Ngọc','Phát','Hiếu','Châu','Khánh','Linh','Nam','Oanh','Tâm','Uyên','Xuân','Giang','Hưng'];
+const MODES={
+ sprint:{name:'Nước Rút',c:'var(--sprint)',scope:'Bậc 1 · Thời gian sau phạt',total:412,me:37,val:i=>44.8+i*0.17,mine:51.2,fmt:v=>v.toFixed(1).replace('.',',')+'s',lower:true,play:'Chơi Nước Rút'},
+ blitz:{name:'Cháy Não',c:'var(--blitz)',scope:'Điểm cao hơn xếp trước',total:356,me:22,val:i=>96-i*2,mine:52,fmt:v=>Math.round(v)+'',play:'Chơi Cháy Não'},
+ zen:{name:'Leo Tháp',c:'var(--zen)',scope:'Điểm cao hơn xếp trước',total:198,me:15,val:i=>58-i*2,mine:30,fmt:v=>Math.round(v)+'',play:'Chơi Leo Tháp'},
+ nq:{name:'NQ',c:'var(--nq)',scope:'NQ tổng hợp · Đủ 60 câu được tính để xếp hạng',total:288,me:41,val:i=>162-i,mine:121,fmt:v=>Math.round(v)+' NQ',play:'Chơi Cháy Não'}};
+const S={mode:'sprint',personal:false,user:'huy',pending:'0',device:'tall',rules:'current'};
+function rows(m){const d=MODES[m];return Array.from({length:Math.min(50,d.total)},(_,i)=>({rank:i+1,name:i===d.me-1&&S.user==='huy'?'Huy':NAMES[i%NAMES.length],user:'@'+(NAMES[i%NAMES.length].normalize('NFD').replace(/[̀-ͯ]/g,'').replace('Đ','D').toLowerCase())+(i+3),plays:30-i%17,value:i===d.me-1&&S.user==='huy'?d.mine:d.val(i),me:i===d.me-1&&S.user==='huy'}));}
+function temple(top){const p=[{x:180,y:96,s:1.1,r:top[0]},{x:65,y:160,s:.7,r:top[1]},{x:295,y:170,s:.65,r:top[2]}];
+ return `<svg class="temple" viewBox="0 0 360 290" role="img" aria-label="Đền Hy Lạp về đêm, vinh danh ba vị trí đầu">
+ <defs><linearGradient id="st" x1="0" x2="1"><stop offset="0" stop-color="#56657C"/><stop offset=".4" stop-color="#BBC5D3"/><stop offset="1" stop-color="#40526F"/></linearGradient>
+ <radialGradient id="sp" cx="30%" cy="25%" r="70%"><stop offset="0" stop-color="#F0F3F9"/><stop offset=".45" stop-color="#A7B3C6"/><stop offset="1" stop-color="#364967"/></radialGradient>
+ <linearGradient id="bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8DEFF" stop-opacity=".18"/><stop offset="1" stop-color="#C8DEFF" stop-opacity="0"/></linearGradient></defs>
+ <polygon points="169,0 191,0 300,264 60,264" fill="url(#bm)"/>
+ <polygon points="26,65 180,12 334,65 334,78 26,78" fill="url(#st)"/>
+ <path d="M171 54c-8-13-20 11-7 10 8 0 12-16 20-11 9 5-1 18-8 9Z" fill="none" stroke="#E6C887" stroke-width="2"/>
+ ${[45,87,251,293].map((x,i)=>`<g opacity="${i===1||i===2?.45:1}"><rect x="${x}" y="83" width="23" height="155" fill="url(#st)"/><rect x="${x-6}" y="76" width="35" height="10" fill="#A3B0C3"/><rect x="${x-6}" y="237" width="35" height="10" fill="url(#st)"/></g>`).join('')}
+ <rect x="10" y="246" width="340" height="12" fill="#2A3650"/>
+ ${p.map((q,i)=>q.r?`<g transform="translate(${q.x} ${q.y}) scale(${q.s})"><ellipse cx="0" cy="${150-q.y/1.6}" rx="40" ry="6" fill="#000" opacity=".35"/><rect x="-34" y="${118-q.y/1.6}" width="68" height="${36}" rx="3" fill="#2A3650" stroke="#4A5874"/><text x="0" y="${140-q.y/1.6}" text-anchor="middle" font-size="16" font-weight="700" fill="#E6C887">${i+1}</text><circle cx="0" cy="${72-q.y/1.6}" r="22" fill="url(#sp)"/><path d="M-26 ${118-q.y/1.6} Q0 ${86-q.y/1.6} 26 ${118-q.y/1.6}Z" fill="#7F8DA4"/>${q.r.me?`<text x="0" y="${40-q.y/1.6}" text-anchor="middle" font-size="12" font-weight="900" fill="#FFE45C">BẠN ĐÓ!</text>`:''}</g>`:'').join('')}
+ ${p.map(q=>q.r?`<text x="${q.x}" y="276" text-anchor="middle" font-size="12" fill="#F0E7D2">${q.r.name}</text><text x="${q.x}" y="289" text-anchor="middle" font-size="11" fill="#E6C887">${MODES[S.mode].fmt(q.r.value)}</text>`:'').join('')}
+ </svg>`;}
+function chase(d,me,next){const gap=d.lower?me.value-next.value:next.value-me.value;
+ const txt=S.mode==='sprint'?`Nhanh hơn <b>${(Math.max(0,gap)+0.01).toFixed(2).replace('.',',')} giây</b>`:`Thêm <b>${Math.max(1,Math.floor(gap)+1)} ${S.mode==='nq'?'NQ':'điểm'}</b>`;
+ const pos=Math.max(.15,Math.min(.85,1-Math.min(1,gap/(d.lower?3:20))));
+ return `<div class="chase" aria-label="Khoảng cách tới ${next.name}"><div class="row"><span class="who">${txt}</span><span class="note">để vượt ${next.name} (#${next.rank})</span></div>
+  <div class="lane" aria-hidden="true"><span class="rail"></span><span class="fill" style="width:${pos*100}%"></span><span class="me" style="left:${pos*100}%">B</span><span class="them" style="left:96%">${next.name[0]}</span></div></div>`;}
+function hasAlert(){return S.pending!=='0'||S.rules==='old';}
+function board(){const d=MODES[S.mode],list=rows(S.mode),me=list.find(r=>r.me),next=me&&list[me.rank-2];
+ const value=S.user==='huy'?d.mine:S.user==='guest'&&S.mode!=='nq'?d.mine+ (d.lower?1.3:-6):null;
+ const selfName=S.user==='huy'?'HUY':'BỘ NÃO CỦA BẠN';
+ const sub=S.user==='huy'?`Hạng #${d.me} / ${d.total}`:S.user==='guest'&&value!=null?'Kỷ lục trên thiết bị · Chưa xếp hạng':'';
+ return `<p class="scope">${d.scope} · ${d.total} người trên bảng</p>
+  ${temple(list.slice(0,3))}
+  <section class="self" id="self"><span class="eyebrow">${selfName}</span>${value!=null?`<span class="selfv">${d.fmt(value)}</span><span class="note">${sub}</span>${me&&next?chase(d,me,next):''}`:'<span class="note">Mốc đầu tiên đang chờ bạn.</span>'}
+   <button class="btn" data-toast="Vào đếm ngược ${d.name==='NQ'?'Cháy Não':d.name}">Nhẩm thêm một ván</button>
+   ${S.user!=='huy'?'<button class="link" data-toast="Mở Tài khoản">Đăng nhập để giữ thành tích theo tài khoản →</button>':''}</section>
+  <p class="section">NHỮNG BỘ NÃO ĐÁNG GỜM</p>
+  <div>${list.slice(3).map(r=>`<div class="row ${r.me?'me':''} ${next&&r.rank===next.rank?'next':''}"><span class="rank">#${r.rank}</span><span class="person">${r.name}${r.me?' · BẠN ĐÓ!':next&&r.rank===next.rank?' · kế trên bạn':''}<small>${r.user} · ${r.plays} ván</small></span><span class="value">${d.fmt(r.value)}</span></div>`).join('')}</div>`;}
+function journey(){const T=[[1,45,'51,2s'],[2,49,'—'],[3,53,'Chưa mở'],[4,55,'Chưa mở'],[5,60,'Chưa mở']];
+ return `<div class="self"><span style="color:var(--gold);font-size:14px;font-weight:600">Đang chinh phục bậc 2</span><span class="note">Mỗi dấu mốc đều thuộc về bạn.</span></div>
+ ${T.map(([t,s,b])=>`<div class="row ${t===2?'me':''}"><span class="rank">${t<2?'✓':t>2?'·':t}</span><span class="person">Bậc ${t}${t===2?' · Hiện tại':''}<small>Mốc ${s}s sau phạt</small></span><span class="value">${b}</span></div>`).join('')}
+ <p class="scope">Bậc 2–5 lưu kỷ lục cá nhân riêng. Không cộng NQ hoặc xếp vào bảng bậc 1.</p>
+ <button class="btn" data-toast="Vào đếm ngược Nước Rút bậc 2">Tiếp tục Nước Rút · Bậc 2</button>`;}
+function render(){document.getElementById('phone').classList.toggle('short',S.device==='short');
+ const d=MODES[S.mode],showBoard=!(S.mode==='sprint'&&S.personal);
+ const list=rows(S.mode),me=list.find(r=>r.me),next=me&&list[me.rank-2];
+ const value=S.user==='huy'?d.mine:S.user==='guest'&&S.mode!=='nq'?d.mine+(d.lower?1.3:-6):null;
+ document.getElementById('screen').innerHTML=`<div class="scroll" id="scroll"><div class="content">
+  <div class="top"><span class="eyebrow">NHẨM NHANH · ĐIỆN VINH DANH</span><span class="icons"><button class="icon" data-act="info" aria-label="Về bảng này" style="position:relative">ⓘ${hasAlert()?'<span class="badge">!</span>':''}</button><button class="icon" data-toast="Đã làm mới" aria-label="Làm mới">↻</button></span></div>
+  <h1 class="title">Ngôi đền não to</h1><p class="subtitle">Nơi những bộ não được khắc tên.</p>
+  <div class="tabs" role="tablist">${['sprint','blitz','zen','nq'].map(m=>`<button class="tab ${m} ${S.mode===m?'on':''}" role="tab" aria-selected="${S.mode===m}" data-mode="${m}" style="--c:${MODES[m].c}"><i></i>${MODES[m].name}</button>`).join('')}</div>
+  ${S.mode==='sprint'?`<div class="subtabs"><button class="subtab ${!S.personal?'on':''}" data-personal="0">Bảng xếp hạng · Bậc 1</button><button class="subtab ${S.personal?'on':''}" data-personal="1">Hành trình của tôi</button></div>`:''}
+  ${showBoard?board():journey()}
+ </div></div>
+ ${showBoard&&value!=null?`<div class="pin" id="pin" aria-hidden="true"><div class="who"><b>${S.user==='huy'?`#${d.me} · `:''}${d.fmt(value)}</b><span>${me&&next?`${S.mode==='sprint'?`−${(me.value-next.value+0.01).toFixed(2).replace('.',',')}s`:`+${Math.max(1,Math.floor(Math.abs(next.value-me.value))+1)}`} để vượt ${next.name}`:'Kỷ lục trên thiết bị · Chưa xếp hạng'}</span></div><button class="btn" data-toast="Vào đếm ngược ${d.name==='NQ'?'Cháy Não':d.name}">${d.play}</button></div>`:''}`;
+ document.querySelectorAll('.seg[data-key]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',S[g.dataset.key]===b.dataset.v)));
+ const sc=document.getElementById('scroll');sc.addEventListener('scroll',pinCheck,{passive:true});pinCheck();}
+function pinCheck(){const pin=document.getElementById('pin'),self=document.getElementById('self'),sc=document.getElementById('scroll');if(!pin||!self)return;
+ const out=self.getBoundingClientRect().bottom<sc.getBoundingClientRect().top+8;pin.classList.toggle('show',out);pin.setAttribute('aria-hidden',String(!out));}
+function info(){const d=MODES[S.mode];const items=[];
+ items.push(`<li>${d.scope}<small>${S.mode==='sprint'?'Bảng xếp theo bậc 1. Bậc 2–5 ở Hành trình của tôi.':S.mode==='nq'?'Chỉ ván đã xác thực.':'Bảng hiện top 50 và hạng của bạn.'}</small></li>`);
+ if(S.pending!=='0')items.push(`<li class="warn">${S.pending} ván đang chờ đồng bộ<small>Chưa dùng để suy thứ hạng.</small></li>`);
+ if(S.mode==='nq')items.push('<li>NQ là chỉ số trong game<small>Tính từ tốc độ và độ chính xác ở ván đã xác thực; không phải IQ.</small></li>');
+ if(S.mode==='zen')items.push('<li>Kỷ lục luật cũ trên thiết bị: 41<small>Giữ riêng, không so trực tiếp với bản mới.</small></li>');
+ if(S.rules==='old')items.push('<li class="warn">Đang xem luật cũ<small>Ván mới vẫn dùng luật hiện tại.</small></li>');
+ if(S.rules==='all'&&S.mode==='zen')items.push('<li class="warn">Lịch sử gộp các luật khác độ khó<small>Dùng bảng Hiện tại để so thành tích bản mới.</small></li>');
+ const vers=S.mode==='nq'?'':`<h2 class="eyebrow" style="margin:4px 0 0">PHIÊN BẢN LUẬT</h2><div class="vers">${[['all','Tất cả'],['current','Hiện tại'],['old',S.mode==='zen'?'t3':S.mode==='sprint'?'s6':'b7']].map(([k,l])=>`<button class="${S.rules===k?'on':''}" data-rules="${k}">${l}</button>`).join('')}</div>`;
+ document.getElementById('layer').innerHTML=`<div class="overlay" data-act="close"><div class="sheet" role="dialog" aria-modal="true"><div class="handle"></div><h3>Về bảng ${d.name}</h3><ul class="facts">${items.join('')}</ul>${vers}<button class="btn" data-act="close-btn">Xong</button></div></div>`;}
+let tt;function toast(t){const l=document.getElementById('layer');l.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=t;l.appendChild(d);clearTimeout(tt);tt=setTimeout(()=>d.remove(),1600);}
+document.addEventListener('click',e=>{
+ const seg=e.target.closest('.seg[data-key] button');if(seg){S[seg.parentElement.dataset.key]=seg.dataset.v;render();return;}
+ const m=e.target.closest('[data-mode]');if(m){S.mode=m.dataset.mode;S.personal=false;S.rules='current';render();return;}
+ const p=e.target.closest('[data-personal]');if(p){S.personal=p.dataset.personal==='1';render();return;}
+ const r=e.target.closest('[data-rules]');if(r){S.rules=r.dataset.rules;render();info();return;}
+ const t=e.target.closest('[data-toast]');if(t){toast(t.dataset.toast);return;}
+ const a=e.target.closest('[data-act]');if(!a)return;
+ if(a.dataset.act==='info')info();
+ if(a.dataset.act==='close-btn'||(a.dataset.act==='close'&&e.target===a))document.getElementById('layer').innerHTML='';
+});
+render();
+</script>

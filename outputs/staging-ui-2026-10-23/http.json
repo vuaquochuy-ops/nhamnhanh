@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-10-23T09:13:45.833Z",
+  "url": "https://nham-practice-web-staging.up.railway.app",
+  "rootStatus": 200,
+  "bundleStatus": 200,
+  "script": "/_expo/static/js/web/index-1fd17e32898cbf8cb95860e91b993810.js",
+  "records": [
+    {
+      "form": "Phần trăm",
+      "entry": "S4",
+      "steps": [
+        "S4",
+        "S5",
+        "S6",
+        "mixed"
+      ],
+      "answers": 26,
+      "outcome": "mixed_pass",
+      "sameSessionThroughout": true,
+      "pauseResumeChecked": false
+    },
+    {
+      "form": "Cộng qua hàng trăm",
+      "entry": "A",
+      "steps": [
+        "A",
+        "B"
+      ],
+      "answers": 4,
+      "outcome": "stage_complete",
+      "sameSessionThroughout": true,
+      "pauseResumeChecked": true
+    },
+    {
+      "form": "Phần trăm",
+      "entry": "speed",
+      "steps": [
+        "speed"
+      ],
+      "answers": 8,
+      "outcome": "speed_pass",
+      "sameSessionThroughout": true,
+      "pauseResumeChecked": false
+    },
+    {
+      "form": "Căn bậc hai",
+      "entry": "mixed",
+      "steps": [
+        "mixed"
+      ],
+      "answers": 8,
+      "outcome": "mixed_pass",
+      "sameSessionThroughout": true,
+      "pauseResumeChecked": false
+    }
+  ],
+  "fixtureProfilesVisible": 12,
+  "sharedAccountCheckedReadOnly": true,
+  "sharedAccountProgressUntouched": true,
+  "resetVerified": "Authenticated HTTP/local copied DB only; no live reset",
+  "browserQA": "Final visual QA pending; published for Huy review on explicit request"
+}

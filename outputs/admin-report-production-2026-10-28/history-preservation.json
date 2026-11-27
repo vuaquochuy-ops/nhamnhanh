@@ -1,0 +1,69 @@
+{
+  "allOldRecordsPreserved": true,
+  "tables": [
+    {
+      "table": "research_events",
+      "beforeRows": 855291,
+      "afterRows": 858697,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 41.04
+    },
+    {
+      "table": "events",
+      "beforeRows": 116437,
+      "afterRows": 116781,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.13
+    },
+    {
+      "table": "runs",
+      "beforeRows": 10370,
+      "afterRows": 10390,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.03
+    },
+    {
+      "table": "skill_stats",
+      "beforeRows": 371001,
+      "afterRows": 372000,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.27
+    },
+    {
+      "table": "rating_history",
+      "beforeRows": 8229,
+      "afterRows": 8248,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.01
+    },
+    {
+      "table": "tower_receipts",
+      "beforeRows": 1356,
+      "afterRows": 1366,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.0
+    },
+    {
+      "table": "training_library_events",
+      "beforeRows": 5436,
+      "afterRows": 5572,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.02
+    },
+    {
+      "table": "research_arrivals",
+      "beforeRows": 23952,
+      "afterRows": 23988,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.02
+    },
+    {
+      "table": "group_rounds",
+      "beforeRows": 493,
+      "afterRows": 497,
+      "oldRecordsMissingOrChanged": 0,
+      "seconds": 0.0
+    }
+  ],
+  "scope": "Selected append-only analytics tables; mutable state/accounts are not certified by this comparison. Investigate explicit deletion/anonymization separately."
+}

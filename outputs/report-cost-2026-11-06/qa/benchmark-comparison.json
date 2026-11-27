@@ -1,0 +1,27 @@
+{
+  "source": "e55c872",
+  "sameSnapshotAt": true,
+  "identicalCompleteSummaryJson": true,
+  "sha256": "529e47252bc1930fe2ff6452b242f747fd934f2fb4af8577dcea159b8baa8110",
+  "bytes": 335409,
+  "before": {
+    "exitCode": 0,
+    "elapsedSeconds": 98.42186083399974,
+    "peakSampleRssBytes": 3134947328,
+    "averageSampleRssBytes": 1762065086.7561078,
+    "rssGiBSeconds": 161.51529247794238,
+    "samples": 194
+  },
+  "after": {
+    "exitCode": 0,
+    "elapsedSeconds": 119.30350887500026,
+    "peakSampleRssBytes": 2452701184,
+    "averageSampleRssBytes": 964240179.0637991,
+    "rssGiBSeconds": 107.13677551650424,
+    "samples": 235
+  },
+  "rssTimeReductionPercent": 33.667720329865624,
+  "averageRssReductionPercent": 45.2778341554382,
+  "wallTimeChangePercent": 21.21647351925191,
+  "limits": "Single sequential local warm comparison on an active Mac, exported schema/indexes and Node24 differ from Railway Node22; reports use fixed same snapshot. This is not container memory or billing."
+}

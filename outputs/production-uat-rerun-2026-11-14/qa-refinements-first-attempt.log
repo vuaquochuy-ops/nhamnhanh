@@ -1,0 +1,12 @@
+PASS Phòng đầy có tiêu đề highlight vàng trên iPhone
+PASS Tạm vắng trên iPad: tiêu đề nổi, cột giữa, hai nút có khoảng cách
+locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByText('Cả nhóm lên app xịn', { exact: true }) to be visible[22m
+
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/production-uat-rerun-2026-11-14/qa-refinements.cjs:81:65 {
+  log: [
+    "  - waiting for getByText('Cả nhóm lên app xịn', { exact: true }) to be visible"
+  ],
+  name: 'TimeoutError'
+}

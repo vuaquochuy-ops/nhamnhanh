@@ -1,0 +1,10 @@
+{"event":"account_request","requestId":"sc5d571defced9e1b","at":1793880695142,"status":200,"outcome":"finished","totalMs":2.32,"stages":{"session":0.19,"serialize":0.07}}
+{"event":"account_request","requestId":"s7bf5cccc1ae37c42","at":1793880695280,"status":200,"outcome":"finished","totalMs":0.23,"stages":{"session":0.04,"preferences":0.03,"records":0.07,"rating":0.02,"serialize":0.01}}
+{"event":"account_request","requestId":"s129008d06e071410","at":1793880695282,"status":200,"outcome":"finished","totalMs":0.2,"stages":{"session":0.03,"preferences":0.03,"records":0.06,"rating":0.03,"serialize":0.01}}
+{"event":"account_request","requestId":"s75705943b7f49144","at":1793880695286,"status":200,"outcome":"finished","totalMs":0.21,"stages":{"session":0.03,"preferences":0.03,"records":0.07,"rating":0.03,"serialize":0.01}}
+{"event":"account_request","requestId":"s567a4c05c5eddbbb","at":1793880695294,"status":200,"outcome":"finished","totalMs":0.2,"stages":{"session":0.03,"preferences":0.02,"records":0.06,"rating":0.03,"serialize":0.01}}
+{"event":"account_request","requestId":"s584e2598c6b340c5","at":1793880695294,"status":200,"outcome":"finished","totalMs":0.06,"stages":{"session":0.03,"serialize":0.01}}
+{"event":"account_request","requestId":"s070f8b21a1ee586f","at":1793880695346,"status":200,"outcome":"finished","totalMs":0.25,"stages":{"session":0.05,"preferences":0.03,"records":0.06,"rating":0.03,"serialize":0.01}}
+PASS: auth, sessions, persistent records, three leaderboards, score replay, NGU hearts, duplicate submissions, tampering.
+(node:55929) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

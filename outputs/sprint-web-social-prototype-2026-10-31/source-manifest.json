@@ -1,0 +1,44 @@
+{
+  "sourceCheckout": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/admin-report-memory-20261030",
+  "sourceHead": "c2e6ebf4273cfef3f49f4a42f46fa9f9abe37c9c",
+  "prototype": "/Users/danghuy/.codex/visualizations/2026/10/31/01a190ce-9864-76e1-82e2-79ed07a2684f/nham-nhanh-web-rank-loop.html",
+  "kind": "Separate HTML mockup based on web source; not bundled application components",
+  "sourceHashes": {
+    "src/screens/ResultScreen.tsx": "72b8c4bdb3d21218dd2702229ef89b7fc7a5d0495245d24045e5969a2ad58f7c",
+    "src/components/layout.tsx": "f81a1c4ef34b418421d4c4e0627e2e85afe5a710c1c0d73b9d67560244a95df7",
+    "src/engine/rank.ts": "444b621cf82b923c3ad24caee7af43c70fc5589fffeac9750dd940ff975af75e",
+    "src/theme.ts": "f8631bed6b83312e619bb135ba9e5a16904af717d3e55b2e2210e868a578a192",
+    "public/index.html": "bb2d4b5aa99c97263f9f3076675696dec012f712ba3cbe85ef8365cd3172c8c0"
+  },
+  "fixtures": {
+    "first": {
+      "seconds": 82.5,
+      "wrong": 9,
+      "index": 13.836342017079236,
+      "title": "Học sinh lớp 6",
+      "percentile": 15
+    },
+    "better": {
+      "seconds": 76.8,
+      "wrong": 9,
+      "index": 14.863258026159336,
+      "title": "Học sinh lớp 7",
+      "percentile": 26
+    },
+    "worse": {
+      "seconds": 90.4,
+      "wrong": 10,
+      "index": 11.799410029498523,
+      "title": "Học sinh lớp 5",
+      "percentile": 13
+    },
+    "elite": {
+      "seconds": 50.8,
+      "wrong": 2,
+      "index": 39.04470618858593,
+      "title": "Thủ khoa",
+      "percentile": 94
+    }
+  },
+  "referencePopulation": "100 synthetic, fixed comparison indices; no player records"
+}

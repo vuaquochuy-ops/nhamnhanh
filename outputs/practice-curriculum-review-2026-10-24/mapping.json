@@ -1,0 +1,796 @@
+{
+  "status": "Draft, chưa dùng trong selector",
+  "resolver": "source + actual method + numeric domain, before aggregate/rank/top-K/cutoff",
+  "units": [
+    {
+      "id": "C1",
+      "sources": [
+        "C1"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 28
+    },
+    {
+      "id": "C2",
+      "sources": [
+        "C2"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 252
+    },
+    {
+      "id": "C3",
+      "sources": [
+        "C3"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 387
+    },
+    {
+      "id": "C4",
+      "sources": [
+        "C4"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 395
+    },
+    {
+      "id": "C5",
+      "sources": [
+        "C5"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 655
+    },
+    {
+      "id": "C5a",
+      "sources": [
+        "C5a"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C5b",
+      "sources": [
+        "C5b"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 344
+    },
+    {
+      "id": "C6",
+      "sources": [
+        "C6"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C7",
+      "sources": [
+        "C7"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C8",
+      "sources": [
+        "C8"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C9",
+      "sources": [
+        "C9"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C9a",
+      "sources": [
+        "C9a"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C10",
+      "sources": [
+        "C10"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C11",
+      "sources": [
+        "C11"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C12-add",
+      "sources": [
+        "C12"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 382
+    },
+    {
+      "id": "C12-chain",
+      "sources": [
+        "C12"
+      ],
+      "method": "−(+(n,n),n)",
+      "domain": null,
+      "compiledPool": 386
+    },
+    {
+      "id": "C13",
+      "sources": [
+        "C13"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "C14",
+      "sources": [
+        "C14"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "M1",
+      "sources": [
+        "M1"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 26
+    },
+    {
+      "id": "M2",
+      "sources": [
+        "M2"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 22
+    },
+    {
+      "id": "M3",
+      "sources": [
+        "M3"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 29
+    },
+    {
+      "id": "M4",
+      "sources": [
+        "M4"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 79
+    },
+    {
+      "id": "M4a",
+      "sources": [
+        "M4a"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 39
+    },
+    {
+      "id": "M5-25",
+      "sources": [
+        "M5"
+      ],
+      "method": "times25",
+      "domain": null,
+      "compiledPool": 22
+    },
+    {
+      "id": "M5-5",
+      "sources": [
+        "M5"
+      ],
+      "method": "times5",
+      "domain": null,
+      "compiledPool": 448
+    },
+    {
+      "id": "M6",
+      "sources": [
+        "M6"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 477
+    },
+    {
+      "id": "M7",
+      "sources": [
+        "M7"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 36
+    },
+    {
+      "id": "M8",
+      "sources": [
+        "M8"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 171
+    },
+    {
+      "id": "M9",
+      "sources": [
+        "M9"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "M10",
+      "sources": [
+        "M10"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "M11",
+      "sources": [
+        "M11"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "M12",
+      "sources": [
+        "M12"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "D1",
+      "sources": [
+        "D1"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 28
+    },
+    {
+      "id": "D2",
+      "sources": [
+        "D2"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 28
+    },
+    {
+      "id": "D3",
+      "sources": [
+        "D3"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 453
+    },
+    {
+      "id": "D4",
+      "sources": [
+        "D4"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 84
+    },
+    {
+      "id": "D4a",
+      "sources": [
+        "D4a"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 200
+    },
+    {
+      "id": "D5",
+      "sources": [
+        "D5"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "D6",
+      "sources": [
+        "D6"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 640
+    },
+    {
+      "id": "D7",
+      "sources": [
+        "D7"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "P1-10",
+      "sources": [
+        "P1"
+      ],
+      "method": "percent-10",
+      "domain": null,
+      "compiledPool": 97
+    },
+    {
+      "id": "P1-50",
+      "sources": [
+        "P1"
+      ],
+      "method": "percent-50",
+      "domain": null,
+      "compiledPool": 241
+    },
+    {
+      "id": "P2-25",
+      "sources": [
+        "P2"
+      ],
+      "method": "percent-25",
+      "domain": null,
+      "compiledPool": 96
+    },
+    {
+      "id": "P2-75",
+      "sources": [
+        "P2"
+      ],
+      "method": "percent-75",
+      "domain": null,
+      "compiledPool": 96
+    },
+    {
+      "id": "P2-20",
+      "sources": [
+        "P2"
+      ],
+      "method": "percent-20",
+      "domain": null,
+      "compiledPool": 77
+    },
+    {
+      "id": "P4-5",
+      "sources": [
+        "P4"
+      ],
+      "method": "percent-5",
+      "domain": null,
+      "compiledPool": 24
+    },
+    {
+      "id": "P4-15",
+      "sources": [
+        "P4"
+      ],
+      "method": "percent-15",
+      "domain": null,
+      "compiledPool": 24
+    },
+    {
+      "id": "P3",
+      "sources": [
+        "P3"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 245
+    },
+    {
+      "id": "P5",
+      "sources": [
+        "P5"
+      ],
+      "method": "percent-general",
+      "domain": null,
+      "compiledPool": 476
+    },
+    {
+      "id": "P6-up",
+      "sources": [
+        "P6"
+      ],
+      "method": "change-tăng",
+      "domain": null,
+      "compiledPool": 196
+    },
+    {
+      "id": "P6-down",
+      "sources": [
+        "P6"
+      ],
+      "method": "change-giảm",
+      "domain": null,
+      "compiledPool": 196
+    },
+    {
+      "id": "P7",
+      "sources": [
+        "P7"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 196
+    },
+    {
+      "id": "S1",
+      "sources": [
+        "S1"
+      ],
+      "method": "main",
+      "domain": [
+        3,
+        12
+      ],
+      "compiledPool": 10
+    },
+    {
+      "id": "S3",
+      "sources": [
+        "S3"
+      ],
+      "method": "main",
+      "domain": [
+        7,
+        11
+      ],
+      "compiledPool": 5
+    },
+    {
+      "id": "S5",
+      "sources": [
+        "S5"
+      ],
+      "method": "main",
+      "domain": [
+        3,
+        10
+      ],
+      "compiledPool": 8
+    },
+    {
+      "id": "SQ13-19",
+      "sources": [
+        "S4"
+      ],
+      "method": "square",
+      "domain": [
+        13,
+        19
+      ],
+      "compiledPool": 7
+    },
+    {
+      "id": "SQ20-29",
+      "sources": [
+        "S4",
+        "S7"
+      ],
+      "method": "square",
+      "domain": [
+        20,
+        29
+      ],
+      "compiledPool": 10
+    },
+    {
+      "id": "SQ30-39",
+      "sources": [
+        "S7"
+      ],
+      "method": "square",
+      "domain": [
+        30,
+        39
+      ],
+      "compiledPool": 10
+    },
+    {
+      "id": "SQ40-50",
+      "sources": [
+        "S7"
+      ],
+      "method": "square",
+      "domain": [
+        40,
+        50
+      ],
+      "compiledPool": 11
+    },
+    {
+      "id": "S9-square",
+      "sources": [
+        "S9"
+      ],
+      "method": "square",
+      "domain": [
+        51,
+        99
+      ],
+      "compiledPool": 49
+    },
+    {
+      "id": "ROOT6-12",
+      "sources": [
+        "S2"
+      ],
+      "method": "main",
+      "domain": [
+        6,
+        12
+      ],
+      "compiledPool": 7
+    },
+    {
+      "id": "ROOT13-19",
+      "sources": [
+        "S6"
+      ],
+      "method": "main",
+      "domain": [
+        13,
+        19
+      ],
+      "compiledPool": 7
+    },
+    {
+      "id": "ROOT20-25",
+      "sources": [
+        "S6"
+      ],
+      "method": "main",
+      "domain": [
+        20,
+        25
+      ],
+      "compiledPool": 6
+    },
+    {
+      "id": "ROOT26-35",
+      "sources": [
+        "S8"
+      ],
+      "method": "main",
+      "domain": [
+        26,
+        35
+      ],
+      "compiledPool": 10
+    },
+    {
+      "id": "ROOT36-50",
+      "sources": [
+        "S8"
+      ],
+      "method": "main",
+      "domain": [
+        36,
+        50
+      ],
+      "compiledPool": 15
+    },
+    {
+      "id": "S9-root",
+      "sources": [
+        "S9"
+      ],
+      "method": "root",
+      "domain": [
+        51,
+        99
+      ],
+      "compiledPool": 49
+    },
+    {
+      "id": "X1",
+      "sources": [
+        "X1"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 112
+    },
+    {
+      "id": "X3",
+      "sources": [
+        "X3"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "X4",
+      "sources": [
+        "X4"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 126
+    },
+    {
+      "id": "X2-add",
+      "sources": [
+        "X2"
+      ],
+      "method": "+(n,×(n,n))",
+      "domain": null,
+      "compiledPool": 391
+    },
+    {
+      "id": "X2-sub",
+      "sources": [
+        "X2"
+      ],
+      "method": "−(n,×(n,n))",
+      "domain": null,
+      "compiledPool": 377
+    },
+    {
+      "id": "X5-add",
+      "sources": [
+        "X5"
+      ],
+      "method": "×(+(n,n),n)",
+      "domain": null,
+      "compiledPool": 387
+    },
+    {
+      "id": "X5-sub",
+      "sources": [
+        "X5"
+      ],
+      "method": "×(−(n,n),n)",
+      "domain": null,
+      "compiledPool": 381
+    },
+    {
+      "id": "X5a-add",
+      "sources": [
+        "X5a"
+      ],
+      "method": "+(×(+(n,n),n),n)",
+      "domain": null,
+      "compiledPool": 391
+    },
+    {
+      "id": "X5a-sub",
+      "sources": [
+        "X5a"
+      ],
+      "method": "−(×(+(n,n),n),n)",
+      "domain": null,
+      "compiledPool": 377
+    },
+    {
+      "id": "X6-add",
+      "sources": [
+        "X6"
+      ],
+      "method": "+(×(n,n),÷(n,n))",
+      "domain": null,
+      "compiledPool": 384
+    },
+    {
+      "id": "X6-sub",
+      "sources": [
+        "X6"
+      ],
+      "method": "−(×(n,n),÷(n,n))",
+      "domain": null,
+      "compiledPool": 384
+    },
+    {
+      "id": "X7",
+      "sources": [
+        "X7"
+      ],
+      "method": "main",
+      "domain": null,
+      "compiledPool": 72
+    },
+    {
+      "id": "X8-square-root",
+      "sources": [
+        "X8"
+      ],
+      "method": "−(power(n),root(n))",
+      "domain": null,
+      "compiledPool": 77
+    },
+    {
+      "id": "X8-root-square",
+      "sources": [
+        "X8"
+      ],
+      "method": "−(+(root(n),power(n)),n)",
+      "domain": null,
+      "compiledPool": 691
+    },
+    {
+      "id": "X9",
+      "sources": [
+        "X9"
+      ],
+      "method": "×(+(root(n),n),n)",
+      "domain": null,
+      "compiledPool": 768
+    },
+    {
+      "id": "T1-times25-root",
+      "sources": [
+        "T1"
+      ],
+      "method": "+(×(n,n),root(n))",
+      "domain": null,
+      "compiledPool": 291
+    },
+    {
+      "id": "T1-square-product",
+      "sources": [
+        "T1"
+      ],
+      "method": "−(power(n),×(n,n))",
+      "domain": null,
+      "compiledPool": 477
+    }
+  ]
+}

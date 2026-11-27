@@ -1,0 +1,106 @@
+{
+  "device": "1ED75932-BC50-48B2-9569-85B7DD6360D9",
+  "model": "mini-landscape",
+  "scene": "lib-fix-add",
+  "language": "vi",
+  "ready": {
+    "scene": "lib-fix-add",
+    "language": "vi",
+    "serial": "1793873450272139000",
+    "active": "active",
+    "window": {
+      "fontScale": 1,
+      "width": 1133,
+      "height": 744,
+      "scale": 2
+    }
+  },
+  "dom": {
+    "scene": "lib-fix-add",
+    "w": 1133,
+    "h": 712,
+    "bodyH": 712,
+    "question": {
+      "x": 465,
+      "y": 262.390625,
+      "w": 202.984375,
+      "h": 58.796875,
+      "right": 667.984375,
+      "bottom": 321.1875,
+      "font": 56,
+      "display": "block",
+      "text": "15 + 30"
+    },
+    "pad": {
+      "x": 207.5,
+      "y": 378.171875,
+      "w": 718,
+      "h": 260,
+      "right": 925.5,
+      "bottom": 638.171875,
+      "font": 16,
+      "display": "grid",
+      "text": "789456123Xoá0⌫"
+    },
+    "key": {
+      "x": 207.5,
+      "y": 378.171875,
+      "w": 231.328125,
+      "h": 56,
+      "right": 438.828125,
+      "bottom": 434.171875,
+      "font": 28,
+      "display": "block",
+      "text": "7"
+    },
+    "guide": [
+      {
+        "x": 277.43792724609375,
+        "y": 114.1875,
+        "w": 578.1143188476562,
+        "h": 28.986480712890625,
+        "right": 855.55224609375,
+        "bottom": 143.17398071289062,
+        "font": 16,
+        "display": "block",
+        "text": "Đang giải15 + 33 = ?"
+      },
+      {
+        "x": 277.43792724609375,
+        "y": 150.90371704101562,
+        "w": 578.1143188476562,
+        "h": 106.0875244140625,
+        "right": 855.55224609375,
+        "bottom": 256.9912414550781,
+        "font": 16,
+        "display": "block",
+        "text": "33=30+3Cộng 30, rồi cộng 3.Bắt đầu từ15"
+      }
+    ],
+    "prep": [],
+    "checks": {
+      "modelInside": true,
+      "expectedGuide": true,
+      "expectedChips": true,
+      "noScroll": true,
+      "inside": true,
+      "guidance": true,
+      "questionRatio": true,
+      "key": true,
+      "prepWidth": true
+    },
+    "fit": "0.966",
+    "column": {
+      "x": 206.5,
+      "y": 0,
+      "w": 720,
+      "h": 692,
+      "right": 926.5,
+      "bottom": 692,
+      "font": 16,
+      "display": "flex",
+      "text": "← ThoátCộng hai số không nhớTrợ giúpCộng phần 30 trướcVí dụ có hướng dẫn · Ví dụĐang giải1"
+    },
+    "text": "Cộng phần 30 trướcVí dụ có hướng dẫn · Ví dụĐang giải15 + 33 = ?33=30+3Cộng 30, rồi cộng 3.Bắt đầu từ1533=30+3Cộng 30, rồi cộng 3.115 + 30 =4515 + 30789456123Xoá0⌫Gõ đủ số, đáp án tự chấm."
+  }
+}

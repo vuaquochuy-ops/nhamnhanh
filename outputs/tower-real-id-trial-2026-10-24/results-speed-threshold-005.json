@@ -1,0 +1,421 @@
+{
+  "policy": "tower-target-selection-v1.1",
+  "errorThreshold": 0.05,
+  "speedThreshold": 0.05,
+  "mode": "controlled threshold comparison, same frozen inputs, not a new snapshot",
+  "snapshotAt": 1792822184211,
+  "lastReceivedAt": 1792822183405,
+  "accounts": 10,
+  "runs": 33,
+  "observations": 1250,
+  "beforeTargets": 18,
+  "afterTargets": 17,
+  "changedAccounts": 1,
+  "samples": [
+    {
+      "idPrefix": "ae9dcd3b",
+      "runs": 5,
+      "before": [
+        {
+          "kind": "error",
+          "item": "C7",
+          "title": "2 chữ số − 2 chữ số, có mượn",
+          "A": 0.2724831718661928,
+          "T": 0.009338654624493601,
+          "L": 3,
+          "N": 5
+        },
+        {
+          "kind": "error",
+          "item": "M4a",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "A": 0.11755580446533705,
+          "T": 0.05123402746479461,
+          "L": 4,
+          "N": 16
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "C7",
+          "title": "2 chữ số − 2 chữ số, có mượn",
+          "A": 0.2724831718661928,
+          "T": 0.009338654624493601,
+          "L": 3,
+          "N": 5
+        },
+        {
+          "kind": "error",
+          "item": "M4a",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "A": 0.11755580446533705,
+          "T": 0.05123402746479461,
+          "L": 4,
+          "N": 16
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "ceb11eda",
+      "runs": 1,
+      "before": [
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.12086631942227365,
+          "T": 0.0,
+          "L": 1,
+          "N": 2
+        },
+        {
+          "kind": "speed",
+          "item": "P2",
+          "title": "25%, 75%, 20%",
+          "A": 0.0,
+          "T": 0.02439941175366588,
+          "L": 0,
+          "N": 3
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.12086631942227365,
+          "T": 0.0,
+          "L": 1,
+          "N": 2
+        }
+      ],
+      "changed": true
+    },
+    {
+      "idPrefix": "31ed82a1",
+      "runs": 1,
+      "before": [
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.2535338682812242,
+          "T": 0.0,
+          "L": 2,
+          "N": 3
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.2535338682812242,
+          "T": 0.0,
+          "L": 2,
+          "N": 3
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "fc73df41",
+      "runs": 5,
+      "before": [
+        {
+          "kind": "error",
+          "item": "C4",
+          "title": "2 chữ số − 1 chữ số, có mượn",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        },
+        {
+          "kind": "error",
+          "item": "M1",
+          "title": "Bảng nhân 2–5",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "C4",
+          "title": "2 chữ số − 1 chữ số, có mượn",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        },
+        {
+          "kind": "error",
+          "item": "M1",
+          "title": "Bảng nhân 2–5",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "c4639eec",
+      "runs": 5,
+      "before": [
+        {
+          "kind": "error",
+          "item": "P2",
+          "title": "25%, 75%, 20%",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        },
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.0782657263337284,
+          "T": 0.02559706808033426,
+          "L": 1,
+          "N": 3
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "P2",
+          "title": "25%, 75%, 20%",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        },
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.0782657263337284,
+          "T": 0.02559706808033426,
+          "L": 1,
+          "N": 3
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "d1c0bcf6",
+      "runs": 1,
+      "before": [
+        {
+          "kind": "error",
+          "item": "M4a",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        },
+        {
+          "kind": "error",
+          "item": "C6",
+          "title": "2 chữ số + 2 chữ số, có nhớ",
+          "A": 0.12086631942227365,
+          "T": 0.0,
+          "L": 1,
+          "N": 2
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "M4a",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "A": 0.5258044258424873,
+          "T": 0.0,
+          "L": 3,
+          "N": 3
+        },
+        {
+          "kind": "error",
+          "item": "C6",
+          "title": "2 chữ số + 2 chữ số, có nhớ",
+          "A": 0.12086631942227365,
+          "T": 0.0,
+          "L": 1,
+          "N": 2
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "9d579d39",
+      "runs": 5,
+      "before": [
+        {
+          "kind": "error",
+          "item": "P2",
+          "title": "25%, 75%, 20%",
+          "A": 0.2692718211382672,
+          "T": 0.0,
+          "L": 5,
+          "N": 10
+        },
+        {
+          "kind": "error",
+          "item": "C8",
+          "title": "3 chữ số + 2 chữ số, có nhớ",
+          "A": 0.18240016325464492,
+          "T": 0.0,
+          "L": 2,
+          "N": 4
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "P2",
+          "title": "25%, 75%, 20%",
+          "A": 0.2692718211382672,
+          "T": 0.0,
+          "L": 5,
+          "N": 10
+        },
+        {
+          "kind": "error",
+          "item": "C8",
+          "title": "3 chữ số + 2 chữ số, có nhớ",
+          "A": 0.18240016325464492,
+          "T": 0.0,
+          "L": 2,
+          "N": 4
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "9d142a7b",
+      "runs": 1,
+      "before": [
+        {
+          "kind": "error",
+          "item": "P2",
+          "title": "25%, 75%, 20%",
+          "A": 0.42503060900634637,
+          "T": 0.0,
+          "L": 2,
+          "N": 2
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "P2",
+          "title": "25%, 75%, 20%",
+          "A": 0.42503060900634637,
+          "T": 0.0,
+          "L": 2,
+          "N": 2
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "71081370",
+      "runs": 4,
+      "before": [
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.3561680085985064,
+          "T": 0.03132489643486592,
+          "L": 3,
+          "N": 4
+        },
+        {
+          "kind": "error",
+          "item": "D1",
+          "title": "Chia hết cho 2–5",
+          "A": 0.1172760941022896,
+          "T": 0.0008773836545433126,
+          "L": 2,
+          "N": 6
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "D4",
+          "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+          "A": 0.3561680085985064,
+          "T": 0.03132489643486592,
+          "L": 3,
+          "N": 4
+        },
+        {
+          "kind": "error",
+          "item": "D1",
+          "title": "Chia hết cho 2–5",
+          "A": 0.1172760941022896,
+          "T": 0.0008773836545433126,
+          "L": 2,
+          "N": 6
+        }
+      ],
+      "changed": false
+    },
+    {
+      "idPrefix": "3c59dd0c",
+      "runs": 5,
+      "before": [
+        {
+          "kind": "error",
+          "item": "M4a",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "A": 0.28947709101359287,
+          "T": 0.048609901373372996,
+          "L": 4,
+          "N": 7
+        },
+        {
+          "kind": "error",
+          "item": "C7",
+          "title": "2 chữ số − 2 chữ số, có mượn",
+          "A": 0.2698659487840541,
+          "T": 0.0,
+          "L": 1,
+          "N": 1
+        }
+      ],
+      "after": [
+        {
+          "kind": "error",
+          "item": "M4a",
+          "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+          "A": 0.28947709101359287,
+          "T": 0.048609901373372996,
+          "L": 4,
+          "N": 7
+        },
+        {
+          "kind": "error",
+          "item": "C7",
+          "title": "2 chữ số − 2 chữ số, có mượn",
+          "A": 0.2698659487840541,
+          "T": 0.0,
+          "L": 1,
+          "N": 1
+        }
+      ],
+      "changed": false
+    }
+  ]
+}

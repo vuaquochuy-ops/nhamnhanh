@@ -1,0 +1,31 @@
+{
+  "source": "9755d0c",
+  "introducedBy": "e47b271535055a62a3f8964873348dcac72f3b04",
+  "introducedAtVN": "2026-10-27T00:14:04+07:00",
+  "clockAndRollbackCases": 27,
+  "hookVariants": 7,
+  "actualConnectionExercised": true,
+  "productionCodeModified": false,
+  "controlResults": {
+    "normalServerBegin": "qualified",
+    "baseline": [
+      20,
+      17
+    ],
+    "compareAllRows": [
+      17,
+      17
+    ],
+    "timeoutAttempts": 13,
+    "manualRetryStatus": 409,
+    "reloadRecovers": "timeout",
+    "rowsComparisonAloneStillPrematureWin": 1,
+    "suppressPrematureWinControl": 0
+  },
+  "conclusions": [
+    "Server reception clock contract is incompatible with optimistic buffered commands",
+    "BEGIN+TIMEOUT retries reset the same uncommitted clock on every rollback",
+    "Shape equality ignores authoritative grade contents; local result and fanfare are evaluated before server confirmation"
+  ],
+  "limits": "Synthetic local analysis only, no player frequency estimate, no application changes or deployment"
+}

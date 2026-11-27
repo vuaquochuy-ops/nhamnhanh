@@ -1,0 +1,370 @@
+(node:38426) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "variant": "baseline",
+  "actualConnection": true,
+  "at": "2026-10-27T04:31:01.948Z",
+  "source": "9755d0c",
+  "scenario": "real optimistic React player hook + real production command handler + temporary SQLite",
+  "course": "M3",
+  "prompt": "21 × 3",
+  "targetMs": 3432,
+  "budgetMs": 5720,
+  "answerElapsedMs": 2300,
+  "optimistic": "timeout",
+  "confirmed": "timeout",
+  "trace": [
+    {
+      "at": 1000000,
+      "id": "1793075461941-5cm5yc0251v",
+      "action": "OPEN"
+    },
+    {
+      "at": 1000000,
+      "id": "1793075461942-1jg41xqn6mzi",
+      "action": "START"
+    },
+    {
+      "at": 1000000,
+      "id": "1793075461944-pfaqu4cpwu",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1000500,
+      "id": "1793075461945-cm7tq1feq55",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1000750,
+      "id": "1793075461946-zb5xpr3hioj",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1007970,
+      "id": "1793075461946-tlertu0vpz",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1008320,
+      "id": "1793075461946-k287mrl8cz",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1008670,
+      "id": "1793075461947-zp2eqt27gr",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1009020,
+      "id": "1793075461947-w8k8cdkq81",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1009370,
+      "id": "1793075461947-i42uhbun9hi",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1009720,
+      "id": "1793075461947-11yykw6bow3",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1010070,
+      "id": "1793075461947-ijxtjsj2pnb",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1010420,
+      "id": "1793075461947-olalw68rv1",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1010770,
+      "id": "1793075461947-tygfsypts8p",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1011120,
+      "id": "1793075461947-lvmtok6i40n",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1011470,
+      "id": "1793075461948-pu773e7w38",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1011820,
+      "id": "1793075461948-xztj9kyg6",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1012170,
+      "id": "1793075461948-oa483sqgcfi",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1012170,
+      "id": "1793075461948-oa483sqgcfi",
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1012170,
+      "id": "1793075461952-4zl508e3ntd",
+      "action": "OPEN"
+    },
+    {
+      "at": 1012170,
+      "id": "1793075461952-716p1cimu5j",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1017890,
+      "id": "1793075461952-rydct574h2",
+      "action": "TIMEOUT",
+      "result": "timeout"
+    }
+  ],
+  "sounds": [
+    "wrongClear",
+    "wrongClear"
+  ],
+  "expected": "One timeout row saved and ability to continue",
+  "connection": {
+    "error": "Câu chưa hết giờ.",
+    "pending": {
+      "policyVersion": "practice-library-v2",
+      "requestId": "1793075461948-oa483sqgcfi",
+      "courseId": "M3",
+      "revision": 5,
+      "epoch": "2d2083a6-d7f1-458e-b5e6-9a825c4c47e9",
+      "action": "BATCH",
+      "batch": [
+        {
+          "action": "BEGIN",
+          "token": 2,
+          "typedInput": ""
+        },
+        {
+          "action": "TIMEOUT",
+          "token": 2,
+          "typedInput": ""
+        }
+      ]
+    },
+    "activeCourse": "M3"
+  },
+  "failedRequests": 13,
+  "serverState": {
+    "version": "library-review-v1-20261025",
+    "courseId": "M3",
+    "view": "run",
+    "phase": "exam",
+    "index": 1,
+    "values": {},
+    "selected": null,
+    "chosen": [],
+    "input": "",
+    "error": null,
+    "hint": 0,
+    "helps": 0,
+    "mistakes": 0,
+    "expanded": false,
+    "direct": false,
+    "solved": false,
+    "rows": [],
+    "examRows": [
+      {
+        "kind": "qualified",
+        "correct": true,
+        "qualified": true,
+        "typed": "84",
+        "elapsed": 500,
+        "question": {
+          "prompt": "21 × 4",
+          "answer": 84,
+          "source": "M3",
+          "targetMs": 3432,
+          "d": 2.2,
+          "intro": "Tách một thừa số theo hàng. Nhân từng phần với thừa số còn lại rồi cộng các tích; giữ đúng giá trị chục, trăm.",
+          "nodes": [
+            {
+              "id": "n1",
+              "op": "mul",
+              "args": [
+                20,
+                4
+              ],
+              "dependsOn": [],
+              "expression": "20 × 4",
+              "value": 80,
+              "label": "Nhân phần 20",
+              "why": "Tính số lần của cùng một phần.",
+              "role": "compute",
+              "trivial": false
+            },
+            {
+              "id": "n2",
+              "op": "mul",
+              "args": [
+                1,
+                4
+              ],
+              "dependsOn": [],
+              "expression": "1 × 4",
+              "value": 4,
+              "label": "Nhân phần 1",
+              "why": "Tính số lần của cùng một phần.",
+              "role": "compute",
+              "trivial": false
+            },
+            {
+              "id": "n3",
+              "op": "add",
+              "args": [
+                "n1",
+                "n2"
+              ],
+              "dependsOn": [
+                "n1",
+                "n2"
+              ],
+              "expression": "{n1} + {n2}",
+              "value": 84,
+              "label": "Ghép các tích thành phần",
+              "why": "Gộp đúng các phần vừa tìm được.",
+              "role": "compute",
+              "trivial": false
+            }
+          ],
+          "kind": "steps",
+          "config": {},
+          "model": null,
+          "factKey": "M3:21 × 4"
+        }
+      }
+    ],
+    "result": null,
+    "active": false,
+    "paused": false,
+    "assisted": false,
+    "interrupted": false,
+    "elapsed": 0,
+    "repair": false,
+    "repairDone": false,
+    "completion": {
+      "M3": {}
+    },
+    "hasSession": true,
+    "runId": 2,
+    "micro": false,
+    "assessment": {
+      "count": 20,
+      "minQualified": 18,
+      "pending": false
+    },
+    "simulated": false,
+    "endedEarly": false
+  },
+  "wakeAddedRequests": 0,
+  "manualRetry": {
+    "status": 409,
+    "error": "Câu chưa hết giờ."
+  },
+  "reload": {
+    "error": "",
+    "clientIndex": 1,
+    "clientResult": null,
+    "clientBusy": false
+  },
+  "afterExplicitRecovery": {
+    "kind": "timeout",
+    "serverResult": "timeout"
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "status": "local draft; browser visual QA blocked",
+  "sourceHub": {
+    "branch": "main",
+    "head": "962ba190134c01d267e9232a84b1211482688934"
+  },
+  "courses": [
+    {
+      "id": "C1",
+      "title": "Cộng một chữ số",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C1",
+      "questions": 28,
+      "assessmentPending": false
+    },
+    {
+      "id": "C2",
+      "title": "Cộng thêm số nhỏ, không qua chục",
+      "family": "units",
+      "reviewVersion": "visual-c2-progressive-v2",
+      "url": "http://127.0.0.1:65436/library.html#C2",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C3",
+      "title": "Cộng qua hàng chục",
+      "family": "bridge",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C3",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C4",
+      "title": "Trừ qua hàng chục",
+      "family": "bridge",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C4",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C5",
+      "title": "Cộng hai số không nhớ",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C5",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C5a",
+      "title": "Trừ hai số không mượn",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C5a",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C5b",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C6",
+      "title": "Cộng hai số có nhớ",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C6",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C7",
+      "title": "Trừ hai số có mượn",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C7",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C8",
+      "title": "Cộng số ba chữ số với số hai chữ số",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C8",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C9",
+      "title": "Trừ số hai chữ số khỏi số ba chữ số",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C9",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C9a",
+      "title": "Cộng có nhớ liên tiếp hai hàng",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C9a",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C10",
+      "title": "Cộng hai số ba chữ số",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C10",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C11",
+      "title": "Trừ hai số ba chữ số",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C11",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C12-add",
+      "title": "Cộng số bốn chữ số với số ba chữ số",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C12-add",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C12-chain",
+      "title": "Cộng rồi trừ trong chuỗi ba số",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C12-chain",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C13",
+      "title": "Cộng hai số bốn chữ số",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C13",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "C14",
+      "title": "Trừ hai số bốn chữ số",
+      "family": "accumulate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#C14",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M1",
+      "title": "Bảng nhân 2–5",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M1",
+      "questions": 26,
+      "assessmentPending": false
+    },
+    {
+      "id": "M2",
+      "title": "Bảng nhân 6–9",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M2",
+      "questions": 22,
+      "assessmentPending": false
+    },
+    {
+      "id": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M3",
+      "questions": 29,
+      "assessmentPending": false
+    },
+    {
+      "id": "M4",
+      "title": "Nhân 11",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M4",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M4a",
+      "title": "Nhân số hai chữ số nhỏ có nhớ",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M4a",
+      "questions": 39,
+      "assessmentPending": false
+    },
+    {
+      "id": "M5-25",
+      "title": "Nhân 25 bằng chia trước",
+      "family": "scale",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M5-25",
+      "questions": 22,
+      "assessmentPending": false
+    },
+    {
+      "id": "M5-5",
+      "title": "Nhân 5 bằng chia trước",
+      "family": "scale",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M5-5",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M6",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M7",
+      "title": "Nhân các số từ 12 đến 19",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M7",
+      "questions": 36,
+      "assessmentPending": false
+    },
+    {
+      "id": "M8",
+      "title": "Nhân các số gần 100",
+      "family": "compensate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M8",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M9",
+      "title": "Nhân số ba chữ số với một chữ số",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M9",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M10",
+      "title": "Nhân hai số hai chữ số",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M10",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M11",
+      "title": "Nhân hai số hai chữ số lớn",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M11",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "M12",
+      "title": "Nhân số ba chữ số với hai chữ số",
+      "family": "products",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#M12",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "D1",
+      "title": "Chia hết theo bảng 2–5",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D1",
+      "questions": 28,
+      "assessmentPending": false
+    },
+    {
+      "id": "D2",
+      "title": "Chia hết theo bảng 6–9",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D2",
+      "questions": 28,
+      "assessmentPending": false
+    },
+    {
+      "id": "D3",
+      "title": "Tìm số dư",
+      "family": "remainder",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D3",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "D4",
+      "title": "Chia từng phần, thương hai chữ số",
+      "family": "division",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D4",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "D4a",
+      "title": "Chia từng phần, thương 31–79",
+      "family": "division",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D4a",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "D5",
+      "title": "Chia số ba chữ số cho một chữ số",
+      "family": "division",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D5",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "D6",
+      "title": "Chia số ba chữ số cho hai chữ số",
+      "family": "division",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D6",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "D7",
+      "title": "Chia số bốn chữ số cho hai chữ số",
+      "family": "division",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#D7",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P1-10",
+      "title": "Lấy một phần mười",
+      "family": "portion",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P1-10",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P1-50",
+      "title": "Lấy một nửa",
+      "family": "portion",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P1-50",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P2-25",
+      "title": "Lấy một phần tư",
+      "family": "portion",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P2-25",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P2-75",
+      "title": "Lấy ba phần tư",
+      "family": "portion",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P2-75",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P2-20",
+      "title": "Lấy một phần năm",
+      "family": "portion",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P2-20",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P4-5",
+      "title": "Tìm 5% từ 10%",
+      "family": "rate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P4-5",
+      "questions": 24,
+      "assessmentPending": false
+    },
+    {
+      "id": "P4-15",
+      "title": "Ghép 10% và 5%",
+      "family": "rate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P4-15",
+      "questions": 24,
+      "assessmentPending": false
+    },
+    {
+      "id": "P3",
+      "title": "Tìm phân số của một số",
+      "family": "rate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P3",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P5",
+      "title": "Tìm phần trăm là bội của 5%",
+      "family": "rate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P5",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P6-up",
+      "title": "Tìm giá trị sau khi tăng",
+      "family": "rate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P6-up",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P6-down",
+      "title": "Tìm giá trị sau khi giảm",
+      "family": "rate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P6-down",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "P7",
+      "title": "Tìm số gốc khi biết một tỷ lệ",
+      "family": "rate",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#P7",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "S1",
+      "title": "Nhớ bình phương 3–12",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#S1",
+      "questions": 10,
+      "assessmentPending": true
+    },
+    {
+      "id": "S3",
+      "title": "Nhớ lũy thừa của 2",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#S3",
+      "questions": 5,
+      "assessmentPending": true
+    },
+    {
+      "id": "S5",
+      "title": "Nhớ lập phương 3–10",
+      "family": "recall",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#S5",
+      "questions": 8,
+      "assessmentPending": true
+    },
+    {
+      "id": "SQ13-19",
+      "title": "Bình phương 13–19",
+      "family": "square",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#SQ13-19",
+      "questions": 7,
+      "assessmentPending": true
+    },
+    {
+      "id": "SQ20-29",
+      "title": "Bình phương 20–29",
+      "family": "square",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#SQ20-29",
+      "questions": 10,
+      "assessmentPending": true
+    },
+    {
+      "id": "SQ30-39",
+      "title": "Bình phương 30–39",
+      "family": "square",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#SQ30-39",
+      "questions": 10,
+      "assessmentPending": true
+    },
+    {
+      "id": "SQ40-50",
+      "title": "Bình phương 40–50",
+      "family": "square",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#SQ40-50",
+      "questions": 11,
+      "assessmentPending": true
+    },
+    {
+      "id": "S9-square",
+      "title": "Bình phương 51–99",
+      "family": "square",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#S9-square",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "ROOT6-12",
+      "title": "Căn chính phương, căn 6–12",
+      "family": "root",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#ROOT6-12",
+      "questions": 7,
+      "assessmentPending": true
+    },
+    {
+      "id": "ROOT13-19",
+      "title": "Căn chính phương, căn 13–19",
+      "family": "root",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#ROOT13-19",
+      "questions": 7,
+      "assessmentPending": true
+    },
+    {
+      "id": "ROOT20-25",
+      "title": "Căn chính phương, căn 20–25",
+      "family": "root",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#ROOT20-25",
+      "questions": 6,
+      "assessmentPending": true
+    },
+    {
+      "id": "ROOT26-35",
+      "title": "Căn chính phương, căn 26–35",
+      "family": "root",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#ROOT26-35",
+      "questions": 10,
+      "assessmentPending": true
+    },
+    {
+      "id": "ROOT36-50",
+      "title": "Căn chính phương, căn 36–50",
+      "family": "root",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#ROOT36-50",
+      "questions": 15,
+      "assessmentPending": true
+    },
+    {
+      "id": "S9-root",
+      "title": "Căn chính phương, căn 51–99",
+      "family": "root",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#S9-root",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X1",
+      "title": "Tìm số hạng còn thiếu một chữ số",
+      "family": "inverse",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X1",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X3",
+      "title": "Tìm số hạng còn thiếu hai chữ số",
+      "family": "inverse",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X3",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X4",
+      "title": "Tìm thừa số còn thiếu",
+      "family": "inverse",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X4",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X2-add",
+      "title": "Nhân trước, cộng sau",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X2-add",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X2-sub",
+      "title": "Nhân trước, trừ sau",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X2-sub",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X5-add",
+      "title": "Tính ngoặc cộng rồi nhân",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X5-add",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X5-sub",
+      "title": "Tính ngoặc trừ rồi nhân",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X5-sub",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X5a-add",
+      "title": "Ngoặc, nhân, rồi cộng",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X5a-add",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X5a-sub",
+      "title": "Ngoặc, nhân, rồi trừ",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X5a-sub",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X6-add",
+      "title": "Nhân và chia rồi cộng",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X6-add",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X6-sub",
+      "title": "Nhân và chia rồi trừ",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X6-sub",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X7",
+      "title": "Nhân hai số cách đều một mốc",
+      "family": "symmetric",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X7",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X8-square-root",
+      "title": "Bình phương rồi trừ căn",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X8-square-root",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X8-root-square",
+      "title": "Căn cộng bình phương rồi trừ",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X8-root-square",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "X9",
+      "title": "Căn trong ngoặc rồi nhân",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#X9",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "T1-times25-root",
+      "title": "Nhân 25 cộng căn lớn",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#T1-times25-root",
+      "questions": 42,
+      "assessmentPending": false
+    },
+    {
+      "id": "T1-square-product",
+      "title": "Bình phương lớn trừ một tích",
+      "family": "expression",
+      "reviewVersion": "visual-library-progressive-v1",
+      "url": "http://127.0.0.1:65436/library.html#T1-square-product",
+      "questions": 42,
+      "assessmentPending": false
+    }
+  ],
+  "families": {
+    "recall": [
+      "C1",
+      "M1",
+      "M2",
+      "D1",
+      "D2",
+      "S1",
+      "S3",
+      "S5"
+    ],
+    "units": [
+      "C2"
+    ],
+    "bridge": [
+      "C3",
+      "C4"
+    ],
+    "accumulate": [
+      "C5",
+      "C5a",
+      "C5b",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C9a",
+      "C10",
+      "C11",
+      "C12-add",
+      "C13",
+      "C14"
+    ],
+    "expression": [
+      "C12-chain",
+      "X2-add",
+      "X2-sub",
+      "X5-add",
+      "X5-sub",
+      "X5a-add",
+      "X5a-sub",
+      "X6-add",
+      "X6-sub",
+      "X8-square-root",
+      "X8-root-square",
+      "X9",
+      "T1-times25-root",
+      "T1-square-product"
+    ],
+    "products": [
+      "M3",
+      "M4",
+      "M4a",
+      "M6",
+      "M7",
+      "M9",
+      "M10",
+      "M11",
+      "M12"
+    ],
+    "scale": [
+      "M5-25",
+      "M5-5"
+    ],
+    "compensate": [
+      "M8"
+    ],
+    "remainder": [
+      "D3"
+    ],
+    "division": [
+      "D4",
+      "D4a",
+      "D5",
+      "D6",
+      "D7"
+    ],
+    "portion": [
+      "P1-10",
+      "P1-50",
+      "P2-25",
+      "P2-75",
+      "P2-20"
+    ],
+    "rate": [
+      "P4-5",
+      "P4-15",
+      "P3",
+      "P5",
+      "P6-up",
+      "P6-down",
+      "P7"
+    ],
+    "square": [
+      "SQ13-19",
+      "SQ20-29",
+      "SQ30-39",
+      "SQ40-50",
+      "S9-square"
+    ],
+    "root": [
+      "ROOT6-12",
+      "ROOT13-19",
+      "ROOT20-25",
+      "ROOT26-35",
+      "ROOT36-50",
+      "S9-root"
+    ],
+    "inverse": [
+      "X1",
+      "X3",
+      "X4"
+    ],
+    "symmetric": [
+      "X7"
+    ]
+  },
+  "sourceHashes": {
+    "src/library/engine.js": "81310222778671f4f0eb07d5d4cc75685a5222213b3a24fbeb23fa23fe4f6800",
+    "public/learning-library.json": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "total": 157,
+  "pass": 157,
+  "fail": 0,
+  "timeout": 0,
+  "skip": 0,
+  "baselineFailuresObserved": false,
+  "typescriptApp": true,
+  "typescriptServer": true,
+  "exportWeb": true,
+  "extraChecks": [
+    "survey-http Vietnam midnight",
+    "AASA staging GET/HEAD JSON"
+  ],
+  "githubCI": {
+    "verify": "failure",
+    "step": "expo-doctor",
+    "sameAsMainBaseline": true,
+    "reason": "expo 57.0.30 expected ~57.0.31; expo-sharing 57.0.23 expected ~57.0.24",
+    "codeOrDependenciesChangedToBypass": false
+  }
+}

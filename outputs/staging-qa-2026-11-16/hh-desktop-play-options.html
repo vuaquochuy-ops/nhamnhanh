@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Học Hành máy tính</title>
+<style>
+:root{--paper:#EEF2F7;--grid:#DCE4EE;--gridM:#C6D3E3;--ink:#1C2A4A;--soft:#5B6B8C;--red:#D6362F;--hl:#FFE45C;--tick:#1E8C6E}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.4 -apple-system,"SF Pro Text",system-ui,sans-serif;padding:24px 16px}
+h1{font-size:22px;margin:0 0 6px}h2{font-size:18px;margin:32px 0 6px}p{margin:0 0 10px;color:var(--soft);max-width:900px}
+.frame{width:100%;max-width:1200px;aspect-ratio:16/9;border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;display:flex;flex-direction:column;font-size:clamp(9px,1.1vw,14px)}
+.nav{height:7%;background:#fff;border-bottom:2px solid var(--ink);display:flex;align-items:center;gap:2em;padding:0 18%}
+.nav b{font-size:1.3em}.nav .on{border-bottom:3px solid var(--hl);font-weight:800}
+.page{flex:1;display:flex;flex-direction:column;padding:2% 18% 1.5%}
+.top{display:flex;justify-content:space-between;align-items:center;height:2.6em}
+.top .t{font-weight:800;font-size:1.25em}.top span{color:var(--soft);font-weight:600}
+.main{flex:1;display:flex;align-items:center;gap:2.2em}
+.side{width:17em}.lbl{color:var(--soft);font-weight:600;font-size:.95em}
+.big{font-size:3.4em;font-weight:900;letter-spacing:-1px;line-height:1.1}
+.track{height:6px;background:var(--gridM);border-radius:3px;margin-top:.5em}.track i{display:block;height:100%;background:var(--ink);border-radius:3px}
+.stats{margin-top:1.4em;border-top:2px solid var(--ink)}.row{display:flex;justify-content:space-between;height:2.7em;align-items:center;border-bottom:1px solid var(--soft)}
+.row b{font-size:1.15em}.g{color:var(--tick)}.r{color:var(--red)}
+.center{flex:1;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding-left:1em}
+.q{font-size:6em;font-weight:900;line-height:1}.ans{display:flex;align-items:center;gap:.4em;margin-top:.5em}.ans .eq{font-size:4em;font-weight:900}.ans .in{width:2.4em;border-bottom:4px solid var(--red);height:3.6em}
+.feed .f{display:flex;justify-content:space-between;height:2.35em;align-items:center;border-bottom:1px solid var(--gridM);font-weight:700;font-size:1.05em}
+.legend{display:flex;justify-content:center;gap:.5em;align-items:center;padding-top:.6em;font-size:.95em}
+kbd{border:1.5px solid var(--ink);border-radius:5px;padding:0 .4em;background:#fff;font:inherit;font-weight:700;box-shadow:0 2px 0 var(--ink)}
+.cells{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;position:relative}.cells i{height:1.5em;border:1px solid var(--gridM);border-radius:4px;background:var(--paper)}
+.cells i.ok{background:var(--tick);border-color:var(--tick)}.cells i.x{background:var(--red);border-color:var(--red)}
+.goalbox{background:#fff;border:2px solid var(--ink);border-radius:14px;box-shadow:0 3px 0 var(--ink);padding:.7em .9em;margin-top:1.2em}
+.marks{display:flex;justify-content:space-between;font-style:italic;font-weight:900;color:var(--red);font-size:.95em;margin-top:.3em}
+.vcells{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.vcells i{height:1.6em;border:1px solid var(--gridM);border-radius:4px;background:var(--paper)}.vcells i.ok{background:var(--tick);border-color:var(--tick)}.vcells i.x{background:var(--red);border-color:var(--red)}
+.tag{display:inline-block;background:var(--hl);font-weight:800;padding:0 .4em;border-radius:4px}
+.fail{background:var(--red);color:#fff;border-radius:8px;padding:.2em .6em;font-weight:800}
+.note{border-left:4px solid var(--hl);padding:6px 12px;background:#FFFBE0;margin:10px 0;max-width:900px;color:var(--ink)}
+</style></head><body>
+<h1>Học Hành trên máy tính — 2 phương án màn chơi</h1>
+<p>Cả hai bỏ bàn phím số trên màn (máy tính gõ bằng bàn phím thật), câu hỏi to ở giữa, giống cách Cháy Não và Luyện tập đang làm trên máy tính. Khác nhau ở chỗ đặt <b>thanh 20 ô</b> (mục tiêu đạt màn).</p>
+
+<h2>A · Giống hệt Cháy Não / Luyện tập (đề xuất)</h2>
+<p>Trái: đồng hồ câu, tiến độ, số đúng/trượt, mốc điểm. Giữa: câu hỏi. Phải: các câu vừa làm. 20 ô xếp thành 4 hàng × 5 trong cột trái.</p>
+<div class="frame"><div class="nav"><b>Nhẩm Nhanh</b><span>Chơi</span><span class="on">Học Hành</span><span>Đối đầu</span><span>Ngôi đền</span></div>
+<div class="page">
+ <div class="top"><span>← Thoát</span><div class="t">Lớp 1 · Màn 3 · Cộng trong 10</div><span>Chơi lại</span></div>
+ <div class="main">
+  <div class="side">
+   <div class="lbl">Còn lại câu này</div><div class="big">2,4s</div><div class="track"><i style="width:80%"></i></div>
+   <div class="stats">
+    <div class="row"><span>Câu</span><b>7 / 20</b></div>
+    <div class="row"><span>Đúng kịp giờ</span><b class="g">5</b></div>
+    <div class="row"><span>Trượt</span><b class="r">1 / 5</b></div>
+   </div>
+   <div style="margin-top:1em" class="vcells"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i></div>
+   <div class="marks"><span>16 ô = đạt 8</span><span>18 = 9</span><span>20 = 10</span></div>
+  </div>
+  <div class="center"><div class="q">3 + 4</div><div class="ans"><span class="eq">=</span><span class="in"></span></div></div>
+  <div class="side feed"><div class="lbl" style="margin-bottom:.4em">Vừa làm</div>
+   <div class="f"><span>5 + 2 = 7</span><span class="g">✓</span></div><div class="f"><span>6 + 3 = 8</span><span class="r">✗</span></div><div class="f"><span>4 + 4 = 8</span><span class="g">✓</span></div><div class="f"><span>2 + 5 = 7</span><span class="g">✓</span></div><div class="f"><span>1 + 6 = 7</span><span class="g">✓</span></div><div class="f"><span>3 + 3 = 6</span><span class="g">✓</span></div>
+  </div>
+ </div>
+ <div class="legend"><kbd>0–9</kbd> nhập số <kbd>delete</kbd> xoá <kbd>Space</kbd> bỏ qua <kbd>Esc</kbd> thoát</div>
+</div></div>
+
+<h2>B · Thanh 20 ô nằm ngang phía trên</h2>
+<p>Giữ thanh 20 ô quen thuộc của bản điện thoại, đặt ngang trên đầu. Dưới là 3 cột như A. Câu hỏi thấp hơn một chút.</p>
+<div class="frame"><div class="nav"><b>Nhẩm Nhanh</b><span>Chơi</span><span class="on">Học Hành</span><span>Đối đầu</span><span>Ngôi đền</span></div>
+<div class="page">
+ <div class="top"><span>← Thoát</span><div class="t">Lớp 1 · Màn 3 · Cộng trong 10</div><span class="fail">Đã trượt · Chơi lại</span></div>
+ <div class="goalbox"><div style="display:flex;justify-content:space-between;font-weight:700;color:var(--soft);margin-bottom:.4em"><span>Đúng <b class="g">5</b> / 20</span><span>Trượt <b class="r">5</b></span></div>
+  <div class="cells"><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></div>
+  <div class="marks" style="justify-content:flex-end;gap:3em"><span style="text-decoration:line-through;color:#7B89A0">8 đạt</span><span style="text-decoration:line-through;color:#7B89A0">9</span><span style="text-decoration:line-through;color:#7B89A0">10</span></div></div>
+ <div class="main">
+  <div class="side"><div class="lbl">Còn lại câu này</div><div class="big">2,4s</div><div class="track"><i style="width:80%"></i></div><div class="stats"><div class="row"><span>Câu</span><b>11 / 20</b></div></div></div>
+  <div class="center"><div class="q">3 + 4</div><div class="ans"><span class="eq">=</span><span class="in"></span></div></div>
+  <div class="side feed"><div class="lbl" style="margin-bottom:.4em">Vừa làm</div><div class="f"><span>6 + 3 = 8</span><span class="r">✗</span></div><div class="f"><span>4 + 4 = 8</span><span class="g">✓</span></div><div class="f"><span>2 + 5 = 7</span><span class="g">✓</span></div></div>
+ </div>
+ <div class="legend"><kbd>0–9</kbd> nhập số <kbd>delete</kbd> xoá <kbd>Space</kbd> bỏ qua <kbd>Esc</kbd> thoát</div>
+</div></div>
+<div class="note">Cả hai phương án giữ nguyên: luật (20 câu, đúng kịp giờ 16 câu là đạt), nút "Đã trượt · Chơi lại" màu đỏ khi trượt đủ 5, nền đỏ nhạt + "Đáp án: 7" khi sai/hết giờ, đếm ngược 3-2-1 đầu ván. Màn hình &lt; 1024px (điện thoại, iPad dọc) giữ như cũ.</div>
+</body></html>

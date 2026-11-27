@@ -1,0 +1,321 @@
+{
+  "snapshot_vn": "2026-11-11T14:13:51.531000+07:00",
+  "last_received_vn": "2026-11-11T14:13:48.283000+07:00",
+  "missing": [],
+  "excluded_identities": 52,
+  "schema": {
+    "research_events": [
+      "event",
+      "visitor",
+      "user_id",
+      "session",
+      "play",
+      "type",
+      "mode",
+      "occurred",
+      "received",
+      "version",
+      "source",
+      "device",
+      "data"
+    ],
+    "research_flags": [
+      "identity",
+      "is_test",
+      "note",
+      "updated"
+    ],
+    "domain_moves": [
+      "id",
+      "source_visitor",
+      "destination_visitor",
+      "from_host",
+      "to_host",
+      "login",
+      "login_carried",
+      "keys",
+      "bytes",
+      "created",
+      "redeemed",
+      "outcome"
+    ]
+  },
+  "since_release": {
+    "from": "2026-11-10T01:18:36+07:00",
+    "to": "2026-11-11T14:13:51.531000+07:00",
+    "groups": {
+      "nham-nhanh.vercel.app / failed / network / -": {
+        "events": 2,
+        "visitors": 2
+      },
+      "nham-nhanh.vercel.app / failed / timeout / -": {
+        "events": 5,
+        "visitors": 5
+      },
+      "nham-nhanh.vercel.app / skipped / active_room / -": {
+        "events": 2,
+        "visitors": 2
+      },
+      "nham-nhanh.vercel.app / skipped / failed_recently / -": {
+        "events": 1,
+        "visitors": 1
+      },
+      "nham-nhanh.vercel.app / skipped / handoff / -": {
+        "events": 24,
+        "visitors": 14
+      },
+      "nham-nhanh.vercel.app / skipped / standalone / -": {
+        "events": 75,
+        "visitors": 35
+      },
+      "nhamnhanh.com / arrived / - / fresh": {
+        "events": 61,
+        "visitors": 61
+      },
+      "nhamnhanh.com / arrived / - / repeat": {
+        "events": 70,
+        "visitors": 44
+      },
+      "nhamnhanh.com / failed / expired / -": {
+        "events": 4,
+        "visitors": 4
+      },
+      "nhamnhanh.com / failed / redeem_network / -": {
+        "events": 2,
+        "visitors": 2
+      },
+      "nhamnhanh.com / redeemed / - / data": {
+        "events": 96,
+        "visitors": 96
+      },
+      "nhamnhanh.com / redeemed / resync / data": {
+        "events": 7,
+        "visitors": 7
+      }
+    },
+    "errors": {
+      "events": 14,
+      "visitors": 14
+    },
+    "error_visitors_with_later_client_redeemed": 0,
+    "mature_tickets": {
+      "created": 143,
+      "server_redeemed": 110,
+      "source_visitors": 132,
+      "source_visitors_server_redeemed": 108,
+      "login_tickets": 38,
+      "login_carried": 28,
+      "login_outcomes": {
+        "None": 38
+      }
+    },
+    "last_error_vn": "2026-11-11T10:20:46.594000+07:00"
+  },
+  "days": {
+    "2026-11-09": {
+      "from": "2026-11-09T00:00:00+07:00",
+      "to": "2026-11-10T00:00:00+07:00",
+      "groups": {
+        "nham-nhanh.vercel.app / failed / network / -": {
+          "events": 5,
+          "visitors": 5
+        },
+        "nham-nhanh.vercel.app / failed / timeout / -": {
+          "events": 4,
+          "visitors": 3
+        },
+        "nham-nhanh.vercel.app / skipped / active_room / -": {
+          "events": 19,
+          "visitors": 1
+        },
+        "nham-nhanh.vercel.app / skipped / handoff / -": {
+          "events": 20,
+          "visitors": 17
+        },
+        "nham-nhanh.vercel.app / skipped / loop / -": {
+          "events": 3,
+          "visitors": 1
+        },
+        "nham-nhanh.vercel.app / skipped / standalone / -": {
+          "events": 70,
+          "visitors": 21
+        },
+        "nham-nhanh.vercel.app / skipped / too_big / -": {
+          "events": 26,
+          "visitors": 8
+        },
+        "nhamnhanh.com / arrived / - / fresh": {
+          "events": 56,
+          "visitors": 56
+        },
+        "nhamnhanh.com / arrived / - / repeat": {
+          "events": 30,
+          "visitors": 16
+        },
+        "nhamnhanh.com / failed / expired / -": {
+          "events": 3,
+          "visitors": 3
+        },
+        "nhamnhanh.com / redeemed / - / data": {
+          "events": 101,
+          "visitors": 98
+        },
+        "nhamnhanh.com / redeemed / resync / data": {
+          "events": 1,
+          "visitors": 1
+        }
+      },
+      "errors": {
+        "events": 38,
+        "visitors": 19
+      },
+      "error_visitors_with_later_client_redeemed": 8,
+      "mature_tickets": {
+        "created": 149,
+        "server_redeemed": 111,
+        "source_visitors": 135,
+        "source_visitors_server_redeemed": 106,
+        "login_tickets": 24,
+        "login_carried": 17,
+        "login_outcomes": {
+          "None": 24
+        }
+      },
+      "last_error_vn": "2026-11-09T19:02:52.543000+07:00"
+    },
+    "2026-11-10": {
+      "from": "2026-11-10T00:00:00+07:00",
+      "to": "2026-11-11T00:00:00+07:00",
+      "groups": {
+        "nham-nhanh.vercel.app / failed / network / -": {
+          "events": 2,
+          "visitors": 2
+        },
+        "nham-nhanh.vercel.app / failed / server / -": {
+          "events": 2,
+          "visitors": 2
+        },
+        "nham-nhanh.vercel.app / failed / timeout / -": {
+          "events": 3,
+          "visitors": 3
+        },
+        "nham-nhanh.vercel.app / skipped / active_room / -": {
+          "events": 1,
+          "visitors": 1
+        },
+        "nham-nhanh.vercel.app / skipped / failed_recently / -": {
+          "events": 11,
+          "visitors": 1
+        },
+        "nham-nhanh.vercel.app / skipped / handoff / -": {
+          "events": 16,
+          "visitors": 10
+        },
+        "nham-nhanh.vercel.app / skipped / standalone / -": {
+          "events": 65,
+          "visitors": 34
+        },
+        "nhamnhanh.com / arrived / - / fresh": {
+          "events": 53,
+          "visitors": 53
+        },
+        "nhamnhanh.com / arrived / - / repeat": {
+          "events": 46,
+          "visitors": 32
+        },
+        "nhamnhanh.com / failed / expired / -": {
+          "events": 4,
+          "visitors": 4
+        },
+        "nhamnhanh.com / failed / redeem_network / -": {
+          "events": 1,
+          "visitors": 1
+        },
+        "nhamnhanh.com / redeemed / - / data": {
+          "events": 82,
+          "visitors": 82
+        },
+        "nhamnhanh.com / redeemed / resync / data": {
+          "events": 6,
+          "visitors": 6
+        }
+      },
+      "errors": {
+        "events": 23,
+        "visitors": 13
+      },
+      "error_visitors_with_later_client_redeemed": 2,
+      "mature_tickets": {
+        "created": 126,
+        "server_redeemed": 96,
+        "source_visitors": 115,
+        "source_visitors_server_redeemed": 94,
+        "login_tickets": 37,
+        "login_carried": 24,
+        "login_outcomes": {
+          "None": 37
+        }
+      },
+      "last_error_vn": "2026-11-10T22:04:05.089000+07:00"
+    },
+    "2026-11-11": {
+      "from": "2026-11-11T00:00:00+07:00",
+      "to": "2026-11-11T14:13:51.531000+07:00",
+      "groups": {
+        "nham-nhanh.vercel.app / failed / timeout / -": {
+          "events": 2,
+          "visitors": 2
+        },
+        "nham-nhanh.vercel.app / skipped / active_room / -": {
+          "events": 1,
+          "visitors": 1
+        },
+        "nham-nhanh.vercel.app / skipped / handoff / -": {
+          "events": 9,
+          "visitors": 7
+        },
+        "nham-nhanh.vercel.app / skipped / standalone / -": {
+          "events": 13,
+          "visitors": 9
+        },
+        "nhamnhanh.com / arrived / - / fresh": {
+          "events": 15,
+          "visitors": 15
+        },
+        "nhamnhanh.com / arrived / - / repeat": {
+          "events": 26,
+          "visitors": 17
+        },
+        "nhamnhanh.com / failed / redeem_network / -": {
+          "events": 1,
+          "visitors": 1
+        },
+        "nhamnhanh.com / redeemed / - / data": {
+          "events": 15,
+          "visitors": 15
+        },
+        "nhamnhanh.com / redeemed / resync / data": {
+          "events": 1,
+          "visitors": 1
+        }
+      },
+      "errors": {
+        "events": 3,
+        "visitors": 3
+      },
+      "error_visitors_with_later_client_redeemed": 0,
+      "mature_tickets": {
+        "created": 23,
+        "server_redeemed": 16,
+        "source_visitors": 22,
+        "source_visitors_server_redeemed": 16,
+        "login_tickets": 4,
+        "login_carried": 4,
+        "login_outcomes": {
+          "None": 4
+        }
+      },
+      "last_error_vn": "2026-11-11T10:20:46.594000+07:00"
+    }
+  }
+}

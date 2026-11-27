@@ -1,0 +1,193 @@
+linux	Set up job	﻿2026-11-06T15:26:13.3664983Z Current runner version: '2.338.2'
+linux	Set up job	2026-11-06T15:26:13.3705484Z ##[group]Runner Image Provisioner
+linux	Set up job	2026-11-06T15:26:13.3706902Z Hosted Compute Agent
+linux	Set up job	2026-11-06T15:26:13.3707962Z Version: 20261028.624
+linux	Set up job	2026-11-06T15:26:13.3708842Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+linux	Set up job	2026-11-06T15:26:13.3709785Z Build Date: 2026-10-28T21:51:42Z
+linux	Set up job	2026-11-06T15:26:13.3711590Z Worker ID: {542b71b9-e556-4e8d-b61d-d607f2e47125}
+linux	Set up job	2026-11-06T15:26:13.3712604Z Region: centralus
+linux	Set up job	2026-11-06T15:26:13.3713416Z Cloud: Azure
+linux	Set up job	2026-11-06T15:26:13.3714117Z ##[endgroup]
+linux	Set up job	2026-11-06T15:26:13.3716019Z ##[group]Operating System
+linux	Set up job	2026-11-06T15:26:13.3717159Z Ubuntu
+linux	Set up job	2026-11-06T15:26:13.3717813Z 24.04.5
+linux	Set up job	2026-11-06T15:26:13.3719016Z LTS
+linux	Set up job	2026-11-06T15:26:13.3719774Z ##[endgroup]
+linux	Set up job	2026-11-06T15:26:13.3720615Z ##[group]Runner Image
+linux	Set up job	2026-11-06T15:26:13.3721693Z Image: ubuntu-24.04
+linux	Set up job	2026-11-06T15:26:13.3722553Z Version: 20261101.360.1
+linux	Set up job	2026-11-06T15:26:13.3724618Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261101.360/images/ubuntu/Ubuntu2404-Readme.md
+linux	Set up job	2026-11-06T15:26:13.3727077Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261101.360
+linux	Set up job	2026-11-06T15:26:13.3728610Z ##[endgroup]
+linux	Set up job	2026-11-06T15:26:13.3730051Z ##[group]GITHUB_TOKEN Permissions
+linux	Set up job	2026-11-06T15:26:13.3734095Z Contents: read
+linux	Set up job	2026-11-06T15:26:13.3734976Z Metadata: read
+linux	Set up job	2026-11-06T15:26:13.3735755Z ##[endgroup]
+linux	Set up job	2026-11-06T15:26:13.3738900Z Secret source: Actions
+linux	Set up job	2026-11-06T15:26:13.3740583Z Cache mode: write
+linux	Set up job	2026-11-06T15:26:13.3742760Z Prepare workflow directory
+linux	Set up job	2026-11-06T15:26:13.4149108Z Prepare all required actions
+linux	Set up job	2026-11-06T15:26:13.4214234Z Getting action download info
+linux	Set up job	2026-11-06T15:26:13.7028725Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+linux	Set up job	2026-11-06T15:26:13.8902431Z Complete job name: linux
+linux	Run actions/checkout@v4	﻿2026-11-06T15:26:13.9685375Z ##[group]Run actions/checkout@v4
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9686068Z with:
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9686485Z   repository: vuaquochuy-ops/nham-nhanh-giai-doan-1
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9689605Z   token: ***
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9689973Z   ssh-strict: true
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9690337Z   ssh-user: git
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9690850Z   persist-credentials: true
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9691258Z   clean: true
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9691632Z   sparse-checkout-cone-mode: true
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9692063Z   fetch-depth: 1
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9692419Z   fetch-tags: false
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9692788Z   show-progress: true
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9693153Z   lfs: false
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9693491Z   submodules: false
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9693855Z   set-safe-directory: true
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9694265Z   allow-unsafe-pr-checkout: false
+linux	Run actions/checkout@v4	2026-11-06T15:26:13.9694886Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.1998523Z Syncing repository: vuaquochuy-ops/nham-nhanh-giai-doan-1
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2001141Z ##[group]Getting Git version info
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2002051Z Working directory is '/home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1'
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2010288Z [command]/usr/bin/git version
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2084384Z git version 2.56.0
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2089095Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2126008Z Temporarily overriding HOME='/home/runner/work/_temp/64c9eb8d-27af-4272-ad5f-4b23667478bc' before making global git config changes
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2128643Z Adding repository directory to the temporary git global config as a safe directory
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2130837Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2408291Z Deleting the contents of '/home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1'
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2432239Z ##[group]Initializing the repository
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2447188Z [command]/usr/bin/git init /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2449059Z hint: Using 'master' as the name for the initial branch. This default branch name
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2452396Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2454218Z hint: to use in all of your new repositories, which will suppress this warning,
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2471437Z hint: call:
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2473605Z hint:
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2476339Z hint: 	git config --global init.defaultBranch <name>
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2477246Z hint:
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2478095Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2479466Z hint: 'development'. The just-created branch can be renamed via this command:
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2480579Z hint:
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2481396Z hint: 	git branch -m <name>
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2482090Z hint:
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2483014Z hint: Disable this message with "git config set advice.defaultBranchName false"
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2484977Z Initialized empty Git repository in /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1/.git/
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2487701Z [command]/usr/bin/git remote add origin https://github.com/vuaquochuy-ops/nham-nhanh-giai-doan-1
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2490165Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2491322Z ##[group]Disabling automatic garbage collection
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2492331Z [command]/usr/bin/git config --local gc.auto 0
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2571674Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2573011Z ##[group]Setting up auth
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2574607Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.2651727Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3107470Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3148995Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3500054Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3504690Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3680506Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3728164Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3729840Z ##[group]Fetching the repository
+linux	Run actions/checkout@v4	2026-11-06T15:26:14.3739916Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +9fc984b6f32958994740edd7e03d2380303360dd:refs/remotes/origin/codex/backup-cache-20261106
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.1864128Z From https://github.com/vuaquochuy-ops/nham-nhanh-giai-doan-1
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.1866360Z  * [new ref]         9fc984b6f32958994740edd7e03d2380303360dd -> origin/codex/backup-cache-20261106
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.1869282Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.1869962Z ##[group]Determining the checkout info
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.1870966Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.1871523Z [command]/usr/bin/git sparse-checkout disable
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.2701986Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.3602278Z ##[group]Checking out the ref
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.3603252Z [command]/usr/bin/git checkout --progress --force -B codex/backup-cache-20261106 refs/remotes/origin/codex/backup-cache-20261106
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.7411751Z Switched to a new branch 'codex/backup-cache-20261106'
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.7412891Z branch 'codex/backup-cache-20261106' set up to track 'origin/codex/backup-cache-20261106'.
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.7489784Z ##[endgroup]
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.7861926Z [command]/usr/bin/git log -1 --format=%H
+linux	Run actions/checkout@v4	2026-11-06T15:26:16.7874063Z 9fc984b6f32958994740edd7e03d2380303360dd
+linux	Test with the production Linux runtime	﻿2026-11-06T15:26:16.8363026Z ##[group]Run docker run --rm -v "$GITHUB_WORKSPACE:/work" -w /work node:22-alpine sh -ec '
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8364042Z ^[[36;1mdocker run --rm -v "$GITHUB_WORKSPACE:/work" -w /work node:22-alpine sh -ec '^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8365136Z ^[[36;1m  apk add --no-cache build-base^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8365738Z ^[[36;1m  cc -O2 -Wall -Wextra -Werror -std=c11 -static -o /usr/local/bin/nham-cache-advice server/cacheAdvice.c^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8366340Z ^[[36;1m  cd server^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8366640Z ^[[36;1m  npm ci --no-audit --no-fund^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8367026Z ^[[36;1m  node --import tsx backupcachetest.ts^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8367441Z ^[[36;1m  node --import tsx hardeningtest.ts^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8367793Z ^[[36;1m'^[[0m
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8392405Z shell: /usr/bin/bash -e {0}
+linux	Test with the production Linux runtime	2026-11-06T15:26:16.8392648Z ##[endgroup]
+linux	Test with the production Linux runtime	2026-11-06T15:26:17.2061806Z Unable to find image 'node:22-alpine' locally
+linux	Test with the production Linux runtime	2026-11-06T15:26:17.8775979Z 22-alpine: Pulling from library/node
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.1403409Z 881fc932939e: Pulling fs layer
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.1405127Z 2a9491572f6e: Pulling fs layer
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.1406603Z df11f9b3da94: Pulling fs layer
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.1413051Z 071409a40254: Pulling fs layer
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.1413940Z 071409a40254: Waiting
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.3222124Z df11f9b3da94: Verifying Checksum
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.3226099Z df11f9b3da94: Download complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.3415478Z 881fc932939e: Verifying Checksum
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.3416066Z 881fc932939e: Download complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.4621262Z 071409a40254: Verifying Checksum
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.4630878Z 071409a40254: Download complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.4939627Z 881fc932939e: Pull complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.5328096Z 2a9491572f6e: Verifying Checksum
+linux	Test with the production Linux runtime	2026-11-06T15:26:18.5329261Z 2a9491572f6e: Download complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:22.5770104Z 2a9491572f6e: Pull complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:22.6845871Z df11f9b3da94: Pull complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:22.6985003Z 071409a40254: Pull complete
+linux	Test with the production Linux runtime	2026-11-06T15:26:22.7021476Z Digest: sha256:0e1754758c2df4cfa3e68d59e2e1b7374bb7fd9ea6328eaaacf15cc934af8202
+linux	Test with the production Linux runtime	2026-11-06T15:26:22.7045680Z Status: Downloaded newer image for node:22-alpine
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.2214878Z ( 1/19) Installing jansson (2.15.0-r0)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.2342337Z ( 2/19) Installing zstd-libs (1.5.7-r2)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.2509425Z ( 3/19) Installing binutils (2.45.1-r1)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.3155666Z ( 4/19) Installing libmagic (5.47-r2)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.3426815Z ( 5/19) Installing file (5.47-r2)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.3548588Z ( 6/19) Installing libgcc-static (15.2.0-r5)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.3778319Z ( 7/19) Installing libgomp (15.2.0-r5)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.3925494Z ( 8/19) Installing gmp (6.3.0-r4)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.4070500Z ( 9/19) Installing isl26 (0.26-r2)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.4293814Z (10/19) Installing mpfr4 (4.2.2-r0)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.4452737Z (11/19) Installing mpc1 (1.3.1-r1)
+linux	Test with the production Linux runtime	2026-11-06T15:26:23.4584527Z (12/19) Installing gcc (15.2.0-r5)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.2064300Z (13/19) Installing libstdc++-dev (15.2.0-r5)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.3350543Z (14/19) Installing musl-dev (1.2.6-r3)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.3919618Z (15/19) Installing g++ (15.2.0-r5)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.6111362Z (16/19) Installing make (4.4.1-r4)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.6243827Z (17/19) Installing fortify-headers (3.0.1-r2)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.6374310Z (18/19) Installing patch (2.8.1-r0)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.6503639Z (19/19) Installing build-base (0.5-r4)
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.6504326Z Executing busybox-1.37.0-r31.trigger
+linux	Test with the production Linux runtime	2026-11-06T15:26:24.6572146Z OK: 275.5 MiB in 38 packages
+linux	Test with the production Linux runtime	2026-11-06T15:26:25.9632166Z 
+linux	Test with the production Linux runtime	2026-11-06T15:26:25.9632993Z added 8 packages in 1s
+linux	Test with the production Linux runtime	2026-11-06T15:26:25.9640953Z npm notice
+linux	Test with the production Linux runtime	2026-11-06T15:26:25.9641935Z npm notice New major version of npm available! 10.9.9 -> 12.2.2
+linux	Test with the production Linux runtime	2026-11-06T15:26:25.9642948Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.2
+linux	Test with the production Linux runtime	2026-11-06T15:26:25.9648221Z npm notice To update run: npm install -g npm@12.2.2
+linux	Test with the production Linux runtime	2026-11-06T15:26:25.9648734Z npm notice
+linux	Test with the production Linux runtime	2026-11-06T15:26:26.2341459Z (node:41) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+linux	Test with the production Linux runtime	2026-11-06T15:26:26.2361724Z (Use `node --trace-warnings ...` to show where the warning was created)
+linux	Test with the production Linux runtime	2026-11-06T15:26:27.7071883Z NATIVE_CACHE_ADVICE {"supported":true,"files":3,"bytes":35654854,"residentBeforeBytes":35659776,"residentAfterBytes":0,"failures":0,"elapsedMs":329}
+linux	Test with the production Linux runtime	2026-11-06T15:26:27.7078578Z PASS consistent backup/restore, single-flight, success/timeout/failure scratch cleanup, optional-helper fallback, unchanged source/completed backups, partial/live/symlink exclusions.
+linux	Test with the production Linux runtime	2026-11-06T15:26:28.9489462Z (node:125) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+linux	Test with the production Linux runtime	2026-11-06T15:26:28.9490275Z (Use `node --trace-warnings ...` to show where the warning was created)
+linux	Test with the production Linux runtime	2026-11-06T15:26:36.5449744Z ✓ Socket lỗi UTF-8/quá lớn/spam chỉ đóng kết nối vi phạm; backend còn hoạt động.
+linux	Test with the production Linux runtime	2026-11-06T15:26:41.1962807Z ✓ Báo cáo riêng giữ kết quả/bộ lọc/mẫu số; heap 768 MiB, dedupe/hàng đợi/đóng/lỗi và log không lộ dữ liệu.
+linux	Test with the production Linux runtime	2026-11-06T15:26:41.2422794Z ✓ Lỗi lưu trữ trả 503 để retry; gửi lại cùng ticket không mất hoặc cộng trùng ván.
+linux	Test with the production Linux runtime	2026-11-06T15:26:41.5545107Z ✓ Backup nhất quán, nén và khôi phục đủ tracking; không sửa DB nguồn.
+linux	Test with the production Linux runtime	2026-11-06T15:26:41.8047731Z ✓ Tải backup chỉ bằng quyền admin, file restore giữ đầy đủ sự kiện.
+linux	Test with the production Linux runtime	2026-11-06T15:26:41.9004138Z ✓ Deploy hủy trận đang chạy, không ghi người thắng do đóng server.
+linux	Post Run actions/checkout@v4	﻿2026-11-06T15:26:42.8724462Z Post job cleanup.
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:42.9581356Z [command]/usr/bin/git version
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:42.9602953Z git version 2.56.0
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:42.9651223Z Temporarily overriding HOME='/home/runner/work/_temp/f94a379e-5186-4abf-9514-d072590615a7' before making global git config changes
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:42.9652453Z Adding repository directory to the temporary git global config as a safe directory
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:42.9672487Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:42.9721475Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:42.9801595Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:43.0164314Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:43.0191333Z http.https://github.com/.extraheader
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:43.0241607Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:43.0252278Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:43.0682104Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+linux	Post Run actions/checkout@v4	2026-11-06T15:26:43.0764620Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+linux	Complete job	﻿2026-11-06T15:26:43.1280156Z Cleaning up orphan processes
+linux	Complete job	2026-11-06T15:26:43.1620023Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

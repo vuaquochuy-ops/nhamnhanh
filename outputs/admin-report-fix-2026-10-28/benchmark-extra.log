@@ -1,0 +1,5 @@
+{"side": "after", "round": 4, "ms": 893156}
+{"side": "before", "round": 4, "ms": 32168}
+{"side": "before", "round": 5, "ms": 29499}
+{"side": "after", "round": 5, "ms": 18948}
+{"node": "22.23.4", "beforeMedianMs": 30616, "afterMedianMs": 30216, "allOutputsEqual": true, "limits": "local macOS; no regression suite running in parallel; not production container latency", "improvementPercent": 1.3}

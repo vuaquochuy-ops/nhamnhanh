@@ -1,0 +1,12 @@
+{
+  "status": "REPRODUCED",
+  "storage": "empty",
+  "journey": {
+    "level": 1,
+    "xp": 0,
+    "totalCorrect": 0,
+    "bosses": 0
+  },
+  "renderGuardTruthiness": true,
+  "reason": "loadJourney returns a truthy default for empty storage; DesktopMenu/MenuScreen show the preserved-history message whenever journey is truthy. Observed in fresh private Safari before any play."
+}

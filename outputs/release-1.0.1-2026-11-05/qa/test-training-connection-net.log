@@ -1,0 +1,3 @@
+{"status":"PASS","requests":17,"checks":["compact hub and legacy compatibility","HTTP502 before commit retries","HTTP503 after OPEN commit replays idempotently","lost BATCH response retains same id/body","answer counted once","revision progresses once","phase timings/correlation ids","no inferred Master","journal BEGIN/SUBMIT2300ms in one packet","journal BEGIN/TIMEOUT in one packet","lost journal receipt is idempotent"],"scope":"actual production HTTP and real client API/retry, synthetic guest, disposable DB"}
+(node:56893) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

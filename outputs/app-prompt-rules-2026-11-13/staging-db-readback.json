@@ -1,0 +1,383 @@
+{
+  "scope": "deployment",
+  "deploymentId": "446f0e81-e94a-4ef5-a3a8-3518442e44bd",
+  "serviceId": "d5fd6add-332e-4b14-820c-c730121a0581",
+  "environmentId": "21495f15-dac7-418e-b4cf-dd67181500ce",
+  "status": "SUCCESS",
+  "deploy": [
+    {
+      "timestamp": "2026-11-13T16:40:06.675612058Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"other\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"not_ios\",\"env\":\"other\",\"isReturning\":true,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"other\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"not_ios\",\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:11.326775162Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"standalone_first_open\",\"fromApp\":0,\"browserContext\":\"standalone\",\"hsRounds\":\"0\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"standalone_restore_failed\",\"fromApp\":0,\"browserContext\":\"standalone\",\"hsRounds\":\"0\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:11.435287359Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"standalone\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"standalone\",\"env\":\"ios-standalone\",\"isReturning\":true,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"standalone\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"standalone\",\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"welcome_shown\",\"fromApp\":0,\"browserContext\":\"standalone\",\"hsRounds\":\"0\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:41.882259350Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_bar_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"ct\":\"web_card\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:43.024900299Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"inapp-ios\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"env\":\"ios-inapp\",\"isReturning\":false,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_bar_shown\",\"fromApp\":0,\"browserContext\":\"inapp-ios\",\"hsRounds\":\"0\",\"ct\":\"web_card\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"inapp-ios\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:49.450563575Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_bar_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"ct\":\"web_card\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:50.973861613Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"versus_invite\",\"action\":\"invite_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"events\":1},{\"type\":\"room_view\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"pairTotal\":\"0\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:52.044897371Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"versus_invite\",\"action\":\"invite_open\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"joinVia\":\"link\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:52.676688975Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"room_join\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"joinVia\":\"link\",\"events\":1},{\"type\":\"versus_invite\",\"action\":\"invite_join_auto\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"joinVia\":\"link\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:53.064179197Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"room_view\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"joinVia\":\"link\",\"pairTotal\":\"0\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:40:53.064187147Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"room_view\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"pairTotal\":\"0\",\"events\":1},{\"type\":\"versus_invite\",\"action\":\"invite_join_ok\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"joinVia\":\"link\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:00.115024653Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"1\",\"surface\":\"result_solo\",\"caseCode\":\"A1\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":1,\"ct\":\"web_result\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"1\",\"surface\":\"result_solo\",\"reason\":\"save_pending\",\"ct\":\"web_result\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:02.162065033Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"inapp-ios\",\"hsRounds\":\"0\",\"surface\":\"result_solo\",\"caseCode\":\"A2\",\"env\":\"ios-inapp\",\"isReturning\":false,\"completedGames\":1,\"ct\":\"web_result\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"inapp-ios\",\"hsRounds\":\"0\",\"surface\":\"result_solo\",\"reason\":\"save_pending\",\"ct\":\"web_result\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:02.333131943Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_versus\",\"reason\":\"in_round\",\"ct\":\"web_versus\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_versus\",\"caseCode\":\"A1\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":1,\"ct\":\"web_versus\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:02.766648745Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_versus\",\"caseCode\":\"A4\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":1,\"ct\":\"web_versus\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_versus\",\"reason\":\"in_round\",\"ct\":\"web_versus\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:03.806216765Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_versus\",\"caseCode\":\"A4\",\"ct\":\"web_versus\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:03.806229615Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_versus\",\"caseCode\":\"A1\",\"ct\":\"web_versus\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:03.806929058Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"1\",\"surface\":\"result_solo\",\"caseCode\":\"A1\",\"ct\":\"web_result\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:05.648276237Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_shown\",\"fromApp\":0,\"browserContext\":\"inapp-ios\",\"hsRounds\":\"0\",\"surface\":\"result_solo\",\"caseCode\":\"A2\",\"ct\":\"web_result\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:05.810451092Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_later\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"1\",\"surface\":\"result_solo\",\"ct\":\"web_result\",\"laterStreak\":1,\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:06.423191508Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_bar_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"ct\":\"web_card\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:09.687407388Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_bar_shown\",\"fromApp\":0,\"browserContext\":\"ios-browser\",\"hsRounds\":\"0\",\"ct\":\"web_card\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"ios-browser\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"env\":\"ios-browser\",\"isReturning\":false,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"ios-browser\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"new_user_home\",\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:10.288368426Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"room_join\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:30.287622094Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"2\",\"surface\":\"result_solo\",\"reason\":\"session_cap\",\"ct\":\"web_result\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"card_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"2\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"2\",\"surface\":\"result_solo\",\"reason\":\"session_cap\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":2,\"ct\":\"web_result\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:30.287635604Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_group\",\"caseCode\":\"A1\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":1,\"ct\":\"web_group\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:30.287638074Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_group\",\"reason\":\"in_round\",\"ct\":\"web_group\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_group\",\"caseCode\":\"A4\",\"env\":\"ios-safari\",\"isReturning\":false,\"completedGames\":1,\"ct\":\"web_group\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:30.288384077Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"ios-browser\",\"hsRounds\":\"0\",\"surface\":\"result_solo\",\"reason\":\"save_pending\",\"ct\":\"web_result\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"ios-browser\",\"hsRounds\":\"0\",\"surface\":\"result_solo\",\"caseCode\":\"A1\",\"env\":\"ios-browser\",\"isReturning\":false,\"completedGames\":1,\"ct\":\"web_result\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:30.297036486Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_group\",\"caseCode\":\"A1\",\"ct\":\"web_group\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:30.783325087Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_bar_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"2\",\"ct\":\"web_card\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"2\",\"surface\":\"home\",\"reason\":\"daily_cap\",\"env\":\"ios-safari\",\"isReturning\":true,\"completedGames\":2,\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"2\",\"surface\":\"home\",\"reason\":\"daily_cap\",\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:31.425866671Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_closed\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_group\",\"ct\":\"web_group\",\"closeReason\":\"round_start\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:31.727835464Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"result_group\",\"reason\":\"left_screen\",\"ct\":\"web_group\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:34.217068542Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_shown\",\"fromApp\":0,\"browserContext\":\"ios-browser\",\"hsRounds\":\"0\",\"surface\":\"result_solo\",\"caseCode\":\"A1\",\"ct\":\"web_result\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:36.496421773Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_bar_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"ct\":\"web_card\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_skipped\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"reason\":\"save_pending\",\"ct\":\"web_entry\",\"events\":1},{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_eligible\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"caseCode\":\"C1\",\"env\":\"ios-safari\",\"isReturning\":true,\"completedGames\":0,\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-13T16:41:37.629523251Z",
+      "severity": "info",
+      "message": "channel_tracking_staging_db [{\"type\":\"homescreen_flow\",\"action\":\"app_prompt_shown\",\"fromApp\":0,\"browserContext\":\"safari\",\"hsRounds\":\"0\",\"surface\":\"home\",\"caseCode\":\"C1\",\"ct\":\"web_entry\",\"events\":1}]",
+      "attributes": [
+        {
+          "key": "level",
+          "value": "\"info\""
+        }
+      ]
+    }
+  ]
+}

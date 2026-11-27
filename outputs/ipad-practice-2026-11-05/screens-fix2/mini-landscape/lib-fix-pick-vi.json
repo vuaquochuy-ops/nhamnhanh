@@ -1,0 +1,107 @@
+{
+  "device": "1ED75932-BC50-48B2-9569-85B7DD6360D9",
+  "model": "mini-landscape",
+  "scene": "lib-fix-pick",
+  "language": "vi",
+  "ready": {
+    "scene": "lib-fix-pick",
+    "language": "vi",
+    "serial": "1793873466769399000",
+    "active": "active",
+    "window": {
+      "fontScale": 1,
+      "width": 1133,
+      "height": 744,
+      "scale": 2
+    }
+  },
+  "dom": {
+    "scene": "lib-fix-pick",
+    "w": 1133,
+    "h": 712,
+    "bodyH": 712,
+    "question": null,
+    "pad": {
+      "x": 207.5,
+      "y": 378.171875,
+      "w": 718,
+      "h": 260,
+      "right": 925.5,
+      "bottom": 638.171875,
+      "font": 16,
+      "display": "grid",
+      "text": "789456123Xoá0⌫"
+    },
+    "key": {
+      "x": 207.5,
+      "y": 378.171875,
+      "w": 231.328125,
+      "h": 56,
+      "right": 438.828125,
+      "bottom": 434.171875,
+      "font": 28,
+      "display": "block",
+      "text": "7"
+    },
+    "guide": [
+      {
+        "x": 305.646728515625,
+        "y": 114.9500732421875,
+        "w": 521.7129516601562,
+        "h": 26.158538818359375,
+        "right": 827.3596801757812,
+        "bottom": 141.10861206054688,
+        "font": 16,
+        "display": "block",
+        "text": "Đang giải84 ÷ 3 = ?"
+      },
+      {
+        "x": 305.646728515625,
+        "y": 148.084228515625,
+        "w": 521.7129516601562,
+        "h": 27.030487060546875,
+        "right": 827.3596801757812,
+        "bottom": 175.11471557617188,
+        "font": 15,
+        "display": "flex",
+        "text": "13 × 10 = 3023 × 20 = 6033 × 30 = 90"
+      },
+      {
+        "x": 305.646728515625,
+        "y": 182.09031677246094,
+        "w": 521.7129516601562,
+        "h": 74.11585998535156,
+        "right": 827.3596801757812,
+        "bottom": 256.2061767578125,
+        "font": 16,
+        "display": "block",
+        "text": "Tổng cần chia cho 384"
+      }
+    ],
+    "prep": [],
+    "checks": {
+      "modelInside": true,
+      "expectedGuide": true,
+      "expectedChips": true,
+      "noScroll": true,
+      "inside": true,
+      "guidance": true,
+      "questionRatio": true,
+      "key": true,
+      "prepWidth": true
+    },
+    "fit": "0.872",
+    "column": {
+      "x": 206.5,
+      "y": 0,
+      "w": 720,
+      "h": 692,
+      "right": 926.5,
+      "bottom": 692,
+      "font": 16,
+      "display": "flex",
+      "text": "← ThoátChia từng phần, thương hai chữ sốTrợ giúpChọn phần muốn lấyVí dụ có hướng dẫn · Ví "
+    },
+    "text": "Chọn phần muốn lấyVí dụ có hướng dẫn · Ví dụĐang giải84 ÷ 3 = ?13 × 10 = 3023 × 20 = 6033 × 30 = 90Tổng cần chia cho 384Tổng cần chia cho 38430Phần đã lấy10 × 3Tổng cần chia cho 3843054Phần đã lấy10 × 3Tổng cần chia cho 3843054Phần đã lấy10 × 3Phần còn lại18 × 3Thương của phần còn lại183 × 10= 303 × 20= 603 × 30= 90789456123Xoá0⌫Chọn ở trên."
+  }
+}

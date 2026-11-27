@@ -1,0 +1,4 @@
+(node:33659) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"event":"account_mail_failure","category":"provider","providerStatus":500,"retryAt":1793785000004}
+PASS auth server: gated/additive phone, untouched legacy, optional/invalid phone, private admin lookup, email_taken, generic401, owner-bound consent, deletion, identical global503 before lookup, provider circuit, staging reset URL. Fake DB/provider only.

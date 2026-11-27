@@ -1,0 +1,32 @@
+[
+  {
+    "step": "backdrop closes without Later and same-day reload capped",
+    "pass": true
+  },
+  {
+    "step": "Home card closes for three days and remains hidden on reload",
+    "pass": true,
+    "closeTarget": {
+      "x": 326,
+      "y": 171,
+      "width": 40,
+      "height": 66
+    }
+  },
+  {
+    "step": "expired card hide reappears and CTA uses web_card",
+    "pass": true
+  },
+  {
+    "step": "manual account entry survives automatic cooldown and uses web_account",
+    "pass": true
+  },
+  {
+    "step": "legacy-Later still shows new eligible prompt without runtime error",
+    "pass": true
+  },
+  {
+    "step": "corrupt-policy still shows new eligible prompt without runtime error",
+    "pass": true
+  }
+]

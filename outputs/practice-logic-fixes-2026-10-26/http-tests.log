@@ -1,0 +1,5 @@
+
+> test:training-library-v2-net
+> node --import tsx traininglibraryv2nettest.ts
+
+{"status":"PASS","checks":["staging/auth API","real empty selector","legacy unchanged","revision/idempotency","learn wrong-correct","server18of20 master","reload","owner isolation","forged jump rejected","Expo static assets"],"requests":71}

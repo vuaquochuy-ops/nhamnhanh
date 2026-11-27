@@ -1,0 +1,230 @@
+{
+  "checkedAt": "2026-11-04T15:35:04.528Z",
+  "app": {
+    "id": "6823474910",
+    "attributes": {
+      "name": "Nhẩm Nhanh",
+      "bundleId": "com.nhamnhanh.app",
+      "primaryLocale": "vi",
+      "contentRightsDeclaration": "USES_THIRD_PARTY_CONTENT",
+      "isOrEverWasMadeForKids": false
+    }
+  },
+  "recentBuilds": [
+    {
+      "id": "56c3f079-79d1-4ea5-a48b-984c34154b3c",
+      "number": "21",
+      "uploadedDate": "2026-10-29T03:18:10-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "93d63df0-a983-4446-844b-d2e564c33408",
+      "number": "20",
+      "uploadedDate": "2026-10-29T01:29:33-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "1e72c374-fa63-4c4c-adde-e099b2963a89",
+      "number": "19",
+      "uploadedDate": "2026-10-28T13:36:43-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "7bc05b18-3142-4899-8eb3-0c05c8f944d8",
+      "number": "17",
+      "uploadedDate": "2026-10-20T05:28:21-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "2de5b234-cb0a-4e16-b749-a2b5c55fa4e7",
+      "number": "16",
+      "uploadedDate": "2026-10-19T21:44:12-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "2e675a71-a319-4d7c-a8d6-843defb9e0b1",
+      "number": "14",
+      "uploadedDate": "2026-10-19T20:58:07-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "1ff4fb80-8f83-49c7-b70b-0b3697235ed0",
+      "number": "13",
+      "uploadedDate": "2026-10-19T11:15:40-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "332267de-0ef3-4796-b66e-a8346e73809d",
+      "number": "12",
+      "uploadedDate": "2026-10-19T11:01:59-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "fb2c7cac-ac9d-4149-8576-60322f43c946",
+      "number": "10",
+      "uploadedDate": "2026-10-19T04:43:24-07:00",
+      "processingState": "VALID",
+      "expired": false
+    },
+    {
+      "id": "8ebf3d59-70f7-4d7f-aa60-6cfa83b8d561",
+      "number": "9",
+      "uploadedDate": "2026-10-19T04:04:39-07:00",
+      "processingState": "VALID",
+      "expired": false
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.0",
+      "state": "READY_FOR_SALE",
+      "selectedBuild": "21",
+      "localizations": [
+        {
+          "locale": "en-US",
+          "description": true,
+          "supportUrl": "https://nham-nhanh.vercel.app/support.en.html",
+          "screenshots": 13
+        },
+        {
+          "locale": "vi",
+          "description": true,
+          "supportUrl": "https://nham-nhanh.vercel.app/support.html",
+          "screenshots": 13
+        }
+      ],
+      "review": {
+        "id": "87441e82-1ae8-469c-8e51-19b42e79e255",
+        "demoAccountRequired": true,
+        "hasDemoUsername": true,
+        "hasDemoPassword": true,
+        "hasNotes": true,
+        "contactFields": {
+          "contactFirstName": true,
+          "contactLastName": true,
+          "contactPhone": true,
+          "contactEmail": true
+        }
+      }
+    }
+  ],
+  "appInfoCount": 1,
+  "pricing": {
+    "baseTerritory": {
+      "data": {
+        "type": "territories",
+        "id": "USA",
+        "attributes": {
+          "currency": "USD"
+        },
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/territories/USA"
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appPriceSchedules/6823474910/baseTerritory"
+      }
+    },
+    "manualPrices": {
+      "data": [
+        {
+          "type": "appPrices",
+          "id": "eyJzIjoiNjgyMzQ3NDkxMCIsInQiOiJVU0EiLCJwIjoiMTAwMDAiLCJzZCI6MC4wLCJlZCI6MC4wfQ",
+          "attributes": {
+            "manual": true,
+            "startDate": null,
+            "endDate": null
+          },
+          "relationships": {
+            "appPricePoint": {
+              "data": {
+                "type": "appPricePoints",
+                "id": "eyJzIjoiNjgyMzQ3NDkxMCIsInQiOiJVU0EiLCJwIjoiMTAwMDAifQ"
+              }
+            },
+            "territory": {
+              "data": {
+                "type": "territories",
+                "id": "USA"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v2/appPrices/eyJzIjoiNjgyMzQ3NDkxMCIsInQiOiJVU0EiLCJwIjoiMTAwMDAiLCJzZCI6MC4wLCJlZCI6MC4wfQ"
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "appPricePoints",
+          "id": "eyJzIjoiNjgyMzQ3NDkxMCIsInQiOiJVU0EiLCJwIjoiMTAwMDAifQ",
+          "attributes": {
+            "customerPrice": "0.0",
+            "proceeds": "0.0"
+          },
+          "relationships": {
+            "equalizations": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v3/appPricePoints/eyJzIjoiNjgyMzQ3NDkxMCIsInQiOiJVU0EiLCJwIjoiMTAwMDAifQ/relationships/equalizations",
+                "related": "https://api.appstoreconnect.apple.com/v3/appPricePoints/eyJzIjoiNjgyMzQ3NDkxMCIsInQiOiJVU0EiLCJwIjoiMTAwMDAifQ/equalizations"
+              }
+            },
+            "territory": {}
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v3/appPricePoints/eyJzIjoiNjgyMzQ3NDkxMCIsInQiOiJVU0EiLCJwIjoiMTAwMDAifQ"
+          }
+        },
+        {
+          "type": "territories",
+          "id": "USA",
+          "attributes": {
+            "currency": "USD"
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/territories/USA"
+          }
+        }
+      ],
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appPriceSchedules/6823474910/manualPrices?include=appPricePoint%2Cterritory&limit=200"
+      },
+      "meta": {
+        "paging": {
+          "total": 1,
+          "limit": 200
+        }
+      }
+    }
+  },
+  "errors": [
+    {
+      "path": "/v1/builds/fb2c7cac-ac9d-4149-8576-60322f43c946/buildBetaDetail",
+      "status": 401,
+      "errors": [
+        {
+          "code": "NOT_AUTHORIZED",
+          "detail": "Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens"
+        }
+      ]
+    },
+    {
+      "path": "/v2/appAvailabilities/6823474910/territoryAvailabilities?limit=200",
+      "status": 401,
+      "errors": [
+        {
+          "code": "NOT_AUTHORIZED",
+          "detail": "Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens"
+        }
+      ]
+    }
+  ]
+}

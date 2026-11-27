@@ -1,0 +1,7 @@
+PASS single flight, live cache hit, stale refresh failure, filter isolation, revision/in-flight race, explicit invalidation and close.
+PASS new-account stability, real read-only worker output parity, consistent snapshot metadata, no revision-query writes and flags/alias/account deletion/link edit invalidation.
+(node:30152) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[report-cache] {"event":"discarded","reason":"control-revision","elapsedMs":0}
+[report-cache] {"event":"discarded","reason":"control-revision","elapsedMs":0}
+[report-cache] {"event":"discarded","reason":"control-revision","elapsedMs":4}

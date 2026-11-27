@@ -1,0 +1,31 @@
+{
+  "snapshotAtVN": "2026-10-31T22:26:57.188000+07:00",
+  "lastReceivedAtVN": "2026-10-31T22:26:55.342000+07:00",
+  "sinceVN": "2026-10-31T22:16:44+07:00",
+  "unit": "result_view events; devices are visitor IDs, not unique people",
+  "views": 1,
+  "devices": 1,
+  "plays": 1,
+  "positionKinds": {
+    "percent": 1
+  },
+  "fieldSources": {
+    "ticket": 1
+  },
+  "roastIds": {
+    "middle": 1
+  },
+  "insightMs": {
+    "min": 0.5,
+    "median": 0.5,
+    "max": 0.5
+  },
+  "missingRequiredFields": {},
+  "typeAndBoundsChecks": "PASS",
+  "testFlags": 0,
+  "limits": [
+    "Includes one unflagged production QA run; not retention or causal evidence.",
+    "Insight calculation time is not full last-key-to-result render latency."
+  ],
+  "qaExclusionMarker": "One matching smoke play identified; IDs stored only in private tmp, not this artifact"
+}

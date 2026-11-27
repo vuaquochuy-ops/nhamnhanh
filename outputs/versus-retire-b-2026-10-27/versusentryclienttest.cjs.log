@@ -1,0 +1,20 @@
+PASS join queued before open dispatches once after identity
+PASS handshake timeout retries with a finite budget
+PASS open socket without hello ack retries
+PASS stalled visitor storage cannot block greeting
+PASS stalled HTTP respects total connection deadline
+PASS join survives drop and ignores old frames
+PASS lost create reply resumes without creating twice
+PASS create retries retain idempotency key
+PASS uncertain create cannot replay under rejected session
+PASS room retained during reconnect and old close ignored
+PASS cancel suppresses late ack and permits another code
+PASS cancel before identity prevents entry
+PASS room error clears pending without retrying invalid code
+PASS expired stored room explains failure
+PASS reload reuses tab capability and waits for server membership
+PASS exhausted retry retains pending join for Retry without a second Join click
+PASS explicit new code ignores snapshot of resumed old room
+PASS explicit create overrides saved room but lost create ack still resumes
+PASS failed identity while restoring must retry instead of downgrading the saved owner
+✓ 19 1v1 entry/recovery journeys

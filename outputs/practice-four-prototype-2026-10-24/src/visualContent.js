@@ -1,0 +1,19 @@
+export const visualMethods={
+ M4:{title:'11 lần = 10 lần + thêm 1 lần',intro:'Tính phần vàng trước, rồi cộng thêm phần xanh.',image:'multiply-eleven.png',alt:'10 ô vàng, mỗi ô 34, thành 340. Thêm một ô xanh 34. Tổng 374.',result:[{value:'340',tone:'yellow'},{value:'+'},{value:'34',tone:'mint'},{value:'='},{value:'374'}],caption:'34 × 11 = 374',examples:['34 × 10','340 + 34','34 × 11'],focus:[
+ {math:'34 × 10 = 340',note:'Phần vàng: 10 lần số ban đầu.',tone:'yellow'},
+ {math:'340 + 34 = 374',note:'Thêm phần xanh: cộng thêm một lần 34.',tone:'mint'},
+ {math:'34 × 11 = 340 + 34 = 374',note:'Tự nối hai phần, không còn cho sẵn kết quả nhân 10.',tone:'both'}]},
+ D4:{title:'Chia phần vàng, rồi chia nốt phần xanh',intro:'112 gồm 80 và 32. Mỗi nhóm có 4, nên hai phần cho 20 nhóm và 8 nhóm.',image:'division-parts.png',alt:'Thanh 112 chia thành 80 màu vàng và 32 màu xanh. 80 là 20 nhóm 4, 32 là 8 nhóm 4. Tổng 28 nhóm.',result:[{value:'20',tone:'yellow'},{value:'+'},{value:'8',tone:'mint'},{value:'='},{value:'28'}],caption:'112 ÷ 4 = 28',examples:['Chọn 20 nhóm','112 − 80','32 ÷ 4','112 ÷ 4'],focus:[
+ {math:'4 × 20 = 80; 4 × 30 = 120 > 112',note:'10 nhóm dùng 40. Hai chục nhóm dùng 80 còn vừa; ba chục nhóm đã vượt 112. Chọn 20.',tone:'yellow'},
+ {math:'112 − 80 = 32',note:'Đã chia 80 ở phần vàng. Còn 32 ở phần xanh cần chia tiếp.',tone:'mint'},
+ {math:'32 ÷ 4 = 8',note:'5 nhóm 4 dùng 20; 3 nhóm nữa dùng 12. Cộng lại được 8 nhóm.',tone:'mint'},
+ {math:'112 ÷ 4 = 20 + 8 = 28',note:'Tự chọn mốc, chia phần còn lại rồi ghép số nhóm.',tone:'both'}]},
+ X7:{title:'Lấy diện tích vuông lớn trừ vuông nhỏ',intro:'29 = 20 + 9, còn 11 = 20 − 9. Hai số cách đều mốc 20, nên tích bằng 20² − 9².',image:'square-difference.png',alt:'Hình vuông cạnh 20 có diện tích 400. Bỏ hình vuông cạnh 9, diện tích 81, ở góc phải dưới. Phần vàng còn lại 319.',result:[{value:'400'},{value:'−'},{value:'81',tone:'mint'},{value:'='},{value:'319',tone:'yellow'}],caption:'29 × 11 = 20² − 9² = 319',examples:['400 − 81','29 × 11'],focus:[
+ {math:'400 − 80 = 320; 320 − 1 = 319',note:'Đã có hai diện tích, tập trừ phần vuông nhỏ.',tone:'mint'},
+ {math:'(29 + 11) ÷ 2 = 20; 29 − 20 = 9',note:'Tự tìm mốc 20 và khoảng lệch 9, rồi tính hai bình phương và lấy hiệu.',tone:'both'}],reason:'Vì sao đổi được? (20 + 9) × (20 − 9) = 400 − 180 + 180 − 81. Hai phần −180 và +180 bù nhau, còn 400 − 81.'},
+};
+export const powerVisuals={
+ squares:{title:'Bình phương: xếp thành một hình vuông',intro:'3² là 3 hàng, mỗi hàng 3 ô. Không phải 3 × 2.',image:'power-square.png',alt:'Hình vuông 3 hàng và 3 cột, đúng 9 ô. 3² = 3 × 3 = 9.',result:[{value:'3',tone:'yellow'},{value:'×'},{value:'3',tone:'mint'},{value:'='},{value:'9'}],caption:'Bình phương trong bài: 3² đến 12².',family:'Bình phương',lesson:0,math:'3² = 3 × 3 = 9',note:'Đếm theo hàng để hiểu bình phương, rồi học các kết quả trong miền.'},
+ twos:{title:'Lũy thừa của 2: mỗi nấc gấp đôi',intro:'Nhân thêm một số 2 là gấp đôi kết quả trước. 128 + 128 thành 256; tiếp tục gấp đôi tới 2048.',image:'power-doubling.png',alt:'128 cộng 128 bằng 256, tức 2⁸. Nhân đôi tiếp được 512 là 2⁹, 1024 là 2¹⁰, 2048 là 2¹¹.',result:[{value:'1024',tone:'yellow'},{value:'×'},{value:'2',tone:'mint'},{value:'='},{value:'2048'}],caption:'Lũy thừa của 2 trong bài: 2⁷ đến 2¹¹.',family:'Lũy thừa của 2',lesson:1,math:'2¹¹ = 2¹⁰ × 2 = 1024 × 2',note:'Chuỗi đầu: 2 → 4 → 8 → 16 → 32 → 64 → 128. Từ đó tiếp tục gấp đôi.'},
+ cubes:{title:'Lập phương: ba lớp, mỗi lớp một hình vuông',intro:'3³ có 3 lớp. Mỗi lớp gồm 3 × 3 = 9 ô, nên tổng cộng 27 ô.',image:'power-cube.png',alt:'Ba lớp được đặt cạnh nhau, mỗi lớp 3 hàng và 3 cột, 9 ô. 9 + 9 + 9 = 27, tức 3³.',result:[{value:'3',tone:'yellow'},{value:'×'},{value:'3'},{value:'×'},{value:'3',tone:'mint'},{value:'='},{value:'27'}],caption:'Lập phương trong bài: 3³ đến 10³.',family:'Lập phương',lesson:2,math:'3³ = 9 × 3 = 27',note:'Hình vẽ đặt ba lớp cạnh nhau để nhìn rõ. Số mũ 3 là ba thừa số giống nhau.'},
+};

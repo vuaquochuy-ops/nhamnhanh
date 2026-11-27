@@ -1,0 +1,64 @@
+{
+  "checkedAtVN": "2026-11-02 17:01:46 +07:00",
+  "scope": "Read-only production mail status; no configuration, credential, code, restart, deployment or email-send changes.",
+  "service": {
+    "environment": "production",
+    "service": "nham-nhanh-giai-doan-1",
+    "deployment": {
+      "id": "8558aa80-f9da-4deb-8f20-574b07cd077a",
+      "status": "SUCCESS",
+      "createdAt": "2026-11-02T03:10:12.822Z",
+      "url": null
+    },
+    "branch": "main",
+    "staged": null,
+    "mailVariableNames": [
+      "ACCOUNT_MAIL_FROM",
+      "RESEND_API_KEY"
+    ]
+  },
+  "httpWindow": {
+    "start": "2026-10-26T00:00:00+07:00",
+    "requests": 10,
+    "statuses": {
+      "200": 10
+    },
+    "lastObservedRequest": "2026-10-31T16:10:10.731112232Z",
+    "noObservedRequestsAfter": "2026-10-31T16:10:10.731112232Z"
+  },
+  "runtimeFailureLogMatches": 0,
+  "providerStatus": {
+    "url": "https://resend-status.com/",
+    "observed": "We're fully operational",
+    "checkedDateVN": "2026-11-02"
+  },
+  "operationalAlertSearch": {
+    "source": "Gmail from resend.com",
+    "window": "2026-10-26 through2026-11-02",
+    "queryTerms": [
+      "quota",
+      "suspended",
+      "suspension",
+      "sending limit",
+      "domain verification",
+      "API key"
+    ],
+    "matches": 0,
+    "caution": "Absence of alerts is not proof of delivery."
+  },
+  "limits": [
+    "HTTP200 only confirms request acceptance in current production code.",
+    "No current end-to-end production email test performed.",
+    "User confirmed Browser enabled, but runtime still denies access after reset; fresh key-filtered Resend delivery/failure view remains unavailable.",
+    "OAuth exposes variable names only, not current nonempty values/key validity.",
+    "A healthy global provider status does not prove this account can send."
+  ],
+  "browserRecheck": {
+    "checkedAtVN": "2026-11-02 17:13 +07:00",
+    "userConfirmedEnabled": true,
+    "runtimeError": "Local browser use is disabled in Work settings",
+    "afterRuntimeReset": true,
+    "freshResendReadCompleted": false,
+    "rootCause": "Unresolved permission-state mismatch; do not attribute to user failing to enable."
+  }
+}

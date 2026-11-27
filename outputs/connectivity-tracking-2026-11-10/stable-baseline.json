@@ -1,0 +1,267 @@
+{
+  "since_vn": "2026-11-09T02:29:00+07:00",
+  "snapshot_vn": "2026-11-10T00:54:08.452000+07:00",
+  "last_received_vn": "2026-11-10T00:53:59.957000+07:00",
+  "excluded_identities": 27,
+  "ticket_totals": {
+    "starts": 1744,
+    "with_ticket_source": {
+      "events": 1680,
+      "visitors": 127
+    },
+    "missing": {
+      "events": 21,
+      "visitors": 15
+    },
+    "missing_start_pct": 1.25,
+    "affected_visitor_pct": 11.81,
+    "visitors_with_2plus_missing": 3,
+    "missing_per_affected_visitor": {
+      "1": 12,
+      "2": 1,
+      "3": 1,
+      "4": 1
+    },
+    "missing_by_reason": {
+      "unmeasured": 21
+    }
+  },
+  "ticket_by_day": {
+    "2026-11-09": {
+      "starts": 1611,
+      "with_ticket_source": {
+        "events": 1567,
+        "visitors": 120
+      },
+      "missing": {
+        "events": 13,
+        "visitors": 11
+      },
+      "missing_start_pct": 0.83,
+      "affected_visitor_pct": 9.17,
+      "visitors_with_2plus_missing": 1,
+      "missing_per_affected_visitor": {
+        "1": 10,
+        "3": 1
+      },
+      "missing_by_reason": {
+        "unmeasured": 13
+      }
+    },
+    "2026-11-10": {
+      "starts": 133,
+      "with_ticket_source": {
+        "events": 113,
+        "visitors": 12
+      },
+      "missing": {
+        "events": 8,
+        "visitors": 4
+      },
+      "missing_start_pct": 7.08,
+      "affected_visitor_pct": 33.33,
+      "visitors_with_2plus_missing": 2,
+      "missing_per_affected_visitor": {
+        "1": 2,
+        "2": 1,
+        "4": 1
+      },
+      "missing_by_reason": {
+        "unmeasured": 8
+      }
+    }
+  },
+  "ticket_by_host": {
+    "nham-nhanh.vercel.app": {
+      "starts": 1083,
+      "with_ticket_source": {
+        "events": 1019,
+        "visitors": 34
+      },
+      "missing": {
+        "events": 4,
+        "visitors": 1
+      },
+      "missing_start_pct": 0.39,
+      "affected_visitor_pct": 2.94,
+      "visitors_with_2plus_missing": 1,
+      "missing_per_affected_visitor": {
+        "4": 1
+      },
+      "missing_by_reason": {
+        "unmeasured": 4
+      }
+    },
+    "nhamnhanh.com": {
+      "starts": 661,
+      "with_ticket_source": {
+        "events": 661,
+        "visitors": 93
+      },
+      "missing": {
+        "events": 17,
+        "visitors": 14
+      },
+      "missing_start_pct": 2.57,
+      "affected_visitor_pct": 15.05,
+      "visitors_with_2plus_missing": 2,
+      "missing_per_affected_visitor": {
+        "1": 12,
+        "2": 1,
+        "3": 1
+      },
+      "missing_by_reason": {
+        "unmeasured": 17
+      }
+    }
+  },
+  "ticket_by_mode": {
+    "blitz": {
+      "starts": 750,
+      "with_ticket_source": {
+        "events": 730,
+        "visitors": 68
+      },
+      "missing": {
+        "events": 11,
+        "visitors": 10
+      },
+      "missing_start_pct": 1.51,
+      "affected_visitor_pct": 14.71,
+      "visitors_with_2plus_missing": 1,
+      "missing_per_affected_visitor": {
+        "1": 9,
+        "2": 1
+      },
+      "missing_by_reason": {
+        "unmeasured": 11
+      }
+    },
+    "sprint": {
+      "starts": 517,
+      "with_ticket_source": {
+        "events": 479,
+        "visitors": 73
+      },
+      "missing": {
+        "events": 10,
+        "visitors": 8
+      },
+      "missing_start_pct": 2.09,
+      "affected_visitor_pct": 10.96,
+      "visitors_with_2plus_missing": 2,
+      "missing_per_affected_visitor": {
+        "1": 6,
+        "2": 2
+      },
+      "missing_by_reason": {
+        "unmeasured": 10
+      }
+    },
+    "zen": {
+      "starts": 477,
+      "with_ticket_source": {
+        "events": 471,
+        "visitors": 34
+      },
+      "missing": {
+        "events": 0,
+        "visitors": 0
+      },
+      "missing_start_pct": 0.0,
+      "affected_visitor_pct": 0.0,
+      "visitors_with_2plus_missing": 0,
+      "missing_per_affected_visitor": {},
+      "missing_by_reason": {}
+    }
+  },
+  "mobile_safari_ticket": {
+    "starts": 626,
+    "with_ticket_source": {
+      "events": 604,
+      "visitors": 45
+    },
+    "missing": {
+      "events": 10,
+      "visitors": 6
+    },
+    "missing_start_pct": 1.66,
+    "affected_visitor_pct": 13.33,
+    "visitors_with_2plus_missing": 2,
+    "missing_per_affected_visitor": {
+      "1": 4,
+      "2": 1,
+      "4": 1
+    },
+    "missing_by_reason": {
+      "unmeasured": 10
+    }
+  },
+  "move_by_action_reason": {
+    "nham-nhanh.vercel.app / failed / network": {
+      "events": 4,
+      "visitors": 4
+    },
+    "nham-nhanh.vercel.app / failed / timeout": {
+      "events": 1,
+      "visitors": 1
+    },
+    "nham-nhanh.vercel.app / skipped / failed_recently": {
+      "events": 10,
+      "visitors": 1
+    },
+    "nham-nhanh.vercel.app / skipped / handoff": {
+      "events": 18,
+      "visitors": 15
+    },
+    "nham-nhanh.vercel.app / skipped / loop": {
+      "events": 2,
+      "visitors": 1
+    },
+    "nham-nhanh.vercel.app / skipped / standalone": {
+      "events": 71,
+      "visitors": 22
+    },
+    "nham-nhanh.vercel.app / skipped / too_big": {
+      "events": 26,
+      "visitors": 8
+    },
+    "nhamnhanh.com / arrived / —": {
+      "events": 85,
+      "visitors": 69
+    },
+    "nhamnhanh.com / failed / expired": {
+      "events": 3,
+      "visitors": 3
+    },
+    "nhamnhanh.com / redeemed / resync": {
+      "events": 1,
+      "visitors": 1
+    },
+    "nhamnhanh.com / redeemed / —": {
+      "events": 99,
+      "visitors": 98
+    }
+  },
+  "old_domain_move_errors": {
+    "events": 41,
+    "visitors": 14
+  },
+  "old_domain_move_errors_by_day": {
+    "2026-11-09": {
+      "events": 31,
+      "visitors": 13
+    },
+    "2026-11-10": {
+      "events": 10,
+      "visitors": 1
+    }
+  },
+  "both_minimum_same_visitor": 1,
+  "mature_move_tickets": {
+    "created": 143,
+    "redeemed": 109,
+    "known_source_visitors": 133,
+    "known_source_visitors_with_no_redeemed_ticket_in_window": 27
+  }
+}

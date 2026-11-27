@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "baseline": "web",
+      "provenance": true,
+      "catalogExport": true,
+      "counts": true,
+      "criticalSurfaces": true,
+      "cleanCheckout": true
+    },
+    {
+      "baseline": "native",
+      "provenance": true,
+      "catalogExport": true,
+      "counts": true,
+      "criticalSurfaces": true,
+      "cleanCheckout": true
+    }
+  ],
+  "syntaxFixture": "PASS",
+  "limitation": "Static inventory validation only; no browser/native QA or translation correctness claim"
+}

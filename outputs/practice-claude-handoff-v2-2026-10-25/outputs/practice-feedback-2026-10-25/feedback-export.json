@@ -1,0 +1,498 @@
+{
+  "version": "library-review-v1-20261025",
+  "exportedAt": "2026-10-25T10:13:25.825Z",
+  "notes": {
+    "C2": {
+      "status": "approved",
+      "text": "Ok pass",
+      "reviewVersion": "visual-c2-progressive-v2",
+      "updatedAt": "2026-10-25T07:49:40.638Z"
+    },
+    "C5": {
+      "status": "approved",
+      "text": "\n",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:32:53.467Z"
+    },
+    "C5a": {
+      "status": "changes",
+      "text": "Chỗ này ở dòng đầu tiên phải là -11=-10-1 để cho dễ hiểu. \n",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:35:14.564Z"
+    },
+    "C5b": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:35:23.897Z"
+    },
+    "M3": {
+      "status": "changes",
+      "text": "ở đây ở dòng đầu tiên nên là 23x3= (20+3)x3 rồi nó mới tách thành 2 cục ở dưới. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:43:06.229Z"
+    },
+    "M9": {
+      "status": "changes",
+      "text": "Sửa lại bố cục",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:49:37.176Z"
+    },
+    "M10": {
+      "status": "changes",
+      "text": "các bước bị gộp và khó quá",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:49:50.235Z"
+    },
+    "M11": {
+      "status": "unreviewed",
+      "text": "Các bước bị gộp và cũng khó quá, ngoài ra tôi muốn dòng đầu tiên thành 78x67= 78x (60+7)\n",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:51:05.928Z"
+    },
+    "M12": {
+      "status": "changes",
+      "text": "Các bước bị gộp thành 1 khó quá, hướng dẫn chưa đủ từ từ và chi tiết. tương tự M11\n",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:51:17.336Z"
+    },
+    "C3": {
+      "status": "unreviewed",
+      "text": "Bước 3 lặp với bước 1\n",
+      "reviewVersion": "visual-bridge-sequence-v1",
+      "updatedAt": "2026-10-25T09:32:17.019Z"
+    },
+    "C4": {
+      "status": "unreviewed",
+      "text": "Bước 1 và 2 lặp nhau ? ",
+      "reviewVersion": "visual-bridge-sequence-v1",
+      "updatedAt": "2026-10-25T09:32:40.337Z"
+    },
+    "C1": {
+      "status": "changes",
+      "text": "Hướng dẫn phần này chưa rõ ràng để tính được 7+8 thì tách 7 thành 2 +5 để fill vào mốc 10 rồi +5 thêm ngoài. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:44:53.368Z"
+    },
+    "C7": {
+      "status": "changes",
+      "text": "Thay vì là 66=60+6 thì đổi thành -66=-60-6 có phải dễ hiểu hơn không",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:35:57.281Z"
+    },
+    "C8": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:36:04.064Z"
+    },
+    "C9": {
+      "status": "changes",
+      "text": "Tương tự như các phần phép trừ khác -78=-70-8",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:36:21.955Z"
+    },
+    "C9a": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:36:27.446Z"
+    },
+    "C10": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:36:38.683Z"
+    },
+    "C11": {
+      "status": "changes",
+      "text": "-612=-600-10-2",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:36:52.831Z"
+    },
+    "C12-add": {
+      "status": "reviewing",
+      "text": "",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:37:06.765Z"
+    },
+    "C12-chain": {
+      "status": "changes",
+      "text": "Chỗ này gộp các bước quá, hiện tại tôi muốn người chơi, trước mắt là luyện từ đầu, ở đây gộp các bước cộng 3 chữ số có nhớ vào làm rồi. Nhưng cái này cũng cần discuss nên cho người chơi luyện như thế nào nhưng tôi nghĩ ban đầu cứ cho luyện từ đầu cho dễ. ",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:39:34.051Z"
+    },
+    "C13": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:39:43.667Z"
+    },
+    "C14": {
+      "status": "changes",
+      "text": "-2747= -2000-700-40-7",
+      "reviewVersion": "visual-add-sub-sequence-v1",
+      "updatedAt": "2026-10-25T09:40:17.512Z"
+    },
+    "M1": {
+      "status": "changes",
+      "text": "Chỗ này nó không có về cơ chế vì là nhân cửu chương tuy nhiên cái hình hướng dẫn có thể cho kiểu đẹp hơn 4 ô mỗi dòng nhân với 6 dòng thành bao nhiêu ô kiểu thế. Ở đây nếu trong phần luyện tập mà cũng cho người chơi chọn được số dòng thế cũng tốt. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:41:54.679Z"
+    },
+    "M2": {
+      "status": "changes",
+      "text": "tương tự như M1",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:42:11.012Z"
+    },
+    "M4a": {
+      "status": "changes",
+      "text": "tương tự M3",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:45:48.401Z"
+    },
+    "M5-25": {
+      "status": "changes",
+      "text": "Bố cục bị lệch ở chỉ riêng phần hướng dẫn (có một khoảng trống lớn ở bên phải ở các ô màu xanh cái này tôi đã bảo bạn sửa rồi tại sao ở đây vẫn bị. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:44:24.212Z"
+    },
+    "M4": {
+      "status": "changes",
+      "text": "Ở đây dòng đầu tiên nên là 34x11= 34x(10+1) cho dễ hiểu",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:45:42.639Z"
+    },
+    "M5-5": {
+      "status": "unreviewed",
+      "text": "Tương tự bị lệch bố cục ở phần ví dụ minh hoạ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:46:09.073Z"
+    },
+    "M6": {
+      "status": "changes",
+      "text": "Dòng đầu tiên của ví dụ đang là 68=60+8 tôi muốn nó thành 68x7=68x(60+8)",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:47:07.589Z"
+    },
+    "M7": {
+      "status": "changes",
+      "text": "12x19=12x(10+9) Ở dòng đầu ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:47:33.089Z"
+    },
+    "M8": {
+      "status": "changes",
+      "text": "Có cách minh hoạ ví dụ vẫn chưa ưng lắm, tôi nghĩ bố cục chưa ổn, nhiều tầng quá lại chia thành ô hơi khó hiểu. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:48:48.841Z"
+    },
+    "D1": {
+      "status": "changes",
+      "text": "Chỗ này là phép cửu chương ngược lại thôi, chỉ cần minh họa làm sao bằng hình khối cho thật dễ hiểu, nếu trong phần hướng dẫn mà cho người chơi interact với được cái ví dụ minh hoạ đó thì tuyệt",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:52:17.122Z"
+    },
+    "D2": {
+      "status": "unreviewed",
+      "text": "Tương tự D1",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:52:21.453Z"
+    },
+    "D3": {
+      "status": "changes",
+      "text": "cái phần số lần chưa vượt được tổng công thức kinh quá, có thể đơn giản hơn là 6 nhân mấy để không vượt 47. Concept cái thanh 42 và 5 ok tuy nhiên tôi thấy vẫn hơi chưa trực quan lắm xem lại có cách nào ok hơn không",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:53:32.384Z"
+    },
+    "D4": {
+      "status": "changes",
+      "text": "Ví dụ minh hoạ ok nhưng nhưng không cần phần thương của phần còn lại đâu vì trên ảnh bạn đã để 8x4 rồi. Cái này chỉ là bước khi làm hướng dẫn thực tế thôi. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:56:22.624Z"
+    },
+    "D4a": {
+      "status": "unreviewed",
+      "text": "Tương tự D3",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:56:28.281Z"
+    },
+    "D5": {
+      "status": "unreviewed",
+      "text": "Tương tự D3\n",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:56:35.617Z"
+    },
+    "D6": {
+      "status": "unreviewed",
+      "text": "Tương tự D3",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:56:42.141Z"
+    },
+    "D7": {
+      "status": "unreviewed",
+      "text": "tương tự D3\n",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:56:47.392Z"
+    },
+    "P1-10": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:56:54.150Z"
+    },
+    "P1-50": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:56:57.100Z"
+    },
+    "P2-25": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:57:56.985Z"
+    },
+    "P2-75": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:58:18.551Z"
+    },
+    "P2-20": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:58:25.950Z"
+    },
+    "P4-5": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:58:28.900Z"
+    },
+    "P4-15": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:58:44.133Z"
+    },
+    "P3": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:58:48.985Z"
+    },
+    "P5": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:58:56.216Z"
+    },
+    "P6-up": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:59:02.983Z"
+    },
+    "P6-down": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:59:12.814Z"
+    },
+    "P7": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-rate-example-v2",
+      "updatedAt": "2026-10-25T09:59:23.562Z"
+    },
+    "S1": {
+      "status": "changes",
+      "text": "Cái này giống như các nhận xét phần đầu nhân cửu chương.",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T09:59:42.149Z"
+    },
+    "S3": {
+      "status": "changes",
+      "text": "Cần sửa cái này không ai nhớ được bẳng 2 mũ 10 bằng 1048 đâu, bạn xem có cách nào minh hoạt dễ hơn không ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:00:27.580Z"
+    },
+    "S5": {
+      "status": "changes",
+      "text": "Cái này có thể đưa ra hướng dẫn nhân từng phần mà ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:00:51.563Z"
+    },
+    "SQ13-19": {
+      "status": "changes",
+      "text": "Khó hiểu về phần minh hoạ dẫn tới các bước tôi cũng không hiểu có thể lấy ảnh hình, khối gì không",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:01:28.543Z"
+    },
+    "SQ20-29": {
+      "status": "unreviewed",
+      "text": "Tương tự như phần SQ13-19",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:01:46.588Z"
+    },
+    "SQ30-39": {
+      "status": "changes",
+      "text": "tương tự SQ13-19",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:01:53.518Z"
+    },
+    "SQ40-50": {
+      "status": "unreviewed",
+      "text": "Tương tự SQ 13-19",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:02:03.581Z"
+    },
+    "S9-square": {
+      "status": "changes",
+      "text": "Tương tự SQ13-19",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:02:10.676Z"
+    },
+    "ROOT6-12": {
+      "status": "changes",
+      "text": "Minh hoạ và ví dụ không ổn",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:02:39.285Z"
+    },
+    "ROOT13-19": {
+      "status": "changes",
+      "text": "Minh hoạ và ví dụ hướng dẫn không ổn",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:02:54.226Z"
+    },
+    "ROOT20-25": {
+      "status": "changes",
+      "text": "Minh hoạ và ví dụ hướng dẫn chưa ổn",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:03:04.610Z"
+    },
+    "ROOT26-35": {
+      "status": "changes",
+      "text": "Minh hoạ và hướng dẫn không ổn",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:03:14.828Z"
+    },
+    "ROOT36-50": {
+      "status": "unreviewed",
+      "text": "minh hoạ và hướng dẫn không ổn",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:03:23.818Z"
+    },
+    "S9-root": {
+      "status": "unreviewed",
+      "text": "minh hoạ và hướng dẫn khôgn ổn",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:03:32.035Z"
+    },
+    "X1": {
+      "status": "changes",
+      "text": "Cái này bạn đang làm phức tạp quá như tìm x thôi mà bước chỉ cần 1 bước tính 14-6 (chuyển dấu đổi vế) cái quan trọng là giải thích sao cho trực quan. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:04:27.262Z"
+    },
+    "X3": {
+      "status": "changes",
+      "text": "Cái này bạn đang làm phức tạp quá như tìm x thôi mà bước chỉ cần 1 bước tính 14-6 (chuyển dấu đổi vế) cái quan trọng là giải thích sao cho trực quan. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:04:31.860Z"
+    },
+    "X4": {
+      "status": "changes",
+      "text": "Cái này bạn đang làm phức tạp quá như tìm x thôi mà bước chỉ cần 1 bước tính chia (chuyển vế phép nhân)  cái quan trọng là giải thích sao cho trực quan. ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:04:49.649Z"
+    },
+    "X2-add": {
+      "status": "approved",
+      "text": "Ok ",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:04:59.010Z"
+    },
+    "X2-sub": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:05:04.027Z"
+    },
+    "X5-add": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:05:09.493Z"
+    },
+    "X5-sub": {
+      "status": "approved",
+      "text": "",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:05:14.610Z"
+    },
+    "X5a-add": {
+      "status": "changes",
+      "text": "các bước hơi lớn + gộp",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:05:27.143Z"
+    },
+    "X5a-sub": {
+      "status": "changes",
+      "text": "Các bước hơi lớn + gộp",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:05:39.576Z"
+    },
+    "X6-add": {
+      "status": "changes",
+      "text": "Hình minh hoạ chưa trực quan",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:05:56.058Z"
+    },
+    "X6-sub": {
+      "status": "changes",
+      "text": "Hình minh hoạ chưa trực quan",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:06:02.160Z"
+    },
+    "X7": {
+      "status": "changes",
+      "text": "Hình minh hoạ chưa trực quan, còn khó hiểu",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:06:18.743Z"
+    },
+    "X8-square-root": {
+      "status": "changes",
+      "text": "Hình minh hoạ chưa trực quan",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:06:30.076Z"
+    },
+    "X8-root-square": {
+      "status": "changes",
+      "text": "Minh hoạ phức tạp quá",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:06:40.043Z"
+    },
+    "X9": {
+      "status": "changes",
+      "text": "Minh hoạ chưa trưc quan",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:06:53.326Z"
+    },
+    "T1-times25-root": {
+      "status": "changes",
+      "text": "Minh hoạ chưa trưc quan",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:07:00.009Z"
+    },
+    "T1-square-product": {
+      "status": "changes",
+      "text": "Minh hoạ chưa trưc quan",
+      "reviewVersion": "visual-library-progressive-v1",
+      "updatedAt": "2026-10-25T10:07:04.192Z"
+    }
+  }
+}

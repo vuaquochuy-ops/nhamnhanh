@@ -1,0 +1,3976 @@
+{
+  "snapshotAtVN": "31/10/2026 16:13:09 VN",
+  "lastReceivedAtVN": "31/10/2026 16:13:08 VN",
+  "scope": {
+    "first_recorded_devices": 7442,
+    "legacy_predecessor_excluded": 4,
+    "valid_first_games": 7438,
+    "measured_first_games": 5767,
+    "with_outcomes": 4986,
+    "with_outcomes_and_input": 4977,
+    "gap_excluded": 1,
+    "conflict_excluded": 0,
+    "analysis_devices": 4976,
+    "no_question_details": 2452,
+    "no_details_by_schema": {
+      "legacy": 1671,
+      "engagement-v1": 781
+    },
+    "flag_rows": 0,
+    "test_flags": 0,
+    "excluded_devices": 0,
+    "duplicates": 0,
+    "conflicts": 0,
+    "excluded_gap_missing_outcomes": 68
+  },
+  "source_commit": "c2e6ebf4273cfef3f49f4a42f46fa9f9abe37c9c",
+  "source": "src/engine/skills.ts",
+  "schema": {
+    "research_events": [
+      "event",
+      "visitor",
+      "user_id",
+      "session",
+      "play",
+      "type",
+      "mode",
+      "occurred",
+      "received",
+      "version",
+      "source",
+      "device",
+      "data"
+    ],
+    "events": [
+      "id",
+      "visitor",
+      "user_id",
+      "type",
+      "mode",
+      "created",
+      "device",
+      "ms",
+      "score",
+      "correct",
+      "floor",
+      "level",
+      "wrong"
+    ],
+    "research_flags": [
+      "identity",
+      "is_test",
+      "note",
+      "updated"
+    ]
+  },
+  "cohort": {
+    "devices": 4976,
+    "outcomes": {
+      "correct": 86230,
+      "wrong": 13259,
+      "skip": 897,
+      "timeout": 162
+    },
+    "questions": 100548,
+    "by_mode": {
+      "sprint": 3114,
+      "blitz": 1137,
+      "group": 267,
+      "zen": 116,
+      "versus": 342
+    },
+    "terminal": {
+      "finish": 3476,
+      "quit": 711,
+      "unobserved": 789
+    },
+    "practice_first": 1,
+    "start_minVN": "14/10/2026 16:45:17 VN",
+    "start_maxVN": "31/10/2026 15:44:09 VN"
+  },
+  "skills": [
+    {
+      "skill": "C1",
+      "name": "1 chữ số + 1 chữ số",
+      "devices": 4903,
+      "first": {
+        "correct": 4457,
+        "wrong": 437,
+        "skip": 5,
+        "timeout": 4
+      },
+      "first_pct": {
+        "correct": 90.904,
+        "wrong": 8.913,
+        "skip": 0.102,
+        "timeout": 0.082
+      },
+      "ever": {
+        "correct": 4803,
+        "wrong": 691,
+        "skip": 40,
+        "timeout": 6,
+        "any_noncorrect": 718,
+        "all_correct": 4185
+      },
+      "ever_pct": {
+        "correct": 97.96,
+        "wrong": 14.093,
+        "skip": 0.816,
+        "timeout": 0.122,
+        "any_noncorrect": 14.644,
+        "all_correct": 85.356
+      },
+      "attempts": {
+        "correct": 8265,
+        "wrong": 1370,
+        "skip": 201,
+        "timeout": 6
+      },
+      "attempt_count": 9842,
+      "attempt_pct": {
+        "correct": 83.977,
+        "wrong": 13.92,
+        "skip": 2.042,
+        "timeout": 0.061
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 2801,
+          "wrong": 258,
+          "skip": 4
+        },
+        "blitz": {
+          "correct": 1009,
+          "wrong": 109
+        },
+        "zen": {
+          "correct": 104,
+          "wrong": 9,
+          "timeout": 3
+        },
+        "versus": {
+          "wrong": 38,
+          "correct": 301,
+          "skip": 1
+        },
+        "group": {
+          "correct": 242,
+          "wrong": 23,
+          "timeout": 1
+        }
+      }
+    },
+    {
+      "skill": "C2",
+      "name": "2 chữ số + 1 chữ số, không nhớ",
+      "devices": 2830,
+      "first": {
+        "correct": 2595,
+        "wrong": 230,
+        "skip": 5,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 91.696,
+        "wrong": 8.127,
+        "skip": 0.177,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 2667,
+        "wrong": 298,
+        "skip": 9,
+        "timeout": 0,
+        "any_noncorrect": 307,
+        "all_correct": 2523
+      },
+      "ever_pct": {
+        "correct": 94.24,
+        "wrong": 10.53,
+        "skip": 0.318,
+        "timeout": 0.0,
+        "any_noncorrect": 10.848,
+        "all_correct": 89.152
+      },
+      "attempts": {
+        "correct": 3672,
+        "wrong": 317,
+        "skip": 9,
+        "timeout": 0
+      },
+      "attempt_count": 3998,
+      "attempt_pct": {
+        "correct": 91.846,
+        "wrong": 7.929,
+        "skip": 0.225,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "wrong": 151,
+          "correct": 1661,
+          "skip": 3
+        },
+        "blitz": {
+          "correct": 553,
+          "wrong": 40,
+          "skip": 1
+        },
+        "zen": {
+          "correct": 44,
+          "wrong": 1
+        },
+        "versus": {
+          "correct": 186,
+          "wrong": 23,
+          "skip": 1
+        },
+        "group": {
+          "correct": 151,
+          "wrong": 15
+        }
+      }
+    },
+    {
+      "skill": "C3",
+      "name": "2 chữ số + 1 chữ số, có nhớ",
+      "devices": 4084,
+      "first": {
+        "correct": 3629,
+        "wrong": 448,
+        "skip": 7,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 88.859,
+        "wrong": 10.97,
+        "skip": 0.171,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 3931,
+        "wrong": 1281,
+        "skip": 49,
+        "timeout": 2,
+        "any_noncorrect": 1307,
+        "all_correct": 2777
+      },
+      "ever_pct": {
+        "correct": 96.254,
+        "wrong": 31.366,
+        "skip": 1.2,
+        "timeout": 0.049,
+        "any_noncorrect": 32.003,
+        "all_correct": 67.997
+      },
+      "attempts": {
+        "correct": 13071,
+        "wrong": 1827,
+        "skip": 55,
+        "timeout": 2
+      },
+      "attempt_count": 14955,
+      "attempt_pct": {
+        "correct": 87.402,
+        "wrong": 12.217,
+        "skip": 0.368,
+        "timeout": 0.013
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 2279,
+          "wrong": 297,
+          "skip": 5
+        },
+        "blitz": {
+          "correct": 850,
+          "wrong": 87,
+          "skip": 2
+        },
+        "zen": {
+          "wrong": 5,
+          "correct": 31
+        },
+        "versus": {
+          "correct": 263,
+          "wrong": 35
+        },
+        "group": {
+          "correct": 206,
+          "wrong": 24
+        }
+      }
+    },
+    {
+      "skill": "C4",
+      "name": "2 chữ số − 1 chữ số, có mượn",
+      "devices": 2249,
+      "first": {
+        "correct": 1768,
+        "wrong": 466,
+        "skip": 10,
+        "timeout": 5
+      },
+      "first_pct": {
+        "correct": 78.613,
+        "wrong": 20.72,
+        "skip": 0.445,
+        "timeout": 0.222
+      },
+      "ever": {
+        "correct": 1913,
+        "wrong": 631,
+        "skip": 17,
+        "timeout": 9,
+        "any_noncorrect": 652,
+        "all_correct": 1597
+      },
+      "ever_pct": {
+        "correct": 85.06,
+        "wrong": 28.057,
+        "skip": 0.756,
+        "timeout": 0.4,
+        "any_noncorrect": 28.991,
+        "all_correct": 71.009
+      },
+      "attempts": {
+        "correct": 2765,
+        "wrong": 724,
+        "skip": 17,
+        "timeout": 10
+      },
+      "attempt_count": 3516,
+      "attempt_pct": {
+        "correct": 78.641,
+        "wrong": 20.592,
+        "skip": 0.484,
+        "timeout": 0.284
+      },
+      "by_mode": {
+        "sprint": {
+          "wrong": 279,
+          "correct": 1094,
+          "skip": 8
+        },
+        "blitz": {
+          "correct": 364,
+          "wrong": 118,
+          "skip": 2
+        },
+        "zen": {
+          "correct": 68,
+          "wrong": 14,
+          "timeout": 3
+        },
+        "versus": {
+          "correct": 167,
+          "wrong": 40
+        },
+        "group": {
+          "correct": 75,
+          "wrong": 15,
+          "timeout": 2
+        }
+      }
+    },
+    {
+      "skill": "C5",
+      "name": "2 chữ số + 2 chữ số, không nhớ",
+      "devices": 2959,
+      "first": {
+        "correct": 2620,
+        "wrong": 336,
+        "skip": 3,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 88.543,
+        "wrong": 11.355,
+        "skip": 0.101,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 2778,
+        "wrong": 825,
+        "skip": 13,
+        "timeout": 3,
+        "any_noncorrect": 838,
+        "all_correct": 2121
+      },
+      "ever_pct": {
+        "correct": 93.883,
+        "wrong": 27.881,
+        "skip": 0.439,
+        "timeout": 0.101,
+        "any_noncorrect": 28.32,
+        "all_correct": 71.68
+      },
+      "attempts": {
+        "correct": 9524,
+        "wrong": 960,
+        "skip": 13,
+        "timeout": 3
+      },
+      "attempt_count": 10500,
+      "attempt_pct": {
+        "correct": 90.705,
+        "wrong": 9.143,
+        "skip": 0.124,
+        "timeout": 0.029
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1653,
+          "wrong": 206,
+          "skip": 3
+        },
+        "blitz": {
+          "correct": 601,
+          "wrong": 71
+        },
+        "zen": {
+          "correct": 34
+        },
+        "versus": {
+          "wrong": 47,
+          "correct": 178
+        },
+        "group": {
+          "correct": 154,
+          "wrong": 12
+        }
+      }
+    },
+    {
+      "skill": "C5a",
+      "name": "2 chữ số − 2 chữ số, không mượn",
+      "devices": 1728,
+      "first": {
+        "correct": 1571,
+        "wrong": 156,
+        "skip": 1,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 90.914,
+        "wrong": 9.028,
+        "skip": 0.058,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 1610,
+        "wrong": 289,
+        "skip": 3,
+        "timeout": 2,
+        "any_noncorrect": 294,
+        "all_correct": 1434
+      },
+      "ever_pct": {
+        "correct": 93.171,
+        "wrong": 16.725,
+        "skip": 0.174,
+        "timeout": 0.116,
+        "any_noncorrect": 17.014,
+        "all_correct": 82.986
+      },
+      "attempts": {
+        "correct": 3224,
+        "wrong": 302,
+        "skip": 3,
+        "timeout": 2
+      },
+      "attempt_count": 3531,
+      "attempt_pct": {
+        "correct": 91.306,
+        "wrong": 8.553,
+        "skip": 0.085,
+        "timeout": 0.057
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 965,
+          "wrong": 93,
+          "skip": 1
+        },
+        "blitz": {
+          "correct": 372,
+          "wrong": 43
+        },
+        "zen": {
+          "correct": 26,
+          "wrong": 2
+        },
+        "versus": {
+          "correct": 99,
+          "wrong": 13
+        },
+        "group": {
+          "correct": 109,
+          "wrong": 5
+        }
+      }
+    },
+    {
+      "skill": "C5b",
+      "name": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+      "devices": 466,
+      "first": {
+        "correct": 431,
+        "wrong": 35,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 92.489,
+        "wrong": 7.511,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 434,
+        "wrong": 63,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 63,
+        "all_correct": 403
+      },
+      "ever_pct": {
+        "correct": 93.133,
+        "wrong": 13.519,
+        "skip": 0.0,
+        "timeout": 0.0,
+        "any_noncorrect": 13.519,
+        "all_correct": 86.481
+      },
+      "attempts": {
+        "correct": 938,
+        "wrong": 63,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 1001,
+      "attempt_pct": {
+        "correct": 93.706,
+        "wrong": 6.294,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 247,
+          "wrong": 20
+        },
+        "blitz": {
+          "wrong": 11,
+          "correct": 115
+        },
+        "zen": {
+          "correct": 14
+        },
+        "versus": {
+          "correct": 19,
+          "wrong": 3
+        },
+        "group": {
+          "correct": 36,
+          "wrong": 1
+        }
+      }
+    },
+    {
+      "skill": "C6",
+      "name": "2 chữ số + 2 chữ số, có nhớ",
+      "devices": 88,
+      "first": {
+        "correct": 74,
+        "wrong": 11,
+        "skip": 0,
+        "timeout": 3
+      },
+      "first_pct": {
+        "correct": 84.091,
+        "wrong": 12.5,
+        "skip": 0.0,
+        "timeout": 3.409
+      },
+      "ever": {
+        "correct": 82,
+        "wrong": 30,
+        "skip": 0,
+        "timeout": 7,
+        "any_noncorrect": 33,
+        "all_correct": 55
+      },
+      "ever_pct": {
+        "correct": 93.182,
+        "wrong": 34.091,
+        "skip": 0.0,
+        "timeout": 7.955,
+        "any_noncorrect": 37.5,
+        "all_correct": 62.5
+      },
+      "attempts": {
+        "correct": 264,
+        "wrong": 41,
+        "skip": 0,
+        "timeout": 11
+      },
+      "attempt_count": 316,
+      "attempt_pct": {
+        "correct": 83.544,
+        "wrong": 12.975,
+        "skip": 0.0,
+        "timeout": 3.481
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 8
+        },
+        "blitz": {
+          "correct": 17,
+          "wrong": 1
+        },
+        "zen": {
+          "correct": 42,
+          "timeout": 3,
+          "wrong": 10
+        },
+        "versus": {},
+        "group": {
+          "correct": 7
+        }
+      }
+    },
+    {
+      "skill": "C7",
+      "name": "2 chữ số − 2 chữ số, có mượn",
+      "devices": 15,
+      "first": {
+        "correct": 15,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 15,
+        "wrong": 7,
+        "skip": 0,
+        "timeout": 2,
+        "any_noncorrect": 7,
+        "all_correct": 8
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 46.667,
+        "skip": 0.0,
+        "timeout": 13.333,
+        "any_noncorrect": 46.667,
+        "all_correct": 53.333
+      },
+      "attempts": {
+        "correct": 142,
+        "wrong": 8,
+        "skip": 0,
+        "timeout": 2
+      },
+      "attempt_count": 152,
+      "attempt_pct": {
+        "correct": 93.421,
+        "wrong": 5.263,
+        "skip": 0.0,
+        "timeout": 1.316
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1
+        },
+        "blitz": {
+          "correct": 2
+        },
+        "zen": {
+          "correct": 12
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C8",
+      "name": "3 chữ số + 2 chữ số, có nhớ",
+      "devices": 6,
+      "first": {
+        "correct": 5,
+        "wrong": 1,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 83.333,
+        "wrong": 16.667,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 6,
+        "wrong": 3,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 3,
+        "all_correct": 3
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 50.0,
+        "skip": 0.0,
+        "timeout": 0.0,
+        "any_noncorrect": 50.0,
+        "all_correct": 50.0
+      },
+      "attempts": {
+        "correct": 49,
+        "wrong": 3,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 52,
+      "attempt_pct": {
+        "correct": 94.231,
+        "wrong": 5.769,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1
+        },
+        "blitz": {},
+        "zen": {
+          "correct": 4,
+          "wrong": 1
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C9",
+      "name": "3 chữ số − 2 chữ số, có mượn",
+      "devices": 3,
+      "first": {
+        "correct": 3,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 3,
+        "wrong": 1,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 1,
+        "all_correct": 2
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 33.333,
+        "skip": 0.0,
+        "timeout": 0.0,
+        "any_noncorrect": 33.333,
+        "all_correct": 66.667
+      },
+      "attempts": {
+        "correct": 23,
+        "wrong": 2,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 25,
+      "attempt_pct": {
+        "correct": 92.0,
+        "wrong": 8.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1
+        },
+        "blitz": {},
+        "zen": {
+          "correct": 2
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C9a",
+      "name": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C10",
+      "name": "3 chữ số + 3 chữ số, có nhớ",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C11",
+      "name": "3 chữ số − 3 chữ số, có mượn",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C12",
+      "name": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C13",
+      "name": "4 chữ số + 4 chữ số, có nhớ",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "C14",
+      "name": "4 chữ số − 4 chữ số, có mượn",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "M1",
+      "name": "Bảng nhân 2–5",
+      "devices": 4884,
+      "first": {
+        "correct": 4529,
+        "wrong": 332,
+        "skip": 17,
+        "timeout": 6
+      },
+      "first_pct": {
+        "correct": 92.731,
+        "wrong": 6.798,
+        "skip": 0.348,
+        "timeout": 0.123
+      },
+      "ever": {
+        "correct": 4787,
+        "wrong": 632,
+        "skip": 55,
+        "timeout": 6,
+        "any_noncorrect": 669,
+        "all_correct": 4215
+      },
+      "ever_pct": {
+        "correct": 98.014,
+        "wrong": 12.94,
+        "skip": 1.126,
+        "timeout": 0.123,
+        "any_noncorrect": 13.698,
+        "all_correct": 86.302
+      },
+      "attempts": {
+        "correct": 8282,
+        "wrong": 1306,
+        "skip": 227,
+        "timeout": 7
+      },
+      "attempt_count": 9822,
+      "attempt_pct": {
+        "correct": 84.321,
+        "wrong": 13.297,
+        "skip": 2.311,
+        "timeout": 0.071
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 2843,
+          "wrong": 202,
+          "skip": 9
+        },
+        "blitz": {
+          "correct": 1036,
+          "wrong": 74,
+          "skip": 6
+        },
+        "zen": {
+          "correct": 98,
+          "timeout": 2,
+          "wrong": 6
+        },
+        "versus": {
+          "wrong": 32,
+          "correct": 307,
+          "skip": 2
+        },
+        "group": {
+          "correct": 245,
+          "wrong": 18,
+          "timeout": 4
+        }
+      }
+    },
+    {
+      "skill": "M2",
+      "name": "Bảng nhân 6–9",
+      "devices": 4477,
+      "first": {
+        "correct": 3745,
+        "wrong": 707,
+        "skip": 15,
+        "timeout": 10
+      },
+      "first_pct": {
+        "correct": 83.65,
+        "wrong": 15.792,
+        "skip": 0.335,
+        "timeout": 0.223
+      },
+      "ever": {
+        "correct": 4288,
+        "wrong": 1175,
+        "skip": 48,
+        "timeout": 16,
+        "any_noncorrect": 1211,
+        "all_correct": 3266
+      },
+      "ever_pct": {
+        "correct": 95.778,
+        "wrong": 26.245,
+        "skip": 1.072,
+        "timeout": 0.357,
+        "any_noncorrect": 27.049,
+        "all_correct": 72.951
+      },
+      "attempts": {
+        "correct": 8834,
+        "wrong": 1946,
+        "skip": 63,
+        "timeout": 18
+      },
+      "attempt_count": 10861,
+      "attempt_pct": {
+        "correct": 81.337,
+        "wrong": 17.917,
+        "skip": 0.58,
+        "timeout": 0.166
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 2320,
+          "wrong": 456,
+          "skip": 13
+        },
+        "blitz": {
+          "correct": 853,
+          "wrong": 157
+        },
+        "zen": {
+          "wrong": 12,
+          "correct": 88,
+          "timeout": 3
+        },
+        "versus": {
+          "correct": 268,
+          "wrong": 52,
+          "skip": 2
+        },
+        "group": {
+          "wrong": 30,
+          "correct": 216,
+          "timeout": 7
+        }
+      }
+    },
+    {
+      "skill": "M3",
+      "name": "2 chữ số × 1 chữ số, không nhớ",
+      "devices": 2941,
+      "first": {
+        "correct": 2710,
+        "wrong": 226,
+        "skip": 5,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 92.146,
+        "wrong": 7.684,
+        "skip": 0.17,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 2797,
+        "wrong": 688,
+        "skip": 14,
+        "timeout": 3,
+        "any_noncorrect": 703,
+        "all_correct": 2238
+      },
+      "ever_pct": {
+        "correct": 95.104,
+        "wrong": 23.393,
+        "skip": 0.476,
+        "timeout": 0.102,
+        "any_noncorrect": 23.903,
+        "all_correct": 76.097
+      },
+      "attempts": {
+        "correct": 9679,
+        "wrong": 766,
+        "skip": 14,
+        "timeout": 3
+      },
+      "attempt_count": 10462,
+      "attempt_pct": {
+        "correct": 92.516,
+        "wrong": 7.322,
+        "skip": 0.134,
+        "timeout": 0.029
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1699,
+          "wrong": 141,
+          "skip": 5
+        },
+        "blitz": {
+          "correct": 625,
+          "wrong": 49
+        },
+        "zen": {
+          "correct": 34,
+          "wrong": 1
+        },
+        "versus": {
+          "correct": 196,
+          "wrong": 24
+        },
+        "group": {
+          "correct": 156,
+          "wrong": 11
+        }
+      }
+    },
+    {
+      "skill": "M4",
+      "name": "×11 (hai chữ số)",
+      "devices": 1950,
+      "first": {
+        "correct": 1085,
+        "wrong": 743,
+        "skip": 102,
+        "timeout": 20
+      },
+      "first_pct": {
+        "correct": 55.641,
+        "wrong": 38.103,
+        "skip": 5.231,
+        "timeout": 1.026
+      },
+      "ever": {
+        "correct": 1196,
+        "wrong": 1009,
+        "skip": 124,
+        "timeout": 33,
+        "any_noncorrect": 1148,
+        "all_correct": 802
+      },
+      "ever_pct": {
+        "correct": 61.333,
+        "wrong": 51.744,
+        "skip": 6.359,
+        "timeout": 1.692,
+        "any_noncorrect": 58.872,
+        "all_correct": 41.128
+      },
+      "attempts": {
+        "correct": 2480,
+        "wrong": 1186,
+        "skip": 134,
+        "timeout": 42
+      },
+      "attempt_count": 3842,
+      "attempt_pct": {
+        "correct": 64.55,
+        "wrong": 30.869,
+        "skip": 3.488,
+        "timeout": 1.093
+      },
+      "by_mode": {
+        "sprint": {
+          "skip": 76,
+          "wrong": 482,
+          "correct": 641
+        },
+        "blitz": {
+          "wrong": 154,
+          "correct": 271,
+          "skip": 19
+        },
+        "zen": {
+          "correct": 29,
+          "timeout": 4,
+          "wrong": 8
+        },
+        "versus": {
+          "wrong": 60,
+          "correct": 66,
+          "skip": 5
+        },
+        "group": {
+          "timeout": 16,
+          "wrong": 39,
+          "correct": 78,
+          "skip": 2
+        }
+      }
+    },
+    {
+      "skill": "M4a",
+      "name": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+      "devices": 511,
+      "first": {
+        "correct": 424,
+        "wrong": 84,
+        "skip": 1,
+        "timeout": 2
+      },
+      "first_pct": {
+        "correct": 82.975,
+        "wrong": 16.438,
+        "skip": 0.196,
+        "timeout": 0.391
+      },
+      "ever": {
+        "correct": 430,
+        "wrong": 176,
+        "skip": 5,
+        "timeout": 6,
+        "any_noncorrect": 184,
+        "all_correct": 327
+      },
+      "ever_pct": {
+        "correct": 84.149,
+        "wrong": 34.442,
+        "skip": 0.978,
+        "timeout": 1.174,
+        "any_noncorrect": 36.008,
+        "all_correct": 63.992
+      },
+      "attempts": {
+        "correct": 1059,
+        "wrong": 185,
+        "skip": 5,
+        "timeout": 6
+      },
+      "attempt_count": 1255,
+      "attempt_pct": {
+        "correct": 84.382,
+        "wrong": 14.741,
+        "skip": 0.398,
+        "timeout": 0.478
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 233,
+          "wrong": 57
+        },
+        "blitz": {
+          "correct": 113,
+          "wrong": 19,
+          "skip": 1
+        },
+        "zen": {
+          "correct": 26,
+          "timeout": 2,
+          "wrong": 2
+        },
+        "versus": {
+          "correct": 18,
+          "wrong": 2
+        },
+        "group": {
+          "correct": 34,
+          "wrong": 4
+        }
+      }
+    },
+    {
+      "skill": "M5",
+      "name": "×25 hai chữ số / ×5 ba chữ số",
+      "devices": 30,
+      "first": {
+        "correct": 21,
+        "wrong": 5,
+        "skip": 1,
+        "timeout": 3
+      },
+      "first_pct": {
+        "correct": 70.0,
+        "wrong": 16.667,
+        "skip": 3.333,
+        "timeout": 10.0
+      },
+      "ever": {
+        "correct": 22,
+        "wrong": 5,
+        "skip": 2,
+        "timeout": 3,
+        "any_noncorrect": 10,
+        "all_correct": 20
+      },
+      "ever_pct": {
+        "correct": 73.333,
+        "wrong": 16.667,
+        "skip": 6.667,
+        "timeout": 10.0,
+        "any_noncorrect": 33.333,
+        "all_correct": 66.667
+      },
+      "attempts": {
+        "correct": 41,
+        "wrong": 6,
+        "skip": 2,
+        "timeout": 3
+      },
+      "attempt_count": 52,
+      "attempt_pct": {
+        "correct": 78.846,
+        "wrong": 11.538,
+        "skip": 3.846,
+        "timeout": 5.769
+      },
+      "by_mode": {
+        "sprint": {
+          "wrong": 1
+        },
+        "blitz": {
+          "correct": 14,
+          "wrong": 1,
+          "skip": 1
+        },
+        "zen": {
+          "timeout": 3,
+          "correct": 3
+        },
+        "versus": {
+          "correct": 1
+        },
+        "group": {
+          "wrong": 3,
+          "correct": 3
+        }
+      }
+    },
+    {
+      "skill": "M6",
+      "name": "2 chữ số × 1 chữ số, có nhớ",
+      "devices": 8,
+      "first": {
+        "correct": 8,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 8,
+        "wrong": 1,
+        "skip": 1,
+        "timeout": 0,
+        "any_noncorrect": 1,
+        "all_correct": 7
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 12.5,
+        "skip": 12.5,
+        "timeout": 0.0,
+        "any_noncorrect": 12.5,
+        "all_correct": 87.5
+      },
+      "attempts": {
+        "correct": 140,
+        "wrong": 2,
+        "skip": 1,
+        "timeout": 0
+      },
+      "attempt_count": 143,
+      "attempt_pct": {
+        "correct": 97.902,
+        "wrong": 1.399,
+        "skip": 0.699,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1
+        },
+        "blitz": {
+          "correct": 3
+        },
+        "zen": {
+          "correct": 4
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "M7",
+      "name": "12–19 × 12–19",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "M8",
+      "name": "Số gần 100",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "M9",
+      "name": "3 chữ số × 1 chữ số",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "M10",
+      "name": "2 chữ số × 2 chữ số tổng quát",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "M11",
+      "name": "2 chữ số lớn × 2 chữ số lớn",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "M12",
+      "name": "3 chữ số × 2 chữ số",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "D1",
+      "name": "Chia hết cho 2–5",
+      "devices": 2776,
+      "first": {
+        "correct": 2425,
+        "wrong": 337,
+        "skip": 8,
+        "timeout": 6
+      },
+      "first_pct": {
+        "correct": 87.356,
+        "wrong": 12.14,
+        "skip": 0.288,
+        "timeout": 0.216
+      },
+      "ever": {
+        "correct": 2542,
+        "wrong": 457,
+        "skip": 12,
+        "timeout": 8,
+        "any_noncorrect": 475,
+        "all_correct": 2301
+      },
+      "ever_pct": {
+        "correct": 91.571,
+        "wrong": 16.463,
+        "skip": 0.432,
+        "timeout": 0.288,
+        "any_noncorrect": 17.111,
+        "all_correct": 82.889
+      },
+      "attempts": {
+        "correct": 3560,
+        "wrong": 519,
+        "skip": 14,
+        "timeout": 9
+      },
+      "attempt_count": 4102,
+      "attempt_pct": {
+        "correct": 86.787,
+        "wrong": 12.652,
+        "skip": 0.341,
+        "timeout": 0.219
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1477,
+          "wrong": 218,
+          "skip": 7
+        },
+        "blitz": {
+          "correct": 570,
+          "wrong": 72
+        },
+        "zen": {
+          "correct": 76,
+          "timeout": 2,
+          "wrong": 7
+        },
+        "versus": {
+          "correct": 178,
+          "wrong": 25,
+          "skip": 1
+        },
+        "group": {
+          "correct": 124,
+          "timeout": 4,
+          "wrong": 15
+        }
+      }
+    },
+    {
+      "skill": "D2",
+      "name": "Chia hết bảng 6–9",
+      "devices": 2251,
+      "first": {
+        "correct": 1851,
+        "wrong": 388,
+        "skip": 11,
+        "timeout": 1
+      },
+      "first_pct": {
+        "correct": 82.23,
+        "wrong": 17.237,
+        "skip": 0.489,
+        "timeout": 0.044
+      },
+      "ever": {
+        "correct": 1982,
+        "wrong": 534,
+        "skip": 13,
+        "timeout": 2,
+        "any_noncorrect": 548,
+        "all_correct": 1703
+      },
+      "ever_pct": {
+        "correct": 88.05,
+        "wrong": 23.723,
+        "skip": 0.578,
+        "timeout": 0.089,
+        "any_noncorrect": 24.345,
+        "all_correct": 75.655
+      },
+      "attempts": {
+        "correct": 2939,
+        "wrong": 588,
+        "skip": 13,
+        "timeout": 2
+      },
+      "attempt_count": 3542,
+      "attempt_pct": {
+        "correct": 82.976,
+        "wrong": 16.601,
+        "skip": 0.367,
+        "timeout": 0.056
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1124,
+          "skip": 6,
+          "wrong": 239
+        },
+        "blitz": {
+          "wrong": 76,
+          "correct": 407,
+          "skip": 2
+        },
+        "zen": {
+          "correct": 76,
+          "timeout": 1,
+          "wrong": 14
+        },
+        "versus": {
+          "wrong": 39,
+          "correct": 158,
+          "skip": 2
+        },
+        "group": {
+          "correct": 86,
+          "wrong": 20,
+          "skip": 1
+        }
+      }
+    },
+    {
+      "skill": "D3",
+      "name": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "devices": 33,
+      "first": {
+        "correct": 30,
+        "wrong": 1,
+        "skip": 1,
+        "timeout": 1
+      },
+      "first_pct": {
+        "correct": 90.909,
+        "wrong": 3.03,
+        "skip": 3.03,
+        "timeout": 3.03
+      },
+      "ever": {
+        "correct": 30,
+        "wrong": 2,
+        "skip": 1,
+        "timeout": 1,
+        "any_noncorrect": 4,
+        "all_correct": 29
+      },
+      "ever_pct": {
+        "correct": 90.909,
+        "wrong": 6.061,
+        "skip": 3.03,
+        "timeout": 3.03,
+        "any_noncorrect": 12.121,
+        "all_correct": 87.879
+      },
+      "attempts": {
+        "correct": 50,
+        "wrong": 2,
+        "skip": 1,
+        "timeout": 1
+      },
+      "attempt_count": 54,
+      "attempt_pct": {
+        "correct": 92.593,
+        "wrong": 3.704,
+        "skip": 1.852,
+        "timeout": 1.852
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {
+          "correct": 18,
+          "wrong": 1
+        },
+        "zen": {
+          "skip": 1,
+          "correct": 4
+        },
+        "versus": {
+          "correct": 2
+        },
+        "group": {
+          "correct": 6,
+          "timeout": 1
+        }
+      }
+    },
+    {
+      "skill": "D4",
+      "name": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "devices": 29,
+      "first": {
+        "correct": 18,
+        "wrong": 8,
+        "skip": 0,
+        "timeout": 3
+      },
+      "first_pct": {
+        "correct": 62.069,
+        "wrong": 27.586,
+        "skip": 0.0,
+        "timeout": 10.345
+      },
+      "ever": {
+        "correct": 23,
+        "wrong": 16,
+        "skip": 2,
+        "timeout": 7,
+        "any_noncorrect": 20,
+        "all_correct": 9
+      },
+      "ever_pct": {
+        "correct": 79.31,
+        "wrong": 55.172,
+        "skip": 6.897,
+        "timeout": 24.138,
+        "any_noncorrect": 68.966,
+        "all_correct": 31.034
+      },
+      "attempts": {
+        "correct": 250,
+        "wrong": 28,
+        "skip": 2,
+        "timeout": 8
+      },
+      "attempt_count": 288,
+      "attempt_pct": {
+        "correct": 86.806,
+        "wrong": 9.722,
+        "skip": 0.694,
+        "timeout": 2.778
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {
+          "wrong": 8,
+          "correct": 18,
+          "timeout": 3
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "D4a",
+      "name": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "devices": 1,
+      "first": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 1,
+        "wrong": 1,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 1,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 100.0,
+        "skip": 0.0,
+        "timeout": 0.0,
+        "any_noncorrect": 100.0,
+        "all_correct": 0.0
+      },
+      "attempts": {
+        "correct": 10,
+        "wrong": 2,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 12,
+      "attempt_pct": {
+        "correct": 83.333,
+        "wrong": 16.667,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {
+          "correct": 1
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "D5",
+      "name": "3 chữ số ÷ 1 chữ số",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "D6",
+      "name": "3 chữ số ÷ 2 chữ số",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "D7",
+      "name": "4 chữ số ÷ 2 chữ số",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "P1",
+      "name": "10%, 50% của số tròn",
+      "devices": 2193,
+      "first": {
+        "correct": 1695,
+        "wrong": 424,
+        "skip": 62,
+        "timeout": 12
+      },
+      "first_pct": {
+        "correct": 77.291,
+        "wrong": 19.334,
+        "skip": 2.827,
+        "timeout": 0.547
+      },
+      "ever": {
+        "correct": 1816,
+        "wrong": 536,
+        "skip": 76,
+        "timeout": 21,
+        "any_noncorrect": 621,
+        "all_correct": 1572
+      },
+      "ever_pct": {
+        "correct": 82.809,
+        "wrong": 24.441,
+        "skip": 3.466,
+        "timeout": 0.958,
+        "any_noncorrect": 28.317,
+        "all_correct": 71.683
+      },
+      "attempts": {
+        "correct": 2538,
+        "wrong": 588,
+        "skip": 83,
+        "timeout": 21
+      },
+      "attempt_count": 3230,
+      "attempt_pct": {
+        "correct": 78.576,
+        "wrong": 18.204,
+        "skip": 2.57,
+        "timeout": 0.65
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1060,
+          "wrong": 259,
+          "skip": 43
+        },
+        "blitz": {
+          "correct": 367,
+          "wrong": 100,
+          "skip": 10
+        },
+        "zen": {
+          "correct": 53,
+          "wrong": 5,
+          "timeout": 4
+        },
+        "versus": {
+          "wrong": 41,
+          "correct": 136,
+          "skip": 8
+        },
+        "group": {
+          "correct": 79,
+          "wrong": 19,
+          "skip": 1,
+          "timeout": 8
+        }
+      }
+    },
+    {
+      "skill": "P2",
+      "name": "25%, 75%, 20%",
+      "devices": 44,
+      "first": {
+        "correct": 30,
+        "wrong": 10,
+        "skip": 3,
+        "timeout": 1
+      },
+      "first_pct": {
+        "correct": 68.182,
+        "wrong": 22.727,
+        "skip": 6.818,
+        "timeout": 2.273
+      },
+      "ever": {
+        "correct": 31,
+        "wrong": 12,
+        "skip": 4,
+        "timeout": 2,
+        "any_noncorrect": 17,
+        "all_correct": 27
+      },
+      "ever_pct": {
+        "correct": 70.455,
+        "wrong": 27.273,
+        "skip": 9.091,
+        "timeout": 4.545,
+        "any_noncorrect": 38.636,
+        "all_correct": 61.364
+      },
+      "attempts": {
+        "correct": 64,
+        "wrong": 14,
+        "skip": 5,
+        "timeout": 2
+      },
+      "attempt_count": 85,
+      "attempt_pct": {
+        "correct": 75.294,
+        "wrong": 16.471,
+        "skip": 5.882,
+        "timeout": 2.353
+      },
+      "by_mode": {
+        "sprint": {
+          "wrong": 1
+        },
+        "blitz": {
+          "correct": 14,
+          "wrong": 2,
+          "skip": 1
+        },
+        "zen": {
+          "correct": 13,
+          "wrong": 3,
+          "skip": 1
+        },
+        "versus": {
+          "correct": 1,
+          "wrong": 3
+        },
+        "group": {
+          "correct": 2,
+          "timeout": 1,
+          "wrong": 1,
+          "skip": 1
+        }
+      }
+    },
+    {
+      "skill": "P3",
+      "name": "Phân số của một số",
+      "devices": 2,
+      "first": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 1,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 50.0,
+        "wrong": 0.0,
+        "skip": 50.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 1,
+        "timeout": 0,
+        "any_noncorrect": 1,
+        "all_correct": 1
+      },
+      "ever_pct": {
+        "correct": 50.0,
+        "wrong": 0.0,
+        "skip": 50.0,
+        "timeout": 0.0,
+        "any_noncorrect": 50.0,
+        "all_correct": 50.0
+      },
+      "attempts": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 1,
+        "timeout": 0
+      },
+      "attempt_count": 2,
+      "attempt_pct": {
+        "correct": 50.0,
+        "wrong": 0.0,
+        "skip": 50.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1
+        },
+        "blitz": {
+          "skip": 1
+        },
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "P4",
+      "name": "5%, 15%",
+      "devices": 1,
+      "first": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 1
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0,
+        "any_noncorrect": 0.0,
+        "all_correct": 100.0
+      },
+      "attempts": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 1,
+      "attempt_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {
+          "correct": 1
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "P5",
+      "name": "x% tuỳ ý",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "P6",
+      "name": "Tăng/giảm x%",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "P7",
+      "name": "Tìm số gốc",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "S1",
+      "name": "n², n từ 3 đến 12",
+      "devices": 904,
+      "first": {
+        "correct": 705,
+        "wrong": 188,
+        "skip": 10,
+        "timeout": 1
+      },
+      "first_pct": {
+        "correct": 77.987,
+        "wrong": 20.796,
+        "skip": 1.106,
+        "timeout": 0.111
+      },
+      "ever": {
+        "correct": 746,
+        "wrong": 234,
+        "skip": 15,
+        "timeout": 1,
+        "any_noncorrect": 248,
+        "all_correct": 656
+      },
+      "ever_pct": {
+        "correct": 82.522,
+        "wrong": 25.885,
+        "skip": 1.659,
+        "timeout": 0.111,
+        "any_noncorrect": 27.434,
+        "all_correct": 72.566
+      },
+      "attempts": {
+        "correct": 994,
+        "wrong": 265,
+        "skip": 15,
+        "timeout": 1
+      },
+      "attempt_count": 1275,
+      "attempt_pct": {
+        "correct": 77.961,
+        "wrong": 20.784,
+        "skip": 1.176,
+        "timeout": 0.078
+      },
+      "by_mode": {
+        "sprint": {
+          "wrong": 127,
+          "correct": 455,
+          "skip": 6
+        },
+        "blitz": {
+          "wrong": 43,
+          "correct": 146,
+          "skip": 4
+        },
+        "zen": {
+          "correct": 4,
+          "wrong": 1
+        },
+        "versus": {
+          "correct": 68,
+          "wrong": 11
+        },
+        "group": {
+          "correct": 32,
+          "wrong": 6,
+          "timeout": 1
+        }
+      }
+    },
+    {
+      "skill": "S2",
+      "name": "√ số chính phương ≤ 144",
+      "devices": 1699,
+      "first": {
+        "correct": 1537,
+        "wrong": 148,
+        "skip": 12,
+        "timeout": 2
+      },
+      "first_pct": {
+        "correct": 90.465,
+        "wrong": 8.711,
+        "skip": 0.706,
+        "timeout": 0.118
+      },
+      "ever": {
+        "correct": 1567,
+        "wrong": 214,
+        "skip": 15,
+        "timeout": 2,
+        "any_noncorrect": 230,
+        "all_correct": 1469
+      },
+      "ever_pct": {
+        "correct": 92.231,
+        "wrong": 12.596,
+        "skip": 0.883,
+        "timeout": 0.118,
+        "any_noncorrect": 13.537,
+        "all_correct": 86.463
+      },
+      "attempts": {
+        "correct": 3255,
+        "wrong": 226,
+        "skip": 16,
+        "timeout": 2
+      },
+      "attempt_count": 3499,
+      "attempt_pct": {
+        "correct": 93.027,
+        "wrong": 6.459,
+        "skip": 0.457,
+        "timeout": 0.057
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 943,
+          "skip": 11,
+          "wrong": 88
+        },
+        "blitz": {
+          "correct": 362,
+          "wrong": 34,
+          "skip": 1
+        },
+        "zen": {
+          "correct": 28,
+          "wrong": 2,
+          "timeout": 1
+        },
+        "versus": {
+          "correct": 101,
+          "wrong": 14
+        },
+        "group": {
+          "wrong": 10,
+          "correct": 103,
+          "timeout": 1
+        }
+      }
+    },
+    {
+      "skill": "S3",
+      "name": "2^k, k từ 7 đến 11",
+      "devices": 1,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 1,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "skip": 100.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 1,
+        "timeout": 0,
+        "any_noncorrect": 1,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "skip": 100.0,
+        "timeout": 0.0,
+        "any_noncorrect": 100.0,
+        "all_correct": 0.0
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 1,
+        "timeout": 0
+      },
+      "attempt_count": 1,
+      "attempt_pct": {
+        "correct": 0.0,
+        "wrong": 0.0,
+        "skip": 100.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {
+          "skip": 1
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "S4",
+      "name": "n², n từ 13 đến 25",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "S5",
+      "name": "n³, n từ 3 đến 10",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "S6",
+      "name": "√ số chính phương ≤ 625",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "S7",
+      "name": "n², n từ 26 đến 50",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "S8",
+      "name": "√ số chính phương ≤ 2500",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "S9",
+      "name": "n² (51–99) và √ 4 chữ số",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "X1",
+      "name": "Tìm ẩn cộng 1 chữ số",
+      "devices": 1,
+      "first": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 1,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 1
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0,
+        "any_noncorrect": 0.0,
+        "all_correct": 100.0
+      },
+      "attempts": {
+        "correct": 2,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 2,
+      "attempt_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {
+          "correct": 1
+        },
+        "group": {}
+      }
+    },
+    {
+      "skill": "X2",
+      "name": "Thứ tự phép tính",
+      "devices": 31,
+      "first": {
+        "correct": 27,
+        "wrong": 3,
+        "skip": 0,
+        "timeout": 1
+      },
+      "first_pct": {
+        "correct": 87.097,
+        "wrong": 9.677,
+        "skip": 0.0,
+        "timeout": 3.226
+      },
+      "ever": {
+        "correct": 27,
+        "wrong": 4,
+        "skip": 0,
+        "timeout": 1,
+        "any_noncorrect": 5,
+        "all_correct": 26
+      },
+      "ever_pct": {
+        "correct": 87.097,
+        "wrong": 12.903,
+        "skip": 0.0,
+        "timeout": 3.226,
+        "any_noncorrect": 16.129,
+        "all_correct": 83.871
+      },
+      "attempts": {
+        "correct": 46,
+        "wrong": 4,
+        "skip": 0,
+        "timeout": 1
+      },
+      "attempt_count": 51,
+      "attempt_pct": {
+        "correct": 90.196,
+        "wrong": 7.843,
+        "skip": 0.0,
+        "timeout": 1.961
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1,
+          "wrong": 1
+        },
+        "blitz": {
+          "correct": 17,
+          "wrong": 2
+        },
+        "zen": {
+          "correct": 4,
+          "timeout": 1
+        },
+        "versus": {
+          "correct": 1
+        },
+        "group": {
+          "correct": 4
+        }
+      }
+    },
+    {
+      "skill": "X3",
+      "name": "Tìm ẩn cộng 2 chữ số",
+      "devices": 40,
+      "first": {
+        "correct": 31,
+        "wrong": 7,
+        "skip": 2,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 77.5,
+        "wrong": 17.5,
+        "skip": 5.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 34,
+        "wrong": 7,
+        "skip": 2,
+        "timeout": 0,
+        "any_noncorrect": 9,
+        "all_correct": 31
+      },
+      "ever_pct": {
+        "correct": 85.0,
+        "wrong": 17.5,
+        "skip": 5.0,
+        "timeout": 0.0,
+        "any_noncorrect": 22.5,
+        "all_correct": 77.5
+      },
+      "attempts": {
+        "correct": 60,
+        "wrong": 8,
+        "skip": 2,
+        "timeout": 0
+      },
+      "attempt_count": 70,
+      "attempt_pct": {
+        "correct": 85.714,
+        "wrong": 11.429,
+        "skip": 2.857,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 4,
+          "wrong": 4
+        },
+        "blitz": {
+          "skip": 1,
+          "correct": 16,
+          "wrong": 2
+        },
+        "zen": {
+          "correct": 5,
+          "wrong": 1
+        },
+        "versus": {
+          "correct": 2
+        },
+        "group": {
+          "correct": 4,
+          "skip": 1
+        }
+      }
+    },
+    {
+      "skill": "X4",
+      "name": "Tìm ẩn nhân",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "X5",
+      "name": "Có ngoặc",
+      "devices": 3,
+      "first": {
+        "correct": 3,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": 100.0,
+        "wrong": 0.0,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "ever": {
+        "correct": 3,
+        "wrong": 1,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 1,
+        "all_correct": 2
+      },
+      "ever_pct": {
+        "correct": 100.0,
+        "wrong": 33.333,
+        "skip": 0.0,
+        "timeout": 0.0,
+        "any_noncorrect": 33.333,
+        "all_correct": 66.667
+      },
+      "attempts": {
+        "correct": 8,
+        "wrong": 1,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 9,
+      "attempt_pct": {
+        "correct": 88.889,
+        "wrong": 11.111,
+        "skip": 0.0,
+        "timeout": 0.0
+      },
+      "by_mode": {
+        "sprint": {
+          "correct": 1
+        },
+        "blitz": {},
+        "zen": {
+          "correct": 2
+        },
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "X5a",
+      "name": "Có ngoặc rồi cộng/trừ thêm",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "X6",
+      "name": "Ba phép tính",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "X7",
+      "name": "Hiệu hai bình phương",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "X8",
+      "name": "Hỗn hợp luỹ thừa/căn",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "X9",
+      "name": "Nhiều tầng",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    },
+    {
+      "skill": "T1",
+      "name": "Chuỗi hai tầng",
+      "devices": 0,
+      "first": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "first_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "ever": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0,
+        "any_noncorrect": 0,
+        "all_correct": 0
+      },
+      "ever_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null,
+        "any_noncorrect": null,
+        "all_correct": null
+      },
+      "attempts": {
+        "correct": 0,
+        "wrong": 0,
+        "skip": 0,
+        "timeout": 0
+      },
+      "attempt_count": 0,
+      "attempt_pct": {
+        "correct": null,
+        "wrong": null,
+        "skip": null,
+        "timeout": null
+      },
+      "by_mode": {
+        "sprint": {},
+        "blitz": {},
+        "zen": {},
+        "versus": {},
+        "group": {}
+      }
+    }
+  ],
+  "checks": [
+    "independent SQL earliest-start selection PASS",
+    "SQL first outcome every skill PASS",
+    "SQL distinct ever-wrong/noncorrect every skill PASS",
+    "cohort/outcome sums PASS",
+    "no missing skill or unknown outcome in retained cohort PASS"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "atVN": "2026-11-01T16:12:18.567808+07:00",
+  "statuses": [
+    {
+      "context": "Vercel",
+      "state": "success",
+      "target_url": "https://vercel.com/huys-projects-aeb16828/nham-nhanh/Ajz8uNnh4dds8MNKkV3WfF56ypNq",
+      "updated_at": "2026-11-01T09:10:24Z"
+    },
+    {
+      "context": "remarkable-quietude - nham-nhanh-giai-doan-1",
+      "state": "success",
+      "target_url": "https://railway.com/project/5421b64d-f4b2-4d31-b03a-1f8ddf87ea05/service/8ed91cc7-20d5-47a5-9285-aea52533b4b6?id=4050a299-dbcf-47b9-8c6f-ee8fba4b7f80&environmentId=0d13a721-4d3d-4474-be69-abc11739f754",
+      "updated_at": "2026-11-01T09:10:35Z"
+    }
+  ],
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "ready": true,
+    "writable": true,
+    "error": null,
+    "backup": {
+      "lastSuccessAt": 1793524324915,
+      "bytes": 466525462,
+      "file": "nham-backup-20261101T091031858Z.sqlite.gz"
+    }
+  },
+  "bundle": "/_expo/static/js/web/index-0b25443c4dfd80a1ff48da39f53f3db3.js",
+  "web": {
+    "bytes": 4993383,
+    "sha256": "2224f2ac22b48dd093313506bd10329769ce0db4b759839de0bd5d98ae89ce4e",
+    "appVersion": true
+  },
+  "source": "fa013a9b5ac044eee28938cc457d369102da7ff6",
+  "localByteMatch": "not verified; local disk limited",
+  "checks": {
+    "appTsc": true,
+    "serverTsc": true,
+    "focusedSuites": 17,
+    "sprintActualGame": {
+      "correct": 20,
+      "wrong": 0,
+      "durationMs": 121910,
+      "guestSaved": true,
+      "lastKeyToDOMms": 22.7,
+      "lastKeyToTwoRAFms": 39,
+      "viewport": 1280
+    }
+  },
+  "completedVN": "2026-11-01T16:23:00+07:00",
+  "blitz": {
+    "score": 113,
+    "correct": 5,
+    "wrong": 0,
+    "guestSaved": true,
+    "viewport": 375
+  },
+  "tower": {
+    "score": 0,
+    "wrong": 1,
+    "timedOut": 2,
+    "floor": 1,
+    "guestSaved": true,
+    "language": "en",
+    "viewport": 375
+  },
+  "sixSeven": {
+    "seed": 82,
+    "protocol": "challenge",
+    "clock100ms": "0:54.59",
+    "clock700ms": "0:54.59",
+    "clock1800ms": "0:54.81",
+    "discardedButton": "1",
+    "nextQuestion": "8 × 8",
+    "inputEmpty": true,
+    "sound": "off"
+  },
+  "offlineCachedBoard": {
+    "preserved": true,
+    "warning": true,
+    "onlineRestored": true
+  },
+  "knownFindings": [
+    "Startup outage during backup; health first ready 16:12:18VN",
+    "One transient bundle404 during rollout; reload recovered",
+    "Preexisting tie-PB copy says kém 0"
+  ],
+  "realDeviceQA": false,
+  "productionAccountLogin": false
+}

@@ -1,0 +1,1668 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/release-qa-20261105/ui-tests/Orientation.xcodeproj -scheme KeyboardOrientation -configuration Debug -destination "platform=iOS Simulator,id=C6D2EEE8-ACD6-45B3-80EC-CC1F4C62E837" -derivedDataPath work/release-qa-20261105/UITestDerived test-without-building CODE_SIGNING_ALLOWED=NO -jobs 2
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-11-05 20:37:58.142 xcodebuild[62779:2788586] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 20:38:57.163211+0700 KeyboardOrientationTests-Runner[62994:2792533] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-05 20:39:19.219.
+Test Suite 'KeyboardOrientationTests.xctest' started at 2026-11-05 20:39:19.225.
+Test Suite 'ReleaseQATests' started at 2026-11-05 20:39:19.225.
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test010LoginKeyboard]' started.
+    t =     0.02s Start Test at 2026-11-05 20:39:19.244
+    t =     0.51s Set Up
+    t =     0.51s     Open com.nhamnhanh.app.releaseqa
+    t =     0.51s         Launch com.nhamnhanh.app.releaseqa
+objc[62994]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10a38c398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a8e4310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     3.13s             Setting up automation session
+    t =     7.45s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     9.15s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =     9.16s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =    10.20s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    10.20s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    10.54s Tap "Mở cài đặt và tài khoản" Button
+    t =    10.54s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    10.55s     Find the "Mở cài đặt và tài khoản" Button
+    t =    10.60s     Check for interrupting elements affecting "Mở cài đặt và tài khoản" Button
+    t =    10.79s     Synthesize event
+    t =    11.25s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.34s Tap Button (First Match)
+    t =    11.34s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.35s     Find the Button (First Match)
+    t =    12.39s         Find the Button (First Match) (retry 1)
+    t =    13.43s         Find the Button (First Match) (retry 2)
+    t =    13.55s Requesting snapshot of accessibility hierarchy for app with pid 63083
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/ui-tests/OrientationTests.swift:10: error: -[KeyboardOrientationTests.ReleaseQATests test010LoginKeyboard] : Failed to tap Button (First Match): No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate 'label == "Đăng nhập"'`, given input App element pid: 63083
+    t =    14.07s Tear Down
+    t =    14.07s     Terminate com.nhamnhanh.app.releaseqa:63083
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test010LoginKeyboard]' failed (17.768 seconds).
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test011RegisterKeyboard]' started.
+    t =     0.00s Start Test at 2026-11-05 20:39:37.014
+    t =     0.05s Set Up
+    t =     0.05s     Open com.nhamnhanh.app.releaseqa
+    t =     0.06s         Launch com.nhamnhanh.app.releaseqa
+    t =     0.15s             Setting up automation session
+    t =     5.48s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     7.14s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =     7.15s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =     8.22s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =     8.25s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =     8.91s             Capturing element debug description
+    t =     9.22s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =     9.23s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =     9.29s             Capturing element debug description
+    t =    10.24s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    10.24s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    10.30s             Capturing element debug description
+    t =    11.24s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    11.24s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    11.30s Tap "Mở cài đặt và tài khoản" Button
+    t =    11.30s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.30s     Find the "Mở cài đặt và tài khoản" Button
+    t =    11.32s     Check for interrupting elements affecting "Mở cài đặt và tài khoản" Button
+    t =    11.42s     Synthesize event
+    t =    11.76s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.97s Waiting 10.0s for SecureTextField (First Match) to exist
+    t =    13.01s     Checking `Expect predicate `existsNoRetry == 1` for object SecureTextField (First Match)`
+    t =    13.02s         Checking existence of `SecureTextField (First Match)`
+    t =    13.06s Tap SecureTextField (First Match)
+    t =    13.06s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.07s     Find the SecureTextField (First Match)
+    t =    13.10s     Check for interrupting elements affecting "Ít nhất 8 ký tự" SecureTextField
+    t =    13.14s     Synthesize event
+    t =    13.43s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.64s Type '<redacted>' into "Ít nhất 8 ký tự" SecureTextField
+    t =    15.64s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    16.01s     Find the "Ít nhất 8 ký tự" SecureTextField
+    t =    16.06s     Check for interrupting elements affecting "Ít nhất 8 ký tự" SecureTextField
+    t =    16.09s     Synthesize event
+    t =    16.48s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    17.49s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    17.70s Added attachment named 'register-keyboard'
+QA_SCREEN register-keyboard
+    t =    17.70s Find the Keyboard (First Match)
+    t =    17.72s Find the "Ít nhất 8 ký tự" SecureTextField
+    t =    17.77s Tear Down
+    t =    17.77s     Terminate com.nhamnhanh.app.releaseqa:63121
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test011RegisterKeyboard]' passed (18.890 seconds).
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test012Forgot]' started.
+    t =     0.00s Start Test at 2026-11-05 20:39:55.905
+    t =     0.05s Set Up
+    t =     0.06s     Open com.nhamnhanh.app.releaseqa
+    t =     0.06s         Launch com.nhamnhanh.app.releaseqa
+    t =     0.14s             Setting up automation session
+    t =     6.31s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     8.02s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =     8.04s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =     9.07s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =     9.09s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =     9.35s             Capturing element debug description
+    t =    10.09s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    10.09s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    10.13s             Capturing element debug description
+    t =    11.10s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    11.10s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    11.44s Tap "Mở cài đặt và tài khoản" Button
+    t =    11.44s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.47s     Find the "Mở cài đặt và tài khoản" Button
+    t =    11.53s     Check for interrupting elements affecting "Mở cài đặt và tài khoản" Button
+    t =    11.67s     Synthesize event
+    t =    12.05s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    12.25s Tap Button (First Match)
+    t =    12.26s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    12.27s     Find the Button (First Match)
+    t =    13.38s         Find the Button (First Match) (retry 1)
+    t =    14.56s         Find the Button (First Match) (retry 2)
+    t =    14.61s Requesting snapshot of accessibility hierarchy for app with pid 63154
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/ui-tests/OrientationTests.swift:12: error: -[KeyboardOrientationTests.ReleaseQATests test012Forgot] : Failed to tap Button (First Match): No matches found for first query match sequence: `Descendants matching type Button` -> `Elements matching predicate 'label == "Đăng nhập"'`, given input App element pid: 63154
+    t =    14.72s Tear Down
+    t =    14.72s     Terminate com.nhamnhanh.app.releaseqa:63154
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test012Forgot]' failed (15.853 seconds).
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test020Group]' started.
+    t =     0.00s Start Test at 2026-11-05 20:40:11.755
+    t =     0.03s Set Up
+    t =     0.03s     Open com.nhamnhanh.app.releaseqa
+    t =     0.04s         Launch com.nhamnhanh.app.releaseqa
+    t =     0.32s             Setting up automation session
+    t =     6.89s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     8.43s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =     8.49s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =     9.72s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =     9.87s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    10.09s             Capturing element debug description
+    t =    10.58s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    10.59s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    10.70s             Capturing element debug description
+    t =    11.50s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    11.51s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    11.61s Tap "Cùng bạn" Other
+    t =    11.61s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    12.01s     Find the "Cùng bạn" Other
+    t =    12.19s     Check for interrupting elements affecting "Cùng bạn" Other
+    t =    12.74s     Synthesize event
+    t =    13.39s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.57s Tap Button (First Match)
+    t =    13.57s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.72s     Find the Button (First Match)
+    t =    14.17s     Check for interrupting elements affecting "Tạo phòng nhóm" Button
+    t =    15.01s     Synthesize event
+    t =    16.39s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.52s Requesting snapshot of accessibility hierarchy for app with pid 63177
+    t =    23.47s Requesting snapshot of accessibility hierarchy for app with pid 63177
+QA_TREE_group-entry_BEGIN
+Attributes: Application, 0x113de4140, pid: 63177, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x113de4140, pid: 63177, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x113de43c0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x113de4500, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x113de4640, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x113de4780, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x113de48c0, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x113de4a00, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x113de4b40, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x113de4c80, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113de4dc0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113de4f00, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113de5040, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x113de5180, {{-0.2, -0.2}, {375.2, 667.2}}
+                        Other, 0x113de52c0, {{-0.2, -0.2}, {375.2, 667.2}}
+                        Other, 0x113de5400, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113de4280, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x113de5540, {{0.0, 20.0}, {375.0, 647.0}}
+                        Other, 0x113de5680, {{0.0, 20.0}, {375.0, 647.0}}
+                          ScrollView, 0x113de57c0, {{0.0, 20.0}, {375.0, 647.0}}
+                            Other, 0x113de5900, {{0.0, 20.0}, {375.0, 647.0}}
+                              Other, 0x113de5a40, {{0.0, 20.0}, {375.0, 647.0}}
+                                Button, 0x113de5b80, {{12.0, 40.0}, {44.0, 44.0}}, label: 'Quay lại'
+                                StaticText, 0x113de5cc0, {{56.0, 52.0}, {263.0, 19.5}}, label: 'Đua nhóm'
+                                  StaticText, 0x113de5e00, {{56.0, 52.0}, {263.0, 19.5}}, label: 'Đua nhóm'
+                                StaticText, 0x113de5f40, {{20.0, 96.0}, {335.0, 106.0}}, label: 'RỦ HỘI
+VÀO NHẨM.'
+                                  StaticText, 0x113de6080, {{20.0, 96.0}, {335.0, 106.0}}, label: 'RỦ HỘI
+VÀO NHẨM.'
+                                StaticText, 0x113de61c0, {{20.0, 214.0}, {335.0, 42.0}}, label: '2–8 người · 30 câu · 3 tim
+Chơi khách, không cần tài khoản.'
+                                  StaticText, 0x113de6300, {{20.0, 214.0}, {335.0, 42.0}}, label: '2–8 người · 30 câu · 3 tim
+Chơi khách, không cần tài khoản.'
+                                Other, 0x113de6440, {{20.0, 268.0}, {335.0, 364.0}}
+                                  StaticText, 0x113de6580, {{37.5, 285.5}, {300.0, 18.0}}, label: 'Bạn tên gì?'
+                                    StaticText, 0x113de66c0, {{37.5, 285.5}, {300.0, 18.0}}, label: 'Bạn tên gì?'
+                                  Other, 0x113de6800, {{37.5, 315.5}, {300.0, 52.0}}
+                                    TextField, 0x113de6940, {{39.0, 317.0}, {297.0, 49.0}}, label: 'Tên người chơi', placeholderValue: 'Để cả hội biết ai đang gáy'
+                                  Button, 0x113de6a80, {{37.5, 379.5}, {300.0, 52.0}}, label: 'Tạo phòng · Rủ bạn vào', Disabled
+                                  Other, 0x113de6bc0, {{37.5, 449.5}, {300.0, 1.0}}
+                                  StaticText, 0x113de6d00, {{37.5, 468.5}, {300.0, 18.0}}, label: 'Đã có mã phòng?'
+                                    StaticText, 0x113de6e40, {{37.5, 468.5}, {300.0, 18.0}}, label: 'Đã có mã phòng?'
+                                  Other, 0x113de6f80, {{37.5, 498.5}, {300.0, 52.0}}
+                                    TextField, 0x113de70c0, {{39.0, 500.0}, {297.0, 49.0}}, label: 'Mã phòng nhóm', placeholderValue: '000 000'
+                                  Button, 0x113de7200, {{37.5, 562.5}, {300.0, 52.0}}, label: 'Vào phòng', Disabled
+                            Other, 0x113de7340, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                              Other, 0x113de7480, {{369.0, 23.0}, {3.0, 602.0}}
+                            Other, 0x113de75c0, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                              Other, 0x113de7700, {{3.0, 661.0}, {366.0, 3.0}}
+                            Other, 0x113de7840, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                              Other, 0x113de7980, {{369.0, 23.0}, {3.0, 602.0}}
+                            Other, 0x113de7ac0, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                              Other, 0x113de7c00, {{3.0, 661.0}, {366.0, 3.0}}
+                    Other, 0x113de7d40, {{0.0, 0.0}, {375.0, 667.0}}
+    Window, 0x113de7e80, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x113df0000, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x113df0140, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x113de4140, pid: 63177, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x113df0280, pid: 63177, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    23.87s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    25.13s Added attachment named 'group-entry'
+QA_SCREEN group-entry
+    t =    25.26s Checking existence of `TextField (First Match)`
+    t =    25.56s Tap TextField (First Match)
+    t =    25.56s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    25.65s     Find the TextField (First Match)
+    t =    26.40s     Check for interrupting elements affecting "Để cả hội biết ai đang gáy" TextField
+    t =    26.95s     Synthesize event
+    t =    28.09s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    30.25s Type 'QA iOS' into "Để cả hội biết ai đang gáy" TextField
+    t =    30.26s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    30.41s     Find the "Để cả hội biết ai đang gáy" TextField
+    t =    30.79s     Check for interrupting elements affecting "Để cả hội biết ai đang gáy" TextField
+    t =    31.12s     Synthesize event
+    t =    31.69s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    31.80s Checking existence of `Button (First Match)`
+    t =    31.90s Checking existence of `Button (First Match)`
+    t =    35.06s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    35.26s Added attachment named 'group-lobby'
+QA_SCREEN group-lobby
+    t =    35.26s Requesting snapshot of accessibility hierarchy for app with pid 63177
+    t =    43.45s Requesting snapshot of accessibility hierarchy for app with pid 63177
+QA_TREE_group-lobby_BEGIN
+Attributes: Application, 0x113df0280, pid: 63177, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x113df0280, pid: 63177, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x113df3ac0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x113df3700, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x113df3840, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x113df3480, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x113df35c0, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x113df1a40, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x113df1b80, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x113df2580, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113df3340, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113df30c0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113df3200, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x113df2e40, {{-0.2, -0.2}, {375.2, 667.2}}
+                        Other, 0x113df2f80, {{-0.2, -0.2}, {375.2, 667.2}}
+                        Other, 0x113df2d00, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113df2bc0, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x113df2940, {{0.0, 20.0}, {375.0, 647.0}}
+                        Other, 0x113df2a80, {{0.0, 20.0}, {375.0, 647.0}}
+                          ScrollView, 0x113df2800, {{0.0, 20.0}, {375.0, 647.0}}
+                            Other, 0x113df2300, {{0.0, -44.0}, {375.0, 647.0}}
+                              Other, 0x113df2440, {{0.0, -44.0}, {375.0, 647.0}}
+                                Button, 0x113df2080, {{12.0, -24.0}, {44.0, 44.0}}, label: 'Quay lại'
+                                StaticText, 0x113df21c0, {{56.0, -12.0}, {263.0, 19.5}}, label: 'Đua nhóm'
+                                  StaticText, 0x113df1e00, {{56.0, -12.0}, {263.0, 19.5}}, label: 'Đua nhóm'
+                                StaticText, 0x113df1f40, {{20.0, 32.0}, {335.0, 106.0}}, label: 'RỦ HỘI
+VÀO NHẨM.'
+                                  StaticText, 0x113df1cc0, {{20.0, 32.0}, {335.0, 106.0}}, label: 'RỦ HỘI
+VÀO NHẨM.'
+                                StaticText, 0x113df1040, {{20.0, 150.0}, {335.0, 42.0}}, label: '2–8 người · 30 câu · 3 tim
+Chơi khách, không cần tài khoản.'
+                                  StaticText, 0x113df1180, {{20.0, 150.0}, {335.0, 42.0}}, label: '2–8 người · 30 câu · 3 tim
+Chơi khách, không cần tài khoản.'
+                                Other, 0x113df1400, {{20.0, 204.0}, {335.0, 364.0}}
+                                  StaticText, 0x113df12c0, {{37.5, 221.5}, {300.0, 18.0}}, label: 'Bạn tên gì?'
+                                    StaticText, 0x113df0f00, {{37.5, 221.5}, {300.0, 18.0}}, label: 'Bạn tên gì?'
+                                  Other, 0x113df0dc0, {{37.5, 251.5}, {300.0, 52.0}}
+                                    TextField, 0x113de4140, {{39.0, 253.0}, {297.0, 49.0}}, label: 'Tên người chơi', placeholderValue: 'Để cả hội biết ai đang gáy', value: QA iOS, Keyboard Focused
+                                  Button, 0x113de7e80, {{37.5, 315.5}, {300.0, 52.0}}, label: 'Tạo phòng · Rủ bạn vào'
+                                  Other, 0x113de43c0, {{37.5, 385.5}, {300.0, 1.0}}
+                                  StaticText, 0x113de4500, {{37.5, 404.5}, {300.0, 18.0}}, label: 'Đã có mã phòng?'
+                                    StaticText, 0x113de4640, {{37.5, 404.5}, {300.0, 18.0}}, label: 'Đã có mã phòng?'
+                                  Other, 0x113de4780, {{37.5, 434.5}, {300.0, 52.0}}
+                                    TextField, 0x113de48c0, {{39.0, 436.0}, {297.0, 49.0}}, label: 'Mã phòng nhóm', placeholderValue: '000 000'
+                                  Button, 0x113de4a00, {{37.5, 498.5}, {300.0, 52.0}}, label: 'Vào phòng', Disabled
+                            Other, 0x113de4b40, {{342.0, 20.0}, {30.0, 267.0}}, label: 'Vertical scroll bar, 3 pages', value: 17%
+                              Other, 0x113de4c80, {{369.0, 39.5}, {3.0, 164.5}}
+                            Other, 0x113de7d40, {{0.0, 254.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                              Other, 0x113de4280, {{3.0, 281.0}, {366.0, 3.0}}
+                            Other, 0x113de5540, {{342.0, 20.0}, {30.0, 267.0}}, label: 'Vertical scroll bar, 3 pages', value: 17%
+                              Other, 0x113de5680, {{369.0, 39.5}, {3.0, 164.5}}
+                            Other, 0x113de57c0, {{0.0, 254.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                              Other, 0x113de7ac0, {{3.0, 281.0}, {366.0, 3.0}}
+                    Other, 0x113de7c00, {{0.0, 0.0}, {375.0, 667.0}}
+    Window, 0x113de7840, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x113de7980, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x113de75c0, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x113de7700, {{0.0, 407.0}, {375.0, 260.0}}
+          Other, 0x113de7340, {{0.0, 407.0}, {375.0, 260.0}}, identifier: 'inputView'
+    Window, 0x113de7480, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x113de5900, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x113de5a40, {{0.0, 407.0}, {375.0, 260.0}}
+          Other, 0x113de6440, {{0.0, 407.0}, {375.0, 44.0}}, identifier: 'SystemInputAssistantView'
+            Other, 0x113de7200, {{0.0, 407.0}, {375.0, 44.0}}
+              Other, 0x113de6f80, {{0.0, 407.0}, {375.0, 44.0}}, identifier: 'CenterPageView'
+                Other, 0x113de70c0, {{0.0, -193.0}, {375.0, 1244.0}}
+                  ScrollView, 0x113de6d00, {{0.0, 407.0}, {375.0, 44.0}}
+                Other, 0x113de6e40, {{0.0, 407.0}, {375.0, 44.0}}
+                  Other, 0x113de6bc0, {{0.0, 407.0}, {375.0, 44.0}}
+                    Other, 0x113de6a80, {{0.0, 407.0}, {375.0, 44.0}}, label: 'Typing Predictions'
+                      Other, 0x113de6800, {{0.0, 407.0}, {375.0, 44.0}}
+                        Other, 0x113de6940, {{0.0, 407.0}, {375.0, 44.0}}
+                          Button, 0x113de6580, {{0.0, 407.0}, {125.0, 44.0}}, label: '“iOS”'
+                          Button, 0x113de66c0, {{125.0, 407.0}, {125.0, 44.0}}
+                          Button, 0x113de61c0, {{250.0, 407.0}, {125.0, 44.0}}
+          Other, 0x113de6300, {{0.0, 407.0}, {375.0, 261.0}}
+            Other, 0x113de5f40, {{0.0, 407.0}, {375.0, 261.0}}
+              Other, 0x113de6080, {{0.0, 407.0}, {375.0, 261.0}}
+          Other, 0x113de5cc0, {{0.0, 451.0}, {375.0, 216.0}}
+            Keyboard, 0x113de5e00, {{0.0, 451.0}, {375.0, 216.0}}
+              Other, 0x113de5b80, {{0.0, 451.0}, {375.0, 216.0}}
+                Other, 0x113de5040, {{0.0, 451.0}, {375.0, 216.0}}, identifier: 'UIKeyboardLayoutStar Preview'
+                  Key, 0x113de5180, {{0.0, 451.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x113de5400, {{0.0, 451.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x113de52c0, {{0.0, 451.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x113de4f00, {{0.0, 451.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x113de4dc0, {{0.0, 451.0}, {0.0, 0.0}}, label: 'Padding-Left'
+                  Key, 0x113fbc000, {{0.0, 451.0}, {0.0, 0.0}}, label: 'Padding-Right'
+                  Key, 0x113fbc140, {{4.5, 458.0}, {37.0, 54.0}}, label: 'q'
+                  Key, 0x113fbc280, {{41.5, 458.0}, {36.5, 54.0}}, label: 'w'
+                  Key, 0x113fbc3c0, {{78.0, 458.0}, {37.0, 54.0}}, label: 'e'
+                  Key, 0x113fbc500, {{115.0, 458.0}, {36.5, 54.0}}, label: 'r'
+                  Key, 0x113fbc640, {{151.5, 458.0}, {37.0, 54.0}}, label: 't'
+                  Key, 0x113fbc780, {{188.5, 458.0}, {37.0, 54.0}}, label: 'y'
+                  Key, 0x113fbc8c0, {{225.5, 458.0}, {36.5, 54.0}}, label: 'u'
+                  Key, 0x113fbca00, {{262.0, 458.0}, {37.0, 54.0}}, label: 'i'
+                  Key, 0x113fbcb40, {{299.0, 458.0}, {36.5, 54.0}}, label: 'o'
+                  Key, 0x113fbcc80, {{335.5, 458.0}, {37.0, 54.0}}, label: 'p'
+                  Key, 0x113fbcdc0, {{23.0, 512.0}, {36.5, 54.0}}, label: 'a'
+                  Key, 0x113fbcf00, {{59.5, 512.0}, {37.0, 54.0}}, label: 's'
+                  Key, 0x113fbd040, {{96.5, 512.0}, {37.0, 54.0}}, label: 'd'
+                  Key, 0x113fbd180, {{133.5, 512.0}, {36.5, 54.0}}, label: 'f'
+                  Key, 0x113fbd2c0, {{170.0, 512.0}, {37.0, 54.0}}, label: 'g'
+                  Key, 0x113fbd400, {{207.0, 512.0}, {36.5, 54.0}}, label: 'h'
+                  Key, 0x113fbd540, {{243.5, 512.0}, {37.0, 54.0}}, label: 'j'
+                  Key, 0x113fbd680, {{280.5, 512.0}, {37.0, 54.0}}, label: 'k'
+                  Key, 0x113fbd7c0, {{317.5, 512.0}, {36.5, 54.0}}, label: 'l'
+                  Button, 0x113fbd900, {{4.5, 566.0}, {48.0, 54.0}}, identifier: 'shift', label: 'shift'
+                  Key, 0x113fbda40, {{59.5, 566.0}, {37.0, 54.0}}, label: 'z'
+                  Key, 0x113fbdb80, {{96.5, 566.0}, {37.0, 54.0}}, label: 'x'
+                  Key, 0x113fbdcc0, {{133.5, 566.0}, {36.5, 54.0}}, label: 'c'
+                  Key, 0x113fbde00, {{170.0, 566.0}, {37.0, 54.0}}, label: 'v'
+                  Key, 0x113fbdf40, {{207.0, 566.0}, {36.5, 54.0}}, label: 'b'
+                  Key, 0x113fbe080, {{243.5, 566.0}, {37.0, 54.0}}, label: 'n'
+                  Key, 0x113fbe1c0, {{280.5, 566.0}, {37.0, 54.0}}, label: 'm'
+                  Key, 0x113fbe300, {{324.5, 566.0}, {48.0, 54.0}}, identifier: 'delete', label: 'delete'
+                  Key, 0x113fbe440, {{4.5, 620.0}, {46.0, 54.0}}, identifier: 'more', label: 'numbers'
+                  Button, 0x113fbe580, {{50.5, 620.0}, {46.0, 54.0}}, identifier: 'emoji', label: 'Next keyboard', value: Tiếng Việt Telex
+                  Button, 0x113fbe6c0, {{96.5, 620.0}, {37.0, 54.0}}, identifier: 'dictation', label: 'Dictate'
+                  Key, 0x113fbe800, {{133.5, 620.0}, {147.0, 54.0}}, identifier: 'space', label: 'space'
+                  Button, 0x113fbe940, {{280.5, 620.0}, {92.0, 54.0}}, identifier: 'Go', label: 'go'
+Path to element:
+ →Application, 0x113df0280, pid: 63177, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x113fbea80, pid: 63177, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    43.74s Tear Down
+    t =    43.74s     Terminate com.nhamnhanh.app.releaseqa:63177
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test020Group]' passed (45.172 seconds).
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test030Practice]' started.
+    t =     0.01s Start Test at 2026-11-05 20:40:56.960
+    t =     0.26s Set Up
+    t =     0.26s     Open com.nhamnhanh.app.releaseqa
+    t =     0.56s         Launch com.nhamnhanh.app.releaseqa
+    t =     2.27s             Setting up automation session
+    t =     9.29s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    10.64s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =    10.64s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =    11.69s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    11.70s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    11.89s             Capturing element debug description
+    t =    12.73s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    12.73s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    12.88s             Capturing element debug description
+    t =    13.73s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    13.74s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    13.84s Tap Button (First Match)
+    t =    13.84s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.86s     Find the Button (First Match)
+    t =    13.96s     Check for interrupting elements affecting "Góc luyện tập, Chưa có gợi ý. Chọn một phép tính để học cách nhẩm., →" Button
+    t =    14.08s     Synthesize event
+    t =    14.65s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    21.19s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    21.77s Ignoring failure to get hierarchy for remote element in process 63303 (Error getting main window kAXErrorServerNotFound)
+    t =    21.92s Added attachment named 'practice-hub'
+QA_SCREEN practice-hub
+    t =    21.92s Requesting snapshot of accessibility hierarchy for app with pid 63237
+    t =    22.45s Requesting snapshot of accessibility hierarchy for app with pid 63237
+QA_TREE_practice-hub_BEGIN
+Attributes: Application, 0x113df3980, pid: 63237, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x113df3980, pid: 63237, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x113df26c0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x113fbea80, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x113fbebc0, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x113fbed00, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x113fbee40, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x113fbef80, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x113fbf0c0, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x113fbf200, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113fbf340, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x113fbf480, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x113fbfd40, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x113fbfe80, {{0.0, 20.0}, {375.0, 647.0}}
+                        Other, 0x113fbf840, {{0.0, 20.0}, {375.0, 647.0}}
+                          WebView, 0x113fbf980, {{0.0, 20.0}, {375.0, 647.0}}
+                            WebView, 0x113fbfc00, {{0.0, 20.0}, {375.0, 647.0}}
+                              WebView, 0x113fbfac0, {{0.0, 20.0}, {375.0, 647.0}}
+                                RemotePlaceholder, 0x113fbf700, pid: 63303, {{inf, inf}, {0.0, 0.0}}
+                              Other, 0x113fbf5c0, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                Other, 0x1142ac000, {{369.0, 657.0}, {3.0, 7.0}}
+                              Other, 0x1142ac140, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                Other, 0x1142ac280, {{365.0, 661.0}, {7.0, 3.0}}
+                              Other, 0x1142ac3c0, {{342.0, 20.0}, {30.0, 647.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                Other, 0x1142ac500, {{369.0, 657.0}, {3.0, 7.0}}
+                              Other, 0x1142ac640, {{0.0, 634.0}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                Other, 0x1142ac780, {{365.0, 661.0}, {7.0, 3.0}}
+    Window, 0x1142ac8c0, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x1142aca00, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x1142acb40, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x113df3980, pid: 63237, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x1142acc80, pid: 63237, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    22.50s Checking existence of `"Tất cả dạng" Button`
+    t =    22.54s Ignoring failure to get hierarchy for remote element in process 63303 (Error getting main window kAXErrorServerNotFound)
+    t =    22.55s Tear Down
+    t =    22.55s     Terminate com.nhamnhanh.app.releaseqa:63237
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test030Practice]' passed (23.607 seconds).
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test040Sprint]' started.
+    t =     0.00s Start Test at 2026-11-05 20:41:20.566
+    t =     0.03s Set Up
+    t =     0.03s     Open com.nhamnhanh.app.releaseqa
+    t =     0.04s         Launch com.nhamnhanh.app.releaseqa
+    t =     0.26s             Setting up automation session
+    t =     7.96s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     9.59s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =     9.59s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =    10.63s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    10.63s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    10.70s             Capturing element debug description
+    t =    11.62s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    11.62s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    11.73s Checking existence of `Button (First Match)`
+    t =    11.75s Tap Button (First Match)
+    t =    11.75s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.76s     Find the Button (First Match)
+    t =    11.78s     Check for interrupting elements affecting "Chơi bậc 1" Button
+    t =    11.81s     Synthesize event
+    t =    12.11s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    12.12s Waiting 3.0s for Button (First Match) to exist
+    t =    13.16s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    13.16s         Checking existence of `Button (First Match)`
+    t =    13.17s Tap Button (First Match)
+    t =    13.17s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.18s     Find the Button (First Match)
+    t =    13.20s     Check for interrupting elements affecting "Đã hiểu, bắt đầu!" Button
+    t =    13.29s     Synthesize event
+    t =    13.59s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.60s Waiting 25.0s for Other (First Match) to exist
+    t =    14.60s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    14.60s         Checking existence of `Other (First Match)`
+    t =    14.62s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    14.68s Added attachment named 'sprint-playing'
+QA_SCREEN sprint-playing
+    t =    14.68s Waiting 8.0s for Other (First Match) to exist
+    t =    15.71s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    15.71s         Checking existence of `Other (First Match)`
+    t =    15.74s Find the Other (First Match)
+    t =    15.77s Tap "7" Button
+    t =    15.77s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.79s     Find the "7" Button
+    t =    15.85s     Check for interrupting elements affecting "7" Button
+    t =    15.89s     Synthesize event
+    t =    16.20s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    17.16s Waiting 8.0s for Other (First Match) to exist
+    t =    18.18s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    18.18s         Checking existence of `Other (First Match)`
+    t =    18.21s Find the Other (First Match)
+    t =    18.24s Tap "2" Button
+    t =    18.24s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.25s     Find the "2" Button
+    t =    18.29s     Check for interrupting elements affecting "2" Button
+    t =    18.33s     Synthesize event
+    t =    18.65s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.67s Tap "0" Button
+    t =    18.68s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.75s     Find the "0" Button
+    t =    18.80s     Check for interrupting elements affecting "0" Button
+    t =    18.84s     Synthesize event
+    t =    19.14s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    20.05s Waiting 8.0s for Other (First Match) to exist
+    t =    21.07s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    21.07s         Checking existence of `Other (First Match)`
+    t =    21.09s Find the Other (First Match)
+    t =    21.10s Tap "7" Button
+    t =    21.10s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    21.10s     Find the "7" Button
+    t =    21.12s     Check for interrupting elements affecting "7" Button
+    t =    21.15s     Synthesize event
+    t =    21.44s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    22.35s Waiting 8.0s for Other (First Match) to exist
+    t =    23.37s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    23.37s         Checking existence of `Other (First Match)`
+    t =    23.41s Find the Other (First Match)
+    t =    23.43s Tap "3" Button
+    t =    23.43s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    23.43s     Find the "3" Button
+    t =    23.45s     Check for interrupting elements affecting "3" Button
+    t =    23.48s     Synthesize event
+    t =    23.78s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    23.78s Tap "0" Button
+    t =    23.78s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    23.79s     Find the "0" Button
+    t =    23.81s     Check for interrupting elements affecting "0" Button
+    t =    23.84s     Synthesize event
+    t =    24.13s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    25.03s Waiting 8.0s for Other (First Match) to exist
+    t =    26.07s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    26.07s         Checking existence of `Other (First Match)`
+    t =    26.09s Find the Other (First Match)
+    t =    26.10s Tap "4" Button
+    t =    26.10s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    26.11s     Find the "4" Button
+    t =    26.13s     Check for interrupting elements affecting "4" Button
+    t =    26.16s     Synthesize event
+    t =    26.62s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    26.63s Tap "3" Button
+    t =    26.63s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    26.63s     Find the "3" Button
+    t =    26.67s     Check for interrupting elements affecting "3" Button
+    t =    26.71s     Synthesize event
+    t =    27.01s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    27.92s Waiting 8.0s for Other (First Match) to exist
+    t =    28.94s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    28.94s         Checking existence of `Other (First Match)`
+    t =    28.96s Find the Other (First Match)
+    t =    28.98s Tap "8" Button
+    t =    28.98s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    28.99s     Find the "8" Button
+    t =    29.05s     Check for interrupting elements affecting "8" Button
+    t =    29.13s     Synthesize event
+    t =    29.45s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    29.45s Tap "2" Button
+    t =    29.45s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    29.46s     Find the "2" Button
+    t =    29.50s     Check for interrupting elements affecting "2" Button
+    t =    29.55s     Synthesize event
+    t =    29.85s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    30.78s Waiting 8.0s for Other (First Match) to exist
+    t =    31.81s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    31.82s         Checking existence of `Other (First Match)`
+    t =    31.84s Find the Other (First Match)
+    t =    31.87s Tap "8" Button
+    t =    31.87s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    31.87s     Find the "8" Button
+    t =    31.91s     Check for interrupting elements affecting "8" Button
+    t =    31.95s     Synthesize event
+    t =    32.25s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    33.17s Waiting 8.0s for Other (First Match) to exist
+    t =    34.23s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    34.26s         Checking existence of `Other (First Match)`
+    t =    34.32s Find the Other (First Match)
+    t =    34.36s Tap "8" Button
+    t =    34.36s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    34.36s     Find the "8" Button
+    t =    34.42s     Check for interrupting elements affecting "8" Button
+    t =    34.47s     Synthesize event
+    t =    34.78s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    34.79s Tap "7" Button
+    t =    34.79s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    34.79s     Find the "7" Button
+    t =    34.86s     Check for interrupting elements affecting "7" Button
+    t =    34.90s     Synthesize event
+    t =    35.20s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    36.11s Waiting 8.0s for Other (First Match) to exist
+    t =    37.13s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    37.14s         Checking existence of `Other (First Match)`
+    t =    37.20s Find the Other (First Match)
+    t =    37.22s Tap "6" Button
+    t =    37.22s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    37.23s     Find the "6" Button
+    t =    37.28s     Check for interrupting elements affecting "6" Button
+    t =    37.33s     Synthesize event
+    t =    37.64s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    37.65s Tap "2" Button
+    t =    37.65s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    37.65s     Find the "2" Button
+    t =    37.70s     Check for interrupting elements affecting "2" Button
+    t =    37.75s     Synthesize event
+    t =    38.09s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    39.06s Waiting 8.0s for Other (First Match) to exist
+    t =    40.08s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    40.08s         Checking existence of `Other (First Match)`
+    t =    40.13s Find the Other (First Match)
+    t =    40.16s Tap "3" Button
+    t =    40.16s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    40.17s     Find the "3" Button
+    t =    40.22s     Check for interrupting elements affecting "3" Button
+    t =    40.31s     Synthesize event
+    t =    40.63s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    40.64s Tap "9" Button
+    t =    40.64s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    40.64s     Find the "9" Button
+    t =    40.68s     Check for interrupting elements affecting "9" Button
+    t =    40.75s     Synthesize event
+    t =    41.06s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    41.98s Waiting 8.0s for Other (First Match) to exist
+    t =    43.01s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    43.02s         Checking existence of `Other (First Match)`
+    t =    43.05s Find the Other (First Match)
+    t =    43.08s Tap "9" Button
+    t =    43.08s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    43.09s     Find the "9" Button
+    t =    43.14s     Check for interrupting elements affecting "9" Button
+    t =    43.19s     Synthesize event
+    t =    43.51s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    44.42s Waiting 8.0s for Other (First Match) to exist
+    t =    45.45s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    45.46s         Checking existence of `Other (First Match)`
+    t =    45.49s Find the Other (First Match)
+    t =    45.52s Tap "4" Button
+    t =    45.52s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    45.53s     Find the "4" Button
+    t =    45.58s     Check for interrupting elements affecting "4" Button
+    t =    45.63s     Synthesize event
+    t =    45.94s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    45.95s Tap "0" Button
+    t =    45.96s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    45.96s     Find the "0" Button
+    t =    46.01s     Check for interrupting elements affecting "0" Button
+    t =    46.06s     Synthesize event
+    t =    46.40s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    47.32s Waiting 8.0s for Other (First Match) to exist
+    t =    48.36s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    48.36s         Checking existence of `Other (First Match)`
+    t =    48.39s Find the Other (First Match)
+    t =    48.41s Tap "3" Button
+    t =    48.41s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    48.42s     Find the "3" Button
+    t =    48.46s     Check for interrupting elements affecting "3" Button
+    t =    48.50s     Synthesize event
+    t =    48.80s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    48.80s Tap "3" Button
+    t =    48.80s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    48.81s     Find the "3" Button
+    t =    48.85s     Check for interrupting elements affecting "3" Button
+    t =    48.92s     Synthesize event
+    t =    49.22s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    49.24s Tap "0" Button
+    t =    49.24s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    49.25s     Find the "0" Button
+    t =    49.33s     Check for interrupting elements affecting "0" Button
+    t =    49.42s     Synthesize event
+    t =    49.75s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    50.67s Waiting 8.0s for Other (First Match) to exist
+    t =    51.70s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    51.70s         Checking existence of `Other (First Match)`
+    t =    51.72s Find the Other (First Match)
+    t =    51.75s Tap "1" Button
+    t =    51.75s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    51.76s     Find the "1" Button
+    t =    51.81s     Check for interrupting elements affecting "1" Button
+    t =    51.87s     Synthesize event
+    t =    52.18s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    52.19s Tap "5" Button
+    t =    52.19s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    52.19s     Find the "5" Button
+    t =    52.26s     Check for interrupting elements affecting "5" Button
+    t =    52.33s     Synthesize event
+    t =    52.64s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    53.55s Waiting 8.0s for Other (First Match) to exist
+    t =    54.56s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    54.56s         Checking existence of `Other (First Match)`
+    t =    54.59s Find the Other (First Match)
+    t =    54.60s Tap "5" Button
+    t =    54.60s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    54.61s     Find the "5" Button
+    t =    54.64s     Check for interrupting elements affecting "5" Button
+    t =    54.68s     Synthesize event
+    t =    54.97s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    54.98s Tap "9" Button
+    t =    54.98s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    54.99s     Find the "9" Button
+    t =    55.02s     Check for interrupting elements affecting "9" Button
+    t =    55.05s     Synthesize event
+    t =    55.35s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    55.35s Tap "4" Button
+    t =    55.35s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    55.36s     Find the "4" Button
+    t =    55.39s     Check for interrupting elements affecting "4" Button
+    t =    55.43s     Synthesize event
+    t =    55.73s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    56.63s Waiting 8.0s for Other (First Match) to exist
+    t =    57.66s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    57.66s         Checking existence of `Other (First Match)`
+    t =    57.68s Find the Other (First Match)
+    t =    57.70s Tap "1" Button
+    t =    57.70s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    57.71s     Find the "1" Button
+    t =    57.75s     Check for interrupting elements affecting "1" Button
+    t =    57.80s     Synthesize event
+    t =    58.10s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    58.10s Tap "0" Button
+    t =    58.10s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    58.10s     Find the "0" Button
+    t =    58.13s     Check for interrupting elements affecting "0" Button
+    t =    58.16s     Synthesize event
+    t =    58.46s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    59.37s Waiting 8.0s for Other (First Match) to exist
+    t =    60.39s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    60.39s         Checking existence of `Other (First Match)`
+    t =    60.42s Find the Other (First Match)
+    t =    60.43s Tap "5" Button
+    t =    60.43s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    60.43s     Find the "5" Button
+    t =    60.46s     Check for interrupting elements affecting "5" Button
+    t =    60.48s     Synthesize event
+    t =    60.77s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    60.78s Tap "8" Button
+    t =    60.78s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    60.78s     Find the "8" Button
+    t =    60.81s     Check for interrupting elements affecting "8" Button
+    t =    60.84s     Synthesize event
+    t =    61.13s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    62.04s Waiting 8.0s for Other (First Match) to exist
+    t =    63.06s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    63.06s         Checking existence of `Other (First Match)`
+    t =    63.08s Find the Other (First Match)
+    t =    63.10s Tap "1" Button
+    t =    63.10s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    63.10s     Find the "1" Button
+    t =    63.13s     Check for interrupting elements affecting "1" Button
+    t =    63.15s     Synthesize event
+    t =    63.44s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    63.45s Tap "0" Button
+    t =    63.45s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    63.45s     Find the "0" Button
+    t =    63.48s     Check for interrupting elements affecting "0" Button
+    t =    63.51s     Synthesize event
+    t =    63.80s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    63.81s Tap "4" Button
+    t =    63.81s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    63.81s     Find the "4" Button
+    t =    63.84s     Check for interrupting elements affecting "4" Button
+    t =    63.87s     Synthesize event
+    t =    64.16s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    65.07s Waiting 8.0s for Other (First Match) to exist
+    t =    66.10s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    66.10s         Checking existence of `Other (First Match)`
+    t =    66.13s Find the Other (First Match)
+    t =    66.14s Tap "7" Button
+    t =    66.14s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    66.14s     Find the "7" Button
+    t =    66.17s     Check for interrupting elements affecting "7" Button
+    t =    66.19s     Synthesize event
+    t =    66.48s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    66.49s Tap "1" Button
+    t =    66.49s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    66.50s     Find the "1" Button
+    t =    66.53s     Check for interrupting elements affecting "1" Button
+    t =    66.55s     Synthesize event
+    t =    66.85s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    67.75s Waiting 8.0s for Other (First Match) to exist
+    t =    68.78s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    68.78s         Checking existence of `Other (First Match)`
+    t =    68.81s Find the Other (First Match)
+    t =    68.82s Tap "1" Button
+    t =    68.82s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    68.82s     Find the "1" Button
+    t =    68.85s     Check for interrupting elements affecting "1" Button
+    t =    68.88s     Synthesize event
+    t =    69.17s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    69.17s Tap "1" Button
+    t =    69.17s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    69.17s     Find the "1" Button
+    t =    69.19s     Check for interrupting elements affecting "1" Button
+    t =    69.22s     Synthesize event
+    t =    69.51s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    69.52s Tap "2" Button
+    t =    69.52s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    69.52s     Find the "2" Button
+    t =    69.56s     Check for interrupting elements affecting "2" Button
+    t =    69.59s     Synthesize event
+    t =    69.88s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    72.79s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    72.86s Added attachment named 'sprint-result'
+QA_SCREEN sprint-result
+    t =    72.86s Requesting snapshot of accessibility hierarchy for app with pid 63340
+    t =    73.17s Requesting snapshot of accessibility hierarchy for app with pid 63340
+QA_TREE_sprint-result_BEGIN
+Attributes: Application, 0x1142aea80, pid: 63340, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x1142aea80, pid: 63340, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x1142ae800, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x1142ae940, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x1142ae580, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x1142ae6c0, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x1142ae300, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x1142ae440, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x1142ae080, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x1142ae1c0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x1142ada40, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x1142ad7c0, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x1142af0c0, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x1142af200, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x1142af340, {{-0.2, -0.2}, {375.2, 667.2}}
+                            Other, 0x1142af480, {{-0.2, -0.2}, {375.2, 667.2}}
+                            Other, 0x1142adb80, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x1142adcc0, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x1142ade00, {{0.0, 20.0}, {375.0, 418.5}}
+                            Other, 0x1142adf40, {{0.0, 20.0}, {375.0, 418.5}}
+                              ScrollView, 0x1142aed00, {{0.0, 20.0}, {375.0, 418.5}}
+                                Other, 0x1142af5c0, {{0.0, 20.0}, {375.0, 1351.5}}
+                                  Other, 0x1142af700, {{0.0, 20.0}, {375.0, 1351.5}}
+                                    StaticText, 0x1142af840, {{22.0, 44.0}, {331.0, 20.5}}, label: 'Nước Rút · Bậc 1/5'
+                                      StaticText, 0x1142af980, {{22.0, 44.0}, {331.0, 20.5}}, label: 'Nước Rút · Bậc 1/5'
+                                    StaticText, 0x1142afac0, {{22.0, 86.0}, {331.0, 18.0}}, label: 'Thời gian'
+                                      StaticText, 0x1142afc00, {{22.0, 86.0}, {331.0, 18.0}}, label: 'Thời gian'
+                                    StaticText, 0x1142aee40, {{22.0, 104.0}, {331.0, 86.0}}, label: '0:54.10'
+                                      StaticText, 0x1142aef80, {{22.0, 104.0}, {331.0, 86.0}}, label: '0:54.10'
+                                    Other, 0x1142acdc0, {{21.5, 192.7}, {192.9, 36.7}}
+                                      StaticText, 0x1142acf00, {{33.7, 199.1}, {168.5, 23.9}}, label: 'Kỷ lục đầu tiên của bạn'
+                                        StaticText, 0x1142ad040, {{33.7, 199.1}, {168.5, 23.9}}, label: 'Kỷ lục đầu tiên của bạn'
+                                    StaticText, 0x1142ad180, {{22.0, 256.0}, {331.0, 16.0}}, label: 'DANH HIỆU'
+                                      StaticText, 0x1142ad2c0, {{22.0, 256.0}, {331.0, 16.0}}, label: 'DANH HIỆU'
+                                    Other, 0x1142ad400, {{22.0, 272.0}, {211.0, 70.0}}
+                                      Other, 0x1142ad540, {{20.5, 274.5}, {214.0, 73.0}}
+                                        StaticText, 0x1142ad680, {{38.8, 281.5}, {177.4, 59.1}}, label: 'Thủ khoa'
+                                          StaticText, 0x1142ad900, {{38.8, 281.5}, {177.4, 59.1}}, label: 'Thủ khoa'
+                                    StaticText, 0x1142afd40, {{22.0, 352.0}, {331.0, 26.0}}, label: 'Được. Cho gáy một ván.'
+                                      StaticText, 0x1142afe80, {{22.0, 352.0}, {331.0, 26.0}}, label: 'Được. Cho gáy một ván.'
+                                    StaticText, 0x113df0000, {{22.0, 399.5}, {331.0, 23.0}}, label: 'Bạn là người đầu tiên tới Bậc 1.'
+                                      StaticText, 0x113df0500, {{22.0, 399.5}, {331.0, 23.0}}, label: 'Bạn là người đầu tiên tới Bậc 1.'
+                                    Other, 0x113df0640, {{307.0, 427.0}, {44.5, 45.0}}
+                                      Other, 0x113df0780, {{306.6, 426.2}, {45.2, 23.5}}
+                                        StaticText, 0x113df08c0, {{315.7, 429.5}, {27.0, 16.9}}, label: 'Bạn'
+                                          StaticText, 0x113df0a00, {{315.7, 429.5}, {27.0, 16.9}}, label: 'Bạn'
+                                      Other, 0x113df0b40, {{328.0, 450.0}, {3.0, 22.0}}
+                                    Other, 0x113df0c80, {{22.0, 456.5}, {331.0, 12.0}}
+                                    StaticText, 0x113df3e80, {{22.0, 474.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                      StaticText, 0x113df1540, {{22.0, 474.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                    StaticText, 0x113df1680, {{285.0, 474.5}, {68.0, 14.5}}, label: 'nhanh nhất'
+                                      StaticText, 0x113df17c0, {{285.0, 474.5}, {68.0, 14.5}}, label: 'nhanh nhất'
+                                    Button, 0x113df1900, {{22.0, 508.5}, {331.0, 54.0}}, label: 'Khoe & thách bạn bè'
+                                    Other, 0x113df3c00, {{22.0, 610.5}, {331.0, 32.0}}
+                                    StaticText, 0x113df3d40, {{22.0, 626.5}, {331.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                      StaticText, 0x113df03c0, {{22.0, 626.5}, {331.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                    StaticText, 0x1142b4000, {{22.0, 656.5}, {331.0, 16.0}}, label: 'TỐC ĐỘ TỪNG CÂU'
+                                      StaticText, 0x1142b4140, {{22.0, 656.5}, {331.0, 16.0}}, label: 'TỐC ĐỘ TỪNG CÂU'
+                                    Other, 0x1142b4280, {{22.0, 680.5}, {77.0, 66.0}}
+                                    Other, 0x1142b43c0, {{107.0, 680.5}, {76.5, 66.0}}
+                                    Other, 0x1142b4500, {{191.5, 680.5}, {77.0, 66.0}}
+                                    Other, 0x1142b4640, {{276.5, 680.5}, {76.5, 66.0}}
+                                    StaticText, 0x1142b4780, {{51.0, 690.5}, {18.5, 31.5}}, label: '1'
+                                      StaticText, 0x1142b48c0, {{51.0, 690.5}, {18.5, 31.5}}, label: '1'
+                                    StaticText, 0x1142b4a00, {{127.0, 690.5}, {36.5, 31.5}}, label: '15'
+                                      StaticText, 0x1142b4b40, {{127.0, 690.5}, {36.5, 31.5}}, label: '15'
+                                    StaticText, 0x1142b4c80, {{220.5, 690.5}, {18.5, 31.5}}, label: '4'
+                                      StaticText, 0x1142b4dc0, {{220.5, 690.5}, {18.5, 31.5}}, label: '4'
+                                    StaticText, 0x1142b4f00, {{305.5, 690.5}, {18.5, 31.5}}, label: '0'
+                                      StaticText, 0x1142b5040, {{305.5, 690.5}, {18.5, 31.5}}, label: '0'
+                                    StaticText, 0x1142b5180, {{28.0, 722.0}, {64.5, 14.5}}, label: 'Thần đồng'
+                                      StaticText, 0x1142b52c0, {{28.0, 722.0}, {64.5, 14.5}}, label: 'Thần đồng'
+                                    StaticText, 0x1142b5400, {{127.5, 722.0}, {35.0, 14.5}}, label: 'Cấp 3'
+                                      StaticText, 0x1142b5540, {{127.5, 722.0}, {35.0, 14.5}}, label: 'Cấp 3'
+                                    StaticText, 0x1142b5680, {{212.0, 722.0}, {35.0, 14.5}}, label: 'Cấp 2'
+                                      StaticText, 0x1142b57c0, {{212.0, 722.0}, {35.0, 14.5}}, label: 'Cấp 2'
+                                    StaticText, 0x1142b5900, {{301.0, 722.0}, {27.5, 14.5}}, label: 'NGU'
+                                      StaticText, 0x1142b5a40, {{301.0, 722.0}, {27.5, 14.5}}, label: 'NGU'
+                                    Other, 0x1142b5b80, {{22.0, 770.5}, {331.0, 212.0}}
+                                    Other, 0x1142b5cc0, {{22.0, 772.5}, {331.0, 42.0}}
+                                    StaticText, 0x1142b5e00, {{22.0, 783.5}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                      StaticText, 0x1142b5f40, {{22.0, 783.5}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                    StaticText, 0x1142b6080, {{308.0, 781.5}, {45.0, 23.0}}, label: '22.2'
+                                      StaticText, 0x1142b61c0, {{308.0, 781.5}, {45.0, 23.0}}, label: '22.2'
+                                    Other, 0x1142b6300, {{22.0, 814.5}, {331.0, 42.0}}
+                                    StaticText, 0x1142b6440, {{22.0, 825.5}, {71.5, 19.5}}, label: 'Chính xác'
+                                      StaticText, 0x1142b6580, {{22.0, 825.5}, {71.5, 19.5}}, label: 'Chính xác'
+                                    StaticText, 0x1142b66c0, {{294.5, 823.5}, {58.5, 23.0}}, label: '100%'
+                                      StaticText, 0x1142b6800, {{294.5, 823.5}, {58.5, 23.0}}, label: '100%'
+                                    Other, 0x1142b6940, {{22.0, 856.5}, {331.0, 42.0}}
+                                    StaticText, 0x1142b6a80, {{22.0, 867.5}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                      StaticText, 0x1142b6bc0, {{22.0, 867.5}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                    StaticText, 0x1142b6d00, {{327.5, 865.5}, {25.5, 23.0}}, label: '20'
+                                      StaticText, 0x1142b6e40, {{327.5, 865.5}, {25.5, 23.0}}, label: '20'
+                                    Other, 0x1142b6f80, {{22.0, 898.5}, {331.0, 42.0}}
+                                    StaticText, 0x1142b70c0, {{22.0, 909.5}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                      StaticText, 0x1142b7200, {{22.0, 909.5}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                    StaticText, 0x1142b7340, {{316.0, 907.5}, {37.0, 23.0}}, label: 'Khó'
+                                      StaticText, 0x1142b7480, {{316.0, 907.5}, {37.0, 23.0}}, label: 'Khó'
+                                    Other, 0x1142b75c0, {{22.0, 940.5}, {331.0, 42.0}}
+                                    StaticText, 0x1142b7700, {{22.0, 951.5}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                      StaticText, 0x1142b7840, {{22.0, 951.5}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                    StaticText, 0x1142b7980, {{209.0, 949.5}, {144.0, 23.0}}, label: '107  đang ước lượng'
+                                      StaticText, 0x1142b7ac0, {{209.0, 949.5}, {144.0, 23.0}}, label: '107  đang ước lượng'
+                                    Other, 0x1142b7c00, {{22.0, 1000.5}, {331.0, 120.0}}
+                                    StaticText, 0x1142b7d40, {{36.0, 1010.5}, {151.0, 100.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                      StaticText, 0x1142b7e80, {{36.0, 1010.5}, {151.0, 100.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                    Button, 0x11431c000, {{199.0, 1052.0}, {140.0, 17.0}}, label: 'Đăng nhập để giữ →'
+                                    Button, 0x11431c140, {{22.0, 1132.5}, {331.0, 58.0}}, label: 'Luyện các dạng vừa vướng'
+                                    Button, 0x11431c280, {{22.0, 1222.5}, {331.0, 113.0}}, label: 'Cho tôi sin góp ý!'
+                                Other, 0x11431c3c0, {{0.0, 405.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x11431c500, {{3.0, 432.5}, {366.0, 3.0}}
+                                Other, 0x11431c640, {{0.0, 405.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x11431c780, {{3.0, 432.5}, {366.0, 3.0}}
+                          Other, 0x11431c8c0, {{0.0, 438.5}, {375.0, 228.5}}
+                          Other, 0x11431ca00, {{24.0, 449.5}, {158.5, 53.5}}
+                          StaticText, 0x11431cb40, {{37.0, 449.5}, {145.5, 14.5}}, label: 'LÊN DANH HIỆU'
+                            StaticText, 0x11431cc80, {{37.0, 449.5}, {145.5, 14.5}}, label: 'LÊN DANH HIỆU'
+                          Other, 0x11431cdc0, {{192.5, 449.5}, {158.5, 53.5}}
+                          StaticText, 0x11431cf00, {{205.5, 449.5}, {145.5, 14.5}}, label: 'LÊN BẬC 2'
+                            StaticText, 0x11431d040, {{205.5, 449.5}, {145.5, 14.5}}, label: 'LÊN BẬC 2'
+                          StaticText, 0x11431d180, {{37.0, 465.0}, {145.5, 38.0}}, label: 'Nhanh thêm ~13,0s → Thần đồng'
+                            StaticText, 0x11431d2c0, {{37.0, 465.0}, {145.5, 38.0}}, label: 'Nhanh thêm ~13,0s → Thần đồng'
+                          StaticText, 0x11431d400, {{205.5, 465.0}, {145.5, 38.0}}, label: 'Chuẩn ≤45s · còn 9,1s · đạt 0/2'
+                            StaticText, 0x11431d540, {{205.5, 465.0}, {145.5, 38.0}}, label: 'Chuẩn ≤45s · còn 9,1s · đạt 0/2'
+                          Button, 0x11431d680, {{24.0, 513.0}, {327.0, 58.0}}, label: 'Chơi lại'
+                          Button, 0x11431d7c0, {{24.0, 571.0}, {327.0, 44.0}}, label: 'Về màn hình chính'
+                          Other, 0x11431d900, {{24.0, 615.0}, {327.0, 44.0}}
+                          Button, 0x11431da40, {{24.0, 615.5}, {283.0, 44.0}}, label: 'Góp ý 4 câu cho cá heo, ›'
+                          Button, 0x11431db80, {{307.0, 615.5}, {44.0, 44.0}}, label: 'Ẩn lời mời góp ý'
+                        Other, 0x11431dcc0, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x11431de00, {{16.4, 191.2}, {342.7, 125.0}}
+                            StaticText, 0x11431df40, {{42.1, 205.5}, {291.4, 96.4}}, label: 'KỶ LỤC ĐẦU TIÊN!'
+                              StaticText, 0x11431e080, {{42.1, 205.5}, {291.4, 96.4}}, label: 'KỶ LỤC ĐẦU TIÊN!'
+                          Other, 0x11431e1c0, {{49.3, 605.8}, {16.7, 14.4}}
+                          Other, 0x11431e300, {{198.5, 603.7}, {23.2, 23.4}}
+                          Other, 0x11431e440, {{120.9, 625.3}, {10.3, 9.4}}
+                          Other, 0x11431e580, {{91.1, 638.9}, {8.4, 9.8}}
+                          Other, 0x11431e6c0, {{219.8, 631.0}, {16.5, 17.9}}
+                          Other, 0x11431e800, {{306.2, 623.8}, {11.2, 19.3}}
+                          Other, 0x11431e940, {{-31.6, 651.2}, {13.8, 13.8}}
+                          Other, 0x11431ea80, {{2.4, 644.6}, {19.2, 20.6}}
+                          Other, 0x11431ebc0, {{113.8, 644.5}, {10.4, 14.6}}
+                          Other, 0x11431ed00, {{146.5, 647.6}, {12.3, 11.5}}
+                          Other, 0x11431ee40, {{155.1, 649.9}, {12.5, 12.2}}
+                          Other, 0x11431ef80, {{302.4, 644.4}, {19.0, 13.6}}
+                          Other, 0x11431f0c0, {{308.3, 646.3}, {9.9, 10.6}}
+                          Other, 0x11431f200, {{14.0, 659.2}, {12.7, 16.9}}
+                          Other, 0x11431f340, {{120.7, 654.8}, {16.0, 14.4}}
+                          Other, 0x11431f480, {{398.2, 648.7}, {17.5, 18.3}}
+                          Other, 0x11431f5c0, {{130.6, 660.0}, {16.8, 16.2}}
+                          Other, 0x11431f700, {{365.3, 659.1}, {12.6, 12.6}}
+                          Other, 0x11431f840, {{159.4, 672.8}, {20.3, 22.2}}
+                          Other, 0x11431f980, {{97.7, 681.2}, {16.0, 18.4}}
+                          Other, 0x11431fac0, {{206.9, 680.7}, {20.5, 21.0}}
+                          Other, 0x11431fc00, {{232.0, 680.4}, {19.6, 14.4}}
+                          Other, 0x11431fd40, {{11.3, 689.7}, {13.6, 10.6}}
+                          Other, 0x11431fe80, {{236.3, 682.2}, {15.3, 14.8}}
+                          Other, 0x114320000, {{358.1, 684.0}, {22.1, 20.9}}
+                          Other, 0x114320140, {{116.7, 692.9}, {14.6, 15.4}}
+                          Other, 0x114320280, {{141.9, 693.0}, {15.5, 19.1}}
+                          Other, 0x1143203c0, {{142.6, 700.2}, {12.6, 6.1}}
+                          Other, 0x114320500, {{189.1, 695.6}, {14.7, 13.9}}
+                          Other, 0x114320640, {{210.3, 694.7}, {19.5, 18.6}}
+                          Other, 0x114320780, {{217.2, 692.6}, {14.5, 15.3}}
+                          Other, 0x1143208c0, {{227.5, 694.6}, {8.7, 15.1}}
+                          Other, 0x114320a00, {{259.3, 694.6}, {12.8, 14.1}}
+    Window, 0x114320b40, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x114320c80, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x114320dc0, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x1142aea80, pid: 63340, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x114320f00, pid: 63340, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    73.22s Checking existence of `"Mở Safari" StaticText`
+    t =    73.25s Checking existence of `"Thêm vào màn hình chính" StaticText`
+    t =    73.28s Tear Down
+    t =    73.28s     Terminate com.nhamnhanh.app.releaseqa:63340
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test040Sprint]' passed (74.485 seconds).
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test041Blitz]' started.
+    t =     0.00s Start Test at 2026-11-05 20:42:35.052
+    t =     0.01s Set Up
+    t =     0.02s     Open com.nhamnhanh.app.releaseqa
+    t =     0.02s         Launch com.nhamnhanh.app.releaseqa
+    t =     0.05s             Setting up automation session
+    t =     1.98s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     3.19s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =     3.19s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =     4.22s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =     4.22s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =     4.29s Tap Button (First Match)
+    t =     4.29s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     4.29s     Find the Button (First Match)
+    t =     4.32s     Check for interrupting elements affecting "Chọn Cháy Não" Button
+    t =     4.35s     Synthesize event
+    t =     4.64s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     4.65s Checking existence of `Button (First Match)`
+    t =     4.66s Tap Button (First Match)
+    t =     4.66s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     4.67s     Find the Button (First Match)
+    t =     4.68s     Check for interrupting elements affecting "Chơi Cháy Não" Button
+    t =     4.70s     Synthesize event
+    t =     4.98s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     4.99s Waiting 3.0s for Button (First Match) to exist
+    t =     6.01s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =     6.01s         Checking existence of `Button (First Match)`
+    t =     6.02s Tap Button (First Match)
+    t =     6.02s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     6.03s     Find the Button (First Match)
+    t =     6.04s     Check for interrupting elements affecting "Đã hiểu, bắt đầu!" Button
+    t =     6.06s     Synthesize event
+    t =     6.36s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     6.37s Waiting 25.0s for Other (First Match) to exist
+    t =     7.39s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =     7.39s         Checking existence of `Other (First Match)`
+    t =     7.40s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =     7.45s Added attachment named 'blitz-playing'
+QA_SCREEN blitz-playing
+    t =     7.45s Waiting 8.0s for Other (First Match) to exist
+    t =     8.46s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =     8.46s         Checking existence of `Other (First Match)`
+    t =     8.49s Find the Other (First Match)
+    t =     8.50s Tap "1" Button
+    t =     8.50s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     8.50s     Find the "1" Button
+    t =     8.52s     Check for interrupting elements affecting "1" Button
+    t =     8.54s     Synthesize event
+    t =     8.83s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     8.84s Tap "6" Button
+    t =     8.84s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     8.84s     Find the "6" Button
+    t =     8.86s     Check for interrupting elements affecting "6" Button
+    t =     8.89s     Synthesize event
+    t =     9.18s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    10.09s Waiting 8.0s for Other (First Match) to exist
+    t =    11.10s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    11.10s         Checking existence of `Other (First Match)`
+    t =    11.12s Find the Other (First Match)
+    t =    11.14s Tap "3" Button
+    t =    11.14s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.14s     Find the "3" Button
+    t =    11.16s     Check for interrupting elements affecting "3" Button
+    t =    11.18s     Synthesize event
+    t =    11.47s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.48s Tap "5" Button
+    t =    11.48s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.48s     Find the "5" Button
+    t =    11.51s     Check for interrupting elements affecting "5" Button
+    t =    11.53s     Synthesize event
+    t =    11.82s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    12.73s Waiting 8.0s for Other (First Match) to exist
+    t =    13.75s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    13.76s         Checking existence of `Other (First Match)`
+    t =    13.77s Find the Other (First Match)
+    t =    13.78s Tap "8" Button
+    t =    13.78s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.78s     Find the "8" Button
+    t =    13.81s     Check for interrupting elements affecting "8" Button
+    t =    13.83s     Synthesize event
+    t =    14.12s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    14.13s Tap "4" Button
+    t =    14.13s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    14.13s     Find the "4" Button
+    t =    14.15s     Check for interrupting elements affecting "4" Button
+    t =    14.18s     Synthesize event
+    t =    14.47s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.39s Waiting 8.0s for Other (First Match) to exist
+    t =    16.42s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    16.42s         Checking existence of `Other (First Match)`
+    t =    16.45s Find the Other (First Match)
+    t =    16.46s Tap "5" Button
+    t =    16.46s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    16.46s     Find the "5" Button
+    t =    16.48s     Check for interrupting elements affecting "5" Button
+    t =    16.51s     Synthesize event
+    t =    16.80s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    16.80s Tap "4" Button
+    t =    16.80s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    16.81s     Find the "4" Button
+    t =    16.83s     Check for interrupting elements affecting "4" Button
+    t =    16.86s     Synthesize event
+    t =    17.15s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.06s Waiting 8.0s for Other (First Match) to exist
+    t =    19.09s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    19.09s         Checking existence of `Other (First Match)`
+    t =    19.11s Find the Other (First Match)
+    t =    19.12s Tap "6" Button
+    t =    19.12s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    19.13s     Find the "6" Button
+    t =    19.15s     Check for interrupting elements affecting "6" Button
+    t =    19.17s     Synthesize event
+    t =    19.46s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    19.47s Tap "1" Button
+    t =    19.47s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    19.48s     Find the "1" Button
+    t =    19.50s     Check for interrupting elements affecting "1" Button
+    t =    19.53s     Synthesize event
+    t =    19.82s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    83.75s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    84.37s Added attachment named 'blitz-result'
+QA_SCREEN blitz-result
+    t =    84.37s Requesting snapshot of accessibility hierarchy for app with pid 63479
+    t =    85.63s Requesting snapshot of accessibility hierarchy for app with pid 63479
+QA_TREE_blitz-result_BEGIN
+Attributes: Application, 0x114322940, pid: 63479, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x114322940, pid: 63479, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x114322e40, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x114322300, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x114322440, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x114322580, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x1143226c0, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x114322800, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x114322a80, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x114322bc0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x114321e00, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x114321f40, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x1143221c0, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x114322080, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x114323d40, {{-0.2, -0.2}, {375.2, 667.2}}
+                            Other, 0x114323e80, {{-0.2, -0.2}, {375.2, 667.2}}
+                            Other, 0x114323840, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x114323980, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x114323ac0, {{0.0, 20.0}, {375.0, 180.5}}
+                            Other, 0x114323c00, {{0.0, 20.0}, {375.0, 180.5}}
+                              ScrollView, 0x1143235c0, {{0.0, 20.0}, {375.0, 180.5}}
+                                Other, 0x114323700, {{0.0, 20.0}, {375.0, 1420.0}}
+                                  Other, 0x114323200, {{0.0, 20.0}, {375.0, 1420.0}}
+                                    StaticText, 0x114323340, {{22.0, 44.0}, {331.0, 20.5}}, label: 'Cháy Não · 60 giây'
+                                      StaticText, 0x114323480, {{22.0, 44.0}, {331.0, 20.5}}, label: 'Cháy Não · 60 giây'
+                                    StaticText, 0x114322f80, {{22.0, 86.0}, {331.0, 18.0}}, label: 'Điểm'
+                                      StaticText, 0x1143230c0, {{22.0, 86.0}, {331.0, 18.0}}, label: 'Điểm'
+                                    StaticText, 0x114320f00, {{22.0, 104.0}, {331.0, 86.0}}, label: '129'
+                                      StaticText, 0x114321040, {{22.0, 104.0}, {331.0, 86.0}}, label: '129'
+                                    Other, 0x114321180, {{21.5, 192.7}, {192.9, 36.7}}
+                                      StaticText, 0x1143212c0, {{33.7, 199.1}, {168.5, 23.9}}, label: 'Kỷ lục đầu tiên của bạn'
+                                        StaticText, 0x114321400, {{33.7, 199.1}, {168.5, 23.9}}, label: 'Kỷ lục đầu tiên của bạn'
+                                    StaticText, 0x114321540, {{22.0, 256.0}, {331.0, 16.0}}, label: 'DANH HIỆU'
+                                      StaticText, 0x114321680, {{22.0, 256.0}, {331.0, 16.0}}, label: 'DANH HIỆU'
+                                    Other, 0x1143217c0, {{22.0, 272.0}, {263.5, 54.0}}
+                                      StaticText, 0x114321900, {{22.0, 278.0}, {263.5, 48.0}}, label: 'Học sinh lớp 2'
+                                        StaticText, 0x114321b80, {{22.0, 278.0}, {263.5, 48.0}}, label: 'Học sinh lớp 2'
+                                      Other, 0x114321cc0, {{15.9, 299.6}, {275.8, 22.8}}
+                                    StaticText, 0x114321a40, {{22.0, 336.0}, {331.0, 26.0}}, label: 'Khởi đầu khiêm tốn. Rất khiêm tốn.'
+                                      StaticText, 0x114670000, {{22.0, 336.0}, {331.0, 26.0}}, label: 'Khởi đầu khiêm tốn. Rất khiêm tốn.'
+                                    StaticText, 0x114670140, {{22.0, 383.5}, {331.0, 23.0}}, label: 'Bạn là người đầu tiên ở Cháy Não.'
+                                      StaticText, 0x114670280, {{22.0, 383.5}, {331.0, 23.0}}, label: 'Bạn là người đầu tiên ở Cháy Não.'
+                                    Other, 0x1146703c0, {{307.0, 411.0}, {44.5, 45.0}}
+                                      Other, 0x114670500, {{306.6, 410.2}, {45.2, 23.5}}
+                                        StaticText, 0x114670640, {{315.7, 413.5}, {27.0, 16.9}}, label: 'Bạn'
+                                          StaticText, 0x114670780, {{315.7, 413.5}, {27.0, 16.9}}, label: 'Bạn'
+                                      Other, 0x1146708c0, {{328.0, 434.0}, {3.0, 22.0}}
+                                    Other, 0x114670a00, {{22.0, 440.5}, {331.0, 12.0}}
+                                    StaticText, 0x114670b40, {{22.0, 458.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                      StaticText, 0x114670c80, {{22.0, 458.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                    StaticText, 0x114670dc0, {{268.0, 458.5}, {85.0, 14.5}}, label: 'điểm cao nhất'
+                                      StaticText, 0x114670f00, {{268.0, 458.5}, {85.0, 14.5}}, label: 'điểm cao nhất'
+                                    Other, 0x114671040, {{22.0, 521.0}, {331.0, 32.0}}
+                                    StaticText, 0x114671180, {{22.0, 537.0}, {331.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                      StaticText, 0x1146712c0, {{22.0, 537.0}, {331.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                    StaticText, 0x114671400, {{22.0, 567.0}, {331.0, 16.0}}, label: 'TỐC ĐỘ TỪNG CÂU'
+                                      StaticText, 0x114671540, {{22.0, 567.0}, {331.0, 16.0}}, label: 'TỐC ĐỘ TỪNG CÂU'
+                                    Other, 0x114671680, {{22.0, 591.0}, {77.0, 66.0}}
+                                    Other, 0x1146717c0, {{107.0, 591.0}, {76.5, 66.0}}
+                                    Other, 0x114671900, {{191.5, 591.0}, {77.0, 66.0}}
+                                    Other, 0x114671a40, {{276.5, 591.0}, {76.5, 66.0}}
+                                    StaticText, 0x114671b80, {{51.0, 601.0}, {18.5, 31.5}}, label: '1'
+                                      StaticText, 0x114671cc0, {{51.0, 601.0}, {18.5, 31.5}}, label: '1'
+                                    StaticText, 0x114671e00, {{136.0, 601.0}, {18.5, 31.5}}, label: '1'
+                                      StaticText, 0x114671f40, {{136.0, 601.0}, {18.5, 31.5}}, label: '1'
+                                    StaticText, 0x114672080, {{220.5, 601.0}, {18.5, 31.5}}, label: '3'
+                                      StaticText, 0x1146721c0, {{220.5, 601.0}, {18.5, 31.5}}, label: '3'
+                                    StaticText, 0x114672300, {{305.5, 601.0}, {18.5, 31.5}}, label: '0'
+                                      StaticText, 0x114672440, {{305.5, 601.0}, {18.5, 31.5}}, label: '0'
+                                    StaticText, 0x114672580, {{28.0, 632.5}, {64.5, 14.5}}, label: 'Thần đồng'
+                                      StaticText, 0x1146726c0, {{28.0, 632.5}, {64.5, 14.5}}, label: 'Thần đồng'
+                                    StaticText, 0x114672800, {{127.5, 632.5}, {35.0, 14.5}}, label: 'Cấp 3'
+                                      StaticText, 0x114672940, {{127.5, 632.5}, {35.0, 14.5}}, label: 'Cấp 3'
+                                    StaticText, 0x114672a80, {{212.0, 632.5}, {35.0, 14.5}}, label: 'Cấp 2'
+                                      StaticText, 0x114672bc0, {{212.0, 632.5}, {35.0, 14.5}}, label: 'Cấp 2'
+                                    StaticText, 0x114672d00, {{301.0, 632.5}, {27.5, 14.5}}, label: 'NGU'
+                                      StaticText, 0x114672e40, {{301.0, 632.5}, {27.5, 14.5}}, label: 'NGU'
+                                    Other, 0x114672f80, {{22.0, 681.0}, {331.0, 254.0}}
+                                    Other, 0x1146730c0, {{22.0, 683.0}, {331.0, 42.0}}
+                                    StaticText, 0x114673200, {{22.0, 694.0}, {67.0, 19.5}}, label: 'Thời gian'
+                                      StaticText, 0x114673340, {{22.0, 694.0}, {67.0, 19.5}}, label: 'Thời gian'
+                                    StaticText, 0x114673480, {{276.5, 692.0}, {76.5, 23.0}}, label: '1:00.00'
+                                      StaticText, 0x1146735c0, {{276.5, 692.0}, {76.5, 23.0}}, label: '1:00.00'
+                                    Other, 0x114673700, {{22.0, 725.0}, {331.0, 42.0}}
+                                    StaticText, 0x114673840, {{22.0, 736.0}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                      StaticText, 0x114673980, {{22.0, 736.0}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                    StaticText, 0x114673ac0, {{321.0, 734.0}, {32.0, 23.0}}, label: '5.0'
+                                      StaticText, 0x114673c00, {{321.0, 734.0}, {32.0, 23.0}}, label: '5.0'
+                                    Other, 0x114673d40, {{22.0, 767.0}, {331.0, 42.0}}
+                                    StaticText, 0x114673e80, {{22.0, 778.0}, {71.5, 19.5}}, label: 'Chính xác'
+                                      StaticText, 0x114674000, {{22.0, 778.0}, {71.5, 19.5}}, label: 'Chính xác'
+                                    StaticText, 0x114674140, {{294.5, 776.0}, {58.5, 23.0}}, label: '100%'
+                                      StaticText, 0x114674280, {{294.5, 776.0}, {58.5, 23.0}}, label: '100%'
+                                    Other, 0x1146743c0, {{22.0, 809.0}, {331.0, 42.0}}
+                                    StaticText, 0x114674500, {{22.0, 820.0}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                      StaticText, 0x114674640, {{22.0, 820.0}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                    StaticText, 0x114674780, {{340.0, 818.0}, {13.0, 23.0}}, label: '5'
+                                      StaticText, 0x1146748c0, {{340.0, 818.0}, {13.0, 23.0}}, label: '5'
+                                    Other, 0x114674a00, {{22.0, 851.0}, {331.0, 42.0}}
+                                    StaticText, 0x114674b40, {{22.0, 862.0}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                      StaticText, 0x114674c80, {{22.0, 862.0}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                    StaticText, 0x114674dc0, {{316.5, 860.0}, {36.5, 23.0}}, label: 'Vừa'
+                                      StaticText, 0x114674f00, {{316.5, 860.0}, {36.5, 23.0}}, label: 'Vừa'
+                                    Other, 0x114675040, {{22.0, 893.0}, {331.0, 42.0}}
+                                    StaticText, 0x114675180, {{22.0, 904.0}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                      StaticText, 0x1146752c0, {{22.0, 904.0}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                    StaticText, 0x114675400, {{222.0, 902.0}, {131.0, 23.0}}, label: '99  đang ước lượng'
+                                      StaticText, 0x114675540, {{222.0, 902.0}, {131.0, 23.0}}, label: '99  đang ước lượng'
+                                    Other, 0x114675680, {{22.0, 953.0}, {331.0, 120.0}}
+                                    StaticText, 0x1146757c0, {{36.0, 963.0}, {151.0, 100.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                      StaticText, 0x114675900, {{36.0, 963.0}, {151.0, 100.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                    Button, 0x114675a40, {{199.0, 1004.5}, {140.0, 17.0}}, label: 'Đăng nhập để giữ →'
+                                    Button, 0x114675b80, {{22.0, 1085.0}, {331.0, 58.0}}, label: 'Luyện các dạng vừa vướng'
+                                    Other, 0x114675cc0, {{22.0, 1153.0}, {331.0, 52.0}}
+                                      TextField, 0x114675e00, {{24.0, 1155.0}, {327.0, 48.0}}, placeholderValue: 'Tên của bạn (hiện trên thẻ khoe)'
+                                    Button, 0x114675f40, {{22.0, 1215.0}, {331.0, 54.0}}, label: 'Khoe & thách'
+                                    Button, 0x114676080, {{22.0, 1291.0}, {331.0, 113.0}}, label: 'Cho tôi sin góp ý!'
+                                Other, 0x1146761c0, {{0.0, 167.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x114676300, {{3.0, 194.5}, {366.0, 3.0}}
+                                Other, 0x114676440, {{0.0, 167.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x114676580, {{3.0, 194.5}, {366.0, 3.0}}
+                          Other, 0x1146766c0, {{0.0, 200.5}, {375.0, 466.5}}
+                          Other, 0x114676800, {{24.0, 209.5}, {327.0, 228.0}}
+                          StaticText, 0x114676940, {{38.0, 223.5}, {299.0, 26.0}}, label: 'Lưu kỷ lục 129 vào tài khoản'
+                            StaticText, 0x114676a80, {{38.0, 223.5}, {299.0, 26.0}}, label: 'Lưu kỷ lục 129 vào tài khoản'
+                          StaticText, 0x114676bc0, {{38.0, 259.5}, {299.0, 44.0}}, label: 'Giữ kỷ lục, bậc và 2 ván đã chơi khi đổi máy hoặc xóa trình duyệt. Mất 10 giây.'
+                            StaticText, 0x114676d00, {{38.0, 259.5}, {299.0, 44.0}}, label: 'Giữ kỷ lục, bậc và 2 ván đã chơi khi đổi máy hoặc xóa trình duyệt. Mất 10 giây.'
+                          Button, 0x114676e40, {{38.0, 313.5}, {299.0, 56.0}}, label: 'Tạo tài khoản'
+                          Button, 0x114676f80, {{38.0, 379.5}, {299.0, 44.0}}, label: 'Để sau'
+                          Other, 0x1146770c0, {{24.0, 449.5}, {158.5, 53.5}}
+                          StaticText, 0x114677200, {{37.0, 449.5}, {145.5, 14.5}}, label: 'LÊN LỚP'
+                            StaticText, 0x114677340, {{37.0, 449.5}, {145.5, 14.5}}, label: 'LÊN LỚP'
+                          Other, 0x114677480, {{192.5, 449.5}, {158.5, 53.5}}
+                          StaticText, 0x1146775c0, {{205.5, 449.5}, {145.5, 14.5}}, label: 'PHÁ KỶ LỤC'
+                            StaticText, 0x114677700, {{205.5, 449.5}, {145.5, 14.5}}, label: 'PHÁ KỶ LỤC'
+                          StaticText, 0x114677840, {{37.0, 465.0}, {145.5, 38.0}}, label: 'Đúng thêm ~1 câu → lớp 3'
+                            StaticText, 0x114677980, {{37.0, 465.0}, {145.5, 38.0}}, label: 'Đúng thêm ~1 câu → lớp 3'
+                          StaticText, 0x114677ac0, {{205.5, 465.0}, {145.5, 38.0}}, label: '129 điểm · vừa lập, giữ nhé'
+                            StaticText, 0x114677c00, {{205.5, 465.0}, {145.5, 38.0}}, label: '129 điểm · vừa lập, giữ nhé'
+                          Button, 0x114677d40, {{24.0, 513.0}, {327.0, 58.0}}, label: 'Chơi lại'
+                          Button, 0x114677e80, {{24.0, 571.0}, {327.0, 44.0}}, label: 'Về màn hình chính'
+    Window, 0x114678000, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x114678140, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x114678280, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x114322940, pid: 63479, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x1146783c0, pid: 63479, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    85.74s Checking existence of `"Mở Safari" StaticText`
+    t =    85.87s Checking existence of `"Thêm vào màn hình chính" StaticText`
+    t =    85.96s Tear Down
+    t =    85.96s     Terminate com.nhamnhanh.app.releaseqa:63479
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test041Blitz]' passed (87.285 seconds).
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test042Tower]' started.
+    t =     0.01s Start Test at 2026-11-05 20:44:02.353
+    t =     0.13s Set Up
+    t =     0.13s     Open com.nhamnhanh.app.releaseqa
+    t =     0.13s         Launch com.nhamnhanh.app.releaseqa
+    t =     1.34s             Setting up automation session
+    t =    11.30s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    14.97s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =    14.97s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =    16.01s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    16.03s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    16.67s             Capturing element debug description
+    t =    16.98s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    16.98s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    17.41s Tap Button (First Match)
+    t =    17.41s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    17.64s     Find the Button (First Match)
+    t =    17.69s     Check for interrupting elements affecting "Chọn Leo Tháp" Button
+    t =    17.83s     Synthesize event
+    t =    18.23s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.25s Checking existence of `Button (First Match)`
+    t =    18.28s Tap Button (First Match)
+    t =    18.28s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.29s     Find the Button (First Match)
+    t =    18.32s     Check for interrupting elements affecting "Chơi Leo Tháp" Button
+    t =    18.35s     Synthesize event
+    t =    18.65s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    18.66s Waiting 3.0s for Button (First Match) to exist
+    t =    19.70s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    19.70s         Checking existence of `Button (First Match)`
+    t =    19.72s Tap Button (First Match)
+    t =    19.72s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    19.72s     Find the Button (First Match)
+    t =    19.74s     Check for interrupting elements affecting "Đã hiểu, bắt đầu!" Button
+    t =    19.78s     Synthesize event
+    t =    20.18s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    20.23s Waiting 25.0s for Other (First Match) to exist
+    t =    21.27s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    21.27s         Checking existence of `Other (First Match)`
+    t =    21.30s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    21.40s Added attachment named 'tower-playing'
+QA_SCREEN tower-playing
+    t =    21.40s Waiting 8.0s for Other (First Match) to exist
+    t =    22.44s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    22.44s         Checking existence of `Other (First Match)`
+    t =    22.48s Find the Other (First Match)
+    t =    22.51s Tap "1" Button
+    t =    22.51s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    22.52s     Find the "1" Button
+    t =    22.56s     Check for interrupting elements affecting "1" Button
+    t =    22.61s     Synthesize event
+    t =    22.92s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    22.93s Tap "4" Button
+    t =    22.93s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    22.93s     Find the "4" Button
+    t =    22.98s     Check for interrupting elements affecting "4" Button
+    t =    23.03s     Synthesize event
+    t =    23.35s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    24.27s Waiting 8.0s for Other (First Match) to exist
+    t =    25.31s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    25.31s         Checking existence of `Other (First Match)`
+    t =    25.34s Find the Other (First Match)
+    t =    25.37s Tap "1" Button
+    t =    25.37s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    25.38s     Find the "1" Button
+    t =    25.42s     Check for interrupting elements affecting "1" Button
+    t =    25.47s     Synthesize event
+    t =    25.77s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    25.78s Tap "0" Button
+    t =    25.78s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    25.78s     Find the "0" Button
+    t =    25.83s     Check for interrupting elements affecting "0" Button
+    t =    25.89s     Synthesize event
+    t =    26.21s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    27.12s Waiting 8.0s for Other (First Match) to exist
+    t =    28.16s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    28.16s         Checking existence of `Other (First Match)`
+    t =    28.19s Find the Other (First Match)
+    t =    28.21s Tap "8" Button
+    t =    28.21s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    28.22s     Find the "8" Button
+    t =    28.25s     Check for interrupting elements affecting "8" Button
+    t =    28.30s     Synthesize event
+    t =    28.62s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    29.53s Waiting 8.0s for Other (First Match) to exist
+    t =    30.55s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    30.56s         Checking existence of `Other (First Match)`
+    t =    30.58s Find the Other (First Match)
+    t =    30.60s Tap "8" Button
+    t =    30.60s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    30.61s     Find the "8" Button
+    t =    30.64s     Check for interrupting elements affecting "8" Button
+    t =    30.69s     Synthesize event
+    t =    30.99s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    30.99s Tap "7" Button
+    t =    30.99s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    31.00s     Find the "7" Button
+    t =    31.04s     Check for interrupting elements affecting "7" Button
+    t =    31.07s     Synthesize event
+    t =    31.37s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    32.28s Waiting 8.0s for Other (First Match) to exist
+    t =    33.31s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    33.31s         Checking existence of `Other (First Match)`
+    t =    33.33s Find the Other (First Match)
+    t =    33.35s Tap "1" Button
+    t =    33.35s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    33.36s     Find the "1" Button
+    t =    33.39s     Check for interrupting elements affecting "1" Button
+    t =    33.42s     Synthesize event
+    t =    33.72s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    33.73s Tap "5" Button
+    t =    33.73s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    33.73s     Find the "5" Button
+    t =    33.76s     Check for interrupting elements affecting "5" Button
+    t =    33.80s     Synthesize event
+    t =    34.10s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    35.01s Checking existence of `Other (First Match)`
+    t =    35.04s Find the Other (First Match)
+    t =    35.07s Tap "8" Button
+    t =    35.07s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    35.08s     Find the "8" Button
+    t =    35.12s     Check for interrupting elements affecting "8" Button
+    t =    35.16s     Synthesize event
+    t =    35.47s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    36.38s Checking existence of `Other (First Match)`
+    t =    36.41s Find the Other (First Match)
+    t =    36.43s Tap "9" Button
+    t =    36.44s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    36.44s     Find the "9" Button
+    t =    36.48s     Check for interrupting elements affecting "9" Button
+    t =    36.53s     Synthesize event
+    t =    36.85s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    37.77s Checking existence of `Other (First Match)`
+    t =    37.79s Find the Other (First Match)
+    t =    37.81s Tap "9" Button
+    t =    37.81s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    37.82s     Find the "9" Button
+    t =    37.87s     Check for interrupting elements affecting "9" Button
+    t =    37.92s     Synthesize event
+    t =    38.22s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    39.43s Checking existence of `Other (First Match)`
+    t =    41.55s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    41.68s Added attachment named 'tower-result'
+QA_SCREEN tower-result
+    t =    41.68s Requesting snapshot of accessibility hierarchy for app with pid 63639
+    t =    42.30s Requesting snapshot of accessibility hierarchy for app with pid 63639
+QA_TREE_tower-result_BEGIN
+Attributes: Application, 0x114679e00, pid: 63639, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x114679e00, pid: 63639, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x11467bd40, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x11467b700, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x11467bc00, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x11467b840, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x11467b980, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x11467bac0, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x11467b480, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x11467b5c0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x11467b200, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x11467b340, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x11467ad00, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x11467b0c0, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x11467ae40, {{-0.2, -0.2}, {375.2, 667.2}}
+                            Other, 0x11467af80, {{-0.2, -0.2}, {375.2, 667.2}}
+                            Other, 0x114679900, {{0.0, 0.0}, {375.0, 667.0}}
+                        Other, 0x114679a40, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x114679b80, {{0.0, 20.0}, {375.0, 418.5}}
+                            Other, 0x114679cc0, {{0.0, 20.0}, {375.0, 418.5}}
+                              ScrollView, 0x1146783c0, {{0.0, 20.0}, {375.0, 418.5}}
+                                Other, 0x11467aa80, {{0.0, 20.0}, {375.0, 1661.0}}
+                                  Other, 0x11467abc0, {{0.0, 20.0}, {375.0, 1661.0}}
+                                    StaticText, 0x11467a6c0, {{22.0, 44.0}, {331.0, 20.5}}, label: 'Leo Tháp · 3 tim'
+                                      StaticText, 0x11467a800, {{22.0, 44.0}, {331.0, 20.5}}, label: 'Leo Tháp · 3 tim'
+                                    StaticText, 0x11467a940, {{22.0, 86.0}, {331.0, 18.0}}, label: 'Điểm · hạ 0 trùm'
+                                      StaticText, 0x11467a440, {{22.0, 86.0}, {331.0, 18.0}}, label: 'Điểm · hạ 0 trùm'
+                                    StaticText, 0x114678500, {{22.0, 104.0}, {331.0, 86.0}}, label: '752'
+                                      StaticText, 0x114678640, {{22.0, 104.0}, {331.0, 86.0}}, label: '752'
+                                    Other, 0x114678780, {{21.5, 192.7}, {192.9, 36.7}}
+                                      StaticText, 0x1146788c0, {{33.7, 199.1}, {168.5, 23.9}}, label: 'Kỷ lục đầu tiên của bạn'
+                                        StaticText, 0x114678a00, {{33.7, 199.1}, {168.5, 23.9}}, label: 'Kỷ lục đầu tiên của bạn'
+                                    StaticText, 0x114678b40, {{22.0, 234.0}, {331.0, 23.0}}, label: 'Hết 3 tim vì 3 sai'
+                                      StaticText, 0x114678c80, {{22.0, 234.0}, {331.0, 23.0}}, label: 'Hết 3 tim vì 3 sai'
+                                    StaticText, 0x114678dc0, {{22.0, 287.0}, {331.0, 16.0}}, label: 'LEO TỚI'
+                                      StaticText, 0x114679040, {{22.0, 287.0}, {331.0, 16.0}}, label: 'LEO TỚI'
+                                    Other, 0x114679180, {{22.0, 303.0}, {121.0, 54.0}}
+                                      StaticText, 0x1146797c0, {{22.0, 309.0}, {121.0, 48.0}}, label: 'Tầng 1'
+                                        StaticText, 0x11467a580, {{22.0, 309.0}, {121.0, 48.0}}, label: 'Tầng 1'
+                                      Other, 0x11467a1c0, {{15.9, 331.8}, {133.3, 20.3}}
+                                    StaticText, 0x11467a300, {{155.0, 303.0}, {58.5, 24.0}}, label: 'Lớp học'
+                                      StaticText, 0x114679f40, {{155.0, 303.0}, {58.5, 24.0}}, label: 'Lớp học'
+                                    StaticText, 0x11467a080, {{22.0, 367.0}, {331.0, 26.0}}, label: 'Mới ra khỏi lớp học đã hết hơi.'
+                                      StaticText, 0x1146792c0, {{22.0, 367.0}, {331.0, 26.0}}, label: 'Mới ra khỏi lớp học đã hết hơi.'
+                                    StaticText, 0x114679400, {{22.0, 414.5}, {331.0, 23.0}}, label: 'Bạn là người đầu tiên ở Leo Tháp.'
+                                      StaticText, 0x114679680, {{22.0, 414.5}, {331.0, 23.0}}, label: 'Bạn là người đầu tiên ở Leo Tháp.'
+                                    Other, 0x114679540, {{307.0, 442.0}, {44.5, 45.0}}
+                                      Other, 0x114678f00, {{306.6, 441.2}, {45.2, 23.5}}
+                                        StaticText, 0x1146a4000, {{315.7, 444.5}, {27.0, 16.9}}, label: 'Bạn'
+                                          StaticText, 0x1146a4140, {{315.7, 444.5}, {27.0, 16.9}}, label: 'Bạn'
+                                      Other, 0x1146a4280, {{328.0, 465.0}, {3.0, 22.0}}
+                                    Other, 0x1146a43c0, {{22.0, 471.5}, {331.0, 12.0}}
+                                    StaticText, 0x1146a4500, {{22.0, 489.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                      StaticText, 0x1146a4640, {{22.0, 489.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                    StaticText, 0x1146a4780, {{309.5, 489.5}, {43.5, 14.5}}, label: 'lên nóc'
+                                      StaticText, 0x1146a48c0, {{309.5, 489.5}, {43.5, 14.5}}, label: 'lên nóc'
+                                    Other, 0x1146a4a00, {{22.0, 552.0}, {331.0, 32.0}}
+                                    StaticText, 0x1146a4b40, {{22.0, 568.0}, {331.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                      StaticText, 0x1146a4c80, {{22.0, 568.0}, {331.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                    StaticText, 0x1146a4dc0, {{22.0, 598.0}, {331.0, 16.0}}, label: 'TỐC ĐỘ TỪNG CÂU'
+                                      StaticText, 0x1146a4f00, {{22.0, 598.0}, {331.0, 16.0}}, label: 'TỐC ĐỘ TỪNG CÂU'
+                                    Other, 0x1146a5040, {{22.0, 622.0}, {77.0, 66.0}}
+                                    Other, 0x1146a5180, {{107.0, 622.0}, {76.5, 66.0}}
+                                    Other, 0x1146a52c0, {{191.5, 622.0}, {77.0, 66.0}}
+                                    Other, 0x1146a5400, {{276.5, 622.0}, {76.5, 66.0}}
+                                    StaticText, 0x1146a5540, {{51.0, 632.0}, {18.5, 31.5}}, label: '1'
+                                      StaticText, 0x1146a5680, {{51.0, 632.0}, {18.5, 31.5}}, label: '1'
+                                    StaticText, 0x1146a57c0, {{136.0, 632.0}, {18.5, 31.5}}, label: '4'
+                                      StaticText, 0x1146a5900, {{136.0, 632.0}, {18.5, 31.5}}, label: '4'
+                                    StaticText, 0x1146a5a40, {{220.5, 632.0}, {18.5, 31.5}}, label: '0'
+                                      StaticText, 0x1146a5b80, {{220.5, 632.0}, {18.5, 31.5}}, label: '0'
+                                    StaticText, 0x1146a5cc0, {{305.5, 632.0}, {18.5, 31.5}}, label: '0'
+                                      StaticText, 0x1146a5e00, {{305.5, 632.0}, {18.5, 31.5}}, label: '0'
+                                    StaticText, 0x1146a5f40, {{28.0, 663.5}, {64.5, 14.5}}, label: 'Thần đồng'
+                                      StaticText, 0x1146a6080, {{28.0, 663.5}, {64.5, 14.5}}, label: 'Thần đồng'
+                                    StaticText, 0x1146a61c0, {{127.5, 663.5}, {35.0, 14.5}}, label: 'Cấp 3'
+                                      StaticText, 0x1146a6300, {{127.5, 663.5}, {35.0, 14.5}}, label: 'Cấp 3'
+                                    StaticText, 0x1146a6440, {{212.0, 663.5}, {35.0, 14.5}}, label: 'Cấp 2'
+                                      StaticText, 0x1146a6580, {{212.0, 663.5}, {35.0, 14.5}}, label: 'Cấp 2'
+                                    StaticText, 0x1146a66c0, {{301.0, 663.5}, {27.5, 14.5}}, label: 'NGU'
+                                      StaticText, 0x1146a6800, {{301.0, 663.5}, {27.5, 14.5}}, label: 'NGU'
+                                    Other, 0x1146a6940, {{22.0, 712.0}, {331.0, 464.0}}
+                                    Other, 0x1146a6a80, {{22.0, 714.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a6bc0, {{22.0, 725.0}, {105.0, 19.5}}, label: 'Tầng đạt được'
+                                      StaticText, 0x1146a6d00, {{22.0, 725.0}, {105.0, 19.5}}, label: 'Tầng đạt được'
+                                    StaticText, 0x1146a6e40, {{340.0, 723.0}, {13.0, 23.0}}, label: '1'
+                                      StaticText, 0x1146a6f80, {{340.0, 723.0}, {13.0, 23.0}}, label: '1'
+                                    Other, 0x1146a70c0, {{22.0, 756.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a7200, {{22.0, 767.0}, {70.5, 19.5}}, label: 'Câu đúng'
+                                      StaticText, 0x1146a7340, {{22.0, 767.0}, {70.5, 19.5}}, label: 'Câu đúng'
+                                    StaticText, 0x1146a7480, {{340.0, 765.0}, {13.0, 23.0}}, label: '5'
+                                      StaticText, 0x1146a75c0, {{340.0, 765.0}, {13.0, 23.0}}, label: '5'
+                                    Other, 0x1146a7700, {{22.0, 798.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a7840, {{22.0, 809.0}, {78.0, 19.5}}, label: 'Tim còn lại'
+                                      StaticText, 0x1146a7980, {{22.0, 809.0}, {78.0, 19.5}}, label: 'Tim còn lại'
+                                    StaticText, 0x1146a7ac0, {{321.0, 807.0}, {32.0, 23.0}}, label: '0/3'
+                                      StaticText, 0x1146a7c00, {{321.0, 807.0}, {32.0, 23.0}}, label: '0/3'
+                                    Other, 0x1146a7d40, {{22.0, 840.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a7e80, {{22.0, 851.0}, {67.0, 19.5}}, label: 'Thời gian'
+                                      StaticText, 0x1146a8000, {{22.0, 851.0}, {67.0, 19.5}}, label: 'Thời gian'
+                                    StaticText, 0x1146a8140, {{276.5, 849.0}, {76.5, 23.0}}, label: '0:15.90'
+                                      StaticText, 0x1146a8280, {{276.5, 849.0}, {76.5, 23.0}}, label: '0:15.90'
+                                    Other, 0x1146a83c0, {{22.0, 882.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a8500, {{22.0, 893.0}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                      StaticText, 0x1146a8640, {{22.0, 893.0}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                    StaticText, 0x1146a8780, {{308.0, 891.0}, {45.0, 23.0}}, label: '18.9'
+                                      StaticText, 0x1146a88c0, {{308.0, 891.0}, {45.0, 23.0}}, label: '18.9'
+                                    Other, 0x1146a8a00, {{22.0, 924.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a8b40, {{22.0, 935.0}, {71.5, 19.5}}, label: 'Chính xác'
+                                      StaticText, 0x1146a8c80, {{22.0, 935.0}, {71.5, 19.5}}, label: 'Chính xác'
+                                    StaticText, 0x1146a8dc0, {{307.5, 933.0}, {45.5, 23.0}}, label: '63%'
+                                      StaticText, 0x1146a8f00, {{307.5, 933.0}, {45.5, 23.0}}, label: '63%'
+                                    Other, 0x1146a9040, {{22.0, 966.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a9180, {{22.0, 977.0}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                      StaticText, 0x1146a92c0, {{22.0, 977.0}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                    StaticText, 0x1146a9400, {{340.0, 975.0}, {13.0, 23.0}}, label: '5'
+                                      StaticText, 0x1146a9540, {{340.0, 975.0}, {13.0, 23.0}}, label: '5'
+                                    Other, 0x1146a9680, {{22.0, 1008.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a97c0, {{22.0, 1019.0}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                      StaticText, 0x1146a9900, {{22.0, 1019.0}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                    StaticText, 0x1146a9a40, {{316.5, 1017.0}, {36.5, 23.0}}, label: 'Vừa'
+                                      StaticText, 0x1146a9b80, {{316.5, 1017.0}, {36.5, 23.0}}, label: 'Vừa'
+                                    Other, 0x1146a9cc0, {{22.0, 1050.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146a9e00, {{22.0, 1061.0}, {81.5, 19.5}}, label: 'Chạm NGU'
+                                      StaticText, 0x1146a9f40, {{22.0, 1061.0}, {81.5, 19.5}}, label: 'Chạm NGU'
+                                    StaticText, 0x1146aa080, {{307.5, 1059.0}, {45.5, 23.0}}, label: '0 lần'
+                                      StaticText, 0x1146aa1c0, {{307.5, 1059.0}, {45.5, 23.0}}, label: '0 lần'
+                                    Other, 0x1146aa300, {{22.0, 1092.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146aa440, {{22.0, 1103.0}, {111.5, 19.5}}, label: 'Câu trùm đã hạ'
+                                      StaticText, 0x1146aa580, {{22.0, 1103.0}, {111.5, 19.5}}, label: 'Câu trùm đã hạ'
+                                    StaticText, 0x1146aa6c0, {{312.0, 1101.0}, {41.0, 23.0}}, label: '0 👑'
+                                      StaticText, 0x1146aa800, {{312.0, 1101.0}, {41.0, 23.0}}, label: '0 👑'
+                                    Other, 0x1146aa940, {{22.0, 1134.0}, {331.0, 42.0}}
+                                    StaticText, 0x1146aaa80, {{22.0, 1145.0}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                      StaticText, 0x1146aabc0, {{22.0, 1145.0}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                    StaticText, 0x1146aad00, {{222.0, 1143.0}, {131.0, 23.0}}, label: '82  đang ước lượng'
+                                      StaticText, 0x1146aae40, {{222.0, 1143.0}, {131.0, 23.0}}, label: '82  đang ước lượng'
+                                    Other, 0x1146aaf80, {{22.0, 1194.0}, {331.0, 120.0}}
+                                    StaticText, 0x1146ab0c0, {{36.0, 1204.0}, {151.0, 100.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                      StaticText, 0x1146ab200, {{36.0, 1204.0}, {151.0, 100.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                    Button, 0x1146ab340, {{199.0, 1245.5}, {140.0, 17.0}}, label: 'Đăng nhập để giữ →'
+                                    Button, 0x1146ab480, {{22.0, 1326.0}, {331.0, 58.0}}, label: 'Luyện các dạng vừa vướng'
+                                    Other, 0x1146ab5c0, {{22.0, 1394.0}, {331.0, 52.0}}
+                                      TextField, 0x1146ab700, {{24.0, 1396.0}, {327.0, 48.0}}, placeholderValue: 'Tên của bạn (hiện trên thẻ khoe)'
+                                    Button, 0x1146ab840, {{22.0, 1456.0}, {331.0, 54.0}}, label: 'Khoe & thách'
+                                    Button, 0x1146ab980, {{22.0, 1532.0}, {331.0, 113.0}}, label: 'Cho tôi sin góp ý!'
+                                Other, 0x1146abac0, {{0.0, 405.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x1146abc00, {{3.0, 432.5}, {366.0, 3.0}}
+                                Other, 0x1146abd40, {{0.0, 405.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x1146abe80, {{3.0, 432.5}, {366.0, 3.0}}
+                          Other, 0x1146ac000, {{0.0, 438.5}, {375.0, 228.5}}
+                          Other, 0x1146ac140, {{24.0, 449.5}, {158.5, 53.5}}
+                          StaticText, 0x1146ac280, {{37.0, 449.5}, {145.5, 14.5}}, label: 'LÊN TẦNG 2'
+                            StaticText, 0x1146ac3c0, {{37.0, 449.5}, {145.5, 14.5}}, label: 'LÊN TẦNG 2'
+                          Other, 0x1146ac500, {{192.5, 449.5}, {158.5, 53.5}}
+                          StaticText, 0x1146ac640, {{205.5, 449.5}, {145.5, 14.5}}, label: 'PHÁ KỶ LỤC'
+                            StaticText, 0x1146ac780, {{205.5, 449.5}, {145.5, 14.5}}, label: 'PHÁ KỶ LỤC'
+                          StaticText, 0x1146ac8c0, {{37.0, 465.0}, {145.5, 38.0}}, label: 'Còn 4 câu, câu cuối là trùm 👑'
+                            StaticText, 0x1146aca00, {{37.0, 465.0}, {145.5, 38.0}}, label: 'Còn 4 câu, câu cuối là trùm 👑'
+                          StaticText, 0x1146acb40, {{205.5, 465.0}, {145.5, 38.0}}, label: '752 điểm · vừa lập, giữ nhé'
+                            StaticText, 0x1146acc80, {{205.5, 465.0}, {145.5, 38.0}}, label: '752 điểm · vừa lập, giữ nhé'
+                          Button, 0x1146acdc0, {{24.0, 513.0}, {327.0, 58.0}}, label: 'Chơi lại'
+                          Button, 0x1146acf00, {{24.0, 571.0}, {327.0, 44.0}}, label: 'Về màn hình chính'
+                        Other, 0x1146ad040, {{0.0, 0.0}, {375.0, 667.0}}
+                          Other, 0x1146ad180, {{31.3, 196.7}, {312.8, 114.1}}
+                            StaticText, 0x1146ad2c0, {{54.8, 209.7}, {266.0, 88.0}}, label: 'KỶ LỤC ĐẦU TIÊN!'
+                              StaticText, 0x1146ad400, {{54.8, 209.7}, {266.0, 88.0}}, label: 'KỶ LỤC ĐẦU TIÊN!'
+                          Other, 0x1146ad540, {{121.7, 661.0}, {12.6, 18.0}}
+                          Other, 0x1146ad680, {{236.9, 660.3}, {14.9, 13.6}}
+                          Other, 0x1146ad7c0, {{297.0, 664.0}, {11.6, 12.5}}
+                          Other, 0x1146ad900, {{373.7, 660.1}, {14.6, 16.5}}
+                          Other, 0x1146ada40, {{88.0, 677.2}, {10.9, 12.1}}
+                          Other, 0x1146adb80, {{98.5, 680.3}, {17.9, 16.6}}
+                          Other, 0x1146adcc0, {{195.1, 677.4}, {17.5, 17.3}}
+                          Other, 0x1146ade00, {{255.3, 681.1}, {15.6, 12.9}}
+                          Other, 0x1146adf40, {{352.6, 678.9}, {18.1, 18.4}}
+                          Other, 0x1146ae080, {{362.6, 676.2}, {17.6, 18.8}}
+                          Other, 0x1146ae1c0, {{365.0, 679.0}, {12.7, 13.2}}
+                          Other, 0x1146ae300, {{41.8, 690.4}, {19.5, 18.5}}
+                          Other, 0x1146ae440, {{47.9, 688.6}, {16.4, 22.0}}
+                          Other, 0x1146ae580, {{85.0, 692.0}, {18.4, 16.8}}
+                          Other, 0x1146ae6c0, {{136.7, 687.2}, {10.3, 14.3}}
+                          Other, 0x1146ae800, {{149.6, 696.4}, {9.0, 9.4}}
+                          Other, 0x1146ae940, {{164.8, 691.0}, {14.6, 21.2}}
+                          Other, 0x1146aea80, {{174.9, 689.3}, {11.8, 10.4}}
+                          Other, 0x1146aebc0, {{188.0, 694.3}, {15.6, 9.4}}
+                          Other, 0x1146aed00, {{199.9, 690.7}, {17.9, 22.0}}
+                          Other, 0x1146aee40, {{216.9, 688.9}, {12.9, 13.5}}
+                          Other, 0x1146aef80, {{238.9, 690.8}, {10.8, 8.4}}
+                          Other, 0x1146af0c0, {{263.9, 691.4}, {13.0, 14.1}}
+                          Other, 0x1146af200, {{270.8, 685.5}, {13.9, 12.2}}
+                          Other, 0x1146af340, {{182.2, 694.7}, {16.8, 18.1}}
+                          Other, 0x1146af480, {{224.1, 700.0}, {17.8, 9.7}}
+                          Other, 0x1146af5c0, {{260.6, 695.4}, {15.0, 16.2}}
+                          Other, 0x1146af700, {{276.1, 693.6}, {12.4, 11.9}}
+    Window, 0x1146af840, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x1146af980, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x1146afac0, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x114679e00, pid: 63639, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x1146afc00, pid: 63639, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    42.40s Checking existence of `"Mở Safari" StaticText`
+    t =    42.46s Checking existence of `"Thêm vào màn hình chính" StaticText`
+    t =    42.52s Tear Down
+    t =    42.52s     Terminate com.nhamnhanh.app.releaseqa:63639
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test042Tower]' passed (43.909 seconds).
+Test Suite 'ReleaseQATests' failed at 2026-11-05 20:44:46.255.
+	 Executed 8 tests, with 2 failures (0 unexpected) in 326.968 (327.029) seconds
+Test Suite 'KeyboardOrientationTests.xctest' failed at 2026-11-05 20:44:46.263.
+	 Executed 8 tests, with 2 failures (0 unexpected) in 326.968 (327.038) seconds
+Test Suite 'All tests' failed at 2026-11-05 20:44:46.266.
+	 Executed 8 tests, with 2 failures (0 unexpected) in 326.968 (327.046) seconds
+2026-11-05 20:44:46.758 xcodebuild[62779:2788586] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 20:44:46.773 xcodebuild[62779:2788586] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 20:44:46.837 xcodebuild[62779:2788586] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 20:45:16.789 xcodebuild[62779:2788586] [MT] IDETestOperationsObserverDebug: 444.109 elapsed -- Testing started completed.
+2026-11-05 20:45:16.791 xcodebuild[62779:2788586] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-05 20:45:16.791 xcodebuild[62779:2788586] [MT] IDETestOperationsObserverDebug: 444.111 sec, +444.111 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/UITestDerived/Logs/Test/Test-KeyboardOrientation-2026.11.05_20-37-52-+0700.xcresult
+
+Failing tests:
+	ReleaseQATests.test010LoginKeyboard()
+	ReleaseQATests.test012Forgot()
+
+** TEST EXECUTE FAILED **
+
+Testing started

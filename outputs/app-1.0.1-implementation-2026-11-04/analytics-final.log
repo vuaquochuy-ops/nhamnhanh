@@ -1,0 +1,36 @@
+
+> test:analytics-consent
+> node analyticsconsenttest.cjs
+
+PASS: default-on without fabricated consent, stable identity, saved opt-out, hydration/read failures, action and skill coverage, opt-out queue cleanup, in-flight abort, re-enable isolation and write failure.
+
+> test:analytics
+> tsx analyticstest.ts
+
+node:net:1918
+      const error = new UVExceptionWithHostPort(rval, 'listen', address, port);
+                    ^
+
+Error: listen EPERM: operation not permitted /var/folders/s1/2dztcn116155ffl9ycl48zcm0000gn/T/tsx-501/32226.pipe
+    at Server.setupListenHandle [as _listen2] (node:net:1918:21)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2119:5)
+    at file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/tsx/dist/cli.mjs:53:32174
+    at new Promise (<anonymous>)
+    at createIpcServer (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/tsx/dist/cli.mjs:53:32152)
+    at async file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/tsx/dist/cli.mjs:55:542 {
+  code: 'EPERM',
+  errno: -1,
+  syscall: 'listen',
+  address: '/var/folders/s1/2dztcn116155ffl9ycl48zcm0000gn/T/tsx-501/32226.pipe',
+  port: -1
+}
+
+Node.js v24.10.0
+
+> test:app-1.0.1
+> node app101test.cjs
+
+PASS native 67 port: reduced motion timing, milestone priority argument, cancel/restart and terminal overlay lifetime
+PASS native leaderboard cache: owner/tier/version scopes, request dedupe, late response and offline fallback
+PASS actual native temple SSR: six tier choices, cached podium, personal rank and top/near controls; no pixel/device claim

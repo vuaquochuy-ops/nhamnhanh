@@ -1,0 +1,26 @@
+{
+  "timeUtc": "2026-10-26T16:33:26.104Z",
+  "base": "https://nham-nhanh.vercel.app",
+  "requests": 36,
+  "status": "PASS",
+  "environment": "production",
+  "assessmentPolicy": "small-domains-20261026-v1",
+  "checks": [
+    "fresh synthetic guest",
+    "OPEN idempotency",
+    "fresh full 7/7 small-domain Master",
+    "persisted completion",
+    "owner isolation",
+    "fixture/reset/import closed",
+    "whole-amount division without zero tail"
+  ],
+  "division": {
+    "prompt": "266 ÷ 19",
+    "answer": 14,
+    "mistakes": 0
+  },
+  "qualified": 7,
+  "questionCount": 7,
+  "rankedGameWrites": 0,
+  "limitation": "API QA only; no seeded production goals or player data; no browser/device acceptance"
+}

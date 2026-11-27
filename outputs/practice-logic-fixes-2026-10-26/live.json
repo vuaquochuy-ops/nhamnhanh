@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "timeUtc": "2026-10-26T11:48:12.862Z",
+  "timeVn": "2026-10-26 18:48:12 VN",
+  "commit": "2810f7bc094ab2db7a29be5e798aab0a80853a5c",
+  "base": "https://nham-practice-web-staging.up.railway.app",
+  "bundle": "/_expo/static/js/web/index-07928768aefc0ede18d0521ecd719079.js",
+  "requests": 19,
+  "practiceStarts": 11,
+  "checks": [
+    "exact exported bundle served",
+    "health200/staging",
+    "unique ten-fact practice batches",
+    "fresh START order changes",
+    "630 option accepted/finishes30/no zero tasks/no mistake",
+    "PREP/OPEN/RESUME pins accepted steps and question list",
+    "no master granted/guest owner isolation"
+  ],
+  "scope": "Dedicated fresh synthetic staging guests, normal API commands only; no shared fixture reset, player account, production or native mutation",
+  "limits": "Input-slot layout verified locally and exact client bundle matched; no new phone/Safari/audio acceptance"
+}

@@ -1,0 +1,48 @@
+PASS test:group
+PASS test:research
+PASS test:engagement
+PASS test:versus-history
+PASS test:versus-results
+PASS test:group-throne
+PASS test:group-session
+PASS test:group-session-net
+PASS test:group-tracking-client
+FAIL test:group-persistence
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/group-lobby-web-20261104/server/grouppersistencetest.ts:11
+async function boot(){child=spawn(process.execPath,['--import','tsx','index.ts'],{cwd:process.cwd(),env:{...process.env,DB_PATH:join(folder,'test.sqlite'),PORT:String(port),ADMIN_TOKEN:'restart-test-only'},stdio:'ignore'});for(let i=0;i<100;i++){try{const r=await fetch(`http://127.0.0.1:${port}/health`);if(r.ok)return;}catch{}await sleep(50);}throw Error('Không khởi động được server kiểm thử restart');}
+                                                                                                                                                                                                                                                                                                                                                               ^
+
+Error: Không khởi động được server kiểm thử restart
+    at boot (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/group-lobby-web-20261104/server/grouppersistencetest.ts:11:352)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/group-lobby-web-20261104/server/grouppersistencetest.ts:19:15)
+
+Node.js v24.10.0
+
+PASS test:versus-combat
+PASS test:versus-combat-net
+PASS test:versus-entry-client
+PASS test:versus-entry-net
+PASS test:versus-client
+PASS test:group-feedback-client
+PASS test:group-connection-client
+PASS test:versus-pairs
+PASS test:versus-pairs-net
+PASS test:i18n
+PASS test:copy
+PASS test:i18n-ui
+PASS test:escape
+PASS test:escape-client
+PASS test:homescreen
+PASS test:homescreen-client
+PASS test:homescreen-http
+PASS test:homescreen-guide
+PASS test:channel-tracking
+PASS test:versus-invite-pair
+PASS test:versus-invite-client
+PASS test:versus-invite-net
+PASS test:result-prompt-budget
+PASS test:group-lobby
+PASS test:group-copy
+PASS test:group-handoff
+PASS test:safari-note-client
+36/37 PASS; failed=['test:group-persistence']

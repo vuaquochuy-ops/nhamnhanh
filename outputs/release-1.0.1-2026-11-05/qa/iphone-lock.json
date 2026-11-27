@@ -1,0 +1,28 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "info",
+      "lockState",
+      "--device",
+      "00008110-000E504201A0401E",
+      "--timeout",
+      "15",
+      "--json-output",
+      "../../outputs/release-1.0.1-2026-11-05/qa/iphone-lock.json"
+    ],
+    "commandType" : "devicectl.device.info.lockState",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+    "passcodeRequired" : false,
+    "unlockedSinceBoot" : true
+  }
+}

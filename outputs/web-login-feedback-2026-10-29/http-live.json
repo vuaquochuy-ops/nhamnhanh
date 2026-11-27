@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-10-28T18:41:34.815159+00:00",
+  "webStatus": 200,
+  "bundleStatus": 200,
+  "bundlePath": "/_expo/static/js/web/index-1fd323188b61aed982736e1a2d589acf.js",
+  "bundleSha256": "5daec9993583762b91151523b012b01d49f8128a90822f0039aa5cc966460202",
+  "localBundleSha256": "5daec9993583762b91151523b012b01d49f8128a90822f0039aa5cc966460202",
+  "exactBundle": true,
+  "backendStatus": 200,
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "towerRules": "t4",
+    "versusRules": "vs6",
+    "versusExperiment": null,
+    "versusStudy": {
+      "version": "versus-pairs-v1",
+      "phase": "stopped",
+      "started": 1792162972057,
+      "stoppedAt": 1793072247895,
+      "rules": "vs6"
+    },
+    "database": {
+      "ready": true,
+      "checkedAt": 1793212882129,
+      "writable": true,
+      "freeBytes": 1542660096,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1793176185833,
+        "bytes": 278313505,
+        "file": "nham-backup-20261028T082855182Z.sqlite.gz"
+      },
+      "eventLoopMaxMs": 3689,
+      "heapBytes": 125979248,
+      "reports": {
+        "active": false,
+        "cachedSnapshots": 1,
+        "lastCompletedAt": 1793211545887,
+        "lastDurationMs": 48996,
+        "lastFailureAt": null
+      }
+    },
+    "rooms": 0,
+    "players": 1
+  },
+  "proxyMeStatus": 200,
+  "proxyProfileSchema": true
+}

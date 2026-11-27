@@ -1,0 +1,302 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/release-qa-20261105/ui-tests/Orientation.xcodeproj -scheme KeyboardOrientation -configuration Debug -destination "platform=iOS Simulator,id=7F7F492A-AFFE-477D-AAFE-34608094AE15" -derivedDataPath work/release-qa-20261105/UITestDerived "-only-testing:KeyboardOrientationTests/ReleaseQATests/test042Tower" test-without-building CODE_SIGNING_ALLOWED=NO -jobs 2
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-11-05 21:19:17.104 xcodebuild[68115:2881501] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:19:49.158624+0700 KeyboardOrientationTests-Runner[68229:2883460] [Default] Running tests...
+2026-11-05 21:19:49.453422+0700 KeyboardOrientationTests-Runner[68229:2883460] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-11-05 21:20:02.705.
+Test Suite 'KeyboardOrientationTests.xctest' started at 2026-11-05 21:20:02.710.
+Test Suite 'ReleaseQATests' started at 2026-11-05 21:20:02.711.
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test042Tower]' started.
+    t =     0.01s Start Test at 2026-11-05 21:20:02.725
+    t =     0.59s Set Up
+    t =     0.59s     Open com.nhamnhanh.app.releaseqa
+    t =     0.59s         Launch com.nhamnhanh.app.releaseqa
+    t =     1.54s             Setting up automation session
+objc[68229]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x105be8398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106150310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     8.39s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.28s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =    11.29s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =    12.33s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    12.33s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    12.66s             Capturing element debug description
+    t =    13.29s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =    13.30s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =    13.41s Checking existence of `Button (First Match)`
+    t =    13.43s Tap Button (First Match)
+    t =    13.43s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.44s     Find the Button (First Match)
+    t =    13.51s     Check for interrupting elements affecting "Chọn Leo Tháp" Button
+    t =    13.94s         Wait for com.apple.springboard to idle
+    t =    14.58s     Synthesize event
+    t =    15.04s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.05s Checking existence of `Button (First Match)`
+    t =    15.07s Tap Button (First Match)
+    t =    15.07s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.07s     Find the Button (First Match)
+    t =    15.09s     Check for interrupting elements affecting "Chơi Leo Tháp" Button
+    t =    15.11s         Wait for com.apple.springboard to idle
+    t =    15.14s     Synthesize event
+    t =    15.43s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.44s Checking existence of `Button (First Match)`
+    t =    15.45s Waiting 3.0s for Any (First Match) to exist
+    t =    16.50s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    16.50s         Checking existence of `Any (First Match)`
+    t =    16.57s         Capturing element debug description
+    t =    17.50s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    17.50s         Checking existence of `Any (First Match)`
+    t =    17.59s         Capturing element debug description
+    t =    18.45s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    18.45s         Checking existence of `Any (First Match)`
+    t =    18.53s         Capturing element debug description
+    t =    18.53s     Checking existence of `Any (First Match)`
+    t =    18.63s Collecting debug information to assist test failure triage
+    t =    18.63s     Requesting snapshot of accessibility hierarchy for app with pid 68296
+    t =    18.72s Waiting 25.0s for Other (First Match) to exist
+    t =    19.77s     Checking `Expect predicate `existsNoRetry == 1` for object Other (First Match)`
+    t =    19.77s         Checking existence of `Other (First Match)`
+    t =    19.81s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    20.17s Added attachment named 'tower-playing-idle-expiry'
+QA_SCREEN tower-playing-idle-expiry
+    t =    20.17s Checking existence of `Button (First Match)`
+    t =    20.29s Waiting 90.0s for Any (First Match) to exist
+    t =    21.33s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    21.33s         Checking existence of `Any (First Match)`
+    t =    21.39s         Capturing element debug description
+    t =    22.33s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    22.33s         Checking existence of `Any (First Match)`
+    t =    22.40s         Capturing element debug description
+    t =    23.33s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    23.34s         Checking existence of `Any (First Match)`
+    t =    23.40s         Capturing element debug description
+    t =    24.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    24.34s         Checking existence of `Any (First Match)`
+    t =    24.40s         Capturing element debug description
+    t =    25.33s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    25.34s         Checking existence of `Any (First Match)`
+    t =    25.39s         Capturing element debug description
+    t =    26.32s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    26.33s         Checking existence of `Any (First Match)`
+    t =    26.37s         Capturing element debug description
+    t =    27.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    27.30s         Checking existence of `Any (First Match)`
+    t =    27.38s         Capturing element debug description
+    t =    28.32s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    28.32s         Checking existence of `Any (First Match)`
+    t =    28.44s         Capturing element debug description
+    t =    29.38s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    29.38s         Checking existence of `Any (First Match)`
+    t =    29.44s         Capturing element debug description
+    t =    30.37s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    30.37s         Checking existence of `Any (First Match)`
+    t =    30.42s         Capturing element debug description
+    t =    31.35s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    31.35s         Checking existence of `Any (First Match)`
+    t =    31.39s         Capturing element debug description
+    t =    32.35s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    32.35s         Checking existence of `Any (First Match)`
+    t =    32.40s         Capturing element debug description
+    t =    33.34s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    33.34s         Checking existence of `Any (First Match)`
+    t =    33.37s         Capturing element debug description
+    t =    34.31s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    34.32s         Checking existence of `Any (First Match)`
+    t =    34.36s         Capturing element debug description
+    t =    35.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    35.31s         Checking existence of `Any (First Match)`
+    t =    35.35s         Capturing element debug description
+    t =    36.30s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    36.30s         Checking existence of `Any (First Match)`
+    t =    36.35s Checking existence of `Button (First Match)`
+    t =    36.36s Waiting 20.0s for Button (First Match) to exist
+    t =    37.41s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    37.41s         Checking existence of `Button (First Match)`
+    t =    39.44s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    39.70s Added attachment named 'tower-result-idle-expiry'
+QA_SCREEN tower-result-idle-expiry
+    t =    39.70s Requesting snapshot of accessibility hierarchy for app with pid 68296
+    t =    40.22s Requesting snapshot of accessibility hierarchy for app with pid 68296
+QA_TREE_tower-result-idle-expiry_BEGIN
+Attributes: Application, 0x106e12300, pid: 68296, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x106e12300, pid: 68296, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x106e11040, {{0.0, 0.0}, {1032.0, 1376.0}}
+      Other, 0x106e10f00, {{0.0, 0.0}, {1032.0, 1376.0}}
+        Other, 0x106e10dc0, {{0.0, 0.0}, {1032.0, 1376.0}}
+          Other, 0x106e10c80, {{0.0, 0.0}, {1032.0, 1376.0}}
+            Other, 0x106e10b40, {{0.0, 0.0}, {1032.0, 1376.0}}
+              Other, 0x106e10a00, {{0.0, 0.0}, {1032.0, 1376.0}}
+                Other, 0x106e108c0, {{0.0, 0.0}, {1032.0, 1376.0}}
+                  Other, 0x106e10780, {{0.0, 0.0}, {1032.0, 1376.0}}
+                    Other, 0x106e10640, {{0.0, 0.0}, {1032.0, 1376.0}}
+                    Other, 0x106e10500, {{0.0, 0.0}, {1032.0, 1376.0}}
+                      Other, 0x106e103c0, {{0.0, 0.0}, {1032.0, 1376.0}}
+                        Other, 0x106e10280, {{0.0, 0.0}, {1032.0, 1376.0}}
+                          Other, 0x106e12080, {{-0.2, -0.2}, {1032.2, 1376.2}}
+                            Other, 0x106e121c0, {{-0.2, -0.2}, {1032.2, 1376.2}}
+                            Other, 0x106e11e00, {{0.0, 0.0}, {1032.0, 1376.0}}
+                        Other, 0x106e11cc0, {{0.0, 0.0}, {1032.0, 1376.0}}
+                          Other, 0x106e11b80, {{0.0, 32.0}, {1032.0, 1095.5}}
+                            Other, 0x106e11a40, {{0.0, 32.0}, {1032.0, 1095.5}}
+                              ScrollView, 0x106e11900, {{0.0, 32.0}, {1032.0, 1095.5}}
+                                Other, 0x106e117c0, {{0.0, 32.0}, {796.0, 1487.0}}
+                                  Other, 0x106e11680, {{236.0, 32.0}, {560.0, 1487.0}}
+                                    StaticText, 0x106e11540, {{258.0, 56.0}, {516.0, 20.5}}, label: 'Leo Tháp · 3 tim'
+                                      StaticText, 0x106e11400, {{258.0, 56.0}, {516.0, 20.5}}, label: 'Leo Tháp · 3 tim'
+                                    StaticText, 0x106e112c0, {{258.0, 98.0}, {516.0, 18.0}}, label: 'Điểm · hạ 0 trùm'
+                                      StaticText, 0x106e11180, {{258.0, 98.0}, {516.0, 18.0}}, label: 'Điểm · hạ 0 trùm'
+                                    StaticText, 0x106e10140, {{258.0, 116.0}, {516.0, 86.0}}, label: '0'
+                                      StaticText, 0x106e10000, {{258.0, 116.0}, {516.0, 86.0}}, label: '0'
+                                    Other, 0x106e12440, {{257.5, 205.1}, {169.4, 35.9}}
+                                      StaticText, 0x106e12580, {{269.7, 211.5}, {145.0, 23.0}}, label: 'Kỷ lục 119 · kém 119'
+                                        StaticText, 0x106e126c0, {{269.7, 211.5}, {145.0, 23.0}}, label: 'Kỷ lục 119 · kém 119'
+                                    StaticText, 0x106e12800, {{258.0, 246.0}, {516.0, 23.0}}, label: 'Hết 3 tim vì 3 lần NGU'
+                                      StaticText, 0x106e12940, {{258.0, 246.0}, {516.0, 23.0}}, label: 'Hết 3 tim vì 3 lần NGU'
+                                    StaticText, 0x106e12a80, {{258.0, 299.0}, {516.0, 16.0}}, label: 'LEO TỚI'
+                                      StaticText, 0x106e12bc0, {{258.0, 299.0}, {516.0, 16.0}}, label: 'LEO TỚI'
+                                    Other, 0x106e12d00, {{258.0, 315.0}, {121.0, 54.0}}
+                                      StaticText, 0x106e12e40, {{258.0, 321.0}, {121.0, 48.0}}, label: 'Tầng 1'
+                                        StaticText, 0x106e12f80, {{258.0, 321.0}, {121.0, 48.0}}, label: 'Tầng 1'
+                                      Other, 0x106e130c0, {{251.9, 343.8}, {133.3, 20.3}}
+                                    StaticText, 0x106e13200, {{391.0, 315.0}, {58.5, 24.0}}, label: 'Lớp học'
+                                      StaticText, 0x106e13340, {{391.0, 315.0}, {58.5, 24.0}}, label: 'Lớp học'
+                                    StaticText, 0x106e13480, {{258.0, 379.0}, {516.0, 26.0}}, label: 'Không sai câu nào. Chỉ đứng hình đến chết.'
+                                      StaticText, 0x106e135c0, {{258.0, 379.0}, {516.0, 26.0}}, label: 'Không sai câu nào. Chỉ đứng hình đến chết.'
+                                    StaticText, 0x106e13700, {{258.0, 426.5}, {516.0, 23.0}}, label: '1/1 người chơi Leo Tháp hơn bạn.'
+                                      StaticText, 0x106e13840, {{258.0, 426.5}, {516.0, 23.0}}, label: '1/1 người chơi Leo Tháp hơn bạn.'
+                                    Other, 0x106e13980, {{259.5, 454.0}, {44.5, 45.0}}
+                                      Other, 0x106e13ac0, {{259.1, 453.2}, {45.2, 23.5}}
+                                        StaticText, 0x106e13c00, {{268.2, 456.5}, {27.0, 16.9}}, label: 'Bạn'
+                                          StaticText, 0x106e13d40, {{268.2, 456.5}, {27.0, 16.9}}, label: 'Bạn'
+                                      Other, 0x106e13e80, {{280.5, 477.0}, {3.0, 22.0}}
+                                    Other, 0x102e1bd40, {{258.0, 483.5}, {516.0, 12.0}}
+                                    Other, 0x102e1b980, {{259.5, 485.0}, {513.0, 9.0}}
+                                    StaticText, 0x102e19680, {{258.0, 501.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                      StaticText, 0x102e1bc00, {{258.0, 501.5}, {115.5, 14.5}}, label: 'Never Give Up nhất'
+                                    StaticText, 0x102e19540, {{730.5, 501.5}, {43.5, 14.5}}, label: 'lên nóc'
+                                      StaticText, 0x102e1be80, {{730.5, 501.5}, {43.5, 14.5}}, label: 'lên nóc'
+                                    Other, 0x102e1bac0, {{258.0, 564.0}, {516.0, 32.0}}
+                                    StaticText, 0x102e1b480, {{258.0, 580.0}, {516.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                      StaticText, 0x105c4a940, {{258.0, 580.0}, {516.0, 16.0}}, label: 'CHI TIẾT VÁN'
+                                    Other, 0x105c4ad00, {{258.0, 610.0}, {516.0, 464.0}}
+                                    Other, 0x105c4aa80, {{258.0, 612.0}, {516.0, 42.0}}
+                                    StaticText, 0x105c4af80, {{258.0, 623.0}, {105.0, 19.5}}, label: 'Tầng đạt được'
+                                      StaticText, 0x105c4b200, {{258.0, 623.0}, {105.0, 19.5}}, label: 'Tầng đạt được'
+                                    StaticText, 0x105c4ae40, {{761.0, 621.0}, {13.0, 23.0}}, label: '1'
+                                      StaticText, 0x105c4b0c0, {{761.0, 621.0}, {13.0, 23.0}}, label: '1'
+                                    Other, 0x105c4b480, {{258.0, 654.0}, {516.0, 42.0}}
+                                    StaticText, 0x105c4b700, {{258.0, 665.0}, {70.5, 19.5}}, label: 'Câu đúng'
+                                      StaticText, 0x105c4b5c0, {{258.0, 665.0}, {70.5, 19.5}}, label: 'Câu đúng'
+                                    StaticText, 0x105c4b980, {{761.0, 663.0}, {13.0, 23.0}}, label: '0'
+                                      StaticText, 0x105c48b40, {{761.0, 663.0}, {13.0, 23.0}}, label: '0'
+                                    Other, 0x105c48c80, {{258.0, 696.0}, {516.0, 42.0}}
+                                    StaticText, 0x105c4bc00, {{258.0, 707.0}, {78.0, 19.5}}, label: 'Tim còn lại'
+                                      StaticText, 0x105c4bd40, {{258.0, 707.0}, {78.0, 19.5}}, label: 'Tim còn lại'
+                                    StaticText, 0x105c4b840, {{742.0, 705.0}, {32.0, 23.0}}, label: '0/3'
+                                      StaticText, 0x105c49180, {{742.0, 705.0}, {32.0, 23.0}}, label: '0/3'
+                                    Other, 0x105c492c0, {{258.0, 738.0}, {516.0, 42.0}}
+                                    StaticText, 0x105c49680, {{258.0, 749.0}, {67.0, 19.5}}, label: 'Thời gian'
+                                      StaticText, 0x105c49540, {{258.0, 749.0}, {67.0, 19.5}}, label: 'Thời gian'
+                                    StaticText, 0x105c49400, {{697.5, 747.0}, {76.5, 23.0}}, label: '0:18.09'
+                                      StaticText, 0x105c497c0, {{697.5, 747.0}, {76.5, 23.0}}, label: '0:18.09'
+                                    Other, 0x105c49900, {{258.0, 780.0}, {516.0, 42.0}}
+                                    StaticText, 0x105c49cc0, {{258.0, 791.0}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                      StaticText, 0x105c4a080, {{258.0, 791.0}, {116.5, 19.5}}, label: 'Câu đúng / phút'
+                                    StaticText, 0x105c4a1c0, {{742.0, 789.0}, {32.0, 23.0}}, label: '0.0'
+                                      StaticText, 0x105c49f40, {{742.0, 789.0}, {32.0, 23.0}}, label: '0.0'
+                                    Other, 0x105c49e00, {{258.0, 822.0}, {516.0, 42.0}}
+                                    StaticText, 0x105c4a580, {{258.0, 833.0}, {71.5, 19.5}}, label: 'Chính xác'
+                                      StaticText, 0x105c4bac0, {{258.0, 833.0}, {71.5, 19.5}}, label: 'Chính xác'
+                                    StaticText, 0x105c4be80, {{741.0, 831.0}, {33.0, 23.0}}, label: '0%'
+                                      StaticText, 0x105c488c0, {{741.0, 831.0}, {33.0, 23.0}}, label: '0%'
+                                    Other, 0x105c4abc0, {{258.0, 864.0}, {516.0, 42.0}}
+                                    StaticText, 0x106e0c000, {{258.0, 875.0}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                      StaticText, 0x106e0c140, {{258.0, 875.0}, {115.0, 19.5}}, label: 'Combo dài nhất'
+                                    StaticText, 0x106e0c280, {{761.0, 873.0}, {13.0, 23.0}}, label: '0'
+                                      StaticText, 0x106e0c3c0, {{761.0, 873.0}, {13.0, 23.0}}, label: '0'
+                                    Other, 0x106e0c500, {{258.0, 906.0}, {516.0, 42.0}}
+                                    StaticText, 0x106e0c640, {{258.0, 917.0}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                      StaticText, 0x106e0c780, {{258.0, 917.0}, {119.0, 19.5}}, label: 'Độ khó cao nhất'
+                                    StaticText, 0x106e0c8c0, {{748.5, 915.0}, {25.5, 23.0}}, label: 'Dễ'
+                                      StaticText, 0x106e0ca00, {{748.5, 915.0}, {25.5, 23.0}}, label: 'Dễ'
+                                    Other, 0x106e0cb40, {{258.0, 948.0}, {516.0, 42.0}}
+                                    StaticText, 0x106e0cc80, {{258.0, 959.0}, {81.5, 19.5}}, label: 'Chạm NGU'
+                                      StaticText, 0x106e0cdc0, {{258.0, 959.0}, {81.5, 19.5}}, label: 'Chạm NGU'
+                                    StaticText, 0x106e0cf00, {{728.5, 957.0}, {45.5, 23.0}}, label: '3 lần'
+                                      StaticText, 0x106e0d040, {{728.5, 957.0}, {45.5, 23.0}}, label: '3 lần'
+                                    Other, 0x106e0d180, {{258.0, 990.0}, {516.0, 42.0}}
+                                    StaticText, 0x106e0d2c0, {{258.0, 1001.0}, {111.5, 19.5}}, label: 'Câu trùm đã hạ'
+                                      StaticText, 0x106e0d400, {{258.0, 1001.0}, {111.5, 19.5}}, label: 'Câu trùm đã hạ'
+                                    StaticText, 0x106e0d540, {{733.0, 999.0}, {41.0, 23.0}}, label: '0 👑'
+                                      StaticText, 0x106e0d680, {{733.0, 999.0}, {41.0, 23.0}}, label: '0 👑'
+                                    Other, 0x106e0d7c0, {{258.0, 1032.0}, {516.0, 42.0}}
+                                    StaticText, 0x106e0d900, {{258.0, 1043.0}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                      StaticText, 0x106e0da40, {{258.0, 1043.0}, {126.5, 19.5}}, label: 'Chỉ số nhẩm · NQ'
+                                    StaticText, 0x106e0db80, {{643.0, 1041.0}, {131.0, 23.0}}, label: '62  đang ước lượng'
+                                      StaticText, 0x106e0dcc0, {{643.0, 1041.0}, {131.0, 23.0}}, label: '62  đang ước lượng'
+                                    Other, 0x106e0de00, {{258.0, 1092.0}, {516.0, 60.0}}
+                                    StaticText, 0x106e0df40, {{272.0, 1102.0}, {336.0, 40.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                      StaticText, 0x106e0e080, {{272.0, 1102.0}, {336.0, 40.0}}, label: 'Đã giữ ván khách. Đăng ký hoặc đăng nhập để chuyển các ván đã chơi vào tài khoản.'
+                                    Button, 0x106e0e1c0, {{620.0, 1113.5}, {140.0, 17.0}}, label: 'Đăng nhập để giữ →'
+                                    Button, 0x106e0e300, {{258.0, 1164.0}, {516.0, 58.0}}, label: 'Luyện các dạng vừa vướng'
+                                    Other, 0x106e0e440, {{258.0, 1232.0}, {516.0, 52.0}}
+                                      TextField, 0x106e0e580, {{260.0, 1234.0}, {512.0, 48.0}}, placeholderValue: 'Tên của bạn (hiện trên thẻ khoe)'
+                                    Button, 0x106e0e6c0, {{258.0, 1294.0}, {516.0, 54.0}}, label: 'Khoe & thách'
+                                    Button, 0x106e0e800, {{258.0, 1370.0}, {516.0, 113.0}}, label: 'Cho tôi sin góp ý!'
+                                Other, 0x106e0e940, {{0.0, 1094.5}, {1032.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x106e0ea80, {{239.0, 1121.5}, {787.0, 3.0}}
+                                Other, 0x106e0ebc0, {{0.0, 1094.5}, {1032.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x106e0ed00, {{239.0, 1121.5}, {787.0, 3.0}}
+                          Other, 0x106e0ee40, {{236.0, 1127.5}, {560.0, 228.5}}
+                          Other, 0x106e0ef80, {{260.0, 1138.5}, {251.0, 53.5}}
+                          StaticText, 0x106e0f0c0, {{273.0, 1138.5}, {238.0, 14.5}}, label: 'LÊN TẦNG 2'
+                            StaticText, 0x106e0f200, {{273.0, 1138.5}, {238.0, 14.5}}, label: 'LÊN TẦNG 2'
+                          Other, 0x106e0f340, {{521.0, 1138.5}, {251.0, 53.5}}
+                          StaticText, 0x106e0f480, {{534.0, 1138.5}, {238.0, 14.5}}, label: 'PHÁ KỶ LỤC'
+                            StaticText, 0x106e0f5c0, {{534.0, 1138.5}, {238.0, 14.5}}, label: 'PHÁ KỶ LỤC'
+                          StaticText, 0x106e0f700, {{273.0, 1154.0}, {238.0, 19.0}}, label: 'Còn 9 câu, câu cuối là trùm 👑'
+                            StaticText, 0x106e0f840, {{273.0, 1154.0}, {238.0, 19.0}}, label: 'Còn 9 câu, câu cuối là trùm 👑'
+                          StaticText, 0x106e0f980, {{534.0, 1154.0}, {238.0, 38.0}}, label: 'Thêm 120 điểm · đúng câu đầu để ước tính'
+                            StaticText, 0x106e0fac0, {{534.0, 1154.0}, {238.0, 38.0}}, label: 'Thêm 120 điểm · đúng câu đầu để ước tính'
+                          Button, 0x106e0fc00, {{260.0, 1202.0}, {512.0, 58.0}}, label: 'Chơi lại'
+                          Button, 0x106e0fd40, {{260.0, 1260.0}, {512.0, 44.0}}, label: 'Về màn hình chính'
+    Window, 0x106e0fe80, {{0.0, 0.0}, {1032.0, 1376.0}}
+      Other, 0x106ea8000, {{0.0, 0.0}, {1032.0, 1376.0}}
+        Other, 0x106ea8140, {{0.0, 0.0}, {1032.0, 1376.0}}
+Path to element:
+ →Application, 0x106e12300, pid: 68296, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x106ea8280, pid: 68296, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    40.30s Checking existence of `"Mở Safari" StaticText`
+    t =    40.34s Checking existence of `"Thêm vào màn hình chính" StaticText`
+    t =    40.39s Tear Down
+    t =    40.39s     Terminate com.nhamnhanh.app.releaseqa:68296
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test042Tower]' passed (41.672 seconds).
+Test Suite 'ReleaseQATests' passed at 2026-11-05 21:20:44.398.
+	 Executed 1 test, with 0 failures (0 unexpected) in 41.672 (41.687) seconds
+Test Suite 'KeyboardOrientationTests.xctest' passed at 2026-11-05 21:20:44.401.
+	 Executed 1 test, with 0 failures (0 unexpected) in 41.672 (41.691) seconds
+Test Suite 'Selected tests' passed at 2026-11-05 21:20:44.402.
+	 Executed 1 test, with 0 failures (0 unexpected) in 41.672 (41.697) seconds
+2026-11-05 21:20:44.567 xcodebuild[68115:2881501] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:20:44.571 xcodebuild[68115:2881501] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:20:44.580 xcodebuild[68115:2881501] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:20:44.853 xcodebuild[68115:2881501] [MT] IDETestOperationsObserverDebug: 91.997 elapsed -- Testing started completed.
+2026-11-05 21:20:44.853 xcodebuild[68115:2881501] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-05 21:20:44.853 xcodebuild[68115:2881501] [MT] IDETestOperationsObserverDebug: 91.997 sec, +91.997 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/UITestDerived/Logs/Test/Test-KeyboardOrientation-2026.11.05_21-19-12-+0700.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

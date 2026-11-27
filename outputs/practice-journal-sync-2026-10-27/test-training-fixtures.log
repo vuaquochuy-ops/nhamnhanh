@@ -1,0 +1,9 @@
+PASS staging-only bootstrap, rollback, import lock, case isolation, frozen recommendation clock, stale-case protection, saved progress and no ranked writes
+(node:45589) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Warning: Detected unsettled top-level await at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/practice-journal-sync-20261027/server/trainingfixturetest.ts:105
+ child.kill();await new Promise<void>(resolve=>child.once('exit',()=>resolve()));rmSync(dir,{recursive:true,force:true});
+              ^
+
+
+

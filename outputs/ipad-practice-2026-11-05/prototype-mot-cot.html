@@ -1,0 +1,292 @@
+<title>iPad một cột đồng bộ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: control bar, one large iPad frame, then all six practice screens side by side at the same device + orientation so consistency is visible. Inside the frame the app keeps its paper/ink look in both themes. */
+:root{
+  --bg:#E4E9F0; --fg:#1C2A4A; --muted:#5B6B8C; --chip:#FFFFFF; --chip-on:#1C2A4A; --chip-on-fg:#FFE45C; --line:#C6D3E3; --panel:#F6F8FB;
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridM:#C6D3E3; --ink:#1C2A4A; --inkSoft:#5B6B8C; --red:#D6362F; --hl:#FFE45C; --hlSoft:#FFF4C2; --tick:#1E8C6E; --tickSoft:#E3F2EC; --key:#FFFFFF; --keyAlt:#E6EBF3;
+  --ui: -apple-system, "SF Pro Rounded", "SF Pro Display", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#11161F;--fg:#E8EDF5;--muted:#9AA7BF;--chip:#1B2230;--chip-on:#FFE45C;--chip-on-fg:#1C2A4A;--line:#2A3446;--panel:#171D29;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11161F;--fg:#E8EDF5;--muted:#9AA7BF;--chip:#1B2230;--chip-on:#FFE45C;--chip-on-fg:#1C2A4A;--line:#2A3446;--panel:#171D29;color-scheme:dark}
+html,body{background:var(--bg);color:var(--fg)}
+body{font-family:var(--ui);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1.pg{font:800 26px/1.2 var(--ui);margin:0;text-wrap:balance}
+.lead{font-size:15px;line-height:1.55;color:var(--muted);max-width:75ch;margin:0}
+.lead b{color:var(--fg)}
+.bar{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.grp{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.grp>span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.grp button{font:700 14px var(--ui);padding:9px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--chip);color:var(--fg);cursor:pointer;min-height:40px}
+.grp button[aria-pressed="true"]{background:var(--chip-on);color:var(--chip-on-fg);border-color:var(--chip-on)}
+.grp button:focus-visible,.thumb:focus-visible{outline:3px solid #4C8DFF;outline-offset:2px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+@media (max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+.stage{min-width:0;display:flex;justify-content:center}
+.side{display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:1.5}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h2{font:800 13px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.box table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.box td{padding:4px 0;border-bottom:1px solid var(--line)}
+.box td:last-child{text-align:right;font-weight:800}
+.box tr:last-child td{border-bottom:0}
+.box ol{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.warn{color:#B4541A;font-weight:700}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .warn{color:#F0A36B}}
+:root[data-theme="dark"] .warn{color:#F0A36B}
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:700px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.thumb{background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;gap:8px;align-items:center;color:var(--fg);font:700 13px var(--ui);min-width:0}
+.thumb[aria-pressed="true"] .cap{color:var(--chip-on);text-decoration:underline;text-underline-offset:4px}
+.scaler{position:relative}
+.device{position:absolute;top:0;left:0;transform-origin:0 0;border-radius:40px;background:#0d0f14;padding:18px}
+
+/* ---------- inside the iPad (1px = 1pt) ---------- */
+.screen{width:100%;height:100%;border-radius:22px;overflow:hidden;position:relative;background:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px),linear-gradient(var(--gridM) 1px,transparent 1px),linear-gradient(90deg,var(--gridM) 1px,transparent 1px);
+  background-size:24px 24px,24px 24px,120px 120px,120px 120px;color:var(--ink);font-family:var(--ui);display:flex;flex-direction:column;
+  --k:1.2;--col:720px}
+.screen *{box-sizing:border-box}
+.st{height:24px;flex-shrink:0;display:flex;justify-content:space-between;padding:5px 20px 0;font:600 13px var(--ui)}
+.hdr{flex-shrink:0;background:#fff;border-bottom:1px solid var(--gridM)}
+.hdr>div{width:var(--col);margin:0 auto;height:60px;display:flex;align-items:center;gap:16px}
+.hdr .back{font:800 calc(18px*var(--k)) var(--ui);white-space:nowrap}
+.hdr .ttl{flex:1;text-align:center;font:800 calc(18px*var(--k))/1.15 var(--ui);min-width:0}
+.hdr .end{font:800 calc(17px*var(--k)) var(--ui);color:var(--red)}
+.hdr .help{font:800 calc(17px*var(--k)) var(--ui)}
+.body{flex:1;min-height:0;width:var(--col);margin:0 auto;display:flex;flex-direction:column;padding:14px 0 calc(20px + 8px)}
+.top{flex-shrink:0;display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:800 calc(16px*var(--k)) var(--ui)}
+.top .r{color:var(--inkSoft);font-weight:700}
+.prog{flex-shrink:0;height:5px;border-radius:3px;background:#C9D5E4;margin-top:10px;position:relative}
+.prog i{position:absolute;left:0;top:0;bottom:0;background:var(--ink);border-radius:3px}
+.guide{flex:1;min-height:0;position:relative;display:flex;justify-content:center;align-items:center;padding:10px 0}
+.guide .fit{width:100%;transform-origin:50% 50%}
+.fitlab{position:absolute;right:0;top:6px;font:800 11px var(--ui);background:var(--hl);border:1.5px solid var(--ink);border-radius:6px;padding:2px 6px}
+.qa{flex-shrink:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.q{font-weight:900;letter-spacing:-.02em;line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ans{display:flex;align-items:flex-end;justify-content:center;gap:.28em;font-weight:900;line-height:1.2}
+.ans .eq{color:var(--inkSoft);margin-right:.15em}
+.ans .slot{width:1.05em;border-bottom:.08em solid var(--ink);text-align:center;font-variant-numeric:tabular-nums}
+.pad{flex-shrink:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pad span{display:grid;place-items:center;font-weight:800;background:var(--key);border:2.5px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink)}
+.pad span.alt{background:var(--keyAlt)}
+.pad.off span{color:#9AA9C1;border-color:#9AA9C1;box-shadow:0 4px 0 #9AA9C1}
+.hint{flex-shrink:0;text-align:center;color:var(--inkSoft);font:600 calc(14px*var(--k)) var(--ui);margin-top:12px}
+/* guidance pieces, all sized from --k */
+.near{display:flex;align-items:baseline;justify-content:center;gap:10px;margin-bottom:10px}
+.near span{font:600 calc(12px*var(--k)) var(--ui);color:var(--inkSoft)}
+.near b{font:900 calc(24px*var(--k)) var(--ui)}
+.chips{list-style:none;margin:0 0 12px;padding:0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.chips li{display:flex;align-items:center;gap:8px;font:800 calc(15px*var(--k)) var(--ui);background:#fff;border:1.5px solid #C6D3E3;border-radius:99px;padding:5px 14px 5px 6px}
+.chips li.now{border-color:var(--tick)}
+.chips b{display:grid;place-items:center;width:calc(22px*var(--k));height:calc(22px*var(--k));border-radius:50%;background:#E6EBF3;font-size:calc(11px*var(--k));color:var(--inkSoft)}
+.card{background:var(--panel);border:1.5px solid #C6D3E3;border-radius:16px;padding:calc(12px*var(--k)) calc(16px*var(--k));text-align:center;display:flex;flex-direction:column;gap:calc(6px*var(--k))}
+.card .eqn{font:900 calc(24px*var(--k)) var(--ui);display:flex;justify-content:center;align-items:center;gap:10px}
+.card .bx{border:1.5px solid #C6D3E3;border-radius:8px;padding:2px 10px;background:#fff}
+.card .bx.on{background:var(--hlSoft);border:2.5px solid var(--ink)}
+.card .bx.g{background:var(--tickSoft)}
+.card small{font:600 calc(14px*var(--k)) var(--ui);color:var(--inkSoft)}
+.card .big{font:900 calc(28px*var(--k)) var(--ui)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tiles div{background:var(--tickSoft);border:1.5px solid #CFE3DA;border-radius:12px;padding:8px 4px;display:flex;flex-direction:column;gap:2px}
+.tiles div small{font-size:calc(12px*var(--k))}
+.tiles div b{font:900 calc(24px*var(--k)) var(--ui)}
+.tiles div.cur{background:var(--hl);border:2.5px solid var(--ink)}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%}
+.choices div{background:var(--hlSoft);border:2.5px solid var(--ink);border-radius:14px;padding:calc(10px*var(--k)) 6px;text-align:center}
+.choices small{display:block;font:600 calc(15px*var(--k)) var(--ui)}
+.choices b{font:900 calc(26px*var(--k)) var(--ui)}
+.tiers .lab{display:flex;justify-content:space-around;font:800 calc(16px*var(--k)) var(--ui);color:#9AA9C1}
+.tiers .lab b{color:var(--ink)}
+.tiers .trk{height:10px;border-radius:6px;background:#C9D5E4;margin-top:8px;position:relative}
+.tiers .trk i{position:absolute;left:0;top:0;bottom:0;width:58%;background:var(--ink);border-radius:6px}
+.tiers .trk em{position:absolute;left:40%;top:-5px;width:4px;height:20px;background:var(--red);border-radius:2px}
+.race{margin-top:calc(22px*var(--k))}
+.race .row{display:flex;justify-content:space-between;align-items:baseline;font:800 calc(16px*var(--k)) var(--ui);color:var(--inkSoft)}
+.race .row big{font-size:1.6em;color:var(--ink)}
+.race .line{display:flex;align-items:center;gap:14px;margin-top:12px}
+.race .rail{flex:1;height:10px;border-radius:6px;background:#DCE4EE;position:relative}
+.race .rail i{position:absolute;left:0;top:0;bottom:0;width:5.5%;background:var(--tick);border-radius:6px}
+.race .brain{position:absolute;left:5.5%;top:50%;transform:translate(-50%,-62%);width:calc(34px*var(--k));height:calc(34px*var(--k));border-radius:50%;background:#fff;border:2.5px solid var(--ink);display:grid;place-items:center;font-size:calc(18px*var(--k))}
+.race .goal{font:900 calc(14px*var(--k)) var(--ui);background:#FFF3B0;border:2.5px solid var(--ink);border-radius:8px;padding:6px 12px;box-shadow:0 3px 0 var(--ink)}
+/* prep */
+.prep{flex:1;min-height:0;width:var(--col);margin:0 auto;display:flex;flex-direction:column;gap:calc(14px*var(--k));padding:18px 0 0;overflow:hidden}
+.prep h3{margin:0;font:900 calc(28px*var(--k))/1.1 var(--ui);align-self:flex-start;background:linear-gradient(transparent 78%,var(--hl) 78%)}
+.prep .ex{background:#fff;border:2.5px solid var(--ink);border-radius:18px;box-shadow:0 4px 0 var(--ink);padding:calc(14px*var(--k)) calc(18px*var(--k));display:flex;flex-direction:column;gap:calc(8px*var(--k))}
+.prep .ex>b{font:900 calc(24px*var(--k)) var(--ui)}
+.prep .ex>p{margin:0;font:500 calc(15px*var(--k))/1.4 var(--ui)}
+.prep .rows{border:1.5px solid #C6D3E3;border-radius:12px;padding:6px 14px}
+.prep .rows div{display:flex;align-items:center;justify-content:center;gap:10px;font:900 calc(22px*var(--k)) var(--ui);padding:calc(5px*var(--k)) 0;border-top:1px solid #DCE4EE;position:relative}
+.prep .rows div:first-child{border-top:0;flex-direction:column;gap:2px}
+.prep .rows div:first-child small{font:500 calc(14px*var(--k)) var(--ui);color:var(--inkSoft)}
+.prep .rows em{font-style:normal;color:var(--tick)}
+.prep .rows .n{position:absolute;left:0;font:700 12px var(--ui);width:22px;height:22px;border-radius:50%;background:#E6EBF3;display:grid;place-items:center;color:var(--inkSoft)}
+.prep .rows .r{background:var(--tickSoft);border-radius:8px;padding:0 8px}
+.step{border:2.5px solid var(--ink);border-radius:16px;background:#fff;padding:calc(10px*var(--k)) 16px;display:flex;align-items:center;gap:12px;font:800 calc(18px*var(--k)) var(--ui)}
+.step.cur{background:var(--hlSoft)}
+.step i{font-style:normal;width:calc(28px*var(--k));height:calc(28px*var(--k));border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-size:calc(14px*var(--k));flex-shrink:0}
+.step .t{flex:1;display:flex;flex-direction:column}
+.step small{font:500 calc(14px*var(--k)) var(--ui);color:var(--inkSoft)}
+.step u{text-decoration:none;font:800 calc(12px*var(--k)) var(--ui);border:1.5px solid var(--ink);border-radius:6px;padding:3px 8px;background:#FFF3B0}
+.cta{flex-shrink:0;width:var(--col);margin:0 auto;padding:12px 0 28px}
+.cta div{background:var(--hl);border:2.5px solid var(--ink);border-radius:14px;box-shadow:0 4px 0 var(--ink);text-align:center;font:900 calc(18px*var(--k)) var(--ui);padding:calc(14px*var(--k)) 0}
+.colguide{position:absolute;top:0;bottom:0;border-left:1.5px dashed rgba(214,54,47,.55);border-right:1.5px dashed rgba(214,54,47,.55);pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <h1 class="pg">Luyện tập trên iPad: một cột, cùng một bộ cỡ</h1>
+  <p class="lead"><b>Luật chung:</b> mọi màn luyện tập dùng chung một bề rộng cột, một cỡ chữ và một cỡ phím. Hai chiều <b>ngang và dọc giữ cùng bề rộng cột và cùng cỡ chữ</b>. Chỉ có bàn phím và phép tính đổi cỡ theo chiều cao màn. Phần hướng dẫn luôn hiện; thiếu chỗ thì co cả khối hướng dẫn, không cắt mất.</p>
+
+  <div class="bar">
+    <div class="grp" role="group" aria-label="Máy"><span>Máy</span>
+      <button data-dev="air3">iPad Air 3 (máy Huy)</button>
+      <button data-dev="mini">iPad mini</button>
+      <button data-dev="p11">iPad 11 inch</button>
+      <button data-dev="p13">iPad 13 inch</button>
+    </div>
+    <div class="grp" role="group" aria-label="Chiều"><span>Chiều</span>
+      <button data-rot="port">Dọc</button>
+      <button data-rot="land">Ngang</button>
+    </div>
+    <div class="grp" role="group" aria-label="Đường bề rộng cột"><span>Viền cột</span>
+      <button data-guide="1">Hiện</button>
+      <button data-guide="0">Ẩn</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="stage"><div class="scaler" id="bigScaler"></div></div>
+    <aside class="side">
+      <div class="box"><h2>Số đo trên máy này</h2><table id="metrics"></table></div>
+      <div class="box"><h2>Giống nhau ở cả 6 màn</h2>
+        <ol>
+          <li>Bề rộng cột: thẻ, danh sách, nút, bàn phím thẳng mép nhau.</li>
+          <li>Cỡ chữ phụ = cỡ điện thoại × hệ số chữ.</li>
+          <li>Cỡ phím và cỡ phép tính giống nhau ở mọi màn làm bài.</li>
+          <li>Phép tính không quá 2 lần chữ số trên phím.</li>
+          <li>Thứ tự từ trên xuống như điện thoại.</li>
+        </ol>
+      </div>
+      <div class="box" id="note"></div>
+    </aside>
+  </div>
+
+  <h1 class="pg" style="font-size:20px">Cả 6 màn cùng lúc · <span id="cap6"></span></h1>
+  <div class="grid6" id="grid6"></div>
+</div>
+
+<script>
+(function(){
+  var DEV={air3:{n:'iPad Air 3',w:834,h:1112},mini:{n:'iPad mini',w:744,h:1133},p11:{n:'iPad 11 inch',w:820,h:1180},p13:{n:'iPad 13 inch',w:1024,h:1366}};
+  var SCR=['add','mul','pick','sub','exam','prep'];
+  var NAME={add:'Cộng có hướng dẫn',mul:'Chia · thử nhân',pick:'Chia · chọn phần',sub:'Trừ · bớt nốt',exam:'Tự làm',prep:'Chuẩn bị bài'};
+  var S={dev:'air3',rot:'port',scr:'add',guide:'0'};
+  try{var s=JSON.parse(localStorage.getItem('ipad1col')||'{}');for(var k in s)if(s[k]!=null)S[k]=s[k];}catch(e){}
+  function clamp(a,v,b){return Math.max(a,Math.min(b,v));}
+
+  /* ONE budget for every practice screen on a given device + orientation. */
+  function metrics(W,H){
+    var land=W>H, col=Math.min(720,W-96), k=+clamp(1.15,col/600,1.2).toFixed(2);
+    var safe=24+20, header=60, top=Math.round(16*k*1.25)+10+5+14, hint=Math.round(14*k*1.3)+12, bottomPad=28;
+    var avail=H-safe-header-top-hint-bottomPad;
+    var key=Math.round(clamp(56,(avail*.42-36)/4,88));
+    var pad=4*key+36, digit=Math.round(key*.5), q=Math.min(digit*2,104), slot=Math.round(q*.62);
+    var qa=Math.round(q*1.05+slot*1.25+18);
+    var guide=avail-pad-qa;
+    return {land:land,col:col,k:k,key:key,pad:pad,digit:digit,q:q,slot:slot,qa:qa,guide:guide,W:W,H:H};
+  }
+
+  function header(t,exam,prep){
+    return '<div class="st"><span>15:14  Th 5 5 thg 11</span><span>55%</span></div><div class="hdr"><div>'+
+      (prep?'<span class="back">←</span><span class="ttl">Chuẩn bị</span><span style="width:28px"></span>':
+      '<span class="back">← Thoát</span><span class="ttl">'+t+'</span>'+(exam?'<span class="end">Kết thúc</span>':'')+'<span class="help">Trợ giúp</span>')+'</div></div>';
+  }
+  function slots(n){var h='';for(var i=0;i<n;i++)h+='<span class="slot">&nbsp;</span>';return h;}
+  function qa(m,q,n){return '<div class="qa" style="height:'+m.qa+'px"><div class="q" style="font-size:'+m.q+'px">'+q+'</div><div class="ans" style="font-size:'+m.slot+'px"><span class="eq">=</span>'+slots(n)+'</div></div>';}
+  function pad(m,off){var k=['7','8','9','4','5','6','1','2','3','Xoá','0','⌫'],b='';
+    k.forEach(function(x){var a=x==='Xoá'||x==='⌫';b+='<span class="'+(a?'alt':'')+'" style="font-size:'+(a?Math.round(m.digit*.62):m.digit)+'px">'+x+'</span>';});
+    return '<div class="pad'+(off?' off':'')+'" style="grid-auto-rows:'+m.key+'px">'+b+'</div>';}
+  function play(m,o){
+    return header(o.title,o.exam)+'<div class="body"><div class="top"><span>'+o.task+'</span><span class="r">'+o.right+'</span></div>'+
+      (o.exam?'':'<div class="prog"><i style="width:'+o.prog+'%"></i></div>')+
+      '<div class="guide"><div class="fit">'+o.guide+'</div></div>'+
+      (o.choices?'<div class="qa" style="height:'+m.qa+'px">'+o.choices+'</div>':qa(m,o.q,o.n))+
+      pad(m,o.off)+'<div class="hint">'+o.hint+'</div></div>';
+  }
+  var HINT='Gõ đủ số, đáp án tự chấm.';
+  var BUILD={
+    add:function(m){return play(m,{title:'Cộng hai số không nhớ',task:'Cộng phần 30 trước',right:'Có đủ từng bước · Câu 1/10',prog:2,
+      guide:'<div class="near"><span>Đang giải</span><b>15 + 33 = ?</b></div><div class="card"><div class="eqn">33 = <span class="bx on">30</span> + <span class="bx">3</span></div><small>Cộng 30, rồi cộng 3.</small><div><small>Bắt đầu từ </small><span class="big">15</span></div></div>',
+      q:'15 + 30',n:2,hint:HINT});},
+    mul:function(m){return play(m,{title:'Chia từng phần, thương hai chữ số',task:'Thử nhân với 30',right:'Có đủ từng bước · Câu 2/10',prog:10,
+      guide:'<div class="near"><span>Đang giải</span><b>112 ÷ 7 = ?</b></div><ol class="chips"><li><b>1</b>7 × 10 = 70</li><li class="now"><b>2</b>7 × 20 = 140</li></ol><div class="card"><small>Tổng cần chia cho 7</small><span class="big">112</span><div class="tiles"><div><small>7 × 10</small><b>70</b></div><div><small>7 × 20</small><b>140</b></div><div class="cur"><small>7 × 30</small><b>?</b></div></div></div>',
+      q:'7 × 30',n:3,hint:HINT});},
+    pick:function(m){return play(m,{title:'Chia từng phần, thương hai chữ số',task:'Chọn phần muốn lấy',right:'Có đủ từng bước · Câu 1/10',prog:0,off:true,
+      guide:'<div class="near"><span>Đang giải</span><b>84 ÷ 3 = ?</b></div><div class="card"><small>Tổng cần chia cho 3</small><span class="big">84</span><small>Lấy một phần chia hết cho 3, phần còn lại chia tiếp.</small></div>',
+      choices:'<div class="choices"><div><small>3 × 10</small><b>= 30</b></div><div><small>3 × 20</small><b>= 60</b></div><div><small>3 × 30</small><b>= 90</b></div></div>',hint:'Chọn ở trên.'});},
+    sub:function(m){return play(m,{title:'Trừ hai số có mượn',task:'Bớt nốt phần 9',right:'Có đủ từng bước · Câu 2/10',prog:10,
+      guide:'<div class="near"><span>Đang giải</span><b>84 − 69 = ?</b></div><ol class="chips"><li class="now"><b>1</b>84 − 60 = 24</li></ol><div class="card"><div class="eqn">−69 = − <span class="bx g">60</span> − <span class="bx on">9</span></div><small>Bớt 60, rồi bớt 9.</small></div>',
+      q:'24 − 9',n:2,hint:HINT});},
+    exam:function(m){var t='';return play(m,{title:'Chia từng phần, thương hai chữ số',exam:true,task:'Tự làm · mốc dưới 5,46 giây',right:'Câu 2/20 · Đạt 1/18',
+      guide:'<div class="tiers"><div class="lab"><span>Cấp 2</span><b>Cấp 3</b><span>Thần đồng</span></div><div class="trk"><i></i><em></em></div></div><div class="race"><div class="row"><span><big>1</big>/18 câu đạt</span><span>Còn 17 câu nữa</span></div><div class="line"><div class="rail"><i></i><span class="brain">🧠</span></div><span class="goal">ĐẠT</span></div></div>',
+      q:'232 ÷ 8',n:2,hint:HINT});},
+    prep:function(m){return header('',false,true)+'<div class="prep"><h3>Trừ hai số có mượn</h3><div class="ex"><b>85 − 66 = ?</b><p>Bớt 60 trước, rồi bớt 6. Kết quả bước trước dùng để tính tiếp.</p><div class="rows"><div>−66 = − 60 − 6<small>Bớt 60, rồi bớt 6.</small></div><div><span class="n">1</span>85 − <em>60</em> = <span class="r">25</span></div><div><span class="n">2</span>25 − <em>6</em> = <span class="r">19</span></div></div></div>'+
+      '<div class="step cur"><i>1</i><span class="t">Hiểu cách làm<small>Một ví dụ tự điền, có hướng dẫn.</small></span><u>Tới lượt</u></div><div class="step"><i>2</i><span class="t">Tập làm<small>10 câu, có trợ giúp khi cần.</small></span></div><div class="step"><i>3</i><span class="t">Tự làm<small>20 câu, đạt 18 câu dưới mốc giờ.</small></span></div></div>'+
+      '<div class="cta"><div>Bước 1 · Cùng làm một câu</div></div>';}
+  };
+
+  function makeDevice(id,m){
+    var d=document.createElement('div');d.className='device';d.style.width=(m.W+36)+'px';d.style.height=(m.H+36)+'px';
+    var scr=document.createElement('div');scr.className='screen';scr.style.setProperty('--k',m.k);scr.style.setProperty('--col',m.col+'px');
+    scr.innerHTML=BUILD[id](m)+(S.guide==='1'?'<div class="colguide" style="left:'+((m.W-m.col)/2)+'px;width:'+m.col+'px"></div>':'');
+    d.appendChild(scr);return d;
+  }
+  /* FitBox stand-in: the guidance block scales down as one piece when the room is short; never clipped, never hidden. */
+  function fitGuide(dev){
+    var g=dev.querySelector('.guide');if(!g)return 1;var f=g.querySelector('.fit');
+    f.style.transform='';var room=g.clientHeight-20,need=f.offsetHeight,wide=g.clientWidth,w=f.scrollWidth;
+    var sc=Math.min(1,room/Math.max(1,need),wide/Math.max(1,w));
+    if(sc<1){f.style.transform='scale('+sc.toFixed(3)+')';var l=document.createElement('span');l.className='fitlab';l.textContent='hướng dẫn co '+Math.round(sc*100)+'%';g.appendChild(l);}
+    return sc;
+  }
+  function place(holder,dev,m,maxW,maxH){
+    holder.innerHTML='';holder.appendChild(dev);
+    var W=m.W+36,H=m.H+36,sc=Math.min(1,maxW/W,maxH?maxH/H:9);
+    dev.style.transform='scale('+sc+')';holder.style.width=(W*sc)+'px';holder.style.height=(H*sc)+'px';
+  }
+  function render(){
+    var d=DEV[S.dev],land=S.rot==='land',W=land?d.h:d.w,H=land?d.w:d.h,m=metrics(W,H);
+    var big=document.getElementById('bigScaler'),stage=big.parentElement;
+    var dv=makeDevice(S.scr,m);place(big,dv,m,stage.clientWidth,Math.max(520,window.innerHeight*.86));
+    var fits={};fits[S.scr]=fitGuide(dv);
+    var g6=document.getElementById('grid6');g6.innerHTML='';
+    SCR.forEach(function(id){
+      var b=document.createElement('button');b.type='button';b.className='thumb';b.setAttribute('aria-pressed',id===S.scr);
+      var h=document.createElement('div');h.className='scaler';b.appendChild(h);
+      var c=document.createElement('span');c.className='cap';c.textContent=NAME[id];b.appendChild(c);
+      b.onclick=function(){S.scr=id;render();window.scrollTo({top:0,behavior:'smooth'});};
+      g6.appendChild(b);
+      var dv2=makeDevice(id,m);place(h,dv2,m,b.clientWidth||300);fits[id]=fitGuide(dv2);
+    });
+    document.getElementById('cap6').textContent=d.n+' '+(land?'ngang':'dọc')+' '+W+' × '+H;
+    var rows=[['Màn',W+' × '+H+' pt'],['Bề rộng cột',m.col+' pt'],['Hệ số chữ',m.k+' × điện thoại'],['Chiều cao phím',m.key+' pt'],['Chữ số trên phím',m.digit+' pt'],['Phép tính',m.q+' pt'],['Chỗ cho hướng dẫn',m.guide+' pt']];
+    document.getElementById('metrics').innerHTML=rows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join('');
+    var worst=Math.min.apply(null,SCR.filter(function(x){return x!=='prep';}).map(function(x){return fits[x];}));
+    var note=document.getElementById('note');
+    note.innerHTML='<h2>Nhận xét</h2>'+(worst>=.99?'Cả 5 màn làm bài vừa chỗ, hướng dẫn giữ cỡ đầy đủ.':
+      '<span class="warn">Hướng dẫn phải co còn '+Math.round(worst*100)+'% ở màn chật nhất.</span> Vẫn hiện đủ, không bị cắt. '+(land?'Đây là giới hạn của một cột khi xoay ngang: màn chỉ cao '+H+' pt.':''))+
+      (land?' Phím ngang '+m.key+' pt, chữ giữ nguyên như khi dọc.':'');
+    document.querySelectorAll('[data-dev]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.dev===S.dev);});
+    document.querySelectorAll('[data-rot]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.rot===S.rot);});
+    document.querySelectorAll('[data-guide]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.guide===S.guide);});
+    try{localStorage.setItem('ipad1col',JSON.stringify(S));}catch(e){}
+  }
+  document.querySelectorAll('[data-dev]').forEach(function(b){b.onclick=function(){S.dev=b.dataset.dev;render();};});
+  document.querySelectorAll('[data-rot]').forEach(function(b){b.onclick=function(){S.rot=b.dataset.rot;render();};});
+  document.querySelectorAll('[data-guide]').forEach(function(b){b.onclick=function(){S.guide=b.dataset.guide;render();};});
+  var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(render,120);});
+  render();
+})();
+</script>

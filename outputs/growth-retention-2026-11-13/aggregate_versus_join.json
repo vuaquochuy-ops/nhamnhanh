@@ -1,0 +1,145 @@
+{
+ "snapshot_vn": "2026-11-13T14:40:51.319000+07:00",
+ "tracking_since": "2026-11-03",
+ "unit": "visitor opening a 1v1 invite link",
+ "all": {
+  "no_failure": {
+   "n": 267,
+   "joined_ok": 44.2,
+   "played_1v1": 40.8,
+   "finished_any_game_that_day": 44.2,
+   "D1": 4.9
+  },
+  "with_failure": {
+   "n": 105,
+   "joined_ok": 46.7,
+   "played_1v1": 60.0,
+   "finished_any_game_that_day": 75.2,
+   "D1": 13.3
+  },
+  "failure_rate": 28.2,
+  "by_first_error": {
+   "not_found": {
+    "n": 54,
+    "joined_ok": 37.0,
+    "played_1v1": 51.9,
+    "finished_any_game_that_day": 68.5,
+    "D1": 9.3,
+    "recovered_join_after": 16.7
+   },
+   "full": {
+    "n": 28,
+    "joined_ok": 64.3,
+    "played_1v1": 75.0,
+    "finished_any_game_that_day": 85.7,
+    "D1": 10.7,
+    "recovered_join_after": 53.6
+   },
+   "same_owner": {
+    "n": 9,
+    "joined_ok": 44.4,
+    "played_1v1": 55.6,
+    "finished_any_game_that_day": 66.7,
+    "D1": 22.2,
+    "recovered_join_after": 22.2
+   },
+   "expired": {
+    "n": 14,
+    "joined_ok": 50.0,
+    "played_1v1": 64.3,
+    "finished_any_game_that_day": 85.7,
+    "D1": 28.6,
+    "recovered_join_after": 28.6
+   }
+  }
+ },
+ "new_visitors": {
+  "no_failure": {
+   "n": 245,
+   "joined_ok": 40.8,
+   "played_1v1": 38.4,
+   "finished_any_game_that_day": 41.6,
+   "D1": 4.9
+  },
+  "with_failure": {
+   "n": 88,
+   "joined_ok": 45.5,
+   "played_1v1": 58.0,
+   "finished_any_game_that_day": 73.9,
+   "D1": 12.5
+  },
+  "failure_rate": 26.4,
+  "by_first_error": {
+   "not_found": {
+    "n": 48,
+    "joined_ok": 37.5,
+    "played_1v1": 52.1,
+    "finished_any_game_that_day": 68.8,
+    "D1": 8.3,
+    "recovered_join_after": 16.7
+   },
+   "full": {
+    "n": 22,
+    "joined_ok": 68.2,
+    "played_1v1": 77.3,
+    "finished_any_game_that_day": 86.4,
+    "D1": 13.6,
+    "recovered_join_after": 59.1
+   },
+   "same_owner": {
+    "n": 7,
+    "joined_ok": 28.6,
+    "played_1v1": 42.9,
+    "finished_any_game_that_day": 57.1,
+    "D1": 28.6,
+    "recovered_join_after": 14.3
+   },
+   "expired": {
+    "n": 11,
+    "joined_ok": 45.5,
+    "played_1v1": 54.5,
+    "finished_any_game_that_day": 81.8,
+    "D1": 18.2,
+    "recovered_join_after": 18.2
+   }
+  }
+ },
+ "by_day_failure_rate": {
+  "2026-11-03": {
+   "n": 11,
+   "failed": 2
+  },
+  "2026-11-04": {
+   "n": 136,
+   "failed": 35
+  },
+  "2026-11-05": {
+   "n": 61,
+   "failed": 19
+  },
+  "2026-11-06": {
+   "n": 25,
+   "failed": 11
+  },
+  "2026-11-07": {
+   "n": 32,
+   "failed": 7
+  },
+  "2026-11-08": {
+   "n": 28,
+   "failed": 7
+  },
+  "2026-11-09": {
+   "n": 18,
+   "failed": 4
+  },
+  "2026-11-10": {
+   "n": 42,
+   "failed": 14
+  },
+  "2026-11-11": {
+   "n": 19,
+   "failed": 6
+  }
+ }
+}

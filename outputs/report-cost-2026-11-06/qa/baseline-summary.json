@@ -1,0 +1,45 @@
+{
+  "scope": "summary",
+  "snapshotAt": 1793947337497,
+  "events": 2560653,
+  "ms": 152184.850625,
+  "steps": [
+    {
+      "part": "overview",
+      "prepareMs": 88054.993,
+      "runMs": 1305.1418330000015,
+      "elapsedMs": 89360.134833,
+      "rss": 2278752256,
+      "heap": 1757695192
+    },
+    {
+      "part": "retention",
+      "prepareMs": 0.6022079999966081,
+      "runMs": 5693.833541999993,
+      "elapsedMs": 95054.570583,
+      "rss": 2064908288,
+      "heap": 1808228608
+    },
+    {
+      "part": "activation",
+      "prepareMs": 0.17925000000104774,
+      "runMs": 56029.94287499999,
+      "elapsedMs": 151084.692708,
+      "rss": 3064086528,
+      "heap": 1119330768
+    },
+    {
+      "part": "channels",
+      "prepareMs": 0.45229200000176206,
+      "runMs": 1098.1660830000183,
+      "elapsedMs": 152183.311083,
+      "rss": 3072688128,
+      "heap": 1162032448
+    }
+  ],
+  "bytes": 335409,
+  "sha256": "529e47252bc1930fe2ff6452b242f747fd934f2fb4af8577dcea159b8baa8110",
+  "rss": 3074326528,
+  "peakRssKiB": 3031152,
+  "heap": 1162757200
+}

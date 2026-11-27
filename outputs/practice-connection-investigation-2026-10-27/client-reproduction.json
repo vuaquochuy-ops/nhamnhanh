@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "sourceCommit": "ed6351d",
+  "checks": [
+    "502/503/504 non-JSON produce exact screenshot message",
+    "timeout has a different message",
+    "initial hub failure has no automatic recovery",
+    "same-revision progress reload clears banner but leaves command queue broken"
+  ],
+  "classified": [
+    {
+      "status": 502,
+      "message": "Không thể kết nối server."
+    },
+    {
+      "status": 503,
+      "message": "Không thể kết nối server."
+    },
+    {
+      "status": 504,
+      "message": "Không thể kết nối server."
+    }
+  ],
+  "afterReloadStartSent": false,
+  "scope": "actual bundled API and React hooks; controlled transport; no browser/device or production mutation"
+}

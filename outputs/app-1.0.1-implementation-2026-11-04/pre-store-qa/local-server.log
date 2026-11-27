@@ -1,0 +1,16 @@
+(node:80333) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Server Nhẩm Nhanh đang chạy ở cổng 39248
+  ws://192.168.102.19:39248
+  ws://169.254.234.120:39248
+Để server chạy trong lúc chơi. Nhấn Ctrl + C để dừng.
+
+{"event":"account_request","requestId":"cmw32489v-ianh1p9kdk","at":1793853600801,"status":200,"outcome":"finished","totalMs":57.01,"stages":{"session":9.84,"serialize":1.6}}
+{"event":"training_request","requestId":"cmw32496q-hx7gbqvoq6","at":1793853601192,"status":404,"outcome":"finished","totalMs":2.15,"stages":{"session":1.31,"serialize":0.07}}
+{"event":"account_request","requestId":"cmw325hja-bqzfzzfpx2","at":1793853659036,"status":200,"outcome":"finished","totalMs":2.93,"stages":{"session":0.16,"serialize":0.07}}
+{"event":"training_request","requestId":"cmw325ioz-mp8qpy7f42","at":1793853660150,"status":404,"outcome":"finished","totalMs":2.02,"stages":{"session":0.2,"serialize":0.13}}
+{"event":"account_request","requestId":"cmw327ae8-fn4kg85md","at":1793853743936,"status":200,"outcome":"finished","totalMs":27.29,"stages":{"session":5.42,"serialize":8.4}}
+{"event":"training_request","requestId":"cmw327brs-lx0taju40x","at":1793853744533,"status":404,"outcome":"finished","totalMs":2.08,"stages":{"session":0.55,"serialize":0.7}}
+{"event":"training_client_failure","requestId":"cmw327brs-lx0taju40x","at":1793853744472,"elapsedMs":248,"phase":"body","outcome":"HTTP_404","reportedBy":"cmw327qt3-bof1pv8et0"}
+{"event":"training_request","requestId":"cmw327qt3-bof1pv8et0","at":1793853764073,"status":404,"outcome":"finished","totalMs":10.67,"stages":{"session":6.78,"serialize":1.86}}

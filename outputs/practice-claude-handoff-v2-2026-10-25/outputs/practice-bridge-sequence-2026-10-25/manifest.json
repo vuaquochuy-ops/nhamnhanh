@@ -1,0 +1,35 @@
+{
+  "status": "local prototype; automated checks passed; browser visual verification blocked",
+  "scope": [
+    "C3",
+    "C4"
+  ],
+  "hubBranch": "main",
+  "hubHead": "962ba190134c01d267e9232a84b1211482688934",
+  "reviewVersion": "visual-bridge-sequence-v1",
+  "tests": 247,
+  "sourceCoverage": {
+    "scopes": [
+      "C3",
+      "C4"
+    ],
+    "sourceFacts": 84,
+    "acceptedStepStates": 336,
+    "zeroGapCases": 12,
+    "limit": "Automated render/state checks; browser access disabled by Work settings."
+  },
+  "unchangedSources": {
+    "src/library/engine.js": "81310222778671f4f0eb07d5d4cc75685a5222213b3a24fbeb23fa23fe4f6800",
+    "public/learning-library.json": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+  },
+  "builtAssets": [
+    "library-Ds1BV8vQ.js",
+    "library-CWzK0SBv.css"
+  ],
+  "http": {
+    "library.html": 200,
+    "src/library/BridgeSequence.jsx": 200
+  },
+  "browser": "Local browser use is disabled in Work settings; no screenshot captured in this change.",
+  "deployment": "none"
+}

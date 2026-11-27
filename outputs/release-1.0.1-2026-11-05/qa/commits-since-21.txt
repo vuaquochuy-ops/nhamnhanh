@@ -1,0 +1,177 @@
+119cece 2026-11-05 Align tablet portion choices to the shared column
+c967387 2026-11-05 Unify tablet practice budget and keep all guidance visible
+dabb8a2 2026-11-05 Fit tablet practice above the keypad and preserve native lifecycle
+374feaf 2026-11-05 Add single-column tablet layouts for practice screens
+818b51f 2026-11-05 Account for the survey footer safe area while typing
+3bff267 2026-11-05 Let the native keyboard sheet own short feedback resizing
+c72ec06 2026-11-05 Give the short native feedback form a viewport while typing
+7e7f473 2026-11-05 Exclude generated native and QA bundles from type checking
+d87d546 2026-11-05 Preserve intrinsic height for the short native feedback sheet
+44b1f82 2026-11-05 Balance the survey label and field within the visible sheet
+07f580a 2026-11-05 Clear fixed survey footers while editing multiline answers
+cb3963e 2026-11-05 Leave scroll room for short forms and numeric keyboard actions
+1532490 2026-11-05 Reserve the full multiline field height inside native sheets
+5aab68b 2026-11-05 Keep field borders and the login action clear of the keyboard
+6f98e73 2026-11-05 Extend auth test host for the keyboard scroll ref
+b0fa6ec 2026-11-05 Keep native form inputs above the software keyboard
+12d5269 2026-11-05 Recover iOS feedback audio after an unpaired interruption
+f8a0a7c 2026-11-04 Let native invite ticket buttons wrap on small phones
+9730588 2026-11-04 Adopt Expo scene lifecycle required by iOS 27
+d1e90a9 2026-11-04 Keep each regression suite registered once
+14fb07c 2026-11-04 Merge production group lobby and add native Option B waiting room
+4f21851 2026-11-04 Keep approved native account tabs with web authentication flow
+8437bfa 2026-11-04 Identify native 1.0.1 telemetry and update practice host fixture
+a7ed408 2026-11-04 Merge web production into app 1.0.1 preserving native shell and input
+a236f21 2026-11-04 Keep existing group result navigation outside the new first-round lobby
+239d3fb 2026-11-04 Preserve transferred group identity and duel history for signed-in Safari destinations
+a895a05 2026-11-04 Animate the browser help sheet while honoring reduced motion
+f415ee5 2026-11-04 Refine web group lobby and preserve group and duel results across browser handoff
+98b7ff0 2026-11-04 Finish English practice catalog labels
+ba5ba47 2026-11-04 Isolate prompt budget from homescreen guide test harness
+2883793 2026-11-04 Verify source feedback impressions by recorded visibility
+211ad1d 2026-11-04 Limit automatic result prompts and stage verified player fixes
+4da3098 2026-11-03 Release channel tracking and versus invite links to production
+afe393c 2026-11-03 Retry invite admission when saved room restoration races auto join
+6728488 2026-11-03 Allow a new invite after an expired saved waiting room
+3874fc5 2026-11-03 Keep invite VS badge within the ticket on web
+27bcafd 2026-11-03 Confirm staging channel receipts with safe database read-back aggregates
+5dd04ac 2026-11-03 Track channel handoffs and add direct 1v1 invite links with pair history
+cf375ab 2026-11-03 Release web auth, browser escape and Home Screen prompt rules v2
+119240b 2026-11-03 Finish Android emulator acceptance and reveal focused auth fields
+41b4ee6 2026-11-03 Trim browser escape and home screen invitations
+76d0f84 2026-11-03 Prepare Android EAS profiles and record emulator acceptance
+a8a0a02 2026-11-03 Allow startup backups to finish on larger databases
+fd15896 2026-11-03 Persist admin reports and show sections as they finish
+0947d89 2026-11-03 Record local APK and Android emulator acceptance evidence
+a03161e 2026-11-03 Bound Android audio players and embed Temple serif font
+cd689d9 2026-11-03 Show the game icon on the Account Home Screen button
+74779ec 2026-11-03 Match the Home Screen card chip, close button and spacing to the approved prototype
+bbb1d73 2026-11-03 Keep admin reports available through new registrations
+ec63f93 2026-11-03 Record Android acceptance attempt stopped at disk threshold
+8ad858f 2026-11-03 Document Android Phase A checks and device acceptance blockers
+6bba4ae 2026-11-03 Prepare Android Phase A navigation and restricted CNG config
+3f00aa2 2026-11-02 Force one document reload when the install URL retains a fragment
+e5d1b28 2026-11-02 Reload Safari once onto its prepared install URL and resume the guide
+6ff2d1f 2026-11-02 Cover separate Safari and Chrome manifest selection
+fee96da 2026-11-02 Try current-page iOS install URL without fixed manifest start URL
+1dd331e 2026-11-02 Use shared Safari guide for selectable Safari 26 toolbars
+3006440 2026-11-02 Test install guide after sign-in on the same screen
+f7eff24 2026-11-02 Refresh install guide after account sign-in
+874c5b9 2026-11-02 Add Home Screen install with durable guest handoff and auth fixes
+8e13d67 2026-11-02 Prioritize account invitation over inline result survey
+1009657 2026-11-02 Wait for result effects and defer account invite during survey probes
+8319d0b 2026-11-02 Fix account entry and recovery flows with bounded mail retries
+c6a9025 2026-11-02 Keep early Android escape tracking alive across navigation
+f8ae56a 2026-11-02 Add web in-app browser escape with one-use guest progress handoff
+fa5d0fa 2026-11-02 Rename web leaderboard navigation while keeping temple screen
+fa013a9 2026-11-01 Add current-set Sprint tier leaderboards to the web temple
+8647a26 2026-11-01 Keep offline save warnings visible and wrap unclassified results on phones
+4d60f70 2026-11-01 Describe a manually ended tower without implying lost hearts
+b3b4e22 2026-11-01 Measure staging result arrival without adding network waits
+d9909b7 2026-11-01 Exclude the current guest alias from cached account comparisons
+4cd9f2b 2026-11-01 Preserve unclassified Blitz results below the existing rank minimum
+c3bf1a4 2026-11-01 Extend the released result frame to web Blitz and Tower solo
+43f7cb7 2026-10-31 Use the compact 67 fallback to avoid mobile cold-paint spikes
+8deb1a5 2026-10-31 Keep 67 motion beats aligned with the prepared audio timeline
+d446123 2026-10-31 Keep detached 67 overlay in the approved sans typography
+c2fc4fc 2026-10-31 Add prepared 67 celebration and replay-safe pauses for web solo
+25de3eb 2026-10-31 Refresh anonymous Sprint field for approved production rollout
+e9a3355 2026-10-31 Keep approved EN player plurals after tier labels
+d77dcf9 2026-10-31 Complete Sprint result telemetry, offline field and tier sharing
+a142936 2026-10-31 Sprint result: rank, roast and goals without waiting on the network
+c2e6ebf 2026-10-30 Bound admin report payload memory without truncating history
+c6351d9 2026-10-30 Use default-on internal analytics without permission prompt
+dc1fa43 2026-10-30 Add opt-in usage analytics and narrow public-name safeguards
+b5a8ae5 2026-10-29 Place sign-in errors directly above the form fields
+4bae713 2026-10-29 Replace sign-in success dialog with a nonblocking notice
+4bf4b2d 2026-10-29 Show visible sign-in errors and immediate success confirmation
+77c7ed7 2026-10-28 Save distribution markers inline without reloading research report
+0b9453c 2026-10-28 Serve admin research from a polled background snapshot cache
+76e20d7 2026-10-28 Prioritize acquisition funnel and survey sections in admin report
+d36f57b 2026-10-28 Reduce admin report query and allocation overhead with parity checks
+89cd7a4 2026-10-27 Read owner history before event lookups to stop event-loop stalls
+51577a9 2026-10-27 Track practice library engagement and authoritative outcomes
+0d22fd9 2026-10-27 Fix audio controls after saved settings load
+a99651e 2026-10-27 Keep speech-bubble headline; add race board, result sounds and detail refinements
+f04e2bd 2026-10-27 Try speech-bubble and sticky-note headlines; drop combat stats
+c00d00b 2026-10-27 Prototype "chấm bài" result screens for 1v1 and group races
+eb1989d 2026-10-27 Replay practice journals with local timing and confirm current exam progress
+9755d0c 2026-10-27 Retire combat experiment and return all live 1v1 to classic rules
+9b251fa 2026-10-27 Remove the ready button: practice tests always run on by themselves
+925bc22 2026-10-27 fix(practice): retry connections and recover stalled players
+ed6351d 2026-10-27 Pin practice player, smooth test timer, bigger pass celebration
+e47b271 2026-10-27 Make practice answers instant and streamline the test flow
+d267fb4 2026-10-27 fix(practice): select recent history across evidence sources
+6fcc715 2026-10-27 fix(practice): restore player history and production tower evidence
+ca88ebc 2026-10-26 fix(practice): capture per-question timing on production web
+c5c8bb5 2026-10-26 feat(practice): release approved library on production web
+83bdd5e 2026-10-26 feat(practice): qualify finite domains and freeze Blitz selection v1
+e99a37a 2026-10-26 fix(practice): share selector evidence and persist guided origin
+ac33a81 2026-10-26 fix(practice): preserve resolved Tower target through library completion
+7bc8850 2026-10-26 feat(review): post-game review leads with an overview, then exactly what went wrong
+3f68a6e 2026-10-26 feat(practice): readability pass and a livelier result review
+2810f7b 2026-10-26 fix(practice): accept whole multiples and rotate pinned question batches
+2fcd9dc 2026-10-26 feat(practice): phones anchor the model above the operation, result chips, sticky start
+9ff8133 2026-10-26 feat(practice): desktop board in the Sprint frame (3 columns), desktop model scale
+6e422c4 2026-10-26 fix(practice): full-bleed grid paper, fit long solved lines on desktop
+aa4ed3d 2026-10-26 refine(practice): staging UX pass on home, catalog, play, summaries
+eebc57e 2026-10-26 fix(practice): repair scoped CSS for *-body classes, centre desktop play
+280a7d9 2026-10-26 fix(practice): desktop layout and remove prototype review tools on staging
+e0062e7 2026-10-26 feat(practice): integrate Claude v2 library with staging selectors and server mastery
+ed17e7f 2026-10-24 Preserve waiting room identity across transient HTTP failures
+6f6e67f 2026-10-24 Fix 1v1 entry retries and recover waiting rooms safely
+a500a2f 2026-10-24 fix(group): queue room joins and retry initial connections
+c34b286 2026-10-24 feat(practice): select Tower targets by heart loss before speed
+b67b2fe 2026-10-24 fix(practice): scope completed goals to each method and content version
+cebb172 2026-10-24 fix(practice): continue from unpassed steps and simplify the learning flow
+d57c707 2026-10-24 Show persisted passed stages in practice preparation and path
+59a30c1 2026-10-24 Allow explicit method and step choices from guided practice
+1972111 2026-10-24 Use rebuilt operation practice as the only staging player flow
+1b3d460 2026-10-24 Summarize practice review before showing question details
+7673b91 2026-10-24 Keep practice recommendations primary on home
+49ce16d 2026-10-24 Restore Figma practice picker and replace symbolic teaching with worked examples
+0b3d94e 2026-10-24 Restore selected practice card hierarchy for empty and saved states
+45981ff 2026-10-24 Implement selected practice flow with benchmark feedback and immediate retry
+306ffed 2026-10-23 Repair practice pools with authored paths and shared skill groups
+b3d7613 2026-10-23 Implement operation practice paths for Sprint and Blitz
+489b0a8 2026-10-23 Fix authored stage visibility and continuous practice journey
+bc4405d 2026-10-23 Restore approved practice UI compositions for staging review
+a0d2db2 2026-10-23 Preserve legacy pending request payloads when resuming practice
+49a56f7 2026-10-23 Restore continuous practice paths and normal staging player flow
+cc001f6 2026-10-23 Complete staged speed recipes and tier-scoped Sprint calibration
+557e1f1 2026-10-23 Complete authored practice guides and stage-to-stage flow
+ab28c4c 2026-10-23 Package shared batch policy in staging server image
+3032d65 2026-10-23 Use eight-question mixed and speed practice batches
+9042d9b 2026-10-23 Show exact supporting questions on staging practice suggestions
+cdb1861 2026-10-23 Match displayed practice example to the suggested stage
+4c814c3 2026-10-23 Use plain Vietnamese names in staging practice test panel
+3fd482e 2026-10-23 Add private staging practice replay account and benchmark cases
+bf9a797 2026-10-23 Let desktop home feedback card scroll with page content
+ec76afb 2026-10-23 Fit practice progress and keypad within mobile landscape
+96182e2 2026-10-23 Keep practice answer slots visible on short mobile screens
+393ff8b 2026-10-22 Implement isolated practice staging with durable training engine
+a681f7c 2026-10-20 Offer a short feedback form after completing survey A
+e5b0981 2026-10-20 Measure cached and expanded practice lists without dropping exposures
+c392599 2026-10-20 Track the complete practice journey and report learning transfers
+387c193 2026-10-20 Restore account display immediately and trace session timeouts
+ac41f57 2026-10-20 Distinguish server connection failures and enforce API deadlines
+bb8b6f8 2026-10-20 Restore account sessions without waiting for local run migration
+a91e973 2026-10-20 Match practice proportions to the shared solo game layouts
+314c4ce 2026-10-20 Make practice flow like live play and preload owned history on the menu
+4c2d681 2026-10-20 Include practice history protocol in the backend deployment package
+4157a85 2026-10-20 Use owned game history for returning-player practice suggestions
+c538690 2026-10-20 Refine practice UI and direct players without game evidence to play first
+b82e309 2026-10-20 Localize reviewed and practice question text at the display boundary
+f89f9b9 2026-10-20 Integrate post-game review and engine-backed practice v1
+7206438 2026-10-20 Limit public name filtering to clear racial slurs
+155c234 2026-10-20 Keep support maintenance failures from terminating the game server
+03f5fca 2026-10-20 Add player moderation, private support and accurate SDK disclosures
+c2057c4 2026-10-20 Associate iOS app links and resolve distribution entries for native clients
+dbcd384 2026-10-19 Offer bilingual language picker alongside privacy and support
+bc2090e 2026-10-19 Keep language selector entry bilingual for discoverability
+c0f1cb4 2026-10-19 Record English production release and verified TestFlight 9 availability
+b0a9425 2026-10-19 Merge branch 'codex/english-backend-release' into codex/english-web-release
+bb7f21d 2026-10-19 Integrate localization with deployed web layouts and effects
+ea5a3f0 2026-10-19 Add account language preferences and English recovery mail
+ff6c44e 2026-10-19 Default web and app to Vietnamese with manual English selection
+69e94e5 2026-10-19 Add automatic Vietnamese and English across web and native app

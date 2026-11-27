@@ -1,0 +1,4 @@
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  ↪︎Find: Descendants matching type Button
+    ↪︎Find: Elements matching predicate '"Mở cài đặt và tài khoản" IN identifiers'

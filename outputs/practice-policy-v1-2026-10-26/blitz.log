@@ -1,0 +1,20 @@
+
+> test:training-blitz
+> node --import tsx trainingblitztest.ts
+
+(node:97691) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS 65 compatible Blitz targets, mixed-root scope explicit, Sprint targets unchanged
+PASS all 65 forms complete a valid 8-question Blitz batch
+PASS joint 7/8 passes; two slow answers fail despite a fast mean
+PASS exact 60% does not pass, one slow answer tolerated, invalid clock cannot grant speed
+PASS learning credits skip proven types and automatically continue to frozen Blitz speed
+PASS target-specific save keys and frozen targets survive JSON and leave/resume
+PASS Wilson and continuous delay scoring match the agreed examples
+PASS selector compares accuracy/speed, max two, rare errors stay below threshold
+PASS five recent Blitz plays globally, no 7-day gate, exclusions and post-training start cutoff
+PASS one interrupted answer excludes only its timing and keeps its correctness
+PASS entry combines exact types across modes; later error overrides only its type; free selection grants none
+PASS authenticated request target is server-resolved, idempotent and owner-isolated
+PASS account claim keeps latest shared evidence and independent target cutoff
+13 Blitz practice acceptance groups passed

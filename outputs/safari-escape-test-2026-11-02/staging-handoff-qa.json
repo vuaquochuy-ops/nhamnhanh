@@ -1,0 +1,60 @@
+{
+  "atVN": "2026-11-02 14:39:54",
+  "scope": "staging only; three synthetic guest runs, no existing player mutation",
+  "games": [
+    {
+      "tier": 1,
+      "saved": "guest"
+    },
+    {
+      "tier": 1,
+      "saved": "guest"
+    },
+    {
+      "tier": 1,
+      "saved": "guest"
+    }
+  ],
+  "masteryBefore": {
+    "source": 2,
+    "destination": 1
+  },
+  "masteryAfter": 2,
+  "guestHistoriesAfter": 3,
+  "sameGuestOwner": true,
+  "reuseStatus": 410,
+  "sourceInApp": "threads",
+  "elapsedMs": 258,
+  "localStrongerPbRetained": true,
+  "bundle": {
+    "path": "/_expo/static/js/web/index-5917bd06109614946fdd58aa460495ea.js",
+    "status": 200,
+    "appVersion": "2026-11-02-inapp-escape-v1",
+    "sha256": "e2ecc4119d2e876a780f6ecb15b1fd9be7f4d854eb7b4648a9b783adda7a4e92",
+    "matchesLocal": true
+  },
+  "health": {
+    "status": 200,
+    "database": {
+      "ready": true,
+      "checkedAt": 1793605179950,
+      "writable": true,
+      "freeBytes": 4607488000,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1793604965086,
+        "bytes": 15123545,
+        "file": "nham-backup-20261102T073600844Z.sqlite.gz"
+      },
+      "eventLoopMaxMs": 48,
+      "heapBytes": 89715656,
+      "reports": {
+        "active": false,
+        "cachedSnapshots": 1,
+        "lastCompletedAt": 1793604971453,
+        "lastDurationMs": 490,
+        "lastFailureAt": null
+      }
+    }
+  }
+}

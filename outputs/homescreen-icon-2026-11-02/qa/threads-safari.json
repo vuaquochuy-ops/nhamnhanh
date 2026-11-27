@@ -1,0 +1,64 @@
+{
+  "environment": "staging",
+  "stagingCommit": "587cf55",
+  "device": "iPhone 13 Pro Max",
+  "ios": "26.5 (Settings)",
+  "safari": "26.5 UA",
+  "threads": "450.0.0.31.61 (Barcelona UA)",
+  "threadsBefore": {
+    "tier": 1,
+    "pb": {
+      "sprint": null,
+      "blitz": null,
+      "zen": null
+    },
+    "observedGamesThisQA": 0
+  },
+  "threadsAfter": {
+    "tier": 1,
+    "pb": {
+      "sprint": null,
+      "blitz": 29,
+      "zen": null
+    },
+    "observedGamesThisQA": 1,
+    "historyCountUi": null
+  },
+  "escapeCreatedAtVN": "2026-11-02 22:47:01",
+  "escapeRedeemedAtVN": "2026-11-02 22:51:01",
+  "redeemHttp": 200,
+  "menuLabel": "Open in external browser",
+  "menuAction": "Huy tapped directly after Mirroring taps closed menu without observed navigation",
+  "safariBefore": {
+    "tier": 1,
+    "pb": {
+      "sprint": 155400,
+      "blitz": 14,
+      "zen": null
+    }
+  },
+  "safariAfter": {
+    "tier": 1,
+    "pb": {
+      "sprint": 155400,
+      "blitz": 29,
+      "zen": null
+    },
+    "historyCountUi": null
+  },
+  "result": "PASS observed chain Threads first solo → Safari (Huy tapped native menu) → prepare/reload/C5 → add → icon; PB/tier preserved. History count and video still pending.",
+  "icon": {
+    "name": "NN QA5",
+    "createdAtVN": "2026-11-02 22:53:20",
+    "redeemedAtVN": "2026-11-02 22:58:15",
+    "redeemHttp": 200,
+    "tier": 1,
+    "pb": {
+      "sprint": 155400,
+      "blitz": 29,
+      "zen": null
+    },
+    "historyCountUi": null,
+    "C8": "green, best29"
+  }
+}

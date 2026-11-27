@@ -1,0 +1,1481 @@
+{
+  "snapshotAtVN": "2026-11-13T14:40:51.319000+07:00",
+  "lastReceivedAtVN": "2026-11-13T14:40:49.417000+07:00",
+  "soloAccuracyUplift": 0.0339,
+  "method": "5-fold cross-fitting by SHA256(play) mod 5. For each fold the skill profile, the 1v1 accuracy uplift and the speed factors are fitted without that fold; that fold's plays are replayed as opponents. secondSideWinRate = share of races won by the bot (or by a training-fold human in the human baseline). Answers are bootstrapped per band and skill (nearest bands until 80 observations); generated pool questions differ from historical questions. Not a live fairness validation.",
+  "unit": "simulated matches; plays = held-out source plays",
+  "results": [
+    {
+      "band": 1100,
+      "pool": "Lớp 1–3",
+      "plays": 41,
+      "speedFactor": 0.9211,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.494,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 74.9,
+          "p50": 98,
+          "p90": 123.1
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.504,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 76.6,
+          "p50": 98.9,
+          "p90": 121.2
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.567,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 73.7,
+          "p50": 96.7,
+          "p90": 122.4
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.49,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 74.9,
+          "p50": 98.4,
+          "p90": 123.1
+        }
+      }
+    },
+    {
+      "band": 1150,
+      "pool": "Lớp 1–3",
+      "plays": 27,
+      "speedFactor": 0.9254,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.507,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 74.4,
+          "p50": 99.3,
+          "p90": 124.7
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.53,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 74.4,
+          "p50": 98.2,
+          "p90": 122.1
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.675,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 67.9,
+          "p50": 91.7,
+          "p90": 116
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.492,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 74.3,
+          "p50": 99.5,
+          "p90": 124.5
+        }
+      }
+    },
+    {
+      "band": 1200,
+      "pool": "Lớp 1–3",
+      "plays": 111,
+      "speedFactor": 0.9408,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.517,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 75.5,
+          "p50": 101.1,
+          "p90": 128.3
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.509,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 73.8,
+          "p50": 100,
+          "p90": 129.5
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.626,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 72,
+          "p50": 97.1,
+          "p90": 123.2
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.419,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 75.6,
+          "p50": 102,
+          "p90": 129.5
+        }
+      }
+    },
+    {
+      "band": 1250,
+      "pool": "Lớp 1–3",
+      "plays": 156,
+      "speedFactor": 0.9488,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.491,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 71,
+          "p50": 92.5,
+          "p90": 114.5
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.49,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 70.4,
+          "p50": 91.8,
+          "p90": 113.1
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.695,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 65.6,
+          "p50": 86.6,
+          "p90": 107.2
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.321,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 71.6,
+          "p50": 95.7,
+          "p90": 119.8
+        }
+      }
+    },
+    {
+      "band": 1300,
+      "pool": "Lớp 4–6",
+      "plays": 287,
+      "speedFactor": 0.9486,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.509,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 81.8,
+          "p50": 106.4,
+          "p90": 131.4
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.508,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 82,
+          "p50": 105.6,
+          "p90": 130
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.78,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 68,
+          "p50": 92.8,
+          "p90": 117.4
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.35,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 82.4,
+          "p50": 109,
+          "p90": 135.9
+        }
+      }
+    },
+    {
+      "band": 1350,
+      "pool": "Lớp 4–6",
+      "plays": 678,
+      "speedFactor": 0.958,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.489,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 73.9,
+          "p50": 96.2,
+          "p90": 119.3
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.501,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 73.7,
+          "p50": 95.4,
+          "p90": 117.2
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.593,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 71.1,
+          "p50": 92.4,
+          "p90": 114.8
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.281,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 74.6,
+          "p50": 99.5,
+          "p90": 125.8
+        }
+      }
+    },
+    {
+      "band": 1400,
+      "pool": "Lớp 4–6",
+      "plays": 1239,
+      "speedFactor": 0.961,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.513,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 69.9,
+          "p50": 90.9,
+          "p90": 111.7
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.503,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 70.3,
+          "p50": 91.2,
+          "p90": 110.9
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.568,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 68.7,
+          "p50": 89.1,
+          "p90": 109.7
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.235,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 70.4,
+          "p50": 94.6,
+          "p90": 119.2
+        }
+      }
+    },
+    {
+      "band": 1450,
+      "pool": "Lớp 7–8",
+      "plays": 1582,
+      "speedFactor": 0.9389,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.495,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 82,
+          "p50": 106.7,
+          "p90": 131
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.5,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 83.3,
+          "p50": 106.5,
+          "p90": 129.6
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.583,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 79.8,
+          "p50": 103.7,
+          "p90": 128.8
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.284,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 83,
+          "p50": 108.5,
+          "p90": 134.4
+        }
+      }
+    },
+    {
+      "band": 1500,
+      "pool": "Lớp 7–8",
+      "plays": 1923,
+      "speedFactor": 0.9325,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.498,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 79.7,
+          "p50": 102.9,
+          "p90": 126
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.502,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 80.4,
+          "p50": 102.4,
+          "p90": 124
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.692,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 71.6,
+          "p50": 95.6,
+          "p90": 118.9
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.426,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 80.5,
+          "p50": 103,
+          "p90": 126.5
+        }
+      }
+    },
+    {
+      "band": 1550,
+      "pool": "Lớp 7–8",
+      "plays": 2232,
+      "speedFactor": 0.9663,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.502,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 79.3,
+          "p50": 102.7,
+          "p90": 126.2
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.5,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 81.2,
+          "p50": 104,
+          "p90": 125.5
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.565,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 77.9,
+          "p50": 100.4,
+          "p90": 122.3
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.408,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 80.8,
+          "p50": 104.9,
+          "p90": 127.8
+        }
+      }
+    },
+    {
+      "band": 1600,
+      "pool": "Lớp 9–10",
+      "plays": 1314,
+      "speedFactor": 0.9609,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.503,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 94.5,
+          "p50": 122.1,
+          "p90": 150.1
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.498,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 96,
+          "p50": 121.5,
+          "p90": 146.6
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.73,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 84.6,
+          "p50": 111.7,
+          "p90": 139
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.397,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 97.8,
+          "p50": 124.6,
+          "p90": 153.6
+        }
+      }
+    },
+    {
+      "band": 1650,
+      "pool": "Lớp 9–10",
+      "plays": 3369,
+      "speedFactor": 0.9516,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.476,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 95.8,
+          "p50": 121.8,
+          "p90": 147.6
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.501,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 97.5,
+          "p50": 121.1,
+          "p90": 144.7
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.773,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 79.8,
+          "p50": 107.9,
+          "p90": 135.6
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.405,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 97.1,
+          "p50": 123.8,
+          "p90": 151.1
+        }
+      }
+    },
+    {
+      "band": 1700,
+      "pool": "Lớp 9–10",
+      "plays": 3019,
+      "speedFactor": 0.9781,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.505,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 85.4,
+          "p50": 109.4,
+          "p90": 132.7
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.497,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 88.3,
+          "p50": 110.1,
+          "p90": 130.8
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.579,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 84.3,
+          "p50": 108.2,
+          "p90": 131
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.278,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 87.2,
+          "p50": 112.5,
+          "p90": 138.2
+        }
+      }
+    },
+    {
+      "band": 1750,
+      "pool": "Lớp 11–12",
+      "plays": 1000,
+      "speedFactor": 0.9607,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.493,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 95.3,
+          "p50": 121.1,
+          "p90": 146.8
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.496,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 99,
+          "p50": 122.2,
+          "p90": 145.1
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.577,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 91.4,
+          "p50": 117.3,
+          "p90": 142
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.21,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 96,
+          "p50": 123,
+          "p90": 151
+        }
+      }
+    },
+    {
+      "band": 1800,
+      "pool": "Lớp 11–12",
+      "plays": 2880,
+      "speedFactor": 0.9499,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.509,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 91.7,
+          "p50": 115.9,
+          "p90": 139.2
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.508,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 94.8,
+          "p50": 117,
+          "p90": 138.1
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.533,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 89.7,
+          "p50": 113.9,
+          "p90": 137.9
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.399,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 93.2,
+          "p50": 117.9,
+          "p90": 141.4
+        }
+      }
+    },
+    {
+      "band": 1850,
+      "pool": "Lớp 11–12",
+      "plays": 1403,
+      "speedFactor": 0.9442,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.498,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 90.6,
+          "p50": 114.4,
+          "p90": 137.8
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.503,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 93.6,
+          "p50": 115.2,
+          "p90": 136
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.577,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 89.4,
+          "p50": 115.4,
+          "p90": 140.7
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.43,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 92.8,
+          "p50": 117.3,
+          "p90": 141.7
+        }
+      }
+    },
+    {
+      "band": 1900,
+      "pool": "Lớp 11–12",
+      "plays": 1376,
+      "speedFactor": 0.9245,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.497,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 89.4,
+          "p50": 113.1,
+          "p90": 135.4
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.492,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 92.6,
+          "p50": 114.5,
+          "p90": 135.5
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.589,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 89.5,
+          "p50": 114.8,
+          "p90": 139.5
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.458,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 91.2,
+          "p50": 114.9,
+          "p90": 138.7
+        }
+      }
+    },
+    {
+      "band": 1950,
+      "pool": "Đại học",
+      "plays": 699,
+      "speedFactor": 0.9318,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.501,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 91.9,
+          "p50": 118.6,
+          "p90": 146.8
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.507,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 95.1,
+          "p50": 121.1,
+          "p90": 147
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.317,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 91,
+          "p50": 116.5,
+          "p90": 142.2
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.174,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 90.7,
+          "p50": 118.2,
+          "p90": 146.3
+        }
+      }
+    },
+    {
+      "band": 2000,
+      "pool": "Đại học",
+      "plays": 950,
+      "speedFactor": 0.9171,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.492,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 104.9,
+          "p50": 133.9,
+          "p90": 162.5
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.491,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 109.5,
+          "p50": 137.2,
+          "p90": 163.5
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.771,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 84.7,
+          "p50": 115.4,
+          "p90": 144.7
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.536,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 102.4,
+          "p50": 130.9,
+          "p90": 158.8
+        }
+      }
+    },
+    {
+      "band": 2050,
+      "pool": "Đại học",
+      "plays": 1660,
+      "speedFactor": 0.9304,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.464,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 91.1,
+          "p50": 115.3,
+          "p90": 139.2
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.461,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 92.5,
+          "p50": 115.1,
+          "p90": 136.6
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.786,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 76.5,
+          "p50": 103,
+          "p90": 128.8
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.683,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 89.4,
+          "p50": 115.9,
+          "p90": 142.5
+        }
+      }
+    },
+    {
+      "band": 2100,
+      "pool": "Đại học",
+      "plays": 717,
+      "speedFactor": 0.9531,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.515,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 85.2,
+          "p50": 108.3,
+          "p90": 131.1
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.479,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 88.1,
+          "p50": 108.5,
+          "p90": 129.1
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.582,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 80.8,
+          "p50": 104.9,
+          "p90": 127.4
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.243,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 87.8,
+          "p50": 113.3,
+          "p90": 138.9
+        }
+      }
+    },
+    {
+      "band": 2150,
+      "pool": "Đại học",
+      "plays": 469,
+      "speedFactor": 0.9386,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.475,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 77,
+          "p50": 98.7,
+          "p90": 120.6
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.495,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 77.5,
+          "p50": 99.2,
+          "p90": 119.7
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.496,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 74.5,
+          "p50": 96.2,
+          "p90": 116.9
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.173,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 76.6,
+          "p50": 100,
+          "p90": 123.7
+        }
+      }
+    },
+    {
+      "band": 2200,
+      "pool": "Đại học",
+      "plays": 705,
+      "speedFactor": 0.953,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.491,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 79.4,
+          "p50": 101.7,
+          "p90": 122.6
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.489,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 82.1,
+          "p50": 101.8,
+          "p90": 120.3
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.606,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 75.8,
+          "p50": 98.3,
+          "p90": 119.9
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.442,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 82.8,
+          "p50": 104,
+          "p90": 126
+        }
+      }
+    },
+    {
+      "band": 2250,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 247,
+      "speedFactor": 0.95,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.515,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 84,
+          "p50": 106.4,
+          "p90": 128.1
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.492,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 87.6,
+          "p50": 107.5,
+          "p90": 126.2
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.453,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 85.5,
+          "p50": 106.8,
+          "p90": 128.7
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.353,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 88.9,
+          "p50": 111.4,
+          "p90": 133.3
+        }
+      }
+    },
+    {
+      "band": 2300,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 357,
+      "speedFactor": 0.8995,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.453,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 80.8,
+          "p50": 103.6,
+          "p90": 126
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.494,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 82.9,
+          "p50": 104.2,
+          "p90": 124.4
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.452,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 81.6,
+          "p50": 104.4,
+          "p90": 127
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.309,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 83,
+          "p50": 106.6,
+          "p90": 130
+        }
+      }
+    },
+    {
+      "band": 2350,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 326,
+      "speedFactor": 0.9189,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.527,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 83.4,
+          "p50": 109,
+          "p90": 133.8
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.495,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 84.7,
+          "p50": 108.7,
+          "p90": 132.8
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.563,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 83.4,
+          "p50": 108.2,
+          "p90": 133
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.584,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 82.2,
+          "p50": 106.8,
+          "p90": 131.6
+        }
+      }
+    },
+    {
+      "band": 2400,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 432,
+      "speedFactor": 0.9329,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.484,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 84.7,
+          "p50": 108.1,
+          "p90": 130.2
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.476,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 88.2,
+          "p50": 109,
+          "p90": 129.5
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.519,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 84.3,
+          "p50": 107.6,
+          "p90": 130.5
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.482,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 84.6,
+          "p50": 107.7,
+          "p90": 130.4
+        }
+      }
+    },
+    {
+      "band": 2450,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 238,
+      "speedFactor": 0.9221,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.47,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 85,
+          "p50": 106.8,
+          "p90": 128.2
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.471,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 87.3,
+          "p50": 107.8,
+          "p90": 127.6
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.76,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 71.4,
+          "p50": 97,
+          "p90": 121.3
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.443,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 83.7,
+          "p50": 106.5,
+          "p90": 127.8
+        }
+      }
+    },
+    {
+      "band": 2650,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 306,
+      "speedFactor": 0.9426,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.491,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 70,
+          "p50": 89.7,
+          "p90": 110.1
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.49,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 71.9,
+          "p50": 89.8,
+          "p90": 107.4
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.54,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 68.3,
+          "p50": 88.7,
+          "p90": 109
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.356,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 70.6,
+          "p50": 91.5,
+          "p90": 112.4
+        }
+      }
+    },
+    {
+      "band": 2700,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 651,
+      "speedFactor": 0.9426,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.487,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 68.2,
+          "p50": 87.2,
+          "p90": 106.3
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.487,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 70.2,
+          "p50": 87.8,
+          "p90": 105
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.511,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 66.6,
+          "p50": 86.3,
+          "p90": 105.8
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.43,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 69,
+          "p50": 87.9,
+          "p90": 107.4
+        }
+      }
+    },
+    {
+      "band": 2800,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 749,
+      "speedFactor": 0.9483,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.477,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 68,
+          "p50": 87,
+          "p90": 106.8
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.487,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 69.5,
+          "p50": 86.5,
+          "p90": 104.1
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.429,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 67.7,
+          "p50": 86.5,
+          "p90": 105
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.475,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 69,
+          "p50": 87.8,
+          "p90": 107.2
+        }
+      }
+    },
+    {
+      "band": 2850,
+      "pool": "Học hàm + Thiên tài",
+      "plays": 17,
+      "speedFactor": 0.9141,
+      "botVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.453,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 44.7,
+          "p50": 80.9,
+          "p90": 103.5
+        }
+      },
+      "humanVsHeldOutHumans": {
+        "n": 10000,
+        "secondSideWinRate": 0.478,
+        "ci95": 0.01,
+        "durationS": {
+          "p10": 36.9,
+          "p50": 74.3,
+          "p90": 97.5
+        }
+      },
+      "botRated100Higher": {
+        "n": 5000,
+        "secondSideWinRate": 0.453,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 44.6,
+          "p50": 80.8,
+          "p90": 103.7
+        }
+      },
+      "botRated100Lower": {
+        "n": 5000,
+        "secondSideWinRate": 0.49,
+        "ci95": 0.014,
+        "durationS": {
+          "p10": 44.8,
+          "p50": 80,
+          "p90": 102.4
+        }
+      }
+    }
+  ]
+}

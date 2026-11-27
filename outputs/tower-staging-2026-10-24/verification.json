@@ -1,0 +1,44 @@
+{
+  "commit": "c34b286c26a17ad3df11def0d56fa72333647849",
+  "branch": "codex/tower-practice-staging",
+  "remoteBranch": "codex/practice-staging-20261022",
+  "policy": "tower-target-selection-v1.1",
+  "checks": {
+    "selectorSynthetic": "passed",
+    "towerHttpSynthetic": "passed",
+    "operationCore": {
+      "sourceQuestions": 130000,
+      "journeys": 148,
+      "entries": 452,
+      "passed": true
+    },
+    "operationGoalScopes": {
+      "comparisons": 11692,
+      "selectorJourneys": 54,
+      "passed": true
+    },
+    "legacyTrainingGroups": 27,
+    "blitzGroups": 13,
+    "operationHttp": "passed",
+    "towerHttpRegression": "passed incl 10500-answer run",
+    "operationFlow": "passed",
+    "hubSsr": "passed including zen reason and unavailable notice",
+    "presentationSsr": "passed 300 examples/589 equations",
+    "languageScreenRenders": 248,
+    "typescriptApp": "passed",
+    "typescriptServer": "passed",
+    "expoWebExport": "passed",
+    "minimalStagingPackage": {
+      "dependencies": 108,
+      "boot": "passed"
+    },
+    "diffCheck": "passed"
+  },
+  "limits": {
+    "visualQA": "Blocked: CUA createBrowserTab reports Local browser use is disabled in Work settings; no new screenshots or device test.",
+    "copyInventory": "Pre-existing full inventory fails: baseline444/current443 missing; no new untranslated keys."
+  },
+  "fixturePreservation": "passed12 cases; selection/generation/legacy progress/operation progress/history config hashes match after ignoring additive DTO fields",
+  "liveSmoke": "passed2026-10-24 13:53:20.724 VN; exact web bundle, synthetic guest tower log -> suggestion -> guided zen ->18/20 -> reload -> scoped need closed",
+  "deployment": "Railwayca2e5995 SUCCESS2026-10-24 13:52:25.502 VN"
+}

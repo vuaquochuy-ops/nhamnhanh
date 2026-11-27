@@ -1,0 +1,55 @@
+{
+  "createdAt": "2026-10-28T08:58:18.687083+00:00",
+  "sourceCommit": "77c7ed75b703d3e175f0c703ea704af46e89cdd0",
+  "scriptedHttpChecks": 28,
+  "expectedResponses": 28,
+  "unexpectedResponses": 0,
+  "http200": 27,
+  "expected404": 1,
+  "practiceProxyMs": [
+    555,
+    677,
+    620
+  ],
+  "practiceDirectMs": [
+    267,
+    126,
+    224
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "priority": "P2",
+      "type": "functional/localization",
+      "status": "reproduced live",
+      "title": "English does not translate production practice hub/catalog/player"
+    },
+    {
+      "id": "F2",
+      "priority": "P3",
+      "type": "incorrect empty-state copy",
+      "status": "reproduced live and actual-source empty-storage harness",
+      "title": "New guest sees preserved legacy journey despite no prior play"
+    },
+    {
+      "id": "F3",
+      "priority": "P3",
+      "type": "UX recommendation, not an auth failure",
+      "status": "observed live at390x844; inputs reachable after scroll",
+      "title": "Guest sign-in form placed below full keyboard settings"
+    }
+  ],
+  "guidedStep": {
+    "course": "M4 / Nhân 11",
+    "answer": "340 for34×10",
+    "savedAndResumedSameMount": true,
+    "resumedAfterFullReload": "not verified",
+    "completedLessonOrExam": false,
+    "guestGamesSavedVisible": 0
+  },
+  "multiplayer": "entry/forms only; no room creation, joins, matchmaking or completed matches",
+  "auth": "guest form only; no credentials/submission",
+  "analyticsCaveat": "Normal private-browser telemetry and one guided-step attempt may be counted; no test flag set. Private browsing isolates cookies, not analytics.",
+  "screenshots": 12,
+  "deployedOrFixed": false
+}

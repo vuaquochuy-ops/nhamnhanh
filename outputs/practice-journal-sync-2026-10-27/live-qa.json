@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "timeUtc": "2026-10-27T07:22:25.582546+00:00",
+  "timeVn": "2026-10-27T14:22:25.582572+07:00",
+  "source": "eb1989d3343e68e3e7d3f5b1bb46c01cfee44a6c",
+  "bundle": "index-c78d3d2db8c76ef6177c5febfbcf4646.js",
+  "sha256": "c3f30f5b8870b6c7e92b69db9132ca40524591c3eee836fddd21db490aea21d7",
+  "requests": 12,
+  "checks": [
+    "exact deployed bundle hash",
+    "backend production/database ready",
+    "1v1 remains vs6 with experiment stopped",
+    "fresh isolated practice owner",
+    "journal opt-in",
+    "BEGIN+SUBMIT2300ms same BATCH qualified",
+    "exact replay idempotent",
+    "BEGIN+TIMEOUT same BATCH saved and advances",
+    "early FINISH never awards Master",
+    "reload creates new journal and retains rows",
+    "new owner remains isolated"
+  ],
+  "rows": [
+    {
+      "operation": "/?qa-release=e8aa43bf80f040b29586cae85754c6c1",
+      "status": 200,
+      "totalMs": 161.5
+    },
+    {
+      "operation": "/_expo/static/js/web/index-c78d3d2db8c76ef6177c5febfbcf4646.js",
+      "status": 200,
+      "totalMs": 2175.9
+    },
+    {
+      "operation": "backend-health",
+      "status": 200,
+      "totalMs": 19308.9
+    },
+    {
+      "operation": "/api/training?hub=1&view=library-v2",
+      "status": 200,
+      "totalMs": 1126.1
+    },
+    {
+      "operation": "/api/training",
+      "status": 200,
+      "totalMs": 818.9
+    },
+    {
+      "operation": "/api/training",
+      "status": 200,
+      "totalMs": 716.2
+    },
+    {
+      "operation": "/api/training",
+      "status": 200,
+      "totalMs": 1681.2
+    },
+    {
+      "operation": "/api/training",
+      "status": 200,
+      "totalMs": 538.4
+    },
+    {
+      "operation": "/api/training",
+      "status": 200,
+      "totalMs": 567.7
+    },
+    {
+      "operation": "/api/training",
+      "status": 200,
+      "totalMs": 2579.9
+    },
+    {
+      "operation": "/api/training",
+      "status": 200,
+      "totalMs": 958.5
+    },
+    {
+      "operation": "new independent guest",
+      "status": 200
+    }
+  ],
+  "scope": "public web/backend and fresh synthetic guests only; no real player account, ranked game, Master or fixture mutation; no browser/device acceptance"
+}

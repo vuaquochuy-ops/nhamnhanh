@@ -1,0 +1,95 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/release-qa-20261105/ui-tests/Orientation.xcodeproj -scheme KeyboardOrientation -configuration Debug -destination "platform=iOS Simulator,id=C6D2EEE8-ACD6-45B3-80EC-CC1F4C62E837" -derivedDataPath work/release-qa-20261105/UITestDerived "-only-testing:KeyboardOrientationTests/ReleaseQATests/test050PrivacyLink" test-without-building CODE_SIGNING_ALLOWED=NO -jobs 2
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-11-05 21:34:17.575 xcodebuild[69549:2906456] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:34:56.153635+0700 KeyboardOrientationTests-Runner[69827:2909062] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+objc[69827]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108540398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108678310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Suite 'Selected tests' started at 2026-11-05 21:35:05.390.
+Test Suite 'KeyboardOrientationTests.xctest' started at 2026-11-05 21:35:05.393.
+Test Suite 'ReleaseQATests' started at 2026-11-05 21:35:05.393.
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test050PrivacyLink]' started.
+    t =     0.02s Start Test at 2026-11-05 21:35:05.410
+    t =     0.62s Set Up
+    t =     0.62s     Open com.nhamnhanh.app.releaseqa
+    t =     0.62s         Launch com.nhamnhanh.app.releaseqa
+    t =     1.05s             Setting up automation session
+    t =     5.81s             Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     7.25s     Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =     7.25s     Waiting 20.0s for "Mở cài đặt và tài khoản" Button to exist
+    t =     8.30s         Checking `Expect predicate `existsNoRetry == 1` for object "Mở cài đặt và tài khoản" Button`
+    t =     8.31s             Checking existence of `"Mở cài đặt và tài khoản" Button`
+    t =     8.45s Tap "Mở cài đặt và tài khoản" Button
+    t =     8.45s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     8.48s     Find the "Mở cài đặt và tài khoản" Button
+    t =     8.52s     Check for interrupting elements affecting "Mở cài đặt và tài khoản" Button
+    t =     8.65s     Synthesize event
+    t =     9.13s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     9.17s Checking existence of `Button (First Match)`
+    t =     9.24s Find the Button (First Match)
+    t =     9.30s Swipe up Application 'com.nhamnhanh.app.releaseqa'
+    t =     9.30s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =     9.31s     Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =     9.34s     Check for interrupting elements affecting "Nhẩm Nhanh QA" Application
+    t =     9.38s     Synthesize event
+    t =     9.81s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.94s Checking existence of `"Quyền riêng tư, Phân tích đang bật" Button`
+    t =    11.96s Find the "Quyền riêng tư, Phân tích đang bật" Button
+    t =    11.98s Swipe up Application 'com.nhamnhanh.app.releaseqa'
+    t =    11.98s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    11.98s     Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    12.00s     Check for interrupting elements affecting "Nhẩm Nhanh QA" Application
+    t =    12.02s     Synthesize event
+    t =    12.44s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    14.57s Checking existence of `"Quyền riêng tư, Phân tích đang bật" Button`
+    t =    14.58s Find the "Quyền riêng tư, Phân tích đang bật" Button
+    t =    14.61s Checking existence of `"Quyền riêng tư, Phân tích đang bật" Button`
+    t =    14.63s Tap "Quyền riêng tư, Phân tích đang bật" Button
+    t =    14.63s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    14.63s     Find the "Quyền riêng tư, Phân tích đang bật" Button
+    t =    14.65s     Check for interrupting elements affecting "Quyền riêng tư, Phân tích đang bật" Button
+    t =    14.68s     Synthesize event
+    t =    14.97s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    14.97s Checking existence of `Any (First Match)`
+    t =    15.02s Find the Any (First Match)
+    t =    15.07s Checking existence of `"Chính sách quyền riêng tư" Link`
+    t =    15.11s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    15.24s Added attachment named 'privacy-link-in-app'
+QA_SCREEN privacy-link-in-app
+    t =    15.24s Tap "Chính sách quyền riêng tư" Link
+    t =    15.24s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.24s     Find the "Chính sách quyền riêng tư" Link
+    t =    15.27s     Check for interrupting elements affecting "Chính sách quyền riêng tư" Link
+    t =    15.30s     Synthesize event
+    t =    15.59s     Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    15.60s Wait for com.apple.mobilesafari to become Running Foreground
+    t =    15.60s Find the Application 'com.apple.mobilesafari'
+    t =    21.02s Added attachment named 'privacy-opened-safari'
+    t =    21.02s Open com.nhamnhanh.app.releaseqa
+    t =    21.02s     Activate com.nhamnhanh.app.releaseqa
+    t =    21.12s         Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    21.14s Tear Down
+    t =    21.14s     Terminate com.nhamnhanh.app.releaseqa:69940
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test050PrivacyLink]' passed (22.334 seconds).
+Test Suite 'ReleaseQATests' passed at 2026-11-05 21:35:27.744.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.334 (22.351) seconds
+Test Suite 'KeyboardOrientationTests.xctest' passed at 2026-11-05 21:35:27.747.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.334 (22.354) seconds
+Test Suite 'Selected tests' passed at 2026-11-05 21:35:27.749.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.334 (22.359) seconds
+2026-11-05 21:35:27.911 xcodebuild[69549:2906456] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:35:27.917 xcodebuild[69549:2906456] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:35:27.938 xcodebuild[69549:2906456] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 21:35:28.216 xcodebuild[69549:2906456] [MT] IDETestOperationsObserverDebug: 74.641 elapsed -- Testing started completed.
+2026-11-05 21:35:28.216 xcodebuild[69549:2906456] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-05 21:35:28.216 xcodebuild[69549:2906456] [MT] IDETestOperationsObserverDebug: 74.641 sec, +74.641 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/UITestDerived/Logs/Test/Test-KeyboardOrientation-2026.11.05_21-34-13-+0700.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

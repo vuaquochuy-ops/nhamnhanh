@@ -1,0 +1,31 @@
+Nhẩm Nhanh 1.0.1 (33) is an update to our free mental-arithmetic game for teens and adults. There are no ads, in-app purchases or subscriptions. NQ is an in-game score, not an IQ test or medical assessment. The game uses playful, sometimes crude, feedback.
+
+Please see the attached Nham-Nhanh-1.0.1-33-App-Review-Guide.pdf for an illustrated walkthrough and page-by-page review paths.
+
+Pre-submission QA for this source included iPhone 13 Pro Max and iPad Air 3, with additional simulator coverage. The attached screenshots illustrate navigation and example sessions; they do not represent progress preloaded into the reviewer account.
+
+WHAT CHANGED
+- Updated solo results and Sprint leaderboards by tier.
+- Improved 1v1 invitation links and the Group Race lobby.
+- Improved iPad practice layouts in portrait and landscape, keyboard handling and audio recovery.
+- Improved account access and recovery; usage analytics controls are in Account > Privacy.
+
+ACCESS AND LANGUAGE
+Solo play and practice are available as a guest. For account features and cross-device progress, use the demo credentials in the separate Sign-In Information fields. The sign-in screen accepts the demo username or email and password. No invitation or one-time verification code is needed for normal sign-in.
+To switch to English: tap the gear on Home > Ngôn ngữ / Language > English. The same gameplay features are available in both languages and across storefronts.
+
+QUICK REVIEW PATH
+1. Home > Sprint: complete 20 correct answers and inspect results. Home also offers the 60-second Brain Burn mode and Tower Climb with three hearts.
+2. Home > Practice corner: choose a topic, inspect its worked example, follow the learning/practice stages and try the independent check. On iPad, both portrait and landscape are supported in practice.
+3. Friends > 1v1 or Group Race: create a room on device 1; join on device 2 with a guest or a different account, using the generated six-digit code or invitation link. Both participants must be Ready to start. Two participants are enough to review either mode; a room code is generated during the session.
+4. Account: review sign-in, recovery, language, privacy settings and Delete account. To inspect cross-device sync, sign into the same account on both devices. For multiplayer, use two distinct players instead.
+
+OPTIONAL PENCIL AND SERVICES
+Apple Pencil is optional on compatible iPads for solo gameplay. The number pad remains available; practice uses keys. Allow the handwriting model to download on first preparation. Google ML Kit recognizes ink on-device; submitted numeric answers go to our backend for scoring. ML Kit model downloads and SDK metrics are described in the privacy policy.
+Internet is needed for multiplayer, account sync, leaderboards and server-confirmed practice progress/results. Core online services use our Railway backend. Recovery email uses Resend. The app also uses Vercel-hosted support/privacy pages.
+
+PLAYER SAFETY
+Public user content consists of player nicknames; there is no player-to-player messaging. Player safety controls in leaderboards and rooms allow reporting and blocking. Account > Blocked players allows unblocking. Account deletion is available after sign-in by entering the current password and confirming.
+
+Support: https://nham-nhanh.vercel.app/support.en.html
+Privacy: https://nham-nhanh.vercel.app/privacy.en.html

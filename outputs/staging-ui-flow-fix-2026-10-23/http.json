@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-10-23T10:05:40.797Z",
+  "base": "https://nham-practice-web-staging.up.railway.app",
+  "script": "/_expo/static/js/web/index-01bce148bde0841184574f837a4a6e2f.js",
+  "commit": "489b0a80c4da9d3d201c89f8f9c67a8a5c8927ea",
+  "records": [
+    {
+      "skill": "M4",
+      "steps": [
+        "A",
+        "B"
+      ],
+      "outcome": "stage_complete",
+      "sameSession": true,
+      "teachingFreshQuestionChecked": true,
+      "idempotencyChecked": true,
+      "savedResumeChecked": true
+    },
+    {
+      "skill": "P2",
+      "steps": [
+        "S4",
+        "S5",
+        "S6",
+        "mixed"
+      ],
+      "outcome": "mixed_pass",
+      "sameSession": true,
+      "teachingFreshQuestionChecked": false,
+      "idempotencyChecked": false,
+      "savedResumeChecked": false
+    },
+    {
+      "skill": "C8",
+      "steps": [
+        "speed"
+      ],
+      "outcome": "speed_pass",
+      "sameSession": true,
+      "teachingFreshQuestionChecked": false,
+      "idempotencyChecked": false,
+      "savedResumeChecked": false
+    },
+    {
+      "skill": "S2",
+      "steps": [
+        "mixed"
+      ],
+      "outcome": "mixed_pass",
+      "sameSession": true,
+      "teachingFreshQuestionChecked": false,
+      "idempotencyChecked": false,
+      "savedResumeChecked": false
+    },
+    {
+      "skill": "C1",
+      "reservedPreviewReplaced": true,
+      "noCredit": true
+    }
+  ],
+  "sharedProfilesTouched": false,
+  "browserVisualQA": "blocked; HTTP is not visual acceptance"
+}

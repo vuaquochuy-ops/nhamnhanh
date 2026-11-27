@@ -1,0 +1,189 @@
+verify	UNKNOWN STEP	﻿2026-11-04T18:04:37.9081500Z Current runner version: '2.338.2'
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9119745Z ##[group]Runner Image Provisioner
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9121365Z Hosted Compute Agent
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9122453Z Version: 20261028.624
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9123703Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9125592Z Build Date: 2026-10-28T21:51:42Z
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9127051Z Worker ID: {c379bdd1-fc64-4d6a-87fd-9981d1ef3ae2}
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9128454Z Region: westus
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9129491Z Cloud: Azure
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9130550Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9132887Z ##[group]Operating System
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9134543Z Ubuntu
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9135642Z 24.04.5
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9136602Z LTS
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9137662Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9138771Z ##[group]Runner Image
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9140003Z Image: ubuntu-24.04
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9141227Z Version: 20261101.360.1
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9143502Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261101.360/images/ubuntu/Ubuntu2404-Readme.md
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9146805Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261101.360
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9148668Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9150789Z ##[group]GITHUB_TOKEN Permissions
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9153870Z Contents: read
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9155917Z Metadata: read
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9157013Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9160159Z Secret source: Actions
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9161786Z Cache mode: write
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9163556Z Prepare workflow directory
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9675128Z Prepare all required actions
+verify	UNKNOWN STEP	2026-11-04T18:04:37.9736919Z Getting action download info
+verify	UNKNOWN STEP	2026-11-04T18:04:38.3075911Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+verify	UNKNOWN STEP	2026-11-04T18:04:38.4243596Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+verify	UNKNOWN STEP	2026-11-04T18:04:38.6268762Z Complete job name: verify
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7126610Z ##[group]Run actions/checkout@v4
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7127527Z with:
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7128060Z   repository: vuaquochuy-ops/nham-nhanh-giai-doan-1
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7131702Z   token: ***
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7132197Z   ssh-strict: true
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7132694Z   ssh-user: git
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7133196Z   persist-credentials: true
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7133742Z   clean: true
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7134482Z   sparse-checkout-cone-mode: true
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7135063Z   fetch-depth: 1
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7135554Z   fetch-tags: false
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7136050Z   show-progress: true
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7136551Z   lfs: false
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7136982Z   submodules: false
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7137443Z   set-safe-directory: true
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7137960Z   allow-unsafe-pr-checkout: false
+verify	UNKNOWN STEP	2026-11-04T18:04:38.7138791Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0552467Z Syncing repository: vuaquochuy-ops/nham-nhanh-giai-doan-1
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0556666Z ##[group]Getting Git version info
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0558774Z Working directory is '/home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1'
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0560990Z [command]/usr/bin/git version
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0639108Z git version 2.56.0
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0645830Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0692432Z Temporarily overriding HOME='/home/runner/work/_temp/52276028-d714-4cb6-b935-f9a42e80eeb4' before making global git config changes
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0695984Z Adding repository directory to the temporary git global config as a safe directory
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0730866Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0851298Z Deleting the contents of '/home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1'
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0854186Z ##[group]Initializing the repository
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0856035Z [command]/usr/bin/git init /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1
+verify	UNKNOWN STEP	2026-11-04T18:04:39.0975591Z hint: Using 'master' as the name for the initial branch. This default branch name
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2227648Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2229768Z hint: to use in all of your new repositories, which will suppress this warning,
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2235384Z hint: call:
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2236610Z hint:
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2238023Z hint: 	git config --global init.defaultBranch <name>
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2239622Z hint:
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2241264Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2245669Z hint: 'development'. The just-created branch can be renamed via this command:
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2247842Z hint:
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2249115Z hint: 	git branch -m <name>
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2250681Z hint:
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2252159Z hint: Disable this message with "git config set advice.defaultBranchName false"
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2255055Z Initialized empty Git repository in /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1/.git/
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2259323Z [command]/usr/bin/git remote add origin https://github.com/vuaquochuy-ops/nham-nhanh-giai-doan-1
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2263326Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2265389Z ##[group]Disabling automatic garbage collection
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2266918Z [command]/usr/bin/git config --local gc.auto 0
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2270156Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2271601Z ##[group]Setting up auth
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2273053Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2278131Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2283752Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2307328Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2585617Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2622626Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2883093Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2938732Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2940808Z ##[group]Fetching the repository
+verify	UNKNOWN STEP	2026-11-04T18:04:39.2952774Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e2948e22ce7c90bffea492bec768970efdea1d35:refs/remotes/origin/main
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6830153Z From https://github.com/vuaquochuy-ops/nham-nhanh-giai-doan-1
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6832946Z  * [new ref]         e2948e22ce7c90bffea492bec768970efdea1d35 -> origin/main
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6852811Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6853781Z ##[group]Determining the checkout info
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6855645Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6856473Z [command]/usr/bin/git sparse-checkout disable
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6922580Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6966493Z ##[group]Checking out the ref
+verify	UNKNOWN STEP	2026-11-04T18:04:40.6971666Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8509096Z Switched to a new branch 'main'
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8513728Z branch 'main' set up to track 'origin/main'.
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8527851Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8590343Z [command]/usr/bin/git log -1 --format=%H
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8628022Z e2948e22ce7c90bffea492bec768970efdea1d35
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8938335Z ##[group]Run actions/setup-node@v4
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8938735Z with:
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8938988Z   node-version: 22
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8939257Z   cache: npm
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8939649Z   cache-dependency-path: package-lock.json
+verify	UNKNOWN STEP	server/package-lock.json
+verify	UNKNOWN STEP	
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8940377Z   always-auth: false
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8940666Z   check-latest: false
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8943110Z   token: ***
+verify	UNKNOWN STEP	2026-11-04T18:04:40.8943373Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:41.0536544Z (node:2115) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+verify	UNKNOWN STEP	2026-11-04T18:04:41.0539950Z Found in cache @ /opt/hostedtoolcache/node/22.23.4/x64
+verify	UNKNOWN STEP	2026-11-04T18:04:41.0541782Z ##[group]Environment details
+verify	UNKNOWN STEP	2026-11-04T18:04:41.0550879Z (Use `node --trace-deprecation ...` to show where the warning was created)
+verify	UNKNOWN STEP	2026-11-04T18:04:41.6613281Z node: v22.23.4
+verify	UNKNOWN STEP	2026-11-04T18:04:41.6615071Z npm: 10.9.9
+verify	UNKNOWN STEP	2026-11-04T18:04:41.6626347Z yarn: 1.22.22
+verify	UNKNOWN STEP	2026-11-04T18:04:41.6627648Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:41.6644261Z [command]/opt/hostedtoolcache/node/22.23.4/x64/bin/npm config get cache
+verify	UNKNOWN STEP	2026-11-04T18:04:41.7866585Z /home/runner/.npm
+verify	UNKNOWN STEP	2026-11-04T18:04:42.0912404Z Cache hit for: node-cache-Linux-x64-npm-162f27597e64dcc3dbb561627a67d78bc12ee31c1dd0272a423399d4e8cda041
+verify	UNKNOWN STEP	2026-11-04T18:04:42.1061368Z (node:2115) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+verify	UNKNOWN STEP	2026-11-04T18:04:43.3779214Z Received 4194304 of 127701446 (3.3%), 4.0 MBs/sec
+verify	UNKNOWN STEP	2026-11-04T18:04:44.3457480Z Received 127701446 of 127701446 (100.0%), 61.9 MBs/sec
+verify	UNKNOWN STEP	2026-11-04T18:04:44.3458454Z Cache Size: ~122 MB (127701446 B)
+verify	UNKNOWN STEP	2026-11-04T18:04:44.3716489Z [command]/usr/bin/tar -xf /home/runner/work/_temp/4e3dca46-f517-4479-a2ab-1329c819f1e8/cache.tzst -P -C /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1 --use-compress-program unzstd
+verify	UNKNOWN STEP	2026-11-04T18:04:44.7093185Z Cache restored successfully
+verify	UNKNOWN STEP	2026-11-04T18:04:44.7153682Z Cache restored from key: node-cache-Linux-x64-npm-162f27597e64dcc3dbb561627a67d78bc12ee31c1dd0272a423399d4e8cda041
+verify	UNKNOWN STEP	2026-11-04T18:04:44.7391788Z ##[group]Run npm ci --no-audit --no-fund
+verify	UNKNOWN STEP	2026-11-04T18:04:44.7392217Z ^[[36;1mnpm ci --no-audit --no-fund^[[0m
+verify	UNKNOWN STEP	2026-11-04T18:04:44.7425882Z shell: /usr/bin/bash -e {0}
+verify	UNKNOWN STEP	2026-11-04T18:04:44.7426175Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:49.0104726Z npm warn deprecated uuid@7.0.3: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
+verify	UNKNOWN STEP	2026-11-04T18:04:55.4194689Z 
+verify	UNKNOWN STEP	2026-11-04T18:04:55.4205046Z added 516 packages in 11s
+verify	UNKNOWN STEP	2026-11-04T18:04:55.5448834Z ##[group]Run npm ci --no-audit --no-fund
+verify	UNKNOWN STEP	2026-11-04T18:04:55.5449403Z ^[[36;1mnpm ci --no-audit --no-fund^[[0m
+verify	UNKNOWN STEP	2026-11-04T18:04:55.5477131Z shell: /usr/bin/bash -e {0}
+verify	UNKNOWN STEP	2026-11-04T18:04:55.5477551Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:56.3483861Z 
+verify	UNKNOWN STEP	2026-11-04T18:04:56.3485118Z added 8 packages in 735ms
+verify	UNKNOWN STEP	2026-11-04T18:04:56.3705696Z ##[group]Run npx --yes expo-doctor
+verify	UNKNOWN STEP	2026-11-04T18:04:56.3706218Z ^[[36;1mnpx --yes expo-doctor^[[0m
+verify	UNKNOWN STEP	2026-11-04T18:04:56.3734847Z shell: /usr/bin/bash -e {0}
+verify	UNKNOWN STEP	2026-11-04T18:04:56.3735321Z ##[endgroup]
+verify	UNKNOWN STEP	2026-11-04T18:04:57.6426432Z Running 21 checks on your project...
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8645496Z 1 check failed, indicating possible issues with the project.
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8646503Z 20/21 checks passed. 1 checks failed. Possible issues detected:
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8647477Z Use the --verbose flag to see more details about passed checks.
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8654585Z 
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8666907Z ✖ Check that packages match versions required by installed Expo SDK
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8667716Z 
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8668300Z 🔧 Patch version mismatches
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8669031Z package       expected  found    
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8669802Z expo          ~57.0.31  57.0.30  
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8670546Z expo-sharing  ~57.0.24  57.0.23  
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8679390Z 
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8679964Z Changelogs:
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8687243Z - expo-sharing → https://github.com/expo/expo/blob/sdk-57/packages/expo-sharing/CHANGELOG.md
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8688186Z 
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8700569Z 2 packages out of date.
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8701187Z Advice:
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8702047Z Use 'npx expo install --check' to review and upgrade your dependencies.
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8704109Z To ignore specific packages, add them to "expo.install.exclude" in package.json. Learn more: https://expo.fyi/dependency-validation
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8711954Z 
+verify	UNKNOWN STEP	2026-11-04T18:05:01.8938233Z ##[error]Process completed with exit code 1.
+verify	UNKNOWN STEP	2026-11-04T18:05:01.9105199Z Post job cleanup.
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0096525Z [command]/usr/bin/git version
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0172228Z git version 2.56.0
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0243215Z Temporarily overriding HOME='/home/runner/work/_temp/d274a953-96ef-43ee-ac7b-cbf5d670b6c5' before making global git config changes
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0253141Z Adding repository directory to the temporary git global config as a safe directory
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0256222Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/nham-nhanh-giai-doan-1/nham-nhanh-giai-doan-1
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0335883Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0416161Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0856442Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0904748Z http.https://github.com/.extraheader
+verify	UNKNOWN STEP	2026-11-04T18:05:02.0906864Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+verify	UNKNOWN STEP	2026-11-04T18:05:02.1001811Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+verify	UNKNOWN STEP	2026-11-04T18:05:02.1385104Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+verify	UNKNOWN STEP	2026-11-04T18:05:02.1418691Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+verify	UNKNOWN STEP	2026-11-04T18:05:02.1895817Z Cleaning up orphan processes
+verify	UNKNOWN STEP	2026-11-04T18:05:02.2250867Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

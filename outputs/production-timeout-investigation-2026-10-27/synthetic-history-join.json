@@ -1,0 +1,63 @@
+{
+  "environment": {
+    "node": "v24.10.0",
+    "sqlite": "3.50.4",
+    "database": "synthetic in-memory; no production writes or player records"
+  },
+  "unrelated": 120000,
+  "own": 500,
+  "existingGuest": {
+    "original": {
+      "ms": 6158.922,
+      "count": 500,
+      "hash": "040a58c748b3c945311d782ef8616b950f145b5864bcb031a0deea2b590d59cb",
+      "plan": [
+        "CO-ROUTINE o",
+        "SEARCH versus_study_event_owners USING INDEX versus_study_event_owner (owner=?)",
+        "SEARCH e USING INDEX practice_research_owner (user_id=? AND occurred>? AND occurred<?)",
+        "SCAN o",
+        "USE TEMP B-TREE FOR LAST TERM OF ORDER BY"
+      ]
+    },
+    "boundedJoin": {
+      "ms": 0.613,
+      "count": 500,
+      "hash": "040a58c748b3c945311d782ef8616b950f145b5864bcb031a0deea2b590d59cb",
+      "plan": [
+        "CO-ROUTINE o",
+        "SEARCH versus_study_event_owners USING INDEX versus_study_event_owner (owner=?)",
+        "SCAN o",
+        "SEARCH e USING INDEX sqlite_autoindex_research_events_1 (event=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    }
+  },
+  "newGuest": {
+    "original": {
+      "ms": 20.429,
+      "count": 0,
+      "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "plan": [
+        "CO-ROUTINE o",
+        "SEARCH versus_study_event_owners USING INDEX versus_study_event_owner (owner=?)",
+        "SEARCH e USING INDEX practice_research_owner (user_id=? AND occurred>? AND occurred<?)",
+        "SCAN o",
+        "USE TEMP B-TREE FOR LAST TERM OF ORDER BY"
+      ]
+    },
+    "boundedJoin": {
+      "ms": 0.022,
+      "count": 0,
+      "hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "plan": [
+        "CO-ROUTINE o",
+        "SEARCH versus_study_event_owners USING INDEX versus_study_event_owner (owner=?)",
+        "SCAN o",
+        "SEARCH e USING INDEX sqlite_autoindex_research_events_1 (event=?)",
+        "USE TEMP B-TREE FOR ORDER BY"
+      ]
+    }
+  },
+  "sameRows": true,
+  "existingGuestSpeedup": 10047.2
+}

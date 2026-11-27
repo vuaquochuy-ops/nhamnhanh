@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "at": "2026-10-27T08:00:00Z",
+  "commit": "a99651e7d6d1fe2cbc2540ddb6431d215d039139",
+  "checks": [
+    {
+      "check": "github_status",
+      "vercel": "success",
+      "railway": "success",
+      "at_vn": "14:58:23"
+    },
+    {
+      "check": "railway_deployment",
+      "id": "d2bdb3ca-96c8-4e54-9eee-b9e981ce9502",
+      "status": "SUCCESS",
+      "updated_vn": "14:58:07",
+      "commitHash": "a99651e"
+    },
+    {
+      "check": "health",
+      "ok": true,
+      "environment": "production",
+      "database_ready": true,
+      "versusRules": "vs6",
+      "versusExperiment": null,
+      "rooms": 0,
+      "boot_backup": "nham-backup-20261027T075805414Z.sqlite.gz"
+    },
+    {
+      "check": "exact_web_bundle",
+      "bundle": "index-26f0ab2b634eebfea44922b71c4e83b2.js",
+      "sha256": "4886101c364633c817cacddaf83ae5e7af92c01742b232cb6f56e711f8fcbc7b",
+      "build_env": "EXPO_PUBLIC_SERVER_URL=wss://nham-nhanh-giai-doan-1-production.up.railway.app EXPO_PUBLIC_TRAINING_LIBRARY_ENABLED=1, --clear"
+    },
+    {
+      "check": "bundle_content",
+      "new_copy_present": [
+        "Phong độ",
+        "{0} vượt {1}!"
+      ],
+      "fixture_markers": 0
+    }
+  ],
+  "scope": "Không tạo phòng/trận hay tài khoản trên production; trình duyệt trong app bị từ chối mở trang production nên chưa QA giao diện live."
+}

@@ -1,0 +1,342 @@
+✖ exactly 10 new scopes; older 23 and 5 division scopes keep their identity (3.479541ms)
+✔ C3 gap, remainder and reached ten remain in separate stable slots (0.772917ms)
+✔ C4 goes backwards; zero gap is a real committed answer and does not disappear (0.299208ms)
+✔ near100 handles both adding and removing the adjustment without revealing the gap (0.340333ms)
+✔ scaling preserves halves and quarters before multiplying by100 or10 (1.61ms)
+✔ 75% derives a quarter before selecting three quarters of the same original whole (0.630875ms)
+✔ 20% keeps doubling first then dividing; original whole never becomes the doubled value (0.266916ms)
+✔ 400 source facts: model only reads accepted values, wrong input and reload preserve them (36.246834ms)
+✔ reduced support keeps identify tasks, compacts intermediates, direct hides and expand restores (0.755625ms)
+✖ old approvals are kept for unchanged scopes and require review for exactly batch2 (0.639084ms)
+✔ 32+2 initially shows just retained30; main2+2 is the only pending work (5.891333ms)
+✔ C2 target stays beside the memory card and current step; header is counter only (14.132833ms)
+✔ correct4 appears in the unit memory; only then main30+4 begins, no final placeholder (2.42925ms)
+✔ typing, mistakes and reload preserve the already accepted step without exposing later work (1.965541ms)
+✔ all42 C2 facts and ten practice levels retain one entry and the correct completed result (143.641ms)
+✔ compact never fabricates an unentered unit value; expand keeps accepted values (0.722875ms)
+✖ prep remains a complete example; only C2 approvals require the new renderer review (3.532833ms)
+Batch question models checked: 944
+✖ batch1 has exactly14additive and9product scopes, tracks other model families truthfully (3.159667ms)
+✔ C6 keeps59then99then100 in separate stable locations; only active destination advances (2.043834ms)
+✔ C2 preserves tens while only unit result is entered then merged (0.137042ms)
+✔ M4 uses the same operand order as main question and retains two products before merge (0.229458ms)
+✔ M4 given×1at level1 is not presented as a learner-completed operation (0.13675ms)
+✔ all batch questions match their decomposition and never reveal an unsubmitted intermediate (24.026167ms)
+✔ subtraction keeps minus operations and preserves large multi-part results (0.12775ms)
+✔ compact level keeps decomposition but only final answer is committed; direct hides model (0.242458ms)
+✔ preview uses introductory fact even if the saved page was in another question or exam (0.098291ms)
+✔ restore retains accepted slots and wrong input cannot change them (0.226834ms)
+✖ old approval is preserved but cannot approve a changed model implicitly (0.235542ms)
+✔ 83 independent scopes, source facts/d/timing and12pending contracts; no silently merged skills (23.902166ms)
+✔ Every compiled question actually solves through its dependency graph, including alternative division paths (68.822667ms)
+✔ C1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.764666ms)
+✔ C2 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.571ms)
+✔ C3 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.249125ms)
+✔ C4 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.0555ms)
+✔ C5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.433209ms)
+✔ C5a — learn, reduced practice, wrong/hint/reopen, exam and repair (0.446292ms)
+✔ C5b — learn, reduced practice, wrong/hint/reopen, exam and repair (0.567625ms)
+✔ C6 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.587333ms)
+✔ C7 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.065041ms)
+✔ C8 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.879875ms)
+✔ C9 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.551209ms)
+✔ C9a — learn, reduced practice, wrong/hint/reopen, exam and repair (0.42075ms)
+✔ C10 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.752459ms)
+✔ C11 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.589917ms)
+✔ C12-add — learn, reduced practice, wrong/hint/reopen, exam and repair (0.574291ms)
+✔ C12-chain — learn, reduced practice, wrong/hint/reopen, exam and repair (0.799083ms)
+✔ C13 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.887666ms)
+✔ C14 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.786375ms)
+✔ M1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.2035ms)
+✔ M2 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.207792ms)
+✔ M3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.609375ms)
+✔ M4 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.630833ms)
+✔ M4a — learn, reduced practice, wrong/hint/reopen, exam and repair (0.784084ms)
+✔ M5-25 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.907875ms)
+✔ M5-5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.453083ms)
+✔ M6 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.655958ms)
+✔ M7 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.691417ms)
+✔ M8 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.026458ms)
+✔ M9 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.132791ms)
+✔ M10 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.741167ms)
+✔ M11 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.861ms)
+✔ M12 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.669333ms)
+✔ D1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.214ms)
+✔ D2 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.228041ms)
+✔ D3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.803667ms)
+✔ D4 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.946333ms)
+✔ D4a — learn, reduced practice, wrong/hint/reopen, exam and repair (2.053583ms)
+✔ D5 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.778084ms)
+✔ D6 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.789375ms)
+✔ D7 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.735583ms)
+✔ P1-10 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.313083ms)
+✔ P1-50 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.31025ms)
+✔ P2-25 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.471083ms)
+✔ P2-75 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.6815ms)
+✔ P2-20 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.480958ms)
+✔ P4-5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.465375ms)
+✔ P4-15 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.698292ms)
+✔ P3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.503542ms)
+✔ P5 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.189709ms)
+✔ P6-up — learn, reduced practice, wrong/hint/reopen, exam and repair (0.743ms)
+✔ P6-down — learn, reduced practice, wrong/hint/reopen, exam and repair (0.730833ms)
+✔ P7 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.813417ms)
+✔ S1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.211209ms)
+✔ S3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.140625ms)
+✔ S5 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.207375ms)
+✔ SQ13-19 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.484125ms)
+✔ SQ20-29 — learn, reduced practice, wrong/hint/reopen, exam and repair (2.021459ms)
+✔ SQ30-39 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.541875ms)
+✔ SQ40-50 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.454083ms)
+✔ S9-square — learn, reduced practice, wrong/hint/reopen, exam and repair (1.292833ms)
+✔ ROOT6-12 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.217125ms)
+✔ ROOT13-19 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.34275ms)
+✔ ROOT20-25 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.179416ms)
+✔ ROOT26-35 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.352542ms)
+✔ ROOT36-50 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.356542ms)
+✔ S9-root — learn, reduced practice, wrong/hint/reopen, exam and repair (0.372292ms)
+✔ X1 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.384708ms)
+✔ X3 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.3825ms)
+✔ X4 — learn, reduced practice, wrong/hint/reopen, exam and repair (0.375708ms)
+✔ X2-add — learn, reduced practice, wrong/hint/reopen, exam and repair (0.76475ms)
+✔ X2-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (0.765917ms)
+✔ X5-add — learn, reduced practice, wrong/hint/reopen, exam and repair (0.746ms)
+✔ X5-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (0.836459ms)
+✔ X5a-add — learn, reduced practice, wrong/hint/reopen, exam and repair (1.308917ms)
+✔ X5a-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (1.02525ms)
+✔ X6-add — learn, reduced practice, wrong/hint/reopen, exam and repair (0.999083ms)
+✔ X6-sub — learn, reduced practice, wrong/hint/reopen, exam and repair (0.987417ms)
+✔ X7 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.522959ms)
+✔ X8-square-root — learn, reduced practice, wrong/hint/reopen, exam and repair (1.413375ms)
+✔ X8-root-square — learn, reduced practice, wrong/hint/reopen, exam and repair (1.315959ms)
+✔ X9 — learn, reduced practice, wrong/hint/reopen, exam and repair (1.080959ms)
+✔ T1-times25-root — learn, reduced practice, wrong/hint/reopen, exam and repair (1.703542ms)
+✔ T1-square-product — learn, reduced practice, wrong/hint/reopen, exam and repair (3.85975ms)
+✔ Pattern answers never appear in symbolic model before finding them (0.546417ms)
+✔ Two independent expression branches are both valid selections and replacement stays in expression (0.331334ms)
+✔ Free multiple implies its factor without a redundant division, compound hides remainder until answered (0.072709ms)
+✔ Last2start direct, reopen is local to question, fixed length ends and no duplicate next (0.07225ms)
+✔ Help/pause/timeout/equality are separate, first score immutable, restore interrupts timing, stale event ignored (0.408458ms)
+✔ serves existing static assets without a fallback (25.630792ms)
+✔ falls back to index.html for an unknown app route (1.873334ms)
+✔ does not turn missing API or write requests into the app shell (0.566917ms)
+✔ emits the files required by Sites packaging (6.573125ms)
+✔ clean8question round actually changes scaffolds at questions3/5/7 and finishes at8 (3.564833ms)
+✔ wrong answer or hint interrupts consecutive success and8questionsstill end on time (4.5565ms)
+✔ frequent assistance keeps support full but never extends a round past8questions (1.243458ms)
+✔ next round resumes saved level and streak, rotates questions and does not restart learning (1.316541ms)
+✔ level1allows learner chosen smaller round base and asks product rather than prescribing20 (0.4485ms)
+✔ level2requires only two portions of quotient and final, without entering intermediate quantities (0.176083ms)
+✔ opening full diagram after a partial compact answer preserves existing work and asks missing quantities (0.136792ms)
+✔ direct failure can reopen fully guided trials for the same question and never demotes stored level (0.392833ms)
+✔ dirty partial question cannot be abandoned and restarted to retain a clean streak (0.313625ms)
+✔ learning example and timed20question18pass exam are unchanged in length and qualification (1.599833ms)
+✔ demo review reaches all4levels without earning checkpoint or completion (0.602375ms)
+✔ legacy20question prototypes and C3 keep their contract (0.150292ms)
+✔ repeated next events after the last question cannot duplicate a completed round (0.508542ms)
+✔ guided learner selects180or360as amounts; both valid choices retain explicit divisions (3.941125ms)
+✔ free selection accepts240for648÷24then408,10,17,27 exactly as Huy expects (0.608959ms)
+✔ screenshot case keeps168visible and explicitly asks168÷24; wrong168does not erase prior work (0.194125ms)
+✔ eight clean questions only remove trial instructions; no automatic switch to hidden quantities or direct mode (0.593125ms)
+✔ direct mode requires explicit choice after eligibility; plain Next retains the complete calculation path (0.389333ms)
+✔ optional direct mode proves only real independent direct work and leaves exam completion separate (1.044334ms)
+✔ reopening direct returns to explicit amount-based calculations and remains supported next question (0.401708ms)
+✔ amount errors and overflow candidates keep completed trials and the total bar untouched (0.25125ms)
+✔ checkpoint resumes stable amount-based mode; old compact progress is conservatively mapped with no erased marks (1.707083ms)
+✔ summary direct option starts a fresh8question round only after explicit action and is idempotent in run state (0.701875ms)
+✔ exam explanation uses valid parts across the existing12–49quotient domain (0.214083ms)
+✔ bar example fills five locations without a separate next-step action (1.808083ms)
+✔ wrong amounts and group counts stay in their own location and preserve prior work (1.399625ms)
+✔ learner may choose another valid split; all downstream answers follow it (0.126417ms)
+✔ ready locations are selectable; unready and completed locations cannot be edited (0.118042ms)
+✔ support fades only after independent successes, not practice question index (0.491125ms)
+✔ help and wrong entries interrupt streak; hints do not grant independent completion (0.196166ms)
+✔ compact and direct versions keep same target and only require retained locations (0.14025ms)
+✔ expand a partial compact answer without losing it; resumed amount matches prior choice (0.159917ms)
+✔ direct question can reopen whole structure and still finish same question (0.120333ms)
+✔ reviewer level switches restart just current question and never count toward automatic fading (0.145791ms)
+✔ bar session restoration preserves entered locations, active location and progress (0.18475ms)
+✔ bar variant exam stays direct, timed, independent and has no diagram tasks (0.386958ms)
+✔ the picture begins as one total, then parts, then groups; no future layers required to read (2.481125ms)
+✔ typing and wrong answers never create parts or groups in the picture (0.174708ms)
+✔ another valid split still builds the same target answer and correct visual amounts (0.140209ms)
+✔ all twenty questions retain full support; the earlier three-success fading is suspended here (1.948417ms)
+✔ partial picture survives state restoration and the exam keeps the old direct timing rule (0.546042ms)
+✔ review always starts fresh and follows two full, two multiple, two compound, two optional and two direct questions (6.308583ms)
+✔ chosen540immediately includes factor20and never asks540÷27 (0.538375ms)
+✔ guided selection retains an already-known factor and proceeds to subtract then remaining division (0.370083ms)
+✔ compound stage hides only the subtraction entry and reveals108only after4has been worked out (0.545875ms)
+✔ smaller multiples are valid and every derived amount/factor follows the chosen number (0.170667ms)
+✔ wrong answers preserve accumulated picture, and help does not block the fixed review sequence (0.497ms)
+✔ question7can switch to direct only by choice; normal input keeps the diagram (0.154625ms)
+✔ explicit choice after question6opens direct for7and8; no promotion happens without that action (0.326458ms)
+✔ restore one support layer keeps the known multiple and returns the subtraction question (0.1555ms)
+✔ direct mode can reopen the complete calculation path in the same question (0.118333ms)
+✔ fresh review ignores old checkpoints while raw review reload keeps current work (0.175542ms)
+✔ review does not alter exam20questions18pass benchmark or grant exam pass by finishing practice (1.492959ms)
+✔ two appended questions always start direct even when the learner kept the diagram at7and8 (0.709084ms)
+✔ a saved completed8question review continues at9without repeating or dropping previous answers (0.871625ms)
+✔ M4 — complete example, gradual10, direct9–10, reopens help (63.20875ms)
+✔ M4 — opt-in direct7, reset and isolated persistence (0.221416ms)
+✔ M4 — exam18pass, assisted/slow/timeout/pause, repair immutable (40.994459ms)
+✔ M4 — all31 questions preserve source and arithmetic, no training/exam repeats (0.10975ms)
+✔ X2-add — complete example, gradual10, direct9–10, reopens help (48.684708ms)
+✔ X2-add — opt-in direct7, reset and isolated persistence (0.108875ms)
+✔ X2-add — exam18pass, assisted/slow/timeout/pause, repair immutable (6.714334ms)
+✔ X2-add — all31 questions preserve source and arithmetic, no training/exam repeats (0.107167ms)
+✔ X2-sub — complete example, gradual10, direct9–10, reopens help (8.897ms)
+✔ X2-sub — opt-in direct7, reset and isolated persistence (0.237792ms)
+✔ X2-sub — exam18pass, assisted/slow/timeout/pause, repair immutable (4.959417ms)
+✔ X2-sub — all31 questions preserve source and arithmetic, no training/exam repeats (0.057ms)
+✔ X2 must select actual multiplication; keeps known values on repair (0.204458ms)
+✔ No hint text from previous task leaks final or obscures wrong input (0.054083ms)
+SSR states: 437
+✔ guided pilot examples and practice bank are bracketed by exactly 10/20/30 groups (0.404959ms)
+✔ start is a specified multiply-by-10 calculation, not an unexplained open search for360 (0.892709ms)
+✔ three correct trial products remain scratch work until the learner chooses a portion (1.411416ms)
+✔ picking20commits its known product and group count; no redundant request for20later (0.571584ms)
+✔ 30overshoots;10is acknowledged valid but does not meet the explicit maximum-choice task (0.32775ms)
+✔ wrong products and retries preserve earlier trial results without putting them on the bar (0.212917ms)
+✔ stale or repeated choice clicks cannot answer the next arithmetic question (0.28725ms)
+✔ guided practice completes20target questions with support, first-answer errors and hints (2.898333ms)
+✔ partial trials restore; legacy growing sessions retain the earlier sequence (0.576ms)
+✔ D6 first practice roadmap matches teaching without revealing future answers (1.180084ms)
+✔ D6 roadmap uses lower chosen base and retains the calculated trials (0.895917ms)
+✔ wrong input stays only in active row; trial products and chosen base remain (0.153ms)
+✔ C3 middle and late levels do not reveal unreached round or split in roadmap (0.134916ms)
+✔ example D6 keeps all taught multiples as rows, no unentered results (0.074958ms)
+✔ exam has no guided worksheet or disclosure of its steps (0.40625ms)
+✔ D6 later practice hides trials but keeps the same base question and no inequalities (0.094375ms)
+✔ banks and regenerated exams match source domains and avoid teaching exposure (12.915084ms)
+✔ guided examples retain correct parts while repairing errors (0.802833ms)
+✔ both full20question practice journeys with wrong/hint branches (2.500584ms)
+✔ C3 fades guidance and requests round/gap decisions (0.279583ms)
+✔ D6 rejects oversized/nonround base but accepts and follows lower valid base (0.421792ms)
+✔ D6 guided base10keeps valid14remaining groups (1.033042ms)
+✔ strict benchmarks use existing d and equality is slow (0.376834ms)
+✔ 18/20pass and17/20fail for both courses (1.113792ms)
+✔ repair never edits first recorded answer or duplicates row (0.324416ms)
+✔ help, pause and timeout distinct; no timer before ready and no duplicate answer (0.454458ms)
+✔ restore preserves progress and invalidates interrupted exam timing (0.5855ms)
+✔ demo never persists pass; failed replay preserves earned pass (0.56ms)
+✔ multi-digit input requires explicit submission; passed step cannot be overwritten (0.076792ms)
+✔ D6 learning and first six practice questions share the same decisions and gradual fade (0.367625ms)
+✔ D6 trial feedback connects multiplication to under/over total and repairs in place (0.092667ms)
+✔ saved older D6 attempts retain active step, answers and completion; new starts get trials (0.132416ms)
+ℹ tests 223
+ℹ suites 0
+ℹ pass 218
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 500.128875
+
+✖ failing tests:
+
+test at tests/library-batch-two.test.mjs:11:1
+✖ exactly 10 new scopes; older 23 and 5 division scopes keep their identity (3.479541ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 45
+  
+      at TestContext.<anonymous> (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/tests/library-batch-two.test.mjs:14:9)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 45,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/library-batch-two.test.mjs:77:1
+✖ old approvals are kept for unchanged scopes and require review for exactly batch2 (0.639084ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'reviewing'
+  - 'approved'
+  
+      at TestContext.<anonymous> (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/tests/library-batch-two.test.mjs:79:97)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'reviewing',
+    expected: 'approved',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/library-c2-progressive.cjs:43:1
+✖ prep remains a complete example; only C2 approvals require the new renderer review (3.532833ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'reviewing'
+  - 'approved'
+  
+      at TestContext.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/tests/library-c2-progressive.cjs:46:147)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'reviewing',
+    expected: 'approved',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/library-visual-models.test.mjs:5:1
+✖ batch1 has exactly14additive and9product scopes, tracks other model families truthfully (3.159667ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 23
+  
+      at TestContext.<anonymous> (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/tests/library-visual-models.test.mjs:5:231)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.start (node:internal/test_runner/test:1003:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 23,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests/library-visual-models.test.mjs:29:1
+✖ old approval is preserved but cannot approve a changed model implicitly (0.235542ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'reviewing'
+  - 'approved'
+  
+      at TestContext.<anonymous> (file:///Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/practice-four-prototype-2026-10-24/tests/library-visual-models.test.mjs:29:195)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'reviewing',
+    expected: 'approved',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,3090 @@
+{
+  "policy": "practice-operation-v1",
+  "at": "2026-10-23T16:23:50.168Z",
+  "sourceSkills": 65,
+  "skills": 60,
+  "methods": 74,
+  "stages": 226,
+  "skillsReadyFromFirst": 60,
+  "skillsReadyDirect": 60,
+  "methodsReadyFromFirst": 74,
+  "methodsReadyDirect": 74,
+  "entriesReady": 226,
+  "rows": [
+    {
+      "members": [
+        "C1"
+      ],
+      "skill": "C1",
+      "title": "1 chữ số + 1 chữ số",
+      "method": "main",
+      "methodTitle": "Nhận ra và tự làm",
+      "targetPool": 28,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 1872,
+          "maxTargetMs": 1872,
+          "representativePool": 28
+        }
+      ]
+    },
+    {
+      "members": [
+        "C2"
+      ],
+      "skill": "C2",
+      "title": "2 chữ số + 1 chữ số, không nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 252,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2340,
+          "maxTargetMs": 2340,
+          "representativePool": 252
+        }
+      ]
+    },
+    {
+      "members": [
+        "C3"
+      ],
+      "skill": "C3",
+      "title": "2 chữ số + 1 chữ số, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 387,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "bridge",
+          "title": "Cộng đến chục gần nhất",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2246.4,
+          "maxTargetMs": 2246.4,
+          "representativePool": 72
+        },
+        {
+          "stage": "remainder",
+          "title": "Cộng phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 1965.6,
+          "maxTargetMs": 1965.6,
+          "representativePool": 72
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2808,
+          "maxTargetMs": 2808,
+          "representativePool": 387
+        }
+      ]
+    },
+    {
+      "members": [
+        "C4"
+      ],
+      "skill": "C4",
+      "title": "2 chữ số − 1 chữ số, có mượn",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 395,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "bridge",
+          "title": "Trừ phần đơn vị trước",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2148,
+          "maxTargetMs": 2148,
+          "representativePool": 63
+        },
+        {
+          "stage": "remainder",
+          "title": "Trừ phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2472,
+          "maxTargetMs": 2472,
+          "representativePool": 72
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3120,
+          "maxTargetMs": 3120,
+          "representativePool": 395
+        }
+      ]
+    },
+    {
+      "members": [
+        "C5"
+      ],
+      "skill": "C5",
+      "title": "2 chữ số + 2 chữ số, không nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 655,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2466,
+          "maxTargetMs": 2466,
+          "representativePool": 266
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2466,
+          "maxTargetMs": 2466,
+          "representativePool": 250
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3432,
+          "maxTargetMs": 3432,
+          "representativePool": 655
+        }
+      ]
+    },
+    {
+      "members": [
+        "C5a"
+      ],
+      "skill": "C5a",
+      "title": "2 chữ số − 2 chữ số, không mượn",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2700,
+          "maxTargetMs": 2700,
+          "representativePool": 274
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2700,
+          "maxTargetMs": 2700,
+          "representativePool": 287
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3900,
+          "maxTargetMs": 3900,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C5b"
+      ],
+      "skill": "C5b",
+      "title": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 344,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2647.2,
+          "maxTargetMs": 2647.2,
+          "representativePool": 108
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3220.7999999999997,
+          "maxTargetMs": 3220.7999999999997,
+          "representativePool": 231
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4368,
+          "maxTargetMs": 4368,
+          "representativePool": 344
+        }
+      ]
+    },
+    {
+      "members": [
+        "C6"
+      ],
+      "skill": "C6",
+      "title": "2 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3090,
+          "maxTargetMs": 3090,
+          "representativePool": 527
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3090,
+          "maxTargetMs": 3090,
+          "representativePool": 434
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C7"
+      ],
+      "skill": "C7",
+      "title": "2 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2896.7999999999997,
+          "maxTargetMs": 2896.7999999999997,
+          "representativePool": 260
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3595.2,
+          "maxTargetMs": 3595.2,
+          "representativePool": 288
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4992,
+          "maxTargetMs": 4992,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C8"
+      ],
+      "skill": "C8",
+      "title": "3 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3870,
+          "maxTargetMs": 3870,
+          "representativePool": 736
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3870,
+          "maxTargetMs": 3870,
+          "representativePool": 673
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6240,
+          "maxTargetMs": 6240,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C9"
+      ],
+      "skill": "C9",
+      "title": "3 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4026,
+          "maxTargetMs": 4026,
+          "representativePool": 698
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4026,
+          "maxTargetMs": 4026,
+          "representativePool": 677
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6552,
+          "maxTargetMs": 6552,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C9a"
+      ],
+      "skill": "C9a",
+      "title": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4260,
+          "maxTargetMs": 4260,
+          "representativePool": 708
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4260,
+          "maxTargetMs": 4260,
+          "representativePool": 673
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7020,
+          "maxTargetMs": 7020,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C10"
+      ],
+      "skill": "C10",
+      "title": "3 chữ số + 3 chữ số, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-2",
+          "title": "Tính phần trăm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3600,
+          "maxTargetMs": 4650,
+          "representativePool": 733
+        },
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3600,
+          "maxTargetMs": 3600,
+          "representativePool": 670
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3600,
+          "maxTargetMs": 4650,
+          "representativePool": 688
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7800,
+          "maxTargetMs": 7800,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C11"
+      ],
+      "skill": "C11",
+      "title": "3 chữ số − 3 chữ số, có mượn",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-2",
+          "title": "Tính phần trăm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3270,
+          "maxTargetMs": 4332,
+          "representativePool": 618
+        },
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4155,
+          "maxTargetMs": 4155,
+          "representativePool": 613
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4155,
+          "maxTargetMs": 5748,
+          "representativePool": 619
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 8580,
+          "maxTargetMs": 8580,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C12"
+      ],
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "−(+(n,n),n)",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 386,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5820,
+          "maxTargetMs": 5820,
+          "representativePool": 386
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5820,
+          "maxTargetMs": 5820,
+          "representativePool": 386
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 10140,
+          "maxTargetMs": 10140,
+          "representativePool": 386
+        }
+      ]
+    },
+    {
+      "members": [
+        "C12"
+      ],
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 382,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-2",
+          "title": "Tính phần trăm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4380,
+          "maxTargetMs": 5820,
+          "representativePool": 382
+        },
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4380,
+          "maxTargetMs": 4380,
+          "representativePool": 342
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4380,
+          "maxTargetMs": 5820,
+          "representativePool": 381
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 10140,
+          "maxTargetMs": 10140,
+          "representativePool": 382
+        }
+      ]
+    },
+    {
+      "members": [
+        "C13"
+      ],
+      "skill": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-3",
+          "title": "Tính phần nghìn",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4050,
+          "maxTargetMs": 6600,
+          "representativePool": 753
+        },
+        {
+          "stage": "place-2",
+          "title": "Tính phần trăm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4050,
+          "maxTargetMs": 4900.2,
+          "representativePool": 676
+        },
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4050,
+          "maxTargetMs": 4900.2,
+          "representativePool": 684
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4050,
+          "maxTargetMs": 6600,
+          "representativePool": 757
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 11700,
+          "maxTargetMs": 11700,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "C14"
+      ],
+      "skill": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "place-3",
+          "title": "Tính phần nghìn",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3496.2,
+          "maxTargetMs": 5892,
+          "representativePool": 751
+        },
+        {
+          "stage": "place-2",
+          "title": "Tính phần trăm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4494.599999999999,
+          "maxTargetMs": 5617.8,
+          "representativePool": 694
+        },
+        {
+          "stage": "place-1",
+          "title": "Tính phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4494.599999999999,
+          "maxTargetMs": 5617.8,
+          "representativePool": 680
+        },
+        {
+          "stage": "place-0",
+          "title": "Tính phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4494.599999999999,
+          "maxTargetMs": 8088,
+          "representativePool": 752
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 12480,
+          "maxTargetMs": 12480,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "M1"
+      ],
+      "skill": "M1",
+      "title": "Bảng nhân 2–5",
+      "method": "main",
+      "methodTitle": "Nhận ra và tự làm",
+      "targetPool": 26,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 1872,
+          "maxTargetMs": 1872,
+          "representativePool": 26
+        }
+      ]
+    },
+    {
+      "members": [
+        "M2"
+      ],
+      "skill": "M2",
+      "title": "Bảng nhân 6–9",
+      "method": "main",
+      "methodTitle": "Nhận ra và tự làm",
+      "targetPool": 22,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2496,
+          "maxTargetMs": 2496,
+          "representativePool": 22
+        }
+      ]
+    },
+    {
+      "members": [
+        "M3"
+      ],
+      "skill": "M3",
+      "title": "2 chữ số × 1 chữ số, không nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 29,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3432,
+          "maxTargetMs": 3432,
+          "representativePool": 29
+        }
+      ]
+    },
+    {
+      "members": [
+        "M4"
+      ],
+      "skill": "M4",
+      "title": "Nhân 11",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 79,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "times10",
+          "title": "Nhân với 10",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2100,
+          "maxTargetMs": 2100,
+          "representativePool": 79
+        },
+        {
+          "stage": "add-original",
+          "title": "Cộng thêm số ban đầu",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3300,
+          "maxTargetMs": 3300,
+          "representativePool": 79
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3900,
+          "maxTargetMs": 3900,
+          "representativePool": 79
+        }
+      ]
+    },
+    {
+      "members": [
+        "M4a"
+      ],
+      "skill": "M4a",
+      "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 39,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4368,
+          "maxTargetMs": 4368,
+          "representativePool": 39
+        }
+      ]
+    },
+    {
+      "members": [
+        "M5"
+      ],
+      "skill": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "method": "times5",
+      "methodTitle": "Nhân 5 bằng chia 2 rồi nhân 10",
+      "targetPool": 448,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "halve",
+          "title": "Chia đôi",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3885,
+          "maxTargetMs": 3885,
+          "representativePool": 448
+        },
+        {
+          "stage": "shift",
+          "title": "Nhân với số tròn",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2295,
+          "maxTargetMs": 2295,
+          "representativePool": 448
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 448
+        }
+      ]
+    },
+    {
+      "members": [
+        "M5"
+      ],
+      "skill": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "method": "times25",
+      "methodTitle": "Nhân 25 bằng chia 4 rồi nhân 100",
+      "targetPool": 22,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "quarter",
+          "title": "Chia cho 4",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4225.8,
+          "maxTargetMs": 4225.8,
+          "representativePool": 22
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 22
+        }
+      ]
+    },
+    {
+      "members": [
+        "M6"
+      ],
+      "skill": "M6",
+      "title": "2 chữ số × 1 chữ số, có nhớ",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 477,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "product-1",
+          "title": "Nhân phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2809.7999999999997,
+          "maxTargetMs": 2809.7999999999997,
+          "representativePool": 63
+        },
+        {
+          "stage": "product-0",
+          "title": "Nhân phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2373,
+          "maxTargetMs": 2373,
+          "representativePool": 32
+        },
+        {
+          "stage": "sum-1",
+          "title": "Cộng các tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2809.7999999999997,
+          "maxTargetMs": 2809.7999999999997,
+          "representativePool": 415
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4992,
+          "maxTargetMs": 4992,
+          "representativePool": 477
+        }
+      ]
+    },
+    {
+      "members": [
+        "M7"
+      ],
+      "skill": "M7",
+      "title": "12–19 × 12–19",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 36,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "product-0",
+          "title": "Nhân phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3865.7999999999997,
+          "maxTargetMs": 3865.7999999999997,
+          "representativePool": 36
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7020,
+          "maxTargetMs": 7020,
+          "representativePool": 36
+        }
+      ]
+    },
+    {
+      "members": [
+        "M8"
+      ],
+      "skill": "M8",
+      "title": "Số gần 100",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 171,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "gap",
+          "title": "Tính phần chênh so với 100",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4200,
+          "maxTargetMs": 4200,
+          "representativePool": 110
+        },
+        {
+          "stage": "combine",
+          "title": "Ghép phần chênh",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4200,
+          "maxTargetMs": 6225,
+          "representativePool": 171
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7800,
+          "maxTargetMs": 7800,
+          "representativePool": 171
+        }
+      ]
+    },
+    {
+      "members": [
+        "M9"
+      ],
+      "skill": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "product-2",
+          "title": "Nhân phần trăm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3017.4,
+          "maxTargetMs": 5040,
+          "representativePool": 63
+        },
+        {
+          "stage": "product-1",
+          "title": "Nhân phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3017.4,
+          "maxTargetMs": 3859.7999999999997,
+          "representativePool": 63
+        },
+        {
+          "stage": "product-0",
+          "title": "Nhân phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2511.6,
+          "maxTargetMs": 3270,
+          "representativePool": 35
+        },
+        {
+          "stage": "sum-1",
+          "title": "Cộng các tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3017.4,
+          "maxTargetMs": 5040,
+          "representativePool": 453
+        },
+        {
+          "stage": "sum-2",
+          "title": "Cộng các tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3017.4,
+          "maxTargetMs": 3270,
+          "representativePool": 615
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 8580,
+          "maxTargetMs": 8580,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "M10"
+      ],
+      "skill": "M10",
+      "title": "2 chữ số × 2 chữ số tổng quát",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "product-1",
+          "title": "Nhân phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4639.8,
+          "maxTargetMs": 6210,
+          "representativePool": 374
+        },
+        {
+          "stage": "product-0",
+          "title": "Nhân phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4639.8,
+          "maxTargetMs": 4639.8,
+          "representativePool": 403
+        },
+        {
+          "stage": "sum-1",
+          "title": "Cộng các tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4639.8,
+          "maxTargetMs": 6210,
+          "representativePool": 753
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 10920,
+          "maxTargetMs": 10920,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "M11"
+      ],
+      "skill": "M11",
+      "title": "2 chữ số lớn × 2 chữ số lớn",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "product-1",
+          "title": "Nhân phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5160,
+          "maxTargetMs": 6990,
+          "representativePool": 198
+        },
+        {
+          "stage": "product-0",
+          "title": "Nhân phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5160,
+          "maxTargetMs": 5160,
+          "representativePool": 304
+        },
+        {
+          "stage": "sum-1",
+          "title": "Cộng các tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5160,
+          "maxTargetMs": 6990,
+          "representativePool": 759
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 12480,
+          "maxTargetMs": 12480,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "M12"
+      ],
+      "skill": "M12",
+      "title": "3 chữ số × 2 chữ số",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "product-1",
+          "title": "Nhân phần chục",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6720,
+          "maxTargetMs": 9330,
+          "representativePool": 645
+        },
+        {
+          "stage": "product-0",
+          "title": "Nhân phần đơn vị",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6720,
+          "maxTargetMs": 6720,
+          "representativePool": 598
+        },
+        {
+          "stage": "sum-1",
+          "title": "Cộng các tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6720,
+          "maxTargetMs": 9330,
+          "representativePool": 699
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 17160,
+          "maxTargetMs": 17160,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "D1"
+      ],
+      "skill": "D1",
+      "title": "Chia hết cho 2–5",
+      "method": "main",
+      "methodTitle": "Nhận ra và tự làm",
+      "targetPool": 28,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2340,
+          "maxTargetMs": 2340,
+          "representativePool": 28
+        }
+      ]
+    },
+    {
+      "members": [
+        "D2"
+      ],
+      "skill": "D2",
+      "title": "Chia hết bảng 6–9",
+      "method": "main",
+      "methodTitle": "Nhận ra và tự làm",
+      "targetPool": 28,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3120,
+          "maxTargetMs": 3120,
+          "representativePool": 28
+        }
+      ]
+    },
+    {
+      "members": [
+        "D3"
+      ],
+      "skill": "D3",
+      "title": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 453,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "quotient",
+          "title": "Tìm thương nguyên",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2560.2,
+          "maxTargetMs": 2560.2,
+          "representativePool": 453
+        },
+        {
+          "stage": "multiple",
+          "title": "Tính phần đã chia hết",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2560.2,
+          "maxTargetMs": 2560.2,
+          "representativePool": 91
+        },
+        {
+          "stage": "remainder",
+          "title": "Tính số dư",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2560.2,
+          "maxTargetMs": 2560.2,
+          "representativePool": 271
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 453
+        }
+      ]
+    },
+    {
+      "members": [
+        "D4"
+      ],
+      "skill": "D4",
+      "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 84,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "estimate",
+          "title": "Tìm phần chục của thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2348.4,
+          "maxTargetMs": 2348.4,
+          "representativePool": 84
+        },
+        {
+          "stage": "left",
+          "title": "Tính phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2348.4,
+          "maxTargetMs": 2348.4,
+          "representativePool": 80
+        },
+        {
+          "stage": "units",
+          "title": "Chia phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2348.4,
+          "maxTargetMs": 2348.4,
+          "representativePool": 48
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5460,
+          "maxTargetMs": 5460,
+          "representativePool": 84
+        }
+      ]
+    },
+    {
+      "members": [
+        "D4a"
+      ],
+      "skill": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 200,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "estimate",
+          "title": "Tìm phần chục của thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2682.6,
+          "maxTargetMs": 2682.6,
+          "representativePool": 200
+        },
+        {
+          "stage": "multiple",
+          "title": "Nhân lại phần thương đã tìm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2682.6,
+          "maxTargetMs": 2682.6,
+          "representativePool": 25
+        },
+        {
+          "stage": "left",
+          "title": "Tính phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2682.6,
+          "maxTargetMs": 2682.6,
+          "representativePool": 187
+        },
+        {
+          "stage": "units",
+          "title": "Chia phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2682.6,
+          "maxTargetMs": 2682.6,
+          "representativePool": 40
+        },
+        {
+          "stage": "combine",
+          "title": "Ghép thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2288.4,
+          "maxTargetMs": 2288.4,
+          "representativePool": 40
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7020,
+          "maxTargetMs": 7020,
+          "representativePool": 200
+        }
+      ]
+    },
+    {
+      "members": [
+        "D5"
+      ],
+      "skill": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "estimate",
+          "title": "Tìm phần chục của thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2850,
+          "maxTargetMs": 2850,
+          "representativePool": 699
+        },
+        {
+          "stage": "multiple",
+          "title": "Nhân lại phần thương đã tìm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2850,
+          "maxTargetMs": 2850,
+          "representativePool": 119
+        },
+        {
+          "stage": "left",
+          "title": "Tính phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2850,
+          "maxTargetMs": 2850,
+          "representativePool": 615
+        },
+        {
+          "stage": "units",
+          "title": "Chia phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2850,
+          "maxTargetMs": 2850,
+          "representativePool": 63
+        },
+        {
+          "stage": "combine",
+          "title": "Ghép thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2400,
+          "maxTargetMs": 2400,
+          "representativePool": 241
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7800,
+          "maxTargetMs": 7800,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "D6"
+      ],
+      "skill": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 640,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "estimate",
+          "title": "Tìm phần chục của thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3518.4,
+          "maxTargetMs": 3518.4,
+          "representativePool": 588
+        },
+        {
+          "stage": "multiple",
+          "title": "Nhân lại phần thương đã tìm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3518.4,
+          "maxTargetMs": 3518.4,
+          "representativePool": 71
+        },
+        {
+          "stage": "left",
+          "title": "Tính phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3518.4,
+          "maxTargetMs": 3518.4,
+          "representativePool": 543
+        },
+        {
+          "stage": "units",
+          "title": "Chia phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3518.4,
+          "maxTargetMs": 3518.4,
+          "representativePool": 171
+        },
+        {
+          "stage": "combine",
+          "title": "Ghép thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2845.7999999999997,
+          "maxTargetMs": 2845.7999999999997,
+          "representativePool": 35
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 10920,
+          "maxTargetMs": 10920,
+          "representativePool": 640
+        }
+      ]
+    },
+    {
+      "members": [
+        "D7"
+      ],
+      "skill": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "methodTitle": "Chia số tròn",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "estimate",
+          "title": "Tìm phần chục của thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4187.4,
+          "maxTargetMs": 4187.4,
+          "representativePool": 690
+        },
+        {
+          "stage": "multiple",
+          "title": "Nhân lại phần thương đã tìm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4187.4,
+          "maxTargetMs": 4187.4,
+          "representativePool": 163
+        },
+        {
+          "stage": "left",
+          "title": "Tính phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4187.4,
+          "maxTargetMs": 4187.4,
+          "representativePool": 664
+        },
+        {
+          "stage": "units",
+          "title": "Chia phần còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4187.4,
+          "maxTargetMs": 4187.4,
+          "representativePool": 290
+        },
+        {
+          "stage": "combine",
+          "title": "Ghép thương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3291.6,
+          "maxTargetMs": 3291.6,
+          "representativePool": 50
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 14040,
+          "maxTargetMs": 14040,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "P1"
+      ],
+      "skill": "P1",
+      "title": "10%, 50% của số tròn",
+      "method": "percent-10",
+      "methodTitle": "Nhẩm 10%",
+      "targetPool": 97,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3120,
+          "maxTargetMs": 3120,
+          "representativePool": 97
+        }
+      ]
+    },
+    {
+      "members": [
+        "P1"
+      ],
+      "skill": "P1",
+      "title": "10%, 50% của số tròn",
+      "method": "percent-50",
+      "methodTitle": "Nhẩm 50%",
+      "targetPool": 241,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3120,
+          "maxTargetMs": 3120,
+          "representativePool": 241
+        }
+      ]
+    },
+    {
+      "members": [
+        "P2"
+      ],
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-75",
+      "methodTitle": "Nhẩm 75%",
+      "targetPool": 96,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "half",
+          "title": "Chia đôi",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2560.2,
+          "maxTargetMs": 2560.2,
+          "representativePool": 96
+        },
+        {
+          "stage": "quarter",
+          "title": "Chia đôi để được một phần tư",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2560.2,
+          "maxTargetMs": 2560.2,
+          "representativePool": 96
+        },
+        {
+          "stage": "three",
+          "title": "Lấy ba phần tư",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2560.2,
+          "maxTargetMs": 2560.2,
+          "representativePool": 96
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 96
+        }
+      ]
+    },
+    {
+      "members": [
+        "P2"
+      ],
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-25",
+      "methodTitle": "Nhẩm 25%",
+      "targetPool": 96,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "half",
+          "title": "Chia đôi",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3090,
+          "maxTargetMs": 3090,
+          "representativePool": 96
+        },
+        {
+          "stage": "quarter",
+          "title": "Chia đôi để được một phần tư",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3090,
+          "maxTargetMs": 3090,
+          "representativePool": 96
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 96
+        }
+      ]
+    },
+    {
+      "members": [
+        "P2"
+      ],
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-20",
+      "methodTitle": "Nhẩm 20%",
+      "targetPool": 77,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "double",
+          "title": "Nhân đôi",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3885,
+          "maxTargetMs": 3885,
+          "representativePool": 77
+        },
+        {
+          "stage": "shift",
+          "title": "Chia cho 10",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2295,
+          "maxTargetMs": 2295,
+          "representativePool": 77
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 77
+        }
+      ]
+    },
+    {
+      "members": [
+        "P3"
+      ],
+      "skill": "P3",
+      "title": "Phân số của một số",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 245,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "unit",
+          "title": "Tìm một phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3480,
+          "maxTargetMs": 3480,
+          "representativePool": 147
+        },
+        {
+          "stage": "scale",
+          "title": "Lấy đủ số phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3480,
+          "maxTargetMs": 3480,
+          "representativePool": 147
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5460,
+          "maxTargetMs": 5460,
+          "representativePool": 245
+        }
+      ]
+    },
+    {
+      "members": [
+        "P4"
+      ],
+      "skill": "P4",
+      "title": "5%, 15%",
+      "method": "percent-15",
+      "methodTitle": "Nhẩm 15%",
+      "targetPool": 24,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "ten",
+          "title": "Tìm 10%",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2177.4,
+          "maxTargetMs": 2177.4,
+          "representativePool": 24
+        },
+        {
+          "stage": "five",
+          "title": "Chia đôi để tìm 5%",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3531.6,
+          "maxTargetMs": 3531.6,
+          "representativePool": 24
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6240,
+          "maxTargetMs": 6240,
+          "representativePool": 24
+        }
+      ]
+    },
+    {
+      "members": [
+        "P4"
+      ],
+      "skill": "P4",
+      "title": "5%, 15%",
+      "method": "percent-5",
+      "methodTitle": "Nhẩm 5%",
+      "targetPool": 24,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "ten",
+          "title": "Tìm 10%",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2685,
+          "maxTargetMs": 2685,
+          "representativePool": 24
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6240,
+          "maxTargetMs": 6240,
+          "representativePool": 24
+        }
+      ]
+    },
+    {
+      "members": [
+        "P5"
+      ],
+      "skill": "P5",
+      "title": "x% tuỳ ý",
+      "method": "percent-general",
+      "methodTitle": "Tính từ một phần 5%",
+      "targetPool": 476,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "five",
+          "title": "Tìm 5%",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5430,
+          "maxTargetMs": 5430,
+          "representativePool": 28
+        },
+        {
+          "stage": "scale",
+          "title": "Lấy đủ số phần 5%",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5430,
+          "maxTargetMs": 5430,
+          "representativePool": 340
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 9360,
+          "maxTargetMs": 9360,
+          "representativePool": 476
+        }
+      ]
+    },
+    {
+      "members": [
+        "P6"
+      ],
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-giảm",
+      "methodTitle": "Tính phần trăm rồi giảm",
+      "targetPool": 196,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "five",
+          "title": "Tìm 5%",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4120.2,
+          "maxTargetMs": 4120.2,
+          "representativePool": 28
+        },
+        {
+          "stage": "scale",
+          "title": "Tìm phần tăng hoặc giảm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4120.2,
+          "maxTargetMs": 4120.2,
+          "representativePool": 181
+        },
+        {
+          "stage": "combine",
+          "title": "Tính giá trị mới",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4120.2,
+          "maxTargetMs": 4120.2,
+          "representativePool": 196
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 9360,
+          "maxTargetMs": 9360,
+          "representativePool": 196
+        }
+      ]
+    },
+    {
+      "members": [
+        "P6"
+      ],
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-tăng",
+      "methodTitle": "Tính phần trăm rồi tăng",
+      "targetPool": 196,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "five",
+          "title": "Tìm 5%",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4120.2,
+          "maxTargetMs": 4120.2,
+          "representativePool": 28
+        },
+        {
+          "stage": "scale",
+          "title": "Tìm phần tăng hoặc giảm",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4120.2,
+          "maxTargetMs": 4120.2,
+          "representativePool": 181
+        },
+        {
+          "stage": "combine",
+          "title": "Tính giá trị mới",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4120.2,
+          "maxTargetMs": 4120.2,
+          "representativePool": 196
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 9360,
+          "maxTargetMs": 9360,
+          "representativePool": 196
+        }
+      ]
+    },
+    {
+      "members": [
+        "P7"
+      ],
+      "skill": "P7",
+      "title": "Tìm số gốc",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 196,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "hundred",
+          "title": "Đổi về một trăm phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4245,
+          "maxTargetMs": 4245,
+          "representativePool": 117
+        },
+        {
+          "stage": "divide",
+          "title": "Tìm số gốc",
+          "ready": true,
+          "reason": null,
+          "targetMs": 9735,
+          "maxTargetMs": 9735,
+          "representativePool": 196
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 12480,
+          "maxTargetMs": 12480,
+          "representativePool": 196
+        }
+      ]
+    },
+    {
+      "members": [
+        "S1",
+        "S3",
+        "S5"
+      ],
+      "skill": "G_POWER_RECALL",
+      "title": "Nhớ lũy thừa cơ bản",
+      "method": "main",
+      "methodTitle": "Nhận ra và tự làm",
+      "targetPool": 23,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2340,
+          "maxTargetMs": 6240,
+          "representativePool": 23
+        }
+      ]
+    },
+    {
+      "members": [
+        "S2",
+        "S6",
+        "S8"
+      ],
+      "skill": "G_ROOT_RECALL",
+      "title": "Nhận căn chính phương · 6–50",
+      "method": "main",
+      "methodTitle": "Nhận ra và tự làm",
+      "targetPool": 45,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3900,
+          "maxTargetMs": 10920,
+          "representativePool": 45
+        }
+      ]
+    },
+    {
+      "members": [
+        "S4",
+        "S7"
+      ],
+      "skill": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "method": "square",
+      "methodTitle": "Bình phương từ một mốc quen thuộc",
+      "targetPool": 38,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "delta",
+          "title": "Tìm phần hơn mốc quen thuộc",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2515.7999999999997,
+          "maxTargetMs": 4069.2,
+          "representativePool": 38
+        },
+        {
+          "stage": "cross",
+          "title": "Tính hai lần tích với mốc",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2515.7999999999997,
+          "maxTargetMs": 3518.4,
+          "representativePool": 37
+        },
+        {
+          "stage": "square",
+          "title": "Bình phương phần chênh",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2177.4,
+          "maxTargetMs": 3213,
+          "representativePool": 25
+        },
+        {
+          "stage": "partial",
+          "title": "Cộng với bình phương mốc",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2515.7999999999997,
+          "maxTargetMs": 4069.2,
+          "representativePool": 38
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6240,
+          "maxTargetMs": 10920,
+          "representativePool": 38
+        }
+      ]
+    },
+    {
+      "members": [
+        "S9"
+      ],
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "root",
+      "methodTitle": "Nhận ra số chính phương",
+      "targetPool": 49,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 14040,
+          "maxTargetMs": 14040,
+          "representativePool": 49
+        }
+      ]
+    },
+    {
+      "members": [
+        "S9"
+      ],
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "square",
+      "methodTitle": "Bình phương từ một mốc quen thuộc",
+      "targetPool": 49,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "delta",
+          "title": "Tìm phần hơn mốc quen thuộc",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3429,
+          "maxTargetMs": 4008,
+          "representativePool": 49
+        },
+        {
+          "stage": "cross",
+          "title": "Tính hai lần tích với mốc",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4393.8,
+          "maxTargetMs": 4393.8,
+          "representativePool": 48
+        },
+        {
+          "stage": "square",
+          "title": "Bình phương phần chênh",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3429,
+          "maxTargetMs": 4008,
+          "representativePool": 49
+        },
+        {
+          "stage": "partial",
+          "title": "Cộng với bình phương mốc",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4393.8,
+          "maxTargetMs": 5262,
+          "representativePool": 49
+        },
+        {
+          "stage": "combine",
+          "title": "Cộng phần bình phương còn lại",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4393.8,
+          "maxTargetMs": 5262,
+          "representativePool": 49
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 14040,
+          "maxTargetMs": 14040,
+          "representativePool": 49
+        }
+      ]
+    },
+    {
+      "members": [
+        "X1"
+      ],
+      "skill": "X1",
+      "title": "Tìm ẩn cộng 1 chữ số",
+      "method": "main",
+      "methodTitle": "Dùng phép tính ngược",
+      "targetPool": 112,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2340,
+          "maxTargetMs": 2340,
+          "representativePool": 112
+        }
+      ]
+    },
+    {
+      "members": [
+        "X2"
+      ],
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "+(n,×(n,n))",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 391,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootr",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2772,
+          "maxTargetMs": 2772,
+          "representativePool": 28
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3408,
+          "maxTargetMs": 3408,
+          "representativePool": 360
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 391
+        }
+      ]
+    },
+    {
+      "members": [
+        "X2"
+      ],
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "−(n,×(n,n))",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 377,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootr",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 2772,
+          "maxTargetMs": 2772,
+          "representativePool": 28
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3408,
+          "maxTargetMs": 3408,
+          "representativePool": 369
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 377
+        }
+      ]
+    },
+    {
+      "members": [
+        "X3"
+      ],
+      "skill": "X3",
+      "title": "Tìm ẩn cộng 2 chữ số",
+      "method": "main",
+      "methodTitle": "Dùng phép tính ngược",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4680,
+          "maxTargetMs": 4680,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "X4"
+      ],
+      "skill": "X4",
+      "title": "Tìm ẩn nhân",
+      "method": "main",
+      "methodTitle": "Dùng phép tính ngược",
+      "targetPool": 126,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5460,
+          "maxTargetMs": 5460,
+          "representativePool": 126
+        }
+      ]
+    },
+    {
+      "members": [
+        "X5"
+      ],
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(−(n,n),n)",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 381,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3870,
+          "maxTargetMs": 3870,
+          "representativePool": 333
+        },
+        {
+          "stage": "root",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3870,
+          "maxTargetMs": 3870,
+          "representativePool": 194
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6240,
+          "maxTargetMs": 6240,
+          "representativePool": 381
+        }
+      ]
+    },
+    {
+      "members": [
+        "X5"
+      ],
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(+(n,n),n)",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 387,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3870,
+          "maxTargetMs": 3870,
+          "representativePool": 299
+        },
+        {
+          "stage": "root",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3870,
+          "maxTargetMs": 3870,
+          "representativePool": 252
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6240,
+          "maxTargetMs": 6240,
+          "representativePool": 387
+        }
+      ]
+    },
+    {
+      "members": [
+        "X5a"
+      ],
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "−(×(+(n,n),n),n)",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 377,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootll",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3340.2,
+          "maxTargetMs": 3340.2,
+          "representativePool": 228
+        },
+        {
+          "stage": "rootl",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3340.2,
+          "maxTargetMs": 3340.2,
+          "representativePool": 195
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3340.2,
+          "maxTargetMs": 3340.2,
+          "representativePool": 363
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7020,
+          "maxTargetMs": 7020,
+          "representativePool": 377
+        }
+      ]
+    },
+    {
+      "members": [
+        "X5a"
+      ],
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "+(×(+(n,n),n),n)",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 391,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootll",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3340.2,
+          "maxTargetMs": 3340.2,
+          "representativePool": 235
+        },
+        {
+          "stage": "rootl",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3340.2,
+          "maxTargetMs": 3340.2,
+          "representativePool": 201
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3340.2,
+          "maxTargetMs": 3340.2,
+          "representativePool": 384
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7020,
+          "maxTargetMs": 7020,
+          "representativePool": 391
+        }
+      ]
+    },
+    {
+      "members": [
+        "X6"
+      ],
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "−(×(n,n),÷(n,n))",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 384,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3465,
+          "maxTargetMs": 3465,
+          "representativePool": 28
+        },
+        {
+          "stage": "rootr",
+          "title": "Tính thương thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4447.8,
+          "maxTargetMs": 4447.8,
+          "representativePool": 30
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4447.8,
+          "maxTargetMs": 4447.8,
+          "representativePool": 150
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 9360,
+          "maxTargetMs": 9360,
+          "representativePool": 384
+        }
+      ]
+    },
+    {
+      "members": [
+        "X6"
+      ],
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "+(×(n,n),÷(n,n))",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 384,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 3465,
+          "maxTargetMs": 3465,
+          "representativePool": 28
+        },
+        {
+          "stage": "rootr",
+          "title": "Tính thương thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4447.8,
+          "maxTargetMs": 4447.8,
+          "representativePool": 30
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4447.8,
+          "maxTargetMs": 4447.8,
+          "representativePool": 143
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 9360,
+          "maxTargetMs": 9360,
+          "representativePool": 384
+        }
+      ]
+    },
+    {
+      "members": [
+        "X7"
+      ],
+      "skill": "X7",
+      "title": "Hiệu hai bình phương",
+      "method": "main",
+      "methodTitle": "Tách thao tác rồi làm thẳng",
+      "targetPool": 72,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "difference",
+          "title": "Lấy hiệu hai bình phương",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5202.599999999999,
+          "maxTargetMs": 5202.599999999999,
+          "representativePool": 72
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 10140,
+          "maxTargetMs": 10140,
+          "representativePool": 72
+        }
+      ]
+    },
+    {
+      "members": [
+        "X8"
+      ],
+      "skill": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "method": "−(power(n),root(n))",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 77,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5537.4,
+          "maxTargetMs": 5537.4,
+          "representativePool": 77
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 10920,
+          "maxTargetMs": 10920,
+          "representativePool": 77
+        }
+      ]
+    },
+    {
+      "members": [
+        "X8"
+      ],
+      "skill": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "method": "−(+(root(n),power(n)),n)",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 691,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4326,
+          "maxTargetMs": 4326,
+          "representativePool": 110
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 4326,
+          "maxTargetMs": 4326,
+          "representativePool": 680
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 10920,
+          "maxTargetMs": 10920,
+          "representativePool": 691
+        }
+      ]
+    },
+    {
+      "members": [
+        "X9"
+      ],
+      "skill": "X9",
+      "title": "Nhiều tầng",
+      "method": "×(+(root(n),n),n)",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 768,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6495,
+          "maxTargetMs": 6495,
+          "representativePool": 164
+        },
+        {
+          "stage": "root",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6495,
+          "maxTargetMs": 6495,
+          "representativePool": 271
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 14820,
+          "maxTargetMs": 14820,
+          "representativePool": 768
+        }
+      ]
+    },
+    {
+      "members": [
+        "T1"
+      ],
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "−(power(n),×(n,n))",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 477,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootl",
+          "title": "Tính phần lũy thừa",
+          "ready": true,
+          "reason": null,
+          "targetMs": 5805,
+          "maxTargetMs": 5805,
+          "representativePool": 20
+        },
+        {
+          "stage": "rootr",
+          "title": "Tính tích thành phần",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7957.799999999999,
+          "maxTargetMs": 7957.799999999999,
+          "representativePool": 177
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 7957.799999999999,
+          "maxTargetMs": 7957.799999999999,
+          "representativePool": 471
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 18720,
+          "maxTargetMs": 18720,
+          "representativePool": 477
+        }
+      ]
+    },
+    {
+      "members": [
+        "T1"
+      ],
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "+(×(n,n),root(n))",
+      "methodTitle": "Tính từng phần theo thứ tự phép tính",
+      "targetPool": 291,
+      "readyFromFirst": true,
+      "readyDirect": true,
+      "entries": [
+        {
+          "stage": "rootr",
+          "title": "Tính phần căn",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6420,
+          "maxTargetMs": 6420,
+          "representativePool": 25
+        },
+        {
+          "stage": "root",
+          "title": "Ghép các kết quả trung gian",
+          "ready": true,
+          "reason": null,
+          "targetMs": 6420,
+          "maxTargetMs": 6420,
+          "representativePool": 291
+        },
+        {
+          "stage": "direct",
+          "title": "Làm thẳng",
+          "ready": true,
+          "reason": null,
+          "targetMs": 18720,
+          "maxTargetMs": 18720,
+          "representativePool": 291
+        }
+      ]
+    }
+  ]
+}

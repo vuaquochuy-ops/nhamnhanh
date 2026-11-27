@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mốc combo mới</title>
+<style>
+:root{--paper:#EEF2F7;--ink:#1C2A4A;--muted:#5B6B8C;--line:#C9D4E5;--red:#D6362F;--hl:#FFE45C;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:#E3E8F0;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:26px;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 18px;line-height:1.5;max-width:860px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.toolbar button{border:2px solid var(--ink);background:#fff;color:var(--ink);font-weight:800;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:14px}
+.toolbar button.on{background:var(--ink);color:#fff}
+.ladder{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 26px}
+.step{flex:1 1 120px;border-radius:10px;padding:10px 10px 9px;color:#fff;font-weight:800;font-size:13px;line-height:1.3;min-width:110px}
+.step small{display:block;font-weight:600;opacity:.9;font-size:11px}
+.step.old{opacity:.55}
+.step .tag{display:inline-block;background:rgba(255,255,255,.28);border-radius:5px;padding:1px 6px;font-size:10px;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.cell h3{margin:0 0 4px;font-size:16px}
+.cell p{margin:0 0 10px;color:var(--muted);font-size:13px;line-height:1.45}
+.phone{position:relative;width:100%;max-width:300px;aspect-ratio:300/620;border-radius:34px;background:var(--paper);border:8px solid #111;overflow:hidden;
+ background-image:linear-gradient(#dde4ee 1px,transparent 1px),linear-gradient(90deg,#dde4ee 1px,transparent 1px);background-size:22px 22px}
+.glow{position:absolute;inset:0;pointer-events:none}
+.rim{position:absolute;left:0;right:0;bottom:0;border:3px solid;border-top:none;border-radius:0 0 26px 26px;pointer-events:none}
+.ember{position:absolute;width:5px;height:5px;border-radius:50%;pointer-events:none}
+.ui{position:relative;z-index:2;padding:30px 14px 0;height:100%;display:flex;flex-direction:column}
+.hdr{display:flex;align-items:center;gap:8px}
+.back{width:34px;height:34px;border:1.5px solid var(--line);border-radius:10px;background:#fff;display:grid;place-items:center;font-weight:700}
+.hdr b{font-size:16px;display:block}
+.hdr span{font-size:10px;color:var(--muted)}
+.score{margin-top:8px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:6px 12px;display:flex;justify-content:space-between;align-items:flex-end}
+.score i{font-style:normal;font-size:8px;letter-spacing:1.5px;color:var(--muted);font-weight:700;display:block}
+.score strong{font-size:22px;font-variant-numeric:tabular-nums}
+.board{position:relative;flex:1;padding-top:6px}
+.lane{white-space:nowrap;letter-spacing:-.2px;border-radius:10px;padding:6px 8px;text-align:center;font-weight:900;font-size:15px;line-height:1.2}
+.lane small{display:block;font-size:10.5px;font-weight:700;margin-top:2px}
+.stamp{display:inline-block;transform:rotate(-4deg);font-weight:800;font-size:19px;padding:3px 10px;margin:8px 0 0 2px;position:relative}
+.q{font-size:58px;font-weight:900;letter-spacing:-1px;margin:6px 0 0;line-height:1}
+.ans{font-size:28px;font-weight:800;color:var(--muted);margin-top:8px}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 0 14px}
+.keys div{background:#fff;border:2px solid var(--ink);border-bottom-width:4px;border-radius:10px;height:38px;display:grid;place-items:center;font-weight:800;font-size:18px}
+.badge{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:2px}
+.badge.new{background:var(--red);color:#fff}
+.badge.cur{background:#C9D4E5;color:var(--ink)}
+.notes{margin-top:34px;background:#fff;border-radius:14px;padding:18px 20px;line-height:1.6;font-size:14px}
+.notes h2{font-size:18px;margin:0 0 8px}
+.notes ul{margin:0;padding-left:20px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:10px}
+td,th{border-bottom:1px solid #E3E8F0;padding:6px 8px;text-align:left}
+th{color:var(--muted);font-weight:700}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+@keyframes rb{0%{filter:hue-rotate(0)}100%{filter:hue-rotate(360deg)}}
+.rainbow .glow,.rainbow .rim,.rainbow .ember{animation:rb 3s linear infinite}
+@media (max-width:640px){.q{font-size:48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <h1 id="t-title">Mốc combo mới sau 30 (mẫu tĩnh để duyệt)</h1>
+ <p class="lead" id="t-lead">Giữ nguyên 5 mốc cũ (5 · 10 · 15 · 20 · 30) và cách vẽ cũ: viền chữ U ở đáy màn, nền đổi màu, có tàn lửa bay lên, băng chúc mừng phía trên phép tính. Em đề xuất thêm 5 mốc: 40 · 50 · 60 · 80 · 100. Mỗi mốc có tên và màu riêng. Con số "người đã đạt" lấy từ snapshot 26/11 12:04 giờ VN, cộng tất cả chế độ chơi.</p>
+ <div class="toolbar">
+  <button data-lang="vi" class="on">Tiếng Việt (Nhẩm Nhanh)</button>
+  <button data-lang="en">English (Math Crunch)</button>
+ </div>
+ <div class="ladder" id="ladder"></div>
+ <div class="grid" id="grid"></div>
+
+ <div class="notes">
+  <h2 id="n-h">Cách hoạt động</h2>
+  <ul id="n-list"></ul>
+  <table id="tbl"></table>
+ </div>
+</div>
+<script>
+const TIERS=[
+ {n:5,vi:'NÓNG TAY',en:'WARMING UP',c:'#FFD84D',sp:'#FFE45C',reach:.35,a:.24,people:null,old:1},
+ {n:10,vi:'BỐC LỬA',en:'ON FIRE',c:'#FF982A',sp:'#FFD4A0',reach:.55,a:.54,people:null,old:1},
+ {n:15,vi:'NÃO VÀO GUỒNG',en:'IN THE ZONE',c:'#F04F48',sp:'#FFB5AE',reach:.65,a:.62,people:null,old:1},
+ {n:20,vi:'KHÔNG THỂ CẢN',en:'UNSTOPPABLE',c:'#439CFF',sp:'#B3DCFF',reach:.75,a:.68,people:7224,old:1},
+ {n:30,vi:'NÃO QUÁ TẢI',en:'BRAIN OVERLOAD',c:'#956AFF',sp:'#C7B5FF',reach:.85,a:.73,people:1804,old:1},
+ {n:40,vi:'SIÊU MÁY TÍNH',en:'SUPERCOMPUTER',c:'#14B8A6',sp:'#9FF5E8',reach:.87,a:.75,people:950,
+  dvi:'Xanh ngọc, hạt sáng như mạch điện.',den:'Teal, sparks like circuit lights.'},
+ {n:50,vi:'HUYỀN THOẠI',en:'LEGENDARY',c:'#E5489C',sp:'#FFB8DD',reach:.89,a:.77,people:586,
+  dvi:'Hồng đậm, tàn lửa dày hơn.',den:'Hot pink, denser sparks.'},
+ {n:60,vi:'BẤT BẠI',en:'INVINCIBLE',c:'#F2A100',sp:'#FFE08A',reach:.91,a:.79,people:426,
+  dvi:'Vàng kim, viền đáy sáng như huy chương.',den:'Gold, the bottom rim glows like a medal.'},
+ {n:80,vi:'VƯỢT GIỚI HẠN',en:'BEYOND LIMITS',c:'#2B2F6B',sp:'#FFD84D',reach:.94,a:.82,people:230,dark:1,
+  dvi:'Nền tím than tối, tàn lửa vàng — khác hẳn mọi mốc trước.',den:'Deep navy, gold sparks — unlike any earlier tier.'},
+ {n:100,vi:'TRĂM PHÁT TRĂM TRÚNG',en:'PERFECT 100',c:'#FF4FD8',sp:'#ffffff',reach:.96,a:.84,people:142,rainbow:1,
+  dvi:'Cầu vồng đổi màu liên tục. Sau 100, cứ mỗi +50 (150, 200…) hiện lại băng chúc mừng, không thêm màu mới.',den:'Rainbow that keeps shifting. After 100, every +50 (150, 200…) shows the banner again; no new colour.'},
+];
+const Q=['47 + 38','9 × 7','84 − 29','56 ÷ 8','36 + 47'];
+let lang='vi';
+const rgba=(h,a)=>{const n=parseInt(h.slice(1),16);return `rgba(${n>>16&255},${n>>8&255},${n&255},${a})`};
+function phone(t,i){
+ const name=t[lang], el=document.createElement('div');
+ el.className='phone'+(t.rainbow?' rainbow':'');
+ const g=t.rainbow?`linear-gradient(to top, ${rgba('#FF4FD8',.8)}, ${rgba('#FFB020',.55)} 25%, ${rgba('#39D98A',.4)} 45%, ${rgba('#439CFF',.25)} 65%, transparent ${t.reach*100}%)`
+   :`linear-gradient(to top, ${rgba(t.c,t.a)}, ${rgba(t.c,.21)} ${t.reach*55}%, transparent ${t.reach*100}%)`;
+ let embers='';const cnt=t.n>=40?14:10;
+ for(let k=0;k<cnt;k++){const x=(k*37+i*13)%96+2,y=30+((k*53+i*7)%60);embers+=`<span class="ember" style="left:${x}%;bottom:${y*t.reach}%;background:${t.sp};opacity:${.35+(k%4)*.15};box-shadow:0 0 6px ${t.sp}"></span>`}
+ const laneBg=t.n>=40?(t.rainbow?'linear-gradient(90deg,#FF4FD8,#FFB020,#39D98A,#439CFF)':t.c):'var(--hl)';
+ const laneColor=t.n>=40&&!(t.n===60)?'#fff':'var(--ink)';
+ const stampBg=t.n>=40?(t.rainbow?'linear-gradient(90deg,#FF4FD8,#439CFF)':t.c):'var(--red)';
+ const stampColor=t.n===60?'var(--ink)':'#fff';
+ const sub=lang==='vi'?(t.n>=20?'Não đang cháy, giữ nhịp nào!':'Tiếp tục giữ chuỗi!'):(t.n>=20?'Brain on fire — keep the rhythm!':'Keep the streak going!');
+ el.innerHTML=`<div class="glow" style="background:${g}"></div>
+ ${t.dark?`<div class="glow" style="background:linear-gradient(to top, rgba(20,22,60,.55), transparent 70%)"></div>`:''}
+ <div class="rim" style="height:${t.reach*100}%;border-color:${rgba(t.c,t.n>=60?.75:.5)};${t.n>=60?`box-shadow:0 0 14px ${rgba(t.c,.6)}`:''}"></div>${embers}
+ <div class="ui">
+  <div class="hdr"><div class="back">‹</div><div><b>${lang==='vi'?'Leo Tháp':'Tower Climb'}</b><span>${lang==='vi'?'3 tim · Leo tới đâu, nhẩm tới đó':'3 hearts · Climb as high as your mind can go'}</span></div></div>
+  <div class="score"><div><i>${lang==='vi'?'ĐIỂM TẦNG':'FLOOR SCORE'}</i><strong>${(t.n*137).toLocaleString('en-US')}</strong></div><div style="text-align:right"><i>${lang==='vi'?'THỜI GIAN':'TIME'}</i><strong>1:${String(10+i*7).padStart(2,'0')}.4</strong></div></div>
+  <div class="board">
+   <div class="lane" style="background:${laneBg};color:${laneColor};font-size:${name.length>15?13:15}px">${name} · ×${t.n}<small>${sub}</small></div>
+   <div class="stamp" style="background:${stampBg};color:${stampColor}">Combo ×${t.n}</div>
+   <div class="q">${Q[i%Q.length]}</div>
+   <div class="ans">= __</div>
+  </div>
+  <div class="keys">${[7,8,9,4,5,6,1,2,3].map(k=>`<div>${k}</div>`).join('')}</div>
+ </div>`;
+ return el;
+}
+function render(){
+ const vi=lang==='vi';
+ document.documentElement.lang=lang;
+ document.querySelectorAll('.toolbar button').forEach(b=>b.classList.toggle('on',b.dataset.lang===lang));
+ const L=document.getElementById('ladder');L.innerHTML='';
+ TIERS.forEach(t=>{const d=document.createElement('div');d.className='step'+(t.old?' old':'');
+  d.style.background=t.rainbow?'linear-gradient(90deg,#FF4FD8,#FFB020,#39D98A,#439CFF)':t.c;
+  if(t.n<=10)d.style.color='#1C2A4A';
+  d.innerHTML=`<span class="tag">${t.old?(vi?'đang có':'current'):(vi?'MỚI':'NEW')}</span><br>×${t.n} ${t[lang]}${t.people?`<small>${t.people.toLocaleString('en-US')} ${vi?'người đã đạt':'players reached'}</small>`:''}`;
+  L.appendChild(d)});
+ const G=document.getElementById('grid');G.innerHTML='';
+ TIERS.filter(t=>t.n>=30).forEach((t,i)=>{const c=document.createElement('div');c.className='cell';
+  c.innerHTML=`<h3>×${t.n} · ${t[lang]}<span class="badge ${t.old?'cur':'new'}">${t.old?(vi?'đang có':'current'):(vi?'mới':'new')}</span></h3>
+  <p>${t.old?(vi?'Mốc cao nhất hiện tại, để so sánh.':'Highest tier today, for comparison.'):(vi?t.dvi:t.den)} ${vi?'Đã có':''} <b>${t.people.toLocaleString('en-US')}</b> ${vi?'người đạt.':'players reached it.'}</p>`;
+  c.appendChild(phone(t,i));G.appendChild(c)});
+ document.getElementById('t-title').textContent=vi?'Mốc combo mới sau 30 (mẫu tĩnh để duyệt)':'New combo tiers after 30 (static mockup for review)';
+ document.getElementById('t-lead').textContent=vi?'Giữ nguyên 5 mốc cũ (5 · 10 · 15 · 20 · 30) và cách vẽ cũ: viền chữ U ở đáy màn, nền đổi màu, có tàn lửa bay lên, băng chúc mừng phía trên phép tính. Em đề xuất thêm 5 mốc: 40 · 50 · 60 · 80 · 100. Mỗi mốc có tên và màu riêng. Con số "người đã đạt" lấy từ snapshot 26/11 12:04 giờ VN, cộng tất cả chế độ chơi.':'Keeps the 5 current tiers (5 · 10 · 15 · 20 · 30) and the same drawing: U-shaped rim at the bottom, tinted background, rising sparks, banner above the question. Adds 5 tiers: 40 · 50 · 60 · 80 · 100, each with its own name and colour. "Players reached" is from the 26 Nov 12:04 (VN) snapshot, all modes.';
+ document.getElementById('n-h').textContent=vi?'Cách hoạt động':'How it works';
+ document.getElementById('n-list').innerHTML=(vi?[
+  'Chạm mốc mới: nền đổi sang màu mốc đó, chớp sáng nhẹ một lần, băng chúc mừng hiện ~0,85 giây rồi tắt (như hiện nay).',
+  'Từ mốc 40: con dấu "Combo ×N" và băng chúc mừng đổi sang màu của mốc (hiện nay luôn là đỏ/vàng). Người chơi thấy rõ mình đã lên cấp mới.',
+  'Sai một câu: mọi thứ tắt phụt như cũ, băng đỏ "SAI! · ĐỨT ×N".',
+  'Số hạt và âm lượng vẫn giữ trần như mốc 30 để máy yếu không giật; chỉ đổi màu và lời chúc.',
+  'Thực tế: combo trên 30 gần như chỉ xảy ra ở Leo Tháp (Đấu nhanh 60 giây hiếm, Nước rút tối đa 20).',
+ ]:[
+  'Reaching a tier: background switches to that colour, one soft flash, banner shows ~0.85 s then fades (same as today).',
+  'From 40: the "Combo ×N" stamp and banner take the tier colour (today they are always red/yellow), so players clearly see a new level.',
+  'One wrong answer: everything snaps off as before, red banner "WRONG! · COMBO BROKEN ×N".',
+  'Particle count and volume stay capped at the 30 level so older phones do not stutter; only colour and text change.',
+  'In practice combos above 30 happen almost only in Tower Climb (rare in 60-second Blitz; Sprint tops out at 20).',
+ ]).map(x=>`<li>${x}</li>`).join('');
+ document.getElementById('tbl').innerHTML=`<tr><th>${vi?'Mốc':'Tier'}</th><th>${vi?'Tên tiếng Việt':'Vietnamese'}</th><th>English (Math Crunch)</th><th>${vi?'Màu':'Colour'}</th><th>${vi?'Người đã đạt':'Players reached'}</th></tr>`+
+  TIERS.map(t=>`<tr><td>×${t.n}${t.old?'':' <span class="badge new">'+(vi?'mới':'new')+'</span>'}</td><td>${t.vi}</td><td>${t.en}</td><td><span class="sw" style="background:${t.rainbow?'linear-gradient(90deg,#FF4FD8,#FFB020,#39D98A,#439CFF)':t.c}"></span>${t.rainbow?(vi?'cầu vồng':'rainbow'):t.c}</td><td>${t.people?t.people.toLocaleString('en-US'):'—'}</td></tr>`).join('');
+}
+document.querySelectorAll('.toolbar button').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;render()});
+render();
+</script>
+</body>
+</html>

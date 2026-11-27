@@ -1,0 +1,478 @@
+{
+  "node": "v22.23.4",
+  "databaseUnchanged": true,
+  "databaseSha256": "0aaf8880f08a74617501eac1e57031d977bb5fb81175de0200f91c38e09f5eb4",
+  "cases": [
+    {
+      "case": "all",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 27,
+      "afterMs": 27,
+      "bytes": 68690,
+      "sha256": "24c6f01f3aebdbd7d93e7c1f1d203f3f50097cb2c048660c019055999c019269",
+      "differentSections": []
+    },
+    {
+      "case": "old-device-window",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 9,
+      "bytes": 60417,
+      "sha256": "39e43c632e0df536d042fddae5c2829bf19254d50de52b4b147152c505229560",
+      "differentSections": []
+    },
+    {
+      "case": "empty",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 1,
+      "afterMs": 1,
+      "bytes": 49211,
+      "sha256": "e60826595a9802b6497cca6d0a4adce902f45933946d2d87357189c9a097b177",
+      "differentSections": []
+    },
+    {
+      "case": "date-boundary",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 1,
+      "afterMs": 1,
+      "bytes": 54212,
+      "sha256": "03185937443452b22837af6b42c7e3c389f3ab1d23ca36b0fecaf483dab80978",
+      "differentSections": []
+    },
+    {
+      "case": "after-distribution",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 12,
+      "afterMs": 11,
+      "bytes": 67810,
+      "sha256": "a5dd71d7a181a0a93ecfedb6578ebde8167708c81ea5d57be7f8544a3fdcab5b",
+      "differentSections": []
+    },
+    {
+      "case": "immature-d1",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 4,
+      "afterMs": 4,
+      "bytes": 67166,
+      "sha256": "c8f0a4fab7c368c2726e47f3faf3a54a21d0142882bf3db120b990b3e79bfc82",
+      "differentSections": []
+    },
+    {
+      "case": "immature-d7",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 7,
+      "afterMs": 7,
+      "bytes": 68402,
+      "sha256": "a1d542c4ba0a6c50d68f1613af6cdf75b8b946534a8d89db37d1941162aa0462",
+      "differentSections": []
+    },
+    {
+      "case": "mode-zen",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 9,
+      "bytes": 64469,
+      "sha256": "7c6fa220a5af43729d382faa765bf879e89bb88b32321bf9bc8e03dfca9961a1",
+      "differentSections": []
+    },
+    {
+      "case": "mode-blitz",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 61267,
+      "sha256": "155543e49fae0bcfde3fbecbe47bb6fd01dac68b7e03ab1fd4d6848ce0ba3af7",
+      "differentSections": []
+    },
+    {
+      "case": "mode-sprint",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 65476,
+      "sha256": "b6129b1767560c2c0261a3efeac1149a21c7eae538b7f0740c103b4648e50949",
+      "differentSections": []
+    },
+    {
+      "case": "mode-versus",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 61477,
+      "sha256": "9d40cbc376af295dd0155ba7a1246c67da1fd22df9e9cbbb9bb07b37bff42553",
+      "differentSections": []
+    },
+    {
+      "case": "mode-group",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 9,
+      "bytes": 61414,
+      "sha256": "40ede5d5ae11dfc7b3c3706a50881201aabf1d4401e0dfc39b38a9b93636a4bf",
+      "differentSections": []
+    },
+    {
+      "case": "mode-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 9,
+      "afterMs": 9,
+      "bytes": 59609,
+      "sha256": "86323d19ec530abb924a95cf8804610ad036f6f576d801f86d0931e7f982873d",
+      "differentSections": []
+    },
+    {
+      "case": "device-desktop",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 11,
+      "afterMs": 10,
+      "bytes": 67252,
+      "sha256": "aec4858df309d98c5d07b83ac7299d68a69faeff017c92a3e53656e861df21c5",
+      "differentSections": []
+    },
+    {
+      "case": "device-mobile",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 11,
+      "afterMs": 10,
+      "bytes": 67451,
+      "sha256": "d3a4c7587899833c8d7ce7a90b7389131ea6acd22add022d72908a06d5dfac4c",
+      "differentSections": []
+    },
+    {
+      "case": "device-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 9,
+      "afterMs": 8,
+      "bytes": 59621,
+      "sha256": "18ea0a144732a6d06c0e856b28496c63326145d09221ab0451cecd08502e1a0a",
+      "differentSections": []
+    },
+    {
+      "case": "browser-native",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 9,
+      "bytes": 68915,
+      "sha256": "52e53a61181c923afd6854e7962a62cff2e9238cd2f242b74727be260323eb56",
+      "differentSections": []
+    },
+    {
+      "case": "browser-safari",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 11,
+      "afterMs": 10,
+      "bytes": 67116,
+      "sha256": "f7958c6db0c3f75ee04a0a52d064a974f8b04459a52b27e4797caee773666c1a",
+      "differentSections": []
+    },
+    {
+      "case": "browser-chrome",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 66409,
+      "sha256": "8a4c2ae80335dad44d2238a780a13cd563ebda92df63f34bb5503f6e1e5ef11b",
+      "differentSections": []
+    },
+    {
+      "case": "browser-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 9,
+      "bytes": 59627,
+      "sha256": "0d4a8b5ca7ea3c7c738b2657af2a5c6cedff3276ccd0a9c2aa0a777302e352a8",
+      "differentSections": []
+    },
+    {
+      "case": "app-legacy-fixture",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 11,
+      "afterMs": 11,
+      "bytes": 67276,
+      "sha256": "7b4adef9608a1881d5805aaefe0874381e75ac5e4bde638f60b6754ad3ebefb0",
+      "differentSections": []
+    },
+    {
+      "case": "app-current",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 67571,
+      "sha256": "f5f35ea6ec86fa60b56bc61f3b1e721fcc7b9a2445ecd54b18220a05295a28db",
+      "differentSections": []
+    },
+    {
+      "case": "app-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 9,
+      "afterMs": 12,
+      "bytes": 59603,
+      "sha256": "c3980163bd4941d00d60864fa05b0040d7a68ac53923f96c7307a881a5a5f9ed",
+      "differentSections": []
+    },
+    {
+      "case": "auth-account",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 68915,
+      "sha256": "bdabf114f49d6c8697d30ea04df7ec4ebc1b4d8e6023f562ecc2baa0b498cc4b",
+      "differentSections": []
+    },
+    {
+      "case": "auth-guest",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 11,
+      "afterMs": 10,
+      "bytes": 68558,
+      "sha256": "a2194cc30da1b019147a48b03a333059c1a1bf4af6c0a67f5ed5823a24ca49eb",
+      "differentSections": []
+    },
+    {
+      "case": "auth-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 9,
+      "afterMs": 9,
+      "bytes": 59609,
+      "sha256": "a8d232acf2db91edcfba371f45abd92fb5970b1c5812d5e67af583196c4b01a4",
+      "differentSections": []
+    },
+    {
+      "case": "layout-calculator",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 11,
+      "afterMs": 10,
+      "bytes": 67270,
+      "sha256": "a517e3cc8f69f8fc6b36c4b7e03beb9d56f7c436b0a5c25e988a18977c39f69a",
+      "differentSections": []
+    },
+    {
+      "case": "layout-phone",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 67445,
+      "sha256": "7c3b7b9ff5d298031fdb0a021b8862b5c152d8322d38a5ab0cebeba1558db788",
+      "differentSections": []
+    },
+    {
+      "case": "layout-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 9,
+      "afterMs": 9,
+      "bytes": 59621,
+      "sha256": "12c805a645d7bd790a72b78e57f7f52127d4c0fda06c95db39166192117a78e5",
+      "differentSections": []
+    },
+    {
+      "case": "source-fixture_a",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 67469,
+      "sha256": "6d56a03fac880732721734289240f89d4a60d6a5551a2cc66fe92d5ea2bc921f",
+      "differentSections": []
+    },
+    {
+      "case": "source-fixture_b",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 67264,
+      "sha256": "8e41df5c03c0ea36dd2368672c5b2b1324c839b63908301552c99a2066517f67",
+      "differentSections": []
+    },
+    {
+      "case": "source-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 9,
+      "afterMs": 9,
+      "bytes": 59621,
+      "sha256": "79ee533ec268bbe9d89bc1bce43a05b81d30f70590951873ed6980ce1eaf3179",
+      "differentSections": []
+    },
+    {
+      "case": "audience-returning",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 12,
+      "afterMs": 11,
+      "bytes": 67331,
+      "sha256": "08a01805a0d6cfbaabb7ce0bef3abf87810319853bd133707913b7ee6cbdcd3a",
+      "differentSections": []
+    },
+    {
+      "case": "audience-new",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 10,
+      "afterMs": 10,
+      "bytes": 67243,
+      "sha256": "e474fb9c8279288173b8bd741c69b5b2a34947b07cfd931281b65e5ee093f97e",
+      "differentSections": []
+    },
+    {
+      "case": "audience-unknown",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 9,
+      "afterMs": 9,
+      "bytes": 59633,
+      "sha256": "92a9730c255fdf9cf84b34552c96336d78c706966fccdb25e55dfddd89a1796b",
+      "differentSections": []
+    },
+    {
+      "case": "combined-zen-guest-false",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 8,
+      "afterMs": 8,
+      "bytes": 56708,
+      "sha256": "de1ead028fd3e429e0af96d267b615cb5dbf123f4fe3d2a24b31630f5dc11c1a",
+      "differentSections": []
+    },
+    {
+      "case": "combined-zen-guest-true",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 8,
+      "afterMs": 8,
+      "bytes": 56707,
+      "sha256": "84e55f081a0b3b9664ba7058cd51acc0b9ca676a33ec7c244fde6146bbf650ff",
+      "differentSections": []
+    },
+    {
+      "case": "combined-zen-account-false",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 8,
+      "afterMs": 8,
+      "bytes": 56923,
+      "sha256": "06c49969c7ee51bee90f2ecf86df5d83a65c33c8d360d9d4783e999cf2715ac7",
+      "differentSections": []
+    },
+    {
+      "case": "combined-zen-account-true",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 8,
+      "afterMs": 7,
+      "bytes": 56922,
+      "sha256": "78a128d236ae6848e7247b43e57f38522dac1b0827430374b4f84178e1eae292",
+      "differentSections": []
+    },
+    {
+      "case": "combined-sprint-guest-false",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 7,
+      "afterMs": 7,
+      "bytes": 57149,
+      "sha256": "2156e54d4bb4bb7f6012dd2249dd1521d513e36f4ee6204c3beaea49ee97afc8",
+      "differentSections": []
+    },
+    {
+      "case": "combined-sprint-guest-true",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 7,
+      "afterMs": 7,
+      "bytes": 57148,
+      "sha256": "c3cb8b4a712c5b6cd7522930493ba79301634db5f8badf3f7f7cc5e83e1028f6",
+      "differentSections": []
+    },
+    {
+      "case": "combined-sprint-account-false",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 7,
+      "afterMs": 7,
+      "bytes": 57138,
+      "sha256": "7cc5d9ed583e9cd8b84d51199b81d070901512400d7302b6352bac16aaebcc1b",
+      "differentSections": []
+    },
+    {
+      "case": "combined-sprint-account-true",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 7,
+      "afterMs": 7,
+      "bytes": 57137,
+      "sha256": "1c414e8012ba7d700f05f9e57b62b65903ccd9f088ba32e6f94de9264f9cd7d0",
+      "differentSections": []
+    },
+    {
+      "case": "combined-versus-guest-false",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 8,
+      "afterMs": 7,
+      "bytes": 54834,
+      "sha256": "62a16cb7dbdfe36bafcf491029d30d947e0e14a115d1449e34164d2b4f6aafb0",
+      "differentSections": []
+    },
+    {
+      "case": "combined-versus-guest-true",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 7,
+      "afterMs": 7,
+      "bytes": 54833,
+      "sha256": "a9b9b28fad956fcbfafc52a98734f38602396386812ce2260bad1d965964726e",
+      "differentSections": []
+    },
+    {
+      "case": "combined-versus-account-false",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 8,
+      "afterMs": 7,
+      "bytes": 54749,
+      "sha256": "0e75957bb4e2e25b053fdd18415d1b3524615f1b2415decc6897aac2965e6f64",
+      "differentSections": []
+    },
+    {
+      "case": "combined-versus-account-true",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 7,
+      "afterMs": 7,
+      "bytes": 54748,
+      "sha256": "fc515efda866417a636908eba79fe6437fadb7e2fc4066c7d2a4c347729d67cf",
+      "differentSections": []
+    }
+  ],
+  "pass": true
+}

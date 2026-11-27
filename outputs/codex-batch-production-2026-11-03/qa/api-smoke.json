@@ -1,0 +1,39 @@
+{
+  "atVN": "2026-11-03 23:04:02",
+  "method": "API and real WebSocket automation, not browser taps",
+  "flagged": false,
+  "checks": [
+    {
+      "name": "auth guest me",
+      "pass": true
+    },
+    {
+      "name": "auth invalid login 401, no account created",
+      "pass": true
+    },
+    {
+      "name": "escape create/redeem snapshot and one-use 410",
+      "pass": true
+    },
+    {
+      "name": "homescreen source check/manifest query/no-store/redeem/reuse/install status",
+      "pass": true
+    },
+    {
+      "name": "production invite sockets: first pair, link joinVia, not_found/full",
+      "pass": true
+    },
+    {
+      "name": "production complete 20-question socket match and pair 1-0/history perspectives",
+      "pass": true
+    },
+    {
+      "name": "history API readable",
+      "pass": true
+    },
+    {
+      "name": "QA room leave",
+      "pass": true
+    }
+  ]
+}

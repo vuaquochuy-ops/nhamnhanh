@@ -26,7 +26,7 @@ Cấu hình máy đọc được (nguồn số cho code): [`hoc-hanh-config.json
 
 | Loại | Nội dung | Mục tiêu tỷ lệ qua trong **một lượt** | Nhóm người dùng để đặt mốc |
 |---|---|---|---|
-| Thành thạo | 1 nấc | **mốc = gấp đôi mốc Tốc độ** (Huy chốt 16/11; 4 nấc số liệu đòi rộng hơn thì lấy số rộng hơn) | người đã làm đúng ≥80% |
+| Thành thạo | 1 nấc | **mốc = gấp đôi mốc Tốc độ** (Huy chốt 16/11; 4 nấc số liệu đòi rộng hơn thì lấy số rộng hơn). **Từ 26/11: thay bằng "Tốc độ/Kiểm tra/Thi không vượt Thành thạo cùng nấc"** ([quyết định](../decisions/2026-11-26-hoc-hanh-moc-ab.md)) | người đã làm đúng ≥80% |
 | Tốc độ | 1 nấc (cùng nấc vừa Thành thạo) | ~60% | người đã làm đúng ≥80% |
 | Kiểm tra giữa kỳ | trộn nửa đầu các nấc của chặng | ~50% | như Tốc độ |
 | Kiểm tra cuối kỳ | trộn mọi nấc của chặng | ~50% | như Tốc độ |
@@ -296,6 +296,7 @@ Quy tắc đang chạy: phép tính một dòng, đo bằng bảng độ rộng 
 
   Sau khi viết gọn: các nấc này vừa 40–72pt; riêng "10:40 → 12:15" còn 39,4pt trên iPhone 375 (co nhẹ ~1%).
 - **4 nấc sát bậc cuối, co nhẹ 1–6% ở số lớn nhất**, giống hệt câu cùng dạng đang chạy trong game: P7 "75% của ? là 300", X5a "(49 − 19) × 5 + 99", T1.1 "96 × 25 + √2500", B_DV.1 trước khi viết gọn. Giữ nguyên; X5a có thể giới hạn phần cộng/trừ cuối ≤ 50 nếu muốn tròn bậc.
+- **X8.2 "√100 + 10² − 100" co còn 38,2pt trên iPhone 375pt (dưới 40pt ~4,5%): Huy chọn giữ nguyên phạm vi (phương án A, 16/11).** Chỉ dòng máy 375pt không phải SE bị co; các máy khác ≥ 40pt (SE 36pt đúng bậc SE). Đã có trong danh sách được co nhẹ của `test:hoc-hanh-fit`.
 - **Đáp án dài nhất 5 chữ số** (A_10.1 99 × 1000, M12.2, C13): ô đáp án tự thu theo số chữ số như hiện tại, không cần đổi.
 - Dòng nhãn là phần giao diện mới (chữ nhỏ trên câu hỏi, như "Đổi ra phút"); nằm trong vùng câu hỏi, không đổi cỡ phép tính.
 
@@ -328,7 +329,7 @@ Làm theo khuôn vé của Nước Rút (`sprint_mastery_attempts`): server cấ
 - Có trên thẻ màn Thành thạo/Tốc độ (không có ở màn trộn). Tùy chọn, không bắt buộc. Lần đầu gặp dạng: thẻ có nhãn "Dạng mới". Chưa đạt 2 lần liên tiếp ở một màn: gợi ý nhẹ "Xem cách làm nhé?".
 - **Cách hiện (mọi dạng):** giống phần "Hiểu cách làm" của thư viện luyện tập: câu ví dụ, một dòng ý chính, rồi **người chơi tự điền từng bước** (mỗi bước một câu hỏi nhỏ, ô điền, sai thì hiện gợi ý "vì sao"), xong thì hiện "Xong! … = …" và nút Chơi luôn. Không chấm điểm, không ghi tiến độ. Mẫu: UI chi tiết → Xem cách làm.
 - **65 dạng cũ:** dùng lại nội dung "Hiểu cách làm" của bài luyện có `sourceIds` chứa dạng mẹ (`idea`, `variants`, câu `intro` + `nodes`) trong `learning-library.json`. Dạng có nhiều bài thì chọn theo nấc: M5.1→`M5-5`, M5.2→`M5-25`; P1.1→`P1-10`, P1.2→`P1-50`; P2.1→`P2-25`, P2.2→`P2-20`, P2.3→`P2-75`; P4.1→`P4-5`, P4.2→`P4-15`; P6.1→`P6-up`, P6.2→`P6-down`; C12.1→`C12-add`, C12.2→`C12-chain`; S2→`ROOT6-12`; S4.1→`SQ13-19`, S4.2→`SQ20-29`; S6.1→`ROOT13-19`, S6.2→`ROOT20-25`; S7.1→`SQ30-39` (26–29 dùng `SQ20-29`), S7.2→`SQ40-50`; S8.1→`ROOT26-35`, S8.2→`ROOT36-50`; S9.1→`S9-square`, S9.2→`S9-root`; X2/X5/X5a/X6/X8/T1 theo hậu tố `-add/-sub`… như tên bài. Chỉ hiển thị, không chạy luồng luyện của thư viện.
-- **12 dạng mới:** 39 nấc, mỗi nấc một ví dụ tự điền cùng định dạng thư viện (`prompt`, `promptLabel`, `answer`, `intro`, `nodes[{expression, value, label, why}]`, `kind: steps`) trong [`hoc-hanh-howto-moi.json`](../../outputs/hoc-hanh-2026-11-16/hoc-hanh-howto-moi.json), bản đọc: [`hoc-hanh-howto-moi.md`](../../outputs/hoc-hanh-2026-11-16/hoc-hanh-howto-moi.md). Từng bước đã tính lại đúng. Draft, Huy duyệt trước production.
+- **12 dạng mới:** 39 nấc, mỗi nấc một ví dụ tự điền cùng định dạng thư viện (`prompt`, `promptLabel`, `answer`, `intro`, `nodes[{expression, value, label, why}]`, `kind: steps`) trong [`hoc-hanh-howto-moi.json`](../../outputs/hoc-hanh-2026-11-16/hoc-hanh-howto-moi.json), bản đọc: [`hoc-hanh-howto-moi.md`](../../outputs/hoc-hanh-2026-11-16/hoc-hanh-howto-moi.md). Từng bước đã tính lại đúng. **Huy đã duyệt 16/11**; đã có trong code Học Hành (`src/hocHanh/howto-new.json`, chưa staging).
 
 ## 8. Đo lường
 

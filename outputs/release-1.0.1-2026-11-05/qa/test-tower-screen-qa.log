@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "kind": "component and event QA; no pixel/browser claim",
+  "scenarios": 22,
+  "answers": 5762,
+  "actions": 14272,
+  "checkedFloors": "1–41 sequential",
+  "viewports": 4,
+  "layouts": 2,
+  "seeds": [
+    42,
+    789,
+    637,
+    8
+  ],
+  "checks": [
+    "countdown/input disabled",
+    "actual NumPad pointer+click dedupe",
+    "physical keyboard/repeat/input focus",
+    "question/slot/profile/budget/boss props",
+    "wrong/boss retry/healing cap",
+    "stale callback",
+    "automatic timeout without key",
+    "timer cancellation",
+    "single terminal",
+    "restart/unmount cleanup",
+    "late key vs delayed timeout",
+    "exact server replay"
+  ]
+}

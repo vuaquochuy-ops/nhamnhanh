@@ -1,0 +1,60 @@
+{
+ "snapshot_vn": "2026-11-13T14:40:51.319000+07:00",
+ "since_vn": "2026-11-10 01:20",
+ "popup_capable_app_versions": [
+  "2026-11-06-handoff-timeout-v1"
+ ],
+ "inapp-ios": {
+  "eligible_visitor_days": 65,
+  "reasons": {
+   "only_group_or_1v1_results": 41,
+   "shown": 20,
+   "dismissed_before": 3,
+   "left_result_before_popup_time": 1
+  },
+  "unexplained_max_dwell_median_s": 0,
+  "unexplained_with_survey": 0,
+  "result_screen_dwell": {
+   "n": 257,
+   "lt1_5s": 3.5,
+   "lt3s": 6.2,
+   "lt5s": 16.0,
+   "median_s": 16.8,
+   "next_event": {
+    "result_action": 176,
+    "screen_view": 65,
+    "session_end": 15,
+    "none": 9,
+    "start": 1
+   }
+  }
+ },
+ "safari-ios": {
+  "eligible_visitor_days": 136,
+  "reasons": {
+   "shown": 39,
+   "no_solo_result_screen_logged": 36,
+   "dismissed_before": 19,
+   "old_cached_app_version": 17,
+   "only_group_or_1v1_results": 15,
+   "unexplained": 9,
+   "left_result_before_popup_time": 1
+  },
+  "unexplained_max_dwell_median_s": 526.7470000000001,
+  "unexplained_with_survey": 3,
+  "result_screen_dwell": {
+   "n": 453,
+   "lt1_5s": 7.9,
+   "lt3s": 15.7,
+   "lt5s": 26.9,
+   "median_s": 10.4,
+   "next_event": {
+    "result_action": 337,
+    "screen_view": 111,
+    "none": 6,
+    "session_end": 4,
+    "start": 1
+   }
+  }
+ }
+}

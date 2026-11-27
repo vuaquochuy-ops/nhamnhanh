@@ -1,0 +1,46 @@
+{
+  "currentPage": [
+    {
+      "id": "01a1af8b-ffea-7479-8b33-e8fd76526e33",
+      "isPaused": false,
+      "isProtected": false,
+      "name": "preview",
+      "updatedAt": "2026-11-06T06:29:10.250Z",
+      "createdAt": "2026-11-06T06:29:10.250Z",
+      "branchMapping": "{\"data\":[{\"branchId\":\"01a1af8b-fe1c-727c-aa4d-c60c72f60199\",\"branchMappingLogic\":\"true\"}],\"version\":0}",
+      "updateBranches": [
+        {
+          "id": "01a1af8b-fe1c-727c-aa4d-c60c72f60199",
+          "name": "preview",
+          "updateGroups": [
+            [
+              {
+                "id": "01a1af90-ac11-7344-906a-bb0ce58e91e0",
+                "group": "a781a410-beb7-4348-92ab-e1fbbe2d7b8b",
+                "message": "Preview rollback drill: embedded Android",
+                "createdAt": "2026-11-06T06:34:16.465Z",
+                "runtime": {
+                  "id": "01a1af8f-bc5b-7a59-9ef7-9d06ffe1d990",
+                  "version": "79145925e283f09350fc24596055dfc1baba5adf"
+                },
+                "platform": "android",
+                "manifestFragment": "{}",
+                "isRollBackToEmbedded": true,
+                "manifestPermalink": "https://u.expo.dev/update/01a1af90-ac11-7344-906a-bb0ce58e91e0",
+                "isGitWorkingTreeDirty": false,
+                "actor": {
+                  "id": "52dcb61b-29c1-4080-9913-0a0b8d40441f",
+                  "username": "huyinin219"
+                },
+                "branch": {
+                  "id": "01a1af8b-fe1c-727c-aa4d-c60c72f60199",
+                  "name": "preview"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

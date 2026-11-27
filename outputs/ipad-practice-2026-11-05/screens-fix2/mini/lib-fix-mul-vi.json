@@ -1,0 +1,117 @@
+{
+  "device": "1ED75932-BC50-48B2-9569-85B7DD6360D9",
+  "model": "mini",
+  "scene": "lib-fix-mul",
+  "language": "vi",
+  "ready": {
+    "scene": "lib-fix-mul",
+    "language": "vi",
+    "serial": "1793873661209978000",
+    "active": "active",
+    "window": {
+      "fontScale": 1,
+      "height": 1133,
+      "width": 744,
+      "scale": 2
+    }
+  },
+  "dom": {
+    "scene": "lib-fix-mul",
+    "w": 744,
+    "h": 1101,
+    "bodyH": 1101,
+    "question": {
+      "x": 245.515625,
+      "y": 478.296875,
+      "w": 252.96875,
+      "h": 90.296875,
+      "right": 498.484375,
+      "bottom": 568.59375,
+      "font": 86,
+      "display": "block",
+      "text": "7 × 30"
+    },
+    "pad": {
+      "x": 49,
+      "y": 648.078125,
+      "w": 646,
+      "h": 380,
+      "right": 695,
+      "bottom": 1028.078125,
+      "font": 16,
+      "display": "grid",
+      "text": "789456123Xoá0⌫"
+    },
+    "key": {
+      "x": 49,
+      "y": 648.078125,
+      "w": 207.328125,
+      "h": 86,
+      "right": 256.328125,
+      "bottom": 734.078125,
+      "font": 43,
+      "display": "block",
+      "text": "7"
+    },
+    "guide": [
+      {
+        "x": 49.1623649597168,
+        "y": 128.37022399902344,
+        "w": 645.6947021484375,
+        "h": 34.483978271484375,
+        "right": 694.8570671081543,
+        "bottom": 162.8542022705078,
+        "font": 16,
+        "display": "block",
+        "text": "Đang giải112 ÷ 7 = ?"
+      },
+      {
+        "x": 49.1623649597168,
+        "y": 172.0499267578125,
+        "w": 645.6947021484375,
+        "h": 35.633453369140625,
+        "right": 694.8570671081543,
+        "bottom": 207.68338012695312,
+        "font": 15,
+        "display": "flex",
+        "text": "17 × 10 = 7027 × 20 = 140"
+      },
+      {
+        "x": 49.1623649597168,
+        "y": 216.87911987304688,
+        "w": 645.6947021484375,
+        "h": 240.79519653320312,
+        "right": 694.8570671081543,
+        "bottom": 457.67431640625,
+        "font": 16,
+        "display": "block",
+        "text": "Tổng cần chia cho 71127 × 10707 × 20140"
+      }
+    ],
+    "prep": [],
+    "checks": {
+      "modelInside": true,
+      "expectedGuide": true,
+      "expectedChips": true,
+      "noScroll": true,
+      "inside": true,
+      "guidance": true,
+      "questionRatio": true,
+      "key": true,
+      "prepWidth": true
+    },
+    "fit": "1.149",
+    "column": {
+      "x": 48,
+      "y": 0,
+      "w": 648,
+      "h": 1081,
+      "right": 696,
+      "bottom": 1081,
+      "font": 16,
+      "display": "flex",
+      "text": "← ThoátChia từng phần, thương hai chữ sốTrợ giúpThử nhân với 30Ví dụ có hướng dẫn · Ví dụĐ"
+    },
+    "text": "Thử nhân với 30Ví dụ có hướng dẫn · Ví dụĐang giải112 ÷ 7 = ?17 × 10 = 7027 × 20 = 140Tổng cần chia cho 71127 × 10707 × 20140Tổng cần chia cho 7112Tổng cần chia cho 711270Phần đã lấy10 × 7Tổng cần chia cho 71127042Phần đã lấy10 × 7Tổng cần chia cho 71127042Phần đã lấy10 × 7Phần còn lại6 × 7Thương của phần còn lại67 × 30789456123Xoá0⌫Gõ đủ số, đáp án tự chấm."
+  }
+}

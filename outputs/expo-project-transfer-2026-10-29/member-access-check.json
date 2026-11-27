@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-10-28T19:36:05.462Z",
+  "accounts": {
+    "source": {
+      "id": "2cb9c14b-8342-4b20-9136-3c5d5a1e6ec7",
+      "name": "huyinin219",
+      "memberStats": {
+        "totalCount": 0,
+        "humanCount": 0,
+        "robotCount": 0,
+        "ownerCount": 0,
+        "__typename": "AccountMemberStats"
+      },
+      "users": [],
+      "__typename": "Account"
+    },
+    "destination": {
+      "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+      "name": "huyinin219s-team",
+      "memberStats": {
+        "totalCount": 1,
+        "humanCount": 1,
+        "robotCount": 0,
+        "ownerCount": 1,
+        "__typename": "AccountMemberStats"
+      },
+      "users": [
+        {
+          "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee:52dcb61b-29c1-4080-9913-0a0b8d40441f",
+          "permissions": [
+            "OWN",
+            "ADMIN",
+            "PUBLISH_PROTECTED",
+            "PUBLISH",
+            "VIEW",
+            "RUN"
+          ],
+          "__typename": "UserPermission"
+        }
+      ],
+      "__typename": "Account"
+    },
+    "__typename": "AccountQuery"
+  }
+}

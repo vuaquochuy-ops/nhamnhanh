@@ -1,0 +1,58 @@
+★ eas-cli@27.4.1 is now available.
+To upgrade, run:
+npm install -g eas-cli
+Proceeding with outdated version.
+
+
+⚠️ Detected that your app uses Expo Go for development, this is not recommended when building production apps.
+Learn more: https://expo.fyi/why-not-build-expo-go-for-production
+To suppress this warning, set EAS_BUILD_NO_EXPO_GO_WARNING=true.
+
+Resolved "production" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+No environment variables with visibility "Plain text" and "Sensitive" found for the "production" environment on EAS.
+Environment variables loaded from the "production" build profile "env" configuration: EXPO_PUBLIC_SERVER_URL, EXPO_PUBLIC_SITE_URL.
+
+- Incrementing buildNumber from 33 to 34.
+✔ Incremented buildNumber from 33 to 34.
+
+
+ios.buildNumber field in app config is ignored when version source is set to remote, but this value will still be in the manifest available via expo-constants. It's recommended to remove this value from app config.
+✔ Using remote iOS credentials (Expo server)
+
+Distribution Certificate is not validated for non-interactive builds.
+Using App Store Connect API Key from EAS credentials service.
+- Fetching Apple provisioning profiles
+✔ Fetched Apple provisioning profiles
+
+Project Credentials Configuration
+
+Project                   @huyinin219s-team/nham-nhanh
+Bundle Identifier         com.nhamnhanh.app
+                          
+App Store Configuration   
+                          
+Distribution Certificate  
+Serial Number             215246C75F1144E1108CBFC50C74545D
+Expiration Date           Sat, 16 Oct 2027 11:15:43 GMT+0700
+Apple Team                FARB3T6LA6 (Quoc Huy Dang (Individual))
+Updated                   20 days ago
+                          
+Provisioning Profile      
+Developer Portal ID       Y6VN9ZR3GJ
+Status                    active
+Expiration                Sat, 16 Oct 2027 11:15:43 GMT+0700
+Apple Team                FARB3T6LA6 (Quoc Huy Dang (Individual))
+Updated                   17 days ago
+                          
+All credentials are ready to build @huyinin219s-team/nham-nhanh (com.nhamnhanh.app)
+
+
+Compressing project files and uploading to EAS Build. Learn more: https://expo.fyi/eas-build-archive
+- Compressing project files
+- Uploading to EAS Build (0 / 33.0 MB)
+✔ Uploaded to EAS 6s
+- Computing project fingerprint
+✔ Computed project fingerprint
+
+See logs: https://expo.dev/accounts/huyinin219s-team/projects/nham-nhanh/builds/3599cd71-9abc-41d8-b995-ba8a20e1b2c6
+

@@ -1,0 +1,157 @@
+{
+  "snapshot_vn": "2026-11-11T14:13:51.531000+07:00",
+  "last_received_vn": "2026-11-11T14:13:48.283000+07:00",
+  "excluded_identities": 52,
+  "web_visitors_seen": 19301,
+  "web_players_first_input": 12989,
+  "retention_all": {
+    "D1": {
+      "n": 1110,
+      "den": 12873,
+      "pct": 8.62
+    },
+    "D3": {
+      "n": 376,
+      "den": 12730,
+      "pct": 2.95
+    },
+    "D7": {
+      "n": 188,
+      "den": 11794,
+      "pct": 1.59
+    },
+    "D14": {
+      "n": 48,
+      "den": 4228,
+      "pct": 1.14
+    },
+    "D30": {
+      "n": 0,
+      "den": 28,
+      "pct": 0.0
+    }
+  },
+  "retention_since_2026_11_01": {
+    "D1": {
+      "n": 479,
+      "den": 5934,
+      "pct": 8.07
+    },
+    "D3": {
+      "n": 147,
+      "den": 5791,
+      "pct": 2.54
+    },
+    "D7": {
+      "n": 51,
+      "den": 4855,
+      "pct": 1.05
+    },
+    "D14": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+    },
+    "D30": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+    }
+  },
+  "activity": {
+    "day": "2026-11-10",
+    "dau": 220,
+    "mau": 12949,
+    "dau_mau_pct": 1.7
+  },
+  "full_days": {
+    "plays_with_input": 127561,
+    "finished": {
+      "n": 74098,
+      "den": 127561,
+      "pct": 58.09
+    },
+    "session_active_minutes": {
+      "n": 19935,
+      "mean": 5.55,
+      "median": 2.37,
+      "p90": 12.18
+    },
+    "plays_per_session": {
+      "n": 19935,
+      "mean": 6.4,
+      "median": 3,
+      "p90": 14
+    },
+    "active_minutes_per_player_day": {
+      "n": 16664,
+      "mean": 6.64,
+      "median": 2.51,
+      "p90": 14.32
+    },
+    "sessions_per_player_day": {
+      "n": 16619,
+      "mean": 1.2,
+      "median": 1,
+      "p90": 2
+    },
+    "day1_ge2_plays": {
+      "n": 8919,
+      "den": 12962,
+      "pct": 68.81
+    },
+    "day1_ge5_plays": {
+      "n": 4102,
+      "den": 12962,
+      "pct": 31.65
+    },
+    "first_play_finished": {
+      "n": 8864,
+      "den": 12962,
+      "pct": 68.38
+    }
+  },
+  "event_types": {
+    "library_flow": 603166,
+    "heartbeat": 341832,
+    "screen_view": 313854,
+    "combo_reach": 234786,
+    "start": 136028,
+    "mode_select": 128938,
+    "first_input": 128149,
+    "play_ready": 126767,
+    "first_submit": 119047,
+    "mastery_view": 96960,
+    "finish": 75121,
+    "result_view": 70560,
+    "result_action": 62962,
+    "auth_flow": 55261,
+    "visit": 48333,
+    "quit": 47878,
+    "game_visit": 39516,
+    "interaction": 34912,
+    "practice_flow": 31680,
+    "game_interaction": 28929,
+    "group_flow": 27132,
+    "session_end": 23212,
+    "tower_save": 19238,
+    "survey_seen": 11797,
+    "homescreen_flow": 9757,
+    "room_join": 9315,
+    "escape_flow": 9092,
+    "page_exit": 7251,
+    "client_error": 6854,
+    "room_create": 4686,
+    "survey_skip": 4640,
+    "prompt_suppressed": 4445,
+    "versus_invite": 3837,
+    "layout_change": 1931,
+    "room_view": 1769,
+    "layout_open": 1452,
+    "mastery_promote": 1337,
+    "survey_open": 1179,
+    "domain_move": 764,
+    "survey_submit": 426,
+    "share": 335
+  }
+}

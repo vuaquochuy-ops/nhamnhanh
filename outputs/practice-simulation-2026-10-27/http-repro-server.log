@@ -1,0 +1,17 @@
+(node:36488) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Server Nhẩm Nhanh đang chạy ở cổng 0
+  ws://192.168.102.3:0
+Để server chạy trong lúc chơi. Nhấn Ctrl + C để dừng.
+
+Kiểm thử ở cổng 63928
+{"event":"training_request","requestId":"s33a047239f41aa35","at":1793074803185,"status":200,"outcome":"finished","totalMs":4.11,"stages":{"session":0.21,"auth":0.19,"body":0.02,"history":0.59,"state":0.03,"selection":1.1,"serialize":0.13}}
+{"event":"training_request","requestId":"sa4b88caac8210fc6","at":1793074803193,"status":200,"outcome":"finished","totalMs":1.31,"stages":{"session":0.09,"auth":0.08,"body":0.51,"history":0.01,"state":0.04,"command":0.3,"serialize":0.18}}
+{"event":"training_request","requestId":"s8262f3ed4a152a9c","at":1793074803196,"status":200,"outcome":"finished","totalMs":0.95,"stages":{"session":0.04,"auth":0.03,"body":0.08,"history":0,"state":0.05,"command":0.4,"serialize":0.24}}
+{"event":"training_request","requestId":"s13f90f9c7c664731","at":1793074803197,"status":200,"outcome":"finished","totalMs":0.55,"stages":{"session":0.03,"auth":0.03,"body":0.08,"history":0,"state":0.04,"command":0.16,"serialize":0.14}}
+{"event":"training_request","requestId":"s3e9e67b616ddae39","at":1793074803198,"status":200,"outcome":"finished","totalMs":0.5,"stages":{"session":0.03,"auth":0.03,"body":0.08,"history":0,"state":0.05,"command":0.08,"serialize":0.16}}
+{"event":"training_request","requestId":"s1280e519c2861d0b","at":1793074803200,"status":409,"outcome":"finished","totalMs":0.35,"stages":{"session":0.02,"auth":0.02,"body":0.07,"history":0,"state":0.04,"serialize":0.13}}
+{"event":"training_request","requestId":"s3fffb87e6093c561","at":1793074803201,"status":409,"outcome":"finished","totalMs":0.29,"stages":{"session":0.02,"auth":0.02,"body":0.06,"history":0,"state":0.03,"serialize":0.1}}
+{"event":"training_request","requestId":"sb979217575c4b681","at":1793074803202,"status":409,"outcome":"finished","totalMs":0.2,"stages":{"session":0.02,"auth":0.02,"body":0.05,"history":0,"state":0.03,"serialize":0.03}}
+{"event":"training_request","requestId":"sd1ed7ac8c0b7ce2c","at":1793074803202,"status":200,"outcome":"finished","totalMs":0.61,"stages":{"session":0.03,"auth":0.02,"body":0.08,"history":0,"state":0.04,"command":0.06,"serialize":0.26}}

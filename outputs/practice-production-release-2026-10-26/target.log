@@ -1,0 +1,15 @@
+
+> test:training-library-target
+> node --import tsx traininglibrarytargettest.ts
+
+(node:99719) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS real Tower inverse keeps D4 provenance and resolves X4 through the library
+PASS wrong source, unsupported domain and mismatched explicit course cannot fall back to division
+PASS guided API rejects opening D4 for a selected X4 need
+PASS a real D4 pass grants only D4 completion and leaves X4 need active
+PASS old erroneous D4 cutoff cannot hide inverse X4 evidence; new cutoff uses exact target/mode/scope
+PASS passing X4 closes the selected need and a later matching error reopens it
+PASS legacy in-flight wrong D4 context retains earned completion without writing a goal cutoff
+PASS direct D4 still routes to D4 and all 2932 authored facts keep their course
+{"status":"PASS","checks":8}

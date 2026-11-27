@@ -1,0 +1,102 @@
+
+> test:solo-result
+> tsx soloresulttest.ts
+
+(node:53743) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS solo results: 11 tower roasts/priorities, minimum question goals, actual t4 boss slots, strict score positions, share ties, EN, mixed guest/account fields, claim/self/test/rules, nonblocking cache
+
+> test:solo-result-client
+> node soloresultclienttest.cjs
+
+PASS solo result client: bundled/cache offline distribution, owner/mode/rules history and title isolation, broken storage, pre-countdown reads, no result await/network
+
+> test:sprint-result
+> tsx sprintresulttest.ts
+
+(node:53787) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS sprint result: vị trí mọi trường hợp, câu khịa, mục tiêu, phân phối server
+
+> test:sprint-result-client
+> node sprintresultclienttest.cjs
+
+PASS sprint result client: bundle/cache/storage failure/version, EN, tier cards, tracking and challenge isolation
+
+> test:sprint-entry-client
+> node sprintentryclienttest.cjs
+
+✓ Link Sprint → ticket đúng bậc → GamePlay trực tiếp; menu vào game trực tiếp, restart/offline/challenge và entry một lần.
+
+> test:sixseven-client
+> node sixsevenclienttest.cjs
+
+{
+  "pass": true,
+  "eggs": 44,
+  "sprintSessions": 600,
+  "terminalSeed": 361,
+  "collision": true,
+  "details": [
+    {
+      "mode": "blitz",
+      "duration": 1500,
+      "answers": 1460,
+      "count": 3,
+      "serverReplay": "exact"
+    },
+    {
+      "mode": "blitz",
+      "duration": 900,
+      "answers": 1460,
+      "count": 3,
+      "serverReplay": "exact"
+    },
+    {
+      "mode": "zen",
+      "duration": 1500,
+      "answers": 900,
+      "count": 3,
+      "serverReplay": "exact"
+    },
+    {
+      "mode": "zen",
+      "duration": 900,
+      "answers": 900,
+      "count": 3,
+      "serverReplay": "exact"
+    }
+  ]
+}
+
+> test:sixseven-audio
+> node sixsevenaudiotest.cjs
+
+PASS F audio: lazy decode, cached prepare, not-ready skip, mute, combo priority, duck, asset <40KB
+
+> test:sixseven-visual
+> node sixsevenvisualtest.cjs
+
+PASS prepared visual: no idle work, no trigger allocation/layout, fixed beat offsets, transform/opacity, reduced profile, cleanup
+
+> test:tower
+> tsx towertest.ts
+
+PASS tower content: 102600 independent answers; 11,000-answer replay; retry targets; prepared boss; endless floors.
+
+> test:engagement
+> tsx engagementtest.ts
+
+(node:53939) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Giữ dữ liệu cũ; chống trùng mốc mới; lọc thiết bị/mode; tách kết thúc; D1/D7 đủ thời gian; gom câu; bỏ dữ liệu riêng tư; dashboard hợp lệ
+
+> test:i18n
+> node i18ntest.cjs
+
+PASS: Vietnamese default on web+iOS for all device/browser languages, manual English/Vi restore, legacy auto migration, static page defaults, account isolation/offline/stale responses, text/SVG/accessibility/input preservation, all catalog placeholders.
+
+> test:server-package
+> node serverpackagetest.cjs
+
+PASS Dockerfile package: 130 runtime dependencies covered by Docker COPY; minimal packaged filesystem starts successfully.

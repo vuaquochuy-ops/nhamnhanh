@@ -1,0 +1,469 @@
+{
+  "forms": 65,
+  "newForms": 36,
+  "stages": 119,
+  "types": 270,
+  "generatedQuestions": 1300000,
+  "guideCount": 10077,
+  "finiteDomainWaits": 6,
+  "sprintBenchmarks": 27,
+  "blitzBenchmarks": 65,
+  "checks": 8,
+  "coverage": [
+    {
+      "id": "C1",
+      "generated": 20000,
+      "types": 3,
+      "bank": 28,
+      "stages": 1
+    },
+    {
+      "id": "C2",
+      "generated": 20000,
+      "types": 3,
+      "bank": 252,
+      "stages": 1
+    },
+    {
+      "id": "C3",
+      "generated": 20000,
+      "types": 4,
+      "bank": 387,
+      "stages": 2
+    },
+    {
+      "id": "C4",
+      "generated": 20000,
+      "types": 3,
+      "bank": 396,
+      "stages": 1
+    },
+    {
+      "id": "C5",
+      "generated": 20000,
+      "types": 3,
+      "bank": 656,
+      "stages": 1
+    },
+    {
+      "id": "C5a",
+      "generated": 20000,
+      "types": 3,
+      "bank": 1540,
+      "stages": 1
+    },
+    {
+      "id": "C5b",
+      "generated": 20000,
+      "types": 2,
+      "bank": 345,
+      "stages": 1
+    },
+    {
+      "id": "C6",
+      "generated": 20000,
+      "types": 4,
+      "bank": 1845,
+      "stages": 2
+    },
+    {
+      "id": "C7",
+      "generated": 20000,
+      "types": 3,
+      "bank": 1620,
+      "stages": 1
+    },
+    {
+      "id": "C8",
+      "generated": 20000,
+      "types": 4,
+      "bank": 32400,
+      "stages": 2
+    },
+    {
+      "id": "C9",
+      "generated": 20000,
+      "types": 5,
+      "bank": 32400,
+      "stages": 2
+    },
+    {
+      "id": "C9a",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "C10",
+      "generated": 20000,
+      "types": 3,
+      "bank": 384,
+      "stages": 2
+    },
+    {
+      "id": "C11",
+      "generated": 20000,
+      "types": 3,
+      "bank": 384,
+      "stages": 2
+    },
+    {
+      "id": "C12",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "C13",
+      "generated": 20000,
+      "types": 3,
+      "bank": 384,
+      "stages": 2
+    },
+    {
+      "id": "C14",
+      "generated": 20000,
+      "types": 3,
+      "bank": 384,
+      "stages": 2
+    },
+    {
+      "id": "M1",
+      "generated": 20000,
+      "types": 4,
+      "bank": 26,
+      "stages": 1
+    },
+    {
+      "id": "M2",
+      "generated": 20000,
+      "types": 4,
+      "bank": 22,
+      "stages": 1
+    },
+    {
+      "id": "M3",
+      "generated": 20000,
+      "types": 3,
+      "bank": 29,
+      "stages": 1
+    },
+    {
+      "id": "M4",
+      "generated": 20000,
+      "types": 4,
+      "bank": 79,
+      "stages": 2
+    },
+    {
+      "id": "M4a",
+      "generated": 20000,
+      "types": 2,
+      "bank": 39,
+      "stages": 1
+    },
+    {
+      "id": "M5",
+      "generated": 20000,
+      "types": 9,
+      "bank": 471,
+      "stages": 4
+    },
+    {
+      "id": "M6",
+      "generated": 20000,
+      "types": 6,
+      "bank": 477,
+      "stages": 1
+    },
+    {
+      "id": "M7",
+      "generated": 20000,
+      "types": 4,
+      "bank": 36,
+      "stages": 2
+    },
+    {
+      "id": "M8",
+      "generated": 20000,
+      "types": 3,
+      "bank": 171,
+      "stages": 2
+    },
+    {
+      "id": "M9",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "M10",
+      "generated": 20000,
+      "types": 2,
+      "bank": 256,
+      "stages": 1
+    },
+    {
+      "id": "M11",
+      "generated": 20000,
+      "types": 2,
+      "bank": 256,
+      "stages": 1
+    },
+    {
+      "id": "M12",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "D1",
+      "generated": 20000,
+      "types": 4,
+      "bank": 28,
+      "stages": 1
+    },
+    {
+      "id": "D2",
+      "generated": 20000,
+      "types": 4,
+      "bank": 28,
+      "stages": 1
+    },
+    {
+      "id": "D3",
+      "generated": 20000,
+      "types": 4,
+      "bank": 348,
+      "stages": 2
+    },
+    {
+      "id": "D4",
+      "generated": 20000,
+      "types": 4,
+      "bank": 84,
+      "stages": 2
+    },
+    {
+      "id": "D4a",
+      "generated": 20000,
+      "types": 4,
+      "bank": 200,
+      "stages": 2
+    },
+    {
+      "id": "D5",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "D6",
+      "generated": 20000,
+      "types": 4,
+      "bank": 408,
+      "stages": 2
+    },
+    {
+      "id": "D7",
+      "generated": 20000,
+      "types": 4,
+      "bank": 466,
+      "stages": 2
+    },
+    {
+      "id": "P1",
+      "generated": 20000,
+      "types": 6,
+      "bank": 338,
+      "stages": 3
+    },
+    {
+      "id": "P2",
+      "generated": 20000,
+      "types": 30,
+      "bank": 269,
+      "stages": 7
+    },
+    {
+      "id": "P3",
+      "generated": 20000,
+      "types": 10,
+      "bank": 245,
+      "stages": 1
+    },
+    {
+      "id": "P4",
+      "generated": 20000,
+      "types": 4,
+      "bank": 48,
+      "stages": 2
+    },
+    {
+      "id": "P5",
+      "generated": 20000,
+      "types": 4,
+      "bank": 375,
+      "stages": 2
+    },
+    {
+      "id": "P6",
+      "generated": 20000,
+      "types": 4,
+      "bank": 368,
+      "stages": 2
+    },
+    {
+      "id": "P7",
+      "generated": 20000,
+      "types": 7,
+      "bank": 196,
+      "stages": 2
+    },
+    {
+      "id": "S1",
+      "generated": 20000,
+      "types": 3,
+      "bank": 10,
+      "stages": 1
+    },
+    {
+      "id": "S2",
+      "generated": 20000,
+      "types": 2,
+      "bank": 8,
+      "stages": 2
+    },
+    {
+      "id": "S3",
+      "generated": 20000,
+      "types": 2,
+      "bank": 5,
+      "stages": 1
+    },
+    {
+      "id": "S4",
+      "generated": 20000,
+      "types": 2,
+      "bank": 13,
+      "stages": 2
+    },
+    {
+      "id": "S5",
+      "generated": 20000,
+      "types": 2,
+      "bank": 8,
+      "stages": 2
+    },
+    {
+      "id": "S6",
+      "generated": 20000,
+      "types": 2,
+      "bank": 13,
+      "stages": 2
+    },
+    {
+      "id": "S7",
+      "generated": 20000,
+      "types": 2,
+      "bank": 25,
+      "stages": 2
+    },
+    {
+      "id": "S8",
+      "generated": 20000,
+      "types": 2,
+      "bank": 25,
+      "stages": 2
+    },
+    {
+      "id": "S9",
+      "generated": 20000,
+      "types": 4,
+      "bank": 98,
+      "stages": 4
+    },
+    {
+      "id": "X1",
+      "generated": 20000,
+      "types": 4,
+      "bank": 112,
+      "stages": 1
+    },
+    {
+      "id": "X2",
+      "generated": 20000,
+      "types": 4,
+      "bank": 2128,
+      "stages": 2
+    },
+    {
+      "id": "X3",
+      "generated": 20000,
+      "types": 4,
+      "bank": 4761,
+      "stages": 2
+    },
+    {
+      "id": "X4",
+      "generated": 20000,
+      "types": 4,
+      "bank": 126,
+      "stages": 2
+    },
+    {
+      "id": "X5",
+      "generated": 20000,
+      "types": 6,
+      "bank": 13559,
+      "stages": 2
+    },
+    {
+      "id": "X5a",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "X6",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "X7",
+      "generated": 20000,
+      "types": 2,
+      "bank": 72,
+      "stages": 1
+    },
+    {
+      "id": "X8",
+      "generated": 20000,
+      "types": 4,
+      "bank": 333,
+      "stages": 2
+    },
+    {
+      "id": "X9",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    },
+    {
+      "id": "T1",
+      "generated": 20000,
+      "types": 4,
+      "bank": 512,
+      "stages": 2
+    }
+  ]
+}

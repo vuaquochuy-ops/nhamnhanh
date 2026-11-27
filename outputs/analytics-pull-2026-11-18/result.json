@@ -1,0 +1,64 @@
+{
+  "snapshotAtVN": "2026-11-18T15:52:19.473000+07:00",
+  "lastReceivedAtVN": "2026-11-18T15:48:20.643000+07:00",
+  "tableCount": 36,
+  "rowCount": 14598996,
+  "counts": {
+    "escape_redemptions": 1137,
+    "domain_moves": 710,
+    "training_library_events": 280924,
+    "tower_receipts": 20127,
+    "tower_rollouts": 1,
+    "research_events": 6874403,
+    "events": 682480,
+    "research_links": 26,
+    "research_arrivals": 51069,
+    "research_surveys": 16142,
+    "research_survey_manual": 1795,
+    "research_return_surveys": 5731,
+    "research_feedback": 2,
+    "research_flags": 3,
+    "runs": 59478,
+    "sprint_mastery_attempts": 168279,
+    "sprint_mastery_state": 15805,
+    "sprint_mastery_completions": 52,
+    "sprint_mastery_meta": 6,
+    "ratings": 2193,
+    "rating_history": 45499,
+    "skill_stats": 2249330,
+    "versus_aliases": 2195,
+    "versus_matches": 5336,
+    "versus_observations": 5694,
+    "versus_study_plans": 1,
+    "versus_study_devices": 5213,
+    "versus_study_exposures": 104,
+    "versus_study_assignments": 149,
+    "versus_study_encounters": 225,
+    "versus_study_matches": 628,
+    "versus_study_event_owners": 4008500,
+    "versus_study_meta": 3,
+    "group_bouts": 1843,
+    "group_rounds": 3395,
+    "guest_results": 90518
+  },
+  "missing": [],
+  "localSQLiteUpdated": true,
+  "verification": "pull helper completed SHA-256, gzip CRC, SQLite quick_check and all manifest counts",
+  "sqliteBytes": 12814057472,
+  "removedOldFiles": [
+    {
+      "file": "work/analytics/before-ranked-20261116.sqlite.gz",
+      "bytes": 872604376
+    },
+    {
+      "file": "work/analytics/latest.sqlite.gz",
+      "bytes": 1661309268
+    },
+    {
+      "file": "work/analytics/latest.sqlite.gz.json",
+      "bytes": 1477
+    }
+  ],
+  "deletedBytes": 2533915121,
+  "diskFreeGiB": 22.13
+}

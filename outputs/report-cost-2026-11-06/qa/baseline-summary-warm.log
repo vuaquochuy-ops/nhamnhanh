@@ -1,0 +1,7 @@
+(node:30856) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"part":"overview","prepareMs":45117.298791,"runMs":794.4920839999977,"elapsedMs":45911.790875,"rss":2205057024,"heap":1831203872}
+{"part":"retention","prepareMs":0.28312500000174623,"runMs":2921.767374999996,"elapsedMs":48833.841374999996,"rss":2169700352,"heap":1881008008}
+{"part":"activation","prepareMs":0.22229100000549806,"runMs":47196.883,"elapsedMs":96030.946666,"rss":2952740864,"heap":2950365080}
+{"part":"channels","prepareMs":0.3508339999971213,"runMs":1605.8704580000049,"elapsedMs":97637.167958,"rss":3101605888,"heap":1121397640}
+{"scope":"summary","snapshotAt":1793947337497,"events":2560653,"ms":97638.623583,"steps":[{"part":"overview","prepareMs":45117.298791,"runMs":794.4920839999977,"elapsedMs":45911.790875,"rss":2205057024,"heap":1831203872},{"part":"retention","prepareMs":0.28312500000174623,"runMs":2921.767374999996,"elapsedMs":48833.841374999996,"rss":2169700352,"heap":1881008008},{"part":"activation","prepareMs":0.22229100000549806,"runMs":47196.883,"elapsedMs":96030.946666,"rss":2952740864,"heap":2950365080},{"part":"channels","prepareMs":0.3508339999971213,"runMs":1605.8704580000049,"elapsedMs":97637.167958,"rss":3101605888,"heap":1121397640}],"bytes":335409,"sha256":"529e47252bc1930fe2ff6452b242f747fd934f2fb4af8577dcea159b8baa8110","rss":3102654464,"peakRssKiB":3064096,"heap":1122125744}

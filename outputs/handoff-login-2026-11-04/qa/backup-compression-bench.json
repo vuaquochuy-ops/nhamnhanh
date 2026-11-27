@@ -1,0 +1,19 @@
+{
+  "description": "Fixed 256 MiB prefix of existing private SQLite snapshot; stream only, no player queries, no production changes; host benchmark not a Railway timing guarantee",
+  "results": [
+    {
+      "level": 6,
+      "inputBytes": 268435456,
+      "compressedBytes": 28731348,
+      "elapsedMs": 1863,
+      "inputSha256": "dc23919b56c4238ea287eef87abfd125b1fbaf0dd0ee6b7150c0f020819660fe"
+    },
+    {
+      "level": 1,
+      "inputBytes": 268435456,
+      "compressedBytes": 39529475,
+      "elapsedMs": 809,
+      "inputSha256": "dc23919b56c4238ea287eef87abfd125b1fbaf0dd0ee6b7150c0f020819660fe"
+    }
+  ]
+}

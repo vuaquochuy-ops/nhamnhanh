@@ -1,0 +1,312 @@
+{
+ "snapshotAtVN": "2026-11-26T12:04:23.164000+07:00",
+ "lastReceivedAtVN": "2026-11-26T11:59:09.337000+07:00",
+ "funnel": {
+  "admin.all_history": {
+   "all": {
+    "visitors": 31882,
+    "loaded": 31760,
+    "interacted": 24863,
+    "entered": 22207,
+    "started": 24039,
+    "finished": 19166,
+    "replayed": 15507,
+    "returned": 5550,
+    "mature": 23050,
+    "threeDays": 2380,
+    "surveySeen": 17069,
+    "surveySkipped": 5857,
+    "surveyAnswered": 853
+   },
+   "app": {
+    "visitors": 4315,
+    "loaded": 4315,
+    "interacted": 4306,
+    "entered": 4214,
+    "started": 4222,
+    "finished": 3885,
+    "replayed": 3639,
+    "returned": 2569,
+    "mature": 3859,
+    "threeDays": 1417,
+    "surveySeen": 3822,
+    "surveySkipped": 1159,
+    "surveyAnswered": 285
+   },
+   "web": {
+    "visitors": 27567,
+    "loaded": 27445,
+    "interacted": 20557,
+    "entered": 17993,
+    "started": 19817,
+    "finished": 15281,
+    "replayed": 11868,
+    "returned": 2981,
+    "mature": 19191,
+    "threeDays": 963,
+    "surveySeen": 13247,
+    "surveySkipped": 4698,
+    "surveyAnswered": 568
+   }
+  },
+  "admin.from_20_11": {
+   "all": {
+    "visitors": 1531,
+    "loaded": 1507,
+    "interacted": 1029,
+    "entered": 848,
+    "started": 961,
+    "finished": 772,
+    "replayed": 657,
+    "returned": 228,
+    "mature": 0,
+    "threeDays": 0,
+    "surveySeen": 634,
+    "surveySkipped": 160,
+    "surveyAnswered": 31
+   },
+   "app": {
+    "visitors": 381,
+    "loaded": 381,
+    "interacted": 378,
+    "entered": 351,
+    "started": 352,
+    "finished": 308,
+    "replayed": 281,
+    "returned": 153,
+    "mature": 0,
+    "threeDays": 0,
+    "surveySeen": 294,
+    "surveySkipped": 88,
+    "surveyAnswered": 17
+   },
+   "web": {
+    "visitors": 1150,
+    "loaded": 1126,
+    "interacted": 651,
+    "entered": 497,
+    "started": 609,
+    "finished": 464,
+    "replayed": 376,
+    "returned": 75,
+    "mature": 0,
+    "threeDays": 0,
+    "surveySeen": 340,
+    "surveySkipped": 72,
+    "surveyAnswered": 14
+   }
+  },
+  "strict.all_history": {
+   "all": {
+    "visitors": 31768,
+    "loaded": 31648,
+    "interacted": 24784,
+    "entered": 22171,
+    "started": 23993,
+    "finished": 19135,
+    "replayed": 15497,
+    "returned": 5549,
+    "mature": 23004,
+    "threeDays": 2380,
+    "surveySeen": 17063,
+    "surveySkipped": 5857,
+    "surveyAnswered": 853
+   },
+   "app": {
+    "visitors": 4315,
+    "loaded": 4315,
+    "interacted": 4306,
+    "entered": 4214,
+    "started": 4222,
+    "finished": 3885,
+    "replayed": 3639,
+    "returned": 2569,
+    "mature": 3859,
+    "threeDays": 1417,
+    "surveySeen": 3822,
+    "surveySkipped": 1159,
+    "surveyAnswered": 285
+   },
+   "web": {
+    "visitors": 27453,
+    "loaded": 27333,
+    "interacted": 20478,
+    "entered": 17957,
+    "started": 19771,
+    "finished": 15250,
+    "replayed": 11858,
+    "returned": 2980,
+    "mature": 19145,
+    "threeDays": 963,
+    "surveySeen": 13241,
+    "surveySkipped": 4698,
+    "surveyAnswered": 568
+   }
+  },
+  "strict.from_20_11": {
+   "all": {
+    "visitors": 1531,
+    "loaded": 1507,
+    "interacted": 1029,
+    "entered": 848,
+    "started": 961,
+    "finished": 772,
+    "replayed": 657,
+    "returned": 228,
+    "mature": 0,
+    "threeDays": 0,
+    "surveySeen": 634,
+    "surveySkipped": 160,
+    "surveyAnswered": 31
+   },
+   "app": {
+    "visitors": 381,
+    "loaded": 381,
+    "interacted": 378,
+    "entered": 351,
+    "started": 352,
+    "finished": 308,
+    "replayed": 281,
+    "returned": 153,
+    "mature": 0,
+    "threeDays": 0,
+    "surveySeen": 294,
+    "surveySkipped": 88,
+    "surveyAnswered": 17
+   },
+   "web": {
+    "visitors": 1150,
+    "loaded": 1126,
+    "interacted": 651,
+    "entered": 497,
+    "started": 609,
+    "finished": 464,
+    "replayed": 376,
+    "returned": 75,
+    "mature": 0,
+    "threeDays": 0,
+    "surveySeen": 340,
+    "surveySkipped": 72,
+    "surveyAnswered": 14
+   }
+  }
+ },
+ "surveyA_since_20_11": {
+  "answers": 40,
+  "age": {
+   "20_24": 8,
+   "under18": 8,
+   "unanswered": 17,
+   "25_29": 2,
+   "18_19": 4,
+   "private": 1
+  },
+  "motive": {
+   "less_scrolling": 12,
+   "mastery": 5,
+   "practice": 5,
+   "unanswered": 15,
+   "short_fun": 1,
+   "curious": 2
+  },
+  "by_day": {
+   "2026-11-20": 6,
+   "2026-11-21": 6,
+   "2026-11-22": 8,
+   "2026-11-23": 4,
+   "2026-11-24": 4,
+   "2026-11-25": 11,
+   "2026-11-26": 1
+  }
+ },
+ "return_survey_since_20_11": {
+  "opened": 1364,
+  "seen": 1251,
+  "skipped": 926,
+  "submitted": 195,
+  "reasons": {
+   "record": 28,
+   "break": 59,
+   "social": 7,
+   "practice": 53,
+   "reminded": 4,
+   "unfinished": 10,
+   "other": 10,
+   "no_goal": 24
+  },
+  "by_mode": {
+   "sprint": 147,
+   "blitz": 23,
+   "group": 5,
+   "zen": 14,
+   "versus": 6
+  },
+  "with_note": 0
+ },
+ "manual_survey_since_20_11": {
+  "submitted": 39,
+  "mode": {
+   "zen": 10,
+   "null": 6,
+   "sprint": 16,
+   "blitz": 4,
+   "versus": 3
+  },
+  "age": {
+   "unanswered": 20,
+   "20_24": 6,
+   "under18": 7,
+   "25_29": 1,
+   "18_19": 4,
+   "private": 1
+  },
+  "motive": {
+   "unanswered": 18,
+   "less_scrolling": 10,
+   "practice": 5,
+   "mastery": 3,
+   "curious": 2,
+   "short_fun": 1
+  },
+  "fun_avg": 3.83,
+  "difficulty_avg": 3.18,
+  "input_avg": 2.79,
+  "replay_avg": 3.22,
+  "dist": {
+   "fun": {
+    "null": 10,
+    "1": 3,
+    "5": 7,
+    "4": 17,
+    "3": 1,
+    "2": 1
+   },
+   "difficulty": {
+    "null": 6,
+    "5": 6,
+    "3": 15,
+    "4": 5,
+    "2": 3,
+    "1": 4
+   },
+   "input": {
+    "null": 11,
+    "4": 6,
+    "2": 10,
+    "5": 2,
+    "3": 7,
+    "1": 3
+   },
+   "replay": {
+    "null": 12,
+    "3": 10,
+    "5": 3,
+    "4": 8,
+    "2": 4,
+    "1": 2
+   }
+  },
+  "with_note": 16
+ },
+ "feedback_since_20_11": 0
+}

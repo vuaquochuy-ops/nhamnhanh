@@ -1,0 +1,167 @@
+PASS test
+PASS test:hardening
+PASS test:survival
+PASS test:group
+PASS test:accounts
+PASS test:recovery
+PASS test:feedback
+PASS test:skills
+PASS test:rating
+PASS test:research
+PASS test:analytics
+PASS test:input
+PASS test:input-net
+PASS test:guest
+PASS test:queue
+PASS test:survey
+PASS test:temple
+PASS test:password-reset
+PASS test:feel
+PASS test:engagement
+PASS test:versus-history
+PASS test:versus-results
+PASS test:report-performance
+PASS test:activation
+PASS test:activation-client
+PASS test:manual-recovery
+PASS test:return-survey
+PASS test:mastery
+PASS test:questions
+PASS test:question-tickets
+PASS test:question-net
+PASS test:mastery-tracking
+PASS test:mastery-tracking-client
+PASS test:delete-account
+PASS test:sprint-entry-client
+PASS test:native-client
+PASS test:native-audio
+PASS test:native-stability
+PASS test:native-pad
+PASS test:native-parity
+PASS test:native-effects
+PASS test:native-result-motion
+PASS test:native-ui-audit-fixes
+PASS test:throne-share-client
+PASS test:group-throne
+PASS test:group-session
+PASS test:group-session-net
+PASS test:group-tracking-client
+FAIL test:group-persistence
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-key-fix-20261029/server/grouppersistencetest.ts:11
+async function boot(){child=spawn(process.execPath,['--import','tsx','index.ts'],{cwd:process.cwd(),env:{...process.env,DB_PATH:join(folder,'test.sqlite'),PORT:String(port),ADMIN_TOKEN:'restart-test-only'},stdio:'ignore'});for(let i=0;i<100;i++){try{const r=await fetch(`http://127.0.0.1:${port}/health`);if(r.ok)return;}catch{}await sleep(50);}throw Error('Không khởi động được server kiểm thử restart');}
+                                                                                                                                                                                                                                                                                                                                                               ^
+
+Error: Không khởi động được server kiểm thử restart
+    at boot (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-key-fix-20261029/server/grouppersistencetest.ts:11:352)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-key-fix-20261029/server/grouppersistencetest.ts:15:2)
+
+Node.js v24.10.0
+
+PASS test:versus-combat
+PASS test:versus-combat-net
+PASS test:versus-client
+PASS test:group-feedback-client
+PASS test:duel-feedback
+PASS test:versus-pairs
+PASS test:versus-pairs-net
+PASS test:tower
+PASS test:tower-net
+PASS test:tower-tracking
+PASS test:tower-client
+PASS test:tower-report-v2
+PASS test:tower-report-performance
+PASS test:tower-screen-qa
+PASS test:pencil
+PASS test:i18n
+PASS test:language-account
+PASS test:copy
+PASS test:i18n-ui
+PASS test:app-links
+PASS test:link-entry
+PASS test:result-share
+PASS test:result-image-hook
+PASS test:safety
+FAIL test:safety-net
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:47005) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-key-fix-20261029/server/safetynettest.ts:29:151) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:safety-client
+PASS test:buffered-feedback
+PASS test:audio-preferences
+PASS test:music-recovery
+PASS test:account-session-client
+PASS test:connection-timing
+PASS test:survey-client
+PASS test:account-api-client
+PASS test:group-connection-client
+PASS test:versus-entry-client
+FAIL test:versus-entry-net
+(node:47089) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Server must start on isolated ephemeral port
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-practice-key-fix-20261029/server/versusentrynettest.ts:33:47) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:versus-entry-storage
+PASS test:native-practice-ui
+PASS test:native-practice-bridge
+PASS test:native-practice-screen
+PASS test:training
+PASS test:training-net
+PASS test:training-fixtures
+PASS test:training-explanations
+PASS test:training-journey
+PASS test:training-blitz
+PASS test:training-library
+PASS test:training-blitz-net
+PASS test:training-tower-net
+PASS test:training-tower
+PASS test:training-library-target
+PASS test:training-library-evidence
+PASS test:training-library-context
+PASS test:training-library-context-net
+PASS test:training-library-policy
+PASS test:training-library-policy-net
+PASS test:training-history
+PASS test:training-operation-goals
+PASS test:training-library-v2
+PASS test:training-library-logic-fixes
+PASS test:training-library-batch
+PASS test:training-library-v2-net
+PASS test:training-production
+PASS test:native-practice-flow-net
+PASS test:native-practice-flow-client
+PASS test:native-practice-flow-nav
+PASS test:practice-localization
+PASS test:training-library-journal
+PASS test:training-journal-client
+PASS test:practice-input-crash
+Các test chưa qua: test:group-persistence, test:safety-net, test:versus-entry-net

@@ -1,0 +1,241 @@
+<title>Khung chân màn kết quả</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Bố cục: thanh chọn nền tảng ở trên, hai điện thoại "Hiện tại" và "Sau khi sửa" đặt cạnh nhau, ghi chú thay đổi bên dưới. */
+:root{
+  --bg:#F5F7FA; --fg:#1C2A4A; --muted:#5B6B8C; --line:#D5DDE8; --card:#FFFFFF; --accent:#D6362F; --mark:#FFE45C;
+  /* màu trong game (giữ cố định trong điện thoại) */
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3; --ink:#1C2A4A; --inkSoft:#5B6B8C; --red:#D6362F; --hl:#FFE45C;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#11161F;--fg:#E7ECF4;--muted:#9AA8C0;--line:#2A3446;--card:#182030;--accent:#FF6B62;--mark:#FFE45C;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11161F;--fg:#E7ECF4;--muted:#9AA8C0;--line:#2A3446;--card:#182030;--accent:#FF6B62;--mark:#FFE45C;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.wrap{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1{font-size:22px;margin:0;text-wrap:balance}
+.lead{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:65ch}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{font:600 14px var(--font);color:var(--fg);background:transparent;border:0;padding:9px 14px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.seg button:focus-visible,.chk input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.chk{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--muted)}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.col{min-width:0;display:flex;flex-direction:column;gap:8px}
+.col h2{font-size:15px;margin:0;display:flex;gap:8px;align-items:baseline}
+.col h2 span{font-weight:500;color:var(--muted);font-size:13px}
+.stage{position:relative;width:100%}
+.device{position:absolute;left:0;top:0;width:446px;height:948px;transform-origin:0 0;border-radius:62px;background:#0E1320;padding:8px;box-sizing:border-box}
+.screen{position:relative;width:430px;height:932px;border-radius:54px;overflow:hidden;background:var(--paper);font-family:var(--font);color:var(--ink)}
+.gridbg{background-color:var(--paper);background-image:linear-gradient(var(--gridMajor) 1px,transparent 1px),linear-gradient(90deg,var(--gridMajor) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+.abs{position:absolute;left:0;right:0}
+.status{top:0;height:54px;display:flex;justify-content:space-between;align-items:center;padding:6px 40px 0 52px;font:600 17px var(--font);color:#000;background:#E8EDF3;z-index:3}
+.status.app{background:var(--paper)}
+.url{position:absolute;left:16px;right:16px;top:50px;height:44px;border-radius:22px;background:rgba(245,248,252,.96);box-shadow:0 2px 10px rgba(20,30,60,.12);display:flex;align-items:center;justify-content:center;font:500 16px var(--font);color:#111;z-index:4}
+.topband{top:0;height:108px;background:#E8EDF3;z-index:2}
+.scroll{overflow:hidden;z-index:1}
+.content{padding:0 24px;display:flex;flex-direction:column}
+.mode{font-size:17px;font-weight:700;color:var(--inkSoft);margin-top:24px}
+.lbl{font-size:13px;color:var(--inkSoft);margin-top:22px}
+.score{font-size:84px;font-weight:900;letter-spacing:-2px;line-height:1;margin-top:6px;font-variant-numeric:tabular-nums}
+.stamp{align-self:flex-start;border:2px solid var(--red);color:var(--red);font-weight:800;font-size:15px;padding:6px 12px;transform:rotate(-1.5deg);margin-top:14px;background:rgba(255,255,255,.4)}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.6px;color:var(--inkSoft);margin-top:28px}
+.title{align-self:flex-start;border:3px solid var(--red);border-radius:14px;color:var(--red);font-weight:900;font-size:40px;padding:6px 18px;transform:rotate(-2deg);margin-top:10px}
+.quip{font-size:19px;font-weight:800;margin-top:12px}.quip b{color:var(--red)}
+.rank{font-size:17px;font-weight:600;margin-top:22px}
+.bar{height:10px;border:2px solid var(--ink);border-radius:8px;margin-top:30px;background:#fff;position:relative}
+.bar i{position:absolute;right:0;top:0;bottom:0;width:8%;background:var(--ink)}
+.barl{display:flex;justify-content:space-between;font-size:12px;color:var(--inkSoft);margin-top:6px;font-weight:600}
+.secondary{height:50px;border:2px solid var(--ink);border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;margin-top:22px;flex:none}
+.footer{z-index:2;background:var(--paper);border-top:1px solid var(--gridMajor);padding:8px 24px 0;display:flex;flex-direction:column;box-sizing:border-box}
+.goals{display:flex;gap:10px;padding:2px 0 10px}
+.goal{flex:1;padding-left:10px;border-left:3px solid var(--gridMajor);display:flex;flex-direction:column;gap:1px}
+.goal.near{border-color:var(--hl)}
+.goal .k{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--inkSoft)}
+.goal .v{font-size:14px;line-height:19px}
+.goal.near .v{font-weight:800}
+.goals.compact{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:4px;padding:0 0 8px}
+.goals.compact .goal{display:contents}
+.goals.compact .k{font-size:11px;line-height:19px;padding-left:8px;border-left:3px solid var(--gridMajor);white-space:nowrap}
+.goals.compact .goal.near .k{border-color:var(--hl)}
+.goals.compact .v{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.primary{height:58px;border-radius:14px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;flex:none}
+.link{display:flex;align-items:center;justify-content:center;color:var(--inkSoft);font-weight:600;font-size:16px;flex:none;position:relative}
+.slot{flex:none}
+.below{z-index:2}
+.toolbar{position:absolute;left:28px;right:28px;height:50px;border-radius:25px;background:rgba(248,250,253,.97);box-shadow:0 2px 12px rgba(20,30,60,.14);display:flex;justify-content:space-around;align-items:center;z-index:5;font-size:22px;color:#111}
+.toolbar span{opacity:.85}.toolbar span.off{opacity:.3}
+.homebar{position:absolute;left:50%;bottom:8px;width:140px;height:5px;margin-left:-70px;border-radius:3px;background:#111;z-index:5}
+/* thước đo */
+.meas{position:absolute;z-index:6;left:auto;right:6px;width:0;border-left:2px solid var(--red)}
+.meas::before,.meas::after{content:"";position:absolute;left:-7px;width:12px;border-top:2px solid var(--red)}
+.meas::before{top:0}.meas::after{bottom:0}
+.meas b{position:absolute;right:8px;top:50%;transform:translateY(-50%);white-space:nowrap;background:var(--red);color:#fff;font:800 13px var(--font);padding:3px 7px;border-radius:6px}
+.hit{position:absolute;left:24px;right:24px;border:1.5px dashed var(--red);border-radius:8px;z-index:6;pointer-events:none}
+.hit b{position:absolute;left:6px;top:-9px;background:var(--paper);color:var(--red);font:700 11px var(--font);padding:0 4px}
+.zone{position:absolute;left:0;right:0;z-index:6;pointer-events:none;background:repeating-linear-gradient(45deg,rgba(214,54,47,.16) 0 6px,transparent 6px 12px)}
+.hide-meas .meas,.hide-meas .hit,.hide-meas .zone{display:none}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-width:0}
+.note h3{margin:0 0 8px;font-size:14px}
+.note ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.45}
+.note .num{font-variant-numeric:tabular-nums;font-weight:700}
+.caveat{font-size:13px;color:var(--muted);line-height:1.5;max-width:70ch}
+@media (max-width:640px){.notes{grid-template-columns:1fr}.phones{gap:10px}.col h2 span{display:none}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Khung chân màn kết quả</h1>
+    <p class="lead">So sánh khoảng trống dưới "Về màn hình chính" trước và sau khi sửa. Màn mẫu dựng theo ảnh Cháy Não của Huy trên Safari, đo bằng pt của iPhone 430 × 932.</p>
+  </header>
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Nền tảng">
+      <button id="p-web" aria-pressed="true" data-p="web">Web trên Safari</button>
+      <button id="p-app" aria-pressed="false" data-p="app">App iPhone</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="meas" checked> Hiện thước đo</label>
+  </div>
+
+  <div class="phones" id="phones">
+    <div class="col"><h2>Hiện tại <span id="cap-now"></span></h2><div class="stage" id="s-now"></div></div>
+    <div class="col"><h2>Sau khi sửa <span id="cap-fix"></span></h2><div class="stage" id="s-fix"></div></div>
+  </div>
+
+  <div class="notes">
+    <div class="note"><h3>Thay đổi</h3><ul id="changes"></ul></div>
+    <div class="note"><h3>Kết quả</h3><ul id="results"></ul></div>
+  </div>
+  <p class="caveat" id="caveat"></p>
+</div>
+
+<script>
+const W=430,H=932;
+// Hình học (pt). Web: Safari iOS 26, trang kết thúc ở 838, thanh nổi 854–904 (đo từ ảnh của Huy).
+const P={
+  web:{pageTop:108,pageBottom:838,obstacle:854,obstacleName:'thanh Safari'},
+  app:{pageTop:54,pageBottom:898,obstacle:919,obstacleName:'vạch Home'}
+};
+// Thành phần khung chân
+function footerSpec(p,fix){
+  if(p==='web') return fix?{padB:0,link:44,slot:0,end:6}:{padB:8,link:44,slot:0};
+  return fix?{padB:0,link:44,slot:0,end:6}:{padB:8,link:44,slot:44};
+}
+const GOALS=75, PRIMARY=58, PADT=8, BORDER=1;
+
+function phone(p,fix){
+  const g=P[p], f=footerSpec(p,fix);
+  const G=fix?50:GOALS;
+  const footerH=BORDER+PADT+G+PRIMARY+f.link+f.slot+f.padB;
+  const footerBottom=g.pageBottom;
+  const footerTop=footerBottom-footerH;
+  const linkTop=footerTop+BORDER+PADT+G+PRIMARY;
+  const textBottom=f.end?linkTop+f.link-f.end:linkTop+f.link/2+9;
+  const gap=Math.round(g.obstacle-textBottom);
+  const hitTop=linkTop, hitH=44;
+  const belowBg = p==='web'
+    ? (fix?'background:var(--paper)':'background:#E1E6EE')
+    : (fix?'background:var(--paper)':'');
+  const belowCls = (p==='app'&&!fix)?'gridbg':'';
+  const status = p==='web'
+    ? `<div class="abs status">14:16<span>▮▮▮ ◔ 21</span></div><div class="abs topband"></div><div class="url">🔊&nbsp;&nbsp;nhamnhanh.com</div>`
+    : `<div class="abs status app">14:16<span>▮▮▮ ◔ 55</span></div>`;
+  const bottomChrome = p==='web'
+    ? `<div class="toolbar" style="top:${g.obstacle}px"><span>‹</span><span class="off">›</span><span>⇪</span><span>▯▯</span><span>⧉</span></div>`
+    : `<div class="homebar"></div>`;
+  const slot = f.slot?`<div class="slot" style="height:${f.slot}px"></div>`:'';
+  const slotZone = f.slot?`<div class="zone" style="top:${linkTop+f.link}px;height:${f.slot}px" title="Ô góp ý giữ chỗ"></div>`:'';
+  return `<div class="device"><div class="screen">
+    ${status}
+    <div class="abs scroll gridbg" style="top:${g.pageTop}px;height:${footerTop-g.pageTop}px">
+      <div class="content">
+        <div class="mode">Cháy Não · 60 giây</div>
+        <div class="lbl">Điểm · đã trừ 50 (1 sai, 1 bỏ qua)</div>
+        <div class="score">2.925</div>
+        <div class="stamp">Kỷ lục mới — cũ là 2.910</div>
+        <div class="eyebrow">DANH HIỆU</div>
+        <div class="title">Thần đồng</div>
+        <div class="quip">Khịa không nổi. <b>Cay thật.</b></div>
+        <div class="rank">Bạn hơn 92% người chơi Cháy Não.</div>
+        <div class="bar"><i></i></div>
+        <div class="barl"><span>Never Give Up nhất</span><span>điểm cao nhất</span></div>
+        <div class="secondary">Khoe &amp; thách bạn bè</div>
+        <div class="eyebrow" style="border-top:1px dashed var(--gridMajor);padding-top:14px">CHI TIẾT VÁN</div>
+      </div>
+    </div>
+    <div class="abs footer" style="top:${footerTop}px;height:${footerH}px;padding-bottom:${f.padB}px">
+      <div class="goals${fix?' compact':''}" style="height:${G}px;box-sizing:border-box">
+        <div class="goal"><span class="k">Lên danh hiệu</span><span class="v">Đúng thêm ~9 câu → <b>Máy tính người</b></span></div>
+        <div class="goal near"><span class="k">Phá kỷ lục</span><span class="v">2.925 điểm · vừa lập, giữ nhé</span></div>
+      </div>
+      <div class="primary">Chơi lại</div>
+      <div class="link" style="height:${f.link}px;${f.end?`align-items:flex-end;padding-bottom:${f.end}px;box-sizing:border-box`:''}">Về màn hình chính</div>
+      ${slot}
+    </div>
+    <div class="abs below ${belowCls}" style="top:${footerBottom}px;bottom:0;${belowBg}"></div>
+    ${bottomChrome}
+    ${slotZone}
+    <div class="hit" style="top:${hitTop}px;height:${hitH}px"><b>vùng bấm 44</b></div>
+    <div class="meas" style="top:${textBottom}px;height:${g.obstacle-textBottom}px"><b>trống ${gap} pt</b></div>
+  </div></div>`;
+}
+
+const TEXT={
+  web:{
+    capNow:'· Safari',capFix:'· Safari',
+    changes:[
+      'Khối "Lên danh hiệu / Phá kỷ lục" chuyển thành hai dòng ngang (nhãn bên trái, nội dung bên phải), thấp từ <span class="num">75</span> còn <span class="num">50</span> pt. Nút "Chơi lại" giữ nguyên.',
+      'Chữ "Về màn hình chính" đẩy xuống đáy hàng (cách đáy <span class="num">6</span> pt). Hàng vẫn cao <span class="num">44</span> pt nên vùng bấm không đổi, không đè lên nút "Chơi lại".',
+      'Bỏ lề <span class="num">8</span> pt ở đáy khung chân.',
+      'Dải hở ngay trên thanh Safari tô cùng màu giấy với khung chân.'
+    ],
+    caveat:'Dải dưới cùng là phần Safari giữ cho thanh của nó, web không bỏ được. Safari có tô dải đó theo màu khung chân hay không thì phải thử trên iPhone thật mới biết.'
+  },
+  app:{
+    capNow:'· bản 1.0.1',capFix:'· bản 1.0.2',
+    changes:[
+      'Khối "Lên danh hiệu / Phá kỷ lục" chuyển thành hai dòng ngang, thấp từ <span class="num">75</span> còn <span class="num">50</span> pt. Nút "Chơi lại" giữ nguyên.',
+      'Đưa bản sửa 08/11 vào app: ô góp ý <span class="num">44</span> pt thu về 0 khi không có lời mời (vùng gạch đỏ).',
+      'Chữ "Về màn hình chính" đẩy xuống đáy hàng, hàng vẫn cao <span class="num">44</span> pt nên vùng bấm không đổi.',
+      'Bỏ lề <span class="num">8</span> pt ở đáy. Vùng vạch Home tô cùng màu khung chân, thay cho nền ô lưới.'
+    ],
+    caveat:'Khi có lời mời góp ý thì hàng "Góp ý 4 câu cho cá heo" vẫn hiện ở chỗ ô gạch đỏ. Hai phiên bản chỉ khác nhau khi không có lời mời hoặc người chơi đã bấm ✕.'
+  }
+};
+
+let platform='web';
+try{platform=localStorage.getItem('footer-proto-p')||'web'}catch(e){}
+
+function gapOf(p,fix){const g=P[p],f=footerSpec(p,fix);const lt=g.pageBottom-f.padB-f.slot-f.link;return Math.round(g.obstacle-(f.end?lt+f.link-f.end:lt+f.link/2+9));}
+
+function render(){
+  document.getElementById('s-now').innerHTML=phone(platform,false);
+  document.getElementById('s-fix').innerHTML=phone(platform,true);
+  const t=TEXT[platform];
+  document.getElementById('cap-now').textContent=t.capNow;
+  document.getElementById('cap-fix').textContent=t.capFix;
+  document.getElementById('changes').innerHTML=t.changes.map(x=>`<li>${x}</li>`).join('');
+  const a=gapOf(platform,false),b=gapOf(platform,true),name=P[platform].obstacleName;
+  const more = platform==='web'?33:77;
+  document.getElementById('results').innerHTML=[
+    `Từ chữ "Về màn hình chính" tới ${name}: <span class="num">${a}</span> → <span class="num">${b}</span> pt.`,
+    `Phần cuộn phía trên rộng thêm <span class="num">${more}</span> pt.`,
+    platform==='web'?'Không còn đường ranh hai màu giữa khung chân và dải Safari.':'Chữ nằm sát vạch Home giống trên web.'
+  ].map(x=>`<li>${x}</li>`).join('');
+  document.getElementById('caveat').textContent=t.caveat;
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.p===platform)));
+  fit();
+}
+function fit(){
+  document.querySelectorAll('.stage').forEach(s=>{
+    const w=s.clientWidth, sc=Math.min(1,w/446);
+    const d=s.querySelector('.device'); if(!d)return;
+    d.style.transform=`scale(${sc})`; s.style.height=(948*sc)+'px';
+  });
+}
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{platform=b.dataset.p;try{localStorage.setItem('footer-proto-p',platform)}catch(e){}render();}));
+document.getElementById('meas').addEventListener('change',e=>document.getElementById('phones').classList.toggle('hide-meas',!e.target.checked));
+new ResizeObserver(fit).observe(document.getElementById('phones'));
+render();
+</script>

@@ -1,0 +1,43 @@
+import assert from 'node:assert/strict';
+import { randomBytes } from 'node:crypto';
+import { DatabaseSync } from 'node:sqlite';
+import { comboFeel, COMBO_STEPS, FEEL_VERSION } from '../src/engine/feel';
+import { FeelMetrics, FeedbackGate } from '../src/engine/feelMetrics';
+import { feelReport } from './feelReport';
+import { newRoomCode } from './roomCodes';
+import { initResearch, ingestEvents, researchReport, setResearchFlag } from './research';
+import { TRACKING_VERSION } from '../src/engine/research';
+for (const [n,stage] of [[1,0],[5,1],[10,2],[15,3],[20,4],[30,5]]) assert.equal(comboFeel(n).stage,stage);
+assert.notEqual(comboFeel(20).name,comboFeel(10).name);
+assert.ok(comboFeel(24).pulse>comboFeel(21).pulse);
+assert.ok(comboFeel(10000).power<=1); assert.ok(comboFeel(10000).pulse<1.3);
+const metrics=new FeelMetrics();
+assert.deepEqual(metrics.answer(true,20,19,500),[5,10,15,20]);
+assert.deepEqual(metrics.answer(false,0,20,1000),[]);
+assert.deepEqual(metrics.answer(true,1,0,1100),[]);
+metrics.answer(false,0,1,1300); metrics.answer(true,1,0,15000);
+assert.deepEqual(metrics.answer(true,30,29,20000),[30]);
+const m=metrics.snapshot();assert.equal(m.maxCombo,30);assert.equal(m.breaks,1);assert.equal(m.maxLostCombo,20);assert.equal(m.errors,2);assert.equal(m.answeredAfterError,1);assert.equal(m.firstErrorAt,1000);
+const gate=new FeedbackGate();assert.equal(gate.accept('trận:1'),true);assert.equal(gate.accept('trận:1'),false);gate.accept('trận:2');assert.equal(gate.accept('trận:1'),false);gate.reset();assert.equal(gate.accept('trận:1'),true);
+for(const kind of ['versus','group'] as const){const used=new Set<string>();for(let i=0;i<2000;i++){const c=newRoomCode(kind,x=>used.has(x));assert.match(c,/^\d{6}$/);assert.ok(kind==='versus'?+c<500000:+c>=500000);assert.equal(used.has(c),false);used.add(c);}}
+const db=new DatabaseSync(':memory:');
+db.exec('CREATE TABLE events(visitor TEXT,user_id TEXT,type TEXT,mode TEXT,created INTEGER,device TEXT,ms INTEGER,score INTEGER,correct INTEGER,floor INTEGER,level INTEGER,wrong INTEGER)');
+initResearch(db);
+const id=()=>randomBytes(16).toString('hex'), v=id(), session=id(), play=id(), play2=id(), now=Date.now();
+const event=(type:string,t:number,p:string|null,data:any={})=>({event:id(),visitor:v,session,play:p,type,mode:p?'blitz':null,occurred:t,version:TRACKING_VERSION,account:null,source:{},device:'mobile',data});
+const es=[event('visit',now-10000,null),event('start',now-9000,play,{feel:FEEL_VERSION,rules:'b7'}),event('combo_reach',now-7000,play,{combo:20,feel:FEEL_VERSION}),event('quit',now-6000,play,{...m,feel:FEEL_VERSION,rules:'b7'}),event('start',now-4000,play2,{feel:FEEL_VERSION,rules:'b7'})];
+ingestEvents(db,es,null,now);ingestEvents(db,es,null,now);
+let report=researchReport(db,0,now), r=report.feel.rows.find(x=>x.mode==='blitz')!;
+assert.equal(r.starts,2);assert.equal(r.retried,1);assert.equal(r.quitObserved,0);assert.equal(r.noQuickRetry,0);assert.equal(r.terminal,1);assert.equal(r.milestones.find(x=>x.step===20)!.runs,1);assert.equal(r.errors,2);assert.equal(r.breaks,1);
+report=researchReport(db,0,now+60000);r=report.feel.rows.find(x=>x.mode==='blitz')!;assert.equal(r.quitObserved,1);assert.equal(r.noQuickRetry,0);
+assert.throws(()=>ingestEvents(db,[event('combo_reach',now,play,{combo:7})],null,now));
+setResearchFlag(db,{identity:v,is_test:true,note:'Thử nghiệm'});
+assert.equal(researchReport(db,0,now).feel.rows.find(x=>x.mode==='blitz')!.starts,0);
+db.close();
+console.log('✓ Nấc combo, trần tải, thống kê lỗi/phản hồi, mốc một lần và chống lặp xác nhận');
+console.log('✓ Mã phòng số không trùng/nhầm loại; báo cáo chơi lại nhanh, thiếu dữ liệu và loại kiểm thử');
+
+const medianSample=[1,2].map((count,i)=>({visitor:String(i),plays:Array.from({length:count},(_,n)=>({id:String(n),mode:'blitz',start:100+n*1000})),events:[]}));
+assert.equal(feelReport(medianSample,10000).rows.find(x=>x.mode==='blitz')!.medianPlays,1.5);
+
+const timeoutMetrics=new FeelMetrics();timeoutMetrics.answer(false,0,0,1000,false);timeoutMetrics.answer(false,0,0,2000,false);assert.equal(timeoutMetrics.snapshot().answeredAfterError,0);timeoutMetrics.answer(true,1,0,2500,true);assert.equal(timeoutMetrics.snapshot().answeredAfterError,1);

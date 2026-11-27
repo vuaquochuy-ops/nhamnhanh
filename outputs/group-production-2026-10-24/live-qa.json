@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-10-24T07:56:56.200Z",
+  "roomCode": "608268",
+  "steps": [
+    "create",
+    "join",
+    "repeat-join-three-times",
+    "new-connection-same-identity-join",
+    "leave"
+  ],
+  "sameIdentityAfterReconnect": true,
+  "maxMembers": 2,
+  "rounds": 0,
+  "identityMs": {
+    "host": 287,
+    "guest": 243,
+    "reconnected": 224
+  }
+}

@@ -1,0 +1,25 @@
+PASS old authenticated telemetry creates a direction on first hub open without another game
+PASS duplicate question batches and repeated reads do not inflate counts or change routing
+PASS wrong rules, future events, and ambiguous source domains never choose a course
+PASS unknown legacy clocks cannot create speed needs or award credits
+PASS historical goals respect exact completion cutoffs and never award Master
+PASS authenticated owners cannot borrow another account or a matching visitor
+PASS claimed guests lose access; the account gains its authorized guest telemetry
+PASS Sprint needs repeated errors in current tier/version and seven-day window
+PASS expired or previous-version Sprint telemetry never changes current goals
+PASS verified claimed guest logs restore with original time, provenance and idempotency
+PASS verified observations supersede legacy telemetry for the same skill without counting twice
+PASS other-account, claimed-away and old-rule full results are not restored
+PASS new evidence for a skill supersedes historical fallback and old imports do not overwrite it
+PASS guest history provenance follows an authenticated claim
+PASS summary-only account results do not manufacture skill errors
+PASS production Tower chunks and finish create one replay-derived evidence record
+PASS old account Tower chunks backfill even after tickets are pruned; clocks remain unknown
+PASS historical unranked Tower streams stay excluded after ticket pruning
+PASS five old full logs do not crowd newer compatible legacy plays out of the window
+PASS five newer correct legacy plays retire stale full-log needs by recency
+PASS one new full play and four legacy plays share five slots; stale full skills stay out
+PASS a long Tower history cannot exhaust the legacy Blitz read budget
+{"status":"PASS","checks":22}
+(node:30679) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

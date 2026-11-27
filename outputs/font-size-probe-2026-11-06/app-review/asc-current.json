@@ -1,0 +1,405 @@
+{
+  "checkedAt": "2026-11-06T07:54:22.849Z",
+  "version": {
+    "id": "cee6c131-c48e-4864-9ef8-34146cef76c6",
+    "platform": "IOS",
+    "versionString": "1.0.1",
+    "appStoreState": "DEVELOPER_REJECTED",
+    "appVersionState": "DEVELOPER_REJECTED",
+    "copyright": "2026 Dang Quoc Huy",
+    "reviewType": "APP_STORE",
+    "releaseType": "AFTER_APPROVAL",
+    "earliestReleaseDate": null,
+    "usesIdfa": null,
+    "downloadable": true,
+    "createdDate": "2026-11-04T10:23:15-08:00"
+  },
+  "build": {
+    "id": "4d9c25ff-b329-483d-ac98-cc28b5ed90b1",
+    "version": "36",
+    "uploadedDate": "2026-11-05T23:40:54-08:00",
+    "expirationDate": "2027-02-03T23:40:54-08:00",
+    "expired": false,
+    "minOsVersion": "16.4",
+    "lsMinimumSystemVersion": "12.0",
+    "computedMinMacOsVersion": "12.0",
+    "computedMinVisionOsVersion": "1.0",
+    "iconAssetToken": {
+      "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/c8/10/92c8109b-eaf8-1d63-11d0-a6d3a528f001/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+      "width": 152,
+      "height": 152
+    },
+    "processingState": "VALID",
+    "buildAudienceType": "APP_STORE_ELIGIBLE",
+    "usesNonExemptEncryption": false
+  },
+  "review": {
+    "id": "95f63671-c8d0-4fe8-9f67-d4847c1ca04d",
+    "notes": "Nhẩm Nhanh 1.0.1 (36) - replacement build\n\nThis build replaces build 35 with question-readability fixes, clearer Home rules and a simpler Tower Climb result. The attached Nham-Nhanh-1.0.1-36-Update-Review.pdf covers the changes in version 1.0.1 and short review paths.\n\nAdditional changes in build 36:\n1. Fixed game typography and complete questions: enlarge iPhone Text Size in system Settings, return to a solo run and check long questions. The app keeps its fixed text sizes and fits the complete question on one line, including its final digits. The same question-fit calculation is used for iPad Pencil play and native practice questions.\n2. Home > select Sprint, Brain Burn or Tower Climb > How to play now shows full mode rules. Sprint includes promotion criteria and the current tier's time target. Tower Climb explains its hearts, eight questions then boss, scoring and boss recovery. Both Vietnamese and English are included.\n3. More readable Group Race result stamps and compact throne nameplates. Tower Climb results show the reached floor number without the secondary decorative floor name.\n\nOther version 1.0.1 changes retained:\n- Refined solo results, records and Sprint leaderboards by tier: Home > Sprint > finish a run; Temple > Sprint > Total or a tier.\n- Improved 1v1 invitations and Group Race lobby: Friends > 1v1 or Group Race. Create a room and join on a second device through its link or code, using a guest or different account. Inspect ready states and sharing.\n- iPad practice in portrait/landscape: Home > Practice corner > choose a topic. Try its example and Practise step; return to Get ready to inspect English Continue buttons. Rotate during a question to check instructions and input.\n- iPad Pencil controls/recovery: Home > Change input > Apple Pencil. The eraser is beneath = and Write here is inside the answer area. Unreadable ink clears before rewriting. Clear requests during a stroke wait until tip-up. Double-tap clears on supported Pencil hardware while the tip is lifted.\n- Keyboard/form handling, audio recovery after returning to the app, account access/recovery and usage-analytics controls in Account > Privacy.\n\nUse the existing demo credentials in Sign-In Information for account features. Solo and practice can be reviewed as a guest. Switch language through Home gear > Language > English.\n\nExpo Updates is included for compatible JavaScript and asset fixes. Downloads apply on a later launch. Review the bundled app normally; no update action is required.\n\nThe guide labels earlier QA screenshots, browser layout fixtures and the Pencil schematic explicitly. Scores, room codes and fixture questions are examples, not preloaded review-account state.\n",
+    "demoAccountRequired": true,
+    "hasDemoUser": true,
+    "hasDemoPassword": true,
+    "contactPresent": true
+  },
+  "localizations": [
+    {
+      "id": "28689f91-738c-4d70-8751-9086500d7afe",
+      "description": "Nhẩm Nhanh biến những phép tính quen thuộc thành các thử thách ngắn, có nhịp độ và một chút cà khịa.\n\n• Nước Rút: hoàn thành 20 câu và chinh phục hành trình 5 bậc.\n• Cháy Não: giữ nhịp tính nhẩm trong 60 giây.\n• Leo Tháp: vượt thử thách với 3 tim.\n• Góc luyện tập: chọn trong 83 mục, xem ví dụ, tập có hướng dẫn và tự kiểm tra.\n• Chơi cùng bạn: đấu 1v1 hoặc tạo phòng đua nhóm, rồi so sánh kết quả sau ván.\n• Ngôi đền não to: xem kỷ lục, bảng xếp hạng và NQ. NQ là chỉ số trong game, không phải IQ.\n\nBạn có thể chơi khách hoặc đăng nhập để lưu tiến độ và thành tích được tài khoản xác nhận trên nhiều thiết bị. Chọn bố cục bàn phím, điều chỉnh nhạc và âm thanh theo ý thích. Trên iPad tương thích, bạn có thể viết đáp án bằng Apple Pencil hoặc dùng bàn phím số.\n\nĐấu cùng bạn và đồng bộ tài khoản cần kết nối Internet.",
+      "locale": "vi",
+      "keywords": "tính nhẩm,toán học,phép tính,trí não,đố vui,thi đấu,bạn bè,nhân chia",
+      "marketingUrl": "https://nhamnhanh.com",
+      "promotionalText": "Một ván tính nhẩm để tỉnh não. Chinh phục Nước Rút, thử sức Cháy Não, leo tháp hoặc rủ bạn vào một trận đấu.",
+      "supportUrl": "https://nham-nhanh.vercel.app/support.html",
+      "whatsNew": "• Cập nhật màn kết quả chơi đơn, kỷ lục và bảng xếp hạng Nước Rút theo bậc.\n• Cải thiện link mời 1v1 và phòng chờ Đua nhóm.\n• Tối ưu luyện tập iPad ở cả chiều dọc và ngang; sửa nhãn tiếng Anh còn sót.\n• Đưa nút tẩy Pencil gần phép tính và cải thiện thao tác viết lại sau lỗi nhận dạng.\n• Cải thiện bàn phím, khôi phục âm thanh và độ ổn định của tài khoản.\n• Hiển thị đầy đủ phép tính khi tăng cỡ chữ hệ thống; cải thiện độ rõ của chữ.\n• Xem luật của cả ba chế độ ngay trên màn hình chính."
+    },
+    {
+      "id": "fdb0256e-ef8e-451b-8420-ae62bd980e6e",
+      "description": "Nhẩm Nhanh turns everyday arithmetic into quick challenges with a lively pace and a playful sense of humor.\n\n• Sprint: complete 20 questions and work your way through five tiers.\n• 60-second challenge: keep your mental math streak going against the clock.\n• Tower: climb higher with three hearts.\n• Practice: choose from 83 topics, learn from examples, practice with guidance, and check what you remember.\n• Play with friends: compete 1v1 or create a group race, then compare results.\n• Records and leaderboards: track your best runs and in-game NQ score. NQ is a game score, not an IQ test.\n\nPlay as a guest, or sign in to sync account progress and results across devices. Choose your number pad layout and adjust music and sound effects. On compatible iPads, write answers in solo games with Apple Pencil or use the number pad.\n\nMultiplayer and account sync require an internet connection.",
+      "locale": "en-US",
+      "keywords": "mental math,arithmetic,math game,brain,quick maths,multiplayer,numbers,puzzle",
+      "marketingUrl": "https://nhamnhanh.com",
+      "promotionalText": "Take a quick mental math break. Race through 20 questions, beat your record, climb the tower, or challenge friends.",
+      "supportUrl": "https://nham-nhanh.vercel.app/support.en.html",
+      "whatsNew": "• Updated solo results, records and Sprint leaderboards by tier.\n• Improved 1v1 invitation links and the Group Race lobby.\n• Improved iPad practice in portrait and landscape and corrected English labels.\n• Moved the Pencil eraser closer to the equation and improved rewriting after recognition errors.\n• Improved keyboard handling, audio recovery and account reliability.\n• Improved question readability when system text size is enlarged.\n• View the full rules for all three modes from the Home screen."
+    }
+  ],
+  "submissions": [
+    {
+      "id": "8b127860-c22f-40e0-901e-c985c58313c4",
+      "platform": "IOS",
+      "submittedDate": "2026-11-06T07:52:58.105Z",
+      "state": "COMPLETE"
+    },
+    {
+      "id": "c75b0da9-ac1e-4b24-a3d0-4f50c7f934b8",
+      "platform": "IOS",
+      "submittedDate": "2026-11-05T19:51:49.44Z",
+      "state": "COMPLETE"
+    },
+    {
+      "id": "b345c195-34f9-4822-993a-35da2e67f9eb",
+      "platform": "IOS",
+      "submittedDate": "2026-10-30T12:39:17.041Z",
+      "state": "COMPLETE"
+    }
+  ],
+  "builds": [
+    {
+      "id": "4d9c25ff-b329-483d-ac98-cc28b5ed90b1",
+      "version": "36",
+      "uploadedDate": "2026-11-05T23:40:54-08:00",
+      "expirationDate": "2027-02-03T23:40:54-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/c8/10/92c8109b-eaf8-1d63-11d0-a6d3a528f001/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "id": "86d3af6e-bf91-4688-a754-46662f25d16c",
+      "version": "35",
+      "uploadedDate": "2026-11-05T11:41:23-08:00",
+      "expirationDate": "2027-02-03T11:41:23-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/df/28/47df2842-a000-dc17-6c19-ee37212dede1/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "id": "fdb126e2-2ba0-46c1-af25-f653731830cd",
+      "version": "34",
+      "uploadedDate": "2026-11-05T10:57:39-08:00",
+      "expirationDate": "2027-02-03T10:57:39-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/3e/63/6e3e6369-2b05-0104-03f7-a6dd3762e215/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "id": "168fc423-79c4-4a90-8b1f-73d3fa8e89bc",
+      "version": "33",
+      "uploadedDate": "2026-11-05T09:51:24-08:00",
+      "expirationDate": "2027-02-03T09:51:24-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/0a/e8/880ae8b9-7dbf-5972-7f48-9c57801af4eb/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "id": "56c3f079-79d1-4ea5-a48b-984c34154b3c",
+      "version": "21",
+      "uploadedDate": "2026-10-29T03:18:10-07:00",
+      "expirationDate": "2027-01-27T02:18:10-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/81/27/de812780-8854-64b5-b9fa-32d09159e589/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "id": "93d63df0-a983-4446-844b-d2e564c33408",
+      "version": "20",
+      "uploadedDate": "2026-10-29T01:29:33-07:00",
+      "expirationDate": "2027-01-27T00:29:33-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/1c/69/8d1c69b9-6672-4d3b-4835-7d9c7ca23a88/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "id": "1e72c374-fa63-4c4c-adde-e099b2963a89",
+      "version": "19",
+      "uploadedDate": "2026-10-28T13:36:43-07:00",
+      "expirationDate": "2027-01-26T12:36:43-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/dd/52/dcdd52a8-9857-60c3-be1b-51fe690e9af1/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    },
+    {
+      "id": "7bc05b18-3142-4899-8eb3-0c05c8f944d8",
+      "version": "17",
+      "uploadedDate": "2026-10-20T05:28:21-07:00",
+      "expirationDate": "2027-01-18T04:28:21-08:00",
+      "expired": false,
+      "minOsVersion": "16.4",
+      "lsMinimumSystemVersion": "12.0",
+      "computedMinMacOsVersion": "12.0",
+      "computedMinVisionOsVersion": "1.0",
+      "iconAssetToken": {
+        "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/0c/19/780c1975-13b3-7263-6b30-c3b94c507124/AppIcon76x76@2x_U007eipad.png/{w}x{h}bb.{f}",
+        "width": 152,
+        "height": 152
+      },
+      "processingState": "VALID",
+      "buildAudienceType": "APP_STORE_ELIGIBLE",
+      "usesNonExemptEncryption": false
+    }
+  ],
+  "attachments": [
+    {
+      "id": "20e27381-bcdc-49e5-8ef8-0bd97a448821",
+      "fileName": "Nham-Nhanh-1.0.1-36-Update-Review.pdf",
+      "fileSize": 749234,
+      "state": "COMPLETE",
+      "checksum": "18f90b73dacb0b132f32be8fb83060ce"
+    }
+  ],
+  "screenshots": [
+    {
+      "locale": "vi",
+      "set": "2d99c177-609b-4e68-a114-4958bd119ed4",
+      "images": [
+        {
+          "id": "fe532625-55a9-4338-a1ff-f1b882575290",
+          "fileName": "ipad-01-viet-bang-but.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "27699ce1-c7c9-40e5-9030-d90728a891fd",
+          "fileName": "ipad-02-chong-thoi-nao.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "40880be4-940c-4dfc-bdb5-8cceef60fa69",
+          "fileName": "ipad-03-thong-minh-hon.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "731d2ab7-4ae3-42c9-aac2-46ba61f9e822",
+          "fileName": "ipad-04-pha-ky-luc.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "389b6d8b-03fa-4180-a332-9aaf8497d799",
+          "fileName": "ipad-05-dau-voi-ban.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "ee039e07-c7ae-4b87-9687-e290dfae8a46",
+          "fileName": "ipad-06-ba-cach-choi.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "c44563e4-cb52-44fd-b58b-6a03a2d5b092",
+          "fileName": "ipad-07-ngoi-den.png",
+          "state": "COMPLETE"
+        }
+      ]
+    },
+    {
+      "locale": "vi",
+      "set": "c6f37688-6528-4b00-8559-4296fa4704f7",
+      "images": [
+        {
+          "id": "ddc2d60e-5591-4e35-8dd3-c95d01e0d38d",
+          "fileName": "01-chong-thoi-nao.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "bcdfd734-8eaa-4d56-9fe9-f8f838ce1a49",
+          "fileName": "02-thong-minh-hon.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "b894f283-9e75-4a01-90f4-8e56fb8b3000",
+          "fileName": "03-pha-ky-luc.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "c922b853-715c-4021-bdcd-aeb9e3bef5ff",
+          "fileName": "04-dau-voi-ban.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "ef45b5b6-f285-4e13-bf00-3a25323c4146",
+          "fileName": "05-ba-cach-choi.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "62289fc7-4de1-4f84-8176-178d2078e74f",
+          "fileName": "06-ngoi-den.png",
+          "state": "COMPLETE"
+        }
+      ]
+    },
+    {
+      "locale": "en-US",
+      "set": "aa5f15e5-893f-4fb6-a348-a19097bf8095",
+      "images": [
+        {
+          "id": "b8f7e106-d84f-4497-b5f7-de2ae747d4a7",
+          "fileName": "ipad-01-write-it.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "00eb6791-6a71-44d1-91e0-883d0be16987",
+          "fileName": "ipad-02-beat-brain-rot.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "b22e3945-ae95-4d88-b60c-5b0a1289c2c7",
+          "fileName": "ipad-03-get-smarter.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "56fac06f-de2e-49a9-a38f-15a487650111",
+          "fileName": "ipad-04-break-records.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "4f8b66e4-b9e8-4eee-9ab4-7cdade59ebeb",
+          "fileName": "ipad-05-challenge-friends.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "993a6dbc-f112-469b-88cf-cde16452af41",
+          "fileName": "ipad-06-three-modes.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "0a457356-a466-48ab-a54e-5c1e8c04a4c6",
+          "fileName": "ipad-07-brain-temple.png",
+          "state": "COMPLETE"
+        }
+      ]
+    },
+    {
+      "locale": "en-US",
+      "set": "517c72b5-5e53-4a72-8ee3-7040eb6325d8",
+      "images": [
+        {
+          "id": "dadaf76f-b215-491d-b08a-fb7d054dd59e",
+          "fileName": "01-beat-brain-rot.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "f79a98c8-bd30-4edc-97ee-60564c0edbc7",
+          "fileName": "02-get-smarter.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "8c8f6b06-5c71-4c4e-a431-6fc2cb61a510",
+          "fileName": "03-break-records.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "b249d435-e85f-4151-b16d-c1550dc9a9a0",
+          "fileName": "04-challenge-friends.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "620e8a38-5680-4cc6-9916-655c329cba11",
+          "fileName": "05-three-modes.png",
+          "state": "COMPLETE"
+        },
+        {
+          "id": "2fd71da3-da1d-4171-a6ef-e7256f38deb6",
+          "fileName": "06-brain-temple.png",
+          "state": "COMPLETE"
+        }
+      ]
+    }
+  ]
+}

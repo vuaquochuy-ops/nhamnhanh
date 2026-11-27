@@ -1,0 +1,82 @@
+/* Khung ảnh App Store iPhone 6.9" — 1320×2868. Palette lấy từ src/theme.ts. */
+:root {
+  --ink: #1C2A4A;
+  --ink-deep: #111A30;
+  --ink-mid: #2A3D68;
+  --paper: #EEF2F7;
+  --red: #D6362F;
+  --yellow: #FFE45C;
+  --tick: #1E8C6E;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1320px; height: 2868px; overflow: hidden; background: var(--ink-deep); }
+body { font-family: -apple-system, "SF Pro Display", "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
+
+.frame {
+  position: relative; width: 1320px; height: 2868px; overflow: hidden;
+  background:
+    radial-gradient(ellipse 900px 1100px at 50% 1250px, #2C4374 0%, rgba(44,67,116,0) 70%),
+    linear-gradient(180deg, #1F2F55 0%, var(--ink) 45%, #18243F 100%);
+}
+/* giấy ô ly phiên bản đêm */
+.frame::before {
+  content: ""; position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.055) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,.055) 2px, transparent 2px),
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 192px 192px, 192px 192px, 48px 48px, 48px 48px;
+  background-position: -2px -2px;
+}
+
+/* phím bàn phím 3D bay ở góc, giống icon app */
+.key {
+  position: absolute; width: var(--s, 190px); height: var(--s, 190px);
+  border-radius: calc(var(--s, 190px) * .24);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: calc(var(--s, 190px) * .56); line-height: 1;
+  transform: rotate(var(--r, 0deg));
+  box-shadow: 0 calc(var(--s,190px)*.07) 0 var(--ink-deep), 0 30px 60px rgba(0,0,0,.45);
+}
+.key.white { background: linear-gradient(160deg, #FFFFFF 0%, #E3EAF3 100%); color: var(--ink); border: 6px solid var(--ink-deep); }
+.key.yellow { background: linear-gradient(160deg, #FFF08F 0%, var(--yellow) 55%, #F3CF2E 100%); color: var(--ink); border: 6px solid var(--ink-deep); }
+.key.red { background: linear-gradient(160deg, #F0574F 0%, var(--red) 100%); color: #fff; border: 6px solid var(--ink-deep); }
+.key.ghost { background: rgba(255,255,255,.07); color: rgba(255,255,255,.18); box-shadow: none; border: 4px solid rgba(255,255,255,.10); }
+
+/* logo */
+.logo { position: absolute; top: 210px; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 34px; }
+.logo img { width: 150px; height: 150px; border-radius: 36px; box-shadow: 0 0 0 6px var(--ink-deep), 0 18px 40px rgba(0,0,0,.5); }
+.logo .word { font-size: 116px; font-weight: 900; letter-spacing: -4px; color: #fff; text-shadow: 0 8px 0 var(--ink-deep); }
+.logo .word i { font-style: normal; color: var(--red); }
+
+/* máy */
+.phone {
+  position: absolute; width: var(--w, 760px);
+  aspect-ratio: 1320 / 2868; padding: calc(var(--w, 760px) * .035);
+  background: linear-gradient(145deg, #3A3F4B, #0B0E14 40%, #22262F);
+  border-radius: calc(var(--w, 760px) * .155);
+  box-shadow: 0 0 0 4px #5B6170 inset, 0 50px 90px rgba(0,0,0,.55);
+  transform: rotate(var(--r, 0deg));
+}
+.phone img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: calc(var(--w, 760px) * .125); }
+
+/* mảnh cắt bật ra — viền dạ quang phát sáng */
+.pop {
+  position: absolute; border-radius: 34px; overflow: hidden;
+  border: 8px solid var(--yellow);
+  box-shadow: 0 0 0 6px var(--ink-deep), 0 0 60px 18px rgba(255,228,92,.55), 0 40px 80px rgba(0,0,0,.5);
+  transform: rotate(var(--r, 0deg));
+}
+.pop img { display: block; width: 100%; }
+.spark { position: absolute; width: 18px; height: 18px; background: #fff; border-radius: 50%; box-shadow: 0 0 24px 8px rgba(255,228,92,.8); }
+
+/* dải sóng + caption */
+.wave { position: absolute; left: 0; right: 0; bottom: 0; height: 700px; }
+.wave svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.caption { position: absolute; left: 60px; right: 60px; bottom: 290px; text-align: center; }
+.caption h1 {
+  font-size: 196px; font-weight: 900; letter-spacing: -5px; line-height: .98; color: var(--yellow);
+  text-shadow: 0 10px 0 var(--ink-deep), 0 0 40px rgba(255,228,92,.35);
+}
+.caption p { margin-top: 34px; font-size: 66px; font-weight: 700; color: #fff; opacity: .92; }

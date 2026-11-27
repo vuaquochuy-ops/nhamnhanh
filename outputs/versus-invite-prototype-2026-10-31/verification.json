@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "checks": [
+    "A→B→C generations",
+    "open/join/digit do not activate",
+    "pair accepted answers activate",
+    "replay deduplicates",
+    "expired/claimed/cancelled links reject",
+    "offline cannot start",
+    "solo return preserves invite without interrupt",
+    "forwarded claimed link cannot create B→C"
+  ]
+}

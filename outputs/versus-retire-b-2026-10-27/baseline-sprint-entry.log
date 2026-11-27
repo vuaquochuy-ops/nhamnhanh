@@ -1,0 +1,10 @@
+evalmachine.<anonymous>:2
+var rendered = (React.createElement(GameScreen, { key: screen.key, mode: screen.mode, mastery: screen.mastery, skipRules: screen.skipRules, seed: screen.seed, challenge: screen.challenge, best: screen.best, onFinish: (r) => finish(r, screen.challenge), onAbandon: trainingLibraryEnabled && screen.ticket && !screen.challenge ? (result) => { void api('training-game', { ticket: screen.ticket.id, result }, { keepalive: true }).catch(() => { }); } : undefined, onRestart: () => { void play(screen.mode, screen.challenge, true); }, onQuit: () => setScreen({ name: "menu" }) }));
+                                                                                                                                                                                                                                                                        ^
+
+ReferenceError: trainingLibraryEnabled is not defined
+    at evalmachine.<anonymous>:2:265
+    at Script.runInContext (node:vm:149:12)
+    at Object.runInContext (node:vm:301:6)
+    at Object.render (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-baseline-check/server/sprintentryclienttest.cjs:22:45)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-retire-baseline-check/server/sprintentryclienttest.cjs:29:18

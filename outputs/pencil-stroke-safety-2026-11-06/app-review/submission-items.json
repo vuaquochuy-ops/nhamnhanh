@@ -1,0 +1,127 @@
+{
+  "data": [
+    {
+      "type": "reviewSubmissionItems",
+      "id": "Yzc1YjBkYTktYWMxZS00YjI0LWEzZDAtNGY1MGM3ZjkzNGI4fDZ8ODk0NTczMTM5",
+      "attributes": {
+        "state": "READY_FOR_REVIEW"
+      },
+      "relationships": {
+        "appStoreVersion": {
+          "data": {
+            "type": "appStoreVersions",
+            "id": "cee6c131-c48e-4864-9ef8-34146cef76c6"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissionItems/Yzc1YjBkYTktYWMxZS00YjI0LWEzZDAtNGY1MGM3ZjkzNGI4fDZ8ODk0NTczMTM5"
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "appStoreVersions",
+      "id": "cee6c131-c48e-4864-9ef8-34146cef76c6",
+      "attributes": {
+        "copyright": "2026 Dang Quoc Huy",
+        "downloadable": true,
+        "earliestReleaseDate": null,
+        "createdDate": "2026-11-04T10:23:15-08:00",
+        "usesIdfa": null,
+        "versionString": "1.0.1",
+        "releaseType": "AFTER_APPROVAL",
+        "appStoreState": "READY_FOR_REVIEW",
+        "reviewType": "APP_STORE",
+        "platform": "IOS",
+        "appVersionState": "READY_FOR_REVIEW"
+      },
+      "relationships": {
+        "appStoreVersionLocalizations": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/appStoreVersionLocalizations",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/appStoreVersionLocalizations"
+          }
+        },
+        "appStoreVersionPhasedRelease": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/appStoreVersionPhasedRelease",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/appStoreVersionPhasedRelease"
+          }
+        },
+        "customerReviews": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/customerReviews",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/customerReviews"
+          }
+        },
+        "gameCenterAppVersion": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/gameCenterAppVersion",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/gameCenterAppVersion"
+          }
+        },
+        "build": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/build",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/build"
+          }
+        },
+        "appStoreReviewDetail": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/appStoreReviewDetail",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/appStoreReviewDetail"
+          }
+        },
+        "appStoreVersionExperimentsV2": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/appStoreVersionExperimentsV2",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/appStoreVersionExperimentsV2"
+          }
+        },
+        "appClipDefaultExperience": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/appClipDefaultExperience",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/appClipDefaultExperience"
+          }
+        },
+        "alternativeDistributionPackage": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/alternativeDistributionPackage",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/alternativeDistributionPackage"
+          }
+        },
+        "appStoreVersionExperiments": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/appStoreVersionExperiments",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/appStoreVersionExperiments"
+          }
+        },
+        "routingAppCoverage": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/routingAppCoverage",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/routingAppCoverage"
+          }
+        },
+        "appStoreVersionSubmission": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/relationships/appStoreVersionSubmission",
+            "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6/appStoreVersionSubmission"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersions/cee6c131-c48e-4864-9ef8-34146cef76c6"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/c75b0da9-ac1e-4b24-a3d0-4f50c7f934b8/items?include=appStoreVersion"
+  },
+  "meta": {
+    "paging": {
+      "total": 1,
+      "limit": 50
+    }
+  }
+}

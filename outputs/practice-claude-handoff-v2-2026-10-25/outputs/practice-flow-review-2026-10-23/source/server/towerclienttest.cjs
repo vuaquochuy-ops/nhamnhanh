@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),path=require('node:path'),esbuild=require('esbuild');
+(async()=>{
+ const root=path.join(__dirname,'..');
+ const built=await esbuild.build({stdin:{contents:"export {useGame} from './src/engine/useGame'; export {newTowerReplay,replayTowerChunk,towerReplayResult} from './server/towerReplay';",resolveDir:root,loader:'ts'},write:false,bundle:true,platform:'node',format:'cjs',plugins:[require('./localizationLegacyMock.cjs'),{name:'tower-client',setup(b){
+ b.onResolve({filter:/^react-native$/},a=>({path:a.path,namespace:'mock'}));
+ b.onResolve({filter:/^react$/},a=>({path:a.path,namespace:'mock'}));
+ b.onResolve({filter:/^\.\.\/(audio\/(haptics|feedback|sounds)|account\/(api|track))$/},a=>({path:a.path,namespace:'mock'}));
+ b.onLoad({filter:/.*/,namespace:'mock'},a=>({loader:'js',contents:a.path==='react-native'?`export const AppState={addEventListener:()=>({remove(){}})};`:a.path==='react'?`export const {useRef,useState,useReducer,useCallback,useEffect,useSyncExternalStore}=__ctx.hooks;`:a.path==='../account/api'?`export const api=async()=>({});`:a.path==='../account/track'?`export const trackSkills=()=>{};export function beginPlay(){const t={playId:'a'.repeat(32),shown:[],answers:[],present(m){this.shown.push({...m})},firstInput(){},answer(...a){this.answers.push(a)},finish(d){this.finishCount=(this.finishCount||0)+1;this.end=d;},quit(){}};__ctx.track=t;return t;}`:`export const haptic=()=>{},answerFeedback=()=>{},failureFeedback=()=>{},play=()=>{};`}));
+ }}]});
+ const slots=[],effects=[],intervals=new Map(),ctx={};let cursor=0,timer=0,time=1000000;
+ const equal=(a,b)=>a&&b&&a.length===b.length&&a.every((x,i)=>x===b[i]);
+ ctx.hooks={useRef:v=>{const i=cursor++;slots[i]??={current:v};return slots[i]},useState:v=>{const i=cursor++;if(!(i in slots))slots[i]=v;return[slots[i],v=>slots[i]=v]},useReducer:(fn,v)=>{const i=cursor++;if(!(i in slots))slots[i]=v;return[slots[i],a=>slots[i]=fn(slots[i],a)]},useCallback:(fn,deps)=>{const i=cursor++;if(!equal(slots[i]?.deps,deps))slots[i]={fn,deps};return slots[i].fn},useEffect:(fn,deps)=>{const i=cursor++;if(!equal(slots[i]?.deps,deps)){slots[i]?.cleanup?.();slots[i]={deps};effects.push(()=>slots[i].cleanup=fn());}}};
+ class TestDate extends Date{static now(){return time}}
+ const sandbox={module:{exports:{}},exports:null,__ctx:ctx,Date:TestDate,console,Math,setTimeout:()=>++timer,clearTimeout(){},setInterval:f=>{intervals.set(++timer,f);return timer},clearInterval:i=>intervals.delete(i)};sandbox.exports=sandbox.module.exports;vm.runInNewContext(built.outputFiles[0].text,sandbox);const api=sandbox.module.exports;
+ let result;const render=()=>{cursor=0;const g=api.useGame('zen',r=>result=r,42);while(effects.length)effects.shift()();return g;};let g=render();const countdown=[...intervals.values()][0];for(let i=0;i<3;i++){time+=1000;countdown();}g=render();assert.equal(g.phase,'playing');assert.equal(ctx.track.shown[0].slot,1);
+ g.run.stream.next=()=>{throw Error('Legacy stream must not be consumed');};
+ function answer(){time+=100;const old={...g.run.question.tower},text=g.run.question.text;for(const digit of String(g.run.question.answer))g.press(digit);g=render();assert.equal(g.log.at(-1).q,text);assert.equal(g.log.at(-1).tower.slot,old.slot);assert.equal(ctx.track.answers.at(-1)[4].tower.floor,old.floor);assert.equal(ctx.track.answers.at(-1)[4].tower.slot,old.slot);assert.equal(g.poolExhausted,false);}
+ for(let i=0;i<11000;i++){if(i===40){const before={...g.run.question.tower};time+=100;g.skip();g=render();assert.equal(g.run.question.tower.profile,before.profile);assert.equal(g.run.question.tower.slot,before.slot);assert.equal(g.run.question.tower.attempt,1);}answer();}
+ assert.equal(g.run.correct,11000);assert(g.zen.level>1000);assert.equal(g.zen.hearts,3);
+ // A late key is a timeout, not a correct submission; no extra terminal/answer after death.
+ time+=g.questionBudgetMs;g.press('1');g=render();assert.equal(g.log.at(-1).timedOut,true);assert.equal(g.zen.hearts,2);
+ for(let i=0;i<2;i++){time+=100;g.skip();g=render();}assert.equal(g.phase,'done');assert.equal(ctx.track.end.towerEnd,'hearts');assert.equal(result.zen.hearts,0);assert.equal(result.telemetryPlay,'a'.repeat(32));assert(ctx.track.shown.every(m=>/^[a-f0-9]{8}$/.test(m.variant)));assert.equal(ctx.track.finishCount,1);const length=result.log.length;g.skip();g.endNow();assert.equal(result.log.length,length);assert.equal(ctx.track.finishCount,1);
+ let state=api.newTowerReplay(42);for(let n=0;n<result.log.length;n+=250)state=api.replayTowerChunk(state,result.log.slice(n,n+250),result.durationMs).state;const verified=api.towerReplayResult(state,result.durationMs);assert.equal(verified.score,result.score);assert.equal(verified.correct,result.correct);assert.equal(verified.zen.floor,result.zen.floor);assert.equal(verified.zen.timedOut,1);
+ for(const slot of slots)slot?.cleanup?.();console.log('PASS actual tower hook: 11,000 answers, metadata before/after, same-profile retry, timer boundary, three hearts, single finish, exact server replay.');
+})().catch(e=>{console.error(e);process.exitCode=1});

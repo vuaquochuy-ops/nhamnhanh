@@ -1,0 +1,8 @@
+PASS live chuyển domain 3.460.000 ký tự, giữ kỷ lục/visitor, ms 2724
+PASS live mở lại link cũ sang domain mới
+PASS live inapp mốc tải app và ưu tiên trước khảo sát, dấu cũ/luồng kia không chặn
+PASS live inapp tracking start có thời gian chờ vé live
+PASS live safari mốc tải app và ưu tiên trước khảo sát, dấu cũ/luồng kia không chặn
+PASS live safari tracking start có thời gian chờ vé live,prefetch
+PASS live inapp Tạo tài khoản không lưu bỏ qua, Để sau lưu riêng, reload không tự mở lại, console sạch
+PASS live safari Tạo tài khoản không lưu bỏ qua, Để sau lưu riêng, reload không tự mở lại, console sạch

@@ -1,0 +1,163 @@
+{
+  "atVN": "2026-11-01T16:12:39.165759+07:00",
+  "boards": [
+    {
+      "tier": "all",
+      "total": 338,
+      "counts": {
+        "1": 338,
+        "2": 139,
+        "3": 73,
+        "4": 37,
+        "5": 14,
+        "all": 338
+      },
+      "rules": "sprint-mastery-v3",
+      "guestMe": null,
+      "ordered": true,
+      "ms": [
+        213.4,
+        266.3,
+        174.1
+      ]
+    },
+    {
+      "tier": 1,
+      "total": 338,
+      "counts": {
+        "1": 338,
+        "2": 139,
+        "3": 73,
+        "4": 37,
+        "5": 14,
+        "all": 338
+      },
+      "rules": "sprint-mastery-v3",
+      "guestMe": null,
+      "ordered": true,
+      "ms": [
+        190.0,
+        265.6,
+        178.5
+      ]
+    },
+    {
+      "tier": 2,
+      "total": 139,
+      "counts": {
+        "1": 338,
+        "2": 139,
+        "3": 73,
+        "4": 37,
+        "5": 14,
+        "all": 338
+      },
+      "rules": "sprint-mastery-v3",
+      "guestMe": null,
+      "ordered": true,
+      "ms": [
+        273.9,
+        165.9,
+        261.3
+      ]
+    },
+    {
+      "tier": 3,
+      "total": 73,
+      "counts": {
+        "1": 338,
+        "2": 139,
+        "3": 73,
+        "4": 37,
+        "5": 14,
+        "all": 338
+      },
+      "rules": "sprint-mastery-v3",
+      "guestMe": null,
+      "ordered": true,
+      "ms": [
+        181.8,
+        186.4,
+        216.5
+      ]
+    },
+    {
+      "tier": 4,
+      "total": 37,
+      "counts": {
+        "1": 338,
+        "2": 139,
+        "3": 73,
+        "4": 37,
+        "5": 14,
+        "all": 338
+      },
+      "rules": "sprint-mastery-v3",
+      "guestMe": null,
+      "ordered": true,
+      "ms": [
+        172.8,
+        173.9,
+        234.6
+      ]
+    },
+    {
+      "tier": 5,
+      "total": 14,
+      "counts": {
+        "1": 338,
+        "2": 139,
+        "3": 73,
+        "4": 37,
+        "5": 14,
+        "all": 338
+      },
+      "rules": "sprint-mastery-v3",
+      "guestMe": null,
+      "ordered": true,
+      "ms": [
+        176.1,
+        229.2,
+        171.2
+      ]
+    }
+  ],
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "towerRules": "t4",
+    "versusRules": "vs6",
+    "versusExperiment": null,
+    "versusStudy": {
+      "version": "versus-pairs-v1",
+      "phase": "stopped",
+      "started": 1792162972057,
+      "stoppedAt": 1793072247895,
+      "rules": "vs6"
+    },
+    "database": {
+      "ready": true,
+      "checkedAt": 1793524363041,
+      "writable": true,
+      "freeBytes": 444424192,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1793524324915,
+        "bytes": 466525462,
+        "file": "nham-backup-20261101T091031858Z.sqlite.gz"
+      },
+      "eventLoopMaxMs": 53,
+      "heapBytes": 90611248,
+      "reports": {
+        "active": true,
+        "cachedSnapshots": 0,
+        "lastCompletedAt": null,
+        "lastDurationMs": null,
+        "lastFailureAt": null
+      }
+    },
+    "rooms": 0,
+    "players": 0
+  }
+}

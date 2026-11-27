@@ -1,0 +1,56 @@
+{
+  "scope": "staging-only",
+  "feature": "3f00aa2",
+  "staging": "587cf55",
+  "device": "iPhone 13 Pro Max",
+  "safariVersion": "26.5 (UA)",
+  "iosVersion": "26.5, read in Settings → General → About at22:32VN",
+  "flow": "Safari Account → prepare → single reload → Home C5 auto-open → Share → NN QA3 → open",
+  "createdAtVN": "2026-11-02 19:18:54",
+  "redeemedAtVN": "2026-11-02 19:21:48",
+  "createHttp": 200,
+  "documentReloadsInObservedTrace": 1,
+  "readyHttp": 200,
+  "redeemHttp": 200,
+  "before": {
+    "tier": 1,
+    "sprintPBms": 155400,
+    "blitzPB": 14,
+    "zenPB": null,
+    "historyCount": null
+  },
+  "after": {
+    "tier": 1,
+    "sprintPBms": 155400,
+    "blitzPB": 14,
+    "zenPB": null,
+    "historyCount": null
+  },
+  "historyCountNote": "two real games were played; history UI count has not yet been independently verified",
+  "result": "PASS for this one Safari→icon guest PB/tier flow; not full acceptance",
+  "video": "User supplied prior failure video, no new fixed-flow video yet",
+  "screenshot": "CUA image inline in chat; no saved image file",
+  "secondInstall": {
+    "icon": "NN QA4",
+    "createdAtVN": "2026-11-02 19:23:46",
+    "redeemedAtVN": "2026-11-02 22:17:57",
+    "waitSeconds": 10451,
+    "redeemHttp": 200,
+    "result": "PASS PB/tier and green C8; history count not independently checked",
+    "after": {
+      "tier": 1,
+      "sprintPBms": 155400,
+      "blitzPB": 14,
+      "zenPB": null,
+      "historyCount": null
+    },
+    "secondOpen": {
+      "atVN": "2026-11-02 22:18",
+      "C8Hidden": true,
+      "tier": 1,
+      "sprintPBms": 155400,
+      "blitzPB": 14,
+      "result": "PASS observed in CUA"
+    }
+  }
+}

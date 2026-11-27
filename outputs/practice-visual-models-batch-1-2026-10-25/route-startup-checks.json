@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "initializationChecks": 8,
+  "states": [
+    {
+      "id": "M4",
+      "search": "",
+      "saved": false,
+      "result": "PASS"
+    },
+    {
+      "id": "M4",
+      "search": "",
+      "saved": true,
+      "result": "PASS"
+    },
+    {
+      "id": "M4",
+      "search": "?batch=1",
+      "saved": false,
+      "result": "PASS"
+    },
+    {
+      "id": "M4",
+      "search": "?batch=1",
+      "saved": true,
+      "result": "PASS"
+    },
+    {
+      "id": "M9",
+      "search": "",
+      "saved": false,
+      "result": "PASS"
+    },
+    {
+      "id": "M9",
+      "search": "",
+      "saved": true,
+      "result": "PASS"
+    },
+    {
+      "id": "M9",
+      "search": "?batch=1",
+      "saved": false,
+      "result": "PASS"
+    },
+    {
+      "id": "M9",
+      "search": "?batch=1",
+      "saved": true,
+      "result": "PASS"
+    }
+  ],
+  "limit": "React SSR route and saved-session initialization, not browser click/visual verification."
+}

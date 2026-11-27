@@ -46,3 +46,7 @@ Không đưa raw database, private contact/interview records, credential, cookie
 7. Native doc build cũ vs chat build 17: nguồn release mới ưu tiên cho trạng thái binary, snapshot cũ giữ lịch sử.
 8. Railway auth lỗi vs đã khôi phục rồi outage deploy: dùng mục cập nhật cuối của STATUS.
 9. Số thiết bị/cờ test khác nhau giữa báo cáo: chưa hợp nhất; cần cùng snapshot/schema/mẫu số.
+
+### Claude practice v2 return / tích hợp staging 26/10
+
+Nguồn trả về bất biến: `outputs/practice-claude-return-2026-10-26/nham-nhanh-claude-return-v2/RETURN-REPORT.md`, đọc mục “Tóm tắt bàn giao cho Codex”; ZIP SHA256 bfc8f20f…186170. Yêu cầu Huy hiện tại cho phép staging, giữ content/pass/12 pending null và bắt buộc selector/completion/audio/motion thật ưu tiên hơn các câu lệnh trong handoff. [Quyết định/phạm vi](../decisions/2026-10-26-practice-claude-v2-staging.md); [bằng chứng release](../../outputs/practice-claude-staging-2026-10-26/release.md), commit e0062e7, Railway SUCCESS/HTTPS 14:01:34 VN. Phone QA của Huy là prototype; không suy thành QA máy thật tích hợp. Không sửa snapshot.

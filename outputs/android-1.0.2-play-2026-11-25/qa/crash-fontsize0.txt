@@ -1,0 +1,8 @@
+11-25 14:52:53.526 13609 13653 E ReactNativeJS: { [Error: Exception in HostFunction: java.lang.IllegalArgumentException: FontSize should be a positive value. Current value: 0
+11-25 14:52:53.526 13609 13653 E ReactNativeJS: 	at com.facebook.react.views.text.TextAttributeProps.getLetterSpacing(TextAttributeProps.kt:150)
+11-25 14:52:53.526 13609 13653 E ReactNativeJS: 	at com.facebook.react.views.text.TextLayoutManager.buildSpannableFromFragments(TextLayoutManager.kt:292)
+11-25 14:52:53.526 13609 13653 E ReactNativeJS: 	at com.facebook.react.views.text.TextLayoutManager.createSpannableFromAttributedString(TextLayoutManager.kt:584)
+--
+11-25 14:52:53.528 13609 13654 W unknown:BridgelessReact: ReactHost{0}.handleHostException(message = "Error: Exception in HostFunction: java.lang.IllegalArgumentException: FontSize should be a positive value. Current value: 0
+11-25 14:52:53.528 13609 13654 W unknown:BridgelessReact: 	at com.facebook.react.views.text.TextAttributeProps.getLetterSpacing(TextAttributeProps.kt:150)
+11-25 14:52:53.528 13609 13654 W unknown:BridgelessReact: 	at com.facebook.react.views.text.TextLayoutManager.buildSpannableFromFragments(TextLayoutManager.kt:292)

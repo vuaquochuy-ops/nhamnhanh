@@ -1,0 +1,238 @@
+PASS test
+FAIL test:hardening
+(node:27416) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:27418) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/hardeningtest.ts:24:2) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:survival
+PASS test:group
+PASS test:accounts
+PASS test:recovery
+PASS test:feedback
+PASS test:skills
+PASS test:rating
+PASS test:research
+PASS test:analytics
+PASS test:input
+PASS test:input-net
+PASS test:guest
+PASS test:queue
+PASS test:survey
+PASS test:temple
+PASS test:password-reset
+PASS test:feel
+PASS test:engagement
+PASS test:versus-history
+PASS test:versus-results
+PASS test:report-performance
+PASS test:activation
+PASS test:activation-client
+PASS test:manual-recovery
+PASS test:return-survey
+PASS test:mastery
+PASS test:questions
+PASS test:question-tickets
+PASS test:question-net
+PASS test:mastery-tracking
+PASS test:mastery-tracking-client
+PASS test:delete-account
+PASS test:sprint-entry-client
+PASS test:native-client
+PASS test:native-audio
+PASS test:native-stability
+PASS test:native-pad
+PASS test:native-parity
+PASS test:native-effects
+PASS test:native-result-motion
+PASS test:native-ui-audit-fixes
+PASS test:throne-share-client
+PASS test:group-throne
+PASS test:group-session
+PASS test:group-session-net
+PASS test:group-tracking-client
+FAIL test:group-persistence
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/grouppersistencetest.ts:11
+async function boot(){child=spawn(process.execPath,['--import','tsx','index.ts'],{cwd:process.cwd(),env:{...process.env,DB_PATH:join(folder,'test.sqlite'),PORT:String(port),ADMIN_TOKEN:'restart-test-only'},stdio:'ignore'});for(let i=0;i<100;i++){try{const r=await fetch(`http://127.0.0.1:${port}/health`);if(r.ok)return;}catch{}await sleep(50);}throw Error('Không khởi động được server kiểm thử restart');}
+                                                                                                                                                                                                                                                                                                                                                               ^
+
+Error: Không khởi động được server kiểm thử restart
+    at boot (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/grouppersistencetest.ts:11:352)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/server/grouppersistencetest.ts:15:2)
+
+Node.js v24.10.0
+
+PASS test:versus-combat
+PASS test:versus-combat-net
+PASS test:versus-client
+PASS test:group-feedback-client
+PASS test:duel-feedback
+PASS test:versus-pairs
+PASS test:versus-pairs-net
+PASS test:tower
+PASS test:tower-net
+PASS test:tower-tracking
+PASS test:tower-client
+PASS test:tower-report-v2
+PASS test:tower-report-performance
+PASS test:tower-screen-qa
+PASS test:pencil
+PASS test:i18n
+PASS test:language-account
+PASS test:copy
+PASS test:i18n-ui
+PASS test:app-links
+PASS test:link-entry
+PASS test:result-share
+PASS test:result-image-hook
+PASS test:analytics-consent
+PASS test:safety
+PASS test:safety-net
+PASS test:safety-client
+PASS test:buffered-feedback
+PASS test:audio-preferences
+PASS test:music-recovery
+PASS test:account-session-client
+PASS test:connection-timing
+PASS test:survey-client
+PASS test:account-api-client
+PASS test:group-connection-client
+PASS test:versus-entry-client
+PASS test:versus-entry-net
+PASS test:versus-entry-storage
+PASS test:native-practice-ui
+PASS test:native-practice-bridge
+FAIL test:native-practice-screen
+✘ [ERROR] No matching export in "host:track" for import "trackLibrary"
+
+    ../src/training/NativePracticeScreen.tsx:1:8:
+      1 │ import {trackLibrary,optionalVisitorId} from '../account/track';
+        ╵         ~~~~~~~~~~~~
+
+✘ [ERROR] No matching export in "host:track" for import "optionalVisitorId"
+
+    ../src/training/NativePracticeScreen.tsx:1:21:
+      1 │ import {trackLibrary,optionalVisitorId} from '../account/track';
+        ╵                      ~~~~~~~~~~~~~~~~~
+
+Error: Build failed with 2 errors:
+../src/training/NativePracticeScreen.tsx:1:8: ERROR: No matching export in "host:track" for import "trackLibrary"
+../src/training/NativePracticeScreen.tsx:1:21: ERROR: No matching export in "host:track" for import "optionalVisitorId"
+    at failureErrorWithLog (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1752:15)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1211:25
+    at runOnEndCallbacks (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1592:45)
+    at buildResponseToResult (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1209:7)
+    at /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:1236:16
+    at responseCallbacks.<computed> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:886:9)
+    at handleIncomingPacket (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:941:12)
+    at Socket.readFromStdout (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/android-20261103/server/node_modules/esbuild/lib/main.js:864:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+PASS test:training
+PASS test:training-net
+PASS test:training-fixtures
+PASS test:training-explanations
+PASS test:training-journey
+PASS test:training-blitz
+PASS test:training-library
+PASS test:training-blitz-net
+PASS test:training-tower-net
+PASS test:training-tower
+PASS test:training-library-target
+PASS test:training-library-evidence
+PASS test:training-library-context
+PASS test:training-library-context-net
+PASS test:training-library-policy
+PASS test:training-library-policy-net
+PASS test:training-history
+PASS test:training-operation-goals
+PASS test:training-library-v2
+PASS test:training-library-logic-fixes
+PASS test:training-library-batch
+PASS test:training-library-v2-net
+PASS test:training-production
+PASS test:native-practice-flow-net
+PASS test:native-practice-flow-client
+PASS test:native-practice-flow-nav
+PASS test:practice-localization
+PASS test:training-library-journal
+PASS test:training-journal-client
+PASS test:practice-input-crash
+PASS test:android-phase-a
+PASS test:game-background
+PASS test:android-audio-fallback
+PASS test:report-optimization
+PASS test:report-events
+PASS test:sprint-result
+PASS test:sprint-result-client
+PASS test:library-measure
+PASS test:library-measure-client
+PASS test:library-measure-net
+PASS test:practice
+PASS test:practice-client
+PASS test:practice-screen
+PASS test:practice-history
+PASS test:server-package
+PASS test:practice-cache
+PASS test:practice-performance
+PASS test:auth-feedback-client
+PASS test:practice-tracking-client
+PASS test:practice-tracking
+PASS test:training-library-policy-ui
+PASS test:training-connection-client
+PASS test:training-connection-net
+PASS test:history-query-performance
+PASS test:training-feature-client
+PASS test:training-operations
+PASS test:training-operations-net
+PASS test:training-operation-retry
+PASS test:training-operation-hub
+PASS test:training-operation-presentation
+PASS test:training-operation-flow
+PASS test:training-operation-review
+PASS test:report-cache
+PASS test:report-cache-net
+PASS test:report-cache-client
+PASS test:sixseven-client
+PASS test:sixseven-audio
+PASS test:sixseven-visual
+PASS test:solo-result
+PASS test:solo-result-client
+PASS test:sprint-leaderboard
+PASS test:sprint-leaderboard-client
+PASS test:escape
+PASS test:escape-client
+PASS test:auth-policy
+PASS test:auth-flow
+PASS test:auth-prompt
+PASS test:account-mail
+PASS test:homescreen
+PASS test:homescreen-client
+PASS test:homescreen-http
+PASS test:homescreen-guide
+PASS test:channel-tracking
+PASS test:versus-invite-pair
+PASS test:versus-invite-client
+PASS test:versus-invite-net
+PASS test:result-prompt-budget
+PASS test:app-1.0.1
+Các test chưa qua: test:hardening, test:group-persistence, test:native-practice-screen

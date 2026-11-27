@@ -1,0 +1,39 @@
+{
+  "catalogItems": 60,
+  "examples": [
+    {
+      "skill": "C1",
+      "stages": 1,
+      "prompt": "3 + 3",
+      "intro": "Bắt đầu từ 3, đếm thêm 3 đơn vị.",
+      "calculations": [
+        "3 + 1 = 4",
+        "4 + 1 = 5",
+        "5 + 1 = 6"
+      ]
+    },
+    {
+      "skill": "C2",
+      "stages": 1,
+      "prompt": "11 + 2",
+      "intro": "Giữ 10, cộng 2 vào phần đơn vị 1.",
+      "calculations": [
+        "1 + 2 = 3",
+        "10 + 3 = 13"
+      ]
+    },
+    {
+      "skill": "M4",
+      "stages": 3,
+      "prompt": "34 × 11",
+      "intro": "Nhân với 10 trước, rồi cộng thêm 34 một lần nữa.",
+      "calculations": [
+        "34 × 10 = 340",
+        "340 + 34 = 374"
+      ]
+    }
+  ],
+  "bundle": [
+    "index-6150c1961716fddcf0bab023bd2d76ac.js"
+  ]
+}

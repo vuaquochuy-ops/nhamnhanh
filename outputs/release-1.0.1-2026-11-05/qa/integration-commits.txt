@@ -1,0 +1,33 @@
+119cece 2026-11-05 Align tablet portion choices to the shared column
+c967387 2026-11-05 Unify tablet practice budget and keep all guidance visible
+dabb8a2 2026-11-05 Fit tablet practice above the keypad and preserve native lifecycle
+374feaf 2026-11-05 Add single-column tablet layouts for practice screens
+818b51f 2026-11-05 Account for the survey footer safe area while typing
+3bff267 2026-11-05 Let the native keyboard sheet own short feedback resizing
+c72ec06 2026-11-05 Give the short native feedback form a viewport while typing
+7e7f473 2026-11-05 Exclude generated native and QA bundles from type checking
+d87d546 2026-11-05 Preserve intrinsic height for the short native feedback sheet
+44b1f82 2026-11-05 Balance the survey label and field within the visible sheet
+07f580a 2026-11-05 Clear fixed survey footers while editing multiline answers
+cb3963e 2026-11-05 Leave scroll room for short forms and numeric keyboard actions
+1532490 2026-11-05 Reserve the full multiline field height inside native sheets
+5aab68b 2026-11-05 Keep field borders and the login action clear of the keyboard
+6f98e73 2026-11-05 Extend auth test host for the keyboard scroll ref
+b0fa6ec 2026-11-05 Keep native form inputs above the software keyboard
+12d5269 2026-11-05 Recover iOS feedback audio after an unpaired interruption
+f8a0a7c 2026-11-04 Let native invite ticket buttons wrap on small phones
+9730588 2026-11-04 Adopt Expo scene lifecycle required by iOS 27
+d1e90a9 2026-11-04 Keep each regression suite registered once
+14fb07c 2026-11-04 Merge production group lobby and add native Option B waiting room
+4f21851 2026-11-04 Keep approved native account tabs with web authentication flow
+8437bfa 2026-11-04 Identify native 1.0.1 telemetry and update practice host fixture
+a7ed408 2026-11-04 Merge web production into app 1.0.1 preserving native shell and input
+119240b 2026-11-03 Finish Android emulator acceptance and reveal focused auth fields
+76d0f84 2026-11-03 Prepare Android EAS profiles and record emulator acceptance
+0947d89 2026-11-03 Record local APK and Android emulator acceptance evidence
+a03161e 2026-11-03 Bound Android audio players and embed Temple serif font
+ec63f93 2026-11-03 Record Android acceptance attempt stopped at disk threshold
+8ad858f 2026-11-03 Document Android Phase A checks and device acceptance blockers
+6bba4ae 2026-11-03 Prepare Android Phase A navigation and restricted CNG config
+c6351d9 2026-10-30 Use default-on internal analytics without permission prompt
+dc1fa43 2026-10-30 Add opt-in usage analytics and narrow public-name safeguards

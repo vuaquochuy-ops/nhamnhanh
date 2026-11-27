@@ -1,0 +1,70 @@
+{
+  "baseline" : "818b51f",
+  "rows" : [
+    {
+      "device" : "se",
+      "differenceBounds" : [
+        0,
+        570,
+        749,
+        1315
+      ],
+      "differentPixels" : 93019,
+      "height" : 1334,
+      "maxChannelDelta" : 227,
+      "pixelsWithChannelDeltaAbove2" : 92781,
+      "scene" : "lib-prep",
+      "statusBarRowsExcluded" : 44,
+      "width" : 750
+    },
+    {
+      "device" : "se",
+      "differenceBounds" : [
+        750,
+        1334,
+        0,
+        0
+      ],
+      "differentPixels" : 0,
+      "height" : 1334,
+      "maxChannelDelta" : 0,
+      "pixelsWithChannelDeltaAbove2" : 0,
+      "scene" : "op-prep",
+      "statusBarRowsExcluded" : 44,
+      "width" : 750
+    },
+    {
+      "device" : "promax",
+      "differenceBounds" : [
+        0,
+        994,
+        1283,
+        2750
+      ],
+      "differentPixels" : 234898,
+      "height" : 2778,
+      "maxChannelDelta" : 227,
+      "pixelsWithChannelDeltaAbove2" : 234466,
+      "scene" : "lib-prep",
+      "statusBarRowsExcluded" : 144,
+      "width" : 1284
+    },
+    {
+      "device" : "promax",
+      "differenceBounds" : [
+        1284,
+        2778,
+        0,
+        0
+      ],
+      "differentPixels" : 0,
+      "height" : 2778,
+      "maxChannelDelta" : 0,
+      "pixelsWithChannelDeltaAbove2" : 0,
+      "scene" : "op-prep",
+      "statusBarRowsExcluded" : 144,
+      "width" : 1284
+    }
+  ],
+  "scope" : "Raw content pixels; only OS status bar excluded"
+}

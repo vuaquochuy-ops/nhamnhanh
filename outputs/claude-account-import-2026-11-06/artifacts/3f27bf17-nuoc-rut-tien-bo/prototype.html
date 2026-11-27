@@ -1,0 +1,181 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Nước Rút Tiến bộ</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap">
+<style>
+/* Layout: điện thoại vở ô li bên trái, ghi chú nguyên tắc bên phải (dưới trên mobile). Một giao diện sáng như game. */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3; --ink:#1C2A4A; --inkSoft:#5B6B8C;
+  --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF; --desk:#E2E8F0;
+  --font:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--desk);color:var(--ink);font-family:var(--font);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.wrap{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:800px){.wrap{grid-template-columns:minmax(0,1fr)}}
+h1.page{font-size:22px;font-weight:900;margin:0 0 4px}
+.sub{color:var(--inkSoft);font-size:14px;line-height:21px;margin:0 0 14px;max-width:65ch}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.steps button{font:inherit;font-size:13px;font-weight:700;min-width:36px;padding:6px 10px;border-radius:999px;border:1px solid var(--gridMajor);background:var(--white);color:var(--ink);cursor:pointer;font-variant-numeric:tabular-nums}
+.steps button[aria-current="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.phone{border-radius:28px;border:8px solid var(--ink);background:var(--paper);overflow:hidden;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.screen{padding:20px 18px 24px;display:flex;flex-direction:column;gap:14px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--inkSoft);letter-spacing:.04em;text-transform:uppercase}
+.hero{text-align:center;display:flex;flex-direction:column;gap:6px;align-items:center}
+.time{font-size:68px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.tag{font-weight:800;padding:4px 12px;border-radius:6px;font-size:15px}
+.tag.pb{background:var(--hl);transform:rotate(-2deg)}
+.tag.soft{background:var(--white);border:1px solid var(--gridMajor);color:var(--inkSoft)}
+.tag.win{background:var(--tick);color:var(--white)}
+.card{background:var(--white);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px;border:1px solid var(--gridMajor)}
+.card h3{margin:0;font-size:14px;font-weight:800;letter-spacing:.02em}
+.muted{color:var(--inkSoft);font-size:14px;line-height:20px;margin:0}
+.stars{display:flex;gap:8px}
+.star{flex:1;border-radius:10px;padding:8px 6px;text-align:center;border:2px dashed var(--gridMajor);font-size:12px;color:var(--inkSoft);font-weight:700;font-variant-numeric:tabular-nums}
+.star b{display:block;font-size:20px;line-height:24px}
+.star.on{border:2px solid var(--ink);background:var(--hl);color:var(--ink)}
+.star.goal{border-style:solid;border-color:var(--ink)}
+.rule{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--inkSoft)}
+.dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--gridMajor);display:grid;place-items:center;font-size:12px;font-weight:900;color:var(--white)}
+.dot.ok{background:var(--tick);border-color:var(--tick)}
+.dot.no{background:var(--white)}
+.gap{font-size:15px;line-height:22px;margin:0}
+.gap b{font-variant-numeric:tabular-nums}
+svg text{font-family:var(--font);font-variant-numeric:tabular-nums}
+.weak{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.weak .q{font-size:18px;font-weight:800}
+.bar{height:8px;border-radius:4px;background:var(--grid);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--red);border-radius:4px}
+.bar s{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
+.btn{background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:14px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;width:100%}
+.btn.ghost{background:var(--white);color:var(--ink);border:2px solid var(--ink)}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.wins{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.wins li{font-size:14px;line-height:20px;display:flex;gap:8px}
+.wins li:before{content:"✓";color:var(--tick);font-weight:900}
+.notes{display:flex;flex-direction:column;gap:14px}
+.note{background:var(--white);border-radius:12px;padding:14px 16px;border:1px solid var(--gridMajor)}
+.note h2{font-size:16px;margin:0 0 6px;font-weight:800}
+.note p,.note li{font-size:14px;line-height:21px;color:var(--inkSoft);margin:0}
+.note ul{margin:6px 0 0;padding-left:18px}
+.badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;background:var(--ink);color:var(--hl);border-radius:4px;padding:2px 6px;vertical-align:2px;margin-right:4px}
+.data{color:var(--ink);font-weight:600}
+button:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.screen{animation:in .2s ease-out}@keyframes in{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style>
+
+<div class="wrap">
+  <div>
+    <h1 class="page">Màn kết quả Nước Rút · bậc 1</h1>
+    <p class="sub">Một người chơi đi từ lượt 1 tới lúc lên bậc 2. Bấm số lượt để xem màn kết quả ở từng lượt, hoặc bấm "Chơi lượt tiếp" trong điện thoại. Mốc lên bậc giữ nguyên 45s.</p>
+    <div class="steps" id="steps" aria-label="Chọn lượt"></div>
+    <div class="phone"><div id="app"></div></div>
+  </div>
+  <div class="notes">
+    <div class="note"><h2><span class="badge">1</span>Mốc giữ giá trị</h2><p>Lên bậc vẫn là 45s ở 2 trong 3 lượt gần nhất. Ba chấm dưới sao cho thấy luật này ngay trên màn, không phải đoán.</p></div>
+    <div class="note"><h2><span class="badge">3</span>Thấy đường tiến bộ</h2><p>Biểu đồ các lượt và câu "người bắt đầu như bạn…". Người chơi ≥10 lượt: thời gian tốt nhất trung vị <span class="data">62,7 → 56,6 → 53,3 → 49,8 (lượt 5) → 46,4s (lượt 10)</span>. Nhưng <span class="data">66%</span> người chơi dừng ở lượt 2 hoặc sớm hơn.</p></div>
+    <div class="note"><h2><span class="badge">4</span>Chiến thắng nhỏ có thật</h2><p>Sao trong bậc: ★ 60s, ★★ 52s, ★★★ 45s. Sao chỉ ghi nhận tiến bộ, không đổi điều kiện lên bậc. Kèm kỷ lục của bậc và "phần nào nhanh hơn lần trước".</p></div>
+    <div class="note"><h2><span class="badge">5</span>Thua chỉ ra việc cần luyện</h2><p>Dạng tốn nhiều thời gian nhất so với mốc của dạng đó, nút vào thẳng bài luyện. Ví dụ ×11: thiết kế 2,5s, người chơi thật trung vị <span class="data">3,35s</span>, đúng 75%.</p></div>
+    <div class="note"><h2><span class="badge">6</span>Đo gì</h2><ul><li>Tỷ lệ chơi lượt 2, lượt 5 ở bậc 1 (hiện 57%, 16%).</li><li>Tốc độ tiến bộ lượt 1 → 5.</li><li>Bấm "Luyện" sau ván, rồi lượt kế có nhanh hơn ở dạng đó không.</li><li>Sau đó mới tới D1.</li></ul></div>
+    <p class="muted" style="font-size:12.5px">Prototype tham chiếu hành vi và chữ, số lượt là kịch bản minh họa. Câu "người bắt đầu như bạn" dùng đường của người đã chơi ≥10 lượt (n=133), là nhóm kiên trì nên lạc quan; bản thật nên tính theo nhóm cùng thời gian lượt đầu. Số liệu: snapshot 02/11/2026 09:40 VN.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  const GOAL=45, STARS=[60,52,45];
+  // Kịch bản: có lên có xuống, lượt 9 và 11 đạt mốc → lên bậc.
+  const T=[63.4,57.9,59.2,53.6,51.2,52.8,48.9,47.6,44.6,46.3,44.1];
+  // Dạng tốn thời gian nhất mỗi lượt: [đề mẫu, tên dạng, giây/câu của bạn, mốc dạng, số câu]
+  const WEAK=[['23 × 11','Nhân với 11',4.6,2.5,2],['74 − 8','Trừ có mượn',3.4,2.0,2],['17 × 4','Nhân nhỏ có nhớ',4.1,2.8,2],['23 × 11','Nhân với 11',3.9,2.5,2],['50% của 300','Phần trăm 10%, 50%',3.0,2.0,1],['36 × 4','Nhân nhỏ có nhớ',3.6,2.8,2],['93 − 47','Trừ có mượn',3.0,2.0,2],['23 × 11','Nhân với 11',3.1,2.5,2],['17 × 4','Nhân nhỏ có nhớ',3.1,2.8,2],['74 − 8','Trừ có mượn',2.6,2.0,2],['23 × 11','Nhân với 11',2.8,2.5,2]];
+  const CURVE=[62.7,56.6,53.3,51.5,49.8,49,48.5,48,47.5,46.4];
+  const $=s=>document.querySelector(s), app=$('#app');
+  const f=x=>x.toFixed(1).replace('.',',');
+  let i=0;
+
+  function chart(n){
+    const W=320,H=120,P=24,lo=40,hi=66, xs=k=>P+k*(W-2*P)/Math.max(1,T.length-1), ys=v=>8+(hi-v)*(H-28)/(hi-lo);
+    let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Thời gian các lượt">`;
+    [[60,'★'],[52,'★★'],[45,'Mốc 45s']].forEach(([v,l])=>{s+=`<line x1="${P}" x2="${W-6}" y1="${ys(v)}" y2="${ys(v)}" stroke="${v===GOAL?'#1C2A4A':'#C6D3E3'}" stroke-dasharray="${v===GOAL?'5 4':'2 4'}"/><text x="${W-6}" y="${ys(v)-4}" text-anchor="end" font-size="10" fill="#5B6B8C">${l}</text>`;});
+    // đường "người bắt đầu như bạn" (mờ)
+    s+=`<polyline fill="none" stroke="#C6D3E3" stroke-width="2" points="${CURVE.map((v,k)=>xs(k)+','+ys(v)).join(' ')}"/>`;
+    const pts=T.slice(0,n+1);
+    s+=`<polyline fill="none" stroke="#1C2A4A" stroke-width="2.5" points="${pts.map((v,k)=>xs(k)+','+ys(v)).join(' ')}"/>`;
+    let best=Infinity;
+    pts.forEach((v,k)=>{const pb=v<best;best=Math.min(best,v);const last=k===n;
+      s+=`<circle cx="${xs(k)}" cy="${ys(v)}" r="${last?6:4}" fill="${v<=GOAL?'#1E8C6E':pb?'#FFE45C':'#FFFFFF'}" stroke="#1C2A4A" stroke-width="${last?2.5:1.5}"/>`;});
+    s+=`<text x="${P}" y="${H-2}" font-size="10" fill="#5B6B8C">lượt 1</text><text x="${xs(T.length-1)}" y="${H-2}" font-size="10" fill="#5B6B8C" text-anchor="end">lượt ${T.length}</text></svg>`;
+    return s;
+  }
+
+  function view(n){
+    const t=T[n], prev=T.slice(0,n), best=prev.length?Math.min(...prev):Infinity, pb=t<best;
+    const bestNow=Math.min(best,t), stars=STARS.filter(v=>bestNow<=v).length;
+    const recent=T.slice(Math.max(0,n-2),n+1).map(v=>v<=GOAL), passes=recent.filter(Boolean).length;
+    const promoted=passes>=2, w=WEAK[n];
+    let tag, head;
+    if(promoted){tag='<span class="tag win">Lên bậc 2 · Tăng tốc</span>';}
+    else if(t<=GOAL){tag='<span class="tag win">Đạt mốc 45s!</span>';}
+    else if(n===0){tag='<span class="tag soft">Lượt đầu ở bậc 1</span>';}
+    else if(pb){tag=`<span class="tag pb">Kỷ lục bậc mới · −${f(best-t)}s</span>`;}
+    else{tag=`<span class="tag soft">Chậm hơn kỷ lục ${f(t-best)}s</span>`;}
+
+    let gap;
+    if(promoted) gap='Bạn đã đạt 45s ở 2 trong 3 lượt gần nhất. Bậc 2 thêm câu thử thách: cộng 2 chữ số có nhớ và tìm ẩn.';
+    else if(passes===1) gap=`Đã đạt 45s 1 lần. Đạt thêm <b>1 lần</b> trong ${2-(recent.length-1-recent.indexOf(true))>=2?'2 lượt tới':'lượt tới'} là lên bậc 2.`;
+    else if(bestNow<=GOAL) gap='Bạn đã từng đạt 45s. Cần đạt 2 trong 3 lượt gần nhất để lên bậc.';
+    else if(n===0) gap=`Còn <b>${f(t-GOAL)}s</b> nữa tới mốc. Lượt đầu luôn chậm nhất: người bắt đầu quanh ${f(Math.round(t))}s thường xuống khoảng <b>${f(CURVE[2])}s ở lượt 3</b> và <b>${f(CURVE[9])}s ở lượt 10</b>.`;
+    else if(pb) gap=`Còn <b>${f(t-GOAL)}s</b> nữa tới mốc. Từ lượt 1 bạn đã nhanh hơn <b>${f(T[0]-t)}s</b>.`;
+    else gap=`Kỷ lục của bạn cách mốc <b>${f(bestNow-GOAL)}s</b>. Lên xuống giữa các lượt là bình thường; xu hướng của bạn vẫn đi xuống.`;
+
+    const winsList=[];
+    const SLOW_WIN={2:'Nửa sau ván nhanh hơn lượt trước 1,2s',5:'Không sai câu nào (lượt trước sai 2)',9:'10 câu đầu nhanh nhất từ trước tới giờ: 18,9s'};
+    if(n>0&&!pb&&SLOW_WIN[n]) winsList.push(SLOW_WIN[n]);
+    if(pb&&n>0) winsList.push(`Kỷ lục bậc 1: ${f(t)}s`);
+    if(stars>(prev.length?STARS.filter(v=>best<=v).length:0)) winsList.push(`Mở ${'★'.repeat(stars)} trong bậc 1`);
+    if(n>0&&WEAK[n-1][1]===w[1]&&w[2]<WEAK[n-1][2]) winsList.push(`${w[1]} nhanh hơn lần trước ${f(WEAK[n-1][2]-w[2])}s/câu`);
+    if(n===0) winsList.push('20/20 câu đúng, không bỏ câu nào');
+
+    return `<div class="screen">
+      <div class="top"><span>Nước Rút · Bậc 1 Khởi động</span><span>Lượt ${n+1}</span></div>
+      <div class="hero"><div class="time">${f(t)}s</div>${tag}</div>
+
+      <div class="card">
+        <div class="stars">${STARS.map((v,k)=>`<div class="star ${k<stars?'on':''} ${v===GOAL?'goal':''}"><b>${'★'.repeat(k+1)}</b>${v===GOAL?'45s · lên bậc':v+'s'}</div>`).join('')}</div>
+        <div class="rule">${[0,1,2].map(k=>{const v=recent[k];return v===undefined?'<span class="dot no"></span>':`<span class="dot ${v?'ok':'no'}">${v?'✓':''}</span>`;}).join('')}<span>Lên bậc khi đạt 45s ở 2 trong 3 lượt gần nhất</span></div>
+        <p class="gap">${gap}</p>
+      </div>
+
+      ${promoted?'':`<div class="card"><h3>Đường tiến bộ</h3>${chart(n)}<p class="muted">Đường mờ: người bắt đầu giống bạn, nếu chơi tiếp.</p></div>`}
+
+      ${winsList.length?`<div class="card"><h3>Lượt này</h3><ul class="wins">${winsList.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
+
+      ${promoted?'':`<div class="card">
+        <h3>Tốn thời gian nhất</h3>
+        <div class="weak"><div><div class="q">${w[0]}</div><p class="muted">${w[1]} · ${w[4]} câu · ${f(w[2])}s/câu</p></div><div style="text-align:right"><p class="muted">Mốc tốt</p><b>${f(w[3])}s</b></div></div>
+        <div class="bar" aria-hidden="true"><i style="width:${Math.min(100,w[2]/6*100)}%"></i><s style="left:${w[3]/6*100}%"></s></div>
+        <button class="btn ghost" data-act="practice">Luyện "${w[1]}" · 2 phút</button>
+      </div>`}
+
+      ${promoted?'<button class="btn" data-act="reset">Vào bậc 2</button>':`<button class="btn" data-act="next">${n+1<T.length?'Chơi lượt tiếp':'Xem lại từ đầu'}</button>`}
+    </div>`;
+  }
+
+  function render(){
+    app.innerHTML=view(i);
+    $('#steps').innerHTML=T.map((_,k)=>`<button type="button" data-k="${k}" aria-current="${k===i}">${k+1}</button>`).join('');
+  }
+  $('#steps').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){i=+b.dataset.k;render();}});
+  app.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;
+    if(b.dataset.act==='next'){i=i+1<T.length?i+1:0;render();}
+    else if(b.dataset.act==='reset'){i=0;render();}
+    else if(b.dataset.act==='practice'){b.textContent='Mở bài luyện (bản thật nối vào Luyện tập)';}});
+  render();
+})();
+</script>
+
+</body></html>

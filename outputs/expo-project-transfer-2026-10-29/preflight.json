@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-10-28T19:32:50.730Z",
+  "source": "huyinin219",
+  "destination": "huyinin219s-team",
+  "destinationAccountId": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+  "project": {
+    "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+    "name": "nham-nhanh",
+    "slug": "nham-nhanh",
+    "fullName": "@huyinin219/nham-nhanh",
+    "ownerAccount": {
+      "id": "2cb9c14b-8342-4b20-9136-3c5d5a1e6ec7",
+      "name": "huyinin219",
+      "__typename": "Account"
+    },
+    "latestAppVersionByPlatformAndApplicationIdentifier": {
+      "id": "83a1048a-6b3f-4d42-ae21-f3c32388ec7d",
+      "storeVersion": "1.0.0",
+      "buildVersion": "18",
+      "__typename": "AppVersion"
+    },
+    "builds": [
+      {
+        "id": "10fabeda-e081-4b96-9b29-afb8cfe7f30f",
+        "status": "FINISHED",
+        "appVersion": "1.0.0",
+        "appBuildVersion": "17",
+        "__typename": "Build"
+      },
+      {
+        "id": "cd8e3af4-6aec-440d-8589-82cca2952f28",
+        "status": "FINISHED",
+        "appVersion": "1.0.0",
+        "appBuildVersion": "16",
+        "__typename": "Build"
+      },
+      {
+        "id": "47e76b0c-d272-42e3-8535-a3126e7d71fe",
+        "status": "FINISHED",
+        "appVersion": "1.0.0",
+        "appBuildVersion": "15",
+        "__typename": "Build"
+      }
+    ],
+    "environmentVariables": [],
+    "iosAppCredentials": [
+      {
+        "id": "858a9403-6957-4a87-beaa-ae358c427da3",
+        "appleAppIdentifier": {
+          "id": "75a4c295-80f7-4535-9e7f-828dba527fab",
+          "bundleIdentifier": "com.nhamnhanh.app",
+          "__typename": "AppleAppIdentifier"
+        },
+        "appleTeam": null,
+        "appStoreConnectApiKeyForBuilds": null,
+        "appStoreConnectApiKeyForSubmissions": {
+          "id": "6d6f0d42-c2f6-4bc6-b77d-0b1b090c232f",
+          "keyIdentifier": "ST42M59U5F",
+          "__typename": "AppStoreConnectApiKey"
+        },
+        "iosAppBuildCredentialsList": [
+          {
+            "id": "8629d24b-7419-49bd-9c56-cad58c82510f",
+            "iosDistributionType": "APP_STORE",
+            "distributionCertificate": {
+              "id": "56d3da79-4ec8-4ae5-9192-bf793e2dbec0",
+              "__typename": "AppleDistributionCertificate"
+            },
+            "provisioningProfile": {
+              "id": "2d7b73cf-5536-4fa7-98f1-53e4450571ff",
+              "__typename": "AppleProvisioningProfile"
+            },
+            "__typename": "IosAppBuildCredentials"
+          }
+        ],
+        "__typename": "IosAppCredentials"
+      }
+    ],
+    "__typename": "App"
+  }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "test": "test:server-package",
+    "exit": 1,
+    "seconds": 3.34
+  },
+  {
+    "test": "test:connection-timing",
+    "exit": 1,
+    "seconds": 2.12
+  },
+  {
+    "test": "test:training",
+    "exit": 0,
+    "seconds": 7.33
+  },
+  {
+    "test": "test:training-net",
+    "exit": 1,
+    "seconds": 2.0
+  },
+  {
+    "test": "test:training-fixtures",
+    "exit": 13,
+    "seconds": 3.76
+  },
+  {
+    "test": "test:training-explanations",
+    "exit": 0,
+    "seconds": 1.91
+  },
+  {
+    "test": "test:training-journey",
+    "exit": 0,
+    "seconds": 3.11
+  },
+  {
+    "test": "test:training-blitz",
+    "exit": 0,
+    "seconds": 2.45
+  },
+  {
+    "test": "test:training-library",
+    "exit": 0,
+    "seconds": 5.63
+  },
+  {
+    "test": "test:training-blitz-net",
+    "exit": 1,
+    "seconds": 3.63
+  },
+  {
+    "test": "test:training-tower-net",
+    "exit": 1,
+    "seconds": 1.75
+  },
+  {
+    "test": "test:training-tower",
+    "exit": 0,
+    "seconds": 1.8
+  },
+  {
+    "test": "test:training-library-target",
+    "exit": 0,
+    "seconds": 1.98
+  },
+  {
+    "test": "test:training-library-evidence",
+    "exit": 0,
+    "seconds": 1.93
+  },
+  {
+    "test": "test:training-library-context",
+    "exit": 0,
+    "seconds": 2.03
+  },
+  {
+    "test": "test:training-library-context-net",
+    "exit": 1,
+    "seconds": 3.48
+  },
+  {
+    "test": "test:training-library-policy",
+    "exit": 0,
+    "seconds": 1.87
+  },
+  {
+    "test": "test:training-library-policy-net",
+    "exit": 1,
+    "seconds": 3.64
+  },
+  {
+    "test": "test:training-library-policy-ui",
+    "exit": 0,
+    "seconds": 0.29
+  },
+  {
+    "test": "test:training-connection-client",
+    "exit": 0,
+    "seconds": 0.06
+  },
+  {
+    "test": "test:training-connection-net",
+    "exit": 1,
+    "seconds": 2.27
+  },
+  {
+    "test": "test:training-production",
+    "exit": 1,
+    "seconds": 4.49
+  },
+  {
+    "test": "test:training-history",
+    "exit": 0,
+    "seconds": 2.38
+  },
+  {
+    "test": "test:training-feature-client",
+    "exit": 0,
+    "seconds": 0.1
+  },
+  {
+    "test": "test:training-operations",
+    "exit": 0,
+    "seconds": 43.12
+  },
+  {
+    "test": "test:training-operations-net",
+    "exit": 1,
+    "seconds": 3.74
+  },
+  {
+    "test": "test:training-operation-retry",
+    "exit": 0,
+    "seconds": 26.51
+  },
+  {
+    "test": "test:training-operation-hub",
+    "exit": 0,
+    "seconds": 0.47
+  },
+  {
+    "test": "test:training-operation-presentation",
+    "exit": 0,
+    "seconds": 6.3
+  },
+  {
+    "test": "test:training-operation-goals",
+    "exit": 0,
+    "seconds": 8.49
+  },
+  {
+    "test": "test:training-operation-flow",
+    "exit": 0,
+    "seconds": 5.42
+  },
+  {
+    "test": "test:training-operation-review",
+    "exit": 0,
+    "seconds": 0.71
+  },
+  {
+    "test": "test:training-library-v2",
+    "exit": 0,
+    "seconds": 3.32
+  },
+  {
+    "test": "test:training-library-logic-fixes",
+    "exit": 0,
+    "seconds": 3.01
+  },
+  {
+    "test": "test:training-library-batch",
+    "exit": 0,
+    "seconds": 3.05
+  },
+  {
+    "test": "test:training-library-v2-net",
+    "exit": 13,
+    "seconds": 6.02
+  },
+  {
+    "test": "test:training-library-journal",
+    "exit": 0,
+    "seconds": 3.12
+  },
+  {
+    "test": "test:training-journal-client",
+    "exit": 0,
+    "seconds": 3.71
+  }
+]

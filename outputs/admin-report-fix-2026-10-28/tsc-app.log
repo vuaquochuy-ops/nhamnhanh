@@ -1,0 +1,59 @@
+work/admin-report-performance-20261028/server/analyticsSnapshot.ts(15,20): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'string | URL'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/backup.ts(17,19): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'string | URL'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/questiontest.ts(58,27): error TS2345: Argument of type 'Buffer<ArrayBufferLike>' is not assignable to parameter of type 'string'.
+work/admin-report-performance-20261028/server/questiontest.ts(58,40): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+      Type 'URL' is not assignable to type 'import("node:url").URL'.
+        The types returned by 'searchParams.entries()' are incompatible between these types.
+          Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/reportProcess.ts(35,26): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'string | URL'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibrarylogicfixtest.ts(98,86): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibrarylogicfixtest.ts(98,151): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibrarylogicfixtest.ts(99,32): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibrarylogicfixtest.ts(99,113): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibrarypolicytest.ts(30,25): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibrarypolicytest.ts(31,112): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibrarypolicytest.ts(31,177): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibraryv2test.ts(9,131): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibraryv2test.ts(10,343): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.
+work/admin-report-performance-20261028/server/traininglibraryv2test.ts(10,408): error TS2345: Argument of type 'URL' is not assignable to parameter of type 'PathOrFileDescriptor'.
+  Type 'URL' is not assignable to type 'import("node:url").URL'.
+    The types returned by 'searchParams.entries()' are incompatible between these types.
+      Type 'IterableIterator<[string, string]>' is missing the following properties from type 'URLSearchParamsIterator<[string, string]>': map, filter, take, drop, and 9 more.

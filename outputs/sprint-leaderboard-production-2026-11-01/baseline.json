@@ -1,0 +1,55 @@
+{
+  "atVN": "2026-11-01T16:09:21.621330+07:00",
+  "samples": [
+    {
+      "path": "/health",
+      "ms": 304.5,
+      "total": null,
+      "rules": null
+    },
+    {
+      "path": "/api/leaderboard?mode=sprint",
+      "ms": 201.2,
+      "total": 490,
+      "rules": "all"
+    },
+    {
+      "path": "/api/leaderboard?mode=blitz",
+      "ms": 194.3,
+      "total": 481,
+      "rules": "all"
+    },
+    {
+      "path": "/api/leaderboard?mode=zen&rules=t4",
+      "ms": 265.9,
+      "total": 198,
+      "rules": "t4"
+    }
+  ],
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true
+  },
+  "database": {
+    "ready": true,
+    "checkedAt": 1793524137265,
+    "writable": true,
+    "freeBytes": 447451136,
+    "error": null,
+    "backup": {
+      "lastSuccessAt": 1793520769710,
+      "bytes": 465776855,
+      "file": "nham-backup-20261101T081119363Z.sqlite.gz"
+    },
+    "eventLoopMaxMs": 3464,
+    "heapBytes": 97829528,
+    "reports": {
+      "active": false,
+      "cachedSnapshots": 1,
+      "lastCompletedAt": 1793522671828,
+      "lastDurationMs": 133105,
+      "lastFailureAt": null
+    }
+  }
+}

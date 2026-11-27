@@ -1,0 +1,30 @@
+{
+  "dateVN": "2026-11-02",
+  "scope": "Read-only Railway staging variables and Resend operator UI",
+  "staging": {
+    "mailConfigurationPresent": true,
+    "variableCount": 9
+  },
+  "resend": {
+    "sendingDomain": "mail.nhamnhanh.com",
+    "domain": "Verified",
+    "dkim": "Verified",
+    "spf": "Verified",
+    "sendingEnabled": true,
+    "plan": "Free",
+    "monthlyUsed": 92,
+    "monthlyLimit": 3000,
+    "dailyUsed": 0,
+    "dailyLimit": 100,
+    "teamRequestsPerSecond": 10,
+    "displayedErrorWindow": "Last15days",
+    "errorFilterResults": 0
+  },
+  "limits": [
+    "No recipient/message/API key values retained",
+    "Historical production runtime config unverified; automatic approval blocked production navigation",
+    "Provider accepted is not inbox delivery"
+  ],
+  "stagingKey": "Created after Huy approval; Sending access restricted to mail.nhamnhanh.com; stored only in Railway staging",
+  "testOutcome": "One approved staging recovery email to delivered@resend.dev: Delivered"
+}

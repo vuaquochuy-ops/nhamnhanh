@@ -1,0 +1,91 @@
+{
+  "checkedAt": "2026-10-28T08:54:55.325793+00:00",
+  "sourceCheckout": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/admin-report-performance-20261028",
+  "sourceBranch": "codex/admin-distribute-inline-save-20261028",
+  "sourceCommit": "77c7ed75b703d3e175f0c703ea704af46e89cdd0",
+  "remoteMain": "77c7ed75b703d3e175f0c703ea704af46e89cdd0",
+  "workingTree": "clean",
+  "webBundle": "index-267f1c3afa888a07d403b9eb9d1ee604.js",
+  "webSha256": "ec29c3fc6eaccb7d0df584e3eed070ea507b118e2500fddb19678cfc759929c1",
+  "webBundleMatch": "fresh public GET hash matches existing source release manifest; main changes since that frontend release are backend/admin only",
+  "actions": "QA only; no source modification, deploy, room create/join, public matchmaking, solo ranked run, assessment pass, account creation/login/delete or admin-report recomputation",
+  "screenshotManifest": [
+    {
+      "file": "01-home-private.png",
+      "bytes": 582098,
+      "sha256": "84eb0422423f2ff4c6f6f7d409a7a02cf1075ab7c845ad0d263b25d5c1a6616d",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "02-practice-english-mixed.png",
+      "bytes": 405738,
+      "sha256": "d85ad2944ad319482f5c89ff90175f9b56e54ae061369768ce8d28c7663bcf9a",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "03-guided-lesson.png",
+      "bytes": 383158,
+      "sha256": "023fc15c0aef3b83f6306b64a42f77095da1a3a7860b8976717da0dddfeb446f",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "04-saved-prep.png",
+      "bytes": 415495,
+      "sha256": "4edd2b1227cde3fadceeb67776e3af8a9710bff18db7b152c86141a8066ab017",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "05-resumed-step.png",
+      "bytes": 384830,
+      "sha256": "111116030c7084a114a0ee96b8152a49ac181f4537ff2957429cdba66245c2dc",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "06-english-home-after-reload.png",
+      "bytes": 593563,
+      "sha256": "077857081b75fad997930427b3fa0af7c769d0cc8e519c06dcf4ee8ea909dd59",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "07-duel-entry-connected.png",
+      "bytes": 499188,
+      "sha256": "48a8565445c0786decece98c71c23519c7e0f2c9714dff78a0b336337e1c392f",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "08-group-entry.png",
+      "bytes": 293612,
+      "sha256": "d079a3083e898b9d7eab8ced7fead54007f81d0139e19290df0e28ab70348750",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "09-group-390x844.png",
+      "bytes": 242869,
+      "sha256": "490e1d5272409574a7d59de81233268e7edbeec1e49a00d412a2bade38347f80",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "10-home-390x844.png",
+      "bytes": 293748,
+      "sha256": "c39e70081b319d4ffd0d3bd44d37708582667d766fef71f53e40d870795956ee",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "11-sign-in-390x844.png",
+      "bytes": 249443,
+      "sha256": "0e0af3e18f65db986b70fe711876e3461e027665c434948a95d6e4adf7249b61",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    },
+    {
+      "file": "12-sign-in-after-scroll-390x844.png",
+      "bytes": 239761,
+      "sha256": "67a48d6db16467d4d96568475a27fad3d95771d10896eb63c0427de32ec25fbb",
+      "source": "actual native Safari CUA screenshot, saved without image edits; QA private window"
+    }
+  ],
+  "limitations": [
+    "Private browser visits and one guided-step attempt produce ordinary telemetry; private browsing does not automatically exclude analytics. No test flag was set and no production rows were removed.",
+    "Cannot certify zero service impact; bounded sequential GETs and normal UI actions were used.",
+    "Browser DOM automation disabled; native Safari UI used. Further UI stopped once Safari switched to the user window. QA private window may remain in the background; no action was sent to the user window."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "78950515-18ce-4ade-a51c-7cb14e059afc",
+  "status": "SUCCESS",
+  "createdAt": "2026-10-24T16:40:28.468Z",
+  "updatedAt": "2026-10-24T16:40:51.477Z",
+  "serviceId": "8ed91cc7-20d5-47a5-9285-aea52533b4b6",
+  "environmentId": "0d13a721-4d3d-4474-be69-abc11739f754",
+  "url": null,
+  "canRollback": true,
+  "canRedeploy": true,
+  "regions": [
+    "asia-southeast1-eqsg3a"
+  ],
+  "meta": {
+    "reason": "deploy",
+    "commitMessage": "Preserve waiting room identity across transient HTTP failures",
+    "commitHash": "ed17e7f58e05f56881340ee222d35a9875ab8328",
+    "branch": "main"
+  }
+}

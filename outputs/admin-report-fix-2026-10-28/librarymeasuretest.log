@@ -1,0 +1,12 @@
+PASS time partition: idle cutoff, help, blocking wait, pause, hidden and monotonic clock
+PASS visit snapshots: one accepted input, distinct server attempt, immutable owner emitter and idempotent close
+PASS server attempt survives OPEN; fresh START changes attempt; no raw answers or client-forged success
+PASS batch rollback removes analytics along with progress; accepted batch records each graded question once
+PASS sanitizer, ingestion and persistent transport envelope do not accept forged server outcome or personal text
+PASS report uses snapshot deltas, visible-to-selected funnel, server receipts and filters, never ranked metrics
+PASS D1/D7 use full Vietnam target days and first historical engagement, not visit-only days or immature cohorts
+PASS test flags exclude both client visits and authoritative receipts, export is explicit, admin script parses
+PASS all 83 courses through the real handler: complete learning and current-policy assessment with authoritative receipts
+{"status":"PASS","checks":9}
+(node:8971) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

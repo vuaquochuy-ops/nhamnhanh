@@ -1,0 +1,92 @@
+[
+  {
+    "host": "https://nhamnhanh.com",
+    "path": "/vs/123456",
+    "ua": "browser",
+    "status": 200,
+    "finalUrl": "https://nhamnhanh.com/vs/123456",
+    "canonical": "https://nhamnhanh.com/vs/123456",
+    "ogUrl": "https://nhamnhanh.com/vs/123456?utm_source=friend&utm_medium=versus_invite"
+  },
+  {
+    "host": "https://nhamnhanh.com",
+    "path": "/vs/123456?fbclid=qa",
+    "ua": "Meta",
+    "status": 200,
+    "finalUrl": "https://nhamnhanh.com/vs/123456?fbclid=qa",
+    "canonical": "https://nhamnhanh.com/vs/123456",
+    "ogUrl": "https://nhamnhanh.com/vs/123456?utm_source=friend&utm_medium=versus_invite"
+  },
+  {
+    "host": "https://nhamnhanh.com",
+    "path": "/?vs=123456&utm_source=friend&utm_medium=versus_invite",
+    "ua": "Meta",
+    "status": 200,
+    "finalUrl": "https://nhamnhanh.com/vs/123456?vs=123456&utm_source=friend&utm_medium=versus_invite",
+    "canonical": "https://nhamnhanh.com/vs/123456",
+    "ogUrl": "https://nhamnhanh.com/vs/123456?utm_source=friend&utm_medium=versus_invite"
+  },
+  {
+    "host": "https://nhamnhanh.com",
+    "path": "/?vs=123456",
+    "ua": "browser",
+    "status": 200,
+    "finalUrl": "https://nhamnhanh.com/?vs=123456",
+    "canonical": "https://nhamnhanh.com/",
+    "ogUrl": "https://nhamnhanh.com/"
+  },
+  {
+    "host": "https://nhamnhanh.com",
+    "path": "/",
+    "ua": "Meta",
+    "status": 200,
+    "finalUrl": "https://nhamnhanh.com/",
+    "canonical": "https://nhamnhanh.com/",
+    "ogUrl": "https://nhamnhanh.com/"
+  },
+  {
+    "host": "https://nham-nhanh.vercel.app",
+    "path": "/vs/123456",
+    "ua": "browser",
+    "status": 200,
+    "finalUrl": "https://nham-nhanh.vercel.app/vs/123456",
+    "canonical": "https://nham-nhanh.vercel.app/vs/123456",
+    "ogUrl": "https://nham-nhanh.vercel.app/vs/123456?utm_source=friend&utm_medium=versus_invite"
+  },
+  {
+    "host": "https://nham-nhanh.vercel.app",
+    "path": "/vs/123456?fbclid=qa",
+    "ua": "Meta",
+    "status": 200,
+    "finalUrl": "https://nham-nhanh.vercel.app/vs/123456?fbclid=qa",
+    "canonical": "https://nham-nhanh.vercel.app/vs/123456",
+    "ogUrl": "https://nham-nhanh.vercel.app/vs/123456?utm_source=friend&utm_medium=versus_invite"
+  },
+  {
+    "host": "https://nham-nhanh.vercel.app",
+    "path": "/?vs=123456&utm_source=friend&utm_medium=versus_invite",
+    "ua": "Meta",
+    "status": 200,
+    "finalUrl": "https://nham-nhanh.vercel.app/vs/123456?vs=123456&utm_source=friend&utm_medium=versus_invite",
+    "canonical": "https://nham-nhanh.vercel.app/vs/123456",
+    "ogUrl": "https://nham-nhanh.vercel.app/vs/123456?utm_source=friend&utm_medium=versus_invite"
+  },
+  {
+    "host": "https://nham-nhanh.vercel.app",
+    "path": "/?vs=123456",
+    "ua": "browser",
+    "status": 200,
+    "finalUrl": "https://nham-nhanh.vercel.app/?vs=123456",
+    "canonical": "https://nhamnhanh.com/",
+    "ogUrl": "https://nhamnhanh.com/"
+  },
+  {
+    "host": "https://nham-nhanh.vercel.app",
+    "path": "/",
+    "ua": "Meta",
+    "status": 200,
+    "finalUrl": "https://nham-nhanh.vercel.app/",
+    "canonical": "https://nhamnhanh.com/",
+    "ogUrl": "https://nhamnhanh.com/"
+  }
+]

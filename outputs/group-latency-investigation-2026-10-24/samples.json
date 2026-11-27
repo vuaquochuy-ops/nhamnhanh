@@ -1,0 +1,246 @@
+{
+  "startedAt": "2026-10-24T08:07:22.978Z",
+  "lastAt": "2026-10-24T08:07:27.545Z",
+  "samples": [
+    {
+      "i": 0,
+      "at": "2026-10-24T08:07:22.978Z",
+      "proxyTicket": {
+        "dns": 30.8,
+        "tcp": 39,
+        "tls": 110,
+        "headers": 694.2,
+        "total": 695.6,
+        "status": 200,
+        "reusedSocket": false,
+        "serverTiming": null,
+        "vercel": "hkg1::pmrns-1792829243188-7aa662f082e5"
+      },
+      "directTicket": {
+        "dns": 2.6,
+        "tcp": 50.7,
+        "tls": 108.7,
+        "headers": 165.3,
+        "total": 166,
+        "status": 200,
+        "reusedSocket": false,
+        "serverTiming": null,
+        "vercel": null
+      },
+      "socket": {
+        "open": 199,
+        "welcome": 199.8,
+        "ticketReadyAtSend": 683.1,
+        "identifySent": 683.1,
+        "identity": 783.5,
+        "identityRtt": 100.4
+      },
+      "health": {
+        "headers": 51.7,
+        "total": 52.2,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null,
+        "eventLoopMaxMs": 38185,
+        "databaseError": null
+      },
+      "createMs": 309.6
+    },
+    {
+      "i": 1,
+      "at": "2026-10-24T08:07:24.075Z",
+      "proxyTicket": {
+        "headers": 449.1,
+        "total": 451.4,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": "hkg1::pfrcd-1792829244174-d63a58305596"
+      },
+      "directTicket": {
+        "headers": 55.3,
+        "total": 55.6,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null
+      },
+      "socket": {
+        "open": 139.7,
+        "welcome": 139.7,
+        "ticketReadyAtSend": 451.1,
+        "identifySent": 451.1,
+        "identity": 505.1,
+        "identityRtt": 54
+      },
+      "health": {
+        "headers": 49.6,
+        "total": 50,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null,
+        "eventLoopMaxMs": 38185,
+        "databaseError": null
+      },
+      "joinMs": 117.7
+    },
+    {
+      "i": 2,
+      "at": "2026-10-24T08:07:24.805Z",
+      "proxyTicket": {
+        "headers": 464.8,
+        "total": 466.6,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": "hkg1::bm5dr-1792829244907-a7bf792e7070"
+      },
+      "directTicket": {
+        "headers": 55.6,
+        "total": 55.8,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null
+      },
+      "socket": {
+        "open": 154.9,
+        "welcome": 155.2,
+        "ticketReadyAtSend": 466,
+        "identifySent": 466,
+        "identity": 522.8,
+        "identityRtt": 56.8
+      },
+      "health": {
+        "headers": 50.9,
+        "total": 51,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null,
+        "eventLoopMaxMs": 38185,
+        "databaseError": null
+      },
+      "joinMs": 60.9
+    },
+    {
+      "i": 3,
+      "at": "2026-10-24T08:07:25.497Z",
+      "proxyTicket": {
+        "headers": 447.1,
+        "total": 447.3,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": "hkg1::78l8k-1792829245595-f878f21a6ea5"
+      },
+      "directTicket": {
+        "headers": 56.6,
+        "total": 57.2,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null
+      },
+      "socket": {
+        "open": 151.3,
+        "welcome": 151.5,
+        "ticketReadyAtSend": 447.3,
+        "identifySent": 447.4,
+        "identity": 502.8,
+        "identityRtt": 55.4
+      },
+      "health": {
+        "headers": 49.3,
+        "total": 50.7,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null,
+        "eventLoopMaxMs": 38185,
+        "databaseError": null
+      },
+      "joinMs": 68.9
+    },
+    {
+      "i": 4,
+      "at": "2026-10-24T08:07:26.179Z",
+      "proxyTicket": {
+        "headers": 449.7,
+        "total": 455.9,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": "hkg1::jq4cb-1792829246279-e194dfd7c689"
+      },
+      "directTicket": {
+        "headers": 56.4,
+        "total": 56.5,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null
+      },
+      "socket": {
+        "open": 155.2,
+        "welcome": 155.3,
+        "ticketReadyAtSend": 455.5,
+        "identifySent": 455.5,
+        "identity": 511.6,
+        "identityRtt": 56.1
+      },
+      "health": {
+        "headers": 51.4,
+        "total": 51.6,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null,
+        "eventLoopMaxMs": 38185,
+        "databaseError": null
+      },
+      "joinMs": 66.1
+    },
+    {
+      "i": 5,
+      "at": "2026-10-24T08:07:26.865Z",
+      "proxyTicket": {
+        "headers": 455.8,
+        "total": 457.4,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": "hkg1::78l8k-1792829246964-42132cb1672e"
+      },
+      "directTicket": {
+        "headers": 56,
+        "total": 56.5,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null
+      },
+      "socket": {
+        "open": 146.8,
+        "welcome": 147,
+        "ticketReadyAtSend": 457.3,
+        "identifySent": 457.3,
+        "identity": 513.4,
+        "identityRtt": 56.1
+      },
+      "health": {
+        "headers": 52.9,
+        "total": 53.3,
+        "status": 200,
+        "reusedSocket": true,
+        "serverTiming": null,
+        "vercel": null,
+        "eventLoopMaxMs": 38185,
+        "databaseError": null
+      },
+      "joinMs": 56
+    }
+  ]
+}

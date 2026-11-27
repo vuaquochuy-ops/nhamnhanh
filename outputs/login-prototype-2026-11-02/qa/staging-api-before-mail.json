@@ -1,0 +1,12 @@
+{
+  "base": "https://nham-practice-web-staging.up.railway.app",
+  "checks": {
+    "isolated_staging_health": "PASS",
+    "register_optional_phone_private_no_feedback": "PASS",
+    "email_taken_after_submit": "PASS",
+    "generic_401": "PASS",
+    "same_missing_config_503_before_lookup": "PASS",
+    "mail_status_admin_only": "PASS"
+  },
+  "note": "Only newly created fake staging account; no real email sent, no production request, no credentials/profile values retained."
+}

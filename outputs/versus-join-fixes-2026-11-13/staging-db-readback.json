@@ -1,0 +1,99 @@
+[
+  {
+    "at": "2026-11-13T16:58:37.903147106Z",
+    "action": "host_away_shown",
+    "awaySec": 0,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:39.583346166Z",
+    "action": "host_returned",
+    "awaySec": 2,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:39.583346166Z",
+    "action": "seat_moved",
+    "role": "host",
+    "samePage": false,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:49.455187641Z",
+    "action": "invite_join_failed",
+    "inviteError": "not_found",
+    "failDetail": "host_left",
+    "closeReason": "host_left",
+    "roomAgeSec": 0,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:50.360822750Z",
+    "action": "closed_action",
+    "choice": "new_room",
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:52.761392281Z",
+    "action": "seat_moved",
+    "role": "guest",
+    "samePage": false,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:57.420359722Z",
+    "action": "invite_join_failed",
+    "inviteError": "full",
+    "failDetail": "other_person",
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:57.943928060Z",
+    "action": "full_action",
+    "choice": "group_room",
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:58:59.708052613Z",
+    "action": "host_away_shown",
+    "awaySec": 0,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:59:00.454298806Z",
+    "action": "host_away_action",
+    "choice": "solo",
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:59:03.533089558Z",
+    "action": "host_returned",
+    "awaySec": 3,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:59:03.533089558Z",
+    "action": "seat_moved",
+    "role": "host",
+    "samePage": false,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:59:33.046743860Z",
+    "action": "host_away_shown",
+    "awaySec": 0,
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T16:59:33.278347693Z",
+    "action": "host_away_action",
+    "choice": "new_room",
+    "events": 1
+  },
+  {
+    "at": "2026-11-13T17:00:46.660789039Z",
+    "action": "host_away_shown",
+    "awaySec": 123,
+    "events": 1
+  }
+]

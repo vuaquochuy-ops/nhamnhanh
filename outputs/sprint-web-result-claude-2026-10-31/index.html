@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kết quả Nước Rút</title>
+<style>
+:root{
+  --paper:#EEF2F7;--gridLine:#DCE4EE;--gridMajor:#C6D3E3;--ink:#1C2A4A;--inkSoft:#5B6B8C;
+  --red:#D6362F;--hl:#FFE45C;--tick:#1E8C6E;--key:#FFFFFF;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:var(--font);color:var(--ink);background:#E3E8EF;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit}
+
+/* ---------- Thanh điều khiển review (không thuộc app) ---------- */
+.rv{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #d5dbe4;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;font-size:13px}
+.rv b{font-weight:700}
+.rv select{padding:6px 8px;border:1px solid #c9d1dc;border-radius:8px;background:#fff;max-width:100%}
+.seg{display:inline-flex;border:1px solid #c9d1dc;border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:6px 10px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.rv .note{color:#6b7689}
+.rv label{display:inline-flex;gap:6px;align-items:center}
+
+/* ---------- Khung trình duyệt mô phỏng ---------- */
+.stage{display:grid;gap:20px;padding:20px 16px 8px;justify-content:center;grid-template-columns:repeat(var(--cols),minmax(0,640px))}
+.frameHead{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#6b7689;margin-bottom:6px;display:flex;justify-content:space-between}
+.frame{height:var(--fh,860px);border:1px solid #c6d0dc;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:var(--paper);box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.grid{background-color:var(--paper);background-image:
+  linear-gradient(var(--gridMajor) 1px,transparent 1px),linear-gradient(90deg,var(--gridMajor) 1px,transparent 1px),
+  linear-gradient(var(--gridLine) 1px,transparent 1px),linear-gradient(90deg,var(--gridLine) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.bar{min-height:56px;border-bottom:2px solid var(--ink);background:var(--paper);display:flex;align-items:center;gap:6px;padding:0 20px;flex-wrap:nowrap;overflow:hidden}
+.brand{font-size:18px;font-weight:900;letter-spacing:-.5px;margin-right:6px;white-space:nowrap}
+.nav a{position:relative;font-size:13px;font-weight:600;color:var(--inkSoft);padding:0 7px;white-space:nowrap;text-decoration:none}
+.nav a.on{color:var(--ink);font-weight:800}
+.nav a.on:before{content:"";position:absolute;left:7px;right:7px;bottom:-1px;height:7px;background:var(--hl);z-index:-1}
+.nav{display:flex;flex:1;overflow:hidden}
+.scroller{flex:1;overflow-y:auto;scrollbar-width:thin}
+.col{max-width:560px;margin:0 auto;padding:24px 24px 24px}
+.foot{border-top:1px solid var(--gridMajor);background:var(--paper)}
+.footIn{max-width:560px;margin:0 auto;padding:8px 24px}
+
+/* ---------- Styles theo ResultScreen.tsx (c2e6ebf) ---------- */
+.mode{font-size:17px;font-weight:700;color:var(--inkSoft)}
+.hero{margin-top:30px;margin-bottom:24px}
+.mainLabel{font-size:15px;color:var(--inkSoft)}
+.main{font-size:72px;line-height:1.15;font-weight:900;letter-spacing:-2px}
+.stamp{display:inline-block;margin-top:6px;border:2px solid var(--inkSoft);padding:4px 10px;transform:rotate(-2deg);font-size:15px;font-weight:700;color:var(--inkSoft)}
+.stamp.new{border-color:var(--red);color:var(--red)}
+.pbLine{color:var(--inkSoft);font-size:15px;font-weight:700;margin-bottom:12px}
+.titleBlock{margin-top:30px}
+.label{font-size:13px;font-weight:800;color:var(--inkSoft);letter-spacing:.6px;text-transform:uppercase}
+.slam{display:inline-block;transform-origin:30% 60%}
+.slam.go{animation:slam .55s cubic-bezier(.2,1.6,.4,1) .9s both}
+@keyframes slam{0%{opacity:0;transform:scale(2.6)}12%{opacity:1}100%{opacity:1;transform:scale(1)}}
+.titleWrap{position:relative;display:inline-block;margin-top:6px}
+.titleWrap:before{content:"";position:absolute;left:-6px;right:-6px;bottom:6px;height:18px;background:var(--hl);transform:rotate(-1deg)}
+.titleText{position:relative;font-size:40px;line-height:48px;font-weight:900;letter-spacing:-1px}
+.elite{display:inline-block;margin-top:8px;border:4px solid var(--red);border-radius:12px;padding:2px 14px;transform:rotate(-3deg)}
+.elite span{font-size:40px;line-height:50px;font-weight:900;color:var(--red);letter-spacing:-1px}
+.caption{margin-top:8px;font-size:16px;line-height:23px;color:var(--inkSoft)}
+.nextTrack{margin-top:12px;height:6px;border-radius:3px;background:var(--gridMajor);overflow:hidden}
+.nextFill{height:6px;background:var(--ink);border-radius:3px}
+.nextText{margin-top:6px;font-size:14px;color:var(--inkSoft)}
+.nextText b{color:var(--ink);font-weight:800}
+.mastery{background:var(--hl);border:2px solid var(--ink);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:4px;margin:8px 0}
+.mastery .t{font-size:16px;line-height:21px;font-weight:900}
+.mastery .b{font-size:13px;line-height:19px}
+.mastery .p{font-size:13px;line-height:19px;font-weight:800}
+.mastery .n{font-size:12px;line-height:18px;color:var(--inkSoft)}
+.redLine{color:var(--red);font-weight:800;font-size:16px}
+.saved{background:var(--key);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
+.saved .m{font-weight:700;line-height:22px;font-size:15px}
+.saved .l{color:var(--red);font-weight:800;font-size:15px;padding:8px 0}
+.nq{margin-bottom:24px;border:3px solid var(--ink);border-radius:14px;background:var(--key);padding:12px 16px}
+.nqHead{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{border:1.5px solid var(--inkSoft);border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700;color:var(--inkSoft)}
+.nqVal{position:relative;display:inline-block;margin-top:4px}
+.nqVal:before{content:"";position:absolute;left:-4px;right:-4px;bottom:8px;height:18px;background:var(--hl);transform:rotate(-1deg)}
+.nqVal span{position:relative;font-size:64px;line-height:70px;font-weight:900;letter-spacing:-2px}
+.nqTop{margin-top:2px;font-size:15px;line-height:21px;color:var(--inkSoft)}
+.nqNote{margin-top:6px;font-size:12px;line-height:17px;color:var(--inkSoft)}
+.tiers{margin-bottom:24px}
+.tiers .label{margin-bottom:8px}
+.tierRow{display:flex;gap:8px}
+.tierCell{flex:1;border:2px solid var(--gridMajor);border-radius:12px;padding:8px 0;text-align:center;background:var(--key)}
+.tierCell.e{border-color:var(--red)}
+.tierCell .c{font-size:26px;font-weight:900}
+.tierCell .n{font-size:12px;font-weight:700;color:var(--inkSoft)}
+.tierCell.e .c,.tierCell.e .n{color:var(--red)}
+.stats{border-top:2px solid var(--ink)}
+.statRow{display:flex;justify-content:space-between;align-items:center;height:42px;border-bottom:1px solid rgba(91,107,140,.5)}
+.statRow .k{font-size:16px}
+.statRow .v{font-size:19px;font-weight:800}
+.statRow .v small{font-size:13px;font-weight:700;color:var(--inkSoft)}
+.actions{margin-top:30px;display:flex;flex-direction:column;gap:10px}
+.btn{height:58px;border-radius:14px;background:var(--ink);color:var(--paper);font-size:19px;font-weight:800;display:flex;align-items:center;justify-content:center;border:0;width:100%;cursor:pointer}
+.btn.hl{background:var(--hl);color:var(--ink)}
+.btn.sec{height:54px;border:2px solid var(--ink);background:var(--key);color:var(--ink);font-size:18px}
+.quiet{min-height:44px;display:flex;align-items:center;justify-content:center;color:var(--inkSoft);font-size:16px;font-weight:600;background:none;border:0;width:100%;cursor:pointer}
+.feedback{font-size:13px;line-height:19px;color:var(--inkSoft);margin-top:8px}
+
+/* ---------- Phần mới của đề xuất ---------- */
+.modeRow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.tierChip{font-size:14px;font-weight:800;color:var(--inkSoft);white-space:nowrap}
+.tierChip .dots{letter-spacing:2px;margin-left:4px}
+.tierChip.ok{color:var(--tick)}
+.p .hero{margin-top:22px;margin-bottom:0}
+.p .mainLabel small{font-size:13px}
+.p .titleBlock{margin-top:30px}
+.roast{margin-top:10px;font-size:19px;line-height:26px;font-weight:800;color:var(--ink)}
+.roast i{font-style:normal;color:var(--red)}
+.pos{margin-top:22px}
+.posLine{font-size:16px;line-height:22px;color:var(--ink)}
+.posLine b{font-weight:900;font-size:20px}
+.track{position:relative;margin-top:34px;height:12px;border-radius:6px;background:var(--key);border:1.5px solid var(--ink)}
+.ahead{position:absolute;top:0;bottom:0;right:0;border-radius:0 5px 5px 0;background:repeating-linear-gradient(-45deg,var(--ink) 0 3px,#3a4868 3px 6px)}
+.pin{position:absolute;top:-30px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center}
+.pin .tag{background:var(--paper);border:2px solid var(--red);color:var(--red);font-size:13px;font-weight:900;padding:1px 7px;transform:rotate(-2deg);white-space:nowrap}
+.pin .stick{width:3px;height:22px;background:var(--red);margin-top:1px;border-radius:2px}
+.pin.r{transform:translateX(calc(-100% + 2px));align-items:flex-end}
+.pin.l{transform:translateX(-2px);align-items:flex-start}
+.trackEnds{display:flex;justify-content:space-between;margin-top:6px;font-size:12px;font-weight:700;color:var(--inkSoft)}
+.inlineShare{margin-top:20px}
+.detailHead{margin-top:56px;padding-top:14px;border-top:2px dashed var(--gridMajor);display:flex;justify-content:space-between;align-items:baseline}
+.detailHead .label{font-size:13px}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:6px 0 10px}
+.goals .g{display:flex;flex-direction:column;gap:1px;padding-left:10px;border-left:3px solid var(--gridMajor)}
+.goals .g.near{border-left-color:var(--hl)}
+.goals .g.near .gv b{background:linear-gradient(transparent 55%,var(--hl) 55%)}
+.goals .gl{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--inkSoft)}
+.goals .gv{font-size:14px;line-height:19px}
+.goals .gv b{font-weight:900;white-space:nowrap}
+.goals .mut{color:var(--inkSoft)}
+.goals .ok{color:var(--tick);font-weight:800}
+@media (max-width:420px){.goals{grid-template-columns:1fr;gap:6px}}
+.goal{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;font-size:15px;line-height:21px;padding:4px 0 8px}
+.goal b{font-weight:900}
+.goal .mut{color:var(--inkSoft);font-size:13px}
+.goal .hlMark{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 2px}
+.twoBtns{display:flex;gap:10px}
+.twoBtns .btn{flex:1;font-size:16px}
+.savedSlim{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--key);border-radius:12px;padding:10px 14px;margin:18px 0;font-size:14px;line-height:20px}
+.savedSlim a{color:var(--red);font-weight:800;white-space:nowrap;text-decoration:none}
+
+/* Ăn mừng */
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.banner{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%) rotate(-3deg);background:var(--hl);border:3px solid var(--ink);padding:8px 18px;font-weight:900;font-size:26px;white-space:nowrap;animation:ban 1.8s ease 1.2s both}
+@keyframes ban{0%{opacity:0;transform:translate(-50%,-50%) scale(.6) rotate(-3deg)}15%,75%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}100%{opacity:0}}
+
+/* Chú thích review */
+.ann{display:none;position:absolute;left:-27px;width:22px;height:22px;border-radius:50%;background:#2F6FEB;color:#fff;font-size:12px;font-weight:800;align-items:center;justify-content:center;z-index:3;font-family:var(--font)}
+.showAnn .ann{display:flex}
+.rel{position:relative}
+.diff{max-width:1300px;margin:12px auto 40px;padding:0 16px;display:grid;gap:16px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.card{background:#fff;border:1px solid #d5dbe4;border-radius:10px;padding:16px 18px;font-size:14px;line-height:1.5}
+.card h2{font-size:15px;margin-bottom:10px}
+.card table{width:100%;border-collapse:collapse}
+.card td,.card th{text-align:left;vertical-align:top;padding:6px 8px;border-top:1px solid #edf0f4}
+.card th{font-size:12px;color:#6b7689;font-weight:700;border-top:0}
+.card td:first-child{width:28px;color:#2F6FEB;font-weight:800}
+.card ol{padding-left:18px}
+.card li{margin-bottom:6px}
+.card .mut{color:#6b7689}
+@media (max-width:1100px){.stage{--cols:1 !important}.diff{grid-template-columns:1fr}}
+@media (max-width:640px){.stage{padding:12px 8px}.main{font-size:60px}.col{padding:16px}.footIn{padding:8px 16px}.bar{padding:0 12px}.nav a:not(.on){display:none}}
+</style>
+</head>
+<body>
+<div class="rv">
+  <span><b>Prototype Draft</b> · số giả lập, chưa duyệt</span>
+  <label>Ván mẫu <select id="sc"></select></label>
+  <span class="seg" id="view">
+    <button data-v="both">So sánh</button><button data-v="prop">Đề xuất</button><button data-v="cur">Hiện tại</button>
+  </span>
+  <label><input type="checkbox" id="ann"> Đánh số thay đổi</label>
+  <span class="note">“Chơi lại” chuyển sang ván mẫu kế tiếp</span>
+</div>
+
+<div class="stage" id="stage"></div>
+
+<div class="diff" id="diff">
+  <div class="card">
+    <h2>Gộp và chuyển gì so với màn hiện tại</h2>
+    <table>
+      <tr><th></th><th>Hiện tại</th><th>Đề xuất</th></tr>
+      <tr><td>1</td><td>“Nước Rút · Bậc 1/5” lặp ở dòng mode và tiêu đề thẻ vàng; thẻ vàng có 5–6 dòng luật/tiến trình</td><td>Dòng mode chỉ còn “Nước Rút · Bậc 1/5”. Chuẩn/lượt đạt chuyển xuống ô đích Bậc 2 ở footer (#6). Thẻ vàng chỉ bung khi <b>lên bậc/chinh phục</b>.</td></tr>
+      <tr><td>2</td><td>Kỷ lục nói 3 lần: stamp, “Kỷ lục của bạn”, “Kỷ lục bậc này” trong thẻ</td><td>Một stamp: kỷ lục mới hoặc “Kỷ lục 1:22.50 · chậm hơn 3.60s”.</td></tr>
+      <tr><td>3</td><td>Phạt nằm cuối bảng chỉ số và trong ghi chú thẻ vàng</td><td>Ngay nhãn thời gian: “gồm 18s phạt”. Bảng chi tiết vẫn giữ dòng phạt.</td></tr>
+      <tr><td>4</td><td>Caption danh hiệu tĩnh theo lớp</td><td><b>Thay đúng chỗ</b> bằng câu khịa theo tình huống (ván đầu, kém hơn, kỷ lục chưa lên lớp, lên lớp…). Không thêm dòng.</td></tr>
+      <tr><td>5</td><td>“Còn 27% nữa lên lớp 7” (thanh tiến độ)</td><td>Chỗ đó thành <b>vị trí</b>: “Bạn kém hơn 85% người chơi Bậc 1” (từ nửa trên: “Bạn hơn 91%…”) + thanh có ghim “Bạn”. Không dùng Top% vì dễ hiểu ngược. So với kỷ lục mỗi người.</td></tr>
+      <tr><td>6</td><td>Hai đích cạnh tranh: “Còn 37.50 giây để đạt chuẩn” (đỏ) và đích lớp tiếp</td><td><b>Hai đích cạnh nhau</b> sát nút Chơi lại: <b>Lên lớp</b> (giây ước tính) | <b>Lên Bậc 2</b> (chuẩn, còn bao giây, x/2). Đích gần hơn được tô vàng. Dòng đỏ riêng bỏ.</td></tr>
+      <tr><td>7</td><td>Thẻ NQ to (đang ước lượng) — thêm một thang “giỏi/kém” và Top% thứ hai</td><td>Thành một dòng trong Chi tiết ván. Chỉ còn <b>một Top%</b> trên mặt chính.</td></tr>
+      <tr><td>8</td><td>Khoe, Xem lại, Luyện: ba nút to bằng nút chính</td><td>Xuống Chi tiết; Luyện giữ màu vàng. Khi <b>lên lớp hoặc Top ≤10%</b>, nút Khoe hiện ngay dưới vị trí.</td></tr>
+      <tr><td>9</td><td>Thẻ lưu ván cao, nằm giữa danh hiệu và NQ</td><td>Một dòng trong Chi tiết. Lỗi/đang đồng bộ vẫn phải lên mặt chính (chưa dựng ca này).</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Cần Huy chọn</h2>
+    <ol>
+      <li><b>Câu khịa:</b> chỉnh/loại câu nào trong 10 ván mẫu; câu nào quá cay với người mới.</li>
+    </ol>
+    <p class="mut" style="margin-top:10px">Đã chọn (31/10): giữ thời gian trước danh hiệu + vị trí; hiện cả hai đích (lớp kế và chuẩn bậc); NQ thành một dòng trong Chi tiết ván; Top% so với kỷ lục của mỗi người cùng bậc.</p>
+    <p class="mut" style="margin-top:6px">Còn mở khi triển khai: tie/cỡ mẫu nhỏ/làm tròn; title đang bị ẩn ở bậc &gt;1; tên mốc tốc độ “Thần đồng” trùng tên danh hiệu “Thần đồng”. Thang trong game, không phải đo trí thông minh.</p>
+  </div>
+</div>
+
+<script>
+const TITLES=[
+ ['Học sinh lớp 1','Mới làm quen với phép tính. Chơi thêm vài ván là lên lớp ngay!'],
+ ['Học sinh lớp 2','Ôn lại bảng cửu chương một chút nhé 😄'],
+ ['Học sinh lớp 3','Đã vững cộng trừ, giờ tăng tốc thôi.'],
+ ['Học sinh lớp 4','Tiến bộ rõ rệt. Cố giữ combo lâu hơn!'],
+ ['Học sinh lớp 5','Đủ sức thi học sinh giỏi cấp trường.'],
+ ['Học sinh lớp 6','Nhẩm nhanh hơn khối người rồi đấy.'],
+ ['Học sinh lớp 7','Tay nhanh, đầu còn nhanh hơn.'],
+ ['Học sinh lớp 8','Bắt đầu có dáng dân chuyên Toán.'],
+ ['Học sinh lớp 9','Đầu óc nhạy bén thật sự.'],
+ ['Học sinh lớp 10','Nhẩm như máy, sai rất ít.'],
+ ['Học sinh lớp 11','Hiếm ai theo kịp tốc độ này.'],
+ ['Học sinh lớp 12','Chỉ còn một bước nữa là Thủ khoa.'],
+ ['Thủ khoa','Đứng đầu cả khối. Bạn bè nên dè chừng.'],
+ ['Thần đồng','Tốc độ này không phải ai cũng tin.'],
+ ['Máy tính người','Có chắc bạn không phải là máy tính?'],
+];
+const TIER_SEC=[45,49,53,55,60];
+/* Ván mẫu: số GIẢ LẬP để review layout/copy. ahead = % người chơi cùng bậc có kỷ lục tốt hơn. */
+const S=[
+ {id:'first',label:'Ván đầu · lớp 6 · kém hơn 85%',time:82500,wrong:9,skip:0,title:5,prog:.73,pb:{isNew:true,prev:null},ahead:85,
+  roast:'Khởi đầu khiêm tốn. <i>Rất khiêm tốn.</i>',goal:{k:'class',s:3.8,to:6},m:{passes:0,recent:[0]},nq:{v:86,prov:true},tiers:[8,12,0,0],combo:5,diff:'Khó'},
+ {id:'worse',label:'Ván 2 kém hơn · lớp 5',time:86100,wrong:10,skip:1,title:4,prog:.88,pb:{isNew:false,prev:82500},ahead:88,
+  roast:'Ủa, <i>tiến bộ ngược</i> à?',goal:{k:'class',s:4.6,to:5,back:true},m:{passes:0,recent:[0,0]},nq:{v:84,prov:true,d:-2},tiers:[6,13,1,0],combo:4,diff:'Khó'},
+ {id:'grit',label:'Ván 3 · vẫn thấp, không kém đi',time:84000,wrong:9,skip:0,title:5,prog:.68,pb:{isNew:false,prev:82500},ahead:86,
+  roast:'Hệ Never Give Up. <i>Nhanh thì chưa, lì thì có.</i>',goal:{k:'class',s:5.3,to:6},m:{passes:0,recent:[0,0,0]},nq:{v:85,prov:true,d:1},tiers:[8,12,0,0],combo:5,diff:'Khó'},
+ {id:'pbsame',label:'Kỷ lục mới, vẫn lớp 6',time:79200,wrong:7,skip:0,title:5,prog:.9,pb:{isNew:true,prev:82500},ahead:81,
+  roast:'Nhanh hơn rồi. <i>Vẫn ở lại lớp.</i>',goal:{k:'class',s:1.2,to:6},m:{passes:0,recent:[0,0,0]},nq:{v:89,prov:true,d:5},tiers:[9,11,0,0],combo:6,diff:'Khó'},
+ {id:'up7',label:'Vừa lên lớp 7',time:77400,wrong:5,skip:0,title:6,prog:.08,pb:{isNew:true,prev:79200},ahead:74,titleUp:true,
+  roast:'Ơ, <i>tưởng chỉ được thế thôi.</i>',goal:{k:'class',s:7.9,to:7},m:{passes:0,recent:[0,0,0]},nq:{v:93,prov:true,d:4},tiers:[10,10,0,0],combo:8,diff:'Khó'},
+ {id:'stuck',label:'Ván thứ 9 · vẫn lớp 6',time:81000,wrong:8,skip:0,title:5,prog:.81,pb:{isNew:false,prev:79200},ahead:83,
+  roast:'Quen lớp quá <i>không nỡ đi</i> à?',goal:{k:'class',s:2.6,to:6},m:{passes:0,recent:[0,0,0]},nq:{v:88,prov:false,d:-1,top:79},tiers:[9,11,0,0],combo:6,diff:'Khó'},
+ {id:'mid',label:'Trung bình · lớp 9',time:58300,wrong:3,skip:0,title:8,prog:.42,pb:{isNew:true,prev:61900},ahead:48,
+  roast:'Cũng biết nhẩm. <i>Chưa biết nhanh.</i>',goal:{k:'class',s:5.7,to:9},m:{passes:0,recent:[0,0,0]},nq:{v:104,prov:false,d:3,top:46},tiers:[13,7,0,0],combo:9,diff:'Rất khó'},
+ {id:'near',label:'Gần chuẩn bậc · lớp 11',time:47100,wrong:2,skip:0,title:10,prog:.55,pb:{isNew:true,prev:49800},ahead:22,
+  roast:'Bắt đầu <i>có quyền tự tin.</i>',goal:{k:'tier',s:2.1},m:{passes:0,recent:[0,0,0]},nq:{v:118,prov:false,d:4,top:20},tiers:[16,4,0,0],combo:12,diff:'Rất khó'},
+ {id:'pass1',label:'Đạt chuẩn 1/2 · Thủ khoa',time:41800,wrong:1,skip:0,title:12,prog:.3,pb:{isNew:true,prev:47100},ahead:9,titleUp:true,
+  roast:'Được. <i>Cho gáy một ván.</i>',goal:{k:'tier1'},m:{passes:1,recent:[0,0,1],passed:true},nq:{v:127,prov:false,d:9,top:8},tiers:[18,2,0,0],combo:15,diff:'Siêu khó'},
+ {id:'promo',label:'Lên Bậc 2 · Thần đồng',time:36200,wrong:0,skip:0,title:13,prog:.2,pb:{isNew:true,prev:41800},ahead:3,titleUp:true,
+  roast:'Khịa không nổi. <i>Cay thật.</i>',goal:{k:'promo'},m:{passes:2,recent:[0,1,1],passed:true,promoted:true},nq:{v:139,prov:false,d:12,top:3},tiers:[20,0,0,0],combo:20,diff:'Siêu khó'},
+ {id:'machine',label:'Máy tính người',time:28900,wrong:0,skip:0,title:14,prog:1,pb:{isNew:true,prev:null},ahead:0.4,
+  roast:'Bạn nhập đáp án <i>hay xuất dữ liệu?</i>',goal:{k:'tier1'},m:{passes:1,recent:[1],passed:true},nq:{v:151,prov:true},tiers:[20,0,0,0],combo:20,diff:'Siêu khó'},
+];
+const NEXT={first:'worse',worse:'grit',grit:'pbsame',pbsame:'up7',up7:'stuck',stuck:'mid',mid:'near',near:'pass1',pass1:'promo',promo:'machine',machine:'first'};
+
+const fmt=ms=>{const cs=Math.floor(ms/10),m=Math.floor(cs/6000),s=Math.floor(cs%6000/100),c=cs%100;return `${m}:${String(s).padStart(2,'0')}.${String(c).padStart(2,'0')}`};
+const vn=x=>String(x).replace('.',',');
+const pen=r=>r.wrong*2+r.skip*3;
+const why=r=>[r.wrong?`${r.wrong} sai`:'',r.skip?`${r.skip} bỏ qua`:''].filter(Boolean).join(', ');
+const perMin=r=>(20/(r.time/60000)).toFixed(1);
+const acc=r=>Math.round(20/(20+r.wrong)*100);
+const topLabel=a=>a<1?'Top 1%':`Top ${Math.round(a)}%`;
+const A=(n)=>`<span class="ann" style="top:2px">${n}</span>`;
+
+function shell(inner,foot,extra=''){
+  return `<div class="bar"><span class="brand">Nhẩm Nhanh</span><nav class="nav"><a class="on">Chơi đơn</a><a>Đấu 1v1</a><a>Đua nhóm</a><a>Ngôi đền não to</a><a>Đăng nhập</a></nav></div>
+  <div class="scroller grid">${inner}</div><div class="foot"><div class="footIn">${foot}</div></div>${extra}`;
+}
+function titleHTML(r,anim){
+  const [name]=TITLES[r.title];
+  const inner=r.title>=12?`<div class="elite"><span>${name}</span></div>`:`<div class="titleWrap"><span class="titleText">${name}</span></div>`;
+  return `<div class="slam ${anim?'go':''}">${inner}</div>`;
+}
+function masteryCard(r,full){
+  const tier=r.m.promoted?2:1,sec=TIER_SEC[tier-1];
+  const best=r.pb.isNew?r.time:r.pb.prev;
+  const t=r.m.promoted?'LÊN BẬC 2!':'NƯỚC RÚT · BẬC 1/5';
+  let h=`<div class="mastery"><div class="t">${t}</div><div class="b">20 câu ≤${sec}s · Đạt 2 trong 3 lượt để lên bậc ${tier+1}.</div>`;
+  if(r.m.passed&&!r.m.promoted)h+=`<div class="p">Lượt này đạt chuẩn ✓</div>`;
+  if(full&&!r.m.promoted)h+=`<div class="p">Kỷ lục bậc này: ${(best/1000).toFixed(2)} giây</div>`;
+  if(r.m.promoted)h+=`<div class="p">Đã đạt 0/2 · Chưa có lượt</div>`;
+  else h+=`<div class="p">Đã đạt ${Math.min(2,r.m.passes)}/2 · ${r.m.recent.map(v=>v?'✓':'○').join('  ')}</div>`;
+  if(!r.m.passed)h+=`<div class="b">Lượt này chưa đạt chuẩn. Thử lại nhé!</div>`;
+  h+=`<div class="n">Đã tính phạt: sai +2s, bỏ +3s · Không tụt bậc.</div></div>`;
+  return h;
+}
+function statsRows(r,withNq){
+  const rows=[['Câu đúng / phút',perMin(r)],['Chính xác',acc(r)+'%'],['Combo dài nhất',r.combo],['Độ khó cao nhất',r.diff]];
+  if(pen(r))rows.push(['Thời gian phạt',`+${pen(r)}s (${why(r)})`]);
+  if(withNq)rows.push(['Chỉ số nhẩm · NQ',`${r.nq.v} <small>${r.nq.prov?'đang ước lượng':r.nq.d>0?'▲ +'+r.nq.d:r.nq.d<0?'▼ −'+(-r.nq.d):''}</small>`]);
+  return `<div class="stats">${rows.map(([k,v])=>`<div class="statRow"><span class="k">${k}</span><span class="v num">${v}</span></div>`).join('')}</div>`;
+}
+function tiersHTML(r){
+  const n=['Thần đồng','Cấp 3','Cấp 2','NGU'];
+  return `<div class="tiers"><div class="label">Tốc độ từng câu</div><div class="tierRow">${r.tiers.map((c,i)=>`<div class="tierCell ${i===0?'e':''}"><div class="c num">${c}</div><div class="n">${n[i]}</div></div>`).join('')}</div></div>`;
+}
+
+/* ---------------- HIỆN TẠI (theo ResultScreen.tsx c2e6ebf) ---------------- */
+function current(r,anim){
+  const recLine=r.pb.isNew?(r.pb.prev===null?'Kỷ lục đầu tiên của bạn':`Vãi! Kỷ lục mới — cũ là ${fmt(r.pb.prev)}`):`Chậm hơn kỷ lục ${fmt(r.time-r.pb.prev)}`;
+  const best=r.pb.isNew?r.time:r.pb.prev;
+  const next=TITLES[r.title+1];
+  const nq=r.nq;
+  const nqTop=nq.prov?'Chơi thêm vài ván để có xếp hạng %.':`${topLabel(nq.top)} người chơi`;
+  const inner=`<div class="col">
+    <div class="mode">Nước Rút · Bậc 1/5</div>
+    ${masteryCard(r,true)}
+    ${!r.m.passed?`<div class="redLine">Còn ${((r.time-45000)/1000).toFixed(2)} giây để đạt chuẩn.</div>`:''}
+    <div class="hero"><div class="mainLabel">Thời gian</div><div class="main num" data-count="${r.time}">${fmt(r.time)}</div><span class="stamp ${r.pb.isNew?'new':''}">${recLine}</span></div>
+    <div class="pbLine">Kỷ lục của bạn: ${fmt(best)}</div>
+    <div class="titleBlock"><div class="label">Danh hiệu</div>${titleHTML(r,anim)}
+      <div class="caption">${TITLES[r.title][1]}</div>
+      ${next?`<div class="nextTrack"><div class="nextFill" style="width:${r.prog*100}%"></div></div><div class="nextText">Còn ${Math.max(1,Math.round((1-r.prog)*100))}% nữa lên <b>${next[0]}</b></div>`:''}
+    </div>
+    <div class="saved" style="margin-top:24px"><div class="m">Đã giữ ván khách trên máy này.</div><div class="l">Đăng ký / đăng nhập để giữ các ván đã chơi →</div></div>
+    <div class="nq"><div class="nqHead"><span class="label">Chỉ số nhẩm · NQ</span>${nq.prov?'<span class="pill">đang ước lượng</span>':''}<span class="pill">trên máy này</span></div>
+      <div class="nqVal"><span class="num">${nq.v}</span></div>${nq.d!=null?` <span style="font-weight:800;color:${nq.d>0?'var(--tick)':'var(--inkSoft)'}">${nq.d>0?'▲ +'+nq.d:'▼ −'+(-nq.d)} <small style="font-weight:600;font-size:13px;color:var(--inkSoft)">so với ván trước</small></span>`:''}
+      <div class="nqTop" ${nq.prov?'':'style="font-size:17px;font-weight:800;color:var(--ink)"'}>${nqTop}</div><div class="nqNote">Chỉ số của game, không phải IQ. Tăng dần khi bạn luyện tập.</div></div>
+    ${tiersHTML(r)}
+    ${statsRows(r,false)}
+    <div class="actions"><button class="btn">Khoe &amp; thách bạn bè</button>
+      <div style="display:flex;flex-direction:column;gap:10px;margin:12px 0"><button class="btn">Xem lại bài vừa chơi</button><button class="btn hl">Luyện các dạng vừa vướng</button></div>
+      <div class="feedback">Góp ý cho Nhẩm Nhanh ›</div></div>
+  </div>`;
+  const foot=`<button class="btn" data-retry>${r.m.promoted?'Chơi bậc 2':'Chơi lại'}</button><button class="quiet">Về màn hình chính</button>`;
+  return shell(inner,foot);
+}
+
+/* ---------------- ĐỀ XUẤT ---------------- */
+/* Hai đích cùng hiện: lớp kế (theo danh hiệu) và chuẩn bậc (theo mastery). Đích gần hơn được tô. */
+const CLS={near:{s:2.9,to:11},pass1:{s:6.4,to:13},promo:{s:7.3,to:14},machine:null};
+function goalHTML(r){
+  const c=r.goal.k==='class'?r.goal:CLS[r.id];
+  const classNear=r.goal.k==='class';
+  let cv;
+  if(!c)cv=`<b>Đỉnh thang rồi.</b> <span class="mut">Còn mỗi kỷ lục.</span>`;
+  else cv=`Nhanh thêm <b class="num">~${vn(c.s)}s</b> → <b>${TITLES[c.to][0].replace('Học sinh ','')}</b>`;
+  let tl,tv;
+  if(r.m.promoted){tl='Bậc 2 vừa mở';tv=`<b>20 câu ≤49s</b> · đạt 0/2`;}
+  else if(r.m.passed){tl='Lên Bậc 2';tv=`<span class="ok">✓ Đạt chuẩn ${r.m.passes}/2</span> · <b>thêm 1 lượt</b>`;}
+  else{tl='Lên Bậc 2';tv=`Chuẩn ≤45s · còn <b class="num">${vn(((r.time-45000)/1000).toFixed(1))}s</b> · đạt ${r.m.passes}/2`;}
+  const tierNear=!classNear;
+  return `<div class="goals rel">${A(6)}
+    <div class="g ${classNear?'near':''}"><span class="gl">${!c?'Danh hiệu':c.back?'Lấy lại lớp':c.to>=12?'Lên danh hiệu':'Lên lớp'}</span><span class="gv">${cv}</span></div>
+    <div class="g ${tierNear?'near':''}"><span class="gl">${tl}</span><span class="gv">${tv}</span></div></div>`;
+}
+function proposal(r,anim){
+  const best=r.pb.isNew?r.time:r.pb.prev;
+  let stamp;
+  if(r.pb.isNew)stamp=`<span class="stamp new">${r.pb.prev===null?'Kỷ lục đầu tiên của bạn':`Kỷ lục mới — cũ là ${fmt(r.pb.prev)}`}</span>`;
+  else stamp=`<span class="stamp">Kỷ lục ${fmt(r.pb.prev)} · chậm hơn ${((r.time-r.pb.prev)/1000).toFixed(2)}s</span>`;
+  const chip='';
+  /* Nửa dưới nói “kém hơn”, nửa trên nói “hơn” — luôn là một con số dễ hiểu, không dùng Top%. */
+  const behind=Math.min(99,Math.round(100-r.ahead));
+  const posLine=r.ahead>50?`Bạn kém hơn <b class="num">${Math.round(r.ahead)}%</b> người chơi Bậc 1.`:`Bạn hơn <b class="num">${behind}%</b> người chơi Bậc 1.`;
+  const left=Math.max(4,Math.min(98,100-r.ahead));
+  const showShare=r.titleUp||r.ahead<=10;
+  const inner=`<div class="col p">
+    <div class="modeRow"><span class="mode">Nước Rút · Bậc 1/5</span>${chip}</div>
+    ${r.m.promoted?`<div class="rel">${A(1)}<div class="mastery"><div class="t">LÊN BẬC 2!</div><div class="b">Đề khó hơn. Không tụt bậc.</div></div></div>`:''}
+    <div class="hero rel">${A(2)}<div class="mainLabel">Thời gian${pen(r)?` <small class="rel">· gồm ${pen(r)}s phạt (${why(r)})</small>`:''}</div>
+      <div class="main num" data-count="${r.time}">${fmt(r.time)}</div>${stamp}</div>
+    <div class="titleBlock"><div class="label">Danh hiệu</div>${titleHTML(r,anim)}
+      <div class="roast rel">${A(4)}${r.roast}</div>
+      <div class="pos rel">${A(5)}<div class="posLine">${posLine}</div>
+        <div class="track"><div class="ahead" style="left:${left}%"></div>
+          <div class="pin ${left>85?'r':left<15?'l':''}" style="left:${left}%"><span class="tag">Bạn</span><span class="stick"></span></div></div>
+        <div class="trackEnds"><span>Never Give Up nhất</span><span>nhanh nhất</span></div>
+      </div>
+      ${showShare?`<div class="inlineShare rel">${A(8)}<button class="btn sec">Khoe &amp; thách bạn bè</button></div>`:''}
+    </div>
+    <div class="detailHead"><span class="label">Chi tiết ván</span></div>
+    <div style="margin-top:14px">${tiersHTML(r)}</div>
+    <div class="rel">${A(7)}${statsRows(r,true)}</div>
+    <div class="savedSlim rel">${A(9)}<span>Ván khách đang lưu trên máy này.</span><a>Đăng nhập để giữ →</a></div>
+    <div class="actions" style="margin-top:6px">
+      <button class="btn hl">Luyện các dạng vừa vướng</button>
+      <div class="twoBtns">${showShare?'':'<button class="btn sec">Khoe &amp; thách</button>'}<button class="btn sec">Xem lại bài vừa chơi</button></div>
+      <div class="feedback">Góp ý cho Nhẩm Nhanh ›</div></div>
+  </div>`;
+  const foot=`${goalHTML(r)}<button class="btn" data-retry>${r.m.promoted?'Chơi bậc 2':'Chơi lại'}</button><button class="quiet">Về màn hình chính</button>`;
+  const cel=(r.titleUp&&!r.m.promoted)?`<div class="confetti"><div class="banner">${TITLES[r.title][0].toUpperCase()}!</div></div>`:r.m.promoted?`<div class="confetti"><div class="banner">LÊN BẬC 2!</div></div>`:'';
+  return shell(inner,foot,anim?cel:'');
+}
+
+/* ---------------- Điều khiển ---------------- */
+const sel=document.getElementById('sc'),stage=document.getElementById('stage');
+S.forEach(s=>{const o=document.createElement('option');o.value=s.id;o.textContent=s.label;sel.appendChild(o)});
+let state={id:'first',view:innerWidth<1100?'prop':'both'};
+function countUp(root){
+  root.querySelectorAll('[data-count]').forEach(el=>{
+    const target=+el.dataset.count,t0=performance.now();
+    const step=t=>{const k=Math.min(1,(t-t0)/900),e=1-Math.pow(1-k,3);el.textContent=fmt(target*e);if(k<1)requestAnimationFrame(step)};
+    requestAnimationFrame(step);
+  });
+}
+function render(anim=true){
+  const r=S.find(s=>s.id===state.id);sel.value=r.id;
+  const views=state.view==='both'?['cur','prop']:[state.view];
+  stage.style.setProperty('--cols',views.length);
+  stage.innerHTML=views.map(v=>`<div><div class="frameHead"><span>${v==='cur'?'Hiện tại · web c2e6ebf':'Đề xuất · Draft'}</span><span>1 màn ≈ 860px</span></div>
+    <div class="frame rel" data-v="${v}">${v==='cur'?current(r,anim):proposal(r,anim)}</div></div>`).join('');
+  document.querySelectorAll('#view button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===state.view));
+  stage.classList.toggle('showAnn',document.getElementById('ann').checked);
+  if(anim)countUp(stage);
+  stage.querySelectorAll('[data-retry]').forEach(b=>b.onclick=()=>{state.id=NEXT[state.id];render()});
+}
+sel.onchange=()=>{state.id=sel.value;render()};
+document.getElementById('view').onclick=e=>{const v=e.target.dataset.v;if(v){state.view=v;render(false)}};
+document.getElementById('ann').onchange=()=>stage.classList.toggle('showAnn',document.getElementById('ann').checked);
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "build": {
+    "status": "PASS",
+    "location": "isolated temporary copy",
+    "command": "npm run build",
+    "modules": 88,
+    "packaging": "dist/client + dist/server/index.js + dist/.openai/hosting.json"
+  },
+  "mjsTests": {
+    "pass": 214,
+    "fail": 0,
+    "log": "validation/mjs-tests.log"
+  },
+  "focusedTests": {
+    "pass": 35,
+    "fail": 0,
+    "log": "validation/focused-tests.log"
+  },
+  "sourceProvenanceFiles": 1797,
+  "sourceCopyMatches": true,
+  "originalsUnchanged": true,
+  "primaryMarkdownLinks": "PASS",
+  "prohibitedPayloadFileScan": "PASS",
+  "returnTool": "PASS",
+  "browserQA": "No new browser QA in packaging turn; latest existing 390/320px evidence included",
+  "dependencies": "Existing caches linked in temporary validation copy only",
+  "runtime": {
+    "node": "v24.10.0",
+    "npm": "11.6.0"
+  }
+}

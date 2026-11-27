@@ -1,0 +1,19 @@
+{
+  "at": "2026-10-23T04:04:55.078Z",
+  "base": "https://nham-practice-web-staging.up.railway.app",
+  "health": {
+    "environment": "staging",
+    "storageReady": true,
+    "writable": true
+  },
+  "catalog": 29,
+  "checks": [
+    "HTTPS HTML/noindex",
+    "secure owner cookie",
+    "free arbitrary entry/no credit",
+    "server hides answer",
+    "idempotent start",
+    "save/resume",
+    "guest isolation"
+  ]
+}

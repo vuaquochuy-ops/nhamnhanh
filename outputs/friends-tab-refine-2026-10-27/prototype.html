@@ -1,0 +1,210 @@
+<title>Cùng bạn Nhẩm Nhanh B</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Bố cục: khung iPhone bên trái (tab Cùng bạn phương án B), bảng thử mã phòng bên phải. Một giao diện sáng như app. */
+:root{
+  --paper:#EEF2F7;--grid:#DCE4EE;--gridMajor:#C6D3E3;--ink:#1C2A4A;--inkSoft:#5B6B8C;
+  --red:#D6362F;--redSoft:#FBE3E1;--hl:#FFE45C;--hlSoft:#FFF6C7;--tick:#1E8C6E;--tickSoft:#DDF2EA;--white:#FFFFFF;--line:#C6D3E3;--edge:#1C2A4A;
+  --kb:#D1D5DB;--kbKey:#FFFFFF;--page:#E3E9F1;
+  --font:-apple-system,"SF Pro Text","SF Pro Display",system-ui,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--font);padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.stage{display:flex;gap:32px;justify-content:center;align-items:flex-start;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.phone{width:390px;max-width:100%;height:844px;border:2px solid var(--ink);border-radius:44px;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--ink)}
+.phone.short{height:667px;border-radius:28px}
+.paper{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
+.status{height:47px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 30px;font-size:15px;font-weight:600;position:relative}
+.short .status{height:22px;font-size:12px;padding:0 18px}
+#screen{flex:1;min-height:0;position:relative;display:flex;flex-direction:column}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.pad{padding:8px 18px 18px;display:flex;flex-direction:column;gap:14px}
+.short .pad{padding:4px 14px 12px;gap:10px}
+.header{display:flex;justify-content:space-between;align-items:center}
+h1{font-size:30px;line-height:34px;font-weight:900;letter-spacing:-1.2px;margin:0}
+h1 mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:inherit}
+h2{font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;color:var(--inkSoft);margin:0}
+.avatar{height:44px;width:44px;border-radius:22px;border:1.5px solid var(--edge);background:var(--hl);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
+.note{font-size:12px;line-height:18px;color:var(--inkSoft)}
+.card{background:var(--white);border:1.5px solid var(--edge);border-radius:16px;box-shadow:3px 3px 0 var(--edge)}
+.btn{min-height:52px;border-radius:14px;border:1.5px solid var(--edge);box-shadow:0 3px 0 var(--edge);background:var(--hl);font-size:17px;font-weight:800;text-align:center;width:100%;padding:0 12px}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge)}
+.btn.sec{background:var(--white)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+
+/* ô mã phòng */
+.join{padding:14px;display:flex;flex-direction:column;gap:10px;width:100%;text-align:left}
+.join.focus{background:var(--hlSoft);box-shadow:4px 4px 0 var(--edge)}
+.join b{font-size:17px;font-weight:900}
+.slots{display:flex;gap:8px;justify-content:space-between;padding:2px 2px 0}
+.slot{flex:1;height:52px;border-bottom:4px solid var(--ink);font-size:38px;font-weight:900;text-align:center;line-height:52px;font-variant-numeric:tabular-nums;position:relative}
+.slot.next::after{content:"";position:absolute;left:50%;top:10px;bottom:10px;width:2px;margin-left:-1px;background:var(--ink);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.slot.gap{margin-left:6px}
+.join.bad .slot{border-color:var(--red);color:var(--red);animation:shake .3s}
+.join.ok .slot{border-color:var(--tick);color:var(--tick)}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.msg{font-size:13px;line-height:19px;font-weight:600;min-height:19px;display:flex;align-items:center;gap:6px}
+.msg.bad{color:var(--red)}.msg.ok{color:var(--tick)}.msg.wait{color:var(--inkSoft)}
+.spin{width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:sp .8s linear infinite;flex:none}
+@keyframes sp{to{transform:rotate(360deg)}}
+.kind{display:flex;gap:6px;flex-wrap:wrap}
+.kind span{font-size:11px;font-weight:800;border-radius:6px;padding:3px 8px;background:var(--paper);color:var(--inkSoft)}
+.kind span.on{background:var(--ink);color:var(--white)}
+
+/* thẻ tạo phòng */
+.mode{padding:14px;display:flex;flex-direction:column;gap:10px}
+.mode .top{display:flex;align-items:center;gap:12px}
+.ic{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--edge);display:flex;align-items:center;justify-content:center;flex:none}
+.ic.group{background:var(--hl)}.ic.duo{background:var(--paper)}
+.ic svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.mode b{font-size:19px;font-weight:900;letter-spacing:-.4px;display:block}
+.mode .people{font-size:12px;font-weight:700;color:var(--inkSoft)}
+.mode p{margin:0;font-size:14px;line-height:20px}
+.ways{display:flex;gap:6px;flex-wrap:wrap}
+.ways span{font-size:11px;font-weight:700;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--inkSoft);background:var(--white)}
+.or{display:flex;align-items:center;gap:10px}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+
+.tabs{flex:none;border-top:1.5px solid var(--edge);background:var(--paper);display:flex;padding:6px 0 26px;position:relative}
+.short .tabs{padding-bottom:6px}
+.tab{flex:1;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;color:var(--inkSoft)}
+.tab .ti{border-radius:9px;padding:3px 10px;display:flex}
+.tab.on{color:var(--ink);font-weight:800}.tab.on .ti{background:var(--hl)}
+svg.i{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* bàn phím số iOS */
+.kb{flex:none;background:var(--kb);padding:6px 6px 30px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;position:relative;animation:kbup .22s ease-out}
+.short .kb{padding-bottom:8px}
+@keyframes kbup{from{transform:translateY(100%)}}
+.kb button{height:46px;border-radius:6px;background:var(--kbKey);box-shadow:0 1px 0 #898A8D;font-size:25px;text-align:center;line-height:1}
+.short .kb button{height:40px}
+.kb button small{display:block;font-size:9px;letter-spacing:2px;font-weight:600}
+.kb button.fn{background:transparent;box-shadow:none;font-size:20px}
+.kbbar{flex:none;display:flex;justify-content:flex-end;background:#F4F5F7;border-top:1px solid #C7C9CC;padding:0 12px}
+.kbbar button{min-height:40px;font-size:16px;font-weight:600;color:#0A60FF}
+
+/* phòng chờ (giữ nguyên màn hiện tại, chỉ minh họa) */
+.bar{flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 12px;min-height:44px}
+.link{min-height:44px;padding:0 6px;font-size:14px;font-weight:600;display:flex;align-items:center}
+.lobby{padding:18px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.bigcode{font-size:44px;font-weight:900;letter-spacing:6px;font-variant-numeric:tabular-nums}
+.toast{position:absolute;left:50%;bottom:104px;transform:translateX(-50%);background:var(--ink);color:var(--white);font-size:13px;font-weight:600;padding:10px 14px;border-radius:12px;z-index:6;max-width:90%;text-align:center;animation:fade .15s}
+@keyframes fade{from{opacity:0}}
+
+.panel{width:360px;max-width:100%;display:flex;flex-direction:column;gap:18px}
+.panel h1{font-size:22px;line-height:26px}
+.panel p{font-size:13px;line-height:20px;color:var(--inkSoft);margin:0}
+.group{display:flex;flex-direction:column;gap:8px}
+.group > span{font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--inkSoft)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1.5px solid var(--edge);border-radius:10px;background:var(--white);padding:7px 10px;font-size:13px;font-weight:600}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.changes{background:var(--white);border:1.5px solid var(--edge);border-radius:14px;padding:14px 16px}
+.changes ul{margin:6px 0 0;padding-left:18px;font-size:13px;line-height:20px}
+.changes li+li{margin-top:4px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="stage">
+  <div class="phone" id="phone">
+    <div class="paper"></div>
+    <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+    <div id="screen"></div>
+    <div id="layer"></div>
+  </div>
+
+  <aside class="panel" aria-label="Điều khiển prototype">
+    <div>
+      <h1>Cùng bạn · Phương án B</h1>
+      <p>Prototype tương tác, chưa phải code app. Chạm ô mã để hiện bàn phím số (hoặc gõ phím số trên máy tính). Đủ 6 số là tự vào: mã 100000–499999 vào 1v1, 500000–999999 vào Đua nhóm, theo cách server đang cấp mã.</p>
+    </div>
+    <div class="group"><span>Thử nhanh một mã</span><div class="seg">
+      <button data-fill="248613">Phòng 1v1 đang chờ</button><button data-fill="735902">Phòng nhóm đang chờ</button><button data-fill="781540">Nhóm đang giữa ván</button><button data-fill="604417">Nhóm đủ 8 người</button><button data-fill="318204">Mã không có</button><button data-fill="420086">1v1 đủ 2 người</button></div></div>
+    <div class="group"><span>Người chơi</span><div class="seg" data-key="user">
+      <button data-v="huy">Đã đăng nhập</button><button data-v="guest">Khách</button></div></div>
+    <div class="group"><span>Màn hình</span><div class="seg" data-key="device">
+      <button data-v="tall">iPhone 15 · 852pt</button><button data-v="short">iPhone SE · 667pt</button></div></div>
+    <div class="changes">
+      <b>Khác bản hiện tại</b>
+      <ul>
+        <li>Ô nhập mã ở đầu: một ô cho cả 1v1 và nhóm, đủ 6 số tự vào đúng phòng; báo lỗi ngay tại ô.</li>
+        <li>Bỏ dòng “Mở chế độ tương ứng để vào cùng hội”.</li>
+        <li>Hai thẻ tạo phòng cùng khuôn: Đua nhóm nút vàng, 1v1 nút trắng.</li>
+        <li>Đầu màn giống home: tiêu đề gạch dạ quang, avatar mở tài khoản.</li>
+        <li>Màn phòng chờ, sảnh và trận đấu giữ nguyên, prototype chỉ minh họa bước vào.</li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<script>
+const ROOMS={'248613':{kind:'versus',state:'wait'},'735902':{kind:'group',state:'wait',people:3},'781540':{kind:'group',state:'playing',people:5},'604417':{kind:'group',state:'full'},'420086':{kind:'versus',state:'full'}};
+const S={screen:'tab',code:'',focus:false,status:null,user:'huy',device:'tall',room:null};
+const kindOf=c=>+c<500000?'versus':'group';
+const KIND={versus:'Đấu 1v1',group:'Đua nhóm'};
+
+function tab(){
+ const st=S.status,n=S.code.length;
+ const slots=Array.from({length:6},(_,i)=>`<span class="slot ${i===3?'gap':''} ${S.focus&&i===n&&!st?'next':''}">${S.code[i]??''}</span>`).join('');
+ const guess=n?kindOf(S.code.padEnd(6,'0')):null;
+ const msg=st?`<div class="msg ${st.kind}" role="status">${st.kind==='wait'?'<span class="spin"></span>':''}${st.text}</div>`
+  :`<div class="msg wait">${n?`${6-n} số nữa`:'Mã 1v1 hay nhóm đều được, tự vào đúng phòng.'}</div>`;
+ return `<div class="scroll"><div class="pad">
+  <div class="header"><h1><mark>Cùng bạn</mark></h1><button class="avatar" data-toast="Mở Tài khoản" aria-label="Mở tài khoản">${S.user==='guest'?'?':'H'}</button></div>
+  <button class="card join ${S.focus?'focus':''} ${st?.kind==='bad'?'bad':st?.kind==='ok'?'ok':''}" data-act="focus" aria-label="Nhập mã phòng 6 số">
+   <div class="row"><b>Có mã phòng?</b>${n?`<span class="kind"><span class="${guess==='versus'?'on':''}">1v1</span><span class="${guess==='group'?'on':''}">Nhóm</span></span>`:''}</div>
+   <div class="slots" aria-hidden="true">${slots}</div>${msg}
+  </button>
+  <div class="note" style="text-align:center;margin-top:-4px">Có link mời hoặc QR? Mở bằng camera là vào thẳng phòng.</div>
+  <div class="or"><h2>Hoặc tạo phòng</h2></div>
+  <section class="card mode"><div class="top"><span class="ic group"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6M14.5 14.4c3 0 6 1.9 6 5.6"/></svg></span><div style="flex:1"><b>Đua nhóm</b><span class="people">2–8 người · 3 tim</span></div></div>
+   <p>Chơi nhiều ván, xem ai giữ ngôi. Cuối buổi chốt điểm, người nhất lên ngai.</p>
+   <div class="ways"><span>Mời bằng mã 6 số</span><span>QR</span><span>Link</span></div>
+   <button class="btn" data-create="group">Tạo phòng nhóm</button></section>
+  <section class="card mode"><div class="top"><span class="ic duo"><svg viewBox="0 0 24 24"><path d="M5 19l6-6M3 21l2-2M14 5l5 5-7 7-5-5zM19 5l-2 2"/></svg></span><div style="flex:1"><b>Đấu 1v1</b><span class="people">2 người</span></div></div>
+   <p>Tạo phòng, gửi mã cho bạn và đua xem ai nhẩm nhanh hơn.</p>
+   <button class="btn sec" data-create="versus">Tạo phòng 1v1</button></section>
+ </div></div>
+ ${S.focus?`<div class="kbbar"><button data-act="blur">Xong</button></div><div class="kb">${['1','2|ABC','3|DEF','4|GHI','5|JKL','6|MNO','7|PQRS','8|TUV','9|WXYZ','','0','⌫'].map(k=>{const[d,l]=k.split('|');return d===''?'<span></span>':`<button class="${d==='⌫'?'fn':''}" data-k="${d}">${d}${l?`<small>${l}</small>`:''}</button>`}).join('')}</div>`
+ :`<nav class="tabs" aria-label="Điều hướng chính"><button class="tab" data-toast="Về tab Chơi"><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg></span>Chơi</button><button class="tab on" aria-current="page"><span class="ti"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"/></svg></span>Cùng bạn</button><button class="tab" data-toast="Về tab Ngôi đền"><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/></svg></span>Ngôi đền</button></nav>`}`;}
+function lobby(){const r=S.room;
+ return `<div class="bar"><button class="link" data-act="back">← Cùng bạn</button><span></span><span class="link"></span></div>
+ <div class="scroll"><div class="pad"><section class="card lobby"><h2>${r.create?'Phòng mới':'Đã vào phòng'} · ${KIND[r.kind]}</h2><div class="bigcode">${r.code}</div>
+  <p class="note" style="margin:0;font-size:14px;line-height:21px">${r.spectate?'Bạn vào xem trước, ván sau tới lượt. Không cần nhập lại mã phòng.':r.create?'Gửi mã, QR hoặc link cho bạn. Phòng chờ, sẵn sàng và trận đấu giữ nguyên như bản hiện tại.':'Phòng chờ, sẵn sàng và trận đấu giữ nguyên như bản hiện tại.'}</p></section>
+  <p class="note" style="text-align:center">Prototype chỉ minh họa bước vào phòng.</p></div></div>`;}
+function render(){document.getElementById('phone').classList.toggle('short',S.device==='short');document.getElementById('screen').innerHTML=S.screen==='tab'?tab():lobby();
+ document.querySelectorAll('.seg[data-key]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',S[g.dataset.key]===b.dataset.v)));}
+let timer;
+function type(d){if(S.status?.kind==='wait')return;
+ if(S.status){if(S.status.kind==='bad'&&d!=='⌫')S.code='';S.status=null;}
+ if(d==='⌫'){S.code=S.code.slice(0,-1);render();return;}
+ if(S.code.length>=6)return;S.code+=d;
+ if(S.code.length===6){join();return;}render();}
+function join(){const c=S.code,kind=kindOf(c),r=ROOMS[c];
+ S.status={kind:'wait',text:'Đang kết nối để vào phòng…'};render();clearTimeout(timer);
+ timer=setTimeout(()=>{
+  if(!r){S.status={kind:'bad',text:`Không có phòng ${c}. Kiểm tra lại mã.`};render();return;}
+  if(r.state==='full'){S.status={kind:'bad',text:kind==='versus'?'Phòng đã đủ 2 người.':'Phòng đã đủ 8 người. Hãy đợi có chỗ trống.'};render();return;}
+  S.status={kind:'ok',text:`Vào ${KIND[kind]}…`};render();
+  setTimeout(()=>{S.room={code:c,kind,spectate:r.state==='playing'};S.screen='lobby';S.focus=false;render();},500);},700);}
+let tt;function toast(t){const l=document.getElementById('layer');l.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=t;l.appendChild(d);clearTimeout(tt);tt=setTimeout(()=>d.remove(),1800);}
+document.addEventListener('click',e=>{
+ const seg=e.target.closest('.seg[data-key] button');if(seg){S[seg.parentElement.dataset.key]=seg.dataset.v;render();return;}
+ const f=e.target.closest('[data-fill]');if(f){S.screen='tab';S.focus=true;S.status=null;S.code='';render();[...f.dataset.fill].forEach((d,i)=>setTimeout(()=>type(d),90*(i+1)));return;}
+ const k=e.target.closest('[data-k]');if(k){type(k.dataset.k);return;}
+ const cr=e.target.closest('[data-create]');if(cr){const kind=cr.dataset.create,code=String(kind==='versus'?100000+Math.floor(Math.random()*400000):500000+Math.floor(Math.random()*500000));S.room={code,kind,create:true};S.screen='lobby';S.focus=false;render();return;}
+ const t=e.target.closest('[data-toast]');if(t){toast(t.dataset.toast);return;}
+ const a=e.target.closest('[data-act]');if(!a){if(S.focus&&!e.target.closest('.kb,.kbbar,.panel')&&e.target.closest('#phone')){S.focus=false;render();}return;}
+ if(a.dataset.act==='focus'){S.focus=true;if(S.status&&S.status.kind!=='wait'){S.status=null;S.code='';}render();}
+ if(a.dataset.act==='blur'){S.focus=false;render();}
+ if(a.dataset.act==='back'){S.screen='tab';S.code='';S.status=null;render();}
+});
+document.addEventListener('keydown',e=>{if(S.screen!=='tab')return;if(/^[0-9]$/.test(e.key)){if(!S.focus){S.focus=true;}type(e.key);}else if(e.key==='Backspace')type('⌫');});
+render();
+</script>

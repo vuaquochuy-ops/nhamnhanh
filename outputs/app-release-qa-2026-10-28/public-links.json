@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-10-28T08:22:18.293253+00:00",
+  "method": "unauthenticated GET; no game, account, training or room endpoints",
+  "results": [
+    {
+      "url": "https://nham-nhanh.vercel.app/support.html",
+      "status": 200,
+      "bytes": 2665,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://nham-nhanh.vercel.app/support.html"
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/support.en.html",
+      "status": 200,
+      "bytes": 2625,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://nham-nhanh.vercel.app/support.en.html"
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/privacy.html",
+      "status": 200,
+      "bytes": 8304,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://nham-nhanh.vercel.app/privacy.html"
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/privacy.en.html",
+      "status": 200,
+      "bytes": 6557,
+      "contentType": "text/html; charset=utf-8",
+      "finalUrl": "https://nham-nhanh.vercel.app/privacy.en.html"
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/.well-known/apple-app-site-association",
+      "status": 200,
+      "bytes": 710,
+      "contentType": "application/json",
+      "finalUrl": "https://nham-nhanh.vercel.app/.well-known/apple-app-site-association",
+      "expectedAppPresent": true
+    },
+    {
+      "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+      "status": 200,
+      "bytes": 649,
+      "contentType": "application/json",
+      "finalUrl": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+      "ok": true,
+      "database": {
+        "ready": true,
+        "checkedAt": 1793175738250,
+        "writable": true,
+        "freeBytes": 1964306432,
+        "error": null,
+        "backup": {
+          "lastSuccessAt": 1793173054647,
+          "bytes": 276136229,
+          "file": "nham-backup-20261028T073643913Z.sqlite.gz"
+        },
+        "eventLoopMaxMs": 3936,
+        "heapBytes": 117941296,
+        "reports": {
+          "active": false,
+          "cachedSnapshots": 1,
+          "lastCompletedAt": 1793175727298,
+          "lastDurationMs": 43519,
+          "lastFailureAt": null
+        }
+      }
+    }
+  ]
+}

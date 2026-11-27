@@ -1,0 +1,899 @@
+{
+  "C1": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            3,
+            "+",
+            5
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            4,
+            "+",
+            7
+          ],
+          "type": "A3"
+        }
+      ],
+      "guide": "Cộng trong 10; bù đủ 10 rồi cộng phần còn lại."
+    }
+  ],
+  "C2": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            23,
+            "+",
+            4
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            51,
+            "+",
+            6
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Giữ hàng chục, chỉ cộng phần đơn vị rồi ghép."
+    }
+  ],
+  "C3": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            24,
+            "+",
+            6
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            37,
+            "+",
+            5
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Bù tới chục rồi cộng phần còn lại; qua 100 được giải thích tại B."
+    }
+  ],
+  "C4": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            32,
+            "−",
+            3
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            54,
+            "−",
+            8
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "Trừ đến chục rồi trừ phần còn lại; số tròn chục dùng một chục để trừ."
+    }
+  ],
+  "C5": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            23,
+            "+",
+            14
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            42,
+            "+",
+            25
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "Cộng chục số thứ hai rồi cộng đơn vị; giữ kết quả trung gian."
+    }
+  ],
+  "C5a": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            67,
+            "−",
+            24
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            85,
+            "−",
+            32
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "Trừ chục rồi đơn vị, giữ kết quả trung gian."
+    }
+  ],
+  "C5b": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            23,
+            "+",
+            17
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            36,
+            "+",
+            18
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Cộng chục rồi bù chục khi cộng phần đơn vị."
+    }
+  ],
+  "C6": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            24,
+            "+",
+            16
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            37,
+            "+",
+            25
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Ghép hai phần; giải thích chuyển qua trăm ngay tại B."
+    }
+  ],
+  "C7": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            63,
+            "−",
+            27
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            74,
+            "−",
+            28
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "Trừ chục rồi bớt phần đơn vị; hai số sát nhau có thể tìm chênh lệch."
+    }
+  ],
+  "C8": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            124,
+            "+",
+            16
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            243,
+            "+",
+            28
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Giữ số ba chữ số, cộng chục rồi đơn vị; không bắt qua trăm ở nền."
+    }
+  ],
+  "C9": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            374,
+            "−",
+            28
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            560,
+            "−",
+            24
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Giữ trung gian sau khi trừ chục; qua hàng trăm được hướng dẫn tại B."
+    }
+  ],
+  "M1": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            3,
+            "×",
+            4
+          ],
+          "type": "A2"
+        },
+        {
+          "raw": [
+            5,
+            "×",
+            7
+          ],
+          "type": "A4"
+        }
+      ],
+      "guide": "Nhóm bằng nhau: ×2 gấp đôi; ×3 gấp đôi rồi thêm; ×4 gấp đôi hai lần; ×5 nửa của ×10."
+    }
+  ],
+  "M2": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            6,
+            "×",
+            3
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            9,
+            "×",
+            4
+          ],
+          "type": "A4"
+        }
+      ],
+      "guide": "×6=×5+×1; ×7=×5+×2; ×8 gấp đôi ba lần; ×9=×10−×1."
+    }
+  ],
+  "M3": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            12,
+            "×",
+            3
+          ],
+          "type": "A2"
+        },
+        {
+          "raw": [
+            21,
+            "×",
+            4
+          ],
+          "type": "A3"
+        }
+      ],
+      "guide": "Nhân phần chục và phần đơn vị, cộng đúng giá trị hàng."
+    }
+  ],
+  "M4": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            23,
+            "×",
+            11
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            34,
+            "×",
+            11
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "N×11=N×10+N; mẹo tổng hai chữ số là cách rút gọn."
+    }
+  ],
+  "M4a": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            14,
+            "×",
+            3
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            16,
+            "×",
+            4
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Tích đơn vị có hai chữ số, phải cộng vào tích chục."
+    }
+  ],
+  "M5": [
+    {
+      "id": "25",
+      "stages": [
+        "25-A",
+        "25-B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            40,
+            "×",
+            25
+          ],
+          "type": "25-A1"
+        },
+        {
+          "raw": [
+            60,
+            "×",
+            25
+          ],
+          "type": "25-A2"
+        }
+      ],
+      "guide": "Chia 4 rồi nhân 100: vì 4×25=100."
+    },
+    {
+      "id": "5",
+      "stages": [
+        "5-A",
+        "5-B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            248,
+            "×",
+            5
+          ],
+          "type": "5-A1"
+        },
+        {
+          "raw": [
+            426,
+            "×",
+            5
+          ],
+          "type": "5-A1"
+        }
+      ],
+      "guide": "Chia đôi rồi nhân 10: vì 5=10÷2."
+    }
+  ],
+  "M6": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            14,
+            "×",
+            3
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            16,
+            "×",
+            4
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Hai tích phần rồi cộng; bắt đầu multiplier quen, mở rộng ngay trong A."
+    }
+  ],
+  "D1": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            12,
+            "÷",
+            3
+          ],
+          "type": "A2"
+        },
+        {
+          "raw": [
+            35,
+            "÷",
+            5
+          ],
+          "type": "A4"
+        }
+      ],
+      "guide": "Tìm số nhóm d tạo thành N; nối với d×q=N rồi che gợi ý."
+    }
+  ],
+  "D2": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            18,
+            "÷",
+            6
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            36,
+            "÷",
+            9
+          ],
+          "type": "A4"
+        }
+      ],
+      "guide": "Tìm số nhóm bằng nhau; minh họa với tích nhỏ rồi tự chia."
+    }
+  ],
+  "P1": [
+    {
+      "id": "10",
+      "stages": [
+        "10-A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            80,
+            "%",
+            10
+          ],
+          "type": "10-A1"
+        },
+        {
+          "raw": [
+            240,
+            "%",
+            10
+          ],
+          "type": "10-A2"
+        }
+      ],
+      "guide": "10% là một phần mười."
+    },
+    {
+      "id": "50",
+      "stages": [
+        "50-A",
+        "50-B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            48,
+            "%",
+            50
+          ],
+          "type": "50-A1"
+        },
+        {
+          "raw": [
+            64,
+            "%",
+            50
+          ],
+          "type": "50-A1"
+        }
+      ],
+      "guide": "50% là một nửa; chuyển phần dư được giải thích tại B."
+    }
+  ],
+  "P2": [
+    {
+      "id": "25",
+      "stages": [
+        "S1",
+        "S2"
+      ],
+      "probes": [
+        {
+          "raw": [
+            48,
+            "%",
+            25
+          ],
+          "type": "S2.1"
+        },
+        {
+          "raw": [
+            28,
+            "%",
+            25
+          ],
+          "type": "S2.2"
+        }
+      ],
+      "guide": "25% là một phần tư; giữ hai lần chia."
+    },
+    {
+      "id": "75",
+      "stages": [
+        "S3",
+        "S4"
+      ],
+      "probes": [
+        {
+          "raw": [
+            48,
+            "%",
+            75
+          ],
+          "type": "S4.1"
+        },
+        {
+          "raw": [
+            28,
+            "%",
+            75
+          ],
+          "type": "S4.2"
+        }
+      ],
+      "guide": "75% là ba phần tư; tính phần tư rồi nhân 3 hoặc lấy N trừ phần tư."
+    },
+    {
+      "id": "20",
+      "stages": [
+        "S5",
+        "S6"
+      ],
+      "probes": [
+        {
+          "raw": [
+            35,
+            "%",
+            20
+          ],
+          "type": "S6.1"
+        },
+        {
+          "raw": [
+            75,
+            "%",
+            20
+          ],
+          "type": "S6.2"
+        }
+      ],
+      "guide": "20% là hai phần mười; số tận cùng 5 có thể nhân 2 rồi chia 10."
+    }
+  ],
+  "P3": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            36,
+            "frac",
+            "2/3"
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            80,
+            "frac",
+            "3/4"
+          ],
+          "type": "A3"
+        }
+      ],
+      "guide": "Chia cho mẫu để lấy một phần, nhân tử để lấy đủ phần."
+    }
+  ],
+  "S1": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            3,
+            "²",
+            0
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            4,
+            "²",
+            0
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "n²=n×n, khác 2n; dùng ví dụ đã lộ hoặc ký hiệu để giữ đề mới."
+    }
+  ],
+  "S2": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            36,
+            "√",
+            0
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            100,
+            "√",
+            0
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "√N hỏi số không âm nào bình phương thành N."
+    }
+  ],
+  "X1": [
+    {
+      "id": "main",
+      "stages": [
+        "A"
+      ],
+      "probes": [
+        {
+          "raw": [
+            3,
+            "?+L",
+            8
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            4,
+            "?+R",
+            11
+          ],
+          "type": "A4"
+        }
+      ],
+      "guide": "Tổng trừ phần đã biết bằng phần thiếu; đọc cả hai vị trí."
+    }
+  ],
+  "X2": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            8,
+            "+×",
+            "3,4"
+          ],
+          "type": "A2"
+        },
+        {
+          "raw": [
+            7,
+            "+×",
+            "4,5"
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "Nhân trước, giữ tích rồi cộng/trừ; nhánh trừ được giới thiệu tại B."
+    }
+  ],
+  "X3": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            23,
+            "+?=",
+            57
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            32,
+            "+?=",
+            75
+          ],
+          "type": "A1"
+        }
+      ],
+      "guide": "Tự chọn phép đảo s−a; rồi thực hiện phép trừ."
+    }
+  ],
+  "X5": [
+    {
+      "id": "main",
+      "stages": [
+        "A",
+        "B"
+      ],
+      "probes": [
+        {
+          "raw": [
+            10,
+            "(+)×",
+            "5,3"
+          ],
+          "type": "A1"
+        },
+        {
+          "raw": [
+            28,
+            "(−)×",
+            "6,3"
+          ],
+          "type": "A2"
+        }
+      ],
+      "guide": "Ngoặc trước, giữ kết quả rồi nhân; tăng khó trong ngoặc trước khi tăng multiplier."
+    }
+  ]
+}

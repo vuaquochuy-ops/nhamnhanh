@@ -1,0 +1,12 @@
+evalmachine.<anonymous>:2405
+var trainingLibraryEnabled = Platform.OS === "web" && (process.env.EXPO_PUBLIC_APP_ENV === "staging" || process.env.EXPO_PUBLIC_TRAINING_LIBRARY_ENABLED === "1");
+                                                       ^
+
+ReferenceError: process is not defined
+    at evalmachine.<anonymous>:2405:56
+    at Script.runInContext (node:vm:149:12)
+    at Script.runInNewContext (node:vm:154:17)
+    at Object.runInNewContext (node:vm:310:38)
+    at session (/private/tmp/nham-auth-baseline/server/towerscreenqatest.cjs:44:654)
+    at /private/tmp/nham-auth-baseline/server/towerscreenqatest.cjs:74:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

@@ -1,0 +1,269 @@
+{
+  "checkedAt": "2026-10-23T07:49:05.083Z",
+  "url": "https://nham-practice-web-staging.up.railway.app",
+  "domains": 29,
+  "calibrationScopes": 78,
+  "speedCompleted": 27,
+  "missingBlocked": 2,
+  "mixedCompleted": 1,
+  "rootStatus": 200,
+  "bundleStatus": 200,
+  "script": "/_expo/static/js/web/index-2b2e6d4ce019545acd941d70a7d584bb.js",
+  "sharedTestAccountUntouched": true,
+  "onlySyntheticGuests": true,
+  "checks": "HTTPS API complete batches and shipped bundle; synthetic 100ms answers test scoring, not human performance; no browser/device pixel QA",
+  "outcomes": [
+    {
+      "form": "Cộng trong 20",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 810,
+      "referenceTier": 1
+    },
+    {
+      "form": "Cộng thêm số nhỏ",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 1300,
+      "referenceTier": 1
+    },
+    {
+      "form": "Cộng qua hàng chục",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 1770,
+      "referenceTier": 1
+    },
+    {
+      "form": "Trừ qua hàng chục",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2120,
+      "referenceTier": 1
+    },
+    {
+      "form": "Cộng hai số không nhớ",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2000,
+      "referenceTier": 1
+    },
+    {
+      "form": "Trừ hai số không mượn",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2060,
+      "referenceTier": 1
+    },
+    {
+      "form": "Cộng hai số nhỏ có nhớ",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2500,
+      "referenceTier": 1
+    },
+    {
+      "form": "Cộng hai số có nhớ",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2920,
+      "referenceTier": 2
+    },
+    {
+      "form": "Trừ hai số có mượn",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2630,
+      "referenceTier": 3
+    },
+    {
+      "form": "Cộng qua hàng trăm",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 3670,
+      "referenceTier": 4
+    },
+    {
+      "form": "Trừ qua hàng trăm",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 3900,
+      "referenceTier": 5
+    },
+    {
+      "form": "Bảng nhân 2–5",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 820,
+      "referenceTier": 1
+    },
+    {
+      "form": "Bảng nhân 6–9",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 1300,
+      "referenceTier": 1
+    },
+    {
+      "form": "Nhân hai chữ số không nhớ",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 1500,
+      "referenceTier": 1
+    },
+    {
+      "form": "Nhân 11",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2640,
+      "referenceTier": 1
+    },
+    {
+      "form": "Nhân số nhỏ với 3 hoặc 4",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2940,
+      "referenceTier": 1
+    },
+    {
+      "form": "Nhân 25 và nhân 5",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 3520,
+      "referenceTier": 4
+    },
+    {
+      "form": "Nhân hai chữ số có nhớ",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 4220,
+      "referenceTier": 3
+    },
+    {
+      "form": "Chia cho 2–5",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 970,
+      "referenceTier": 1
+    },
+    {
+      "form": "Chia cho 6–9",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 1260,
+      "referenceTier": 1
+    },
+    {
+      "form": "10% và 50%",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 1650,
+      "referenceTier": 1
+    },
+    {
+      "form": "Phần trăm",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 3340,
+      "referenceTier": 4
+    },
+    {
+      "form": "Phân số của một số",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 3350,
+      "referenceTier": 5
+    },
+    {
+      "form": "Bình phương 3–12",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 1390,
+      "referenceTier": 1
+    },
+    {
+      "form": "Căn bậc hai",
+      "mode": "mixed",
+      "outcome": "mixed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": null,
+      "referenceTier": null
+    },
+    {
+      "form": "Nhân trước, cộng trừ sau",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 2710,
+      "referenceTier": 3
+    },
+    {
+      "form": "Tìm số thiếu với hai chữ số",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 3290,
+      "referenceTier": 2
+    },
+    {
+      "form": "Biểu thức có ngoặc",
+      "mode": "speed",
+      "outcome": "speed_pass",
+      "correct": 8,
+      "total": 8,
+      "targetMs": 3290,
+      "referenceTier": 5
+    }
+  ]
+}

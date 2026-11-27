@@ -1,0 +1,35 @@
+Available before build: 15.67 GiB
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -workspace ios/NhmNhanh.xcworkspace -scheme NhmNhanh -configuration Release -destination id=00008020-001103261104003A -destination-timeout 30 -derivedDataPath work/DerivedData CURRENT_PROJECT_VERSION=24 MARKETING_VERSION=1.0.1 -allowProvisioningUpdates -allowProvisioningDeviceRegistration -jobs 2 build
+
+Build settings from command line:
+    CURRENT_PROJECT_VERSION = 24
+    MARKETING_VERSION = 1.0.1
+
+2026-11-04 23:05:55.800 xcodebuild[73255:866953] Writing error result bundle to /var/folders/s1/2dztcn116155ffl9ycl48zcm0000gn/T/ResultBundle_2026-04-11_23-05-0055.xcresult
+xcodebuild: error: Unable to find a destination matching the provided destination specifier:
+		{ id:00008020-001103261104003A }
+
+	Destinations compatible with the "NhmNhanh" scheme:
+		{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:00008132-000E254C3AD3801C, name:My Mac }
+		{ platform:iOS, arch:arm64, id:00008110-000E504201A0401E, name:iphone }
+		{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+		{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+
+	Destinations incompatible with the "NhmNhanh" scheme:
+		{ platform:macOS, arch:arm64e, id:00008132-000E254C3AD3801C, name:My Mac, error:My Mac’s macOS platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support My Mac. }
+		{ platform:iOS Simulator, arch:arm64, id:C6D2EEE8-ACD6-45B3-80EC-CC1F4C62E837, OS:27.0, name:NN Lobby QA 375pt, error:NN Lobby QA 375pt’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support NN Lobby QA 375pt. }
+		{ platform:iOS Simulator, arch:arm64, id:7F7F492A-AFFE-477D-AAFE-34608094AE15, OS:27.0, name:NN Lobby QA iPad, error:NN Lobby QA iPad’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support NN Lobby QA iPad. }
+		{ platform:iOS Simulator, arch:arm64, id:24D4519A-1E4A-47DF-A2C7-532C5B2AFD20, OS:27.0, name:NN Preview 17 Pro Max, error:NN Preview 17 Pro Max’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support NN Preview 17 Pro Max. }
+		{ platform:iOS Simulator, arch:arm64, id:62CB443F-CBDC-4079-90F1-C2CF53C1B9F9, OS:27.0, name:iPad (A16), error:iPad (A16)’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPad (A16). }
+		{ platform:iOS Simulator, arch:arm64, id:A8C10FDF-C7F2-4C6E-A73D-C007CEB2DD99, OS:27.0, name:iPad Air 11-inch (M4), error:iPad Air 11-inch (M4)’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPad Air 11-inch (M4). }
+		{ platform:iOS Simulator, arch:arm64, id:BE76927C-13A0-4E69-A4C8-3095FE2926E1, OS:27.0, name:iPad Air 13-inch (M4), error:iPad Air 13-inch (M4)’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPad Air 13-inch (M4). }
+		{ platform:iOS Simulator, arch:arm64, id:6E978134-C900-48DE-B525-DDC5DFD59DC8, OS:27.0, name:iPad Pro 11-inch (M5), error:iPad Pro 11-inch (M5)’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPad Pro 11-inch (M5). }
+		{ platform:iOS Simulator, arch:arm64, id:0F7CB0E5-F3D5-42CA-B189-51F3FBA38DE4, OS:27.0, name:iPad Pro 13-inch (M5), error:iPad Pro 13-inch (M5)’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPad Pro 13-inch (M5). }
+		{ platform:iOS Simulator, arch:arm64, id:E4194CE2-5FCC-44F9-B09D-EE1C4B00AFFC, OS:27.0, name:iPad mini (A17 Pro), error:iPad mini (A17 Pro)’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPad mini (A17 Pro). }
+		{ platform:iOS Simulator, arch:arm64, id:BC2FC61C-4717-473F-B0C7-7573E96C635A, OS:27.0, name:iPhone 17, error:iPhone 17’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPhone 17. }
+		{ platform:iOS Simulator, arch:arm64, id:289756F6-CA5E-4D06-9E1A-08566BCE4F75, OS:27.0, name:iPhone 17e, error:iPhone 17e’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPhone 17e. }
+		{ platform:iOS Simulator, arch:arm64, id:B36BF2A4-5051-465C-A2E3-CD789F872206, OS:27.0, name:iPhone 18 Pro, error:iPhone 18 Pro’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPhone 18 Pro. }
+		{ platform:iOS Simulator, arch:arm64, id:3E64DB83-AC03-4648-9CFB-A60AB2507BA5, OS:27.0, name:iPhone 18 Pro Max, error:iPhone 18 Pro Max’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPhone 18 Pro Max. }
+		{ platform:iOS Simulator, arch:arm64, id:4DB37AD5-1473-4A0E-AEB9-B2AB3AAC4328, OS:27.0, name:iPhone Air, error:iPhone Air’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPhone Air. }
+		{ platform:iOS Simulator, arch:arm64, id:9EED37F6-E106-4093-AC6B-7A34861164C1, OS:27.1, name:iPhone Duo, error:iPhone Duo’s iOS Simulator platform doesn’t match NhmNhanh.app’s supported platforms. You can change NhmNhanh.app’s Base SDK or Supported Platforms to support iPhone Duo. }

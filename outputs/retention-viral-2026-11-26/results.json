@@ -1,0 +1,1022 @@
+{
+ "snapshotAtVN": "2026-11-26T12:04:23.164000+07:00",
+ "lastReceivedAtVN": "2026-11-26T11:59:09.337000+07:00",
+ "qaIdentities": 209,
+ "excludedVisitors": 116,
+ "daily": [
+  {
+   "day": "2026-11-12",
+   "partial": false,
+   "app_dau": 85,
+   "app_new": 23,
+   "web_dau": 125,
+   "web_new": 43,
+   "dau": 210,
+   "new": 66,
+   "wau": 1376,
+   "mau": 13364,
+   "returning": 144
+  },
+  {
+   "day": "2026-11-13",
+   "partial": false,
+   "app_dau": 80,
+   "app_new": 23,
+   "web_dau": 114,
+   "web_new": 44,
+   "dau": 194,
+   "new": 67,
+   "wau": 1250,
+   "mau": 11485,
+   "returning": 127
+  },
+  {
+   "day": "2026-11-14",
+   "partial": false,
+   "app_dau": 1554,
+   "app_new": 1483,
+   "web_dau": 1012,
+   "web_new": 916,
+   "dau": 2566,
+   "new": 2399,
+   "wau": 3434,
+   "mau": 13505,
+   "returning": 167
+  },
+  {
+   "day": "2026-11-15",
+   "partial": false,
+   "app_dau": 2092,
+   "app_new": 1338,
+   "web_dau": 2486,
+   "web_new": 2241,
+   "dau": 4578,
+   "new": 3579,
+   "wau": 6861,
+   "mau": 16887,
+   "returning": 999
+  },
+  {
+   "day": "2026-11-16",
+   "partial": false,
+   "app_dau": 1425,
+   "app_new": 349,
+   "web_dau": 829,
+   "web_new": 519,
+   "dau": 2254,
+   "new": 868,
+   "wau": 7620,
+   "mau": 17629,
+   "returning": 1386
+  },
+  {
+   "day": "2026-11-17",
+   "partial": false,
+   "app_dau": 1090,
+   "app_new": 157,
+   "web_dau": 565,
+   "web_new": 275,
+   "dau": 1655,
+   "new": 432,
+   "wau": 7906,
+   "mau": 17997,
+   "returning": 1223
+  },
+  {
+   "day": "2026-11-18",
+   "partial": false,
+   "app_dau": 889,
+   "app_new": 115,
+   "web_dau": 544,
+   "web_new": 256,
+   "dau": 1433,
+   "new": 371,
+   "wau": 8203,
+   "mau": 18292,
+   "returning": 1062
+  },
+  {
+   "day": "2026-11-19",
+   "partial": false,
+   "app_dau": 712,
+   "app_new": 63,
+   "web_dau": 395,
+   "web_new": 152,
+   "dau": 1107,
+   "new": 215,
+   "wau": 8335,
+   "mau": 18427,
+   "returning": 892
+  },
+  {
+   "day": "2026-11-20",
+   "partial": false,
+   "app_dau": 630,
+   "app_new": 64,
+   "web_dau": 311,
+   "web_new": 111,
+   "dau": 941,
+   "new": 175,
+   "wau": 8447,
+   "mau": 18388,
+   "returning": 766
+  },
+  {
+   "day": "2026-11-21",
+   "partial": false,
+   "app_dau": 592,
+   "app_new": 83,
+   "web_dau": 266,
+   "web_new": 98,
+   "dau": 858,
+   "new": 181,
+   "wau": 7307,
+   "mau": 18494,
+   "returning": 677
+  },
+  {
+   "day": "2026-11-22",
+   "partial": false,
+   "app_dau": 462,
+   "app_new": 54,
+   "web_dau": 224,
+   "web_new": 79,
+   "dau": 686,
+   "new": 133,
+   "wau": 4620,
+   "mau": 18550,
+   "returning": 553
+  },
+  {
+   "day": "2026-11-23",
+   "partial": false,
+   "app_dau": 474,
+   "app_new": 64,
+   "web_dau": 237,
+   "web_new": 86,
+   "dau": 711,
+   "new": 150,
+   "wau": 3866,
+   "mau": 18620,
+   "returning": 561
+  },
+  {
+   "day": "2026-11-24",
+   "partial": false,
+   "app_dau": 409,
+   "app_new": 48,
+   "web_dau": 187,
+   "web_new": 54,
+   "dau": 596,
+   "new": 102,
+   "wau": 3355,
+   "mau": 18679,
+   "returning": 494
+  },
+  {
+   "day": "2026-11-25",
+   "partial": false,
+   "app_dau": 374,
+   "app_new": 43,
+   "web_dau": 196,
+   "web_new": 84,
+   "dau": 570,
+   "new": 127,
+   "wau": 2928,
+   "mau": 18764,
+   "returning": 443
+  },
+  {
+   "day": "2026-11-26",
+   "partial": true,
+   "app_dau": 146,
+   "app_new": 15,
+   "web_dau": 76,
+   "web_new": 20,
+   "dau": 222,
+   "new": 35,
+   "wau": 2573,
+   "mau": 18361,
+   "returning": 187
+  }
+ ],
+ "retention": {
+  "app": {
+   "D1_recent_cohorts_19_24": {
+    "n": 145,
+    "den": 376,
+    "pct": 38.56
+   },
+   "D1_cohorts_14_15": {
+    "n": 1270,
+    "den": 2821,
+    "pct": 45.02
+   },
+   "D3_recent_cohorts_17_22": {
+    "n": 114,
+    "den": 536,
+    "pct": 21.27
+   },
+   "D7_cohorts_14_15": {
+    "n": 300,
+    "den": 2821,
+    "pct": 10.63
+   },
+   "D7_cohorts_16_18": {
+    "n": 80,
+    "den": 621,
+    "pct": 12.88
+   },
+   "D14_cohorts_07_11": {
+    "n": 20,
+    "den": 273,
+    "pct": 7.33
+   },
+   "D30_all_eligible": {
+    "n": 0,
+    "den": 3,
+    "pct": 0.0
+   },
+   "D30_cohorts_14_10_26_10": {
+    "n": 0,
+    "den": 3,
+    "pct": 0.0
+   },
+   "cohorts": [
+    {
+     "day": "2026-11-12",
+     "new": 23,
+     "D1": {
+      "n": 13,
+      "den": 23,
+      "pct": 56.52
+     },
+     "D7": {
+      "n": 3,
+      "den": 23,
+      "pct": 13.04
+     }
+    },
+    {
+     "day": "2026-11-13",
+     "new": 23,
+     "D1": {
+      "n": 8,
+      "den": 23,
+      "pct": 34.78
+     },
+     "D7": {
+      "n": 0,
+      "den": 23,
+      "pct": 0.0
+     }
+    },
+    {
+     "day": "2026-11-14",
+     "new": 1483,
+     "D1": {
+      "n": 693,
+      "den": 1483,
+      "pct": 46.73
+     },
+     "D7": {
+      "n": 169,
+      "den": 1483,
+      "pct": 11.4
+     }
+    },
+    {
+     "day": "2026-11-15",
+     "new": 1338,
+     "D1": {
+      "n": 577,
+      "den": 1338,
+      "pct": 43.12
+     },
+     "D7": {
+      "n": 131,
+      "den": 1338,
+      "pct": 9.79
+     }
+    },
+    {
+     "day": "2026-11-16",
+     "new": 349,
+     "D1": {
+      "n": 154,
+      "den": 349,
+      "pct": 44.13
+     },
+     "D7": {
+      "n": 47,
+      "den": 349,
+      "pct": 13.47
+     }
+    },
+    {
+     "day": "2026-11-17",
+     "new": 157,
+     "D1": {
+      "n": 69,
+      "den": 157,
+      "pct": 43.95
+     },
+     "D7": {
+      "n": 17,
+      "den": 157,
+      "pct": 10.83
+     }
+    },
+    {
+     "day": "2026-11-18",
+     "new": 115,
+     "D1": {
+      "n": 42,
+      "den": 115,
+      "pct": 36.52
+     },
+     "D7": {
+      "n": 16,
+      "den": 115,
+      "pct": 13.91
+     }
+    },
+    {
+     "day": "2026-11-19",
+     "new": 63,
+     "D1": {
+      "n": 28,
+      "den": 63,
+      "pct": 44.44
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-20",
+     "new": 64,
+     "D1": {
+      "n": 23,
+      "den": 64,
+      "pct": 35.94
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-21",
+     "new": 83,
+     "D1": {
+      "n": 25,
+      "den": 83,
+      "pct": 30.12
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-22",
+     "new": 54,
+     "D1": {
+      "n": 19,
+      "den": 54,
+      "pct": 35.19
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-23",
+     "new": 64,
+     "D1": {
+      "n": 26,
+      "den": 64,
+      "pct": 40.62
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-24",
+     "new": 48,
+     "D1": {
+      "n": 24,
+      "den": 48,
+      "pct": 50.0
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-25",
+     "new": 43,
+     "D1": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    }
+   ]
+  },
+  "web": {
+   "D1_recent_cohorts_19_24": {
+    "n": 67,
+    "den": 580,
+    "pct": 11.55
+   },
+   "D1_cohorts_14_15": {
+    "n": 338,
+    "den": 3157,
+    "pct": 10.71
+   },
+   "D3_recent_cohorts_17_22": {
+    "n": 36,
+    "den": 971,
+    "pct": 3.71
+   },
+   "D7_cohorts_14_15": {
+    "n": 58,
+    "den": 3157,
+    "pct": 1.84
+   },
+   "D7_cohorts_16_18": {
+    "n": 29,
+    "den": 1050,
+    "pct": 2.76
+   },
+   "D14_cohorts_07_11": {
+    "n": 4,
+    "den": 396,
+    "pct": 1.01
+   },
+   "D30_all_eligible": {
+    "n": 14,
+    "den": 3734,
+    "pct": 0.37
+   },
+   "D30_cohorts_14_10_26_10": {
+    "n": 14,
+    "den": 3688,
+    "pct": 0.38
+   },
+   "cohorts": [
+    {
+     "day": "2026-11-12",
+     "new": 43,
+     "D1": {
+      "n": 5,
+      "den": 43,
+      "pct": 11.63
+     },
+     "D7": {
+      "n": 0,
+      "den": 43,
+      "pct": 0.0
+     }
+    },
+    {
+     "day": "2026-11-13",
+     "new": 44,
+     "D1": {
+      "n": 4,
+      "den": 44,
+      "pct": 9.09
+     },
+     "D7": {
+      "n": 0,
+      "den": 44,
+      "pct": 0.0
+     }
+    },
+    {
+     "day": "2026-11-14",
+     "new": 916,
+     "D1": {
+      "n": 161,
+      "den": 916,
+      "pct": 17.58
+     },
+     "D7": {
+      "n": 20,
+      "den": 916,
+      "pct": 2.18
+     }
+    },
+    {
+     "day": "2026-11-15",
+     "new": 2241,
+     "D1": {
+      "n": 177,
+      "den": 2241,
+      "pct": 7.9
+     },
+     "D7": {
+      "n": 38,
+      "den": 2241,
+      "pct": 1.7
+     }
+    },
+    {
+     "day": "2026-11-16",
+     "new": 519,
+     "D1": {
+      "n": 79,
+      "den": 519,
+      "pct": 15.22
+     },
+     "D7": {
+      "n": 16,
+      "den": 519,
+      "pct": 3.08
+     }
+    },
+    {
+     "day": "2026-11-17",
+     "new": 275,
+     "D1": {
+      "n": 39,
+      "den": 275,
+      "pct": 14.18
+     },
+     "D7": {
+      "n": 6,
+      "den": 275,
+      "pct": 2.18
+     }
+    },
+    {
+     "day": "2026-11-18",
+     "new": 256,
+     "D1": {
+      "n": 35,
+      "den": 256,
+      "pct": 13.67
+     },
+     "D7": {
+      "n": 7,
+      "den": 256,
+      "pct": 2.73
+     }
+    },
+    {
+     "day": "2026-11-19",
+     "new": 152,
+     "D1": {
+      "n": 19,
+      "den": 152,
+      "pct": 12.5
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-20",
+     "new": 111,
+     "D1": {
+      "n": 13,
+      "den": 111,
+      "pct": 11.71
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-21",
+     "new": 98,
+     "D1": {
+      "n": 9,
+      "den": 98,
+      "pct": 9.18
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-22",
+     "new": 79,
+     "D1": {
+      "n": 14,
+      "den": 79,
+      "pct": 17.72
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-23",
+     "new": 86,
+     "D1": {
+      "n": 8,
+      "den": 86,
+      "pct": 9.3
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-24",
+     "new": 54,
+     "D1": {
+      "n": 4,
+      "den": 54,
+      "pct": 7.41
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    },
+    {
+     "day": "2026-11-25",
+     "new": 84,
+     "D1": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     },
+     "D7": {
+      "n": 0,
+      "den": 0,
+      "pct": null
+     }
+    }
+   ]
+  }
+ },
+ "depth": {
+  "app": {
+   "window": "2026-11-19..2026-11-25",
+   "devices": 1707,
+   "device_days": 3538,
+   "sessions_per_device_day": {
+    "n": 3525,
+    "mean": 1.59,
+    "median": 1,
+    "p90": 3
+   },
+   "minutes_per_device_day": {
+    "n": 3538,
+    "mean": 8.59,
+    "median": 3.15,
+    "p90": 20.12
+   },
+   "session_minutes": {
+    "n": 5606,
+    "mean": 5.42,
+    "median": 2.24,
+    "p90": 13.44
+   },
+   "plays_per_session": {
+    "n": 5606,
+    "mean": 7.18,
+    "median": 3.0,
+    "p90": 17
+   },
+   "plays_per_device_day": {
+    "n": 3538,
+    "mean": 11.38,
+    "median": 4.0,
+    "p90": 25
+   },
+   "active_days_of_7": {
+    "n": 1707,
+    "mean": 2.12,
+    "median": 2,
+    "p90": 4
+   }
+  },
+  "web": {
+   "window": "2026-11-19..2026-11-25",
+   "devices": 1152,
+   "device_days": 1719,
+   "sessions_per_device_day": {
+    "n": 1707,
+    "mean": 1.35,
+    "median": 1,
+    "p90": 2
+   },
+   "minutes_per_device_day": {
+    "n": 1719,
+    "mean": 10.91,
+    "median": 4.4,
+    "p90": 24.79
+   },
+   "session_minutes": {
+    "n": 2308,
+    "mean": 8.12,
+    "median": 3.91,
+    "p90": 18.49
+   },
+   "plays_per_session": {
+    "n": 2308,
+    "mean": 8.7,
+    "median": 4.0,
+    "p90": 18
+   },
+   "plays_per_device_day": {
+    "n": 1719,
+    "mean": 11.68,
+    "median": 4,
+    "p90": 27
+   },
+   "active_days_of_7": {
+    "n": 1152,
+    "mean": 1.53,
+    "median": 1.0,
+    "p90": 3
+   }
+  }
+ },
+ "viral": {
+  "last7": {
+   "window": "2026-11-19..2026-11-25",
+   "all": {
+    "new_players": 1083,
+    "first_play": {
+     "group_with_old_player": 92,
+     "versus_with_old_player": 86,
+     "solo_or_hoc_first": 753,
+     "versus_only_new_players": 69,
+     "group_only_new_players": 41,
+     "versus_no_human_partner": 40,
+     "group_no_human_partner": 2
+    },
+    "first_seen_invite_medium": {
+     "group_invite": 101,
+     "other": 914,
+     "versus_invite": 68
+    },
+    "pulled_by_old_player": {
+     "n": 178,
+     "den": 1083,
+     "pct": 16.44
+    },
+    "pulled_versus": 86,
+    "pulled_group": 92,
+    "pulled_D1": {
+     "n": 17,
+     "den": 156,
+     "pct": 10.9
+    },
+    "pulled_D7": {
+     "n": 0,
+     "den": 0,
+     "pct": null
+    }
+   },
+   "app": {
+    "new_players": 419,
+    "first_play": {
+     "solo_or_hoc_first": 388,
+     "versus_only_new_players": 9,
+     "versus_no_human_partner": 4,
+     "versus_with_old_player": 14,
+     "group_with_old_player": 4
+    },
+    "first_seen_invite_medium": {
+     "other": 419
+    },
+    "pulled_by_old_player": {
+     "n": 18,
+     "den": 419,
+     "pct": 4.3
+    },
+    "pulled_versus": 14,
+    "pulled_group": 4,
+    "pulled_D1": {
+     "n": 8,
+     "den": 16,
+     "pct": 50.0
+    },
+    "pulled_D7": {
+     "n": 0,
+     "den": 0,
+     "pct": null
+    }
+   },
+   "web": {
+    "new_players": 664,
+    "first_play": {
+     "group_with_old_player": 88,
+     "versus_with_old_player": 72,
+     "versus_only_new_players": 60,
+     "solo_or_hoc_first": 365,
+     "group_only_new_players": 41,
+     "versus_no_human_partner": 36,
+     "group_no_human_partner": 2
+    },
+    "first_seen_invite_medium": {
+     "group_invite": 101,
+     "other": 495,
+     "versus_invite": 68
+    },
+    "pulled_by_old_player": {
+     "n": 160,
+     "den": 664,
+     "pct": 24.1
+    },
+    "pulled_versus": 72,
+    "pulled_group": 88,
+    "pulled_D1": {
+     "n": 9,
+     "den": 140,
+     "pct": 6.43
+    },
+    "pulled_D7": {
+     "n": 0,
+     "den": 0,
+     "pct": null
+    }
+   },
+   "versus_human": {
+    "sessions_ge2_players": 1268,
+    "sessions_with_new_and_old": {
+     "n": 86,
+     "den": 1268,
+     "pct": 6.78
+    },
+    "old_devices_played": 242,
+    "new_devices_pulled": 86,
+    "new_per_100_old": 35.5,
+    "sharer_devices": 107
+   },
+   "group_human": {
+    "sessions_ge2_players": 164,
+    "sessions_with_new_and_old": {
+     "n": 55,
+     "den": 164,
+     "pct": 33.54
+    },
+    "old_devices_played": 125,
+    "new_devices_pulled": 92,
+    "new_per_100_old": 73.6,
+    "sharer_devices": 106
+   }
+  },
+  "since_12_11": {
+   "window": "2026-11-12..2026-11-25",
+   "all": {
+    "new_players": 8865,
+    "first_play": {
+     "solo_or_hoc_first": 7679,
+     "versus_with_old_player": 194,
+     "group_only_new_players": 287,
+     "versus_only_new_players": 316,
+     "group_with_old_player": 317,
+     "versus_no_human_partner": 69,
+     "group_no_human_partner": 3
+    },
+    "first_seen_invite_medium": {
+     "other": 8169,
+     "group_invite": 419,
+     "versus_invite": 277
+    },
+    "pulled_by_old_player": {
+     "n": 511,
+     "den": 8865,
+     "pct": 5.76
+    },
+    "pulled_versus": 194,
+    "pulled_group": 317,
+    "pulled_D1": {
+     "n": 76,
+     "den": 489,
+     "pct": 15.54
+    },
+    "pulled_D7": {
+     "n": 9,
+     "den": 333,
+     "pct": 2.7
+    }
+   },
+   "app": {
+    "new_players": 3907,
+    "first_play": {
+     "solo_or_hoc_first": 3765,
+     "versus_with_old_player": 38,
+     "versus_only_new_players": 42,
+     "group_only_new_players": 20,
+     "versus_no_human_partner": 5,
+     "group_with_old_player": 37
+    },
+    "first_seen_invite_medium": {
+     "other": 3907
+    },
+    "pulled_by_old_player": {
+     "n": 75,
+     "den": 3907,
+     "pct": 1.92
+    },
+    "pulled_versus": 38,
+    "pulled_group": 37,
+    "pulled_D1": {
+     "n": 31,
+     "den": 73,
+     "pct": 42.47
+    },
+    "pulled_D7": {
+     "n": 7,
+     "den": 57,
+     "pct": 12.28
+    }
+   },
+   "web": {
+    "new_players": 4958,
+    "first_play": {
+     "solo_or_hoc_first": 3914,
+     "versus_with_old_player": 156,
+     "group_only_new_players": 267,
+     "versus_only_new_players": 274,
+     "group_with_old_player": 280,
+     "versus_no_human_partner": 64,
+     "group_no_human_partner": 3
+    },
+    "first_seen_invite_medium": {
+     "other": 4262,
+     "group_invite": 419,
+     "versus_invite": 277
+    },
+    "pulled_by_old_player": {
+     "n": 436,
+     "den": 4958,
+     "pct": 8.79
+    },
+    "pulled_versus": 156,
+    "pulled_group": 280,
+    "pulled_D1": {
+     "n": 45,
+     "den": 416,
+     "pct": 10.82
+    },
+    "pulled_D7": {
+     "n": 2,
+     "den": 276,
+     "pct": 0.72
+    }
+   },
+   "versus_human": {
+    "sessions_ge2_players": 3603,
+    "sessions_with_new_and_old": {
+     "n": 194,
+     "den": 3603,
+     "pct": 5.38
+    },
+    "old_devices_played": 456,
+    "new_devices_pulled": 194,
+    "new_per_100_old": 42.5,
+    "sharer_devices": 416
+   },
+   "group_human": {
+    "sessions_ge2_players": 628,
+    "sessions_with_new_and_old": {
+     "n": 188,
+     "den": 628,
+     "pct": 29.94
+    },
+    "old_devices_played": 295,
+    "new_devices_pulled": 316,
+    "new_per_100_old": 107.1,
+    "sharer_devices": 357
+   }
+  }
+ }
+}

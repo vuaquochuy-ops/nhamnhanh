@@ -1,0 +1,125 @@
+{
+ "snapshotVN": "2026-11-13 14:40:51.319000+07:00",
+ "account_id_reuse": {
+  "unknown": {
+   "account_day_after_first": 96,
+   "reused_visitor_pct": 99.0,
+   "new_visitor_pct": 1.0,
+   "accounts": 71,
+   "accounts_with_several_visitor_ids_pct": 1.4
+  },
+  "chrome": {
+   "account_day_after_first": 8092,
+   "reused_visitor_pct": 99.9,
+   "new_visitor_pct": 0.1,
+   "accounts": 331,
+   "accounts_with_several_visitor_ids_pct": 3.9
+  },
+  "safari": {
+   "account_day_after_first": 4058,
+   "reused_visitor_pct": 99.3,
+   "new_visitor_pct": 0.7,
+   "accounts": 232,
+   "accounts_with_several_visitor_ids_pct": 12.5
+  },
+  "other": {
+   "account_day_after_first": 710,
+   "reused_visitor_pct": 100.0,
+   "new_visitor_pct": 0.0,
+   "accounts": 24,
+   "accounts_with_several_visitor_ids_pct": 0.0
+  },
+  "khác": {
+   "account_day_after_first": 506,
+   "reused_visitor_pct": 100.0,
+   "new_visitor_pct": 0.0,
+   "accounts": 31,
+   "accounts_with_several_visitor_ids_pct": 0.0
+  },
+  "native": {
+   "account_day_after_first": 2846,
+   "reused_visitor_pct": 100.0,
+   "new_visitor_pct": 0.0,
+   "accounts": 84,
+   "accounts_with_several_visitor_ids_pct": 3.6
+  }
+ },
+ "escape": {
+  "rows": 591,
+  "redeemed": 591,
+  "in_app": {
+   "threads": 297,
+   "zalo": 136,
+   "facebook": 134,
+   "instagram": 15,
+   "android-webview": 6,
+   "line": 3
+  }
+ },
+ "escape_adjusted": {
+  "other": {
+   "n": 4095,
+   "linked_to_safari": 29,
+   "D1": {
+    "n": 4085,
+    "visitor_only_pct": 3.1,
+    "with_linked_safari_pct": 3.2,
+    "extra_people": 6
+   },
+   "D7": {
+    "n": 3974,
+    "visitor_only_pct": 0.5,
+    "with_linked_safari_pct": 0.5,
+    "extra_people": 0
+   }
+  },
+  "unknown": {
+   "n": 1581,
+   "linked_to_safari": 6,
+   "D1": {
+    "n": 1581,
+    "visitor_only_pct": 8.1,
+    "with_linked_safari_pct": 8.1,
+    "extra_people": 0
+   },
+   "D7": {
+    "n": 1581,
+    "visitor_only_pct": 2.1,
+    "with_linked_safari_pct": 2.1,
+    "extra_people": 0
+   }
+  },
+  "safari": {
+   "n": 2452,
+   "linked_to_safari": 3,
+   "D1": {
+    "n": 2431,
+    "visitor_only_pct": 14.8,
+    "with_linked_safari_pct": 14.8,
+    "extra_people": 0
+   },
+   "D7": {
+    "n": 2266,
+    "visitor_only_pct": 2.2,
+    "with_linked_safari_pct": 2.2,
+    "extra_people": 0
+   }
+  },
+  "chrome": {
+   "n": 4521,
+   "linked_to_safari": 108,
+   "D1": {
+    "n": 4493,
+    "visitor_only_pct": 10.4,
+    "with_linked_safari_pct": 10.7,
+    "extra_people": 13
+   },
+   "D7": {
+    "n": 4271,
+    "visitor_only_pct": 2.0,
+    "with_linked_safari_pct": 2.2,
+    "extra_people": 6
+   }
+  }
+ }
+}

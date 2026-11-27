@@ -1,0 +1,6 @@
+C1: 3 + 3 → 3 + 1 = 4 / 4 + 1 = 5 / 5 + 1 = 6
+C2: 11 + 2 → 1 + 2 = 3 / 10 + 3 = 13
+M4: 34 × 11 → 34 × 10 = 340 / 340 + 34 = 374
+PASS prep selection: guided 25%→75% method button and another stage invoke callbacks; selected lesson changes; busy alone disables controls. Component handler/SSR test, not browser interaction.
+PASS persistent pass presentation: checkmark/status on completed steps, retry CTA on selected passed step, unpassed selection stays unpassed, single-stage badge.
+PASS concrete presentation: 300 numeric worked examples, 583 arithmetic equations checked, 60 items in 5 disjoint tabs, actual catalog/prep SSR, no dummy single-stage path or generic symbolic copy. Not a visual/browser test.

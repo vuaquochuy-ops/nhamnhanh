@@ -1,0 +1,8 @@
+Triển khai hiệu ứng "67" (T8) cho chơi đơn web của Nhẩm Nhanh.
+
+Đọc CODEX_BRIEF.md trong gói này trước. Nếu dùng workspace local, file ở:
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/codex-handoff-sixseven-2026-10-31/CODEX_BRIEF.md
+
+Tôi đã duyệt: prototype bản 2 (easter-egg-67.html) với âm F, đồng hồ dừng + khóa phím ~1,5 giây khi trả lời đúng câu có đáp án 67, áp dụng cho Nước Rút, Cháy Não, Leo Tháp trên web, không giới hạn số lần mỗi ván. Không được làm lag hay bắt người chơi chờ; làm đúng ngân sách hiệu năng trong brief và thử trên iPhone thật.
+
+Làm trên nhánh tính năng nối tiếp codex/sprint-result-complete-20261031, đưa lên staging trước để tôi chơi thử. Chưa push main/deploy production khi tôi chưa ra lệnh riêng. Không đổi luật/điểm/dữ liệu người chơi; replay server phải vẫn khớp.

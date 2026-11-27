@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đấu 1v1 · ghi chú Safari</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+button{font:inherit;cursor:pointer;margin:0}
+.paper{background-color:#EEF2F7;background-image:linear-gradient(#C6D3E3 1px,transparent 1px),linear-gradient(90deg,#C6D3E3 1px,transparent 1px),linear-gradient(#DCE4EE 1px,transparent 1px),linear-gradient(90deg,#DCE4EE 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+</style>
+</helmet>
+<div class="paper" style="width: 390px; height: 844px; border: 1.5px solid #1C2A4A; border-radius: 40px; overflow: hidden; box-sizing: border-box; font-family: -apple-system, system-ui, 'Segoe UI', sans-serif; color: #1C2A4A; display: flex; flex-direction: column">
+<div style="height: 47px; flex-shrink: 0"></div>
+<div style="flex: 1; min-height: 0; padding: 8px 24px 16px; display: flex; flex-direction: column; gap: 14px">
+<sc-if value="{{lobby}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 7px; margin-top: 8px">
+<div style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C">ĐẤU 1V1 · PHÒNG 615 204</div>
+<div style="font-size: 28px; line-height: 33px; font-weight: 900; letter-spacing: -0.7px">Vào phòng rồi!</div>
+</div>
+<div style="position: relative; display: flex; gap: 48px">
+<div style="flex: 1; border: 2px solid #1C2A4A; border-radius: 16px; background: #FFFFFF; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 7px">
+<div style="width: 46px; height: 46px; border-radius: 23px; border: 1.5px solid #1C2A4A; background: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">L</div>
+<span style="font-size: 16px; font-weight: 800">Lan</span>
+<span style="padding: 3px 6px; border-radius: 10px; background: #EEF2F7; font-size: 10px; font-weight: 700; color: #5B6B8C">Bạn · Chưa sẵn sàng</span>
+</div>
+<div style="flex: 1; border: 2px solid #1C2A4A; border-radius: 16px; background: #FFFFFF; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 7px">
+<div style="width: 46px; height: 46px; border-radius: 23px; border: 1.5px solid #1C2A4A; background: #1C2A4A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">H</div>
+<span style="font-size: 16px; font-weight: 800">Huy</span>
+<span style="padding: 3px 6px; border-radius: 10px; background: #146B53; font-size: 10px; font-weight: 700; color: #FFFFFF">Sẵn sàng</span>
+</div>
+<span style="position: absolute; left: 50%; top: 35%; margin-left: -19px; width: 38px; height: 38px; border-radius: 19px; background: #1C2A4A; color: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900; transform: rotate(-8deg)">VS</span>
+</div>
+<div style="flex: 1; border: 2px dashed #5B6B8C; border-radius: 15px; display: flex; align-items: center; justify-content: center; color: #5B6B8C; font-size: 14px; font-weight: 700; text-align: center; padding: 12px">[Lịch sử đối đầu hiện có — giữ nguyên]</div>
+</sc-if>
+<sc-if value="{{result}}" hint-placeholder-val="{{ false }}">
+<div style="flex: 1; border: 2px dashed #5B6B8C; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #5B6B8C; text-align: center; padding: 20px; margin-top: 8px">
+<span style="font-size: 15px; font-weight: 800">[Màn kết quả 1v1 hiện có]</span>
+<span style="font-size: 13px; line-height: 19px">Headline “chấm bài”, so tài, lịch sử cặp — giữ nguyên.</span>
+</div>
+<div style="border: 1.5px solid #1C2A4A; border-radius: 16px; background: #FFF6CC; padding: 12px 14px; display: flex; align-items: center; gap: 12px">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 14px; line-height: 19px; font-weight: 900">Tỷ số với Huy chỉ lưu tạm</span>
+<span style="font-size: 12px; line-height: 17px; color: #5B6B8C">Bạn đang chơi trong Messenger. Mở Safari để giữ tên và lịch sử đối đầu.</span>
+</div>
+<button style="flex-shrink: 0; min-height: 40px; padding: 0 12px; border: 1.5px solid #1C2A4A; border-radius: 10px; background: #FFFFFF; color: #1C2A4A; font-size: 13px; font-weight: 800">Mở Safari ›</button>
+</div>
+</sc-if>
+</div>
+<div style="flex-shrink: 0; padding: 10px 24px 34px; display: flex; flex-direction: column; gap: 6px; background: #EEF2F7; border-top: 1.5px solid #1C2A4A">
+<sc-if value="{{lobby}}" hint-placeholder-val="{{ true }}">
+<button style="display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 10px; border: 1px dashed #5B6B8C; border-radius: 999px; background: #FFF6CC; color: #1C2A4A; font-size: 12px; line-height: 16px; font-weight: 700; align-self: center; max-width: 100%">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>
+<span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Đang chơi trong Messenger · kết quả chỉ lưu tạm</span>
+<span style="flex-shrink: 0; font-weight: 900; text-decoration: underline">Mở Safari ›</span>
+</button>
+<button style="min-height: 52px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFE45C; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 17px; font-weight: 800">Sẵn sàng</button>
+<div style="min-height: 36px; display: flex; align-items: center; justify-content: center; color: #5B6B8C; font-size: 15px">Rời phòng</div>
+</sc-if>
+<sc-if value="{{result}}" hint-placeholder-val="{{ false }}">
+<div style="font-size: 12px; color: #5B6B8C; text-align: center">[Khảo sát / góp ý theo rule G1–G4 hiện có]</div>
+<button style="min-height: 52px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFE45C; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 17px; font-weight: 800">Đấu lại</button>
+<div style="min-height: 36px; display: flex; align-items: center; justify-content: center; color: #5B6B8C; font-size: 15px">Rời phòng</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"preset":{"editor":"enum","options":["lobby","result"],"default":"lobby"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { var r = this.props.preset === 'result'; return { lobby: !r, result: r }; }
+}
+</script>
+</body>
+</html>

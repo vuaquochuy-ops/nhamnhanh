@@ -1,0 +1,58 @@
+{
+  "checked_vn": "2026-11-04 23:30:24",
+  "results": [
+    {
+      "name": "QA account login",
+      "pass": true
+    },
+    {
+      "name": "escape login carry",
+      "pass": true,
+      "freshSession": true,
+      "sourceStillValid": true,
+      "meCorrect": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "escape guest handoff",
+      "pass": true,
+      "snapshotPreserved": true,
+      "stillGuest": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "escape revoked source fallback",
+      "pass": true,
+      "progressHttp": 200,
+      "loginSkip": "revoked"
+    },
+    {
+      "name": "homescreen login carry",
+      "pass": true,
+      "freshSession": true,
+      "sourceStillValid": true,
+      "meCorrect": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "homescreen guest handoff",
+      "pass": true,
+      "snapshotPreserved": true,
+      "stillGuest": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "homescreen revoked source fallback",
+      "pass": true,
+      "progressHttp": 200,
+      "loginSkip": "revoked"
+    }
+  ],
+  "telemetryHttp": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "physicalIphone": "Pending"
+}

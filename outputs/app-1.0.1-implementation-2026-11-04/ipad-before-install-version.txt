@@ -1,0 +1,24 @@
+ERROR: The developer disk image could not be mounted on this device. (com.apple.dt.CoreDeviceError error 12040 (0x2F08))
+       DeviceIdentifier = 0232BBDC-A30D-576B-A26D-DE49F235FE2E
+       ----------------------------------------
+           The developer disk image could not be mounted on this device. (com.apple.dt.CoreDeviceError error 12040 (0x2F08))
+           Options = {
+               MountedBundlePath = "file:///Library/Developer/DeveloperDiskImages/iOS_DDI/";
+               UseCredentials = 0;
+           }
+           DeviceIdentifier = 0232BBDC-A30D-576B-A26D-DE49F235FE2E
+           DDIPath = /Library/Developer/DeveloperDiskImages/iOS_DDI
+           DeviceFusing = prod
+           DeviceBoardID = 28
+           NSURL = file:///Library/Developer/DeveloperDiskImages/iOS_DDI/
+           NSLocalizedRecoverySuggestion = Ensure the device is running a supported version of the operating system and that Xcode is up to date.
+           DDIBuildUpdate = 27A9275 (developerTools)
+           DeviceChipID = 32800
+       ----------------------------------------
+               Error mounting image: 0xe800011c (kAMDMobileImageMounterDiskImageRestricted: The disk image is not allowed to be mounted.) (com.apple.mobiledevice error -402652900 (0xE800011C))
+               LineNumber = 2127
+               FunctionName = AMDeviceRemoteMountPersonalizedBundle
+       ----------------------------------------
+                   Developer mode is not enabled on device: 0xe800011c (kAMDMobileImageMounterDiskImageRestricted: (null)) (com.apple.mobiledevice error -402652900 (0xE800011C))
+                   LineNumber = 1809
+                   FunctionName = -[PersonalizedImage mountImage:]

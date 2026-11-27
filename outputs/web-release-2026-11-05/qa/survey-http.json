@@ -1,0 +1,19 @@
+{
+  "actualHttp": true,
+  "temporaryDB": true,
+  "machineClockChanged": false,
+  "results": [
+    {
+      "case": "23:59 VN popup seen then skipped",
+      "pass": true
+    },
+    {
+      "case": "new tab same VN day suppressed",
+      "pass": true
+    },
+    {
+      "case": "00:01 next VN day eligible (test server clock only)",
+      "pass": true
+    }
+  ]
+}

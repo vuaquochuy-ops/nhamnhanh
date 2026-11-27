@@ -1,0 +1,473 @@
+[
+ {
+  "no": 2,
+  "kind": "thanh_thao",
+  "name": "Bảng nhân 2 và 3",
+  "before": 3.2,
+  "after": 4.8,
+  "group": "B",
+  "pass_now": 0.661,
+  "pass_expected": 0.769,
+  "attempts": 1297
+ },
+ {
+  "no": 3,
+  "kind": "toc_do",
+  "name": "Cộng 1 chữ số, tổng không quá 10",
+  "before": 1.5,
+  "after": 2.0,
+  "group": "A",
+  "pass_now": 0.513,
+  "pass_expected": 0.623,
+  "attempts": 1499
+ },
+ {
+  "no": 4,
+  "kind": "toc_do",
+  "name": "Bảng nhân 2 và 3",
+  "before": 1.6,
+  "after": 3.1,
+  "group": "A",
+  "pass_now": 0.267,
+  "pass_expected": 0.62,
+  "attempts": 2553
+ },
+ {
+  "no": 7,
+  "kind": "kiem_tra_giua_ky",
+  "name": "Kiểm tra giữa kỳ Lớp 1 (3 nấc)",
+  "before": {
+   "C1.1": 1.4,
+   "M1.1": 1.4,
+   "A_BU.1": 1.6
+  },
+  "after": {
+   "C1.1": 1.8,
+   "M1.1": 1.8,
+   "A_BU.1": 2.0
+  },
+  "group": "A",
+  "pass_now": 0.393,
+  "pass_expected": 0.519,
+  "attempts": 1344
+ },
+ {
+  "no": 11,
+  "kind": "toc_do",
+  "name": "Cộng 1 chữ số qua 10",
+  "before": 2.1,
+  "after": 3.0,
+  "group": "A",
+  "pass_now": 0.477,
+  "pass_expected": 0.64,
+  "attempts": 686
+ },
+ {
+  "no": 13,
+  "kind": "toc_do",
+  "name": "Bảng nhân 4 và 5",
+  "before": 2.0,
+  "after": 2.6,
+  "group": "A",
+  "pass_now": 0.463,
+  "pass_expected": 0.611,
+  "attempts": 709
+ },
+ {
+  "no": 14,
+  "kind": "kiem_tra_cuoi_ky",
+  "name": "Kiểm tra cuối kỳ Lớp 1 (6 nấc)",
+  "before": {
+   "C1.1": 1.4,
+   "M1.1": 1.4,
+   "A_BU.1": 1.6,
+   "A_TRON.1": 1.8,
+   "C1.2": 1.9,
+   "M1.2": 1.8
+  },
+  "after": {
+   "C1.1": 2.1,
+   "M1.1": 2.1,
+   "A_BU.1": 2.4,
+   "A_TRON.1": 2.7,
+   "C1.2": 2.8,
+   "M1.2": 2.7
+  },
+  "group": "A",
+  "pass_now": 0.317,
+  "pass_expected": 0.503,
+  "attempts": 868
+ },
+ {
+  "no": 15,
+  "kind": "thanh_thao",
+  "name": "Chia bảng 2–5",
+  "before": 3.4,
+  "after": 4.1,
+  "group": "C-TT",
+  "pass_now": 0.5092250922509225,
+  "pass_expected": 0.525830258302583,
+  "attempts": 542,
+  "reason": "Tốc độ màn 17 = 2.9 s"
+ },
+ {
+  "no": 17,
+  "kind": "toc_do",
+  "name": "Chia bảng 2–5",
+  "before": 1.7,
+  "after": 2.9,
+  "group": "B",
+  "pass_now": 0.27,
+  "pass_expected": 0.39,
+  "attempts": 940
+ },
+ {
+  "no": 20,
+  "kind": "toc_do",
+  "name": "Nhân với 10, 100, 1000",
+  "before": 2.1,
+  "after": 2.7,
+  "group": "A",
+  "pass_now": 0.449,
+  "pass_expected": 0.628,
+  "attempts": 323
+ },
+ {
+  "no": 21,
+  "kind": "kiem_tra_giua_ky",
+  "name": "Kiểm tra giữa kỳ Lớp 2 (3 nấc)",
+  "before": {
+   "D1": 1.6,
+   "A_TRON.2": 1.9,
+   "A_10.1": 1.9
+  },
+  "after": {
+   "D1": 2.6,
+   "A_TRON.2": 3.1,
+   "A_10.1": 3.1
+  },
+  "group": "A",
+  "pass_now": 0.29,
+  "pass_expected": 0.549,
+  "attempts": 541
+ },
+ {
+  "no": 25,
+  "kind": "toc_do",
+  "name": "Nhân đôi số 2 chữ số, không nhớ",
+  "before": 2.3,
+  "after": 3.1,
+  "group": "A",
+  "pass_now": 0.418,
+  "pass_expected": 0.606,
+  "attempts": 287
+ },
+ {
+  "no": 28,
+  "kind": "kiem_tra_cuoi_ky",
+  "name": "Kiểm tra cuối kỳ Lớp 2 (6 nấc)",
+  "before": {
+   "D1": 1.6,
+   "A_TRON.2": 1.9,
+   "A_10.1": 1.9,
+   "A_BU.2": 1.9,
+   "A_DOI.1": 2.1,
+   "A_TRON.3": 2.2
+  },
+  "after": {
+   "D1": 1.8,
+   "A_TRON.2": 2.2,
+   "A_10.1": 2.2,
+   "A_BU.2": 2.2,
+   "A_DOI.1": 2.4,
+   "A_TRON.3": 2.5
+  },
+  "group": "A",
+  "pass_now": 0.448,
+  "pass_expected": 0.539,
+  "attempts": 232
+ },
+ {
+  "no": 30,
+  "kind": "thanh_thao",
+  "name": "Bảng nhân 6 và 7",
+  "before": 4.9,
+  "after": 7.4,
+  "group": "B",
+  "pass_now": 0.61,
+  "pass_expected": 0.669,
+  "attempts": 172
+ },
+ {
+  "no": 33,
+  "kind": "thanh_thao",
+  "name": "Tìm số còn thiếu (1 chữ số)",
+  "before": 5.3,
+  "after": 6.4,
+  "group": "C-TT",
+  "pass_now": 0.463768115942029,
+  "pass_expected": 0.46859903381642515,
+  "attempts": 207,
+  "reason": "Tốc độ màn 34 = 4.5 s"
+ },
+ {
+  "no": 34,
+  "kind": "toc_do",
+  "name": "Tìm số còn thiếu (1 chữ số)",
+  "before": 2.6,
+  "after": 4.5,
+  "group": "B",
+  "pass_now": 0.169,
+  "pass_expected": 0.282,
+  "attempts": 514
+ },
+ {
+  "no": 35,
+  "kind": "kiem_tra_giua_ky",
+  "name": "Kiểm tra giữa kỳ Lớp 3 (3 nấc)",
+  "before": {
+   "A_10.2": 2.3,
+   "M2.1": 2.2,
+   "X1": 2.4
+  },
+  "after": {
+   "A_10.2": 2.6,
+   "M2.1": 2.5,
+   "X1": 2.8
+  },
+  "group": "A",
+  "pass_now": 0.438,
+  "pass_expected": 0.513,
+  "attempts": 226
+ },
+ {
+  "no": 38,
+  "kind": "toc_do",
+  "name": "Cộng 2 chữ số với 1 chữ số, không nhớ",
+  "before": 2.4,
+  "after": 3.4,
+  "group": "A",
+  "pass_now": 0.492,
+  "pass_expected": 0.607,
+  "attempts": 122
+ },
+ {
+  "no": 40,
+  "kind": "thanh_thao",
+  "name": "Cộng ba số 1 chữ số",
+  "before": 6.0,
+  "after": 7.0,
+  "group": "C-TT",
+  "pass_now": 0.5277777777777778,
+  "pass_expected": 0.5277777777777778,
+  "attempts": 108,
+  "reason": "Tốc độ màn 41 = 4.9 s"
+ },
+ {
+  "no": 41,
+  "kind": "toc_do",
+  "name": "Cộng ba số 1 chữ số",
+  "before": 3.0,
+  "after": 4.9,
+  "group": "B",
+  "pass_now": 0.13,
+  "pass_expected": 0.4,
+  "attempts": 462
+ },
+ {
+  "no": 42,
+  "kind": "kiem_tra_cuoi_ky",
+  "name": "Kiểm tra cuối kỳ Lớp 3 (6 nấc)",
+  "before": {
+   "A_10.2": 2.3,
+   "M2.1": 2.2,
+   "X1": 2.4,
+   "C2": 2.2,
+   "M3": 2.7,
+   "A_SUM.1": 2.7
+  },
+  "after": {
+   "A_10.2": 3.6,
+   "M2.1": 3.4,
+   "X1": 3.7,
+   "C2": 3.4,
+   "M3": 4.2,
+   "A_SUM.1": 4.2
+  },
+  "group": "A",
+  "pass_now": 0.323,
+  "pass_expected": 0.532,
+  "attempts": 158
+ },
+ {
+  "no": 56,
+  "kind": "kiem_tra_cuoi_ky",
+  "name": "Kiểm tra cuối kỳ Lớp 4 (6 nấc)",
+  "before": {
+   "M2.2": 2.6,
+   "D2.1": 2.0,
+   "S1.1": 1.8,
+   "D2.2": 2.4,
+   "P1.1": 3.2,
+   "B_DV.1": 3.2
+  },
+  "after": {
+   "M2.2": 3.2,
+   "D2.1": 2.5,
+   "S1.1": 2.2,
+   "D2.2": 3.0,
+   "P1.1": 4.0,
+   "B_DV.1": 4.0
+  },
+  "group": "A",
+  "pass_now": 0.458,
+  "pass_expected": 0.514,
+  "attempts": 72
+ },
+ {
+  "no": 58,
+  "kind": "thanh_thao",
+  "name": "Nhân đôi số 2 chữ số, có nhớ",
+  "before": 6.7,
+  "after": 9.0,
+  "group": "C-TT",
+  "pass_now": 0.4074074074074074,
+  "pass_expected": 0.4444444444444444,
+  "attempts": 81,
+  "reason": "Tốc độ màn 60 = 6.3 s"
+ },
+ {
+  "no": 59,
+  "kind": "toc_do",
+  "name": "Cộng 2 chữ số với 1 chữ số, có nhớ",
+  "before": 3.4,
+  "after": 4.8,
+  "group": "B",
+  "pass_now": 0.403,
+  "pass_expected": 0.468,
+  "attempts": 62
+ },
+ {
+  "no": 60,
+  "kind": "toc_do",
+  "name": "Nhân đôi số 2 chữ số, có nhớ",
+  "before": 3.4,
+  "after": 6.3,
+  "group": "B",
+  "pass_now": 0.105,
+  "pass_expected": 0.358,
+  "attempts": 229
+ },
+ {
+  "no": 61,
+  "kind": "thanh_thao",
+  "name": "Chia đôi số 2 chữ số",
+  "before": 7.0,
+  "after": 10.0,
+  "group": "C-TT",
+  "pass_now": 0.7941176470588235,
+  "pass_expected": 0.7941176470588235,
+  "attempts": 34,
+  "reason": "Tốc độ màn 62 = 7.0 s"
+ },
+ {
+  "no": 62,
+  "kind": "toc_do",
+  "name": "Chia đôi số 2 chữ số",
+  "before": 3.5,
+  "after": 7.0,
+  "group": "B",
+  "pass_now": 0.462,
+  "pass_expected": 0.558,
+  "attempts": 52
+ },
+ {
+  "no": 63,
+  "kind": "kiem_tra_giua_ky",
+  "name": "Kiểm tra giữa kỳ Lớp 5 (3 nấc)",
+  "before": {
+   "C3": 3.1,
+   "A_DOI.2": 3.1,
+   "A_DOI.3": 3.2
+  },
+  "after": {
+   "C3": 5.4,
+   "A_DOI.2": 5.4,
+   "A_DOI.3": 5.6
+  },
+  "group": "B",
+  "pass_now": 0.238,
+  "pass_expected": 0.451,
+  "attempts": 122
+ },
+ {
+  "no": 77,
+  "kind": "toc_do",
+  "name": "Trừ hai số 2 chữ số, không mượn",
+  "before": 3.7,
+  "after": 5.4,
+  "group": "A",
+  "pass_now": 0.567,
+  "pass_expected": 0.633,
+  "attempts": 30
+ },
+ {
+  "no": 83,
+  "kind": "thanh_thao",
+  "name": "Trung bình hai số",
+  "before": 6.7,
+  "after": 11.4,
+  "group": "B",
+  "pass_now": 0.125,
+  "pass_expected": 0.289,
+  "attempts": 128
+ },
+ {
+  "no": 85,
+  "kind": "kiem_tra_cuoi_ky",
+  "name": "Kiểm tra cuối kỳ Lớp 6 (6 nấc)",
+  "before": {
+   "C4.1": 3.2,
+   "A_BU.3": 3.6,
+   "C5a": 3.5,
+   "B_TG.1": 2.9,
+   "C5": 3.3,
+   "C_TBC.1": 3.0
+  },
+  "after": {
+   "C4.1": 5.0,
+   "A_BU.3": 5.6,
+   "C5a": 5.4,
+   "B_TG.1": 4.5,
+   "C5": 5.1,
+   "C_TBC.1": 4.7
+  },
+  "group": "B",
+  "pass_now": 0.136,
+  "pass_expected": 0.271,
+  "attempts": 59
+ },
+ {
+  "no": 97,
+  "kind": "thanh_thao",
+  "name": "Nhân với số tròn chục",
+  "before": 9.2,
+  "after": 10.6,
+  "group": "C-TT",
+  "pass_now": 0.5,
+  "pass_expected": null,
+  "attempts": 4,
+  "reason": "Tốc độ màn 98 = 7.4 s"
+ },
+ {
+  "no": 98,
+  "kind": "toc_do",
+  "name": "Nhân với số tròn chục",
+  "before": 4.6,
+  "after": 7.4,
+  "group": "B",
+  "pass_now": 0.139,
+  "pass_expected": 0.417,
+  "attempts": 36
+ }
+]

@@ -1,0 +1,102 @@
+{
+  "layouts": [
+    {
+      "lang": "vi",
+      "w": 390,
+      "h": 844,
+      "width": 390,
+      "documentWidth": 390,
+      "card": {
+        "x": 20,
+        "width": 350,
+        "height": 122
+      },
+      "buttons": [
+        {
+          "text": "Chi tiết",
+          "height": 44,
+          "width": 52
+        },
+        {
+          "text": "Cho phép",
+          "height": 44,
+          "width": 157
+        },
+        {
+          "text": "Không, cảm ơn",
+          "height": 44,
+          "width": 157
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "w": 320,
+      "h": 568,
+      "width": 320,
+      "documentWidth": 320,
+      "card": {
+        "x": 14,
+        "width": 292,
+        "height": 141
+      },
+      "buttons": [
+        {
+          "text": "Details",
+          "height": 44,
+          "width": 52
+        },
+        {
+          "text": "Allow",
+          "height": 44,
+          "width": 128
+        },
+        {
+          "text": "No, thanks",
+          "height": 44,
+          "width": 128
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "w": 820,
+      "h": 1180,
+      "width": 820,
+      "documentWidth": 820,
+      "card": {
+        "x": 150,
+        "width": 520,
+        "height": 122
+      },
+      "buttons": [
+        {
+          "text": "Details",
+          "height": 44,
+          "width": 52
+        },
+        {
+          "text": "Allow",
+          "height": 44,
+          "width": 242
+        },
+        {
+          "text": "No, thanks",
+          "height": 44,
+          "width": 242
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "no modal",
+    "no horizontal overflow",
+    "44px controls",
+    "details disclosure",
+    "decline persists",
+    "enable and withdraw in settings",
+    "play navigation without consent",
+    "allow hides card"
+  ],
+  "errors": []
+}

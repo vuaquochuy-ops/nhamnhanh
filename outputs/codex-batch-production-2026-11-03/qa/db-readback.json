@@ -1,0 +1,117 @@
+{
+  "snapshotAtVN": "2026-11-03T23:06:48.068000+07:00",
+  "lastReceivedAtVN": "2026-11-03T23:06:47.059000+07:00",
+  "testFlags": 0,
+  "apiEvents": [
+    {
+      "type": "homescreen_flow",
+      "action": "guide_ready",
+      "fromApp": 0,
+      "browserContext": "other",
+      "hsRounds": "0"
+    },
+    {
+      "type": "escape_flow",
+      "action": "handoff_redeemed",
+      "fromApp": 1,
+      "browserContext": "other",
+      "hsRounds": "0"
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_shown",
+      "fromApp": 0,
+      "browserContext": "other",
+      "hsRounds": "0"
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_open",
+      "fromApp": 0,
+      "browserContext": "other",
+      "hsRounds": "0"
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_join_ok",
+      "fromApp": 0,
+      "browserContext": "other",
+      "hsRounds": "0"
+    }
+  ],
+  "uiDevices": 1,
+  "uiChannelActions": [
+    {
+      "type": "room_join",
+      "action": "",
+      "joinVia": "link",
+      "pairTotal": "",
+      "events": 1
+    },
+    {
+      "type": "room_view",
+      "action": "",
+      "joinVia": "",
+      "pairTotal": "0",
+      "events": 1
+    },
+    {
+      "type": "room_view",
+      "action": "",
+      "joinVia": "link",
+      "pairTotal": "0",
+      "events": 1
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_copy_link",
+      "joinVia": "",
+      "pairTotal": "",
+      "events": 1
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_create_instead",
+      "joinVia": "link",
+      "pairTotal": "",
+      "events": 1
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_join_failed",
+      "joinVia": "link",
+      "pairTotal": "",
+      "events": 1
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_join_manual",
+      "joinVia": "link",
+      "pairTotal": "",
+      "events": 1
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_open",
+      "joinVia": "link",
+      "pairTotal": "",
+      "events": 1
+    },
+    {
+      "type": "versus_invite",
+      "action": "invite_shown",
+      "joinVia": "",
+      "pairTotal": "",
+      "events": 1
+    }
+  ],
+  "missingNewInviteFields": 0,
+  "matches": [
+    {
+      "persisted": true,
+      "rules": "vs6",
+      "cause": "finish"
+    }
+  ],
+  "limit": "Snapshot precedes the later known-name auto-error UI case; new ledger tables are intentionally outside analytics-export allowlist. QA IDs/owners kept private for exact exclusion."
+}

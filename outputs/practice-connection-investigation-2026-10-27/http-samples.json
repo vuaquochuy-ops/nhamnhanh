@@ -1,0 +1,239 @@
+[
+  {
+    "round": 1,
+    "route": "web-me",
+    "atUtc": "2026-10-26T17:32:54.647429+00:00",
+    "status": 200,
+    "headersMs": 646.8,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": "session;dur=0.21, total;dur=0.25",
+    "server": "Vercel",
+    "totalMs": 647.2,
+    "bytes": 54
+  },
+  {
+    "round": 1,
+    "route": "direct-me",
+    "atUtc": "2026-10-26T17:32:55.549835+00:00",
+    "status": 200,
+    "headersMs": 211.0,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": "session;dur=0.16, total;dur=0.21",
+    "server": "railway-hikari",
+    "totalMs": 211.1,
+    "bytes": 54
+  },
+  {
+    "round": 1,
+    "route": "web-hub",
+    "atUtc": "2026-10-26T17:32:56.016076+00:00",
+    "status": 200,
+    "headersMs": 1172.8,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": null,
+    "server": "Vercel",
+    "totalMs": 2347.4,
+    "bytes": 284476
+  },
+  {
+    "round": 1,
+    "route": "direct-hub",
+    "atUtc": "2026-10-26T17:32:58.624132+00:00",
+    "status": 200,
+    "headersMs": 685.5,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": null,
+    "server": "railway-hikari",
+    "totalMs": 900.9,
+    "bytes": 284476
+  },
+  {
+    "round": 1,
+    "route": "health",
+    "atUtc": "2026-10-26T17:32:59.784026+00:00",
+    "status": 200,
+    "headersMs": 146.4,
+    "contentType": "application/json",
+    "serverTiming": null,
+    "server": "railway-hikari",
+    "totalMs": 146.6,
+    "bytes": 498,
+    "health": {
+      "ok": true,
+      "environment": "production",
+      "storageReady": true,
+      "database": {
+        "ready": true,
+        "checkedAt": 1793035965839,
+        "writable": true,
+        "freeBytes": 2973806592,
+        "error": null,
+        "backup": {
+          "lastSuccessAt": 1793035781196,
+          "bytes": 175377534,
+          "file": "nham-backup-20261026T172909217Z.sqlite.gz"
+        },
+        "eventLoopMaxMs": 2991,
+        "heapBytes": 111659216
+      }
+    }
+  },
+  {
+    "round": 2,
+    "route": "web-me",
+    "atUtc": "2026-10-26T17:33:00.181280+00:00",
+    "status": 200,
+    "headersMs": 950.0,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": "session;dur=0.16, total;dur=0.21",
+    "server": "Vercel",
+    "totalMs": 950.3,
+    "bytes": 54
+  },
+  {
+    "round": 2,
+    "route": "direct-me",
+    "atUtc": "2026-10-26T17:33:01.384748+00:00",
+    "status": 200,
+    "headersMs": 154.5,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": "session;dur=0.15, total;dur=0.19",
+    "server": "railway-hikari",
+    "totalMs": 155.4,
+    "bytes": 54
+  },
+  {
+    "round": 2,
+    "route": "web-hub",
+    "atUtc": "2026-10-26T17:33:01.793939+00:00",
+    "status": 200,
+    "headersMs": 1109.5,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": null,
+    "server": "Vercel",
+    "totalMs": 2682.5,
+    "bytes": 284476
+  },
+  {
+    "round": 2,
+    "route": "direct-hub",
+    "atUtc": "2026-10-26T17:33:04.735916+00:00",
+    "status": 200,
+    "headersMs": 571.5,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": null,
+    "server": "railway-hikari",
+    "totalMs": 847.0,
+    "bytes": 284476
+  },
+  {
+    "round": 2,
+    "route": "health",
+    "atUtc": "2026-10-26T17:33:05.843465+00:00",
+    "status": 200,
+    "headersMs": 205.0,
+    "contentType": "application/json",
+    "serverTiming": null,
+    "server": "railway-hikari",
+    "totalMs": 205.3,
+    "bytes": 498,
+    "health": {
+      "ok": true,
+      "environment": "production",
+      "storageReady": true,
+      "database": {
+        "ready": true,
+        "checkedAt": 1793035965839,
+        "writable": true,
+        "freeBytes": 2973806592,
+        "error": null,
+        "backup": {
+          "lastSuccessAt": 1793035781196,
+          "bytes": 175377534,
+          "file": "nham-backup-20261026T172909217Z.sqlite.gz"
+        },
+        "eventLoopMaxMs": 2991,
+        "heapBytes": 111996736
+      }
+    }
+  },
+  {
+    "round": 3,
+    "route": "web-me",
+    "atUtc": "2026-10-26T17:33:06.300250+00:00",
+    "status": 200,
+    "headersMs": 532.3,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": "session;dur=0.15, total;dur=0.20",
+    "server": "Vercel",
+    "totalMs": 533.8,
+    "bytes": 54
+  },
+  {
+    "round": 3,
+    "route": "direct-me",
+    "atUtc": "2026-10-26T17:33:07.085311+00:00",
+    "status": 200,
+    "headersMs": 167.3,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": "session;dur=0.09, total;dur=0.12",
+    "server": "railway-hikari",
+    "totalMs": 167.4,
+    "bytes": 54
+  },
+  {
+    "round": 3,
+    "route": "web-hub",
+    "atUtc": "2026-10-26T17:33:07.507666+00:00",
+    "status": 200,
+    "headersMs": 990.9,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": null,
+    "server": "Vercel",
+    "totalMs": 2058.1,
+    "bytes": 284476
+  },
+  {
+    "round": 3,
+    "route": "direct-hub",
+    "atUtc": "2026-10-26T17:33:09.818492+00:00",
+    "status": 200,
+    "headersMs": 551.4,
+    "contentType": "application/json; charset=utf-8",
+    "serverTiming": null,
+    "server": "railway-hikari",
+    "totalMs": 745.1,
+    "bytes": 284476
+  },
+  {
+    "round": 3,
+    "route": "health",
+    "atUtc": "2026-10-26T17:33:10.818538+00:00",
+    "status": 200,
+    "headersMs": 143.0,
+    "contentType": "application/json",
+    "serverTiming": null,
+    "server": "railway-hikari",
+    "totalMs": 143.1,
+    "bytes": 498,
+    "health": {
+      "ok": true,
+      "environment": "production",
+      "storageReady": true,
+      "database": {
+        "ready": true,
+        "checkedAt": 1793035965839,
+        "writable": true,
+        "freeBytes": 2973806592,
+        "error": null,
+        "backup": {
+          "lastSuccessAt": 1793035781196,
+          "bytes": 175377534,
+          "file": "nham-backup-20261026T172909217Z.sqlite.gz"
+        },
+        "eventLoopMaxMs": 2991,
+        "heapBytes": 111469584
+      }
+    }
+  }
+]

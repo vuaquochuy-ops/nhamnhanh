@@ -1,0 +1,66 @@
+{
+  "timeVN": "2026-11-02T10:12:37.972824+07:00",
+  "checks": [
+    {
+      "mode": "sprint",
+      "tierRequested": "all",
+      "status": 200,
+      "rules": "sprint-mastery-v3",
+      "tier": "all",
+      "total": 339,
+      "rowCount": 50
+    },
+    {
+      "mode": "sprint",
+      "tierRequested": "1",
+      "status": 200,
+      "rules": "sprint-mastery-v3",
+      "tier": 1,
+      "total": 339,
+      "rowCount": 50
+    },
+    {
+      "mode": "sprint",
+      "tierRequested": "2",
+      "status": 200,
+      "rules": "sprint-mastery-v3",
+      "tier": 2,
+      "total": 138,
+      "rowCount": 50
+    },
+    {
+      "mode": "sprint",
+      "tierRequested": "3",
+      "status": 200,
+      "rules": "sprint-mastery-v3",
+      "tier": 3,
+      "total": 73,
+      "rowCount": 50
+    },
+    {
+      "mode": "sprint",
+      "tierRequested": "4",
+      "status": 200,
+      "rules": "sprint-mastery-v3",
+      "tier": 4,
+      "total": 36,
+      "rowCount": 36
+    },
+    {
+      "mode": "sprint",
+      "tierRequested": "5",
+      "status": 200,
+      "rules": "sprint-mastery-v3",
+      "tier": 5,
+      "total": 14,
+      "rowCount": 14
+    }
+  ],
+  "web": {
+    "status": 200,
+    "bundleStatus": 200,
+    "bundle": "/_expo/static/js/web/index-ae5c044966dfef2aeb9762cde7c73349.js",
+    "bytes": 4993440,
+    "sha256": "ed7c44cacc051658768cbdb6d2da41775dc99a619b832ff2b9397cec15c314b6"
+  }
+}

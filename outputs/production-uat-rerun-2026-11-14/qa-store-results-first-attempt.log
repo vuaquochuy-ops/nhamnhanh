@@ -1,0 +1,36 @@
+PASS 1v1 tạo phòng bằng UI, link mời vào đúng hai người
+Versus visible buttons [
+  '⋯',
+  'Bỏ qua · mất combo',
+  '7',
+  '8',
+  '9',
+  '4',
+  '5',
+  '6',
+  '1',
+  '2',
+  '3',
+  'Xoá',
+  '0',
+  '⌫'
+] [
+  '⋯',
+  'Bỏ qua · mất combo',
+  '7',
+  '8',
+  '9',
+  '4',
+  '5',
+  '6',
+  '1',
+  '2',
+  '3',
+  'Xoá',
+  '0',
+  '⌫'
+]
+Error: Timeout versus final result
+    at wait (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/production-uat-rerun-2026-11-14/qa-store-results.cjs:15:8)
+    at async versus (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/production-uat-rerun-2026-11-14/qa-store-results.cjs:79:14)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/production-uat-rerun-2026-11-14/qa-store-results.cjs:190:3)

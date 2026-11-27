@@ -1,0 +1,141 @@
+{
+  "checkedAt": "2026-10-28T20:10:18.835Z",
+  "app": {
+    "id": "6823474910",
+    "name": "Nhẩm Nhanh",
+    "bundleId": "com.nhamnhanh.app"
+  },
+  "builds": [
+    {
+      "id": "7bc05b18-3142-4899-8eb3-0c05c8f944d8",
+      "number": "17",
+      "uploadedDate": "2026-10-20T05:28:21-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      },
+      "groups": []
+    },
+    {
+      "id": "2de5b234-cb0a-4e16-b749-a2b5c55fa4e7",
+      "number": "16",
+      "uploadedDate": "2026-10-19T21:44:12-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      },
+      "groups": []
+    },
+    {
+      "id": "2e675a71-a319-4d7c-a8d6-843defb9e0b1",
+      "number": "14",
+      "uploadedDate": "2026-10-19T20:58:07-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      },
+      "groups": []
+    },
+    {
+      "id": "1ff4fb80-8f83-49c7-b70b-0b3697235ed0",
+      "number": "13",
+      "uploadedDate": "2026-10-19T11:15:40-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      },
+      "groups": []
+    },
+    {
+      "id": "332267de-0ef3-4796-b66e-a8346e73809d",
+      "number": "12",
+      "uploadedDate": "2026-10-19T11:01:59-07:00",
+      "processingState": "VALID",
+      "expired": false,
+      "betaDetail": {
+        "autoNotifyEnabled": true,
+        "internalBuildState": "IN_BETA_TESTING",
+        "externalBuildState": "READY_FOR_BETA_SUBMISSION"
+      },
+      "groups": []
+    }
+  ],
+  "groups": [
+    {
+      "id": "5bb7292b-6e50-4631-aca6-e351fddd7ea1",
+      "name": "Team (Expo)",
+      "isInternalGroup": true,
+      "publicLinkEnabled": null
+    },
+    {
+      "id": "d6fe775c-93f4-47df-81a6-4c516f812a4f",
+      "name": "Bạn",
+      "isInternalGroup": false,
+      "publicLinkEnabled": true
+    }
+  ],
+  "errors": [
+    {
+      "path": "/v1/builds/2de5b234-cb0a-4e16-b749-a2b5c55fa4e7/betaGroups",
+      "status": 403,
+      "errors": [
+        {
+          "code": "FORBIDDEN_ERROR",
+          "detail": "The relationship 'betaGroups' does not allow 'GET_RELATED'. Allowed operations are: CREATE, DELETE"
+        }
+      ]
+    },
+    {
+      "path": "/v1/builds/2e675a71-a319-4d7c-a8d6-843defb9e0b1/betaGroups",
+      "status": 403,
+      "errors": [
+        {
+          "code": "FORBIDDEN_ERROR",
+          "detail": "The relationship 'betaGroups' does not allow 'GET_RELATED'. Allowed operations are: CREATE, DELETE"
+        }
+      ]
+    },
+    {
+      "path": "/v1/builds/7bc05b18-3142-4899-8eb3-0c05c8f944d8/betaGroups",
+      "status": 403,
+      "errors": [
+        {
+          "code": "FORBIDDEN_ERROR",
+          "detail": "The relationship 'betaGroups' does not allow 'GET_RELATED'. Allowed operations are: CREATE, DELETE"
+        }
+      ]
+    },
+    {
+      "path": "/v1/builds/332267de-0ef3-4796-b66e-a8346e73809d/betaGroups",
+      "status": 403,
+      "errors": [
+        {
+          "code": "FORBIDDEN_ERROR",
+          "detail": "The relationship 'betaGroups' does not allow 'GET_RELATED'. Allowed operations are: CREATE, DELETE"
+        }
+      ]
+    },
+    {
+      "path": "/v1/builds/1ff4fb80-8f83-49c7-b70b-0b3697235ed0/betaGroups",
+      "status": 403,
+      "errors": [
+        {
+          "code": "FORBIDDEN_ERROR",
+          "detail": "The relationship 'betaGroups' does not allow 'GET_RELATED'. Allowed operations are: CREATE, DELETE"
+        }
+      ]
+    }
+  ]
+}

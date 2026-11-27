@@ -1,0 +1,2958 @@
+{
+  "status": "Editorial rollout checklist; not production configuration or83approved courses",
+  "sourceHead": "c34b286c26a17ad3df11def0d56fa72333647849",
+  "sourceCatalogVersion": "draft83-20261024",
+  "spec": "../../docs/product/practice-learning-ux-spec.md",
+  "taxonomyStatus": "inherited draft; review per course",
+  "units": [
+    {
+      "courseId": "C1",
+      "title": "Cộng một chữ số",
+      "sourceIds": [
+        "C1"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "8 + 7",
+      "priorDraftStepTitles": [
+        "Làm đầy 10",
+        "Cộng phần còn lại"
+      ],
+      "requiredAdaptation": "Chọn hướng chính: nhớ tổng hay học bù10; không vô tình biến bài nhớ thành đường nhận diện dài.",
+      "compiledTargetPoolSnapshot": 28,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C1.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C1"
+    },
+    {
+      "courseId": "C2",
+      "title": "Cộng thêm số nhỏ, không qua chục",
+      "sourceIds": [
+        "C2"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "32 + 5",
+      "priorDraftStepTitles": [
+        "Cộng đơn vị",
+        "Ghép lại"
+      ],
+      "requiredAdaptation": "Giữ phần chục ở lại, chỉ thay phần đơn vị; bài ngắn thao tác không cần năm mức giả.",
+      "compiledTargetPoolSnapshot": 252,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C2.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C2"
+    },
+    {
+      "courseId": "C3",
+      "title": "Cộng qua hàng chục",
+      "sourceIds": [
+        "C3"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "16 + 7",
+      "priorDraftStepTitles": [
+        "Đến chục tiếp theo",
+        "Cộng nốt"
+      ],
+      "requiredAdaptation": "Phải tự tìm chục tiếp theo, số còn thiếu và phần còn lại; không chỉ cho sẵn4 rồi cộng.",
+      "compiledTargetPoolSnapshot": 387,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "older-pilot-needs-new-schedule",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C3.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C3"
+    },
+    {
+      "courseId": "C4",
+      "title": "Trừ qua hàng chục",
+      "sourceIds": [
+        "C4"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "32 − 7",
+      "priorDraftStepTitles": [
+        "Lùi đến chục",
+        "Trừ phần còn lại"
+      ],
+      "requiredAdaptation": "Dạy vì sao lùi tới chục rồi trừ nốt; giữ đúng dấu và phần đã trừ.",
+      "compiledTargetPoolSnapshot": 395,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C4.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C4"
+    },
+    {
+      "courseId": "C5",
+      "title": "Cộng hai số không nhớ",
+      "sourceIds": [
+        "C5"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "34 + 25",
+      "priorDraftStepTitles": [
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Giữ giá trị theo hàng, cho thấy các tổng đang ghép về cùng câu đích.",
+      "compiledTargetPoolSnapshot": 655,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C5.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C5"
+    },
+    {
+      "courseId": "C5a",
+      "title": "Trừ hai số không mượn",
+      "sourceIds": [
+        "C5a"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "76 − 32",
+      "priorDraftStepTitles": [
+        "Trừ phần chục",
+        "Trừ phần đơn vị"
+      ],
+      "requiredAdaptation": "Giữ hàng chục/đơn vị và phân biệt trừ theo phần với đổi thứ tự toán hạng.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C5a.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C5a"
+    },
+    {
+      "courseId": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "sourceIds": [
+        "C5b"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "27 + 18",
+      "priorDraftStepTitles": [
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Thể hiện phần đơn vị vượt10 chuyển vào kết quả ra sao; không chỉ ghi “cộng có nhớ”.",
+      "compiledTargetPoolSnapshot": 344,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C5b.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C5b"
+    },
+    {
+      "courseId": "C6",
+      "title": "Cộng hai số có nhớ",
+      "sourceIds": [
+        "C6"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "68 + 57",
+      "priorDraftStepTitles": [
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Có ví dụ nhớ sang hàng trăm; trung gian được giữ khi cộng đơn vị.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C6.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C6"
+    },
+    {
+      "courseId": "C7",
+      "title": "Trừ hai số có mượn",
+      "sourceIds": [
+        "C7"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "72 − 38",
+      "priorDraftStepTitles": [
+        "Trừ phần chục",
+        "Trừ phần đơn vị"
+      ],
+      "requiredAdaptation": "Chọn một phương pháp trừ rõ ràng; nếu mượn phải minh họa việc đổi hàng, không chỉ đưa kết quả.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C7.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C7"
+    },
+    {
+      "courseId": "C8",
+      "title": "Cộng số ba chữ số với số hai chữ số",
+      "sourceIds": [
+        "C8"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "268 + 47",
+      "priorDraftStepTitles": [
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Giữ hàng trăm trong cấu trúc; dạy trường hợp cộng phần chục/đơn vị tạo nhớ.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C8.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C8"
+    },
+    {
+      "courseId": "C9",
+      "title": "Trừ số hai chữ số khỏi số ba chữ số",
+      "sourceIds": [
+        "C9"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "432 − 57",
+      "priorDraftStepTitles": [
+        "Trừ phần chục",
+        "Trừ phần đơn vị"
+      ],
+      "requiredAdaptation": "Giữ tổng ban đầu và từng phần đã trừ; giải thích đổi hàng nếu phương pháp dùng mượn.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C9.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C9"
+    },
+    {
+      "courseId": "C9a",
+      "title": "Cộng có nhớ liên tiếp hai hàng",
+      "sourceIds": [
+        "C9a"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "286 + 78",
+      "priorDraftStepTitles": [
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Ví dụ nhớ lan qua hai hàng; rút từng lớp, không xóa đồng thời các dấu nhớ.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C9a.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C9a"
+    },
+    {
+      "courseId": "C10",
+      "title": "Cộng hai số ba chữ số",
+      "sourceIds": [
+        "C10"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "268 + 157",
+      "priorDraftStepTitles": [
+        "Cộng phần hàng trăm",
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Ghép theo giá trị hàng trăm/chục/đơn vị, không hiển thị lịch sử phép con ở cột rời.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C10.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C10"
+    },
+    {
+      "courseId": "C11",
+      "title": "Trừ hai số ba chữ số",
+      "sourceIds": [
+        "C11"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "532 − 278",
+      "priorDraftStepTitles": [
+        "Trừ phần hàng trăm",
+        "Trừ phần chục",
+        "Trừ phần đơn vị"
+      ],
+      "requiredAdaptation": "Có ví dụ trừ phải qua nhiều hàng; chọn một quy trình và giữ ảnh hưởng các bước trước.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C11.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C11"
+    },
+    {
+      "courseId": "C12-add",
+      "title": "Cộng số bốn chữ số với số ba chữ số",
+      "sourceIds": [
+        "C12"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "2348 + 576",
+      "priorDraftStepTitles": [
+        "Cộng phần hàng trăm",
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Đề vẫn là số4chữ số; giữ hàng nghìn trong quá trình cập nhật các phần còn lại.",
+      "compiledTargetPoolSnapshot": 382,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C12-add.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C12-add"
+    },
+    {
+      "courseId": "C12-chain",
+      "title": "Cộng rồi trừ trong chuỗi ba số",
+      "sourceIds": [
+        "C12"
+      ],
+      "actualMethod": "−(+(n,n),n)",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "320 + 180 − 175",
+      "priorDraftStepTitles": [
+        "Cộng hai số đầu",
+        "Trừ số cuối"
+      ],
+      "requiredAdaptation": "Nếu dạy trái sang phải, lời dẫn nhất quán; nếu cho nhóm hạng thuận tiện phải có validator riêng.",
+      "compiledTargetPoolSnapshot": 386,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C12-chain.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C12-chain"
+    },
+    {
+      "courseId": "C13",
+      "title": "Cộng hai số bốn chữ số",
+      "sourceIds": [
+        "C13"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "3687 + 2548",
+      "priorDraftStepTitles": [
+        "Cộng phần nghìn",
+        "Cộng phần hàng trăm",
+        "Cộng phần chục",
+        "Cộng phần đơn vị"
+      ],
+      "requiredAdaptation": "Kiểm tra nhớ lan và kết quả dài; đủ inputMode/độ rộng trên mobile.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C13.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C13"
+    },
+    {
+      "courseId": "C14",
+      "title": "Trừ hai số bốn chữ số",
+      "sourceIds": [
+        "C14"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "5023 − 2786",
+      "priorDraftStepTitles": [
+        "Trừ phần nghìn",
+        "Trừ phần hàng trăm",
+        "Trừ phần chục",
+        "Trừ phần đơn vị"
+      ],
+      "requiredAdaptation": "Có ví dụ qua chữ số0, giải thích đổi hàng; không coi phép trừ trung gian luôn dễ.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/C14.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#C14"
+    },
+    {
+      "courseId": "M1",
+      "title": "Bảng nhân 2–5",
+      "sourceIds": [
+        "M1"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "4 × 7",
+      "priorDraftStepTitles": [
+        "Tìm hai nhóm",
+        "Gấp đôi số nhóm"
+      ],
+      "requiredAdaptation": "Gợi nghĩa nhóm và quan hệ gấp đôi, rồi gọi lại bảng; không bắt lặp thuật toán tách nhóm mọi câu.",
+      "compiledTargetPoolSnapshot": 26,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M1.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M1"
+    },
+    {
+      "courseId": "M2",
+      "title": "Bảng nhân 6–9",
+      "sourceIds": [
+        "M2"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "7 × 8",
+      "priorDraftStepTitles": [
+        "Dùng nhóm quen thuộc",
+        "Thêm số nhóm còn lại",
+        "Gộp các nhóm"
+      ],
+      "requiredAdaptation": "Dạy mốc quen khi quên, sau đó gọi lại; không xem thuộc bảng6–9 là hệ quả tự động của bảng2–5.",
+      "compiledTargetPoolSnapshot": 22,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M2.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M2"
+    },
+    {
+      "courseId": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "sourceIds": [
+        "M3"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "23 × 3",
+      "priorDraftStepTitles": [
+        "Nhân phần 20",
+        "Nhân phần 3",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Tích phần chục/đơn vị ở cùng câu; giữ vị trí và ghép đúng giá trị.",
+      "compiledTargetPoolSnapshot": 29,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M3.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M3"
+    },
+    {
+      "courseId": "M4",
+      "title": "Nhân 11",
+      "sourceIds": [
+        "M4"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "34 × 11",
+      "priorDraftStepTitles": [
+        "Nhân 10",
+        "Cộng thêm số ban đầu"
+      ],
+      "requiredAdaptation": "Pilot có nhân10/nhân1/cộng, rồi bỏ dần ô; review có nhớ và kết quả4chữ số trước ready toàn miền.",
+      "compiledTargetPoolSnapshot": 79,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "pilot-schedule"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "pilot-local-review",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M4.md",
+      "prototypeUrl": "http://127.0.0.1:65436/three-part.html?course=M4&session=try&model=bar&review=ladder",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M4"
+    },
+    {
+      "courseId": "M4a",
+      "title": "Nhân số hai chữ số nhỏ có nhớ",
+      "sourceIds": [
+        "M4a"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "27 × 3",
+      "priorDraftStepTitles": [
+        "Nhân phần 20",
+        "Nhân phần 7",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Có hướng dẫn phép nhân đơn vị tạo nhớ; không chỉ đổi số của M3 rồi bỏ trợ giúp.",
+      "compiledTargetPoolSnapshot": 39,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M4a.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M4a"
+    },
+    {
+      "courseId": "M5-25",
+      "title": "Nhân 25 bằng chia trước",
+      "sourceIds": [
+        "M5"
+      ],
+      "actualMethod": "times25",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "36 × 25",
+      "priorDraftStepTitles": [
+        "Chia đôi lần đầu",
+        "Chia đôi lần nữa",
+        "Nhân 100"
+      ],
+      "requiredAdaptation": "Giải thích25=100÷4; chia đôi hai lần chỉ hợp lệ với miền/biểu diễn đã hỗ trợ.",
+      "compiledTargetPoolSnapshot": 22,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M5-25.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M5-25"
+    },
+    {
+      "courseId": "M5-5",
+      "title": "Nhân 5 bằng chia trước",
+      "sourceIds": [
+        "M5"
+      ],
+      "actualMethod": "times5",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "246 × 5",
+      "priorDraftStepTitles": [
+        "Chia đôi",
+        "Nhân 10"
+      ],
+      "requiredAdaptation": "Giải thích5=10÷2; xác nhận chia trước không tạo đầu vào ngoài miền, như số thập phân chưa dạy.",
+      "compiledTargetPoolSnapshot": 448,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M5-5.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M5-5"
+    },
+    {
+      "courseId": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "sourceIds": [
+        "M6"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "68 × 7",
+      "priorDraftStepTitles": [
+        "Nhân phần 60",
+        "Nhân phần 8",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Giữ hai tích khi cộng có nhớ; trợ giúp nhân một chữ số với phần đơn vị.",
+      "compiledTargetPoolSnapshot": 477,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M6.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M6"
+    },
+    {
+      "courseId": "M7",
+      "title": "Nhân các số từ 12 đến 19",
+      "sourceIds": [
+        "M7"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "17 × 18",
+      "priorDraftStepTitles": [
+        "Nhân phần 10",
+        "Nhân phần 8",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Phép con như8×17 phải có cách dựng hoặc trợ giúp con, không giả định tự nhiên dễ.",
+      "compiledTargetPoolSnapshot": 36,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M7.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M7"
+    },
+    {
+      "courseId": "M8",
+      "title": "Nhân các số gần 100",
+      "sourceIds": [
+        "M8"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "97 × 96",
+      "priorDraftStepTitles": [
+        "Lấy mốc 100",
+        "Tính phần bớt",
+        "Bù lại"
+      ],
+      "requiredAdaptation": "Học tự nhận mốc100, độ thiếu của cả hai số và phần bù; quan hệ này cần dạy trước tính.",
+      "compiledTargetPoolSnapshot": 171,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M8.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M8"
+    },
+    {
+      "courseId": "M9",
+      "title": "Nhân số ba chữ số với một chữ số",
+      "sourceIds": [
+        "M9"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "123 × 4",
+      "priorDraftStepTitles": [
+        "Nhân phần 100",
+        "Nhân phần 20",
+        "Nhân phần 3",
+        "Cộng các tích",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Giữ ba tích riêng theo hàng rồi ghép; bỏ dần một tích, không yêu cầu nhớ cả ba ngay.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M9.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M9"
+    },
+    {
+      "courseId": "M10",
+      "title": "Nhân hai số hai chữ số",
+      "sourceIds": [
+        "M10"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "37 × 24",
+      "priorDraftStepTitles": [
+        "Nhân phần 20",
+        "Nhân phần 4",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Tích theo phần chục có thêm0 đúng nghĩa; hướng dẫn con nếu37×4còn khó.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M10.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M10"
+    },
+    {
+      "courseId": "M11",
+      "title": "Nhân hai số hai chữ số lớn",
+      "sourceIds": [
+        "M11"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "78 × 67",
+      "priorDraftStepTitles": [
+        "Nhân phần 60",
+        "Nhân phần 7",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Số lớn không tự là mức tự chủ mới; phải phủ các tích con khó và nhớ khi ghép.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M11.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M11"
+    },
+    {
+      "courseId": "M12",
+      "title": "Nhân số ba chữ số với hai chữ số",
+      "sourceIds": [
+        "M12"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "234 × 27",
+      "priorDraftStepTitles": [
+        "Nhân phần 20",
+        "Nhân phần 7",
+        "Cộng các tích"
+      ],
+      "requiredAdaptation": "Cho mở hướng dẫn con tại phần3chữ số×1chữ số; mobile giữ nguyên câu đích.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/M12.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#M12"
+    },
+    {
+      "courseId": "D1",
+      "title": "Chia hết theo bảng 2–5",
+      "sourceIds": [
+        "D1"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "28 ÷ 4",
+      "priorDraftStepTitles": [
+        "Lần theo nhóm quen thuộc",
+        "Nhận ra số nhóm",
+        "Trả lời phép chia"
+      ],
+      "requiredAdaptation": "Gắn chia với bảng nhân tương ứng, sau đó gọi lại; không bắt thử từng số nhóm trong mọi câu.",
+      "compiledTargetPoolSnapshot": 28,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D1.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D1"
+    },
+    {
+      "courseId": "D2",
+      "title": "Chia hết theo bảng 6–9",
+      "sourceIds": [
+        "D2"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "56 ÷ 8",
+      "priorDraftStepTitles": [
+        "Lần theo nhóm quen thuộc",
+        "Nhận ra số nhóm",
+        "Trả lời phép chia"
+      ],
+      "requiredAdaptation": "Gợi nhớ bằng phép nhân liên hệ khi quên; kiểm tra độc lập vẫn là phép chia.",
+      "compiledTargetPoolSnapshot": 28,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D2.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D2"
+    },
+    {
+      "courseId": "D3",
+      "title": "Tìm số dư",
+      "sourceIds": [
+        "D3"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "Dư của 47 ÷ 6",
+      "priorDraftStepTitles": [
+        "Chặn hai phía",
+        "Lấy phần còn lại"
+      ],
+      "requiredAdaptation": "Chặn bởi hai bội kề nhau; số dư là phần còn lại và phải nhỏ hơn số chia.",
+      "compiledTargetPoolSnapshot": 453,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D3.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D3"
+    },
+    {
+      "courseId": "D4",
+      "title": "Chia từng phần, thương hai chữ số",
+      "sourceIds": [
+        "D4"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "112 ÷ 4",
+      "priorDraftStepTitles": [
+        "Chọn phần thương tròn",
+        "Tìm phần chưa chia",
+        "Chia phần còn lại",
+        "Ghép thương"
+      ],
+      "requiredAdaptation": "Dùng lượng/bội cụ thể, giữ hệ số kèm bội; tự chọn bội hợp lệ rồi đi tiếp theo lựa chọn đó.",
+      "compiledTargetPoolSnapshot": 84,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D4.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D4"
+    },
+    {
+      "courseId": "D4a",
+      "title": "Chia từng phần, thương 31–79",
+      "sourceIds": [
+        "D4a"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "276 ÷ 6",
+      "priorDraftStepTitles": [
+        "Chọn phần thương tròn",
+        "Tìm phần chưa chia",
+        "Chia phần còn lại",
+        "Ghép thương"
+      ],
+      "requiredAdaptation": "Thương lớn hơn không đồng nghĩa đã biết chọn bội; dạy cách tìm bội trong miền31–79.",
+      "compiledTargetPoolSnapshot": 200,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D4a.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D4a"
+    },
+    {
+      "courseId": "D5",
+      "title": "Chia số ba chữ số cho một chữ số",
+      "sourceIds": [
+        "D5"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "936 ÷ 3",
+      "priorDraftStepTitles": [
+        "Chọn phần thương tròn",
+        "Tìm phần chưa chia",
+        "Chia phần còn lại",
+        "Ghép thương"
+      ],
+      "requiredAdaptation": "Cần bội phần lớn hơn và đường chia hết phần còn lại; hỗ trợ phép con khi thương còn lớn.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D5.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D5"
+    },
+    {
+      "courseId": "D6",
+      "title": "Chia số ba chữ số cho hai chữ số",
+      "sourceIds": [
+        "D6"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "432 ÷ 18",
+      "priorDraftStepTitles": [
+        "Chọn phần thương tròn",
+        "Tìm phần chưa chia",
+        "Chia phần còn lại",
+        "Ghép thương"
+      ],
+      "requiredAdaptation": "Pilot đã có tìm bội, bội+hệ số, rút ô trừ, direct; chưa coi browser/mobile đã nghiệm thu.",
+      "compiledTargetPoolSnapshot": 640,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "pilot-schedule"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "pilot-local-review",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D6.md",
+      "prototypeUrl": "http://127.0.0.1:65436/three-part.html?course=D6&session=try&model=bar&review=ladder",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D6"
+    },
+    {
+      "courseId": "D7",
+      "title": "Chia số bốn chữ số cho hai chữ số",
+      "sourceIds": [
+        "D7"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "1728 ÷ 27",
+      "priorDraftStepTitles": [
+        "Chọn phần thương tròn",
+        "Tìm phần chưa chia",
+        "Chia phần còn lại",
+        "Ghép thương"
+      ],
+      "requiredAdaptation": "Không sao chép mốc10/20/30củaD6nếu không giúp giảm phần còn lại; biên soạn mốc phù hợp miền.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/D7.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#D7"
+    },
+    {
+      "courseId": "P1-10",
+      "title": "Lấy một phần mười",
+      "sourceIds": [
+        "P1"
+      ],
+      "actualMethod": "percent-10",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "10% của 120",
+      "priorDraftStepTitles": [
+        "Tìm phần bằng nhau"
+      ],
+      "requiredAdaptation": "Giải thích một trong10phần; một thao tác nên cho đường hỗ trợ rút gọn cần review.",
+      "compiledTargetPoolSnapshot": 97,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P1-10.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P1-10"
+    },
+    {
+      "courseId": "P1-50",
+      "title": "Lấy một nửa",
+      "sourceIds": [
+        "P1"
+      ],
+      "actualMethod": "percent-50",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "50% của 86",
+      "priorDraftStepTitles": [
+        "Tìm phần bằng nhau"
+      ],
+      "requiredAdaptation": "Gắn50%với một nửa, không tạo thêm thao tác giả để đủ nhiều mức.",
+      "compiledTargetPoolSnapshot": 241,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P1-50.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P1-50"
+    },
+    {
+      "courseId": "P2-25",
+      "title": "Lấy một phần tư",
+      "sourceIds": [
+        "P2"
+      ],
+      "actualMethod": "percent-25",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "25% của 120",
+      "priorDraftStepTitles": [
+        "Tìm phần bằng nhau",
+        "Tìm phần bằng nhau"
+      ],
+      "requiredAdaptation": "Giữ quan hệ hai lần chia đôi; hình thể hiện vì sao còn một phần tư.",
+      "compiledTargetPoolSnapshot": 96,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P2-25.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P2-25"
+    },
+    {
+      "courseId": "P2-75",
+      "title": "Lấy ba phần tư",
+      "sourceIds": [
+        "P2"
+      ],
+      "actualMethod": "percent-75",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "75% của 120",
+      "priorDraftStepTitles": [
+        "Tìm phần bằng nhau",
+        "Tìm phần bằng nhau",
+        "Lấy ba phần tư"
+      ],
+      "requiredAdaptation": "Thấy một phần tư rồi ba phần tư; đạt25%không thay pass75%.",
+      "compiledTargetPoolSnapshot": 96,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P2-75.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P2-75"
+    },
+    {
+      "courseId": "P2-20",
+      "title": "Lấy một phần năm",
+      "sourceIds": [
+        "P2"
+      ],
+      "actualMethod": "percent-20",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "20% của 150",
+      "priorDraftStepTitles": [
+        "Nhân đôi",
+        "Chia 10"
+      ],
+      "requiredAdaptation": "Chọn một đường100%÷5hoặc nhân2rồi÷10; lời học và tập dùng cùng phương pháp tham chiếu.",
+      "compiledTargetPoolSnapshot": 77,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P2-20.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P2-20"
+    },
+    {
+      "courseId": "P4-5",
+      "title": "Tìm 5% từ 10%",
+      "sourceIds": [
+        "P4"
+      ],
+      "actualMethod": "percent-5",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "5% của 240",
+      "priorDraftStepTitles": [
+        "Tìm 10%",
+        "Tìm phần bằng nhau"
+      ],
+      "requiredAdaptation": "Cho thấy5%là nửa10%; giữ cùng số gốc và đại lượng phần trăm.",
+      "compiledTargetPoolSnapshot": 24,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P4-5.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P4-5"
+    },
+    {
+      "courseId": "P4-15",
+      "title": "Ghép 10% và 5%",
+      "sourceIds": [
+        "P4"
+      ],
+      "actualMethod": "percent-15",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "15% của 240",
+      "priorDraftStepTitles": [
+        "Tìm 10%",
+        "Tìm phần bằng nhau",
+        "Ghép 10% và 5%"
+      ],
+      "requiredAdaptation": "Giữ10%và5%ở hai vị trí rồi ghép15%; không mất số gốc khi tính.",
+      "compiledTargetPoolSnapshot": 24,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P4-15.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P4-15"
+    },
+    {
+      "courseId": "P3",
+      "title": "Tìm phân số của một số",
+      "sourceIds": [
+        "P3"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "3/4 của 80",
+      "priorDraftStepTitles": [
+        "Tìm một phần",
+        "Lấy ba phần"
+      ],
+      "requiredAdaptation": "Chia theo mẫu rồi lấy theo tử; không lẫn tử/mẫu và không tự nhập phân số nếu game chưa cần.",
+      "compiledTargetPoolSnapshot": 245,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P3.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P3"
+    },
+    {
+      "courseId": "P5",
+      "title": "Tìm phần trăm là bội của 5%",
+      "sourceIds": [
+        "P5"
+      ],
+      "actualMethod": "percent-general",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "35% của 240",
+      "priorDraftStepTitles": [
+        "Tìm 10%",
+        "Tìm một miếng 5%",
+        "Đếm số miếng",
+        "Lấy đủ phần"
+      ],
+      "requiredAdaptation": "Tự xác định cần bao nhiêu phần5%; việc đếm số phần cũng phải được dạy, không chỉ phép nhân cuối.",
+      "compiledTargetPoolSnapshot": 476,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P5.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P5"
+    },
+    {
+      "courseId": "P6-up",
+      "title": "Tìm giá trị sau khi tăng",
+      "sourceIds": [
+        "P6"
+      ],
+      "actualMethod": "change-tăng",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "240 tăng 15%",
+      "priorDraftStepTitles": [
+        "Tìm 5%",
+        "Tìm 15%",
+        "Tính giá trị mới"
+      ],
+      "requiredAdaptation": "Tách giá trị tăng và giá trị mới; đáp án phần trăm chưa phải đáp án câu đích.",
+      "compiledTargetPoolSnapshot": 196,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P6-up.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P6-up"
+    },
+    {
+      "courseId": "P6-down",
+      "title": "Tìm giá trị sau khi giảm",
+      "sourceIds": [
+        "P6"
+      ],
+      "actualMethod": "change-giảm",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "240 giảm 15%",
+      "priorDraftStepTitles": [
+        "Tìm 5%",
+        "Tìm 15%",
+        "Tính giá trị mới"
+      ],
+      "requiredAdaptation": "Tách giá trị giảm rồi trừ khỏi gốc; giữ rõ đang hỏi phần giảm hay giá trị sau giảm.",
+      "compiledTargetPoolSnapshot": 196,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P6-down.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P6-down"
+    },
+    {
+      "courseId": "P7",
+      "title": "Tìm số gốc khi biết một tỷ lệ",
+      "sourceIds": [
+        "P7"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "25% của ? là 60",
+      "priorDraftStepTitles": [
+        "Tìm số phần để đủ 100%",
+        "Tính lại theo phần tư",
+        "Kiểm tra ngược"
+      ],
+      "requiredAdaptation": "Tự tìm quan hệ phần–toàn bộ hoặc phép ngược; kiểm tra ngược không được cho trước số gốc để tìm lại.",
+      "compiledTargetPoolSnapshot": 196,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/P7.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#P7"
+    },
+    {
+      "courseId": "S1",
+      "title": "Nhớ bình phương 3–12",
+      "sourceIds": [
+        "S1"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        3,
+        12
+      ],
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "7²",
+      "priorDraftStepTitles": [
+        "Hiểu ký hiệu",
+        "Gắn số với kết quả"
+      ],
+      "requiredAdaptation": "Giải nghĩa bình phương là n×n, gợi nhớ ngắn rồi gọi lại; không trộn lập phương/lũy thừa2.",
+      "compiledTargetPoolSnapshot": 10,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/S1.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#S1"
+    },
+    {
+      "courseId": "S3",
+      "title": "Nhớ lũy thừa của 2",
+      "sourceIds": [
+        "S3"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        7,
+        11
+      ],
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "2¹¹",
+      "priorDraftStepTitles": [
+        "Từ mốc 64 đến 2⁷",
+        "Đến 2⁸",
+        "Đến 2⁹",
+        "Đến 2¹⁰",
+        "Đến 2¹¹"
+      ],
+      "requiredAdaptation": "Dạy ký hiệu và các mốc gấp đôi tới2¹¹; sau đó luyện nhớ, không nhập lại cả chuỗi mỗi câu.",
+      "compiledTargetPoolSnapshot": 5,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/S3.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#S3"
+    },
+    {
+      "courseId": "S5",
+      "title": "Nhớ lập phương 3–10",
+      "sourceIds": [
+        "S5"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        3,
+        10
+      ],
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "4³",
+      "priorDraftStepTitles": [
+        "Tìm số ô một tầng",
+        "Xếp đủ số tầng",
+        "Gắn ký hiệu"
+      ],
+      "requiredAdaptation": "Phân biệt n³ với3n/n²; minh họa tầng nếu cần, rồi gọi lại kết quả trong họ riêng.",
+      "compiledTargetPoolSnapshot": 8,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/S5.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#S5"
+    },
+    {
+      "courseId": "SQ13-19",
+      "title": "Bình phương 13–19",
+      "sourceIds": [
+        "S4"
+      ],
+      "actualMethod": "square",
+      "domainDraft": [
+        13,
+        19
+      ],
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "17²",
+      "priorDraftStepTitles": [
+        "Tìm phần hơn mốc",
+        "Tính hai dải cạnh",
+        "Tính ô vuông góc",
+        "Gộp mốc và hai dải",
+        "Thêm ô góc"
+      ],
+      "requiredAdaptation": "Dạy mốc và phần chênh trong đúng miền này; giữ các phần bình phương khi ghép. Ranh giới miền/N/min còn Draft, không gộp mức kế tiếp để đủ20.",
+      "compiledTargetPoolSnapshot": 7,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/SQ13-19.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#SQ13-19"
+    },
+    {
+      "courseId": "SQ20-29",
+      "title": "Bình phương 20–29",
+      "sourceIds": [
+        "S4",
+        "S7"
+      ],
+      "actualMethod": "square",
+      "domainDraft": [
+        20,
+        29
+      ],
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "23²",
+      "priorDraftStepTitles": [
+        "Tìm phần hơn mốc",
+        "Tính hai dải cạnh",
+        "Tính ô vuông góc",
+        "Gộp mốc và hai dải",
+        "Thêm ô góc"
+      ],
+      "requiredAdaptation": "Dạy mốc và phần chênh trong đúng miền này; giữ các phần bình phương khi ghép. Ranh giới miền/N/min còn Draft, không gộp mức kế tiếp để đủ20.",
+      "compiledTargetPoolSnapshot": 10,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/SQ20-29.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#SQ20-29"
+    },
+    {
+      "courseId": "SQ30-39",
+      "title": "Bình phương 30–39",
+      "sourceIds": [
+        "S7"
+      ],
+      "actualMethod": "square",
+      "domainDraft": [
+        30,
+        39
+      ],
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "34²",
+      "priorDraftStepTitles": [
+        "Tìm phần hơn mốc",
+        "Tính hai dải cạnh",
+        "Tính ô vuông góc",
+        "Gộp mốc và hai dải",
+        "Thêm ô góc"
+      ],
+      "requiredAdaptation": "Dạy mốc và phần chênh trong đúng miền này; giữ các phần bình phương khi ghép. Ranh giới miền/N/min còn Draft, không gộp mức kế tiếp để đủ20.",
+      "compiledTargetPoolSnapshot": 10,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/SQ30-39.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#SQ30-39"
+    },
+    {
+      "courseId": "SQ40-50",
+      "title": "Bình phương 40–50",
+      "sourceIds": [
+        "S7"
+      ],
+      "actualMethod": "square",
+      "domainDraft": [
+        40,
+        50
+      ],
+      "primaryLearningTypeDraft": "procedure",
+      "interactionTemplateDraft": "Giữ các phần và ghép kết quả",
+      "priorDraftExample": "43²",
+      "priorDraftStepTitles": [
+        "Tìm phần hơn mốc",
+        "Tính hai dải cạnh",
+        "Tính ô vuông góc",
+        "Gộp mốc và hai dải",
+        "Thêm ô góc"
+      ],
+      "requiredAdaptation": "Dạy mốc và phần chênh trong đúng miền này; giữ các phần bình phương khi ghép. Ranh giới miền/N/min còn Draft, không gộp mức kế tiếp để đủ20.",
+      "compiledTargetPoolSnapshot": 11,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/SQ40-50.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#SQ40-50"
+    },
+    {
+      "courseId": "S9-square",
+      "title": "Bình phương 51–99",
+      "sourceIds": [
+        "S9"
+      ],
+      "actualMethod": "square",
+      "domainDraft": [
+        51,
+        99
+      ],
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "63²",
+      "priorDraftStepTitles": [
+        "Tìm phần hơn mốc",
+        "Tính hai dải cạnh",
+        "Tính ô vuông góc",
+        "Gộp mốc và hai dải",
+        "Thêm ô góc"
+      ],
+      "requiredAdaptation": "Phải dạy chọn mốc/độ chênh; không coi biết công thức13–50là tự động xử lý51–99.",
+      "compiledTargetPoolSnapshot": 49,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/S9-square.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#S9-square"
+    },
+    {
+      "courseId": "ROOT6-12",
+      "title": "Căn chính phương, căn 6–12",
+      "sourceIds": [
+        "S2"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        6,
+        12
+      ],
+      "primaryLearningTypeDraft": "recall",
+      "interactionTemplateDraft": "Gợi nhớ → gọi lại kết quả",
+      "priorDraftExample": "√64",
+      "priorDraftStepTitles": [
+        "Khoanh vùng từ các mốc",
+        "Chọn ứng viên",
+        "Trả lời căn"
+      ],
+      "requiredAdaptation": "Gợi quan hệ bình phương–căn, sau đó tìm/gọi lại ứng viên; không đưa sẵn kết quả căn rồi chỉ yêu cầu nhân kiểm tra. Miền/N/min còn Draft; giữ completion riêng từng mức.",
+      "compiledTargetPoolSnapshot": 7,
+      "practice": {
+        "countProposal": null,
+        "scheduleStatus": "needs-recall-pilot"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/ROOT6-12.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#ROOT6-12"
+    },
+    {
+      "courseId": "ROOT13-19",
+      "title": "Căn chính phương, căn 13–19",
+      "sourceIds": [
+        "S6"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        13,
+        19
+      ],
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "√289",
+      "priorDraftStepTitles": [
+        "Khoanh vùng từ các mốc",
+        "Chọn ứng viên",
+        "Trả lời căn"
+      ],
+      "requiredAdaptation": "Dạy tự khoanh khoảng, chọn ứng viên và kiểm tra bình phương; mở tính bình phương con tại chỗ, không cho sẵn căn cần tìm. Miền/N/min còn Draft; giữ completion riêng từng mức.",
+      "compiledTargetPoolSnapshot": 7,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/ROOT13-19.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#ROOT13-19"
+    },
+    {
+      "courseId": "ROOT20-25",
+      "title": "Căn chính phương, căn 20–25",
+      "sourceIds": [
+        "S6"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        20,
+        25
+      ],
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "√529",
+      "priorDraftStepTitles": [
+        "Khoanh vùng từ các mốc",
+        "Chọn ứng viên",
+        "Trả lời căn"
+      ],
+      "requiredAdaptation": "Dạy tự khoanh khoảng, chọn ứng viên và kiểm tra bình phương; mở tính bình phương con tại chỗ, không cho sẵn căn cần tìm. Miền/N/min còn Draft; giữ completion riêng từng mức.",
+      "compiledTargetPoolSnapshot": 6,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/ROOT20-25.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#ROOT20-25"
+    },
+    {
+      "courseId": "ROOT26-35",
+      "title": "Căn chính phương, căn 26–35",
+      "sourceIds": [
+        "S8"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        26,
+        35
+      ],
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "√784",
+      "priorDraftStepTitles": [
+        "Khoanh vùng từ các mốc",
+        "Chọn ứng viên",
+        "Trả lời căn"
+      ],
+      "requiredAdaptation": "Dạy tự khoanh khoảng, chọn ứng viên và kiểm tra bình phương; mở tính bình phương con tại chỗ, không cho sẵn căn cần tìm. Miền/N/min còn Draft; giữ completion riêng từng mức.",
+      "compiledTargetPoolSnapshot": 10,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/ROOT26-35.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#ROOT26-35"
+    },
+    {
+      "courseId": "ROOT36-50",
+      "title": "Căn chính phương, căn 36–50",
+      "sourceIds": [
+        "S8"
+      ],
+      "actualMethod": "main",
+      "domainDraft": [
+        36,
+        50
+      ],
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "√1849",
+      "priorDraftStepTitles": [
+        "Khoanh vùng từ các mốc",
+        "Chọn ứng viên",
+        "Trả lời căn"
+      ],
+      "requiredAdaptation": "Dạy tự khoanh khoảng, chọn ứng viên và kiểm tra bình phương; mở tính bình phương con tại chỗ, không cho sẵn căn cần tìm. Miền/N/min còn Draft; giữ completion riêng từng mức.",
+      "compiledTargetPoolSnapshot": 15,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "small-domain-contract-pending",
+        "count": null,
+        "minQualified": null,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/ROOT36-50.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#ROOT36-50"
+    },
+    {
+      "courseId": "S9-root",
+      "title": "Căn chính phương, căn 51–99",
+      "sourceIds": [
+        "S9"
+      ],
+      "actualMethod": "root",
+      "domainDraft": [
+        51,
+        99
+      ],
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "√3969",
+      "priorDraftStepTitles": [
+        "Khoanh vùng từ các mốc",
+        "Chọn ứng viên",
+        "Trả lời căn"
+      ],
+      "requiredAdaptation": "Tìm khoảng và ứng viên trong51–99; căn là tác vụ độc lập, không lấy pass bình phương thay thế.",
+      "compiledTargetPoolSnapshot": 49,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/S9-root.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#S9-root"
+    },
+    {
+      "courseId": "X1",
+      "title": "Tìm số hạng còn thiếu một chữ số",
+      "sourceIds": [
+        "X1"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "6 + ? = 14",
+      "priorDraftStepTitles": [
+        "Tìm phần thiếu",
+        "Thử lại"
+      ],
+      "requiredAdaptation": "Tự nhận phần thiếu từ tổng; không coi kiểm tra ngược là bước tìm đáp án.",
+      "compiledTargetPoolSnapshot": 112,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X1.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X1"
+    },
+    {
+      "courseId": "X3",
+      "title": "Tìm số hạng còn thiếu hai chữ số",
+      "sourceIds": [
+        "X3"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "27 + ? = 65",
+      "priorDraftStepTitles": [
+        "Tìm phần thiếu",
+        "Thử lại"
+      ],
+      "requiredAdaptation": "Mở hướng dẫn phép trừ con khi cần; giữ vai trò số đã biết/tổng/ẩn.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X3.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X3"
+    },
+    {
+      "courseId": "X4",
+      "title": "Tìm thừa số còn thiếu",
+      "sourceIds": [
+        "X4"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "? × 6 = 84",
+      "priorDraftStepTitles": [
+        "Chia tổng theo phần đã biết",
+        "Thử lại"
+      ],
+      "requiredAdaptation": "Nhận quan hệ nhân–chia để tìm thừa số; map đúng cả tác vụ biến đổi từLeoTháp.",
+      "compiledTargetPoolSnapshot": 126,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X4.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X4"
+    },
+    {
+      "courseId": "X2-add",
+      "title": "Nhân trước, cộng sau",
+      "sourceIds": [
+        "X2"
+      ],
+      "actualMethod": "+(n,×(n,n))",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "15 + 3 × 4",
+      "priorDraftStepTitles": [
+        "Nhân trước",
+        "Tính nốt"
+      ],
+      "requiredAdaptation": "Pilot tự chọn cụm nhân và thay tại chỗ; không tính15+3trước; giữ nhánh cộng riêng.",
+      "compiledTargetPoolSnapshot": 391,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "pilot-schedule"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "pilot-local-review",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X2-add.md",
+      "prototypeUrl": "http://127.0.0.1:65436/three-part.html?course=X2-add&session=try&model=bar&review=ladder",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X2-add"
+    },
+    {
+      "courseId": "X2-sub",
+      "title": "Nhân trước, trừ sau",
+      "sourceIds": [
+        "X2"
+      ],
+      "actualMethod": "−(n,×(n,n))",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "30 − 3 × 4",
+      "priorDraftStepTitles": [
+        "Nhân trước",
+        "Tính nốt"
+      ],
+      "requiredAdaptation": "Pilot giữ dấu trừ khi thay tích; không lẫn30−3với cụm được ưu tiên; nhánh trừ riêng.",
+      "compiledTargetPoolSnapshot": 377,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "pilot-schedule"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "pilot-local-review",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X2-sub.md",
+      "prototypeUrl": "http://127.0.0.1:65436/three-part.html?course=X2-sub&session=try&model=bar&review=ladder",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X2-sub"
+    },
+    {
+      "courseId": "X5-add",
+      "title": "Tính ngoặc cộng rồi nhân",
+      "sourceIds": [
+        "X5"
+      ],
+      "actualMethod": "×(+(n,n),n)",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "(18 + 12) × 4",
+      "priorDraftStepTitles": [
+        "Tính trong ngoặc",
+        "Nhân kết quả"
+      ],
+      "requiredAdaptation": "Tự chọn ngoặc trước, thay tổng ngoặc tại chỗ rồi nhân; không đổi ưu tiên khi rút hỗ trợ.",
+      "compiledTargetPoolSnapshot": 387,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X5-add.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X5-add"
+    },
+    {
+      "courseId": "X5-sub",
+      "title": "Tính ngoặc trừ rồi nhân",
+      "sourceIds": [
+        "X5"
+      ],
+      "actualMethod": "×(−(n,n),n)",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "(25 − 13) × 4",
+      "priorDraftStepTitles": [
+        "Tính trong ngoặc",
+        "Nhân kết quả"
+      ],
+      "requiredAdaptation": "Tính hiệu trong ngoặc trước nhân; giữ dấu và thứ tự trong ngoặc.",
+      "compiledTargetPoolSnapshot": 381,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X5-sub.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X5-sub"
+    },
+    {
+      "courseId": "X5a-add",
+      "title": "Ngoặc, nhân, rồi cộng",
+      "sourceIds": [
+        "X5a"
+      ],
+      "actualMethod": "+(×(+(n,n),n),n)",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "(18 + 12) × 4 + 25",
+      "priorDraftStepTitles": [
+        "Ngoặc trước",
+        "Nhân tiếp",
+        "Phần cuối"
+      ],
+      "requiredAdaptation": "Giữ ba lớp: ngoặc→nhân→cộng cuối; mỗi lớp xong thay ngay trong biểu thức.",
+      "compiledTargetPoolSnapshot": 391,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X5a-add.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X5a-add"
+    },
+    {
+      "courseId": "X5a-sub",
+      "title": "Ngoặc, nhân, rồi trừ",
+      "sourceIds": [
+        "X5a"
+      ],
+      "actualMethod": "−(×(+(n,n),n),n)",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "(18 + 12) × 4 − 25",
+      "priorDraftStepTitles": [
+        "Ngoặc trước",
+        "Nhân tiếp",
+        "Phần cuối"
+      ],
+      "requiredAdaptation": "Giữ ba lớp và dấu trừ cuối; không gộp các phép khi người chơi còn chưa thấy liên hệ.",
+      "compiledTargetPoolSnapshot": 377,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X5a-sub.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X5a-sub"
+    },
+    {
+      "courseId": "X6-add",
+      "title": "Nhân và chia rồi cộng",
+      "sourceIds": [
+        "X6"
+      ],
+      "actualMethod": "+(×(n,n),÷(n,n))",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "6 × 7 + 20 ÷ 4",
+      "priorDraftStepTitles": [
+        "Phép nhân",
+        "Phép chia",
+        "Ghép hai phần"
+      ],
+      "requiredAdaptation": "Hai cụm nhân/chia độc lập, có thể làm theo cả hai thứ tự hợp lệ; ghép sau khi có đủ.",
+      "compiledTargetPoolSnapshot": 384,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X6-add.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X6-add"
+    },
+    {
+      "courseId": "X6-sub",
+      "title": "Nhân và chia rồi trừ",
+      "sourceIds": [
+        "X6"
+      ],
+      "actualMethod": "−(×(n,n),÷(n,n))",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "6 × 7 − 20 ÷ 4",
+      "priorDraftStepTitles": [
+        "Phép nhân",
+        "Phép chia",
+        "Ghép hai phần"
+      ],
+      "requiredAdaptation": "Hai cụm độc lập nhưng phép trừ cuối có thứ tự; chấp nhận các đường hợp lệ và giữ dấu.",
+      "compiledTargetPoolSnapshot": 384,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X6-sub.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X6-sub"
+    },
+    {
+      "courseId": "X7",
+      "title": "Nhân hai số cách đều một mốc",
+      "sourceIds": [
+        "X7"
+      ],
+      "actualMethod": "main",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "construct",
+      "interactionTemplateDraft": "Tự chọn quan hệ/mốc → dựng lời giải",
+      "priorDraftExample": "37 × 23",
+      "priorDraftStepTitles": [
+        "Nhận mốc giữa",
+        "Bình phương mốc",
+        "Bình phương phần chênh",
+        "Lấy phần còn lại"
+      ],
+      "requiredAdaptation": "Tự nhận mốc giữa và hai độ chênh bằng nhau; không lấy ví dụ29×11làm mẫu mặc định chỉ vì trùngNhân11.",
+      "compiledTargetPoolSnapshot": 72,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X7.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X7"
+    },
+    {
+      "courseId": "X8-square-root",
+      "title": "Bình phương rồi trừ căn",
+      "sourceIds": [
+        "X8"
+      ],
+      "actualMethod": "−(power(n),root(n))",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "8² − √81",
+      "priorDraftStepTitles": [
+        "Bình phương",
+        "Tìm căn",
+        "Trừ hai phần"
+      ],
+      "requiredAdaptation": "Giữ bình phương và căn như hai cụm độc lập; kết quả thay tại chỗ trước lấy hiệu.",
+      "compiledTargetPoolSnapshot": 77,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X8-square-root.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X8-square-root"
+    },
+    {
+      "courseId": "X8-root-square",
+      "title": "Căn cộng bình phương rồi trừ",
+      "sourceIds": [
+        "X8"
+      ],
+      "actualMethod": "−(+(root(n),power(n)),n)",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "√81 + 4² − 7",
+      "priorDraftStepTitles": [
+        "Căn",
+        "Bình phương",
+        "Cộng trước",
+        "Trừ sau"
+      ],
+      "requiredAdaptation": "Hai cụm căn/bình phương trước, sau đó cộng/trừ đúng thứ tự; không khóa một nhánh độc lập vô cớ.",
+      "compiledTargetPoolSnapshot": 691,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X8-root-square.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X8-root-square"
+    },
+    {
+      "courseId": "X9",
+      "title": "Căn trong ngoặc rồi nhân",
+      "sourceIds": [
+        "X9"
+      ],
+      "actualMethod": "×(+(root(n),n),n)",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "(√144 + 8) × 7",
+      "priorDraftStepTitles": [
+        "Căn trong ngoặc",
+        "Hoàn tất ngoặc",
+        "Nhân bên ngoài"
+      ],
+      "requiredAdaptation": "Căn trong ngoặc→hoàn thành ngoặc→nhân ngoài; mở trợ giúp căn tại chỗ khi cần.",
+      "compiledTargetPoolSnapshot": 768,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/X9.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#X9"
+    },
+    {
+      "courseId": "T1-times25-root",
+      "title": "Nhân 25 cộng căn lớn",
+      "sourceIds": [
+        "T1"
+      ],
+      "actualMethod": "+(×(n,n),root(n))",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "36 × 25 + √1024",
+      "priorDraftStepTitles": [
+        "Chia 4",
+        "Nhân 100",
+        "Tìm căn",
+        "Cộng hai phần"
+      ],
+      "requiredAdaptation": "Phối hợp hai phương phápnhân25vàcăn; trợ giúp con vẫn giữ đề lớn và kết quả nhánh kia.",
+      "compiledTargetPoolSnapshot": 291,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/T1-times25-root.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#T1-times25-root"
+    },
+    {
+      "courseId": "T1-square-product",
+      "title": "Bình phương lớn trừ một tích",
+      "sourceIds": [
+        "T1"
+      ],
+      "actualMethod": "−(power(n),×(n,n))",
+      "domainDraft": null,
+      "primaryLearningTypeDraft": "coordinate",
+      "interactionTemplateDraft": "Chọn cụm hợp lệ → thay tại chỗ",
+      "priorDraftExample": "34² − 12 × 13",
+      "priorDraftStepTitles": [
+        "Hai dải của bình phương",
+        "Cộng ô vuông lớn và ô góc",
+        "Nhân phần chục",
+        "Nhân phần đơn vị",
+        "Gộp tích",
+        "Lấy hiệu"
+      ],
+      "requiredAdaptation": "Bình phương và tích đều có nhiều thao tác; thu gọn từng cụm tại chỗ, không dựng một màn dày mọi bước.",
+      "compiledTargetPoolSnapshot": 477,
+      "practice": {
+        "countProposal": 10,
+        "scheduleStatus": "proposed-baseline-needs-recipe-review"
+      },
+      "assessment": {
+        "scopeStatus": "existing-normal-contract-scope-review-required",
+        "count": 20,
+        "minQualified": 18,
+        "benchmarkPolicy": "per-question-source-contract-no-fallback"
+      },
+      "readiness": "content-adaptation-required",
+      "contentApproved": false,
+      "browserVisualVerified": false,
+      "deployedNewFlow": false,
+      "sourceContentLink": "../practice-curriculum-review-2026-10-24/forms/T1-square-product.md",
+      "libraryPrototypeUrl": "http://127.0.0.1:65436/library.html#T1-square-product"
+    }
+  ],
+  "currentPrototypeReview": "../practice-library-prototype-2026-10-25/README.md",
+  "readinessInterpretation": "Original packaging gaps;83interactive draft recipes now exist, still pending human review; not production readiness."
+}

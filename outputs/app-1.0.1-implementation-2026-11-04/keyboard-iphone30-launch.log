@@ -1,0 +1,11 @@
+ERROR: The developer disk image could not be mounted on this device. (com.apple.dt.CoreDeviceError error 12040 (0x2F08))
+       DeviceIdentifier = 52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6
+       ----------------------------------------
+           Unable to retrieve DDI metadata from 52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6 while trying to enable Core Device built-in services. (com.apple.dt.CoreDeviceError error 12044 (0x2F0C))
+           DeviceIdentifier = 52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6
+       ----------------------------------------
+               Failed to read the metadata for the developer disk image mounted on this device. (com.apple.dt.CoreDeviceError error 12018 (0x2EF2))
+               DeviceIdentifier = A494B17D-1BC5-4BAE-B98C-EBD5110C28D6
+       ----------------------------------------
+                   The operation couldn’t be completed. AMDeviceRemoteCopyMountedDevicesList returned no mount information. (AMDErrorDomain error -402653180 (0xE8000004))
+                   NSLocalizedFailureReason = AMDeviceRemoteCopyMountedDevicesList returned no mount information.

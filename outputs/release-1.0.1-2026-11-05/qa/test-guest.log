@@ -1,0 +1,8 @@
+{"event":"account_request","requestId":"s3bf92e6a10b0ed42","at":1793880709775,"status":200,"outcome":"finished","totalMs":0.16,"stages":{"session":0.04,"serialize":0.03}}
+{"event":"account_request","requestId":"s3cc659f0b50b9afd","at":1793880709837,"status":200,"outcome":"finished","totalMs":0.2,"stages":{"session":0.04,"preferences":0.03,"records":0.07,"rating":0.02,"serialize":0.01}}
+{"event":"account_request","requestId":"s04c3e98a81528d12","at":1793880709839,"status":200,"outcome":"finished","totalMs":0.25,"stages":{"session":0.05,"preferences":0.03,"records":0.08,"rating":0.03,"serialize":0.01}}
+{"event":"account_request","requestId":"scb51cb9d09fd1651","at":1793880709840,"status":200,"outcome":"finished","totalMs":0.2,"stages":{"session":0.03,"preferences":0.03,"records":0.06,"rating":0.03,"serialize":0.01}}
+{"event":"account_request","requestId":"s151d969f4211391b","at":1793880709945,"status":200,"outcome":"finished","totalMs":0.23,"stages":{"session":0.05,"preferences":0.03,"records":0.07,"rating":0.03,"serialize":0.01}}
+PASS: khách → đăng ký/đăng nhập, cả ba chế độ, ván chờ mạng, chống nhận nhầm, không cộng trùng, ngoại tuyến/thách đấu, nhập 50 ms, bản cũ, hạng ngoài top 50.
+(node:56006) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

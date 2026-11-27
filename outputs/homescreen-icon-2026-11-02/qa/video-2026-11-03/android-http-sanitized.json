@@ -1,0 +1,77 @@
+{
+  "environment": "staging",
+  "requests": [
+    {
+      "timestamp": "2026-11-03T05:50:39.921165472Z",
+      "method": "GET",
+      "path": "/api/homescreen/status",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T05:50:40.096351663Z",
+      "method": "GET",
+      "path": "/homescreen-sw.js",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T05:53:12.801692920Z",
+      "method": "GET",
+      "path": "/api/homescreen/status",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T05:53:16.934453872Z",
+      "method": "GET",
+      "path": "/homescreen-sw.js",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T05:56:14.289027055Z",
+      "method": "POST",
+      "path": "/api/runs",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T05:58:08.193086714Z",
+      "method": "POST",
+      "path": "/api/runs",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T06:01:39.327345621Z",
+      "method": "GET",
+      "path": "/homescreen-sw.js",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    },
+    {
+      "timestamp": "2026-11-03T06:06:23.124410638Z",
+      "method": "GET",
+      "path": "/homescreen-sw.js",
+      "status": 200,
+      "version": [
+        "Chrome/133.0.0.0"
+      ]
+    }
+  ]
+}

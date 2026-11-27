@@ -1,0 +1,31 @@
+import math
+pools = {}
+def put(k, seq): pools[k] = sorted(set(seq))
+put('C1', ((a,'+',b) for a in range(3,10) for b in range(3,10)))
+put('C2', ((10*t+u,'+',b) for t in range(1,10) for u in range(1,8) for b in range(2,10-u)))
+put('C3', ((10*t+u,'+',b) for t in range(1,10) for u in range(2,10) for b in range(max(2,10-u),10)))
+put('C4', ((10*t+u,'−',b) for t in range(1,10) for u in range(8) for b in range(u+1,10)))
+put('C5', ((10*t+u,'+',10*v+w) for t in range(1,9) for v in range(1,10-t) for u in range(1,9) for w in range(1,10-u)))
+put('C5a', ((10*t+u,'−',10*v+w) for t in range(3,10) for v in range(1,t) for u in range(2,10) for w in range(1,u+1)))
+for k,at,bt in [('C5b',range(1,5),range(1,4)),('C6',range(1,10),range(1,10)),('C8',range(10,90),range(1,10))]:
+    put(k, ((10*t+u,'+',10*v+w) for t in at for v in bt for u in range(1,10) for w in range(1,10) if u+w>=10))
+put('C7', ((10*t+u,'−',10*v+w) for v in range(1,9) for t in range(v+1,10) for w in range(1,10) for u in range(w)))
+put('C9', ((10*t+u,'−',10*v+w) for t in range(10,90) for v in range(1,10) for w in range(1,10) for u in range(w)))
+for k,aa,bb in [('M1',range(2,6),range(2,10)),('M2',range(6,10),range(3,10))]:
+    put(k, ((x,'×',y) for a in aa for b in bb for x,y in [(a,b),(b,a)]))
+put('M3', ((10*t+u,'×',b) for b in range(2,5) for t in range(1,9//b+1) for u in range(1,9//b+1)))
+put('M4', ((n,'×',11) for n in range(12,98) if n%11))
+put('M4a', ((10*t+u,'×',b) for b in range(3,5) for t in range(1,4) for u in range(math.ceil(10/b),10)))
+put('M5', [(n,'×',25) for n in range(12,97,4)] + [(n,'×',5) for n in range(102,999,2)])
+put('M6', ((10*t+u,'×',b) for t in range(1,10) for u in range(2,10) for b in range(max(3,math.ceil(10/u)),10)))
+for k,ds in [('D1',range(2,6)),('D2',range(6,10))]:
+    put(k, ((q*d,'÷',d) for d in ds for q in range(3,10)))
+put('P1', [(10*n,'%',10) for n in range(3,100)] + [(2*n,'%',50) for n in range(10,251)])
+put('P2', [(4*n,'%',p) for p in [25,75] for n in range(5,101)] + [(5*n,'%',20) for n in range(4,81)])
+put('P3', ((den*n,'frac',f'{num}/{den}') for num,den in [(2,3),(3,4),(2,5),(3,5),(4,5)] for n in range(12,61)))
+put('S1', ((n,'²',0) for n in range(3,13)))
+put('S2', ((n*n,'√',0) for n in range(6,14)))
+put('X1', ((a,'?+L' if left else '?+R',x+a) for a in range(3,10) for x in range(2,10) for left in [True,False]))
+put('X2', [(a,'+×',f'{b},{c}') for b in range(3,10) for c in range(3,10) for a in range(5,41)] + [(a,'−×',f'{b},{c}') for b in range(3,10) for c in range(3,10) for a in range(b*c+1,b*c+41)])
+put('X3', ((a,'+?=',a+x) for a in range(11,80) for x in range(11,80)))
+put('X5', [(a,'(+)×',f'{b},{c}') for c in range(3,10) for a in range(5,41) for b in range(5,41)] + [(a,'(−)×',f'{b},{c}') for c in range(3,10) for a in range(20,61) for b in range(5,a-4)])

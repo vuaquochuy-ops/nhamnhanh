@@ -1,0 +1,292 @@
+{
+  "checkedAt": "2026-10-28T08:23:37.711079+00:00",
+  "appSource": "091a4f317e30bdd714062da5fada659e22945c46",
+  "status": "PASS",
+  "localVersion": "1.0.0",
+  "localBuild": "19",
+  "sha256": "0ad297e7726ab0e73d99013ef22dd83b5d6195fcfc5e2c6e2df2d679aedb5a06",
+  "deviceFamilies": [
+    1,
+    2
+  ],
+  "localizations": [
+    "vi",
+    "en"
+  ],
+  "ats": {
+    "NSAllowsArbitraryLoads": false,
+    "NSAllowsLocalNetworking": true
+  },
+  "fixturesAbsent": true,
+  "productionEndpointsPresent": true,
+  "practiceDomPackaged": true,
+  "codeSignature": "PASS",
+  "privacyManifests": [
+    {
+      "path": "ExpoConstants_privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "CA92.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "ExpoLocalization_privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "CA92.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "FBLPromises_Privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [],
+      "collectedData": []
+    },
+    {
+      "path": "Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_boost.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1"
+          ]
+        },
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "35F9.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_folly.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "Frameworks/ReactNativeDependencies.framework/ReactNativeDependencies_glog.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "GTMSessionFetcher_Core_Privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "CA92.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "GoogleDataTransport_Privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [],
+      "collectedData": [
+        {
+          "NSPrivacyCollectedDataType": "NSPrivacyCollectedDataTypeOtherDiagnosticData",
+          "NSPrivacyCollectedDataTypeLinked": false,
+          "NSPrivacyCollectedDataTypeTracking": false,
+          "NSPrivacyCollectedDataTypePurposes": [
+            "NSPrivacyCollectedDataTypePurposeAnalytics"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "GoogleToolboxForMac_Logger_Privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "CA92.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "GoogleToolboxForMac_Privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [],
+      "collectedData": []
+    },
+    {
+      "path": "GoogleUtilities_Privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1"
+          ]
+        },
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C56D.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "CA92.1",
+            "C56D.1"
+          ]
+        },
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1",
+            "0A2A.1"
+          ]
+        },
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "35F9.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "RNCAsyncStorage_resources.bundle/PrivacyInfo.xcprivacy",
+      "tracking": null,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "React-Core_privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1"
+          ]
+        },
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "CA92.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "React-cxxreact_privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "C617.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "React-timing_privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "35F9.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "SSZipArchive.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [
+        {
+          "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryFileTimestamp",
+          "NSPrivacyAccessedAPITypeReasons": [
+            "0A2A.1"
+          ]
+        }
+      ],
+      "collectedData": []
+    },
+    {
+      "path": "nanopb_Privacy.bundle/PrivacyInfo.xcprivacy",
+      "tracking": false,
+      "trackingDomains": [],
+      "accessedAPIs": [],
+      "collectedData": []
+    }
+  ],
+  "limitation": "Development-signed existing .app, not a new App Store IPA or device acceptance; SDK declarations are not proof of App Privacy form accuracy."
+}

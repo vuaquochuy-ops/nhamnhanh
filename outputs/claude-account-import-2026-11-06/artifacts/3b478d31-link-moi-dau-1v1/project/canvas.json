@@ -1,0 +1,110 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Guest-Joining.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "5 · Người được mời, đã có tên",
+      "w": 390,
+      "x": 470,
+      "y": 1300
+    },
+    "Guest-Name.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "4 · Người được mời, chưa có tên",
+      "w": 390,
+      "x": 0,
+      "y": 1300
+    },
+    "Guest-Room.dc.html": {
+      "h": 844,
+      "title": "6 · Vào phòng thành công",
+      "w": 390,
+      "x": 940,
+      "y": 1300
+    },
+    "Host-Joined.dc.html": {
+      "h": 844,
+      "title": "3 · Bạn đã vào phòng (chủ phòng)",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Invite-Error.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "7 · Link hết hạn hoặc phòng đầy",
+      "w": 390,
+      "x": 1410,
+      "y": 1300
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "1 · Chủ phòng chờ bạn",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "Share-Message.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "title": "2 · Lời mời gửi qua tin nhắn",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-03T09:20:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "hostTitle",
+    "guestTitle",
+    "why"
+  ],
+  "notes": {
+    "guestTitle": {
+      "kind": "title1",
+      "maxW": 1800,
+      "text": "Người bấm link",
+      "w": 240,
+      "x": 0,
+      "y": 1000
+    },
+    "hostTitle": {
+      "kind": "title1",
+      "maxW": 1330,
+      "text": "Người tạo phòng",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "why": {
+      "fill": "orange",
+      "size": 24,
+      "text": "Mục tiêu: bạn bè bấm link là vào thẳng phòng, không phải gõ 6 số.\n\nGiữ mã phòng cho người chơi cạnh nhau hoặc khi link không mở được.\n\nCùng mẫu với link mời Đua nhóm (?group=) đã có.",
+      "w": 360,
+      "x": 1410,
+      "y": 0
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Share-Message.dc.html",
+    "Host-Joined.dc.html",
+    "Guest-Name.dc.html",
+    "Guest-Joining.dc.html",
+    "Guest-Room.dc.html",
+    "Invite-Error.dc.html"
+  ],
+  "pages": [],
+  "title": "Link mời đấu 1v1"
+}

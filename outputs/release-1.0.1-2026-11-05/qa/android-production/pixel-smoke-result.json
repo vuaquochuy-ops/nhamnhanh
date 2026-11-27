@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-11-05T23:40:49.256196+07:00",
+  "device": "Pixel_8 emulator API36, read-only/no snapshot save",
+  "installedVersion": "1.0.1",
+  "installedVersionCode": 11,
+  "signedFromAAB": true,
+  "signatureMatchesEASProduction": true,
+  "zipalign16KB": true,
+  "offline": true,
+  "pageSizeBytes": 4096,
+  "home": true,
+  "rules": true,
+  "roundStarted": true,
+  "roundEndedNaturally": true,
+  "resultScreen": true,
+  "roundEnd": "Leo Thap, 3 NGU timeouts, score 0; offline pending sync shown",
+  "correctAnswerInputConfirmed": false,
+  "inputNote": "Extra coordinate input arrived after round ended; no claim of correct-answer acceptance in this artifact smoke. Full source QA remains inherited from QA_REPORT. UIAutomator XML at 04 was stale; PNG proves actual game screen.",
+  "crashLogBytes": 0,
+  "guestChangesDiscarded": true,
+  "limits": [
+    "Offline packaging smoke; no backend/API runtime QA repeated",
+    "4 KB emulator; 16 KB verification is static ELF + APK zip alignment, no 16 KB hardware runtime",
+    "No physical Android device tested in this build task"
+  ]
+}

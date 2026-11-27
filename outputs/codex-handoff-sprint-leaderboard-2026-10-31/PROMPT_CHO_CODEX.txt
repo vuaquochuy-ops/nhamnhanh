@@ -1,0 +1,10 @@
+Triển khai bảng xếp hạng Nước Rút theo bậc trong Ngôi đền não to (web) của Nhẩm Nhanh.
+
+Các đợt màn kết quả Nước Rút, hiệu ứng 67 và màn kết quả Cháy Não/Leo Tháp đã lên production. Bắt đầu từ origin/main mới nhất (fetch trước, hiện là 8647a26 hoặc mới hơn), nhánh mới.
+
+Đọc CODEX_BRIEF.md trong gói này trước. Nếu dùng workspace local, file ở:
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/codex-handoff-sprint-leaderboard-2026-10-31/CODEX_BRIEF.md
+
+Tôi đã chốt: tab Tổng (bậc cao trước, cùng bậc thì nhanh hơn trước) + tab Bậc 1–5; chỉ kỷ lục bộ đề hiện hành; chỉ tài khoản; vào đền mở ngay bậc tôi đang xếp hạng; thẻ của tôi ghi "Nhanh hơn x giây để vào Top N" theo mốc top gần nhất; giữ phần "Gần bạn"; vương miện top 1 là 👑. Prototype mẫu: index.html trong gói.
+
+Đưa lên staging trước để tôi xem. Chưa push main/deploy production khi tôi chưa ra lệnh riêng. Không đổi luật/điểm/dữ liệu người chơi.

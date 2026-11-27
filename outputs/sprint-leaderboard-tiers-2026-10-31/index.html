@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đền xếp hạng Nước Rút</title>
+<style>
+:root{--paper:#EEF2F7;--gridLine:#DCE4EE;--gridMajor:#C6D3E3;--ink:#1C2A4A;--inkSoft:#5B6B8C;--red:#D6362F;--hl:#FFE45C;--tick:#1E8C6E;--key:#fff;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);color:var(--ink);background:#E3E8EF;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit;cursor:pointer}
+/* Thanh review */
+.rv{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #d5dbe4;padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;font-size:13px}
+.rv select{padding:5px 8px;border:1px solid #c9d1dc;border-radius:8px;background:#fff}
+.rv .seg{display:inline-flex;border:1px solid #c9d1dc;border-radius:8px;overflow:hidden}
+.rv .seg button{border:0;background:#fff;padding:6px 10px}
+.rv .seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.rv .mut{color:#6b7689}
+.stage{display:flex;justify-content:center;padding:18px 12px 40px}
+.frame{width:var(--w,1100px);max-width:100%;border:1px solid #c6d0dc;border-radius:10px;overflow:hidden}
+.grid{background-color:var(--paper);background-image:linear-gradient(var(--gridMajor) 1px,transparent 1px),linear-gradient(90deg,var(--gridMajor) 1px,transparent 1px),linear-gradient(var(--gridLine) 1px,transparent 1px),linear-gradient(90deg,var(--gridLine) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.content{max-width:760px;margin:0 auto;padding:20px;display:flex;flex-direction:column;gap:14px}
+.mobile .content{padding:14px}
+
+/* Theo LeaderboardScreen.tsx */
+.top{display:flex;justify-content:space-between;font-weight:700;font-size:14px;min-height:32px;align-items:center}
+.templeHead{padding:18px;display:flex;flex-direction:column;gap:12px;border-radius:18px;background:var(--ink)}
+.eyebrow{font-size:10px;line-height:15px;font-weight:800;color:var(--hl);letter-spacing:.8px}
+.tRow{display:flex;align-items:center;gap:12px}
+.title{flex:1;font-size:44px;line-height:46px;font-weight:900;color:#fff;letter-spacing:-1.5px}
+.mobile .title{font-size:32px;line-height:36px}
+.seal{width:62px;height:62px;border-radius:31px;background:var(--hl);border:3px solid #fff;display:flex;align-items:center;justify-content:center;transform:rotate(6deg);font-size:34px}
+.tCap{font-size:14px;line-height:20px;color:var(--paper)}
+.steps{display:flex;flex-direction:column;gap:5px;align-items:center}.steps i{height:3px;background:var(--hl);display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{flex:1 1 40%;min-height:44px;border-radius:10px;background:#fff;border:1px solid var(--gridMajor);font-size:14px;font-weight:800}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.caption{color:var(--inkSoft);font-size:13px;line-height:20px}
+
+/* Mới: hàng tab bậc */
+.tiers{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.tiers::-webkit-scrollbar{display:none}
+.tier{flex:0 0 auto;min-height:40px;padding:4px 12px;border-radius:999px;border:2px solid var(--ink);background:#fff;font-weight:900;font-size:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.tier small{font-size:10px;font-weight:700;color:var(--inkSoft)}
+.tier.on{background:var(--hl)}
+.tier.mine::after{content:"bạn";font-size:9px;font-weight:900;color:var(--red);margin-top:1px}
+.tier.all{border-style:dashed}
+.mobile .tiers{overflow:visible}
+.mobile .tier{flex:1 1 0;min-width:0;padding:4px 2px;font-size:12px}
+.mobile .tier small{font-size:9px}
+
+/* Thẻ của bạn */
+.self{padding:18px;display:flex;flex-direction:column;gap:10px;border:2px solid var(--ink);border-radius:14px;background:#fff;box-shadow:4px 4px 0 var(--hl)}
+.selfHead{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.selfLabel{font-size:12px;font-weight:800}
+.stamp{font-size:12px;font-weight:700;color:var(--red);transform:rotate(-3deg)}
+.selfScore{font-size:44px;font-weight:900;line-height:1.05;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.selfScore small{font-size:16px;font-weight:600}
+.badge{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:8px;padding:0 7px;font-size:13px;font-weight:900;background:var(--hl);line-height:22px;white-space:nowrap}
+.badge.b5{background:var(--red);border-color:var(--red);color:#fff}
+.badge.b4{background:var(--ink);color:var(--hl)}
+.badge.big{font-size:20px;line-height:32px;padding:0 10px;border-width:3px;transform:rotate(-3deg)}
+.rank{font-size:15px;font-weight:800}
+.goal{font-size:14px;line-height:21px;color:var(--inkSoft)}
+.goal b{color:var(--ink)}
+.cta{min-height:48px;background:var(--hl);border-radius:10px;border:0;font-size:15px;font-weight:800;width:100%}
+
+/* Bục */
+.podHead{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:12px}
+.listTitle{font-size:18px;font-weight:800;margin-top:8px}
+.podium{display:flex;gap:8px;align-items:flex-end;padding:0 8px;margin-top:8px}
+.slot{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0}
+.crown{font-size:34px;line-height:1;filter:drop-shadow(0 2px 0 rgba(28,42,74,.25))}
+.av{height:42px;width:42px;border-radius:21px;background:var(--gridMajor);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px}
+.av.win{height:54px;width:54px;border-radius:27px;background:var(--hl);border:2px solid var(--ink)}
+.av.me{border:2px solid var(--red)}
+.pName{font-size:13px;font-weight:800;text-align:center;min-height:36px;overflow:hidden}
+.you{font-size:10px;font-weight:900;color:var(--red)}
+.pScore{font-size:18px;font-weight:900}
+.ped{width:100%;border-radius:10px 10px 0 0;background:var(--gridMajor);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:900;position:relative}
+.ped.win{background:var(--hl);border:2px solid var(--ink)}
+.base{background:var(--ink);border-radius:0 0 12px 12px;padding:10px;margin-top:-14px;color:var(--hl);font-size:9px;font-weight:800;text-align:center;letter-spacing:.6px}
+.row{display:flex;align-items:center;gap:10px;padding:12px;background:#fff;border-bottom:1px solid var(--gridMajor)}
+.row.me{background:var(--hl)}
+.row .r{font-size:14px;font-weight:800;min-width:46px}
+.person{flex:1;min-width:0}
+.person .n{font-size:16px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .s{font-size:16px;font-weight:900;display:flex;gap:8px;align-items:center}
+.gap{text-align:center;color:var(--inkSoft);font-weight:800;letter-spacing:4px;padding:4px}
+.near{font-size:13px;font-weight:800;color:var(--inkSoft);text-transform:uppercase;letter-spacing:.6px;margin-top:6px}
+.legend{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.notes{max-width:1100px;margin:0 auto 40px;padding:0 16px;font-size:14px;line-height:1.55;color:#3c475c}
+.notes li{margin:4px 0 4px 18px}
+.old{border:2px dashed var(--red);border-radius:10px;padding:10px 12px;color:var(--red);font-size:13px;line-height:19px;background:#fff}
+</style>
+</head>
+<body>
+<div class="rv">
+  <b>Prototype Ngôi đền · Nước Rút theo bậc</b>
+  <span class="seg" id="ver"><button data-v="new" aria-pressed="true">Đề xuất</button><button data-v="old" aria-pressed="false">Hiện tại</button></span>
+  <span class="seg" id="lay"><button data-v="desk" aria-pressed="true">Máy tính</button><button data-v="mob" aria-pressed="false">Điện thoại</button></span>
+  <label>Người xem <select id="who">
+    <option value="b1">Bậc 1 · giữa bảng</option>
+    <option value="b3">Bậc 3 · vừa lên</option>
+    <option value="b5">Bậc 5 · top</option>
+    <option value="guest">Khách chưa đăng nhập</option>
+  </select></label>
+  <span class="mut">Số người theo snapshot 31/10 (2.526/312/131/66/20); tên, thời gian là giả lập</span>
+</div>
+<div class="stage"><div class="frame grid" id="frame"><div class="content" id="app"></div></div></div>
+<div class="notes"><ul>
+  <li><b>Tab Tổng</b>: bậc cao xếp trước, cùng bậc thì thời gian ở bậc đó nhanh hơn xếp trước. Huy hiệu bậc đứng trước thời gian để không nhìn nhầm “0:58 xếp trên 0:41”.</li>
+  <li><b>Tab Bậc 1–5</b>: chỉ so thời gian giữa người cùng bậc (cùng bộ đề) — khớp câu vị trí ở màn kết quả. Mặc định mở bậc hiện tại của người xem (chip có chữ “bạn”).</li>
+  <li><b>Gần bạn</b>: luôn hiện 2 người ngay trên và ngay dưới bạn, kể cả khi bạn ngoài top — đối thủ trong tầm với.</li>
+  <li>Chỉ tính kỷ lục ở bộ đề hiện hành (v3), mỗi người một kỷ lục mỗi bậc. Tab Tổng dùng bậc cao nhất đã có thời gian.</li>
+  <li>Prototype mô phỏng; không đọc dữ liệu thật.</li>
+</ul></div>
+
+<script>
+/* ---------- Dữ liệu giả lập ---------- */
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647;};
+const gauss=()=>{let u=0,v=0;while(!u)u=rnd();while(!v)v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);};
+const FIRST=['Minh','Huy','Linh','An','Bảo','Chi','Duy','Giang','Hà','Khoa','Lan','Mai','Nam','Phúc','Quân','Sơn','Trang','Tú','Vy','Yến','Đạt','Hiếu','Long','Ngọc','Phương','Thảo','Tùng','Uyên','Việt','Xuân'];
+const TAIL=['','99','2k9','pro','.vn','_nhanh','x','07','_bé','nè','_lì','10a1','_hsg','tv','.zz'];
+const name=()=>FIRST[Math.floor(rnd()*FIRST.length)]+TAIL[Math.floor(rnd()*TAIL.length)];
+const COUNTS={1:2526,2:312,3:131,4:66,5:20};
+const MEAN={1:68,2:58,3:61,4:63,5:61},SD={1:.22,2:.15,3:.14,4:.14,5:.13},FLOOR={1:31,2:38,3:42,4:44,5:46};
+const players=[];
+for(const t of [1,2,3,4,5])for(let k=0;k<COUNTS[t];k++){const s=Math.max(FLOOR[t],MEAN[t]*Math.exp(SD[t]*gauss()));players.push({id:`p${t}-${k}`,name:name(),user:'u'+Math.floor(rnd()*99999),tier:t,ms:Math.round(s*1000),plays:3+Math.floor(rnd()*60)});}
+/* Người xem */
+const ME={
+  b1:{tier:1,ms:74300,plays:6},
+  b3:{tier:3,ms:61850,plays:41},
+  b5:{tier:5,ms:47120,plays:212},
+};
+const sortTier=t=>players.filter(p=>p.tier===t).sort((a,b)=>a.ms-b.ms);
+const sortAll=()=>[...players].sort((a,b)=>b.tier-a.tier||a.ms-b.ms);
+const fmt=ms=>{const cs=Math.floor(ms/10),m=Math.floor(cs/6000),s=Math.floor(cs%6000/100),c=cs%100;return `${m}:${String(s).padStart(2,'0')}.${String(c).padStart(2,'0')}`};
+const nf=n=>n.toLocaleString('vi-VN');
+const badge=(t,big)=>`<span class="badge b${t}${big?' big':''}">B${t}</span>`;
+
+let state={ver:'new',lay:'desk',who:'b1',tab:null};
+function boardFor(tab,me){
+  let list=tab==='all'?sortAll():sortTier(tab);
+  if(me){const mine={id:'me',name:'Bạn (Huy)',user:'huy',tier:me.tier,ms:me.ms,plays:me.plays,me:true};
+    if(tab==='all'||tab===me.tier){list=[...list,mine].sort(tab==='all'?(a,b)=>b.tier-a.tier||a.ms-b.ms:(a,b)=>a.ms-b.ms);}}
+  return list.map((p,i)=>({...p,rank:i+1}));
+}
+function row(p,tab){return `<div class="row${p.me?' me':''}"><span class="r num">#${nf(p.rank)}</span><div class="person"><div class="n">${p.name}${p.me?' · bạn':''}</div><div class="caption">@${p.user} · ${p.plays} ván</div></div><span class="s num">${tab==='all'?badge(p.tier):''}${fmt(p.ms)}</span></div>`;}
+
+function render(){
+  const app=document.getElementById('app');
+  const me=ME[state.who]||null;
+  const old=state.ver==='old';
+  const tab=old?1:(state.tab??(me?me.tier:1));
+  const list=boardFor(tab,me);
+  const mine=list.find(p=>p.me);
+  const total=list.length;
+  /* Thẻ của bạn */
+  let selfHTML;
+  if(!me){selfHTML=`<div class="self"><div class="selfHead"><span class="selfLabel">KỶ LỤC NÃO TO CỦA BẠN</span></div><div style="font-size:22px;font-weight:800">2 ván khách đã giữ</div><div class="goal">Đăng ký hoặc đăng nhập để chuyển các ván khách đã chơi vào tài khoản và có tên trên đền.</div><button class="cta">Đăng ký / đăng nhập →</button></div>`;}
+  else if(old&&me.tier>1){selfHTML=`<div class="self"><div class="selfHead"><span class="selfLabel">BỘ NÃO CỦA BẠN</span><span class="stamp">✓ Đã lưu</span></div><div class="selfScore num">1:02.10 <small>thời gian</small></div><div class="rank">Hạng #— · kỷ lục Bậc 1 cũ</div><div class="old">Bạn đang ở Bậc ${me.tier} nhưng bảng chỉ xếp Bậc 1. Kỷ lục ${fmt(me.ms)} ở Bậc ${me.tier} không hiện ở đây.</div><button class="cta">Thử phá kỷ lục →</button></div>`;}
+  else{
+    let goal='',rankLine='';
+    const sec=ms=>((ms)/1000).toFixed(2).replace('.',',');
+    /* Mục tiêu: mốc top gần nhất phía trên (Top 3000/2000/1500/1000/500/200/100/50/20/10/3/#1) — bao nhiêu giây để vào */
+    const topGoal=()=>{
+      if(mine.rank===1)return tab==='all'?'Bạn đang đứng đầu đền. Giữ ngôi đi!':`Bạn đang đứng đầu Bậc ${tab}. Giữ ngôi đi!`;
+      const B=[1,3,10,20,50,100,200,500,1000,1500,2000,3000].filter(b=>b<mine.rank).pop();
+      const target=list[B-1];
+      const label=B===1?'lên <b>#1</b>':`vào <b>Top ${B}</b>`;
+      if(tab==='all'&&target.tier!==me.tier){const landing=list.filter(p=>p.tier>=me.tier+1).length+1;return `Lên <b>Bậc ${me.tier+1}</b> là nhảy lên khoảng <b>hạng #${nf(landing)}</b> (vượt ${nf(mine.rank-landing)} người).`;}
+      return `Nhanh hơn <b>${sec(mine.ms-target.ms+10)} giây</b> để ${label}.`;
+    };
+    if(tab==='all'){
+      rankLine=`Hạng #${nf(mine.rank)} / ${nf(total)} · Tổng`;
+      goal=topGoal();
+    }else if(tab===me.tier||old){
+      rankLine=`Hạng #${nf(mine.rank)} / ${nf(total)} · Bậc ${tab}`;
+      goal=topGoal();
+    }else{
+      rankLine=tab>me.tier?`Bạn chưa tới Bậc ${tab}`:`Bạn đã qua Bậc ${tab}`;
+      goal=tab>me.tier?`Đạt chuẩn ở Bậc ${me.tier} để mở Bậc ${me.tier+1}. Đây là ${nf(total)} bộ não đang chờ bạn.`:`Kỷ lục cũ của bạn ở Bậc ${tab} vẫn được giữ trong hồ sơ.`;
+    }
+    const showMe=tab==='all'||tab===me.tier||old;
+    selfHTML=`<div class="self"><div class="selfHead"><span class="selfLabel">BỘ NÃO CỦA BẠN · ĐANG XẾP HẠNG Ở BẬC ${me.tier}</span><span class="stamp">✓ Đã lưu</span></div>
+      <div class="selfScore num">${badge(me.tier,true)} ${showMe?fmt(me.ms):fmt(me.ms)} <small>Bậc ${me.tier}</small></div>
+      <div class="rank">${rankLine}</div><div class="goal">${goal}</div><button class="cta">Thử phá kỷ lục →</button></div>`;
+  }
+  /* Tab bậc */
+  const tierTabs=old?'':`<div class="tiers" role="tablist">${['all',1,2,3,4,5].map(t=>{const c=t==='all'?players.length+(me?1:0):COUNTS[t]+(me&&me.tier===t?1:0);return `<button class="tier${t==='all'?' all':''}${tab===t?' on':''}${me&&me.tier===t?' mine':''}" data-t="${t}" role="tab" aria-selected="${tab===t}">${t==='all'?'Tổng':'Bậc '+t}<small class="num">${nf(c)}</small></button>`}).join('')}</div>`;
+  const cap=old?`20 câu · Thời gian càng thấp càng tốt, gồm phạt · ${nf(total)} bộ não`
+    :tab==='all'?`Bậc cao xếp trước · cùng bậc thì nhanh hơn xếp trước · ${nf(total)} bộ não`
+    :`20 câu Bậc ${tab} · thời gian càng thấp càng tốt, gồm phạt · ${nf(total)} bộ não`;
+  /* Bục + danh sách */
+  const top=list.slice(0,3);
+  const pod=[1,0,2].map(i=>{const p=top[i];const first=i===0;return `<div class="slot">${first&&p?'<div class="crown">👑</div>':''}<div class="av${first?' win':''}${p&&p.me?' me':''}">${p?p.name.slice(0,2).toUpperCase():'🧠'}</div><div class="pName">${p?p.name:'Chờ cao thủ'}</div>${p&&p.me?'<div class="you">BẠN ĐÓ!</div>':''}<div class="pScore num">${p?fmt(p.ms):'—'}</div>${p&&!old&&tab==='all'?badge(p.tier):'<div class="caption" style="font-size:11px">thời gian</div>'}<div class="ped num${first?' win':''}" style="height:${first?108:i===1?80:58}px">#${p?p.rank:i+1}</div></div>`}).join('');
+  let rows=list.slice(3,12).map(p=>row(p,old?1:tab)).join('');
+  if(mine&&mine.rank>12){
+    rows+=`<div class="gap">⋯</div><div class="near">Gần bạn</div>`+list.slice(Math.max(12,mine.rank-3),mine.rank+2).map(p=>row(p,old?1:tab)).join('');
+  }else if(list.length>12)rows+=`<div class="gap">⋯</div>`;
+  app.innerHTML=`
+    <div class="top"><span>← Chơi game</span><span>↻ Làm mới</span></div>
+    <div class="templeHead"><div class="eyebrow">✦ NHẨM NHANH · NƠI NÃO TO ĐƯỢC GỌI TÊN ✦</div>
+      <div class="tRow"><div class="title">Ngôi đền não to</div><div class="seal">🧠</div></div>
+      <div class="tCap">Nhẩm có số má. Kỷ lục có chỗ đứng.</div><div class="steps"><i style="width:100%"></i><i style="width:90%"></i></div></div>
+    <div class="tabs"><button class="tab">Cháy Não</button><button class="tab on">Nước Rút</button><button class="tab">Leo Tới Nóc</button><button class="tab">NQ</button></div>
+    ${tierTabs}
+    <div class="caption">${cap}</div>
+    ${selfHTML}
+    ${old?'<div class="caption">Phiên bản: Tất cả +</div>':''}
+    <div class="podHead"><div class="listTitle">Những bộ não trên đỉnh</div><div class="caption">✦ ${old?'Nước Rút':tab==='all'?'Nước Rút · Tổng':'Nước Rút · Bậc '+tab} ✦</div></div>
+    <div class="podium">${pod}</div><div class="base">NGÔI ĐỀN NÃO TO · KỶ LỤC ĐƯỢC GIỮ LẠI</div>
+    <div class="listTitle">Những bộ não đáng gờm</div>
+    <div>${rows}</div>`;
+  app.querySelectorAll('.tier').forEach(b=>b.onclick=()=>{state.tab=b.dataset.t==='all'?'all':Number(b.dataset.t);render();});
+}
+function seg(id,key){document.getElementById(id).onclick=e=>{const v=e.target.dataset.v;if(!v)return;state[key]=v;document.querySelectorAll('#'+id+' button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));if(key==='lay'){const f=document.getElementById('frame');f.style.setProperty('--w',v==='mob'?'390px':'1100px');f.classList.toggle('mobile',v==='mob');}render();};}
+seg('ver','ver');seg('lay','lay');
+document.getElementById('who').onchange=e=>{state.who=e.target.value;state.tab=null;render();};
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,3692 @@
+[
+  {
+    "id": "C1",
+    "title": "Cộng trong 20",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "3 + 3",
+      "a": 6
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Cộng hai số một chữ số",
+        "example": {
+          "q": "3 + 3",
+          "a": 6
+        },
+        "method": "Bù cho đủ 10, rồi cộng phần còn lại.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-C1-20261023",
+      "version": "2026-10-23-C1-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/C1",
+      "rawBenchmarkMs": 801.25,
+      "targetMs": 810,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c1-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 125,
+      "correctQuestions": 293
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-C1-20261023",
+        "version": "2026-10-23-C1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C1",
+        "rawBenchmarkMs": 801.25,
+        "targetMs": 810,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 293
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C1-20261023",
+        "version": "2026-10-23-C1-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C1",
+        "rawBenchmarkMs": 750.0,
+        "targetMs": 750,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 116
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C1-20261023",
+        "version": "2026-10-23-C1-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C1",
+        "rawBenchmarkMs": 844,
+        "targetMs": 850,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 56
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-C1-20261023",
+        "version": "2026-10-23-C1-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C1",
+        "rawBenchmarkMs": 599.25,
+        "targetMs": 600,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-C1-20261023",
+        "version": "2026-10-23-C1-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/C1",
+        "rawBenchmarkMs": 734,
+        "targetMs": 740,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C2",
+    "title": "Cộng thêm số nhỏ",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "11 + 2",
+      "a": 13
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Giữ chục, cộng đơn vị",
+        "example": {
+          "q": "11 + 2",
+          "a": 13
+        },
+        "method": "Giữ hàng chục, cộng thêm phần đơn vị.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-C2-20261023",
+      "version": "2026-10-23-C2-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/C2",
+      "rawBenchmarkMs": 1292,
+      "targetMs": 1300,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c2-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 93,
+      "correctQuestions": 132
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-C2-20261023",
+        "version": "2026-10-23-C2-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C2",
+        "rawBenchmarkMs": 1292,
+        "targetMs": 1300,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 93,
+        "correctQuestions": 132
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C2-20261023",
+        "version": "2026-10-23-C2-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C2",
+        "rawBenchmarkMs": 1367,
+        "targetMs": 1370,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 43,
+        "correctQuestions": 62
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C2-20261023",
+        "version": "2026-10-23-C2-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C2",
+        "rawBenchmarkMs": 1370,
+        "targetMs": 1370,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 21,
+        "correctQuestions": 27
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C3",
+    "title": "Cộng qua hàng chục",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "12 + 8",
+      "a": 20
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Kết quả dưới 100",
+        "example": {
+          "q": "12 + 8",
+          "a": 20
+        },
+        "method": "Cộng cho tròn chục, rồi cộng phần còn lại.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Kết quả từ 100",
+        "example": {
+          "q": "92 + 8",
+          "a": 100
+        },
+        "method": "Cộng cho tròn chục, rồi cộng phần còn lại.",
+        "types": [
+          "B1",
+          "B2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-C3-20261023",
+      "version": "2026-10-23-C3-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/C3",
+      "rawBenchmarkMs": 1768.75,
+      "targetMs": 1770,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c3-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 125,
+      "correctQuestions": 598
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-C3-20261023",
+        "version": "2026-10-23-C3-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C3",
+        "rawBenchmarkMs": 1768.75,
+        "targetMs": 1770,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 598
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C3-20261023",
+        "version": "2026-10-23-C3-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C3",
+        "rawBenchmarkMs": 1572.375,
+        "targetMs": 1580,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 133
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C3-20261023",
+        "version": "2026-10-23-C3-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C3",
+        "rawBenchmarkMs": 1754.75,
+        "targetMs": 1760,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 26,
+        "correctQuestions": 58
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-C3-20261023",
+        "version": "2026-10-23-C3-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C3",
+        "rawBenchmarkMs": 1411.0,
+        "targetMs": 1420,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 19
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C4",
+    "title": "Trừ qua hàng chục",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "21 − 2",
+      "a": 19
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Bớt qua một chục",
+        "example": {
+          "q": "21 − 2",
+          "a": 19
+        },
+        "method": "Bớt cho tròn chục, rồi bớt phần còn lại.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-C4-20261023",
+      "version": "2026-10-23-C4-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/C4",
+      "rawBenchmarkMs": 2113,
+      "targetMs": 2120,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c4-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 83,
+      "correctQuestions": 120
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-C4-20261023",
+        "version": "2026-10-23-C4-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C4",
+        "rawBenchmarkMs": 2113,
+        "targetMs": 2120,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c4-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 83,
+        "correctQuestions": 120
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C4-20261023",
+        "version": "2026-10-23-C4-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C4",
+        "rawBenchmarkMs": 1898.0,
+        "targetMs": 1900,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c4-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 28,
+        "correctQuestions": 38
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C5",
+    "title": "Cộng hai số không nhớ",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "11 + 11",
+      "a": 22
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Cộng chục và đơn vị",
+        "example": {
+          "q": "11 + 11",
+          "a": 22
+        },
+        "method": "Cộng hàng chục trước, rồi cộng đơn vị.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-C5-20261023",
+      "version": "2026-10-23-C5-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/C5",
+      "rawBenchmarkMs": 1999.25,
+      "targetMs": 2000,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c5-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 125,
+      "correctQuestions": 649
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-C5-20261023",
+        "version": "2026-10-23-C5-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C5",
+        "rawBenchmarkMs": 1999.25,
+        "targetMs": 2000,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 649
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C5-20261023",
+        "version": "2026-10-23-C5-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C5",
+        "rawBenchmarkMs": 2044.8333333333333,
+        "targetMs": 2050,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 176
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C5-20261023",
+        "version": "2026-10-23-C5-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C5",
+        "rawBenchmarkMs": 2001.75,
+        "targetMs": 2010,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 23,
+        "correctQuestions": 84
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-C5-20261023",
+        "version": "2026-10-23-C5-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C5",
+        "rawBenchmarkMs": 2022.3333333333333,
+        "targetMs": 2030,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 7,
+        "correctQuestions": 19
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C5a",
+    "title": "Trừ hai số không mượn",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "32 − 11",
+      "a": 21
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Trừ chục và đơn vị",
+        "example": {
+          "q": "32 − 11",
+          "a": 21
+        },
+        "method": "Trừ hàng chục trước, rồi trừ đơn vị.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-C5a-20261023",
+      "version": "2026-10-23-C5a-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/C5a",
+      "rawBenchmarkMs": 2056.107142857143,
+      "targetMs": 2060,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c5a-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 118,
+      "correctQuestions": 392
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-C5a-20261023",
+        "version": "2026-10-23-C5a-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C5a",
+        "rawBenchmarkMs": 2056.107142857143,
+        "targetMs": 2060,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 118,
+        "correctQuestions": 392
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C5a-20261023",
+        "version": "2026-10-23-C5a-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C5a",
+        "rawBenchmarkMs": 2183.333333333333,
+        "targetMs": 2190,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 54,
+        "correctQuestions": 153
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C5a-20261023",
+        "version": "2026-10-23-C5a-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C5a",
+        "rawBenchmarkMs": 2231.25,
+        "targetMs": 2240,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 20,
+        "correctQuestions": 45
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-C5a-20261023",
+        "version": "2026-10-23-C5a-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C5a",
+        "rawBenchmarkMs": 2594,
+        "targetMs": 2600,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c5a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 7,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C5b",
+    "title": "Cộng hai số nhỏ có nhớ",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "11 + 19",
+      "a": 30
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Cộng có nhớ",
+        "example": {
+          "q": "11 + 19",
+          "a": 30
+        },
+        "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-C5b-20261023",
+      "version": "2026-10-23-C5b-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/C5b",
+      "rawBenchmarkMs": 2493,
+      "targetMs": 2500,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c5b-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 73,
+      "correctQuestions": 181
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-C5b-20261023",
+        "version": "2026-10-23-C5b-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/C5b",
+        "rawBenchmarkMs": 2493,
+        "targetMs": 2500,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5b-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 73,
+        "correctQuestions": 181
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C5b-20261023",
+        "version": "2026-10-23-C5b-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C5b",
+        "rawBenchmarkMs": 2480,
+        "targetMs": 2480,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c5b-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 45,
+        "correctQuestions": 64
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C5b-20261023",
+        "version": "2026-10-23-C5b-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C5b",
+        "rawBenchmarkMs": 2547.75,
+        "targetMs": 2550,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c5b-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 15,
+        "correctQuestions": 38
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C6",
+    "title": "Cộng hai số có nhớ",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "11 + 19",
+      "a": 30
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Kết quả dưới 100",
+        "example": {
+          "q": "11 + 19",
+          "a": 30
+        },
+        "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Kết quả từ 100",
+        "example": {
+          "q": "11 + 89",
+          "a": 100
+        },
+        "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+        "types": [
+          "B1",
+          "B2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 2,
+      "id": "sprint-tier2-C6-20261023",
+      "version": "2026-10-23-C6-tier2-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier2/C6",
+      "rawBenchmarkMs": 2917.583333333333,
+      "targetMs": 2920,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c6-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 56,
+      "correctQuestions": 336
+    },
+    "benchmarks": [
+      {
+        "tier": 2,
+        "id": "sprint-tier2-C6-20261023",
+        "version": "2026-10-23-C6-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/C6",
+        "rawBenchmarkMs": 2917.583333333333,
+        "targetMs": 2920,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 336
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C6-20261023",
+        "version": "2026-10-23-C6-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C6",
+        "rawBenchmarkMs": 2626.75,
+        "targetMs": 2630,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 108
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-C6-20261023",
+        "version": "2026-10-23-C6-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C6",
+        "rawBenchmarkMs": 2255.5,
+        "targetMs": 2260,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-C6-20261023",
+        "version": "2026-10-23-C6-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/C6",
+        "rawBenchmarkMs": 2040.5,
+        "targetMs": 2050,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C7",
+    "title": "Trừ hai số có mượn",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "31 − 12",
+      "a": 19
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Trừ có mượn",
+        "example": {
+          "q": "31 − 12",
+          "a": 19
+        },
+        "method": "Trừ phần chục, rồi bớt phần đơn vị.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 3,
+      "id": "sprint-tier3-C7-20261023",
+      "version": "2026-10-23-C7-tier3-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier3/C7",
+      "rawBenchmarkMs": 2628,
+      "targetMs": 2630,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "c7-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 27,
+      "correctQuestions": 54
+    },
+    "benchmarks": [
+      {
+        "tier": 3,
+        "id": "sprint-tier3-C7-20261023",
+        "version": "2026-10-23-C7-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/C7",
+        "rawBenchmarkMs": 2628,
+        "targetMs": 2630,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "c7-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 54
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-C7-20261023",
+        "version": "2026-10-23-C7-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C7",
+        "rawBenchmarkMs": 2141.5,
+        "targetMs": 2150,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c7-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-C7-20261023",
+        "version": "2026-10-23-C7-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/C7",
+        "rawBenchmarkMs": 1790,
+        "targetMs": 1790,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c7-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C8",
+    "title": "Cộng qua hàng trăm",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "101 + 19",
+      "a": 120
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Cộng chưa qua trăm",
+        "example": {
+          "q": "101 + 19",
+          "a": 120
+        },
+        "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Cộng qua trăm",
+        "example": {
+          "q": "268 + 57",
+          "a": 325
+        },
+        "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+        "types": [
+          "B1",
+          "B2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 4,
+      "id": "sprint-tier4-C8",
+      "version": "2026-10-21-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier4/C8",
+      "rawBenchmarkMs": 3667.25,
+      "targetMs": 3670,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": true,
+      "blueprint": "c8-1-2-1-4-v1",
+      "source": "sprint-benchmark-validation-2026-10-21.json",
+      "sourceHash": "e3be3360790ae963c4403dbc42fba9c7ed6b2abaf7aebf54471f5955ff38e3a9",
+      "snapshotAt": "2026-10-21T00:46:18+07:00",
+      "profiles": 9,
+      "correctQuestions": 36
+    },
+    "benchmarks": [
+      {
+        "tier": 4,
+        "id": "sprint-tier4-C8",
+        "version": "2026-10-21-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/C8",
+        "rawBenchmarkMs": 3667.25,
+        "targetMs": 3670,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c8-1-2-1-4-v1",
+        "source": "sprint-benchmark-validation-2026-10-21.json",
+        "sourceHash": "e3be3360790ae963c4403dbc42fba9c7ed6b2abaf7aebf54471f5955ff38e3a9",
+        "snapshotAt": "2026-10-21T00:46:18+07:00",
+        "profiles": 9,
+        "correctQuestions": 36
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-C8-20261023",
+        "version": "2026-10-23-C8-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/C8",
+        "rawBenchmarkMs": 2947.5,
+        "targetMs": 2950,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c8-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "C9",
+    "title": "Trừ qua hàng trăm",
+    "group": "Cộng & trừ",
+    "example": {
+      "q": "121 − 12",
+      "a": 109
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Trừ chưa qua trăm",
+        "example": {
+          "q": "121 − 12",
+          "a": 109
+        },
+        "method": "Trừ phần chục trước, rồi trừ phần đơn vị.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Trừ qua trăm",
+        "example": {
+          "q": "100 − 11",
+          "a": 89
+        },
+        "method": "Trừ phần chục trước, rồi trừ phần đơn vị.",
+        "types": [
+          "B1",
+          "B2",
+          "B3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 5,
+      "id": "sprint-tier5-C9-20261023",
+      "version": "2026-10-23-C9-tier5-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier5/C9",
+      "rawBenchmarkMs": 3897.5,
+      "targetMs": 3900,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": true,
+      "blueprint": "c9-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 5,
+      "correctQuestions": 20
+    },
+    "benchmarks": [
+      {
+        "tier": 5,
+        "id": "sprint-tier5-C9-20261023",
+        "version": "2026-10-23-C9-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/C9",
+        "rawBenchmarkMs": 3897.5,
+        "targetMs": 3900,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "c9-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 20
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "B3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "M1",
+    "title": "Bảng nhân 2–5",
+    "group": "Nhân",
+    "example": {
+      "q": "2 × 2",
+      "a": 4
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Nhân với 2, 3, 4, 5",
+        "example": {
+          "q": "2 × 2",
+          "a": 4
+        },
+        "method": "Nhân 2 là gấp đôi; nhân 3 là gấp đôi rồi cộng thêm; nhân 4 là gấp đôi hai lần; nhân 5 là lấy nửa của nhân 10.",
+        "types": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-M1-20261023",
+      "version": "2026-10-23-M1-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/M1",
+      "rawBenchmarkMs": 813.5,
+      "targetMs": 820,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "m1-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 125,
+      "correctQuestions": 293
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-M1-20261023",
+        "version": "2026-10-23-M1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M1",
+        "rawBenchmarkMs": 813.5,
+        "targetMs": 820,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 293
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-M1-20261023",
+        "version": "2026-10-23-M1-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/M1",
+        "rawBenchmarkMs": 734.75,
+        "targetMs": 740,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 114
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-M1-20261023",
+        "version": "2026-10-23-M1-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/M1",
+        "rawBenchmarkMs": 685,
+        "targetMs": 690,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 58
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-M1-20261023",
+        "version": "2026-10-23-M1-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/M1",
+        "rawBenchmarkMs": 679.0,
+        "targetMs": 680,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-M1-20261023",
+        "version": "2026-10-23-M1-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/M1",
+        "rawBenchmarkMs": 477,
+        "targetMs": 480,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "M2",
+    "title": "Bảng nhân 6–9",
+    "group": "Nhân",
+    "example": {
+      "q": "3 × 6",
+      "a": 18
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Nhân với 6, 7, 8, 9",
+        "example": {
+          "q": "3 × 6",
+          "a": 18
+        },
+        "method": "Nhân 6 là nhân 5 rồi cộng thêm; nhân 7 là nhân 5 cộng nhân 2; nhân 8 là gấp đôi ba lần; nhân 9 là nhân 10 rồi bớt đi một lần.",
+        "types": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-M2-20261023",
+      "version": "2026-10-23-M2-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/M2",
+      "rawBenchmarkMs": 1297.5,
+      "targetMs": 1300,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "m2-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 125,
+      "correctQuestions": 314
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-M2-20261023",
+        "version": "2026-10-23-M2-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M2",
+        "rawBenchmarkMs": 1297.5,
+        "targetMs": 1300,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 314
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-M2-20261023",
+        "version": "2026-10-23-M2-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/M2",
+        "rawBenchmarkMs": 1221.5,
+        "targetMs": 1230,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 128
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-M2-20261023",
+        "version": "2026-10-23-M2-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/M2",
+        "rawBenchmarkMs": 1173.5,
+        "targetMs": 1180,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 64
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "M3",
+    "title": "Nhân hai chữ số không nhớ",
+    "group": "Nhân",
+    "example": {
+      "q": "11 × 2",
+      "a": 22
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Nhân với 2, 3, 4",
+        "example": {
+          "q": "11 × 2",
+          "a": 22
+        },
+        "method": "Nhân phần chục và phần đơn vị, rồi cộng hai kết quả đúng giá trị hàng.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-M3-20261023",
+      "version": "2026-10-23-M3-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/M3",
+      "rawBenchmarkMs": 1491,
+      "targetMs": 1500,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "m3-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 125,
+      "correctQuestions": 636
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-M3-20261023",
+        "version": "2026-10-23-M3-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M3",
+        "rawBenchmarkMs": 1491,
+        "targetMs": 1500,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 125,
+        "correctQuestions": 636
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-M3-20261023",
+        "version": "2026-10-23-M3-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/M3",
+        "rawBenchmarkMs": 1406.0,
+        "targetMs": 1410,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 181
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-M3-20261023",
+        "version": "2026-10-23-M3-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/M3",
+        "rawBenchmarkMs": 1347.25,
+        "targetMs": 1350,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 19,
+        "correctQuestions": 60
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-M3-20261023",
+        "version": "2026-10-23-M3-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/M3",
+        "rawBenchmarkMs": 1053.5,
+        "targetMs": 1060,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 9,
+        "correctQuestions": 30
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "M4",
+    "title": "Nhân 11",
+    "group": "Nhân",
+    "example": {
+      "q": "23 × 11",
+      "a": 253
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Nhân 11 không nhớ",
+        "example": {
+          "q": "23 × 11",
+          "a": 253
+        },
+        "method": "Nhân với 10, rồi cộng thêm chính số đó.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Nhân 11 có nhớ",
+        "example": {
+          "q": "19 × 11",
+          "a": 209
+        },
+        "method": "Nhân với 10, rồi cộng thêm chính số đó.",
+        "types": [
+          "B1",
+          "B2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-M4-20261023",
+      "version": "2026-10-23-M4-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/M4",
+      "rawBenchmarkMs": 2632.5,
+      "targetMs": 2640,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "m4-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 112,
+      "correctQuestions": 360
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-M4-20261023",
+        "version": "2026-10-23-M4-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M4",
+        "rawBenchmarkMs": 2632.5,
+        "targetMs": 2640,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m4-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 112,
+        "correctQuestions": 360
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-M4-20261023",
+        "version": "2026-10-23-M4-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/M4",
+        "rawBenchmarkMs": 2469.25,
+        "targetMs": 2470,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m4-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 55,
+        "correctQuestions": 141
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-M4-20261023",
+        "version": "2026-10-23-M4-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/M4",
+        "rawBenchmarkMs": 2415,
+        "targetMs": 2420,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m4-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 21,
+        "correctQuestions": 38
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "M4a",
+    "title": "Nhân số nhỏ với 3 hoặc 4",
+    "group": "Nhân",
+    "example": {
+      "q": "14 × 3",
+      "a": 42
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Nhân với 3 hoặc 4",
+        "example": {
+          "q": "14 × 3",
+          "a": 42
+        },
+        "method": "Tách hàng chục và đơn vị để nhân.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-M4a-20261023",
+      "version": "2026-10-23-M4a-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/M4a",
+      "rawBenchmarkMs": 2933.5,
+      "targetMs": 2940,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "m4a-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 73,
+      "correctQuestions": 176
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-M4a-20261023",
+        "version": "2026-10-23-M4a-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/M4a",
+        "rawBenchmarkMs": 2933.5,
+        "targetMs": 2940,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m4a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 73,
+        "correctQuestions": 176
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-M4a-20261023",
+        "version": "2026-10-23-M4a-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/M4a",
+        "rawBenchmarkMs": 2639.25,
+        "targetMs": 2640,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m4a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 42,
+        "correctQuestions": 60
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-M4a-20261023",
+        "version": "2026-10-23-M4a-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/M4a",
+        "rawBenchmarkMs": 2641.5,
+        "targetMs": 2650,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m4a-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 9,
+        "correctQuestions": 21
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "M5",
+    "title": "Nhân 25 và nhân 5",
+    "group": "Nhân",
+    "example": {
+      "q": "40 × 25",
+      "a": 1000
+    },
+    "stages": [
+      {
+        "id": "25-A",
+        "title": "Nhân 25 thuận tính",
+        "example": {
+          "q": "40 × 25",
+          "a": 1000
+        },
+        "method": "Chia đôi hai lần rồi nhân 100.",
+        "types": [
+          "25-A1",
+          "25-A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "25-B",
+        "title": "Nhân 25 với số còn lại",
+        "example": {
+          "q": "44 × 25",
+          "a": 1100
+        },
+        "method": "Chia đôi hai lần rồi nhân 100.",
+        "types": [
+          "25-B1",
+          "25-B2",
+          "25-B3"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "5-A",
+        "title": "Nhân 5 thuận tính",
+        "example": {
+          "q": "200 × 5",
+          "a": 1000
+        },
+        "method": "Chia đôi rồi nhân 10.",
+        "types": [
+          "5-A1"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "5-B",
+        "title": "Nhân 5 với số còn lại",
+        "example": {
+          "q": "102 × 5",
+          "a": 510
+        },
+        "method": "Chia đôi rồi nhân 10.",
+        "types": [
+          "5-B1",
+          "5-B2",
+          "5-B3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 4,
+      "id": "sprint-tier4-M5-20261023",
+      "version": "2026-10-23-M5-tier4-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier4/M5",
+      "rawBenchmarkMs": 3513.25,
+      "targetMs": 3520,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": true,
+      "blueprint": "m5-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 10,
+      "correctQuestions": 20
+    },
+    "benchmarks": [
+      {
+        "tier": 4,
+        "id": "sprint-tier4-M5-20261023",
+        "version": "2026-10-23-M5-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/M5",
+        "rawBenchmarkMs": 3513.25,
+        "targetMs": 3520,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-M5-20261023",
+        "version": "2026-10-23-M5-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/M5",
+        "rawBenchmarkMs": 2314,
+        "targetMs": 2320,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "25-A1"
+      ],
+      [
+        "25-A2"
+      ],
+      [
+        "25-B1",
+        "25-B2"
+      ],
+      [
+        "25-B3"
+      ],
+      [
+        "5-A1"
+      ],
+      [
+        "5-B1"
+      ],
+      [
+        "5-B2"
+      ],
+      [
+        "5-B3"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "M6",
+    "title": "Nhân hai chữ số có nhớ",
+    "group": "Nhân",
+    "example": {
+      "q": "13 × 4",
+      "a": 52
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Nhân và giữ số nhớ",
+        "example": {
+          "q": "13 × 4",
+          "a": 52
+        },
+        "method": "Nhân phần chục và phần đơn vị, rồi cộng lại.",
+        "types": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 3,
+      "id": "sprint-tier3-M6-20261023",
+      "version": "2026-10-23-M6-tier3-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier3/M6",
+      "rawBenchmarkMs": 4214,
+      "targetMs": 4220,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "m6-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 27,
+      "correctQuestions": 54
+    },
+    "benchmarks": [
+      {
+        "tier": 3,
+        "id": "sprint-tier3-M6-20261023",
+        "version": "2026-10-23-M6-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/M6",
+        "rawBenchmarkMs": 4214,
+        "targetMs": 4220,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "m6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 54
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-M6-20261023",
+        "version": "2026-10-23-M6-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/M6",
+        "rawBenchmarkMs": 3007.75,
+        "targetMs": 3010,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-M6-20261023",
+        "version": "2026-10-23-M6-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/M6",
+        "rawBenchmarkMs": 2010,
+        "targetMs": 2010,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "m6-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ],
+      [
+        "A5"
+      ],
+      [
+        "A6"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "D1",
+    "title": "Chia cho 2–5",
+    "group": "Chia",
+    "example": {
+      "q": "6 ÷ 2",
+      "a": 3
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Chia theo bảng 2–5",
+        "example": {
+          "q": "6 ÷ 2",
+          "a": 3
+        },
+        "method": "Dùng phép nhân ngược để tìm thương.",
+        "types": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-D1-20261023",
+      "version": "2026-10-23-D1-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/D1",
+      "rawBenchmarkMs": 966.75,
+      "targetMs": 970,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "d1-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 98,
+      "correctQuestions": 142
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-D1-20261023",
+        "version": "2026-10-23-D1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/D1",
+        "rawBenchmarkMs": 966.75,
+        "targetMs": 970,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "d1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 98,
+        "correctQuestions": 142
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-D1-20261023",
+        "version": "2026-10-23-D1-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/D1",
+        "rawBenchmarkMs": 973,
+        "targetMs": 980,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "d1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 43,
+        "correctQuestions": 57
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-D1-20261023",
+        "version": "2026-10-23-D1-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/D1",
+        "rawBenchmarkMs": 943,
+        "targetMs": 950,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "d1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 23,
+        "correctQuestions": 29
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-D1-20261023",
+        "version": "2026-10-23-D1-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/D1",
+        "rawBenchmarkMs": 849,
+        "targetMs": 850,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "d1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 9,
+        "correctQuestions": 11
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "D2",
+    "title": "Chia cho 6–9",
+    "group": "Chia",
+    "example": {
+      "q": "18 ÷ 6",
+      "a": 3
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Chia theo bảng 6–9",
+        "example": {
+          "q": "18 ÷ 6",
+          "a": 3
+        },
+        "method": "Dùng phép nhân ngược để tìm thương.",
+        "types": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-D2-20261023",
+      "version": "2026-10-23-D2-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/D2",
+      "rawBenchmarkMs": 1260.0,
+      "targetMs": 1260,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "d2-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 82,
+      "correctQuestions": 126
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-D2-20261023",
+        "version": "2026-10-23-D2-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/D2",
+        "rawBenchmarkMs": 1260.0,
+        "targetMs": 1260,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "d2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 82,
+        "correctQuestions": 126
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-D2-20261023",
+        "version": "2026-10-23-D2-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/D2",
+        "rawBenchmarkMs": 1133.5,
+        "targetMs": 1140,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "d2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 42,
+        "correctQuestions": 57
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "P1",
+    "title": "10% và 50%",
+    "group": "% & phân số",
+    "example": {
+      "q": "10% của 30",
+      "a": 3
+    },
+    "stages": [
+      {
+        "id": "10-A",
+        "title": "Tìm 10%",
+        "example": {
+          "q": "10% của 30",
+          "a": 3
+        },
+        "method": "10% là một phần mười: chia số đó cho 10.",
+        "types": [
+          "10-A1",
+          "10-A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "50-A",
+        "title": "50% thuận tính",
+        "example": {
+          "q": "50% của 20",
+          "a": 10
+        },
+        "method": "50% là một nửa: chia số đó cho 2.",
+        "types": [
+          "50-A1",
+          "50-A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "50-B",
+        "title": "50% với số còn lại",
+        "example": {
+          "q": "50% của 30",
+          "a": 15
+        },
+        "method": "50% là một nửa: chia số đó cho 2.",
+        "types": [
+          "50-B1",
+          "50-B2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-P1-20261023",
+      "version": "2026-10-23-P1-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/P1",
+      "rawBenchmarkMs": 1642.5,
+      "targetMs": 1650,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "p1-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 84,
+      "correctQuestions": 124
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-P1-20261023",
+        "version": "2026-10-23-P1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/P1",
+        "rawBenchmarkMs": 1642.5,
+        "targetMs": 1650,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "p1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 84,
+        "correctQuestions": 124
+      },
+      {
+        "tier": 2,
+        "id": "sprint-tier2-P1-20261023",
+        "version": "2026-10-23-P1-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/P1",
+        "rawBenchmarkMs": 1577,
+        "targetMs": 1580,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "p1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 33
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "10-A1"
+      ],
+      [
+        "10-A2"
+      ],
+      [
+        "50-A1"
+      ],
+      [
+        "50-A2"
+      ],
+      [
+        "50-B1"
+      ],
+      [
+        "50-B2"
+      ],
+      [
+        "10-A1"
+      ],
+      [
+        "10-A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "P2",
+    "title": "Phần trăm",
+    "group": "% & phân số",
+    "example": {
+      "q": "25% của 40",
+      "a": 10
+    },
+    "stages": [
+      {
+        "id": "S1",
+        "title": "25% thuận tính",
+        "example": {
+          "q": "25% của 40",
+          "a": 10
+        },
+        "method": "Chia số đó cho 4. Có thể chia đôi hai lần.",
+        "types": [
+          "S1.1",
+          "S1.2",
+          "S1.3",
+          "S1.4"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "S2",
+        "title": "25% với các số còn lại",
+        "example": {
+          "q": "25% của 44",
+          "a": 11
+        },
+        "method": "Chia đôi hai lần, giữ kết quả lần chia đầu.",
+        "types": [
+          "S2.1",
+          "S2.2",
+          "S2.3",
+          "S2.4"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "S3",
+        "title": "75% thuận tính",
+        "example": {
+          "q": "75% của 40",
+          "a": 30
+        },
+        "method": "Tìm 25% trước, rồi nhân kết quả với 3.",
+        "types": [
+          "S3.1",
+          "S3.2",
+          "S3.3",
+          "S3.4"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "S4",
+        "title": "75% với các số còn lại",
+        "example": {
+          "q": "75% của 268",
+          "a": 201
+        },
+        "method": "Tìm 25% trước, rồi nhân kết quả với 3.",
+        "types": [
+          "S4.1",
+          "S4.2",
+          "S4.3",
+          "S4.4",
+          "S4.5",
+          "S4.6"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "S5",
+        "title": "20% số tận cùng 0",
+        "example": {
+          "q": "20% của 20",
+          "a": 4
+        },
+        "method": "Tìm 10% rồi nhân kết quả với 2.",
+        "types": [
+          "S5.1",
+          "S5.2",
+          "S5.3",
+          "S5.4",
+          "S5.5",
+          "S5.6"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "S6",
+        "title": "20% số tận cùng 5",
+        "example": {
+          "q": "20% của 25",
+          "a": 5
+        },
+        "method": "Gấp đôi số đó, rồi chia cho 10.",
+        "types": [
+          "S6.1",
+          "S6.2",
+          "S6.3",
+          "S6.4",
+          "S6.5",
+          "S6.6"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "mixed",
+        "title": "Trộn các tỷ lệ",
+        "example": {
+          "q": "25% · 75% · 20%",
+          "a": null
+        },
+        "method": "Trộn 25%, 75% và 20%. Tự nhẩm cả câu.",
+        "types": [],
+        "kind": "fixed_batch"
+      }
+    ],
+    "benchmark": {
+      "tier": 4,
+      "id": "sprint-tier4-P2",
+      "version": "2026-10-21-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier4/P2",
+      "rawBenchmarkMs": 3337.5000000000005,
+      "targetMs": 3340,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": true,
+      "blueprint": "p2-8-3-3-2-20261023-v1",
+      "source": "percentage-practice-benchmark-check-2026-10-21.json",
+      "sourceHash": "8a832f3c1c35e82837e8e0694e249710c89bd4f534966162f8d9be50a12321a9",
+      "snapshotAt": "2026-10-21T12:45:19+07:00",
+      "profiles": 9,
+      "correctQuestions": 36
+    },
+    "benchmarks": [
+      {
+        "tier": 4,
+        "id": "sprint-tier4-P2",
+        "version": "2026-10-21-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/P2",
+        "rawBenchmarkMs": 3337.5000000000005,
+        "targetMs": 3340,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "p2-8-3-3-2-20261023-v1",
+        "source": "percentage-practice-benchmark-check-2026-10-21.json",
+        "sourceHash": "8a832f3c1c35e82837e8e0694e249710c89bd4f534966162f8d9be50a12321a9",
+        "snapshotAt": "2026-10-21T12:45:19+07:00",
+        "profiles": 9,
+        "correctQuestions": 36
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-P2-20261023",
+        "version": "2026-10-23-P2-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/P2",
+        "rawBenchmarkMs": 2304,
+        "targetMs": 2310,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "p2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "S1.1",
+        "S1.2",
+        "S1.3",
+        "S1.4"
+      ],
+      [
+        "S3.1",
+        "S3.2",
+        "S3.3",
+        "S3.4"
+      ],
+      [
+        "S5.3",
+        "S5.4"
+      ],
+      [
+        "S2.1",
+        "S2.2"
+      ],
+      [
+        "S4.1",
+        "S4.2"
+      ],
+      [
+        "S2.4"
+      ],
+      [
+        "S4.6"
+      ],
+      [
+        "S6.5",
+        "S6.6"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "P3",
+    "title": "Phân số của một số",
+    "group": "% & phân số",
+    "example": {
+      "q": "2/3 của 36",
+      "a": 24
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Tìm phân số của một số",
+        "example": {
+          "q": "2/3 của 36",
+          "a": 24
+        },
+        "method": "Chia cho mẫu số, rồi nhân với tử số.",
+        "types": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "A6",
+          "A7",
+          "A8",
+          "A9",
+          "A10"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 5,
+      "id": "sprint-tier5-P3-20261023",
+      "version": "2026-10-23-P3-tier5-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier5/P3",
+      "rawBenchmarkMs": 3347.25,
+      "targetMs": 3350,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": true,
+      "blueprint": "p3-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 5,
+      "correctQuestions": 20
+    },
+    "benchmarks": [
+      {
+        "tier": 5,
+        "id": "sprint-tier5-P3-20261023",
+        "version": "2026-10-23-P3-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/P3",
+        "rawBenchmarkMs": 3347.25,
+        "targetMs": 3350,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "p3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 20
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ],
+      [
+        "A5"
+      ],
+      [
+        "A6"
+      ],
+      [
+        "A7",
+        "A8"
+      ],
+      [
+        "A9",
+        "A10"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "S1",
+    "title": "Bình phương 3–12",
+    "group": "Dạng khác",
+    "example": {
+      "q": "3²",
+      "a": 9
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Bình phương từ 3 đến 12",
+        "example": {
+          "q": "3²",
+          "a": 9
+        },
+        "method": "Nhân số đó với chính nó.",
+        "types": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 1,
+      "id": "sprint-tier1-S1-20261023",
+      "version": "2026-10-23-S1-tier1-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier1/S1",
+      "rawBenchmarkMs": 1383,
+      "targetMs": 1390,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": true,
+      "blueprint": "s1-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 11,
+      "correctQuestions": 15
+    },
+    "benchmarks": [
+      {
+        "tier": 1,
+        "id": "sprint-tier1-S1-20261023",
+        "version": "2026-10-23-S1-tier1-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier1/S1",
+        "rawBenchmarkMs": 1383,
+        "targetMs": 1390,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "s1-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 11,
+        "correctQuestions": 15
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "S2",
+    "title": "Căn bậc hai",
+    "group": "Dạng khác",
+    "example": {
+      "q": "√36",
+      "a": 6
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Căn bậc hai của số chính phương",
+        "example": {
+          "q": "√36",
+          "a": 6
+        },
+        "method": "Tìm số nhân với chính nó ra số đã cho.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "mixed",
+        "title": "Bộ trộn 8 căn bậc hai",
+        "example": {
+          "q": "√169",
+          "a": 13
+        },
+        "method": "Tìm số không âm có bình phương bằng số dưới dấu căn.",
+        "types": [],
+        "kind": "fixed_batch"
+      }
+    ],
+    "benchmark": null,
+    "benchmarks": [],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ]
+    ],
+    "speedUnavailable": "Đã mở miền đến √169 để đủ 8 đề. Dữ liệu Nước Rút hiện chỉ bao phủ √36 đến √144, chưa có mốc giây cho miền mới. Bạn có thể thử bộ trộn 8 câu ở phần Luyện cho đúng."
+  },
+  {
+    "id": "X1",
+    "title": "Tìm số thiếu trong phép cộng",
+    "group": "Dạng khác",
+    "example": {
+      "q": "? + 3 = 10",
+      "a": 7
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Tìm số hạng còn thiếu",
+        "example": {
+          "q": "? + 3 = 10",
+          "a": 7
+        },
+        "method": "Lấy tổng trừ đi số hạng đã biết.",
+        "types": [
+          "A1",
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": null,
+    "benchmarks": [],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "A3"
+      ],
+      [
+        "A4"
+      ]
+    ],
+    "speedUnavailable": "Chưa có câu đúng hợp lệ của dạng này trong mẫu Nước Rút đủ điều kiện. Không lấy mốc của dạng toán khác thay thế."
+  },
+  {
+    "id": "X2",
+    "title": "Nhân trước, cộng trừ sau",
+    "group": "Dạng khác",
+    "example": {
+      "q": "5 + 3 × 4",
+      "a": 17
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Phép nhân rồi phép cộng",
+        "example": {
+          "q": "5 + 3 × 4",
+          "a": 17
+        },
+        "method": "Tính phép nhân trước, rồi cộng hoặc trừ.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Phép nhân rồi phép trừ",
+        "example": {
+          "q": "13 − 3 × 4",
+          "a": 1
+        },
+        "method": "Tính phép nhân trước, rồi cộng hoặc trừ.",
+        "types": [
+          "B1",
+          "B2"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 3,
+      "id": "sprint-tier3-X2-20261023",
+      "version": "2026-10-23-X2-tier3-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier3/X2",
+      "rawBenchmarkMs": 2710,
+      "targetMs": 2710,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "x2-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 27,
+      "correctQuestions": 108
+    },
+    "benchmarks": [
+      {
+        "tier": 3,
+        "id": "sprint-tier3-X2-20261023",
+        "version": "2026-10-23-X2-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/X2",
+        "rawBenchmarkMs": 2710,
+        "targetMs": 2710,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "x2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 108
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-X2-20261023",
+        "version": "2026-10-23-X2-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/X2",
+        "rawBenchmarkMs": 2877.0,
+        "targetMs": 2880,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "x2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 20
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-X2-20261023",
+        "version": "2026-10-23-X2-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/X2",
+        "rawBenchmarkMs": 1818.5,
+        "targetMs": 1820,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "x2-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "X3",
+    "title": "Tìm số thiếu với hai chữ số",
+    "group": "Dạng khác",
+    "example": {
+      "q": "11 + ? = 22",
+      "a": 11
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Tìm số thiếu, không mượn",
+        "example": {
+          "q": "11 + ? = 22",
+          "a": 11
+        },
+        "method": "Lấy tổng trừ đi số hạng đã biết.",
+        "types": [
+          "A1"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Tìm số thiếu, có mượn",
+        "example": {
+          "q": "11 + ? = 30",
+          "a": 19
+        },
+        "method": "Lấy tổng trừ đi số hạng đã biết.",
+        "types": [
+          "B1",
+          "B2",
+          "B3"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 2,
+      "id": "sprint-tier2-X3-20261023",
+      "version": "2026-10-23-X3-tier2-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier2/X3",
+      "rawBenchmarkMs": 3280.625,
+      "targetMs": 3290,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": false,
+      "blueprint": "x3-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 56,
+      "correctQuestions": 224
+    },
+    "benchmarks": [
+      {
+        "tier": 2,
+        "id": "sprint-tier2-X3-20261023",
+        "version": "2026-10-23-X3-tier2-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier2/X3",
+        "rawBenchmarkMs": 3280.625,
+        "targetMs": 3290,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "x3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 56,
+        "correctQuestions": 224
+      },
+      {
+        "tier": 3,
+        "id": "sprint-tier3-X3-20261023",
+        "version": "2026-10-23-X3-tier3-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier3/X3",
+        "rawBenchmarkMs": 2865.75,
+        "targetMs": 2870,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": false,
+        "blueprint": "x3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 27,
+        "correctQuestions": 108
+      },
+      {
+        "tier": 4,
+        "id": "sprint-tier4-X3-20261023",
+        "version": "2026-10-23-X3-tier4-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier4/X3",
+        "rawBenchmarkMs": 2451.875,
+        "targetMs": 2460,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "x3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 10,
+        "correctQuestions": 40
+      },
+      {
+        "tier": 5,
+        "id": "sprint-tier5-X3-20261023",
+        "version": "2026-10-23-X3-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/X3",
+        "rawBenchmarkMs": 2276,
+        "targetMs": 2280,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "x3-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 10
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "B3"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "B3"
+      ]
+    ],
+    "speedUnavailable": null
+  },
+  {
+    "id": "X5",
+    "title": "Biểu thức có ngoặc",
+    "group": "Dạng khác",
+    "example": {
+      "q": "(5 + 10) × 3",
+      "a": 45
+    },
+    "stages": [
+      {
+        "id": "A",
+        "title": "Tính trong ngoặc, không nhớ",
+        "example": {
+          "q": "(5 + 10) × 3",
+          "a": 45
+        },
+        "method": "Tính trong ngoặc trước, rồi nhân.",
+        "types": [
+          "A1",
+          "A2"
+        ],
+        "kind": "distinct_types"
+      },
+      {
+        "id": "B",
+        "title": "Tính trong ngoặc và nhân",
+        "example": {
+          "q": "(5 + 15) × 3",
+          "a": 60
+        },
+        "method": "Tính trong ngoặc trước, rồi nhân.",
+        "types": [
+          "B1",
+          "B2",
+          "B3",
+          "B4"
+        ],
+        "kind": "distinct_types"
+      }
+    ],
+    "benchmark": {
+      "tier": 5,
+      "id": "sprint-tier5-X5-20261023",
+      "version": "2026-10-23-X5-tier5-owner-mean-median",
+      "scope": "sprint-mastery-v3/tier5/X5",
+      "rawBenchmarkMs": 3288.75,
+      "targetMs": 3290,
+      "total": 8,
+      "minCorrect": 7,
+      "provisional": true,
+      "blueprint": "x5-8-20261023-v1",
+      "source": "benchmarks-calibrated.json",
+      "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+      "snapshotAt": "2026-10-23T14:20:15+07:00",
+      "profiles": 5,
+      "correctQuestions": 20
+    },
+    "benchmarks": [
+      {
+        "tier": 5,
+        "id": "sprint-tier5-X5-20261023",
+        "version": "2026-10-23-X5-tier5-owner-mean-median",
+        "scope": "sprint-mastery-v3/tier5/X5",
+        "rawBenchmarkMs": 3288.75,
+        "targetMs": 3290,
+        "total": 8,
+        "minCorrect": 7,
+        "provisional": true,
+        "blueprint": "x5-8-20261023-v1",
+        "source": "benchmarks-calibrated.json",
+        "sourceHash": "4326d8a310a36e4dad00477521f642f0a02bf4200a4733cb04cc6ce50733ad89",
+        "snapshotAt": "2026-10-23T14:20:15+07:00",
+        "profiles": 5,
+        "correctQuestions": 20
+      }
+    ],
+    "speedBlueprint": [
+      [
+        "A1"
+      ],
+      [
+        "B1"
+      ],
+      [
+        "B3"
+      ],
+      [
+        "A2"
+      ],
+      [
+        "B2"
+      ],
+      [
+        "B4"
+      ],
+      [
+        "A1"
+      ],
+      [
+        "B1"
+      ]
+    ],
+    "speedUnavailable": null
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "status": "local prototype; scoped browser journeys passed; user review pending",
+  "sourceHub": {
+    "branch": "main",
+    "head": "962ba190134c01d267e9232a84b1211482688934",
+    "committed": false
+  },
+  "reviewVersion": "visual-add-sub-sequence-v1",
+  "scopes": [
+    {
+      "id": "C5",
+      "url": "http://127.0.0.1:65436/library.html?batch=1#C5"
+    },
+    {
+      "id": "C5a",
+      "url": "http://127.0.0.1:65436/library.html?batch=1#C5a"
+    },
+    {
+      "id": "C5b",
+      "url": "http://127.0.0.1:65436/library.html?batch=1#C5b"
+    }
+  ],
+  "unchangedSources": {
+    "src/library/engine.js": "81310222778671f4f0eb07d5d4cc75685a5222213b3a24fbeb23fa23fe4f6800",
+    "public/learning-library.json": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+  },
+  "tests": 237,
+  "sourceFacts": 126,
+  "browserEvidence": "browser-checks.json"
+}

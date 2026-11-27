@@ -1,0 +1,46 @@
+[
+  {
+    "label": "selected",
+    "phase": "learn",
+    "view": "prep",
+    "guided": true,
+    "target": "P2-75",
+    "mode": "sprint",
+    "contextId": "d3a85be1-c4ba-454f-99f6-9aad9dfe393f",
+    "assessmentBound": false,
+    "nextStartFree": false
+  },
+  {
+    "label": "practice-before-reload",
+    "phase": "practice",
+    "view": "run",
+    "guided": true,
+    "target": "P2-75",
+    "mode": "sprint",
+    "contextId": "d3a85be1-c4ba-454f-99f6-9aad9dfe393f",
+    "assessmentBound": false,
+    "nextStartFree": false
+  },
+  {
+    "label": "exam-after-reload",
+    "phase": "exam",
+    "view": "run",
+    "guided": true,
+    "target": "P2-75",
+    "mode": "sprint",
+    "contextId": "d3a85be1-c4ba-454f-99f6-9aad9dfe393f",
+    "assessmentBound": true,
+    "nextStartFree": false
+  },
+  {
+    "label": "explicit-free-start",
+    "phase": "exam",
+    "view": "run",
+    "guided": false,
+    "target": null,
+    "mode": null,
+    "contextId": null,
+    "assessmentBound": false,
+    "nextStartFree": false
+  }
+]

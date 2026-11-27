@@ -1,0 +1,54 @@
+{
+  "verifiedAt": "2026-10-28T20:16:52.811910+00:00",
+  "status": "PASS",
+  "buildId": "80c40e7d-49ca-4580-b505-1bdc61e53581",
+  "sourceCommit": "ec40b74db29da084d7c3e42deb12671b050bac88",
+  "ipaPath": "/private/tmp/nham-testflight-19-20261029.ipa",
+  "ipaSha256": "0831d7a4d43722b1b05dbfde18911d5d37209e89cf47b44aec8300132094b17b",
+  "version": "1.0.0",
+  "buildNumber": "19",
+  "bundleIdentifier": "com.nhamnhanh.app",
+  "deviceFamilies": [
+    1,
+    2
+  ],
+  "codeSignature": "PASS",
+  "distribution": "APP_STORE",
+  "appleTeam": "FARB3T6LA6",
+  "profileUuid": "64f6d857-c163-4026-b295-3ce48ed7becd",
+  "profileExpires": "2027-10-16 04:15:43",
+  "nativeModuleMarkers": {
+    "NhamPencilModule": true,
+    "NhamFeedbackModule": true,
+    "completionDigitCount": true
+  },
+  "matchedSourceWavFiles": 47,
+  "excludedDeveloperFixtures": true,
+  "productionEndpoints": true,
+  "mainBundleSha256": "fca808577de512e7419d51cea163e009998b9d6acfd7958d3084e77dc7e715a2",
+  "activePracticeDocuments": [
+    {
+      "html": "f2a8df9cddd93c6c6aa6e2447a8847d1.html",
+      "script": "./_expo/static/js/web/entry-688e718d908d37b04c66084a2544cc1c.js",
+      "scriptSha256": "8c8804f592c698d53b1014fc7732072b9b65f67c3b4bf29c956f0504301e1c60",
+      "css": [
+        {
+          "name": "native-d5f8e38cf74b7e30c8fb188e400f3fa9.css",
+          "sha256": "6de3630ce49ea33deddb1d8549b90aeec1d69e2e6e491f41d0aff5ecb2a827a7"
+        },
+        {
+          "name": "scoped-d073be305db0cee8b01feb8f612570d3.css",
+          "sha256": "3de1fdd4fb975dc5f3b0e160388eca7b5412aed4afcaba09493fae9dd1e7b599"
+        }
+      ],
+      "crashFix": true,
+      "roadmap": true,
+      "footerFix": true
+    }
+  ],
+  "appIconFiles": [
+    "AppIcon60x60@2x.png",
+    "AppIcon76x76@2x~ipad.png"
+  ],
+  "sourceIconSha256": "728da46b408fe11b226fe211b3ea80ff2a356ebfa2ef6b57ffdd1a404fe8d780"
+}

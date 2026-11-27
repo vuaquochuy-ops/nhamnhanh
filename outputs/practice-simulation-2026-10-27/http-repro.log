@@ -1,0 +1,30 @@
+(node:36476) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[
+  {
+    "scenario": "BEGIN+correct SUBMIT in batch",
+    "status": 200,
+    "elapsed": 2300,
+    "targetMs": 3432,
+    "actual": "interrupted",
+    "expected": "qualified"
+  },
+  {
+    "scenario": "BEGIN+TIMEOUT retry 1",
+    "status": 409,
+    "error": "Câu chưa hết giờ.",
+    "transactionUnchanged": true
+  },
+  {
+    "scenario": "BEGIN+TIMEOUT retry 2",
+    "status": 409,
+    "error": "Câu chưa hết giờ.",
+    "transactionUnchanged": true
+  },
+  {
+    "scenario": "BEGIN+TIMEOUT retry 3",
+    "status": 409,
+    "error": "Câu chưa hết giờ.",
+    "transactionUnchanged": true
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "base": "43f7cb721cc22e89d2582a35c931a5606c2cf53f",
+  "feature": "8647a26ff0ade8978c9b8b9c6ecfa1dcb3552096",
+  "staging": "d5d24e8d04e827fb949a4b69cc3e4ecbbc432514",
+  "regression": {
+    "full": {
+      "pass": 127,
+      "fail": [
+        "sprint-entry-client",
+        "versus-pairs-net",
+        "tower-client",
+        "tower-screen-qa",
+        "copy",
+        "practice-client"
+      ]
+    },
+    "focusedReruns": {
+      "sprint-entry-client": "PASS after updating new preload dependencies in harness",
+      "versus-pairs-net": "PASS on isolated temporary DB (full run SQLite lock)",
+      "solo-result-client": "PASS; added after full run script list was read"
+    },
+    "remainingBaselineFailures": [
+      "tower-client (mock Platform)",
+      "tower-screen-qa (mock process)",
+      "copy (442 untranslated existing strings)",
+      "practice-client (mock Platform)"
+    ]
+  },
+  "liveQA": {
+    "tower": "Guest save accepted; first run timeout-only uses floor roast, later mixed wrong/timeout counts correct; count-position/goals visible.",
+    "blitz": "Guest save accepted at 618 points, 11 correct, 0 wrong, class7, next-class goal~2 answers. Also zero-correct unclassified result and first-player position confirmed.",
+    "note": "Synthetic QA guest games only; no real account login or survey submissions. One later run was exited when navigation was clicked; not counted as a completed run.",
+    "offline": "PASS actual staging Blitz, network disabled during 60s game: result/position/goals appear and journal retained for sync. Found and fixed mobile unclassified title clipping and pending-offline warning placement; final component matrix40/40PASS375px."
+  },
+  "production": "No main push or production deployment for this task.",
+  "browserMatrix": [
+    {
+      "width": 375,
+      "scenarios": 36,
+      "passed": 36,
+      "scope": "Actual ResultScreen DOM fixtures: position present, EN no untranslated Vietnamese, no horizontal overflow; synthetic states, not live gameplay."
+    },
+    {
+      "width": 1280,
+      "scenarios": 36,
+      "passed": 36,
+      "scope": "Actual ResultScreen DOM fixtures: position present, EN no untranslated Vietnamese, no horizontal overflow; synthetic states, not live gameplay."
+    },
+    {
+      "width": 1469,
+      "scenarios": 36,
+      "passed": 36,
+      "scope": "Actual ResultScreen DOM fixtures: position present, EN no untranslated Vietnamese, no horizontal overflow; synthetic states, not live gameplay."
+    },
+    {
+      "width": 375,
+      "scenarios": 40,
+      "passed": 40,
+      "commit": "8647a26",
+      "scope": "Final actual ResultScreen fixtures including empty/unclassified and pending-offline warning; synthetic states."
+    }
+  ],
+  "checks": {
+    "appTypeScript": "PASS",
+    "serverTypeScript": "PASS",
+    "i18n": "PASS",
+    "i18nActualRenders": "PASS:248 renders at4 sizes",
+    "copy": "442 existing missing translations; no new missing strings",
+    "soloResultUnit": "PASS",
+    "soloResultClient": "PASS",
+    "sprintEntryClient": "PASS",
+    "isolatedVersusPairsNet": "PASS",
+    "serverPackage": "PASS in full regression",
+    "designDetector": []
+  }
+}

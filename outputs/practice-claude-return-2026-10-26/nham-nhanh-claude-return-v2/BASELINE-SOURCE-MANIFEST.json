@@ -1,0 +1,696 @@
+{
+  "prototype": "outputs/practice-four-prototype-2026-10-24",
+  "capturedAtVN": "2026-10-25T23:45:28.093501+07:00",
+  "files": [
+    {
+      "path": ".npmrc",
+      "bytes": 23,
+      "sha256": "f7dbda001b627b3a792fb6929303b517f047f03916f2c55227e81216d38a2008"
+    },
+    {
+      "path": ".openai/hosting.json",
+      "bytes": 31,
+      "sha256": "d532abb65cf9ae20634b464d954cb4a08a0de9f3cd3cdf7f9c3ec8948826d947"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 42647,
+      "sha256": "77c3ce6c40da13505624ade5b0056e11c0794d9a9701e99db5db201387f41766"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6939,
+      "sha256": "548a0781dd59b9792271cb6e9cf5e23118d2b9bc350e7a1cb41dacd01f2e401a"
+    },
+    {
+      "path": "assets-checks.json",
+      "bytes": 744,
+      "sha256": "3a4a9cc5b1636c9cc50ab59c259a98d4a0415e02473eb3dec15bbe2615db35ce"
+    },
+    {
+      "path": "design-qa-three-part.md",
+      "bytes": 6789,
+      "sha256": "a4a747f40d45504cd2f41189e2b8862f48702fa109828f56b9b1a2d350c25d5f"
+    },
+    {
+      "path": "design-qa.md",
+      "bytes": 1658,
+      "sha256": "b917432978af6a399f960e4370e73d8de325dbc09c9af731f8bcefdd9c9700df"
+    },
+    {
+      "path": "index.html",
+      "bytes": 372,
+      "sha256": "35205c8ae68f9dd327b0ac729c1655e43f6280fe0499ab0ad616fae314d5f816"
+    },
+    {
+      "path": "library.html",
+      "bytes": 353,
+      "sha256": "42b2b2779aa4b785dad2364fab0c89719a295c2d3596efe4f7291bb08606660d"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 57007,
+      "sha256": "471b195d57c234b685f38b1aad6cd6c6aff4d34c50244870a4ae6d78f20adcb6"
+    },
+    {
+      "path": "package.json",
+      "bytes": 466,
+      "sha256": "dc5326863505bf986be3089beda96496bcb4d05b15555aa0ed3663b65b163b00"
+    },
+    {
+      "path": "public/assets/c3-bridge-16-7.md",
+      "bytes": 713,
+      "sha256": "028836150d82e48953adb1a5987e4d32227b27407e2f3bd514ee7c1d2cdf7d46"
+    },
+    {
+      "path": "public/assets/c3-bridge-16-7.png",
+      "bytes": 1163207,
+      "sha256": "66ea7121d2292a5a813c5d2d97593bf8ec208094c519f24180006177aaa0699c"
+    },
+    {
+      "path": "public/assets/d6-groups-432.md",
+      "bytes": 934,
+      "sha256": "b23bd7b8f587cf77352189eb70bfaffc9a1f6bbd7ff15e4da154377124138ff2"
+    },
+    {
+      "path": "public/assets/d6-groups-432.png",
+      "bytes": 1158791,
+      "sha256": "5c983933b2efe10ef8aa1bf25c771742fb649dcc3aa2c3f84f9cd15e2b73c4a1"
+    },
+    {
+      "path": "public/assets/division-parts.md",
+      "bytes": 1132,
+      "sha256": "a897dc3d5da5dd24a1d3182ec73f04796136e63cb33492e264153e9354696110"
+    },
+    {
+      "path": "public/assets/division-parts.png",
+      "bytes": 1169651,
+      "sha256": "f00c98caf7e866b350a423410155b66158509cdea2a99a19fccd71ccb3d73c68"
+    },
+    {
+      "path": "public/assets/multiply-eleven.png",
+      "bytes": 1225360,
+      "sha256": "4b67a4170bda42ceb6f5310c5a83ec0ce1d92dce543d242ed985157e9a303920"
+    },
+    {
+      "path": "public/assets/power-cube.png",
+      "bytes": 1167616,
+      "sha256": "c8586ae6589b4990d5f4aecbe220eba564afd3ed868be4f4fae95b73f9fc7c12"
+    },
+    {
+      "path": "public/assets/power-doubling.png",
+      "bytes": 1209242,
+      "sha256": "b0a67bf1f6539e63a80807d33e7e3e80ce531b2db8fe1dc9aaa788d9dbbb2ac8"
+    },
+    {
+      "path": "public/assets/power-square.png",
+      "bytes": 1176073,
+      "sha256": "e205faa6a89cfb82b7d870ed859c266993ed733758b33f77c4e9d3a60273e5b8"
+    },
+    {
+      "path": "public/assets/square-difference.png",
+      "bytes": 1213425,
+      "sha256": "81a1e7e921b09fcd84162170a90137d46ddfb69cdf82fc8555d52b78c89f6acd"
+    },
+    {
+      "path": "public/curriculum-review.html",
+      "bytes": 3174545,
+      "sha256": "e4a22d4796e4bfffa11c09f1379bcd0e91989a647c4921e92cc618141a537086"
+    },
+    {
+      "path": "public/learning-library.json",
+      "bytes": 2811357,
+      "sha256": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+    },
+    {
+      "path": "render-checks.json",
+      "bytes": 17096,
+      "sha256": "9a4f61b30ed31ff5c6e48563b756335d646e5d85a5b3e05788394a87dc29c72f"
+    },
+    {
+      "path": "scripts/prepare-sites-build.mjs",
+      "bytes": 910,
+      "sha256": "b6a6adaa4fab3234676116dd1c9cb6611275ab9d92dd26f5bf402393e3744bf6"
+    },
+    {
+      "path": "src/App.jsx",
+      "bytes": 23890,
+      "sha256": "d8e223b6b7abf5d4fd4a3c7ca1f25233b4ab2fce1ed46d759666973cbfc1f703"
+    },
+    {
+      "path": "src/VisualOverview.jsx",
+      "bytes": 2958,
+      "sha256": "5cdeefb4d8b6aab688305536bb183a419dbe9d81cf909c31e2ae5805b0834706"
+    },
+    {
+      "path": "src/bank.json",
+      "bytes": 181674,
+      "sha256": "fba7f17eaccc8e6ff1760d6467a0a28368447d75f90ffcb69f97e306d5ee84f5"
+    },
+    {
+      "path": "src/content.js",
+      "bytes": 21440,
+      "sha256": "843a53dbf075518fe8d436c8f2afbf69fd23ff617d810fde57cce0c17912021d"
+    },
+    {
+      "path": "src/engine.js",
+      "bytes": 4454,
+      "sha256": "94e9a1dad67cb7c37b6417a89e53b883c98a8d99ef276bd5390cfa40c6c1e17b"
+    },
+    {
+      "path": "src/library/AddSubSequence.jsx",
+      "bytes": 2690,
+      "sha256": "7ba790f92d516ed0b6aef42e19c93f0401db0da0c2d64d1580dc03e3eb754019"
+    },
+    {
+      "path": "src/library/App.jsx",
+      "bytes": 27177,
+      "sha256": "66f1bc8d230dd958d4e3eed5b4ee3d6aa8e5a50c93896452f3d0ffb48ef72f70"
+    },
+    {
+      "path": "src/library/BatchTwoModels.jsx",
+      "bytes": 4543,
+      "sha256": "165fdbbd46f3d7d642622b6d4f1a4e13235f3319ecd64ffbf324f155aa3fae33"
+    },
+    {
+      "path": "src/library/BridgeSequence.jsx",
+      "bytes": 2869,
+      "sha256": "b7c73411a6ee173d329250e0a926650666de6215616eba55642265ef25880e16"
+    },
+    {
+      "path": "src/library/C1Counters.jsx",
+      "bytes": 2579,
+      "sha256": "f16e198b33bd379a33652f6615aa0332b7d9c74527ee85b3fe18de0db53cf078"
+    },
+    {
+      "path": "src/library/ChainStages.jsx",
+      "bytes": 4160,
+      "sha256": "c471412d73104a2ab2000e6a5ccf7cd92ee026cf33a1e28735a6c62c0c7b1172"
+    },
+    {
+      "path": "src/library/CoordinatedStages.jsx",
+      "bytes": 4433,
+      "sha256": "84d5c708172c429bc077c478cd66ea460b1824b7a610c983e2157b5b0eb9b05f"
+    },
+    {
+      "path": "src/library/DivisionGroups.jsx",
+      "bytes": 931,
+      "sha256": "738fc2eeb95b2ce1b2d26df566f05da9f85119eaee222b531f6e37b413728ba7"
+    },
+    {
+      "path": "src/library/ElevenModel.jsx",
+      "bytes": 1406,
+      "sha256": "38e42edbe065324b021909368e8fc5bdcc3c2031b96984290fb5509e0facbf78"
+    },
+    {
+      "path": "src/library/MultiplicationArray.jsx",
+      "bytes": 4381,
+      "sha256": "f7204b5d93527d671bf3dd8deb30336c296233e75474f25db35768652d5f1390"
+    },
+    {
+      "path": "src/library/PowerModels.jsx",
+      "bytes": 2897,
+      "sha256": "b06355f5722e2e8d0d380082b75e40710ee1ee3c163aa39421641c55e5b7b271"
+    },
+    {
+      "path": "src/library/ProductBranches.jsx",
+      "bytes": 1984,
+      "sha256": "cf49d93fa484117ae39e2d453ee74afa7abdcf62be2adf92b490b38665fe6dba"
+    },
+    {
+      "path": "src/library/ProgressiveModels.jsx",
+      "bytes": 13662,
+      "sha256": "6a1919681067080951a5eb64e10681c68d10bf2fd981cfc7fcd0aeaf7adb1170"
+    },
+    {
+      "path": "src/library/ReviewedModels.jsx",
+      "bytes": 13688,
+      "sha256": "7a2021952a544927addc450aa8c5660d8c90c4f8333ca5e1c889005bd8afb5b6"
+    },
+    {
+      "path": "src/library/Scale25Plan.jsx",
+      "bytes": 885,
+      "sha256": "263498c82d7635ce7f52f9a030f9dc4aaf60c2b27f933412e87e9d73f3667c54"
+    },
+    {
+      "path": "src/library/SquareArea.jsx",
+      "bytes": 1929,
+      "sha256": "455ba7c3aed0b243a2d265e6883b0e491f42b00d13a6cebfcda1c5db4ab74cd1"
+    },
+    {
+      "path": "src/library/VisualModels.jsx",
+      "bytes": 156,
+      "sha256": "e3099c90a32abccd828c9817869a45a25c45670b36458c618d6658cae2d2adec"
+    },
+    {
+      "path": "src/library/batch-two-models.js",
+      "bytes": 2070,
+      "sha256": "696ea50e5534e9abb1d4fff884704778cce24e9766a5c542a17b74a072a59778"
+    },
+    {
+      "path": "src/library/coordinated-program.js",
+      "bytes": 4508,
+      "sha256": "4be19748e4155236e6e27012a30ba6c7e0598cdfc509a5fe6a79301a74ab062f"
+    },
+    {
+      "path": "src/library/division-choices.js",
+      "bytes": 1098,
+      "sha256": "b35f2e16764fd3cdb351aa47278bac0b00bc4b735d572767b0b65711f8312304"
+    },
+    {
+      "path": "src/library/engine.js",
+      "bytes": 19196,
+      "sha256": "f9973328bd207ba78c60dbf62ee882e1e4f7729477304a93ff201155e0e6a27d"
+    },
+    {
+      "path": "src/library/lesson-program.js",
+      "bytes": 3607,
+      "sha256": "2a9581315056621c439177f5a262877ad6e8b9c072e6bc54ca456cc6e7cd6f26"
+    },
+    {
+      "path": "src/library/main.jsx",
+      "bytes": 809,
+      "sha256": "cbdaf4a4b6b70aebf6a3297f644448b3723936a5063723c6ad0e0b2671c7fc5f"
+    },
+    {
+      "path": "src/library/meaningful-products.js",
+      "bytes": 1062,
+      "sha256": "8e391f7b7c8cb55d2b335472f123a80b5a5fb89da0915ca1575af52b31381c9a"
+    },
+    {
+      "path": "src/library/power-program.js",
+      "bytes": 840,
+      "sha256": "5993184d1dd7ab47938e8dc7ef20845db8dcb78830ef39b4a22fbba78a61fb8c"
+    },
+    {
+      "path": "src/library/progressive-families.js",
+      "bytes": 806,
+      "sha256": "873ef306a05dd235061c32e780418885fa18e3cc0b9967894364efc66f8a501e"
+    },
+    {
+      "path": "src/library/progressive-state.js",
+      "bytes": 1448,
+      "sha256": "66bf7d18eeb27969747886e0d33eb23c274539c3002f09d1cc0b8b63ffdfb5c0"
+    },
+    {
+      "path": "src/library/review-scope.js",
+      "bytes": 4021,
+      "sha256": "5eb46f3a2a08020e8ac476d3f6bc21d63764a7a65556e8883ef07593502fa796"
+    },
+    {
+      "path": "src/library/sequence-scope.js",
+      "bytes": 396,
+      "sha256": "ef63253d8de0417f8dc1214e12efec27e7631ee67ba2c624857cb5b6e4dc7734"
+    },
+    {
+      "path": "src/library/square-program.js",
+      "bytes": 2171,
+      "sha256": "640ee398a88c5637e1c4a86ad47ccbcda99afec2f1dd970658b173043a73578f"
+    },
+    {
+      "path": "src/library/styles.css",
+      "bytes": 5393,
+      "sha256": "5576b7f5e2708be58ebf2f3444a9b3cbb89ecc16226b115a3088c7c314597e25"
+    },
+    {
+      "path": "src/library/visual-models.css",
+      "bytes": 56955,
+      "sha256": "1fb8ce37f7d8012b4116e70ddaff7e071e7a26b904d5630607b91662374c14a6"
+    },
+    {
+      "path": "src/library/visual-models.js",
+      "bytes": 5414,
+      "sha256": "56c6248cde08640f59bdbb156561c2cb230d9c2f2de74057ccfed30d9aa0bfde"
+    },
+    {
+      "path": "src/main.jsx",
+      "bytes": 242,
+      "sha256": "832f752c6b6a454a26dbc4f2654f5bd633f2b103516c8c0abac648308c133a7e"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 23668,
+      "sha256": "4a6c7515f796a6e0818c49dc678d90b9f9b1a933a11d8eb1f74cc51304651c0e"
+    },
+    {
+      "path": "src/threepart/AdaptiveSummary.jsx",
+      "bytes": 1665,
+      "sha256": "aef17d97ac8d70837f543a90a1ee051cc1c6e3c4bc6fdfffeba57dd3444b2d00"
+    },
+    {
+      "path": "src/threepart/App.jsx",
+      "bytes": 26280,
+      "sha256": "5a85dbc9aafd08e90bca425c5390c55d55f72c2156c408ce1f81d48d7d82b663"
+    },
+    {
+      "path": "src/threepart/DivisionModel.jsx",
+      "bytes": 6047,
+      "sha256": "458206f1c213ea01b354ae87b327e0e8430a36ef26081ee23cff987352ed8ffd"
+    },
+    {
+      "path": "src/threepart/GrowingDivisionModel.jsx",
+      "bytes": 7779,
+      "sha256": "3f08eea0c6d44934863a40f20b6c78d668f4960f8feb6ca82e2a0cd820cbd477"
+    },
+    {
+      "path": "src/threepart/GuidedWorksheet.jsx",
+      "bytes": 4328,
+      "sha256": "947f8fcd2680906722be19bcf7a67c06532983208419b87724aa6fa549a5ea6d"
+    },
+    {
+      "path": "src/threepart/LadderSummary.jsx",
+      "bytes": 995,
+      "sha256": "218dc2da58b870c50af10014e8366fb049210982ef2b185e1cb500d587d9fbf4"
+    },
+    {
+      "path": "src/threepart/adaptive-practice.js",
+      "bytes": 7675,
+      "sha256": "b057604e1040f316ffe67192ad1ed460b65e07d3a1de9200e73a8dd0abc0bca7"
+    },
+    {
+      "path": "src/threepart/amount-practice.js",
+      "bytes": 9434,
+      "sha256": "d084051363e6fe57a55c126d0cbbced86f4aabfd199f24a9966caa0d0cdce308"
+    },
+    {
+      "path": "src/threepart/division-model.js",
+      "bytes": 6797,
+      "sha256": "36ea09f229f93ae23c297972ae2c37449b8531b6316a234f296f2a9aa3a89a87"
+    },
+    {
+      "path": "src/threepart/division-trials.js",
+      "bytes": 2471,
+      "sha256": "3dfbccde50980f917605718478fb63c0ef3289ee632cc433666fb751c6b9c82d"
+    },
+    {
+      "path": "src/threepart/engine.js",
+      "bytes": 16795,
+      "sha256": "81ee57b871db6057fdd2e7504d220e115f733d312ebb4d65d6f56f25f50936d0"
+    },
+    {
+      "path": "src/threepart/growing-scene.js",
+      "bytes": 2682,
+      "sha256": "d5c61a5c7c828dbf2b594442f67d9ca76db6fbd238312f43a84461dc63e3cf1b"
+    },
+    {
+      "path": "src/threepart/main.jsx",
+      "bytes": 465,
+      "sha256": "1b646ba768201e4af7fff621e9be3239c47a312c31ce2f13c6d7fcf17004d1c7"
+    },
+    {
+      "path": "src/threepart/pilots/SharedPilotsApp.jsx",
+      "bytes": 15924,
+      "sha256": "4821b8b310e4d6a6f97ae3431422bb5a756a1f03e994f3c9d34c76ae0545bea4"
+    },
+    {
+      "path": "src/threepart/pilots/bank.json",
+      "bytes": 24200,
+      "sha256": "6a08d21e160b9ae03d2c142bb79535f24f4d6edc9177e455dd125aae5eb5ac10"
+    },
+    {
+      "path": "src/threepart/pilots/engine.js",
+      "bytes": 10534,
+      "sha256": "90f5dcd7edccbddcbacb28aa237600c31fe43daa78f8170b47fb5e885893c5c5"
+    },
+    {
+      "path": "src/threepart/pilots/styles.css",
+      "bytes": 4738,
+      "sha256": "9f83a7929c14f7cee47eafcee6471a22aea0c9198febbd8e60a85784620e898a"
+    },
+    {
+      "path": "src/threepart/review-ladder.js",
+      "bytes": 8250,
+      "sha256": "e232ff1bd522ea3c41c287b39dc0af81a65b867c091f59af2c541bdeeff10980"
+    },
+    {
+      "path": "src/threepart/styles.css",
+      "bytes": 44183,
+      "sha256": "1695fe1749e54a8e6da39e7abcd49ae913513e48042912bb2acea03748514796"
+    },
+    {
+      "path": "src/threepart/worksheet.js",
+      "bytes": 1697,
+      "sha256": "d67dfafba6e1702eea0b25c3f2c5f90e3ca73b9ba72bd41581a18c3a400378a9"
+    },
+    {
+      "path": "src/visualContent.js",
+      "bytes": 4584,
+      "sha256": "d9c28ac2f6214312f72ca3b3fecf269ca4783977b603289016a08ca1653d183f"
+    },
+    {
+      "path": "tests/library-add-sub-expand.cjs",
+      "bytes": 6819,
+      "sha256": "e4f8027eae293c240fa2646d9f74f0e28c78f5dfe0de86c6e52388e93c4ac03b"
+    },
+    {
+      "path": "tests/library-add-sub-sequence.cjs",
+      "bytes": 5543,
+      "sha256": "e40986deb8a215c483ac84872af736c152f4efe96a81c9451642b2acd1d7ab1d"
+    },
+    {
+      "path": "tests/library-batch-two-render.cjs",
+      "bytes": 5652,
+      "sha256": "b49cbaf47b62c570556f08de1e3f33c8e3bf620ebb9368f8474cbe4122a830d3"
+    },
+    {
+      "path": "tests/library-batch-two.test.mjs",
+      "bytes": 7791,
+      "sha256": "20af62d7ef4a80602b9a830c7608f0591dcf2c9f82df140aa8e601127f03b3eb"
+    },
+    {
+      "path": "tests/library-bridge-sequence.cjs",
+      "bytes": 6797,
+      "sha256": "e5c6eeec2e8343877cdc237e2853022ab3de88e0b34a3a1b405d121731996a89"
+    },
+    {
+      "path": "tests/library-c1-counters.cjs",
+      "bytes": 4398,
+      "sha256": "255d029e23fca051b09416bc77614cefb777478d7446d4af061d05c83caabbee"
+    },
+    {
+      "path": "tests/library-c2-progressive.cjs",
+      "bytes": 6755,
+      "sha256": "41babf7ce20f2f05231594673c2249817f158429b480cab4d08470bfc76f5942"
+    },
+    {
+      "path": "tests/library-chain-stages.cjs",
+      "bytes": 6482,
+      "sha256": "8a546dbe42b66edf4a87e7c2bee7b0ed926f492b07c3ad08a79ca4db52d5e4fb"
+    },
+    {
+      "path": "tests/library-coordinated-stages.cjs",
+      "bytes": 5786,
+      "sha256": "e0cce9627a444d75f374071bbb199f5352ffa3bbf6b3578ad1376ecd49a28bbf"
+    },
+    {
+      "path": "tests/library-d1-groups.cjs",
+      "bytes": 3782,
+      "sha256": "f96452774e540981a3661333360ebb4c1cd83ac10e7489166c279356aaf4a502"
+    },
+    {
+      "path": "tests/library-division-choices.cjs",
+      "bytes": 7590,
+      "sha256": "d95cf668fa5bdaf388d4b68f8b5da6be4d02d30845a3a5d9033c0565b08cfdd3"
+    },
+    {
+      "path": "tests/library-feedback-review.cjs",
+      "bytes": 12337,
+      "sha256": "231e3a7ff44a68c089dc08e82892f6601b97895185f164f89a22ca7f65c1721c"
+    },
+    {
+      "path": "tests/library-m1-array.cjs",
+      "bytes": 6227,
+      "sha256": "fed764671c0db1d43a05e9b93af06a7647e1886882083c2d4408af2ef5804281"
+    },
+    {
+      "path": "tests/library-m3-branches.cjs",
+      "bytes": 4350,
+      "sha256": "d739d6c1ba2169e9399fa6d5ef3d9082bb05658b6f2dcea3bb23db4b1bfbacd0"
+    },
+    {
+      "path": "tests/library-m4-concept.cjs",
+      "bytes": 3683,
+      "sha256": "b8d998630e3027a3acf789eb403ec4f3736d182fc4a363362c20c87044344190"
+    },
+    {
+      "path": "tests/library-m5-25-plan.cjs",
+      "bytes": 5293,
+      "sha256": "55e3209e41aebf2cae42ad4a1269db9f58be921ef5628553de7e5c98cdf5d550"
+    },
+    {
+      "path": "tests/library-meaningful-products.cjs",
+      "bytes": 6728,
+      "sha256": "16754292b8460f42cd5b64411493b5f02b84d8046eeb6c11f1858427d28ea9b9"
+    },
+    {
+      "path": "tests/library-power-models.cjs",
+      "bytes": 6079,
+      "sha256": "b0f4719026db48aebc8efea924950f3ebbdab4e5dc25ff0cbade06d8e655a8cc"
+    },
+    {
+      "path": "tests/library-progressive-all.cjs",
+      "bytes": 9353,
+      "sha256": "5097b13e075ba7b4e4c248e8846aeb6ccfd8dcee86159891435dfe82658f3219"
+    },
+    {
+      "path": "tests/library-render.cjs",
+      "bytes": 3557,
+      "sha256": "df7d4d7ce06e4017b2ac5af3d23b9983908bf438dcd7561adffac6ae15b05624"
+    },
+    {
+      "path": "tests/library-routes.cjs",
+      "bytes": 1951,
+      "sha256": "12ce02e249d939465094d2507ddf909d2249553d928e922cbaf5dcf3b61796ee"
+    },
+    {
+      "path": "tests/library-square-parts.cjs",
+      "bytes": 5113,
+      "sha256": "9108b79a5749865b599cb84e8c773c7769deeb54adf0000856ee32a95de95e3c"
+    },
+    {
+      "path": "tests/library-visual-models.test.mjs",
+      "bytes": 6702,
+      "sha256": "b30efb8a56ddb0ed98ef9feaff1165b33caa73f987948d20736ed0cfba191801"
+    },
+    {
+      "path": "tests/library-visual-render.cjs",
+      "bytes": 3840,
+      "sha256": "f99e1797ed09c668f06fa5b9fd7c8b2cfd2b1d9addacb28834e2adf169fdface"
+    },
+    {
+      "path": "tests/library.test.mjs",
+      "bytes": 8228,
+      "sha256": "179869cab097919b2da527456d503a929751ea1a4e3523cf85ac9a1a3b3eb860"
+    },
+    {
+      "path": "tests/practice.test.mjs",
+      "bytes": 8520,
+      "sha256": "25b0306438e02b9c4d911811a4d5549e3ead85a46279b3a432aa2179b6027c8c"
+    },
+    {
+      "path": "tests/qa/add-sub.html",
+      "bytes": 259,
+      "sha256": "e5c0c57ca6650a565701d9f7d1b61e206534ef8ce8f0f54beea8ebb2bf071454"
+    },
+    {
+      "path": "tests/qa/add-sub.jsx",
+      "bytes": 1037,
+      "sha256": "ef0bf890140f43338a758585c285847b854c61c4aff507fce88a80db53adb61a"
+    },
+    {
+      "path": "tests/qa/division-anchor.html",
+      "bytes": 260,
+      "sha256": "b7b5dc6008a37badb23fa2755b9c0de7cc2da8fedf1577d5cc1f70988bb0c6bb"
+    },
+    {
+      "path": "tests/qa/division-anchor.jsx",
+      "bytes": 1039,
+      "sha256": "fd3d2186d448425484d183827971ed9f1214a1af31f2ba04bda4ca2d70692f2a"
+    },
+    {
+      "path": "tests/render.test.mjs",
+      "bytes": 4667,
+      "sha256": "553504408a8b1413bad8c201b0d1fb223ee948f3c600e7f1c3fd5e5c6dd4b5d9"
+    },
+    {
+      "path": "tests/sites-worker.test.mjs",
+      "bytes": 2219,
+      "sha256": "96af7b48906c6460c793356d7b6952f7d5026dbf5a502bec0d9297ff04201c26"
+    },
+    {
+      "path": "tests/three-part-adaptive-render.cjs",
+      "bytes": 4088,
+      "sha256": "5a0825d935a82d96043c8a3095b2813b83a5444b83bac6b0b799965b33f5cf06"
+    },
+    {
+      "path": "tests/three-part-adaptive.test.mjs",
+      "bytes": 6492,
+      "sha256": "ebd8a74b9f5b5cb7404ad52d0aa27019178485f0998ba78706e5e3f7f93afc86"
+    },
+    {
+      "path": "tests/three-part-amount-render.cjs",
+      "bytes": 4343,
+      "sha256": "945b7de86055e6ca4ba91e55d29bcc9481f2f07c5dc0e96d33744e6aee90f1aa"
+    },
+    {
+      "path": "tests/three-part-amount.test.mjs",
+      "bytes": 6576,
+      "sha256": "388f6fc49e601b17fe44c6c7f6570688bd5f25a2cdf2f3dfdfcb9540a84ac493"
+    },
+    {
+      "path": "tests/three-part-division-model-render.cjs",
+      "bytes": 3657,
+      "sha256": "b3294003b08f47d86deebded241438a39c79d399f087e01f89709c297a26ed92"
+    },
+    {
+      "path": "tests/three-part-division-model.test.mjs",
+      "bytes": 6195,
+      "sha256": "ec5f39d8910820a4a700cd067a0141cde1ebbf3981351df96dee15d5fa53c22c"
+    },
+    {
+      "path": "tests/three-part-growing-render.cjs",
+      "bytes": 3340,
+      "sha256": "236b6b689c3c657ac0c92acd02476bbe94dacc4041db28204e353a83d7956d8a"
+    },
+    {
+      "path": "tests/three-part-growing.test.mjs",
+      "bytes": 3504,
+      "sha256": "ffe9d9b400fbbd118b51495892635a2e35763b5f3605ba51a01c57fd08663fdc"
+    },
+    {
+      "path": "tests/three-part-ladder-render.cjs",
+      "bytes": 4247,
+      "sha256": "2010d824503e0d5a167e1e41ff5d89c644560e91a2f526c1cd9d4a6bc91e3203"
+    },
+    {
+      "path": "tests/three-part-ladder.test.mjs",
+      "bytes": 7493,
+      "sha256": "ffa12bba9845acd9fdd9d8a0f0f5325fc61e93fad2203febbc0ba0f62484a686"
+    },
+    {
+      "path": "tests/three-part-pilots.cjs",
+      "bytes": 6498,
+      "sha256": "cd012cb3ace71938094cb4fdd6c2d6bf0ae627138863c264446cf9fb8a8cab7e"
+    },
+    {
+      "path": "tests/three-part-render.cjs",
+      "bytes": 3344,
+      "sha256": "9a5786d6f8ba54ef1ed0757b6909ef1aa5dc6f13078e47881fafb3acd835a7e5"
+    },
+    {
+      "path": "tests/three-part-trials-render.cjs",
+      "bytes": 3351,
+      "sha256": "16d1c759ca4f9206b42610755c36d08c4a37e448cc57d888d73e70f4aa2a9f55"
+    },
+    {
+      "path": "tests/three-part-trials.test.mjs",
+      "bytes": 4715,
+      "sha256": "7e8053064afe35e89f362e5c8ec156e9dc3892344d25b8dcdc204ca3a5ff7b33"
+    },
+    {
+      "path": "tests/three-part-worksheet.test.mjs",
+      "bytes": 4185,
+      "sha256": "0e37b08c2e46a53089d3e89ae6b996f006c65839bec4949d67b82c18da6c5387"
+    },
+    {
+      "path": "tests/three-part.test.mjs",
+      "bytes": 9337,
+      "sha256": "c253613d13e53343b9452ec5bde91f0b9edb51672d80b09d288cc25ee5977478"
+    },
+    {
+      "path": "three-part.html",
+      "bytes": 294,
+      "sha256": "b241403270813f6575b1b965bb025d996bc9554435e2ef09f709532bf9dab726"
+    },
+    {
+      "path": "vite.config.mjs",
+      "bytes": 491,
+      "sha256": "91ff2bbd292de86f3b83495f101184e41a8722aec9a52e16510f48a5359fce54"
+    },
+    {
+      "path": "worker/index.js",
+      "bytes": 483,
+      "sha256": "2dd0615a445143933d88d4271f54f5d63ee951421fcd08c5a7617bb09c564389"
+    }
+  ]
+}

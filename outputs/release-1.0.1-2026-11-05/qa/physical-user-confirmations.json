@@ -1,0 +1,27 @@
+{
+  "source": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+  "recordedVN": "2026-11-05T21:47:38.784303+07:00",
+  "kind": "user-confirmed physical QA in this chat; not automated observation",
+  "checks": [
+    {
+      "check": "iPad Apple Pencil + correct/combo sound after Home ~10 seconds",
+      "device": "iPad Air 3 / QA package source119cece",
+      "question": "Viết đáp án bằng Apple Pencil chơi được; ra Home khoảng10 giây rồi mở ván mới còn tiếng câu đúng/combo?",
+      "answer": "tôi thử rồi ok",
+      "pass": true
+    },
+    {
+      "check": "iPhone tap Universal Link from outside app",
+      "device": "iPhone 13 Pro Max / QA package source119cece",
+      "url": "https://nham-nhanh.vercel.app/?vs=192361",
+      "localBackend": true,
+      "answer": "Mở app, thấy phòng QA link",
+      "pass": true
+    },
+    {
+      "check": "Invite UI repair preference",
+      "answer": "Chỉ ghi lỗi, chưa sửa",
+      "fixAuthorized": false
+    }
+  ]
+}

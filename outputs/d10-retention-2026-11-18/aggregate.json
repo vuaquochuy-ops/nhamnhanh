@@ -1,0 +1,686 @@
+{
+  "snapshotAtVN": "2026-11-18T16:19:16.376000+07:00",
+  "lastReceivedAtVN": "2026-11-18T16:15:36.496000+07:00",
+  "missing": [],
+  "definition": "First play = first_input or hoc_hanh_start in full observed history; return = same visitor plays on exactly VN date D0+10; D10 date must be completed.",
+  "unit": "visitor/device, not unique human; app and web not linked",
+  "eligibleThroughCohortVN": "2026-11-07",
+  "eligibleThroughReturnDateVN": "2026-11-17",
+  "qaIdentityCount": 209,
+  "excludedObservedVisitors": 116,
+  "mixedPlatformVisitors": 0,
+  "app": {
+    "overall": {
+      "returned": 13,
+      "eligible": 163,
+      "pct": 7.98
+    },
+    "cohorts": [
+      {
+        "cohort": "2026-10-16",
+        "d10_date": "2026-10-26",
+        "returned": 0,
+        "eligible": 1,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-20",
+        "d10_date": "2026-10-30",
+        "returned": 0,
+        "eligible": 2,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-29",
+        "d10_date": "2026-11-08",
+        "returned": 0,
+        "eligible": 7,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-30",
+        "d10_date": "2026-11-09",
+        "returned": 0,
+        "eligible": 5,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-31",
+        "d10_date": "2026-11-10",
+        "returned": 0,
+        "eligible": 2,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-11-03",
+        "d10_date": "2026-11-13",
+        "returned": 0,
+        "eligible": 2,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-11-04",
+        "d10_date": "2026-11-14",
+        "returned": 0,
+        "eligible": 3,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-11-05",
+        "d10_date": "2026-11-15",
+        "returned": 0,
+        "eligible": 1,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-11-06",
+        "d10_date": "2026-11-16",
+        "returned": 1,
+        "eligible": 5,
+        "pct": 20.0
+      },
+      {
+        "cohort": "2026-11-07",
+        "d10_date": "2026-11-17",
+        "returned": 12,
+        "eligible": 135,
+        "pct": 8.89
+      }
+    ],
+    "november_01_07": {
+      "returned": 13,
+      "eligible": 146,
+      "pct": 8.9
+    },
+    "not_mature_cohorts": {
+      "2026-11-08": 54,
+      "2026-11-09": 36,
+      "2026-11-10": 31,
+      "2026-11-11": 17,
+      "2026-11-12": 23,
+      "2026-11-13": 23,
+      "2026-11-14": 1482,
+      "2026-11-15": 1337,
+      "2026-11-16": 348,
+      "2026-11-17": 156,
+      "2026-11-18": 75
+    }
+  },
+  "web": {
+    "overall": {
+      "returned": 93,
+      "eligible": 12730,
+      "pct": 0.73
+    },
+    "cohorts": [
+      {
+        "cohort": "2026-10-09",
+        "d10_date": "2026-10-19",
+        "returned": 0,
+        "eligible": 7,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-10",
+        "d10_date": "2026-10-20",
+        "returned": 1,
+        "eligible": 19,
+        "pct": 5.26
+      },
+      {
+        "cohort": "2026-10-11",
+        "d10_date": "2026-10-21",
+        "returned": 0,
+        "eligible": 2,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-12",
+        "d10_date": "2026-10-22",
+        "returned": 0,
+        "eligible": 1,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-13",
+        "d10_date": "2026-10-23",
+        "returned": 0,
+        "eligible": 17,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-14",
+        "d10_date": "2026-10-24",
+        "returned": 25,
+        "eligible": 2392,
+        "pct": 1.05
+      },
+      {
+        "cohort": "2026-10-15",
+        "d10_date": "2026-10-25",
+        "returned": 4,
+        "eligible": 368,
+        "pct": 1.09
+      },
+      {
+        "cohort": "2026-10-16",
+        "d10_date": "2026-10-26",
+        "returned": 1,
+        "eligible": 150,
+        "pct": 0.67
+      },
+      {
+        "cohort": "2026-10-17",
+        "d10_date": "2026-10-27",
+        "returned": 4,
+        "eligible": 106,
+        "pct": 3.77
+      },
+      {
+        "cohort": "2026-10-18",
+        "d10_date": "2026-10-28",
+        "returned": 0,
+        "eligible": 42,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-19",
+        "d10_date": "2026-10-29",
+        "returned": 0,
+        "eligible": 64,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-20",
+        "d10_date": "2026-10-30",
+        "returned": 1,
+        "eligible": 62,
+        "pct": 1.61
+      },
+      {
+        "cohort": "2026-10-21",
+        "d10_date": "2026-10-31",
+        "returned": 5,
+        "eligible": 236,
+        "pct": 2.12
+      },
+      {
+        "cohort": "2026-10-22",
+        "d10_date": "2026-11-01",
+        "returned": 1,
+        "eligible": 74,
+        "pct": 1.35
+      },
+      {
+        "cohort": "2026-10-23",
+        "d10_date": "2026-11-02",
+        "returned": 0,
+        "eligible": 67,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-24",
+        "d10_date": "2026-11-03",
+        "returned": 0,
+        "eligible": 64,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-25",
+        "d10_date": "2026-11-04",
+        "returned": 0,
+        "eligible": 34,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-26",
+        "d10_date": "2026-11-05",
+        "returned": 0,
+        "eligible": 29,
+        "pct": 0.0
+      },
+      {
+        "cohort": "2026-10-27",
+        "d10_date": "2026-11-06",
+        "returned": 2,
+        "eligible": 494,
+        "pct": 0.4
+      },
+      {
+        "cohort": "2026-10-28",
+        "d10_date": "2026-11-07",
+        "returned": 11,
+        "eligible": 1846,
+        "pct": 0.6
+      },
+      {
+        "cohort": "2026-10-29",
+        "d10_date": "2026-11-08",
+        "returned": 6,
+        "eligible": 518,
+        "pct": 1.16
+      },
+      {
+        "cohort": "2026-10-30",
+        "d10_date": "2026-11-09",
+        "returned": 2,
+        "eligible": 225,
+        "pct": 0.89
+      },
+      {
+        "cohort": "2026-10-31",
+        "d10_date": "2026-11-10",
+        "returned": 1,
+        "eligible": 122,
+        "pct": 0.82
+      },
+      {
+        "cohort": "2026-11-01",
+        "d10_date": "2026-11-11",
+        "returned": 1,
+        "eligible": 51,
+        "pct": 1.96
+      },
+      {
+        "cohort": "2026-11-02",
+        "d10_date": "2026-11-12",
+        "returned": 1,
+        "eligible": 93,
+        "pct": 1.08
+      },
+      {
+        "cohort": "2026-11-03",
+        "d10_date": "2026-11-13",
+        "returned": 16,
+        "eligible": 4711,
+        "pct": 0.34
+      },
+      {
+        "cohort": "2026-11-04",
+        "d10_date": "2026-11-14",
+        "returned": 5,
+        "eligible": 507,
+        "pct": 0.99
+      },
+      {
+        "cohort": "2026-11-05",
+        "d10_date": "2026-11-15",
+        "returned": 2,
+        "eligible": 202,
+        "pct": 0.99
+      },
+      {
+        "cohort": "2026-11-06",
+        "d10_date": "2026-11-16",
+        "returned": 4,
+        "eligible": 124,
+        "pct": 3.23
+      },
+      {
+        "cohort": "2026-11-07",
+        "d10_date": "2026-11-17",
+        "returned": 0,
+        "eligible": 103,
+        "pct": 0.0
+      }
+    ],
+    "november_01_07": {
+      "returned": 29,
+      "eligible": 5791,
+      "pct": 0.5
+    },
+    "not_mature_cohorts": {
+      "2026-11-08": 77,
+      "2026-11-09": 66,
+      "2026-11-10": 89,
+      "2026-11-11": 61,
+      "2026-11-12": 43,
+      "2026-11-13": 44,
+      "2026-11-14": 916,
+      "2026-11-15": 2242,
+      "2026-11-16": 519,
+      "2026-11-17": 275,
+      "2026-11-18": 173
+    }
+  },
+  "historical_first_input_only": {
+    "app": {
+      "overall": {
+        "returned": 13,
+        "eligible": 163,
+        "pct": 7.98
+      },
+      "cohorts": [
+        {
+          "cohort": "2026-10-16",
+          "d10_date": "2026-10-26",
+          "returned": 0,
+          "eligible": 1,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-20",
+          "d10_date": "2026-10-30",
+          "returned": 0,
+          "eligible": 2,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-29",
+          "d10_date": "2026-11-08",
+          "returned": 0,
+          "eligible": 7,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-30",
+          "d10_date": "2026-11-09",
+          "returned": 0,
+          "eligible": 5,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-31",
+          "d10_date": "2026-11-10",
+          "returned": 0,
+          "eligible": 2,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-11-03",
+          "d10_date": "2026-11-13",
+          "returned": 0,
+          "eligible": 2,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-11-04",
+          "d10_date": "2026-11-14",
+          "returned": 0,
+          "eligible": 3,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-11-05",
+          "d10_date": "2026-11-15",
+          "returned": 0,
+          "eligible": 1,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-11-06",
+          "d10_date": "2026-11-16",
+          "returned": 1,
+          "eligible": 5,
+          "pct": 20.0
+        },
+        {
+          "cohort": "2026-11-07",
+          "d10_date": "2026-11-17",
+          "returned": 12,
+          "eligible": 135,
+          "pct": 8.89
+        }
+      ],
+      "november_01_07": {
+        "returned": 13,
+        "eligible": 146,
+        "pct": 8.9
+      },
+      "not_mature_cohorts": {
+        "2026-11-08": 54,
+        "2026-11-09": 36,
+        "2026-11-10": 31,
+        "2026-11-11": 17,
+        "2026-11-12": 23,
+        "2026-11-13": 23,
+        "2026-11-14": 1482,
+        "2026-11-15": 1337,
+        "2026-11-16": 348,
+        "2026-11-17": 156,
+        "2026-11-18": 75
+      }
+    },
+    "web": {
+      "overall": {
+        "returned": 93,
+        "eligible": 12730,
+        "pct": 0.73
+      },
+      "cohorts": [
+        {
+          "cohort": "2026-10-09",
+          "d10_date": "2026-10-19",
+          "returned": 0,
+          "eligible": 7,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-10",
+          "d10_date": "2026-10-20",
+          "returned": 1,
+          "eligible": 19,
+          "pct": 5.26
+        },
+        {
+          "cohort": "2026-10-11",
+          "d10_date": "2026-10-21",
+          "returned": 0,
+          "eligible": 2,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-12",
+          "d10_date": "2026-10-22",
+          "returned": 0,
+          "eligible": 1,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-13",
+          "d10_date": "2026-10-23",
+          "returned": 0,
+          "eligible": 17,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-14",
+          "d10_date": "2026-10-24",
+          "returned": 25,
+          "eligible": 2392,
+          "pct": 1.05
+        },
+        {
+          "cohort": "2026-10-15",
+          "d10_date": "2026-10-25",
+          "returned": 4,
+          "eligible": 368,
+          "pct": 1.09
+        },
+        {
+          "cohort": "2026-10-16",
+          "d10_date": "2026-10-26",
+          "returned": 1,
+          "eligible": 150,
+          "pct": 0.67
+        },
+        {
+          "cohort": "2026-10-17",
+          "d10_date": "2026-10-27",
+          "returned": 4,
+          "eligible": 106,
+          "pct": 3.77
+        },
+        {
+          "cohort": "2026-10-18",
+          "d10_date": "2026-10-28",
+          "returned": 0,
+          "eligible": 42,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-19",
+          "d10_date": "2026-10-29",
+          "returned": 0,
+          "eligible": 64,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-20",
+          "d10_date": "2026-10-30",
+          "returned": 1,
+          "eligible": 62,
+          "pct": 1.61
+        },
+        {
+          "cohort": "2026-10-21",
+          "d10_date": "2026-10-31",
+          "returned": 5,
+          "eligible": 236,
+          "pct": 2.12
+        },
+        {
+          "cohort": "2026-10-22",
+          "d10_date": "2026-11-01",
+          "returned": 1,
+          "eligible": 74,
+          "pct": 1.35
+        },
+        {
+          "cohort": "2026-10-23",
+          "d10_date": "2026-11-02",
+          "returned": 0,
+          "eligible": 67,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-24",
+          "d10_date": "2026-11-03",
+          "returned": 0,
+          "eligible": 64,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-25",
+          "d10_date": "2026-11-04",
+          "returned": 0,
+          "eligible": 34,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-26",
+          "d10_date": "2026-11-05",
+          "returned": 0,
+          "eligible": 29,
+          "pct": 0.0
+        },
+        {
+          "cohort": "2026-10-27",
+          "d10_date": "2026-11-06",
+          "returned": 2,
+          "eligible": 494,
+          "pct": 0.4
+        },
+        {
+          "cohort": "2026-10-28",
+          "d10_date": "2026-11-07",
+          "returned": 11,
+          "eligible": 1846,
+          "pct": 0.6
+        },
+        {
+          "cohort": "2026-10-29",
+          "d10_date": "2026-11-08",
+          "returned": 6,
+          "eligible": 518,
+          "pct": 1.16
+        },
+        {
+          "cohort": "2026-10-30",
+          "d10_date": "2026-11-09",
+          "returned": 2,
+          "eligible": 225,
+          "pct": 0.89
+        },
+        {
+          "cohort": "2026-10-31",
+          "d10_date": "2026-11-10",
+          "returned": 1,
+          "eligible": 122,
+          "pct": 0.82
+        },
+        {
+          "cohort": "2026-11-01",
+          "d10_date": "2026-11-11",
+          "returned": 1,
+          "eligible": 51,
+          "pct": 1.96
+        },
+        {
+          "cohort": "2026-11-02",
+          "d10_date": "2026-11-12",
+          "returned": 1,
+          "eligible": 93,
+          "pct": 1.08
+        },
+        {
+          "cohort": "2026-11-03",
+          "d10_date": "2026-11-13",
+          "returned": 16,
+          "eligible": 4711,
+          "pct": 0.34
+        },
+        {
+          "cohort": "2026-11-04",
+          "d10_date": "2026-11-14",
+          "returned": 5,
+          "eligible": 507,
+          "pct": 0.99
+        },
+        {
+          "cohort": "2026-11-05",
+          "d10_date": "2026-11-15",
+          "returned": 2,
+          "eligible": 202,
+          "pct": 0.99
+        },
+        {
+          "cohort": "2026-11-06",
+          "d10_date": "2026-11-16",
+          "returned": 4,
+          "eligible": 124,
+          "pct": 3.23
+        },
+        {
+          "cohort": "2026-11-07",
+          "d10_date": "2026-11-17",
+          "returned": 0,
+          "eligible": 103,
+          "pct": 0.0
+        }
+      ],
+      "november_01_07": {
+        "returned": 29,
+        "eligible": 5791,
+        "pct": 0.5
+      },
+      "not_mature_cohorts": {
+        "2026-11-08": 77,
+        "2026-11-09": 66,
+        "2026-11-10": 89,
+        "2026-11-11": 61,
+        "2026-11-12": 43,
+        "2026-11-13": 44,
+        "2026-11-14": 916,
+        "2026-11-15": 2242,
+        "2026-11-16": 519,
+        "2026-11-17": 265,
+        "2026-11-18": 168
+      }
+    }
+  },
+  "maturityDatesForLargeNativeCohorts": {
+    "2026-11-14": "2026-11-25T00:00:00+07:00",
+    "2026-11-15": "2026-11-26T00:00:00+07:00"
+  }
+}

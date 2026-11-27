@@ -1,0 +1,121 @@
+{
+  "fullRun": {
+    "pass": 123,
+    "fail": [
+      "test:tower-client",
+      "test:tower-screen-qa",
+      "test:copy",
+      "test:practice-client",
+      "test:training-net",
+      "test:training-library-v2-net"
+    ]
+  },
+  "rerunWithCleanDist": {
+    "test:training-net": "PASS",
+    "test:training-library-v2-net": "PASS"
+  },
+  "preExistingOnMain": [
+    "test:tower-client",
+    "test:tower-screen-qa",
+    "test:practice-client",
+    "test:copy"
+  ],
+  "snapshot": {
+    "snapshotAtVN": "2026-10-31T21:37:47.464000+07:00",
+    "lastReceivedAtVN": "2026-10-31T21:37:46.281000+07:00",
+    "units": "one personal best per owner and tier; owners are not unique people",
+    "totals": {
+      "1": 2526,
+      "2": 312,
+      "3": 131,
+      "4": 66,
+      "5": 20
+    },
+    "testFlags": 0,
+    "bytes": 8440,
+    "limitation": "Test accounts excluded; guest test owners cannot be joined to visitor flags."
+  },
+  "lastKeyToResultMs": {
+    "desktop1280": 10.3,
+    "offlineMobile375": 6.6,
+    "tier2Mobile375": 24.0,
+    "tier3Mobile375": 8.2,
+    "tier4Mobile375": 6.6,
+    "tier5Mobile375": 7.3
+  },
+  "limitations": [
+    "Browser emulation, no physical-device QA",
+    "Low-count snapshot rounding tested with synthetic data; all current tiers have >=20 owners",
+    "Guest test owners not joined to visitor flags"
+  ],
+  "actualLocalResultActions": [
+    [
+      "menu",
+      1
+    ],
+    [
+      "review",
+      1
+    ]
+  ],
+  "actualLocalViews": [
+    [
+      1,
+      "ticket",
+      0.4000000022351742
+    ],
+    [
+      1,
+      "bundle",
+      0.19999999925494194
+    ],
+    [
+      2,
+      "ticket",
+      0.10000000149011612
+    ],
+    [
+      3,
+      "ticket",
+      0
+    ],
+    [
+      4,
+      "ticket",
+      0
+    ],
+    [
+      5,
+      "ticket",
+      0
+    ]
+  ],
+  "release": {
+    "environment": "staging",
+    "healthOk": true,
+    "storageReady": true,
+    "databaseReady": true,
+    "databaseWritable": true,
+    "asset": "/_expo/static/js/web/index-c41ee24df141060b837cb336314368cd.js",
+    "sha256": "de6f6107e052f646ba411c6fa75f8c9114a95b20b808b0b2929efb43c5c00ed9",
+    "localByteMatch": true,
+    "appVersionPresent": true,
+    "stagingCommit": "9ee74daa43f8bf7e780a85928e9f8ca52742db0b",
+    "deploymentId": "9392c913-4d95-4e3a-8eef-65947168bdb5",
+    "liveAtVN": "2026-10-31T21:42:25.403+07:00",
+    "featureCommit": "e9a3355519d7ea7222860475165a6de6b85a0e3d",
+    "productionDeployed": false
+  },
+  "finalStagingUI": {
+    "completedEnglishRun": true,
+    "correctTier1Plural": true,
+    "goalGrade": "Grade 11",
+    "viewports": [
+      1280,
+      375
+    ],
+    "horizontalOverflow": false,
+    "consoleErrors": 0,
+    "guestSaved": true
+  }
+}

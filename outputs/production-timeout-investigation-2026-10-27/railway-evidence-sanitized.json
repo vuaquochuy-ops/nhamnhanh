@@ -1,0 +1,2270 @@
+{
+  "productionCommit": "51577a9f8e63a398897bca8f6e73b3e34ebeaa9a",
+  "deploymentId": "03913df3-1a23-4404-816c-116456a039b7",
+  "runtime": [
+    {
+      "timestamp": "2026-10-27T10:40:30.212219070Z",
+      "event": "account_request",
+      "requestId": "cmvqk14sn-c71abxdrqt",
+      "at": 1793097628928,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.5,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.3
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:40:30.272107176Z",
+      "event": "account_request",
+      "requestId": "cmvqk15tv-5crkxott2c",
+      "at": 1793097630266,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.59,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.25
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:40:50.455930079Z",
+      "event": "account_request",
+      "requestId": "cmvqk1kp3-0z68xjhknm",
+      "at": 1793097649011,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.84,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.36
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:40:50.455932839Z",
+      "event": "account_request",
+      "requestId": "cmvqk1kw6-3xfi4z5lhf",
+      "at": 1793097649234,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.24,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.83
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:41:10.414653997Z",
+      "event": "account_request",
+      "requestId": "cmvqk1vdh-is6dxvk70k",
+      "at": 1793097663501,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.37,
+      "stages": {
+        "session": 0.26,
+        "preferences": 0.18,
+        "records": 0.37,
+        "rating": 0.14,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:41:10.414665227Z",
+      "event": "account_request",
+      "requestId": "cmvqk1wtj-hh84qe8l1f",
+      "at": 1793097665287,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.29,
+      "stages": {
+        "session": 0.36,
+        "preferences": 0.24,
+        "records": 0.23,
+        "rating": 0.09,
+        "serialize": 0.05
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:41:50.316803628Z",
+      "event": "account_request",
+      "requestId": "cmvqk2rk1-a7nn0bfc8q",
+      "at": 1793097705077,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.58,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.26
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:42:10.322851424Z",
+      "event": "account_request",
+      "requestId": "cmvqk38td-0z7exc0rrr",
+      "at": 1793097727153,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.97,
+      "stages": {
+        "session": 0.24,
+        "preferences": 0.12,
+        "records": 0.22,
+        "rating": 0.12,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:42:11.452467462Z",
+      "event": "account_request",
+      "requestId": "cmvqk3bw3-xf8217wgk2",
+      "at": 1793097731449,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.1,
+      "stages": {
+        "session": 0.27,
+        "preferences": 0.13,
+        "records": 0.27,
+        "rating": 0.13,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:42:14.481696180Z",
+      "event": "account_request",
+      "requestId": "cmvqk3e82-wjn6jes3pj",
+      "at": 1793097734475,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.3,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:42:34.477193438Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqk3e82-wjn6jes3pj",
+      "at": 1793097733826,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8058,
+      "phase": "headers",
+      "reportedBy": "cmvqk3m0j-9fem1m0ojb"
+    },
+    {
+      "timestamp": "2026-10-27T10:42:34.477200838Z",
+      "event": "account_request",
+      "requestId": "cmvqk3m0j-9fem1m0ojb",
+      "at": 1793097745357,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.5,
+      "stages": {
+        "session": 0.17,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:44:15.163668769Z",
+      "event": "account_request",
+      "requestId": "cmvqk5rw0-90jvklbibc",
+      "at": 1793097845384,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 2.31,
+      "stages": {
+        "session": 1.01,
+        "preferences": 0.24,
+        "records": 0.35,
+        "rating": 0.3,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:44:15.163671539Z",
+      "event": "account_request",
+      "requestId": "cmvqk5v9l-pd5tp31r8s",
+      "at": 1793097849608,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.99,
+      "stages": {
+        "session": 0.29,
+        "preferences": 0.14,
+        "records": 0.23,
+        "rating": 0.1,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:44:55.291385986Z",
+      "event": "training_request",
+      "requestId": "cmvqk60j8-p4dzih7742",
+      "at": 1793097856470,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 33219.89,
+      "stages": {
+        "session": 0.24,
+        "auth": 0.04,
+        "body": 0.06,
+        "history": 224.26,
+        "state": 0.99,
+        "selection": 32993.27,
+        "serialize": 0.61
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:45:25.449227146Z",
+      "event": "account_request",
+      "requestId": "cmvqk7bml-5r67sg7f5p",
+      "at": 1793097918159,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.85,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.5
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:45:25.449231296Z",
+      "event": "account_request",
+      "requestId": "cmvqk7cva-z63zzb9jrp",
+      "at": 1793097919815,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.94,
+      "stages": {
+        "session": 0.24,
+        "preferences": 0.11,
+        "records": 0.24,
+        "rating": 0.09,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:45:25.449235496Z",
+      "event": "account_request",
+      "requestId": "cmvqk7eh6-ae3j9gvrdt",
+      "at": 1793097921110,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.04,
+      "stages": {
+        "session": 0.32,
+        "preferences": 0.11,
+        "records": 0.23,
+        "rating": 0.1,
+        "serialize": 0.05
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:46:05.491280440Z",
+      "event": "training_request",
+      "requestId": "cmvqk7k4s-hu7258omvj",
+      "at": 1793097929251,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 33638.06,
+      "stages": {
+        "session": 0.07,
+        "auth": 0.22,
+        "body": 0.04,
+        "history": 13.24,
+        "state": 0.05,
+        "selection": 33623.61,
+        "serialize": 0.36
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:46:05.491285070Z",
+      "event": "account_request",
+      "requestId": "cmvqk8c1b-p7dk7of6rk",
+      "at": 1793097964538,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.45,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.05
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:46:25.250871868Z",
+      "event": "account_request",
+      "requestId": "cmvqk8r8h-e9ao817v1v",
+      "at": 1793097984294,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.21,
+      "stages": {
+        "session": 0.3,
+        "preferences": 0.18,
+        "records": 0.26,
+        "rating": 0.14,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:46:26.310042282Z",
+      "event": "account_request",
+      "requestId": "cmvqk8sru-a6jubx0fqw",
+      "at": 1793097986302,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.26,
+      "stages": {
+        "session": 0.3,
+        "preferences": 0.11,
+        "records": 0.27,
+        "rating": 0.14,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:46:31.720679963Z",
+      "event": "account_request",
+      "requestId": "cmvqk8wmc-uix79ijmyc",
+      "at": 1793097991538,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 3.92,
+      "stages": {
+        "session": 0.05,
+        "serialize": 3.58
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:46:51.723358011Z",
+      "event": "account_request",
+      "requestId": "cmvqk9an7-le16adf35y",
+      "at": 1793098009370,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.33,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:47:11.707653837Z",
+      "event": "account_request",
+      "requestId": "cmvqk9lbg-iqbrddnv7l",
+      "at": 1793098023627,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.44,
+      "stages": {
+        "session": 0.04,
+        "serialize": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:47:11.707659667Z",
+      "event": "account_request",
+      "requestId": "cmvqk9qqm-o43atp6ecu",
+      "at": 1793098030269,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.23,
+      "stages": {
+        "session": 0.41,
+        "preferences": 0.17,
+        "records": 0.27,
+        "rating": 0.1,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:47:12.066341875Z",
+      "event": "account_request",
+      "requestId": "cmvqk9rrh-idr9lxfnom",
+      "at": 1793098032056,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.33,
+      "stages": {
+        "session": 0.28,
+        "preferences": 0.14,
+        "records": 0.3,
+        "rating": 0.09,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:47:42.223656518Z",
+      "event": "account_request",
+      "requestId": "cmvqka9up-v61p17mfpx",
+      "at": 1793098055167,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.21,
+      "stages": {
+        "session": 0.04,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:47:45.978819962Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqk3e82-wjn6jes3pj",
+      "at": 1793097733826,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8058,
+      "phase": "headers",
+      "reportedBy": "cmvqkai3j-7fnehf4jfp"
+    },
+    {
+      "timestamp": "2026-10-27T10:47:45.978824132Z",
+      "event": "account_request",
+      "requestId": "cmvqkai3j-7fnehf4jfp",
+      "at": 1793098065871,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.38,
+      "stages": {
+        "session": 0.17,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:48:25.997375013Z",
+      "event": "account_request",
+      "requestId": "cmvqkb6uz-1uaq3biqcb",
+      "at": 1793098097785,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.81,
+      "stages": {
+        "session": 0.4,
+        "preferences": 0.43,
+        "records": 0.46,
+        "rating": 0.16,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:48:28.036514404Z",
+      "event": "account_request",
+      "requestId": "cmvqkbe4n-z3azo4s7nh",
+      "at": 1793098108012,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 2.44,
+      "stages": {
+        "session": 0.83,
+        "preferences": 0.42,
+        "records": 0.59,
+        "rating": 0.15,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:48:47.981677953Z",
+      "event": "account_request",
+      "requestId": "cmvqkbmu5-nmf5bvgabw",
+      "at": 1793098118931,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 2.93,
+      "stages": {
+        "session": 0.06,
+        "serialize": 2.58
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:48:47.981681303Z",
+      "event": "account_request",
+      "requestId": "cmvqkbqso-qxrau8p6l9",
+      "at": 1793098123691,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.57,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.28
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:49:08.181123755Z",
+      "event": "training_request",
+      "requestId": "cmvqkbysd-vjcxfb6gik",
+      "at": 1793098134080,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 6807.2,
+      "stages": {
+        "session": 0.06,
+        "auth": 0.23,
+        "body": 0.04,
+        "history": 2881.93,
+        "state": 0.06,
+        "selection": 3924.3,
+        "serialize": 0.2
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:49:08.181126875Z",
+      "event": "account_request",
+      "requestId": "cmvqkbzxi-tg5exhzi4b",
+      "at": 1793098140909,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.14,
+      "stages": {
+        "session": 0.33,
+        "preferences": 0.14,
+        "records": 0.3,
+        "rating": 0.12,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:49:08.181130645Z",
+      "event": "account_request",
+      "requestId": "cmvqkc7l0-td1vqz74v6",
+      "at": 1793098145536,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.05,
+      "stages": {
+        "session": 0.26,
+        "preferences": 0.11,
+        "records": 0.27,
+        "rating": 0.12,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:49:17.948849811Z",
+      "event": "account_request",
+      "requestId": "cmvqkcgvg-53xqhswpdb",
+      "at": 1793098157940,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.62,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.29
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:49:19.410429083Z",
+      "event": "account_request",
+      "requestId": "cmvqkci90-vfigoouux2",
+      "at": 1793098159369,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.38,
+      "stages": {
+        "session": 0.04,
+        "serialize": 0.19
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:49:24.098630239Z",
+      "event": "account_request",
+      "requestId": "cmvqkclf5-zt5u7m8jll",
+      "at": 1793098164087,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.65,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.29
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:50:14.455542447Z",
+      "event": "account_request",
+      "requestId": "cmvqkdksk-gr3o1dhjho",
+      "at": 1793098209468,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.38,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:50:34.329145955Z",
+      "event": "account_request",
+      "requestId": "cmvqke3q9-sihvjt3n42",
+      "at": 1793098233860,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.5,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:52:04.538378709Z",
+      "event": "account_request",
+      "requestId": "cmvqkfzfl-6g8ibq56bp",
+      "at": 1793098322201,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.06,
+      "stages": {
+        "session": 0.3,
+        "preferences": 0.14,
+        "records": 0.25,
+        "rating": 0.11,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:52:12.554140365Z",
+      "event": "account_request",
+      "requestId": "cmvqkg6ep-8clisn663w",
+      "at": 1793098332462,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.07,
+      "stages": {
+        "session": 0.28,
+        "preferences": 0.1,
+        "records": 0.29,
+        "rating": 0.13,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:52:32.384842640Z",
+      "event": "account_request",
+      "requestId": "cmvqkgfy7-5iei0z4tpo",
+      "at": 1793098343551,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.51,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:52:32.384845480Z",
+      "event": "account_request",
+      "requestId": "cmvqkgiit-mo80jih74p",
+      "at": 1793098346450,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.71,
+      "stages": {
+        "session": 0.22,
+        "serialize": 0.25
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:52:52.400474967Z",
+      "event": "training_request",
+      "requestId": "cmvqkgrwj-bhop66v4gk",
+      "at": 1793098359226,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 6288.24,
+      "stages": {
+        "session": 0.05,
+        "auth": 0.15,
+        "body": 0.03,
+        "history": 21.12,
+        "state": 0.06,
+        "selection": 6266.32,
+        "serialize": 0.16
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:53:52.924706474Z",
+      "event": "account_request",
+      "requestId": "cmvqkib22-bipuliwfnr",
+      "at": 1793098429842,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.35,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.05
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:53:52.924765113Z",
+      "event": "account_request",
+      "requestId": "cmvqki8jd-vyrpoyyb81",
+      "at": 1793098426765,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.37,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:54:12.827304055Z",
+      "event": "account_request",
+      "requestId": "cmvqkim6n-xijw8lcgos",
+      "at": 1793098444443,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.84,
+      "stages": {
+        "session": 0.32,
+        "preferences": 0.19,
+        "records": 0.3,
+        "rating": 0.08,
+        "serialize": 0.63
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:55:13.204744868Z",
+      "event": "account_request",
+      "requestId": "cmvqkk0ny-medp4ryymo",
+      "at": 1793098509650,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.66,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.27
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:55:14.842019128Z",
+      "event": "account_request",
+      "requestId": "cmvqkk4mo-r96qdcw3na",
+      "at": 1793098514816,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.59,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.25
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:55:16.202810975Z",
+      "event": "account_request",
+      "requestId": "cmvqkk5kh-aemy2sby0o",
+      "at": 1793098515973,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.51,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:55:22.857529093Z",
+      "event": "account_request",
+      "requestId": "cmvqkkaj9-l8f5my6xh7",
+      "at": 1793098522825,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.57,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:55:42.924426638Z",
+      "event": "account_request",
+      "requestId": "cmvqkkmqb-7vqsez8smt",
+      "at": 1793098538755,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.12,
+      "stages": {
+        "session": 0.24,
+        "preferences": 0.25,
+        "records": 0.26,
+        "rating": 0.09,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:55:42.924465027Z",
+      "event": "account_request",
+      "requestId": "cmvqkko88-6m5l7dtw0t",
+      "at": 1793098540461,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.96,
+      "stages": {
+        "session": 0.29,
+        "preferences": 0.16,
+        "records": 0.17,
+        "rating": 0.09,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:55:44.915368149Z",
+      "event": "account_request",
+      "requestId": "cmvqkkre3-n7187jo70s",
+      "at": 1793098544735,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.44,
+      "stages": {
+        "session": 0.04,
+        "serialize": 0.17
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:56:04.912147932Z",
+      "event": "account_request",
+      "requestId": "cmvqkkzop-kzq14d4i0f",
+      "at": 1793098555360,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.5,
+      "stages": {
+        "session": 0.09,
+        "serialize": 0.19
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:56:04.912153642Z",
+      "event": "account_request",
+      "requestId": "cmvqkl0s9-pkp8lzusu8",
+      "at": 1793098556994,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.58,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.27
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:56:45.085231958Z",
+      "event": "account_request",
+      "requestId": "cmvqklujf-hj3jd2ng2k",
+      "at": 1793098595339,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.89,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.32
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:56:45.085235577Z",
+      "event": "account_request",
+      "requestId": "cmvqklvbh-o5xwjmxuqz",
+      "at": 1793098596348,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.5,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.21
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:56:45.364269247Z",
+      "event": "account_request",
+      "requestId": "cmvqkm24p-nctho570ag",
+      "at": 1793098605325,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.46,
+      "stages": {
+        "session": 0.28,
+        "preferences": 0.28,
+        "records": 0.3,
+        "rating": 0.22,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:56:47.683346230Z",
+      "event": "account_request",
+      "requestId": "cmvqkm3xr-iii55pnuj1",
+      "at": 1793098607620,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.99,
+      "stages": {
+        "session": 0.31,
+        "preferences": 0.1,
+        "records": 0.19,
+        "rating": 0.1,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:57:48.082727235Z",
+      "event": "account_request",
+      "requestId": "cmvqkndtj-63ge5f5zyo",
+      "at": 1793098667128,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.91,
+      "stages": {
+        "session": 0.09,
+        "serialize": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:57:48.105193016Z",
+      "event": "account_request",
+      "requestId": "cmvqkneow-yp3bd2qzzn",
+      "at": 1793098668096,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.53,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.21
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:58:08.080311610Z",
+      "event": "account_request",
+      "requestId": "cmvqknqah-labkby7gcv",
+      "at": 1793098683128,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.73,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.31
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:58:08.080316969Z",
+      "event": "account_request",
+      "requestId": "cmvqknrp7-r0sdskgc3a",
+      "at": 1793098687710,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.07,
+      "stages": {
+        "session": 0.23,
+        "preferences": 0.18,
+        "records": 0.31,
+        "rating": 0.14,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:58:09.251296151Z",
+      "event": "account_request",
+      "requestId": "cmvqknv68-tms3qebybx",
+      "at": 1793098689247,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.48,
+      "stages": {
+        "session": 0.25,
+        "preferences": 0.09,
+        "records": 0.33,
+        "rating": 0.17,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:58:17.398526472Z",
+      "event": "account_request",
+      "requestId": "cmvqko1ev-lxh989pqkm",
+      "at": 1793098697394,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 3.51,
+      "stages": {
+        "session": 0.07,
+        "serialize": 3.02
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:58:20.107799518Z",
+      "event": "account_request",
+      "requestId": "cmvqko3cl-ivfw68rhbz",
+      "at": 1793098700092,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.49,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.16
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:59:00.150164854Z",
+      "event": "training_request",
+      "requestId": "s915c1d29f5907270",
+      "at": 1793098701235,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 32734.58,
+      "stages": {
+        "session": 0.16,
+        "auth": 0.17,
+        "body": 0.03,
+        "history": 181.69,
+        "state": 0.07,
+        "selection": 32551.9,
+        "serialize": 0.14
+      }
+    },
+    {
+      "timestamp": "2026-10-27T10:59:30.189089086Z",
+      "event": "training_request",
+      "requestId": "s7f6da19dbcd8db20",
+      "at": 1793098733988,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 31509.72,
+      "stages": {
+        "session": 0.1,
+        "auth": 0.1,
+        "body": 0.03,
+        "history": 20.5,
+        "state": 0.05,
+        "selection": 31488.5,
+        "serialize": 0.15
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:00:00.254000423Z",
+      "event": "training_request",
+      "requestId": "sc92b8ddbab6cd3da",
+      "at": 1793098765512,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 31904.41,
+      "stages": {
+        "session": 0.08,
+        "auth": 0.07,
+        "body": 0.03,
+        "history": 20.53,
+        "state": 0.06,
+        "selection": 31883.03,
+        "serialize": 0.18
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:00:00.254003353Z",
+      "event": "account_request",
+      "requestId": "cmvqkoinv-udshcrhsds",
+      "at": 1793098797425,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.55,
+      "stages": {
+        "session": 0.04,
+        "serialize": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:00:39.993300806Z",
+      "event": "training_request",
+      "requestId": "scb7609658abb4e41",
+      "at": 1793098797449,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 34861.99,
+      "stages": {
+        "session": 0.11,
+        "auth": 0.19,
+        "body": 0.03,
+        "history": 23.26,
+        "state": 0.06,
+        "selection": 34837.9,
+        "serialize": 0.12
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:00:39.993306746Z",
+      "event": "account_request",
+      "requestId": "cmvqkoodo-3v8xotb5xj",
+      "at": 1793098832334,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.71,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.33
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:01:09.976589075Z",
+      "event": "training_request",
+      "requestId": "s4e0d3ba0af45bcae",
+      "at": 1793098832363,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 33647.6,
+      "stages": {
+        "session": 0.12,
+        "auth": 0.17,
+        "body": 0.02,
+        "history": 20.1,
+        "state": 0.06,
+        "selection": 33626.48,
+        "serialize": 0.35
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:01:09.976596334Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkoinv-udshcrhsds",
+      "at": 1793098719355,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8784,
+      "phase": "headers",
+      "reportedBy": "cmvqkorr7-cpdwvzbkyu"
+    },
+    {
+      "timestamp": "2026-10-27T11:01:09.976600534Z",
+      "event": "account_request",
+      "requestId": "cmvqkorr7-cpdwvzbkyu",
+      "at": 1793098866019,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.39,
+      "stages": {
+        "session": 0.1,
+        "serialize": 0.15
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:01:09.976604574Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkoodo-3v8xotb5xj",
+      "at": 1793098726764,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8002,
+      "phase": "headers",
+      "reportedBy": "cmvqkow3k-ufcwvd7xrg"
+    },
+    {
+      "timestamp": "2026-10-27T11:01:09.976607914Z",
+      "event": "account_request",
+      "requestId": "cmvqkow3k-ufcwvd7xrg",
+      "at": 1793098866021,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.34,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.19
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:01:39.983559014Z",
+      "event": "training_request",
+      "requestId": "sd54ff881a3906544",
+      "at": 1793098866022,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 32232.78,
+      "stages": {
+        "session": 0.07,
+        "auth": 0.06,
+        "body": 0.02,
+        "history": 22.93,
+        "state": 0.08,
+        "selection": 32209.04,
+        "serialize": 0.19
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:01:39.983562054Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkorr7-cpdwvzbkyu",
+      "at": 1793098731139,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 9002,
+      "phase": "headers",
+      "reportedBy": "cmvqkp2k5-l5g0rcq2ln"
+    },
+    {
+      "timestamp": "2026-10-27T11:01:39.983564524Z",
+      "event": "account_request",
+      "requestId": "cmvqkp2k5-l5g0rcq2ln",
+      "at": 1793098898264,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.4,
+      "stages": {
+        "session": 0.08,
+        "serialize": 0.18
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910361628Z",
+      "event": "training_request",
+      "requestId": "sd66dc65b62b8e6c2",
+      "at": 1793098898265,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 32533.68,
+      "stages": {
+        "session": 0.07,
+        "auth": 0.05,
+        "body": 0.02,
+        "history": 20.82,
+        "state": 0.04,
+        "selection": 32512.25,
+        "serialize": 0.13
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910364688Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkow3k-ufcwvd7xrg",
+      "at": 1793098736768,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8002,
+      "phase": "headers",
+      "reportedBy": "cmvqkp5d0-qx4jkauy3j"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910368258Z",
+      "event": "account_request",
+      "requestId": "cmvqkp5d0-qx4jkauy3j",
+      "at": 1793098930809,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.54,
+      "stages": {
+        "session": 0.11,
+        "serialize": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910371308Z",
+      "event": "account_request",
+      "requestId": "cmvqkpa5l-akpw81b6ub",
+      "at": 1793098930826,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.21,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910374438Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkp5d0-qx4jkauy3j",
+      "at": 1793098748772,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8002,
+      "phase": "headers",
+      "reportedBy": "cmvqkphpj-gemjrq3281"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910377688Z",
+      "event": "account_request",
+      "requestId": "cmvqkphpj-gemjrq3281",
+      "at": 1793098930858,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.51,
+      "stages": {
+        "session": 0.12,
+        "serialize": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910380998Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkp2k5-l5g0rcq2ln",
+      "at": 1793098745141,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8999,
+      "phase": "headers",
+      "reportedBy": "cmvqkpgg9-ssor5ylktl"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910384528Z",
+      "event": "account_request",
+      "requestId": "cmvqkpgg9-ssor5ylktl",
+      "at": 1793098930859,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.41,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.910388538Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkpa5l-akpw81b6ub",
+      "at": 1793098754985,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8000,
+      "phase": "headers",
+      "reportedBy": "cmvqkphve-a0t3d29w6b"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912099549Z",
+      "event": "account_request",
+      "requestId": "cmvqkphve-a0t3d29w6b",
+      "at": 1793098930861,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.17,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912104489Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkphve-a0t3d29w6b",
+      "at": 1793098764987,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8000,
+      "phase": "headers",
+      "reportedBy": "cmvqkpr4s-q9uerzlfj6"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912108799Z",
+      "event": "account_request",
+      "requestId": "cmvqkpr4s-q9uerzlfj6",
+      "at": 1793098930893,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.29,
+      "stages": {
+        "session": 0.12,
+        "serialize": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912113919Z",
+      "event": "account_request",
+      "requestId": "cmvqkpuln-oq26d55vbr",
+      "at": 1793098930911,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 2.81,
+      "stages": {
+        "session": 0.04,
+        "serialize": 2.57
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912118888Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkphpj-gemjrq3281",
+      "at": 1793098764775,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8015,
+      "phase": "headers",
+      "reportedBy": "cmvqkq08n-wk4odbspj8"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912123118Z",
+      "event": "account_request",
+      "requestId": "cmvqkq08n-wk4odbspj8",
+      "at": 1793098930935,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.32,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.13
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912127578Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkpr4s-q9uerzlfj6",
+      "at": 1793098776988,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8001,
+      "phase": "headers",
+      "reportedBy": "cmvqkq3h9-17zkcfge56"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912132168Z",
+      "event": "account_request",
+      "requestId": "cmvqkq3h9-17zkcfge56",
+      "at": 1793098930952,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.23,
+      "stages": {
+        "session": 0.09,
+        "serialize": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912136628Z",
+      "event": "account_request",
+      "requestId": "cmvqkqgsz-z6ajbnbo5w",
+      "at": 1793098930967,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.2,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.912140728Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkq3h9-17zkcfge56",
+      "at": 1793098792989,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8001,
+      "phase": "headers",
+      "reportedBy": "cmvqkqlzy-algw9f9rf9"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915300392Z",
+      "event": "account_request",
+      "requestId": "cmvqkqlzy-algw9f9rf9",
+      "at": 1793098930970,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.2,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915306752Z",
+      "event": "account_request",
+      "requestId": "sdd14f5f1531b7398",
+      "at": 1793098930983,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.22,
+      "stages": {
+        "session": 0.07,
+        "serialize": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915311142Z",
+      "event": "training_request",
+      "requestId": "s31441b8a09e6647e",
+      "at": 1793098930984,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 492.25,
+      "stages": {
+        "session": 0.05,
+        "auth": 0.05,
+        "body": 0.02,
+        "history": 21.41,
+        "state": 0.09,
+        "selection": 470.19,
+        "serialize": 0.1
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915315302Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkqlzy-algw9f9rf9",
+      "at": 1793098816990,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8001,
+      "phase": "headers",
+      "reportedBy": "cmvqkrfbk-b26bqrav2z"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915320922Z",
+      "event": "account_request",
+      "requestId": "cmvqkrfbk-b26bqrav2z",
+      "at": 1793098931477,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.3,
+      "stages": {
+        "session": 0.09,
+        "serialize": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915324882Z",
+      "event": "account_request",
+      "requestId": "s9d15a3f9a6baaba9",
+      "at": 1793098931478,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.2,
+      "stages": {
+        "session": 0.08,
+        "serialize": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915328422Z",
+      "event": "account_request",
+      "requestId": "s1466d96ab2a333f5",
+      "at": 1793098931502,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.25,
+      "stages": {
+        "session": 0.11,
+        "serialize": 0.02
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915331762Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkrfbk-b26bqrav2z",
+      "at": 1793098854992,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8001,
+      "phase": "headers",
+      "reportedBy": "cmvqks8n6-vwxsiqojbz"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915335522Z",
+      "event": "account_request",
+      "requestId": "cmvqks8n6-vwxsiqojbz",
+      "at": 1793098931503,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.2,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.915339482Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkqgsz-z6ajbnbo5w",
+      "at": 1793098810259,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 104912,
+      "phase": "headers",
+      "reportedBy": "cmvqksrdi-s74plvbq5j"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.916187857Z",
+      "event": "account_request",
+      "requestId": "cmvqksrdi-s74plvbq5j",
+      "at": 1793098931505,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.15,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.916192297Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqksrdi-s74plvbq5j",
+      "at": 1793098917270,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8317,
+      "phase": "headers",
+      "reportedBy": "cmvqkt0wl-ybxn7lhnlx"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.916195247Z",
+      "event": "account_request",
+      "requestId": "cmvqkt0wl-ybxn7lhnlx",
+      "at": 1793098931505,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.18,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.01
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.916198907Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqks8n6-vwxsiqojbz",
+      "at": 1793098892994,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8001,
+      "phase": "headers",
+      "reportedBy": "cmvqkt1yr-mzi1fo8d7d"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:19.916203707Z",
+      "event": "account_request",
+      "requestId": "cmvqkt1yr-mzi1fo8d7d",
+      "at": 1793098931751,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.43,
+      "stages": {
+        "session": 0.19,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:02:25.364100183Z",
+      "event": "account_request",
+      "requestId": "s43cdb28e7044cf45",
+      "at": 1793098945358,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.5,
+      "stages": {
+        "session": 0.13,
+        "serialize": 0.04
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:03:05.384691709Z",
+      "event": "training_request",
+      "requestId": "s25dbe06b44ebb824",
+      "at": 1793098984225,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 547.65,
+      "stages": {
+        "session": 0.12,
+        "auth": 0.07,
+        "body": 0.03,
+        "history": 23.98,
+        "state": 0.05,
+        "selection": 522.92,
+        "serialize": 0.09
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:03:05.384700119Z",
+      "event": "training_request",
+      "requestId": "see6503ddddecbd4d",
+      "at": 1793098984773,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 521.33,
+      "stages": {
+        "session": 0.1,
+        "auth": 0.06,
+        "body": 0.03,
+        "history": 21.66,
+        "state": 0.09,
+        "selection": 498.91,
+        "serialize": 0.14
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:03:25.355586275Z",
+      "event": "account_request",
+      "requestId": "cmvqkuikc-doojb4i5cy",
+      "at": 1793099000005,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.7,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.47
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:04:15.279303485Z",
+      "event": "account_request",
+      "requestId": "cmvqkvig2-8llvrl4fbj",
+      "at": 1793099046576,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 2.69,
+      "stages": {
+        "session": 0.05,
+        "serialize": 2.12
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:04:15.279309684Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkq08n-wk4odbspj8",
+      "at": 1793098788791,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 259087,
+      "phase": "headers",
+      "reportedBy": "cmvqkvkas-u7az0csgsp"
+    },
+    {
+      "timestamp": "2026-10-27T11:04:15.279313794Z",
+      "event": "account_request",
+      "requestId": "cmvqkvkas-u7az0csgsp",
+      "at": 1793099048403,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.95,
+      "stages": {
+        "session": 0.17,
+        "serialize": 0.46
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:04:45.288992427Z",
+      "event": "training_request",
+      "requestId": "sbcb8784289eef78f",
+      "at": 1793099048666,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 32405.76,
+      "stages": {
+        "session": 0.13,
+        "auth": 0.17,
+        "body": 0.03,
+        "history": 26.47,
+        "state": 0.04,
+        "selection": 32378.41,
+        "serialize": 0.12
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:05:15.374031615Z",
+      "event": "training_request",
+      "requestId": "s582a2417afcdd0d1",
+      "at": 1793099081126,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 32522.27,
+      "stages": {
+        "session": 0.1,
+        "auth": 0.16,
+        "body": 0.03,
+        "history": 24.98,
+        "state": 0.05,
+        "selection": 32496.35,
+        "serialize": 0.14
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:05:55.368366496Z",
+      "event": "training_request",
+      "requestId": "s6280a614cff5067e",
+      "at": 1793099113667,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 33110.76,
+      "stages": {
+        "session": 0.13,
+        "auth": 0.16,
+        "body": 0.04,
+        "history": 28.22,
+        "state": 0.05,
+        "selection": 33081.62,
+        "serialize": 0.15
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:06:25.422108073Z",
+      "event": "training_request",
+      "requestId": "s7e5dec86ba055e22",
+      "at": 1793099146807,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 33387.43,
+      "stages": {
+        "session": 0.13,
+        "auth": 0.16,
+        "body": 0.03,
+        "history": 23.84,
+        "state": 0.04,
+        "selection": 33362.69,
+        "serialize": 0.14
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:06:25.422114553Z",
+      "event": "training_request",
+      "requestId": "sfda02463eb51ac20",
+      "at": 1793099180235,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 515.55,
+      "stages": {
+        "session": 0.09,
+        "auth": 0.05,
+        "body": 0.03,
+        "history": 21.53,
+        "state": 0.06,
+        "selection": 493.21,
+        "serialize": 0.12
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:06:55.373940311Z",
+      "event": "training_request",
+      "requestId": "s855743b7d72b713e",
+      "at": 1793099180752,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 32519.62,
+      "stages": {
+        "session": 0.12,
+        "auth": 0.13,
+        "body": 0.06,
+        "history": 26.95,
+        "state": 0.05,
+        "selection": 32491.88,
+        "serialize": 0.11
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:08:17.377426612Z",
+      "event": "account_request",
+      "requestId": "cmvql0v8x-xvzs385spq",
+      "at": 1793099295977,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.47,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.2
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:09:37.192962085Z",
+      "event": "account_request",
+      "requestId": "cmvql2e4i-jq5g7um5vy",
+      "at": 1793099367750,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 1.12,
+      "stages": {
+        "session": 0.27,
+        "preferences": 0.14,
+        "records": 0.23,
+        "rating": 0.18,
+        "serialize": 0.03
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:10:27.191579663Z",
+      "event": "account_client_failure",
+      "requestId": "cmvqkzcg4-t9c37talw6",
+      "at": 1793099224516,
+      "outcome": "API_TIMEOUT",
+      "elapsedMs": 8003,
+      "phase": "headers",
+      "reportedBy": "cmvql3grt-fij29n2bt3"
+    },
+    {
+      "timestamp": "2026-10-27T11:10:27.191588773Z",
+      "event": "account_request",
+      "requestId": "cmvql3grt-fij29n2bt3",
+      "at": 1793099417628,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.87,
+      "stages": {
+        "session": 0.39,
+        "serialize": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:10:27.191595812Z",
+      "event": "account_request",
+      "requestId": "cmvql3gxk-gyju2s9zp6",
+      "at": 1793099417823,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.5,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.21
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:11:07.467504967Z",
+      "event": "account_request",
+      "requestId": "cmvql4c1v-5he4hlbz83",
+      "at": 1793099457674,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.36,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.05
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:11:15.092069332Z",
+      "event": "account_request",
+      "requestId": "cmvql4p3r-vdeaecuhg4",
+      "at": 1793099475078,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.53,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:11:15.223041059Z",
+      "event": "account_request",
+      "requestId": "cmvql4p7g-4chgezx08d",
+      "at": 1793099475209,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.49,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.21
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:11:15.554062642Z",
+      "event": "account_request",
+      "requestId": "s3498d4f76f671150",
+      "at": 1793099475379,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.82,
+      "stages": {
+        "session": 0.11,
+        "serialize": 0.19
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:11:15.554065581Z",
+      "event": "account_request",
+      "requestId": "s740028b6ad9a0834",
+      "at": 1793099475455,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.52,
+      "stages": {
+        "session": 0.12,
+        "serialize": 0.19
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:11:45.490651898Z",
+      "event": "account_request",
+      "requestId": "cmvql59op-vlay3sb66h",
+      "at": 1793099501803,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.58,
+      "stages": {
+        "session": 0.06,
+        "serialize": 0.28
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:11:45.490657178Z",
+      "event": "account_request",
+      "requestId": "cmvql5azq-impb7oai85",
+      "at": 1793099502772,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.53,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.24
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:12:15.431092890Z",
+      "event": "account_request",
+      "requestId": "cmvql5xrv-2rd5kad0lv",
+      "at": 1793099532970,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.54,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.23
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:12:15.431100040Z",
+      "event": "account_request",
+      "requestId": "cmvql5xy6-mkfe9oezxj",
+      "at": 1793099533198,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.46,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.22
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:12:16.259161288Z",
+      "event": "account_request",
+      "requestId": "cmvql6d8t-7ykvz42g7t",
+      "at": 1793099536252,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.55,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.26
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:12:22.930271686Z",
+      "event": "account_request",
+      "requestId": "cmvql65e7-f44uu0x2fo",
+      "at": 1793099542926,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.51,
+      "stages": {
+        "session": 0.08,
+        "serialize": 0.23
+      }
+    },
+    {
+      "timestamp": "2026-10-27T11:12:23.209799374Z",
+      "event": "account_request",
+      "requestId": "cmvql65m5-vlnodk8vrn",
+      "at": 1793099543134,
+      "status": 200,
+      "outcome": "finished",
+      "totalMs": 0.57,
+      "stages": {
+        "session": 0.05,
+        "serialize": 0.28
+      }
+    }
+  ],
+  "http": [
+    {
+      "timestamp": "2026-10-27T10:58:28.674564360Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 8007,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":8007}]"
+    },
+    {
+      "timestamp": "2026-10-27T10:58:37.080905551Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 7997,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":7997}]"
+    },
+    {
+      "timestamp": "2026-10-27T10:58:46.285075295Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 7790,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":7790}]"
+    },
+    {
+      "timestamp": "2026-10-27T10:58:47.931133069Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 750,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":750}]"
+    },
+    {
+      "timestamp": "2026-10-27T10:58:57.483868382Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 8003,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":8002}]"
+    },
+    {
+      "timestamp": "2026-10-27T10:59:05.900256115Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 8004,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":8004}]"
+    },
+    {
+      "timestamp": "2026-10-27T10:59:15.105443342Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 8000,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":8000}]"
+    },
+    {
+      "timestamp": "2026-10-27T11:02:11.476684372Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 76447,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:03:04.773630844Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 548,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:03:05.294911149Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 545,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:04:16.665154652Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 8000,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":7999}]"
+    },
+    {
+      "timestamp": "2026-10-27T11:04:25.077731978Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 7999,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":7999}]"
+    },
+    {
+      "timestamp": "2026-10-27T11:04:29.142468983Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 2798,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":2798}]"
+    },
+    {
+      "timestamp": "2026-10-27T11:04:40.452916141Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 8002,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":8002}]"
+    },
+    {
+      "timestamp": "2026-10-27T11:04:48.861901137Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 8000,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":8000}]"
+    },
+    {
+      "timestamp": "2026-10-27T11:04:58.067754753Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 499,
+      "totalDuration": 7999,
+      "upstreamErrors": "[{\"deploymentInstanceID\":\"4afdda9b-99c4-4ca2-a908-00ee215c696c\",\"error\":\"client has closed the request before the server could send a response\",\"duration\":7995}]"
+    },
+    {
+      "timestamp": "2026-10-27T11:06:20.750970574Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 104399,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:07:27.041889640Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 109205,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:07:27.102807273Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 100935,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:07:27.194739484Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 91885,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:07:37.418365348Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 32021,
+      "upstreamErrors": ""
+    },
+    {
+      "timestamp": "2026-10-27T11:07:47.818726648Z",
+      "method": "GET",
+      "path": "/api/training",
+      "httpStatus": 200,
+      "totalDuration": 34000,
+      "upstreamErrors": ""
+    }
+  ],
+  "resourceMetrics": {
+    "service": {
+      "id": "8ed91cc7-20d5-47a5-9285-aea52533b4b6",
+      "name": "nham-nhanh-giai-doan-1"
+    },
+    "environment": {
+      "id": "0d13a721-4d3d-4474-be69-abc11739f754",
+      "name": "production"
+    },
+    "metrics": [
+      {
+        "measurement": "CPU_USAGE",
+        "current": 0,
+        "average": 0.09337150954356847,
+        "min": 0,
+        "max": 1.2213455,
+        "sampleCount": 241
+      },
+      {
+        "measurement": "CPU_LIMIT",
+        "current": 8,
+        "average": 7.966804979253112,
+        "min": 0,
+        "max": 8,
+        "sampleCount": 241
+      },
+      {
+        "measurement": "MEMORY_USAGE_GB",
+        "current": 1.228115968,
+        "average": 1.4352145888132781,
+        "min": 0,
+        "max": 2.773311488,
+        "sampleCount": 241
+      },
+      {
+        "measurement": "MEMORY_LIMIT_GB",
+        "current": 8,
+        "average": 7.966804979253112,
+        "min": 0,
+        "max": 8,
+        "sampleCount": 241
+      }
+    ]
+  }
+}

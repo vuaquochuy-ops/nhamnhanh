@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "url": "http://127.0.0.1:65436/three-part.html?course=C3&session=try",
+  "html": 200,
+  "assets": [
+    {
+      "asset": "c3-bridge-16-7.png",
+      "sha256": "66ea7121d2292a5a813c5d2d97593bf8ec208094c519f24180006177aaa0699c",
+      "http": 200
+    },
+    {
+      "asset": "d6-groups-432.png",
+      "sha256": "5c983933b2efe10ef8aa1bf25c771742fb649dcc3aa2c3f84f9cd15e2b73c4a1",
+      "http": 200
+    }
+  ],
+  "packagedRoute": true,
+  "sourceGameChanged": false
+}

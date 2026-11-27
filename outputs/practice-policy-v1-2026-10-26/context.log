@@ -1,0 +1,19 @@
+
+> test:training-library-context
+> node --import tsx traininglibrarycontexttest.ts
+
+(node:97686) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS guided origin binds on entry, survives JSON/reload and all three phase starts without client guided state
+PASS active-exam reload preserves origin but keeps interrupted-answer timing exclusion
+PASS catalog browsing and explicit resume preserve the existing guided session
+PASS explicit new free start clears origin and stays free after reload/phase changes
+PASS continuing work in an already visible saved run also cancels the pending free-start intent
+PASS lost legacy origin is not guessed from a current matching suggestion
+PASS valid legacy saved context survives reload and upgrades when a fresh assessment starts
+PASS selecting a goal cannot retroactively claim a free in-flight exam; a fresh pass can close it
+PASS reselecting an unfinished goal resumes its assessment identity; reactivation cannot reuse an old result
+PASS new entry invalidates stale-tab commands and freezes the selected mode
+PASS owner claim preserves saved origin and requires the destination epoch
+PASS transactional API persists origin and retries guided entry idempotently across reopen/next phase/pass
+{"status":"PASS","checks":12}

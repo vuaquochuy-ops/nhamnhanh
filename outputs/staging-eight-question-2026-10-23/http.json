@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-10-23T06:44:19.596Z",
+  "url": "https://nham-practice-web-staging.up.railway.app",
+  "rootStatus": 200,
+  "bundleStatus": 200,
+  "script": "/_expo/static/js/web/index-2710b7246255584352109f2579ce822c.js",
+  "batches": [
+    {
+      "skill": "P2",
+      "mode": "mixed",
+      "total": 8,
+      "minCorrect": 7,
+      "targetMs": null
+    },
+    {
+      "skill": "P2",
+      "mode": "speed",
+      "total": 8,
+      "minCorrect": 7,
+      "targetMs": 3340
+    },
+    {
+      "skill": "C8",
+      "mode": "speed",
+      "total": 8,
+      "minCorrect": 7,
+      "targetMs": 3670
+    }
+  ],
+  "sharedTestAccountUntouched": true,
+  "checks": "HTTP API and shipped bundle only; no browser/device visual QA"
+}

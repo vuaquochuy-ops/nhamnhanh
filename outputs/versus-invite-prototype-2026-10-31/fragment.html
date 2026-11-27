@@ -1,0 +1,52 @@
+<div id="nn-invite-demo"><div id="nn-invite-root"></div></div>
+<style>
+#nn-invite-demo{--nn-paper:#EEF2F7;--nn-ink:#1C2A4A;--nn-soft:#5B6B8C;--nn-grid:#DCE4EE;--nn-major:#C6D3E3;--nn-yellow:#FFE45C;--nn-green:#1E8C6E;--nn-white:#FFFFFF;--nn-red:#D6362F;color:var(--nn-ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color-scheme:light}
+#nn-invite-demo *{box-sizing:border-box}
+#nn-invite-demo .nn-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:4px 96px 14px 0}
+#nn-invite-demo .nn-actors{display:flex;gap:4px;flex-wrap:wrap}
+#nn-invite-demo .nn-toolbar button{font:inherit;font-size:14px;min-height:40px;padding:9px 12px;border:1px solid var(--nn-major);border-radius:8px;background:var(--nn-white);color:var(--nn-ink)}
+#nn-invite-demo .nn-toolbar button[aria-pressed=true]{background:var(--nn-ink);color:var(--nn-white);border-color:var(--nn-ink)}
+#nn-invite-demo .nn-toolbar .nn-reset{border:0;background:transparent;color:var(--nn-soft);padding-inline:0;text-decoration:underline;text-underline-offset:4px}
+#nn-invite-demo .nn-stage{display:grid;grid-template-columns:minmax(0,390px) minmax(0,260px);justify-content:center;align-items:start;gap:30px}
+#nn-invite-demo .nn-mobile-controls{display:none}
+#nn-invite-demo .nn-device{border:1px solid var(--nn-major);border-radius:16px;overflow:hidden;background-color:var(--nn-paper);color:var(--nn-ink);position:relative}
+#nn-invite-demo .nn-appbar{height:59px;background:var(--nn-paper);border-bottom:2px solid var(--nn-ink);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 22px}
+#nn-invite-demo .nn-appbar strong{font-size:21px;font-weight:900;letter-spacing:-.6px}
+#nn-invite-demo .nn-appbar span{font-size:13px;color:var(--nn-soft)}
+#nn-invite-demo .nn-game{height:720px;position:relative;display:flex;background-image:linear-gradient(to right,var(--nn-grid) 1px,transparent 1px),linear-gradient(to bottom,var(--nn-grid) 1px,transparent 1px);background-size:24px 24px}
+#nn-invite-demo .nn-game>div{flex:1;min-height:0}
+#nn-invite-demo .nn-toast{position:absolute;bottom:10px;left:12px;right:12px;border-radius:10px;background:var(--nn-ink);color:var(--nn-white);font-size:14px;line-height:21px;padding:10px 12px;pointer-events:none;z-index:4}
+#nn-invite-demo .nn-toast:empty{display:none}
+#nn-invite-demo .nn-aside{display:flex;flex-direction:column;gap:22px;padding-top:4px;min-width:0}
+#nn-invite-demo .nn-review-label{font-size:14px;line-height:21px;color:var(--nn-soft)}
+#nn-invite-demo .nn-scenario{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:500}
+#nn-invite-demo select{font:inherit;font-size:14px;color:var(--nn-ink);background:var(--nn-white);border:1px solid var(--nn-major);border-radius:8px;min-height:42px;padding:9px 10px;width:100%;max-width:100%}
+#nn-invite-demo .nn-message{background:var(--nn-white);border:1px solid var(--nn-major);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+#nn-invite-demo .nn-message-who{font-size:14px;font-weight:600;color:var(--nn-soft)}
+#nn-invite-demo .nn-message p{margin:0;font-size:16px;line-height:24px}
+#nn-invite-demo .nn-message-link{font-size:13px;color:var(--nn-soft);overflow-wrap:anywhere}
+#nn-invite-demo .nn-open,#nn-invite-demo .nn-guide{font:inherit;font-size:14px;font-weight:600;color:var(--nn-ink);background:var(--nn-yellow);border:1px solid var(--nn-ink);border-radius:9px;padding:12px;min-height:44px;line-height:20px}
+#nn-invite-demo .nn-guide{background:var(--nn-white)}
+#nn-invite-demo .nn-chain{border-top:1px solid var(--nn-major);padding-top:20px;display:flex;flex-direction:column;gap:14px}
+#nn-invite-demo .nn-chain h3{font-size:16px;font-weight:600;margin:0;line-height:24px}
+#nn-invite-demo .nn-edge{display:flex;flex-direction:column;gap:6px;color:var(--nn-soft)}
+#nn-invite-demo .nn-edge>div{display:flex;align-items:center;gap:10px;line-height:26px;font-size:17px}
+#nn-invite-demo .nn-edge>span{font-size:12px;line-height:18px}
+#nn-invite-demo .nn-arrow{font-size:22px}
+#nn-invite-demo .nn-edge-done .nn-person{background:var(--nn-yellow);color:var(--nn-ink);padding:0 5px;border-radius:4px}
+#nn-invite-demo .nn-edge-done>span{color:var(--nn-green)}
+#nn-invite-demo .nn-helper{font-size:13px;line-height:20px;color:var(--nn-soft);margin:0}
+#nn-invite-demo .nn-events{font-size:13px;line-height:20px;border-top:1px solid var(--nn-major);padding-top:14px}
+#nn-invite-demo summary{min-height:44px;display:list-item;align-content:center}
+#nn-invite-demo .nn-events ol{padding-left:18px;margin:8px 0 0}
+#nn-invite-demo .nn-events li{margin-bottom:10px}
+#nn-invite-demo .nn-events small{display:block;font-size:12px;color:var(--nn-soft);overflow-wrap:anywhere}
+#nn-invite-demo .nn-rules{color:var(--nn-soft);font-size:14px;line-height:22px}
+#nn-invite-demo .nn-rules p{margin:8px 0}
+#nn-invite-demo ::selection{background:var(--nn-yellow);color:var(--nn-ink)}
+#nn-invite-demo input{caret-color:var(--nn-ink)}
+#nn-invite-demo .nn-game *{scrollbar-color:var(--nn-major) var(--nn-paper);scrollbar-width:thin}
+@media(max-width:620px){#nn-invite-demo .nn-toolbar{padding-right:0;gap:8px}#nn-invite-demo .nn-toolbar button{min-height:44px;padding:9px 10px}#nn-invite-demo .nn-stage{grid-template-columns:minmax(0,390px);gap:22px}#nn-invite-demo .nn-game{height:680px}#nn-invite-demo .nn-aside{gap:18px}#nn-invite-demo .nn-appbar{padding-inline:18px}#nn-invite-demo .nn-mobile-controls{display:flex;justify-content:center;margin-bottom:10px}#nn-invite-demo .nn-mobile-controls:empty{display:none}}
+@media(prefers-reduced-motion:reduce){#nn-invite-demo *{animation:none!important;transition:none!important}}
+</style>
+<script>/* PREVIEW_BUNDLE */</script>

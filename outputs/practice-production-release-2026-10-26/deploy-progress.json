@@ -1,0 +1,41 @@
+{
+  "timeUtc": "2026-10-26 16:26:37 UTC",
+  "deployments": [
+    {
+      "id": "f7135514-368e-497a-9abb-4c1a319e49f6",
+      "status": "BUILDING",
+      "createdAt": "2026-10-26T16:25:29.098Z",
+      "updatedAt": "2026-10-26T16:25:32.286Z",
+      "meta": {
+        "reason": "deploy",
+        "commitMessage": "feat(practice): release approved library on production web",
+        "commitHash": "c5c8bb5e755362476421b58dde6890c4808d7a32",
+        "branch": "main"
+      }
+    },
+    {
+      "id": "eab90dc8-b508-43ba-86a5-15e52552f2b1",
+      "status": "SUCCESS",
+      "createdAt": "2026-10-26T16:23:21.834Z",
+      "updatedAt": "2026-10-26T16:24:09.282Z",
+      "meta": {
+        "reason": "deploy",
+        "commitMessage": "feat(practice): release approved library on production web",
+        "commitHash": "c5c8bb5e755362476421b58dde6890c4808d7a32",
+        "branch": "codex/practice-production-20261026"
+      }
+    },
+    {
+      "id": "78950515-18ce-4ade-a51c-7cb14e059afc",
+      "status": "REMOVED",
+      "createdAt": "2026-10-24T16:40:28.468Z",
+      "updatedAt": "2026-10-26T16:24:12.672Z",
+      "meta": {
+        "reason": "deploy",
+        "commitMessage": "Preserve waiting room identity across transient HTTP failures",
+        "commitHash": "ed17e7f58e05f56881340ee222d35a9875ab8328",
+        "branch": "main"
+      }
+    }
+  ]
+}

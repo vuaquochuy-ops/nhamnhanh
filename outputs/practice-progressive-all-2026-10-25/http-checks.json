@@ -1,0 +1,60 @@
+{
+  "checkedAtVN": "2026-10-25T14:09:17.576852+07:00",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/library.html",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/library.html?batch=1",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/library.html?batch=2",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/App.jsx",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/ProgressiveModels.jsx",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/progressive-state.js",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/progressive-families.js",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/visual-models.css",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/App.jsx",
+      "status": 200,
+      "contentMatched": true
+    }
+  ],
+  "unchangedSourceFiles": {
+    "src/library/engine.js": "81310222778671f4f0eb07d5d4cc75685a5222213b3a24fbeb23fa23fe4f6800",
+    "public/learning-library.json": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+  },
+  "limit": "HTTP and exact source/module checks, not browser visual QA."
+}

@@ -1,0 +1,356 @@
+(node:36696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "at": "2026-10-27T04:22:13.932Z",
+  "source": "9755d0c",
+  "scenario": "real optimistic React player hook + real production command handler + temporary SQLite",
+  "course": "M3",
+  "prompt": "31 × 2",
+  "targetMs": 3432,
+  "budgetMs": 5720,
+  "answerElapsedMs": 2300,
+  "optimistic": "20/20 local rows",
+  "confirmed": "qualified",
+  "trace": [
+    {
+      "at": 1000000,
+      "action": "OPEN"
+    },
+    {
+      "at": 1000000,
+      "action": "START"
+    },
+    {
+      "at": 1000000,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1000500,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1000750,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1003300,
+      "action": "BATCH",
+      "steps": [
+        {
+          "action": "BEGIN"
+        },
+        {
+          "action": "SUBMIT",
+          "elapsed": 2300
+        },
+        {
+          "action": "EXAM_NEXT"
+        }
+      ]
+    },
+    {
+      "at": 1005850,
+      "action": "BATCH",
+      "steps": [
+        {
+          "action": "BEGIN"
+        },
+        {
+          "action": "SUBMIT",
+          "elapsed": 2300
+        },
+        {
+          "action": "EXAM_NEXT"
+        }
+      ]
+    },
+    {
+      "at": 1008400,
+      "action": "BATCH",
+      "steps": [
+        {
+          "action": "BEGIN"
+        },
+        {
+          "action": "SUBMIT",
+          "elapsed": 2300
+        },
+        {
+          "action": "EXAM_NEXT"
+        }
+      ]
+    },
+    {
+      "at": 1008400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1008900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1008900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1008900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1009400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1009400,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1009400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1009900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1009900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1009900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1010400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1010400,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1010400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1010900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1010900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1010900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1011400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1011400,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1011400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1011900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1011900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1011900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1012400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1012400,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1012400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1012900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1012900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1012900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1013400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1013400,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1013400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1013900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1013900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1013900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1014400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1014400,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1014400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1014900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1014900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1014900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1015400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1015400,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1015400,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1015900,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1015900,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1015900,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1016400,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1016400,
+      "action": "EXAM_NEXT",
+      "result": "qualified"
+    }
+  ],
+  "sounds": [
+    "win"
+  ],
+  "expected": "qualified",
+  "clientQualified": 20,
+  "serverQualified": 17,
+  "clientCompletion": {
+    "M3": {
+      "exam": false
+    }
+  },
+  "serverCompletion": {
+    "M3": {
+      "exam": false
+    }
+  },
+  "freshPass": true,
+  "winSounds": 1,
+  "clientRows": [
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified"
+  ],
+  "serverRows": [
+    "qualified",
+    "interrupted",
+    "interrupted",
+    "interrupted",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified",
+    "qualified"
+  ]
+}

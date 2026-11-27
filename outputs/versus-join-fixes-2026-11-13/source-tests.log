@@ -1,0 +1,624 @@
+FAIL test
+
+> test
+> tsx selftest.ts
+
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+Emitted 'error' event on WebSocket instance at:
+    at emitErrorAndClose (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:1074:13)
+    at ClientRequest.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:912:5)
+    at ClientRequest.emit (node:events:508:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at Socket.socketErrorListener (node:_http_client:574:5)
+    at Socket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'ECONNREFUSED',
+  [errors]: [
+    Error: connect ECONNREFUSED ::1:3001
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '::1',
+      port: 3001
+    },
+    Error: connect ECONNREFUSED 127.0.0.1:3001
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '127.0.0.1',
+      port: 3001
+    }
+  ]
+}
+
+Node.js v24.10.0
+
+PASS test:survival
+FAIL test:group
+
+> test:group
+> tsx grouptest.ts
+
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+Emitted 'error' event on WebSocket instance at:
+    at emitErrorAndClose (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:1074:13)
+    at ClientRequest.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:912:5)
+    at ClientRequest.emit (node:events:508:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at Socket.socketErrorListener (node:_http_client:574:5)
+    at Socket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'ECONNREFUSED',
+  [errors]: [
+    Error: connect ECONNREFUSED ::1:3002
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '::1',
+      port: 3002
+    },
+    Error: connect ECONNREFUSED 127.0.0.1:3002
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '127.0.0.1',
+      port: 3002
+    }
+  ]
+}
+
+Node.js v24.10.0
+
+PASS test:accounts
+PASS test:recovery
+PASS test:hardening
+PASS test:skills
+PASS test:research
+PASS test:rating
+PASS test:input
+FAIL test:input-net
+
+> test:input-net
+> tsx inputnettest.ts
+
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+Emitted 'error' event on WebSocket instance at:
+    at emitErrorAndClose (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:1074:13)
+    at ClientRequest.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:912:5)
+    at ClientRequest.emit (node:events:508:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at Socket.socketErrorListener (node:_http_client:574:5)
+    at Socket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'ECONNREFUSED',
+  [errors]: [
+    Error: connect ECONNREFUSED ::1:3001
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '::1',
+      port: 3001
+    },
+    Error: connect ECONNREFUSED 127.0.0.1:3001
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '127.0.0.1',
+      port: 3001
+    }
+  ]
+}
+
+Node.js v24.10.0
+
+PASS test:feedback
+PASS test:queue
+PASS test:survey
+PASS test:survey-client
+PASS test:temple
+PASS test:analytics
+PASS test:feel
+PASS test:guest
+PASS test:engagement
+PASS test:versus-history
+FAIL test:versus-results
+
+> test:versus-results
+> tsx versusresultnettest.ts
+
+node:internal/deps/undici/undici:15845
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:15845:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Bot.request (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/versusresultnettest.ts:14:13)
+    at async Bot.connect (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/versusresultnettest.ts:24:20)
+    at async pair (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/versusresultnettest.ts:31:34)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/versusresultnettest.ts:36:2) {
+  [cause]: AggregateError [ECONNREFUSED]: 
+      at internalConnectMultiple (node:net:1134:18)
+      at afterConnectMultiple (node:net:1715:7) {
+    code: 'ECONNREFUSED',
+    [errors]: [
+      Error: connect ECONNREFUSED ::1:3001
+          at createConnectionError (node:net:1678:14)
+          at afterConnectMultiple (node:net:1708:16) {
+        errno: -61,
+        code: 'ECONNREFUSED',
+        syscall: 'connect',
+        address: '::1',
+        port: 3001
+      },
+      Error: connect ECONNREFUSED 127.0.0.1:3001
+          at createConnectionError (node:net:1678:14)
+          at afterConnectMultiple (node:net:1708:16) {
+        errno: -61,
+        code: 'ECONNREFUSED',
+        syscall: 'connect',
+        address: '127.0.0.1',
+        port: 3001
+      }
+    ]
+  }
+}
+
+Node.js v24.10.0
+
+PASS test:password-reset
+PASS test:report-events
+PASS test:activation
+PASS test:activation-client
+PASS test:report-optimization
+PASS test:return-survey
+FAIL test:report-performance
+
+> test:report-performance
+> tsx reportperformancetest.ts
+
+(node:47863) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Báo cáo mất 34811 ms, vượt ngân sách 10000 ms cho 3600 người.
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/reportperformancetest.ts:55:1)
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:691:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:sprint-result
+PASS test:sprint-result-client
+PASS test:manual-recovery
+PASS test:mastery
+FAIL test:question-net
+
+> test:question-net
+> tsx questionnettest.ts
+
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: connect ECONNREFUSED 127.0.0.1:3001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+Emitted 'error' event on WebSocket instance at:
+    at emitErrorAndClose (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:1074:13)
+    at ClientRequest.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:912:5)
+    at ClientRequest.emit (node:events:508:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at Socket.socketErrorListener (node:_http_client:574:5)
+    at Socket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -61,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3001
+}
+
+Node.js v24.10.0
+
+PASS test:mastery-tracking
+PASS test:mastery-tracking-client
+PASS test:questions
+PASS test:question-tickets
+PASS test:sprint-entry-client
+PASS test:native-audio
+PASS test:native-client
+PASS test:library-measure-client
+PASS test:delete-account
+PASS test:audio-preferences
+PASS test:throne-share-client
+PASS test:group-throne
+PASS test:group-session
+FAIL test:group-session-net
+
+> test:group-session-net
+> tsx groupsessionnettest.ts
+
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1134:18)
+    at afterConnectMultiple (node:net:1715:7)
+Emitted 'error' event on WebSocket instance at:
+    at emitErrorAndClose (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:1074:13)
+    at ClientRequest.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:912:5)
+    at ClientRequest.emit (node:events:508:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at Socket.socketErrorListener (node:_http_client:574:5)
+    at Socket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'ECONNREFUSED',
+  [errors]: [
+    Error: connect ECONNREFUSED ::1:3002
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '::1',
+      port: 3002
+    },
+    Error: connect ECONNREFUSED 127.0.0.1:3002
+        at createConnectionError (node:net:1678:14)
+        at afterConnectMultiple (node:net:1708:16) {
+      errno: -61,
+      code: 'ECONNREFUSED',
+      syscall: 'connect',
+      address: '127.0.0.1',
+      port: 3002
+    }
+  ]
+}
+
+Node.js v24.10.0
+
+PASS test:group-tracking-client
+FAIL test:library-measure-net
+
+> test:library-measure-net
+> tsx librarymeasurenettest.ts
+
+(node:49219) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:49408) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/librarymeasurenettest.ts:18:140) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:versus-combat
+PASS test:library-measure
+PASS test:versus-entry-client
+FAIL test:versus-combat-net
+
+> test:versus-combat-net
+> tsx versuscombatnettest.ts
+
+node:events:486
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: connect ECONNREFUSED 127.0.0.1:3001
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+Emitted 'error' event on WebSocket instance at:
+    at emitErrorAndClose (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:1074:13)
+    at ClientRequest.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/analytics-timeout-20261112/server/node_modules/ws/lib/websocket.js:912:5)
+    at ClientRequest.emit (node:events:508:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at Socket.socketErrorListener (node:_http_client:574:5)
+    at Socket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -61,
+  code: 'ECONNREFUSED',
+  syscall: 'connect',
+  address: '127.0.0.1',
+  port: 3001
+}
+
+Node.js v24.10.0
+
+FAIL test:group-persistence
+
+> test:group-persistence
+> tsx grouppersistencetest.ts
+
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/grouppersistencetest.ts:11
+async function boot(){child=spawn(process.execPath,['--import','tsx','index.ts'],{cwd:process.cwd(),env:{...process.env,DB_PATH:join(folder,'test.sqlite'),PORT:String(port),ADMIN_TOKEN:'restart-test-only'},stdio:'ignore'});for(let i=0;i<100;i++){try{const r=await fetch(`http://127.0.0.1:${port}/health`);if(r.ok)return;}catch{}await sleep(50);}throw Error('Không khởi động được server kiểm thử restart');}
+                                                                                                                                                                                                                                                                                                                                                               ^
+
+Error: Không khởi động được server kiểm thử restart
+    at boot (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/grouppersistencetest.ts:11:352)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/grouppersistencetest.ts:15:2)
+
+Node.js v24.10.0
+
+PASS test:versus-client
+PASS test:group-feedback-client
+PASS test:group-connection-client
+PASS test:duel-feedback
+FAIL test:versus-pairs-net
+
+> test:versus-pairs-net
+> tsx versuspairsnettest.ts
+
+(node:50087) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/versuspairsnettest.ts:5
+if(!['127.0.0.1','localhost'].includes(new URL(url).hostname)||!process.env.DB_PATH)throw Error('Chỉ thử bằng server/DB tạm cục bộ.');
+                                                                                          ^
+
+Error: Chỉ thử bằng server/DB tạm cục bộ.
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/versuspairsnettest.ts:5:91)
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:691:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.10.0
+
+PASS test:versus-pairs
+FAIL test:versus-entry-net
+
+> test:versus-entry-net
+> tsx versusentrynettest.ts
+
+(node:49847) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Server must start on isolated ephemeral port
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/versusentrynettest.ts:33:47) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:tower-tracking
+PASS test:tower-client
+PASS test:tower
+PASS test:tower-report-v2
+PASS test:tower-report-performance
+PASS test:i18n
+FAIL test:language-account
+
+> test:language-account
+> tsx languageaccounttest.ts
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:15845:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/languageaccounttest.ts:3:90)
+    at async main (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/languageaccounttest.ts:6:14) {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:39159
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16) {
+    errno: -61,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 39159
+  }
+}
+
+PASS test:copy
+FAIL test:tower-net
+
+> test:tower-net
+> tsx towernettest.ts
+
+(node:50181) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"event":"account_request","requestId":"sc4f2b7679cbd0585","at":1794588867994,"status":200,"outcome":"finished","totalMs":2.3,"stages":{"session":0.6,"preferences":0.28,"records":0.32,"rating":0.22,"serialize":0.05}}
+{"event":"account_request","requestId":"s298d640488abeb68","at":1794588867998,"status":200,"outcome":"finished","totalMs":2.03,"stages":{"session":0.52,"preferences":0.19,"records":0.42,"rating":0.31,"serialize":0.09}}
+[report-cache] {"event":"discarded","reason":"control-revision","elapsedMs":16953}
+node:internal/deps/undici/undici:15845
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:15845:13
+    at async Browser.call (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/towernettest.ts:12:106)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/towernettest.ts:45:16) {
+  [cause]: Error: read ECONNRESET
+      at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -54,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+
+Node.js v24.10.0
+
+PASS test:link-entry
+PASS test:safety
+PASS test:tower-screen-qa
+PASS test:safety-client
+FAIL test:safety-net
+
+> test:safety-net
+> tsx safetynettest.ts
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:51279) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/safetynettest.ts:29:151) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:practice
+PASS test:practice-screen
+FAIL test:practice-history
+
+> test:practice-history
+> tsx practicehistorytest.ts
+
+(node:51534) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:15845:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/practicehistorytest.ts:52:83)
+    at async main (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/practicehistorytest.ts:55:13) {
+  [cause]: Error: connect ECONNREFUSED 127.0.0.1:39159
+      at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16) {
+    errno: -61,
+    code: 'ECONNREFUSED',
+    syscall: 'connect',
+    address: '127.0.0.1',
+    port: 39159
+  }
+}
+
+PASS test:practice-client
+PASS test:practice-cache
+FAIL test:server-package
+
+> test:server-package
+> node serverpackagetest.cjs
+
+Error: Packaged server did not start: (node:51639) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at Timeout.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/serverpackagetest.cjs:22:36)
+    at listOnTimeout (node:internal/timers:608:17)
+    at process.processTimers (node:internal/timers:543:7)
+
+PASS test:account-session-client
+PASS test:auth-feedback-client
+PASS test:practice-performance
+PASS test:practice-tracking-client
+PASS test:practice-tracking
+PASS test:connection-timing
+FAIL test:training-net
+
+> test:training-net
+> tsx trainingnettest.ts
+
+(node:52621) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/trainingnettest.ts:27
+      () => reject(Error("Local server did not start: " + output)),
+                   ^
+
+Error: Local server did not start: (node:52632) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at Timeout.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/trainingnettest.ts:27:20)
+    at listOnTimeout (node:internal/timers:608:17)
+    at process.processTimers (node:internal/timers:543:7)
+
+Node.js v24.10.0
+
+PASS test:i18n-ui
+PASS test:training-explanations
+FAIL test:training-fixtures
+
+> test:training-fixtures
+> tsx trainingfixturetest.ts
+
+(node:53165) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS staging-only bootstrap, rollback, import lock, case isolation, frozen recommendation clock, stale-case protection, saved progress and no ranked writes
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/trainingfixturetest.ts:62
+  const timeout=setTimeout(()=>reject(Error('Fixture HTTP server timeout: '+output)),15000);
+                                      ^
+
+Error: Fixture HTTP server timeout: (node:53534) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at Timeout.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-fixes-20261113/server/trainingfixturetest.ts:62:39)
+    at listOnTimeout (node:internal/timers:608:17)
+    at process.processTimers (node:internal/timers:543:7)
+
+Node.js v24.10.0
+
+PASS test:training
+PASS test:training-journey
+PASS test:training-blitz

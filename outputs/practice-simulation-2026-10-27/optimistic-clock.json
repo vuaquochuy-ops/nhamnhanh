@@ -1,0 +1,51 @@
+{
+  "at": "2026-10-27T04:18:13.606Z",
+  "source": "9755d0c",
+  "scenario": "real optimistic React player hook + real production command handler + temporary SQLite",
+  "course": "M3",
+  "prompt": "41 × 2",
+  "targetMs": 3432,
+  "budgetMs": 5720,
+  "answerElapsedMs": 2300,
+  "optimistic": "qualified",
+  "confirmed": "interrupted",
+  "trace": [
+    {
+      "at": 1000000,
+      "action": "OPEN"
+    },
+    {
+      "at": 1000000,
+      "action": "START"
+    },
+    {
+      "at": 1000000,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1000500,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1000750,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1004550,
+      "action": "BATCH",
+      "steps": [
+        {
+          "action": "BEGIN"
+        },
+        {
+          "action": "SUBMIT",
+          "elapsed": 2300
+        }
+      ],
+      "result": "interrupted"
+    }
+  ],
+  "sounds": [],
+  "expected": "qualified"
+}

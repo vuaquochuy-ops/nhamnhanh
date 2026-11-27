@@ -1,0 +1,25 @@
+verify	Run npx --yes expo-doctor	﻿2026-11-05T05:27:30.3062384Z ##[group]Run npx --yes expo-doctor
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:30.3062594Z ^[[36;1mnpx --yes expo-doctor^[[0m
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:30.3078911Z shell: /usr/bin/bash -e {0}
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:30.3079066Z ##[endgroup]
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:31.1296927Z Running 21 checks on your project...
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6325947Z 20/21 checks passed. 1 checks failed. Possible issues detected:
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6326894Z Use the --verbose flag to see more details about passed checks.
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6327520Z 
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6335692Z 1 check failed, indicating possible issues with the project.
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6337547Z ✖ Check that packages match versions required by installed Expo SDK
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6340248Z 
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6340784Z 🔧 Patch version mismatches
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6355976Z package       expected  found    
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6375882Z expo          ~57.0.31  57.0.30  
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6383050Z expo-sharing  ~57.0.24  57.0.23  
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6391830Z 
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6405815Z Changelogs:
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6426122Z - expo-sharing → https://github.com/expo/expo/blob/sdk-57/packages/expo-sharing/CHANGELOG.md
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6445771Z 
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6459984Z 2 packages out of date.
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6475991Z Advice:
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6486209Z Use 'npx expo install --check' to review and upgrade your dependencies.
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6487108Z To ignore specific packages, add them to "expo.install.exclude" in package.json. Learn more: https://expo.fyi/dependency-validation
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6487626Z 
+verify	Run npx --yes expo-doctor	2026-11-05T05:27:33.6609722Z ##[error]Process completed with exit code 1.

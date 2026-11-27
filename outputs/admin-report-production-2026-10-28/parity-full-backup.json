@@ -1,0 +1,28 @@
+{
+  "node": "v22.23.4",
+  "databaseUnchanged": true,
+  "databaseSha256": "87c5fb15cb9c32b52efbe9d2bf2fe5fbf12db654356686ee011a257e0cd4b8a5",
+  "cases": [
+    {
+      "case": "full-backup-all",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 28716,
+      "afterMs": 22274,
+      "bytes": 4184272,
+      "sha256": "8224a94c51021abcfdc8e8ba4aa97acf061fee0eba8264b0274120ab3bc54129",
+      "differentSections": []
+    },
+    {
+      "case": "full-backup-current-day",
+      "equal": true,
+      "noWrites": true,
+      "beforeMs": 18841,
+      "afterMs": 15326,
+      "bytes": 941779,
+      "sha256": "2edc7d5f9a67f9db12c8e542825cb05f2135b12cfea015ec326f22aa693e3862",
+      "differentSections": []
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,14 @@
+PASS 83 eligible courses, exact 12 approved thresholds and unchanged question/lesson bank
+PASS all12 domains test every fact once, shuffle/reuse without widening and pass at the exact threshold
+PASS one below each threshold fails and reaching the threshold never ends the assessment early
+PASS help, interruption and equality at timing target do not qualify, including tiny 5/5 domains
+PASS legacy pending exams and completed results keep their original rule; a fresh START can qualify
+PASS legacy small completion/cutoff and operation passes cannot be retroactively converted
+PASS claim retains current small passes, rejects unversioned ones, and preserves old normal-course progress
+PASS completed result replay cannot refresh a cutoff without a new assessment
+PASS real Blitz root suggestion closes after new 7/7, reopens with new evidence; free pass stays separate
+PASS Blitz V1 freezes continuous T, max(A,T), threshold .05 and the approved numerical examples
+PASS real Blitz selection prioritizes repeated 80%-bar slowness over 2/10 errors and excludes 61%
+{"status":"PASS","checks":11,"eligible":83,"finiteDomains":12}
+(node:56490) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

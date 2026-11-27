@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phương án đợt 2</title>
+<style>
+:root{--paper:#EEF2F7;--grid:#DCE4EE;--gridM:#C6D3E3;--ink:#1C2A4A;--soft:#5B6B8C;--red:#D6362F;--hl:#FFE45C;--tick:#1E8C6E;--navy:#16223D}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 -apple-system,"SF Pro Text",system-ui,sans-serif;padding:20px 16px 60px}
+main{max-width:980px;margin:0 auto}h1{font-size:24px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 6px;padding-top:14px;border-top:2px solid var(--ink)}
+p{margin:6px 0}.lead{color:var(--soft)}.why{color:var(--soft);font-size:14px}
+.rec{background:#FFFBE0;border-left:4px solid var(--hl);padding:6px 12px;margin:10px 0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:10px}
+.opt{border:2px solid var(--ink);border-radius:14px;padding:12px;box-shadow:0 3px 0 var(--ink)}.opt h3{margin:0 0 6px;font-size:16px}.opt.best{background:#FFFDF0}
+.tag{display:inline-block;background:var(--hl);font-size:12px;font-weight:800;border-radius:5px;padding:0 6px;margin-left:6px}
+.paper{background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:14px 14px}
+.mock{border:1.5px solid var(--gridM);border-radius:10px;overflow:hidden;font-size:11px;margin-top:8px}
+.tile{background:#fff;border:2px solid var(--ink);border-radius:8px;padding:4px 8px;font-weight:800;box-shadow:2px 2px 0 var(--ink);display:inline-block}
+.tile.cur{background:var(--hl);border-color:var(--red)}.tile.lock{background:#E4EAF2;border-color:#9AA8C0;color:var(--soft);box-shadow:2px 2px 0 #9AA8C0}
+.nav{background:#fff;border-bottom:2px solid var(--ink);padding:8px 12px;display:flex;gap:14px;flex-wrap:wrap;font-size:13px}.nav b{margin-right:8px}.nav .on{border-bottom:3px solid var(--hl);font-weight:800}.nav .new{background:var(--hl);border-radius:4px;padding:0 4px;font-weight:800}
+table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}td,th{border:1px solid var(--gridM);padding:6px 8px;vertical-align:top;text-align:left}th{background:var(--paper)}
+.bad{color:var(--red);font-weight:700}.ok{color:var(--tick);font-weight:700}
+.phone{width:200px;border:2px solid var(--ink);border-radius:18px;overflow:hidden;margin:8px auto 0;font-size:10px}
+.row{display:flex;gap:6px;align-items:center}.card{background:var(--navy);color:#fff;border-radius:10px;padding:10px 12px;margin:6px 0}.card b{font-size:17px;display:block}
+.ask{background:#FDECEA;border-left:4px solid var(--red);padding:6px 12px;margin:10px 0}
+code{background:var(--paper);padding:0 4px;border-radius:4px;font-size:13px}
+</style></head><body><main>
+<h1>Đợt góp ý 2 — phương án để Huy chọn</h1>
+<p class="lead">Chưa sửa code. Mỗi mục: vấn đề → do đâu → phương án → mình đề xuất. Huy chỉ cần trả lời kiểu “1A, 2A, 5B…”. MT = máy tính, ĐT = điện thoại.</p>
+
+<h2>1 · MT: nền bản đồ Học Hành trùng nền trang</h2>
+<p>Bản đồ và nền trang cùng một lớp giấy ô ly, nên không thấy bản đồ bắt đầu/kết thúc ở đâu.</p>
+<div class="opts">
+ <div class="opt best"><h3>A · Bản đồ là một “tờ giấy” riêng <span class="tag">đề xuất</span></h3>
+  Khung trắng viền mực + bóng (như các thẻ khác), ô ly nhạt bên trong. Nền trang giữ ô ly như cũ.
+  <div class="mock paper" style="padding:14px"><div style="background:#fff;border:2px solid var(--ink);border-radius:12px;box-shadow:3px 4px 0 var(--ink);padding:14px;background-image:linear-gradient(#EEF2F7 1px,transparent 1px),linear-gradient(90deg,#EEF2F7 1px,transparent 1px);background-size:14px 14px;text-align:center"><span class="tile lock">3 · 4+5</span><br><br><span class="tile lock">2 · 3×7</span><br><br><span class="tile cur">1 · 4+5 · Tiếp theo</span></div></div></div>
+ <div class="opt"><h3>B · Dải nền tối hơn, không ô ly</h3>
+  Vùng bản đồ tô xanh xám đậm hơn một nấc, bỏ ô ly bên trong; không có viền.
+  <div class="mock paper" style="padding:14px"><div style="background:#DDE5F0;border-radius:12px;padding:14px;text-align:center"><span class="tile lock">3 · 4+5</span><br><br><span class="tile lock">2 · 3×7</span><br><br><span class="tile cur">1 · 4+5 · Tiếp theo</span></div></div></div>
+</div>
+
+<h2>2 · MT: thanh menu trên cùng</h2>
+<p>Bản đang chạy cho người chơi (production) có: <b>Chơi đơn · Đấu 1v1 · Đua nhóm · Bảng xếp hạng</b>. Lúc làm Đấu hạng, menu bị gộp thành “Chơi · Đối đầu · Ngôi đền” — Đua nhóm mất khỏi menu, Đối đầu chỉ có 1v1 nên không biết tạo phòng nhóm ở đâu.</p>
+<div class="opts">
+ <div class="opt best"><h3>A · Giữ menu cũ, thêm Học Hành + Đấu hạng <span class="tag">đề xuất</span></h3>
+  <div class="mock"><div class="nav"><b>Nhẩm Nhanh</b><span>Chơi đơn</span><span class="new">Học Hành</span><span class="new">Đấu hạng</span><span>Đấu 1v1</span><span>Đua nhóm</span><span>Bảng xếp hạng</span></div></div>
+  <p class="why">Đúng ý “để nguyên như cũ, thêm đấu hạng”. Mỗi mục đi thẳng tới chỗ của nó. Trang Đấu 1v1 bỏ thẻ Đấu hạng ở đầu.</p></div>
+ <div class="opt"><h3>B · Giữ “Đối đầu”, biến thành trang chọn 3 thẻ</h3>
+  <div class="mock"><div class="nav"><b>Nhẩm Nhanh</b><span>Chơi</span><span>Học Hành</span><span class="on">Đối đầu</span><span>Ngôi đền</span></div><div class="paper" style="padding:8px"><div class="card"><b>Đấu hạng</b>tìm trận</div><div class="row"><div class="card" style="flex:1"><b>Đấu 1v1</b>tạo phòng</div><div class="card" style="flex:1"><b>Đua nhóm</b>2–8 người</div></div></div></div>
+  <p class="why">Menu gọn hơn nhưng thêm một bước bấm.</p></div>
+</div>
+<p class="why">Câu hỏi nhỏ cho A: mục cuối giữ tên cũ “Bảng xếp hạng” hay tên mới “Ngôi đền”? Mình để “Bảng xếp hạng” như bản đang chạy.</p>
+
+<h2>3 · Tiếng Anh còn sót tiếng Việt (Học Hành)</h2>
+<p>Hai nguyên nhân:</p>
+<ul>
+ <li><b>Dữ liệu màn chỉ có tiếng Việt</b>: tên dạng bài (“Cộng 1 chữ số, tổng không quá 10” — 201 tên), ví dụ có chữ (“10 − 7 hoặc 3 + ? = 10” — 32 ví dụ), loại màn (“Tốc độ”, “Kiểm tra…”), tên cấp (“THCS”, “THPT”).</li>
+ <li><b>Câu ghép bằng code</b> nên bộ dịch không nhận ra: “Play màn 1”, “…to earn giấy khen lớp 1”, “Lớp 1 · 14 levels”, ô Home “Level 1 · Thành thạo”.</li>
+</ul>
+<div class="rec"><b>Phương án (một cách):</b> thêm bản tiếng Anh cho toàn bộ dữ liệu 346 màn (mình dịch, xuất bảng 2 cột Việt–Anh để Huy lướt duyệt) và sửa các câu ghép cho dịch đúng cả câu. Sau đó chạy kiểm tra tự động: bản tiếng Anh không còn chữ có dấu tiếng Việt.</div>
+
+<h2>4 · “Đã trượt · Chơi lại” không mượt + đếm 3-2-1 giật</h2>
+<p><b>Chơi lại:</b> hiện bấm Chơi lại là bị đẩy ra bản đồ, chờ mạng lấy đề mới, rồi mới vào lại. Cháy Não thì ở nguyên màn chơi và đếm 3-2-1 ngay (đề đã lấy sẵn).</p>
+<p><b>Đếm 3-2-1 giật</b> (cả các chế độ thường):</p>
+<ul>
+ <li>Số to nảy bằng hoạt ảnh chạy bằng JavaScript (trên web không chạy được ở luồng riêng), lại phủ một lớp mờ toàn màn.</li>
+ <li>Mỗi nhịp đếm vẽ lại cả màn chơi.</li>
+ <li>Học Hành còn kêu “bíp” hai lần mỗi số.</li>
+</ul>
+<div class="rec"><b>Phương án (một cách):</b>
+ <ul>
+  <li>Chơi lại = ở nguyên màn, đếm 3-2-1 ngay, giống Cháy Não. Đề lượt sau lấy sẵn lúc bắt đầu lượt trước.</li>
+  <li>Bỏ dòng “20 câu · đúng và kịp giờ 16 câu là đạt” lúc đếm; chỉ còn số đếm.</li>
+  <li>Đếm 3-2-1 chuyển sang hoạt ảnh của trình duyệt (cách các hiệu ứng khác đang dùng), không vẽ lại cả màn mỗi nhịp, một tiếng bíp mỗi số. Áp dụng chung mọi chế độ.</li>
+ </ul></div>
+<div class="ask"><b>4b · “MT: Trong màn chơi”</b> — mình chưa rõ ý Huy ở dòng này. Có phải là màn chơi Học Hành máy tính 3 cột mới (HH-19) chưa ổn chỗ nào không? Huy gửi giúp ảnh hoặc mô tả.</div>
+
+<h2>5 · ĐT: bản đồ Học Hành bị chật</h2>
+<p>Trên điện thoại, màn được xếp chồng: đầu trang Lớp 1 + 7 vòng cấp + thanh tiến độ (~175px), thẻ màn ở dưới (~300px), dải “Lượt vừa rồi đã dừng” (~40px). Bản đồ chỉ còn ~200px — thấy 1–2 màn.</p>
+<div class="opts">
+ <div class="opt best"><h3>A · Bản đồ là chính, thẻ màn thu thành thanh dưới <span class="tag">đề xuất</span></h3>
+  <div class="phone paper"><div style="background:var(--paper);border-bottom:2px solid var(--ink);padding:6px 8px"><b style="font-size:13px">‹ Lớp 1</b> · Tiểu học <span style="float:right">2/14</span><div style="height:5px;border:1px solid var(--ink);border-radius:3px;margin-top:4px;background:#fff"><div style="width:15%;height:100%;background:var(--tick)"></div></div></div>
+  <div style="padding:10px;text-align:center;line-height:2.6"><span class="tile lock">5 · 3×7</span><br><span class="tile lock">4 · 3×7</span><br><span class="tile cur">3 · 4+5 · Tốc độ</span><br><span class="tile">2 · 3×7 ✓10</span><br><span class="tile">1 · 4+5 ✓10</span></div>
+  <div style="background:#fff;border-top:2px solid var(--ink);padding:8px"><b>Màn 3 · Cộng trong 10</b><br>20 câu · 1,5s · <u>Chi tiết</u><div style="background:var(--hl);border:2px solid var(--ink);border-radius:8px;text-align:center;font-weight:900;padding:5px;margin-top:5px">Chơi màn 3</div></div></div>
+  <p class="why">Đầu trang gọn một dòng (7 vòng cấp chuyển vào nút “Lớp 1 ▾”). Thẻ màn chỉ còn tên + nút Chơi; luật, Xem cách làm, Xem lại nằm trong “Chi tiết”. Bản đồ thấy 4–5 màn. Dải “Lượt vừa rồi đã dừng” thành thông báo nhỏ tự tắt.</p></div>
+ <div class="opt"><h3>B · Giữ bố cục, chỉ thu gọn</h3>
+  Giữ 7 vòng cấp và thẻ màn, nhưng thu nhỏ khoảng cách, luật 1 dòng, bỏ dải thông báo. Bản đồ lên ~300px (thấy 2–3 màn).</div>
+</div>
+
+<h2>6 · ĐT: bàn phím che “Bỏ qua” (và dòng “còn 0,9s / 1,5s”)</h2>
+<p>Học Hành điện thoại đang dùng bố cục cố định của đấu 1v1. Bố cục này không chừa chỗ cho nút Bỏ qua, nên nút bị đẩy xuống dưới bàn phím. Dòng “còn x s” thêm ngoài khung cũng bị che. Cháy Não không bị vì dùng bố cục chơi đơn thường.</p>
+<div class="rec"><b>Phương án:</b> dùng đúng bố cục chơi đơn của Cháy Não (gộp với mục 8). Nút Bỏ qua nằm ngay trên bàn phím như Cháy Não. Bỏ dòng “còn x s” vì thanh tốc độ NGU/Cấp 2/Cấp 3/Thần đồng đã chạy theo giờ của câu.</div>
+
+<h2>7 · ĐT: thẻ Đấu hạng nhỏ hơn thẻ Đấu 1v1 / Đua nhóm</h2>
+<p>Thẻ Đấu hạng: chữ tiêu đề 22 (hai thẻ kia 30), khoảng cách dưới 12 (kia 24), bo góc 14 (kia 16), ẩn dòng “Vào đấu hạng →”.</p>
+<div class="opts">
+ <div class="opt best"><h3>A · Bằng đúng hai thẻ kia <span class="tag">đề xuất</span></h3>Tiêu đề 30, cùng đệm/bo góc/khoảng cách, giữ huy hiệu bên phải và dòng điểm.
+  <div class="phone paper" style="padding:6px"><div class="card"><span style="float:right;border:2px solid #C9B98A;border-radius:50%;width:26px;height:26px"></span><b style="font-size:20px">Đấu hạng</b>1444 điểm · Lớp 10</div><div class="card"><b style="font-size:20px">Đấu 1v1</b>Tạo phòng, gửi mã cho bạn bè…</div><div class="card"><b style="font-size:20px">Đua nhóm</b>2–8 người · 3 tim…</div></div></div>
+ <div class="opt"><h3>B · Đấu hạng to nhất (thẻ nổi bật)</h3>Cao hơn hai thẻ kia, thêm dòng “Vào đấu hạng →”, viền vàng.</div>
+</div>
+
+<h2>8 · Trải nghiệm lõi Học Hành khác các chế độ thường</h2>
+<p>Huy cảm nhận đúng: Học Hành đang dùng chung khung câu hỏi nhưng tắt gần hết phần “cảm giác” của Cháy Não/Nước Rút. So từng điểm:</p>
+<table>
+<tr><th></th><th>Cháy Não / Nước Rút</th><th>Học Hành hiện tại</th></tr>
+<tr><td>Đúng liên tiếp</td><td>Combo: tem “Combo ×9”, nền nóng dần vàng → cam → đỏ → xanh → tím, tiếng đúng cao dần, tiếng thưởng ở mốc 5/10/15</td><td class="bad">Không có combo (luôn 0): không tem, không nền nóng, tiếng đúng luôn một nốt</td></tr>
+<tr><td>Khi sai</td><td>Băng “SAI · đáp án …” phía trên câu, tiếng sai + đứt chuỗi, chuyển câu ngay</td><td class="bad">Phủ đỏ cả khung câu hỏi, dừng 0,42s rồi mới sang câu; tiếng sai đơn giản</td></tr>
+<tr><td>Hết giờ một câu</td><td>(Leo Tháp, có giờ từng câu) chữ NGU đập xuống đất + tiếng đập</td><td>Băng “NGU! HẾT GIỜ” + phủ đỏ</td></tr>
+<tr><td>Bố cục câu hỏi (ĐT)</td><td>Bố cục chơi đơn chuẩn; Bỏ qua ngay trên bàn phím</td><td class="bad">Bố cục cố định của 1v1 → Bỏ qua bị che; cỡ chữ tính riêng</td></tr>
+<tr><td>Thanh trên cùng</td><td>Một dòng mảnh: giờ + tiến độ</td><td>Khung 20 ô to (cần vì là luật đạt màn) + chữ “còn x s / y s”</td></tr>
+<tr><td>Thanh tốc độ NGU → Thần đồng</td><td class="ok">Có</td><td class="ok">Có (giống)</td></tr>
+</table>
+<div class="opts">
+ <div class="opt best"><h3>A · Dùng nguyên lõi Cháy Não <span class="tag">đề xuất</span></h3>
+  <ul style="padding-left:18px;margin:4px 0">
+   <li>Đếm combo theo câu đúng-kịp-giờ liên tiếp. Có tem combo, nền nóng dần và âm thanh tăng dần giống hệt Cháy Não. Combo chỉ để tạo cảm giác, không đổi luật đạt màn hay điểm.</li>
+   <li>Sai hoặc hết giờ: dùng đúng băng phản hồi, tiếng sai và tiếng đứt chuỗi của Cháy Não, không phủ đỏ cả khung, sang câu nhanh như Cháy Não.</li>
+   <li>Bố cục và cỡ chữ câu hỏi theo chuẩn chơi đơn (sửa luôn mục 6).</li>
+   <li>Thanh 20 ô giữ lại nhưng gọn thành một dải mỏng như thanh tiến độ Cháy Não, đặt dưới dòng “Câu 7/20”.</li>
+  </ul>
+  <p class="why">Ảnh Cháy Não lúc combo ×9 (nền ửng vàng, tem combo, Bỏ qua ngay trên bàn phím): <a href="images/chay-nao-390-combo.jpg">xem</a>.</p></div>
+ <div class="opt"><h3>B · Chỉ bỏ phần khác lạ, không thêm combo</h3>Bỏ phủ đỏ, dùng tiếng đúng/sai của Cháy Não, bố cục chơi đơn; không có tem combo/nền nóng (Học Hành “nhẹ nhàng” hơn).</div>
+</div>
+
+<h2>Thêm · Dải huy hiệu Đấu hạng cắt chữ “Cử nhân”</h2>
+<p>Ảnh 6: ô cuối (CN) chữ “Cử nhân” bị cắt vì mỗi ô huy hiệu có độ rộng cố định. Sửa: cho chữ dưới huy hiệu xuống 2 dòng hoặc nhỏ lại để luôn đủ chữ. Không cần chọn.</p>
+
+<h2>Thứ tự làm + phạm vi</h2>
+<p>Nếu Huy chọn theo đề xuất, mình làm theo nhóm: <b>(8+6)</b> lõi chơi Học Hành → <b>4</b> chơi lại/đếm ngược → <b>5</b> bản đồ ĐT → <b>2, 7, 1</b> menu/thẻ/nền → <b>3</b> tiếng Anh (lâu nhất vì 346 màn). Mỗi nhóm lên staging để Huy thử ngay. Các mục điện thoại (4, 5, 6, 7, 8) cũng cần đưa sang app 1.0.2 khi Huy đồng ý.</p>
+</main></body></html>

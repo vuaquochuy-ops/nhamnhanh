@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "scope": "two synthetic guests; OPEN and learn START only; no ranked game, player-account access or Master",
+  "rows": [
+    {
+      "route": "web",
+      "action": "HUB",
+      "atUtc": "2026-10-26T17:37:28.340Z",
+      "headersMs": 994.4,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": "br",
+      "decodedBytes": 284476,
+      "totalMs": 1162.5
+    },
+    {
+      "route": "web",
+      "action": "OPEN",
+      "atUtc": "2026-10-26T17:37:29.504Z",
+      "headersMs": 444.7,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": "br",
+      "decodedBytes": 749,
+      "totalMs": 445.7
+    },
+    {
+      "route": "web",
+      "action": "START",
+      "atUtc": "2026-10-26T17:37:29.950Z",
+      "headersMs": 432.3,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": "br",
+      "decodedBytes": 851,
+      "totalMs": 433.5
+    },
+    {
+      "route": "web",
+      "action": "HUB",
+      "atUtc": "2026-10-26T17:37:30.383Z",
+      "headersMs": 964.7,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": "br",
+      "decodedBytes": 284483,
+      "totalMs": 1099.5
+    },
+    {
+      "route": "direct",
+      "action": "HUB",
+      "atUtc": "2026-10-26T17:37:31.486Z",
+      "headersMs": 617.8,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": null,
+      "decodedBytes": 284476,
+      "totalMs": 911.3
+    },
+    {
+      "route": "direct",
+      "action": "OPEN",
+      "atUtc": "2026-10-26T17:37:32.399Z",
+      "headersMs": 157.2,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": null,
+      "decodedBytes": 749,
+      "totalMs": 157.7
+    },
+    {
+      "route": "direct",
+      "action": "START",
+      "atUtc": "2026-10-26T17:37:32.557Z",
+      "headersMs": 54.9,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": null,
+      "decodedBytes": 851,
+      "totalMs": 55.5
+    },
+    {
+      "route": "direct",
+      "action": "HUB",
+      "atUtc": "2026-10-26T17:37:32.612Z",
+      "headersMs": 445.6,
+      "status": 200,
+      "serverTiming": null,
+      "encoding": null,
+      "decodedBytes": 284483,
+      "totalMs": 687.7
+    }
+  ]
+}

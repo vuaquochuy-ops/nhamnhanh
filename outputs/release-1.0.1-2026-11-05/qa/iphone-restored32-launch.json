@@ -1,0 +1,58 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "00008110-000E504201A0401E",
+      "--timeout",
+      "25",
+      "--json-output",
+      "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/release-1.0.1-2026-11-05/qa/iphone-restored32-launch.json",
+      "com.nhamnhanh.app"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+    "launchOptions" : {
+      "activatedWhenStarted" : true,
+      "arguments" : [
+
+      ],
+      "environmentVariables" : {
+        "TERM" : "dumb"
+      },
+      "platformSpecificOptions" : {
+
+      },
+      "startStopped" : false,
+      "terminateExistingInstances" : false,
+      "user" : {
+        "active" : true
+      }
+    },
+    "process" : {
+      "auditToken" : [
+        4294967295,
+        501,
+        501,
+        501,
+        501,
+        8141,
+        0,
+        22072
+      ],
+      "executable" : "file:///private/var/containers/Bundle/Application/2553580C-53B6-4A7F-9136-45B7E37FC51B/NhmNhanh.app/NhmNhanh",
+      "processIdentifier" : 8141
+    }
+  }
+}

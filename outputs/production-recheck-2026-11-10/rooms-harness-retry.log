@@ -1,0 +1,23 @@
+PASS 1v1 tạo phòng bằng UI, link mời domain cũ sang mới vào đúng hai người
+PASS 1v1 hai máy có nhập, hoàn tất bằng giải đủ câu, hai phía cùng kết quả thắng/thua và nút Rời phòng
+PASS Đua nhóm tạo phòng bằng UI, link mời domain cũ sang mới vào đúng hai người
+PASS Đua nhóm hai máy giải qua UI tới đủ 30 câu, kết quả cùng ván, điểm buổi ghi một lần, cả hai còn trong phòng
+.',
+  'Leo Tới Nóc3 tim, leo tầng hạ trùm. Não còn tỉnh, tháp còn cao!Kỷ lục—',
+  '↗Góc luyện tậpLuyện từ những ván đã chơi→',
+  'Đấu 1v1Tạo phòng, gửi mã cho bạn bè và đua xem ai nhẩm nhanh hơn',
+  'Đua nhóm2–8 người · 3 tim · chạm NGU mất tim · đua về đích!',
+  '✦Cho tôi sin góp ý!4 câu bấm chọn + một lời nhắn 🐬Bấm đây, chê cũng được →',
+  'Ngôn ngữ / Language'
+] []
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: /Đấu 1v1Tạo phòng/ })[22m
+
+    at versus (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/production-recheck-2026-11-10/rooms-live.cjs:48:62)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/production-recheck-2026-11-10/rooms-live.cjs:152:3) {
+  log: [
+    "  - waiting for getByRole('button', { name: /Đấu 1v1Tạo phòng/ })"
+  ],
+  name: 'TimeoutError'
+}

@@ -1,0 +1,2567 @@
+{
+  "summary": {
+    "stages": 226,
+    "blockedStages": 39,
+    "items": 60,
+    "blockedItems": 23,
+    "methods": 74,
+    "blockedMethods": 28,
+    "blockedDirect": 14,
+    "blockedDirectItems": 13,
+    "smallCount": 13,
+    "smallItems": 12,
+    "small": [
+      {
+        "skill": "C1",
+        "title": "1 chữ số + 1 chữ số",
+        "method": "main",
+        "pool": 28
+      },
+      {
+        "skill": "M1",
+        "title": "Bảng nhân 2–5",
+        "method": "main",
+        "pool": 26
+      },
+      {
+        "skill": "M2",
+        "title": "Bảng nhân 6–9",
+        "method": "main",
+        "pool": 22
+      },
+      {
+        "skill": "M3",
+        "title": "2 chữ số × 1 chữ số, không nhớ",
+        "method": "main",
+        "pool": 29
+      },
+      {
+        "skill": "M4a",
+        "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+        "method": "main",
+        "pool": 39
+      },
+      {
+        "skill": "M5",
+        "title": "×25 hai chữ số / ×5 ba chữ số",
+        "method": "times25",
+        "pool": 22
+      },
+      {
+        "skill": "M7",
+        "title": "12–19 × 12–19",
+        "method": "main",
+        "pool": 36
+      },
+      {
+        "skill": "D1",
+        "title": "Chia hết cho 2–5",
+        "method": "main",
+        "pool": 28
+      },
+      {
+        "skill": "D2",
+        "title": "Chia hết bảng 6–9",
+        "method": "main",
+        "pool": 28
+      },
+      {
+        "skill": "P4",
+        "title": "5%, 15%",
+        "method": "percent-15",
+        "pool": 24
+      },
+      {
+        "skill": "P4",
+        "title": "5%, 15%",
+        "method": "percent-5",
+        "pool": 24
+      },
+      {
+        "skill": "G_POWER_RECALL",
+        "title": "Nhớ lũy thừa cơ bản",
+        "method": "main",
+        "pool": 23
+      },
+      {
+        "skill": "G_SQUARE_METHOD",
+        "title": "Bình phương từ mốc · 13–50",
+        "method": "square",
+        "pool": 38
+      }
+    ],
+    "bad": [
+      {
+        "skill": "C1",
+        "title": "1 chữ số + 1 chữ số",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "M1",
+        "title": "Bảng nhân 2–5",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 26,
+        "ready": false,
+        "available": 6
+      },
+      {
+        "skill": "M2",
+        "title": "Bảng nhân 6–9",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 22,
+        "ready": false,
+        "available": 2
+      },
+      {
+        "skill": "M3",
+        "title": "2 chữ số × 1 chữ số, không nhớ",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 29,
+        "ready": false,
+        "available": 9
+      },
+      {
+        "skill": "M4a",
+        "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 39,
+        "ready": false,
+        "available": 19
+      },
+      {
+        "skill": "M5",
+        "title": "×25 hai chữ số / ×5 ba chữ số",
+        "method": "times25",
+        "stage": "quarter",
+        "stageTitle": "Chia cho 4",
+        "pool": 22,
+        "ready": false,
+        "available": 2
+      },
+      {
+        "skill": "M5",
+        "title": "×25 hai chữ số / ×5 ba chữ số",
+        "method": "times25",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 22,
+        "ready": false,
+        "available": 2
+      },
+      {
+        "skill": "M6",
+        "title": "2 chữ số × 1 chữ số, có nhớ",
+        "method": "main",
+        "stage": "product-0",
+        "stageTitle": "Nhân phần đơn vị",
+        "pool": 32,
+        "ready": false,
+        "available": 12
+      },
+      {
+        "skill": "M7",
+        "title": "12–19 × 12–19",
+        "method": "main",
+        "stage": "product-0",
+        "stageTitle": "Nhân phần đơn vị",
+        "pool": 36,
+        "ready": false,
+        "available": 16
+      },
+      {
+        "skill": "M7",
+        "title": "12–19 × 12–19",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 36,
+        "ready": false,
+        "available": 16
+      },
+      {
+        "skill": "M9",
+        "title": "3 chữ số × 1 chữ số",
+        "method": "main",
+        "stage": "product-0",
+        "stageTitle": "Nhân phần đơn vị",
+        "pool": 35,
+        "ready": false,
+        "available": 15
+      },
+      {
+        "skill": "D1",
+        "title": "Chia hết cho 2–5",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "D2",
+        "title": "Chia hết bảng 6–9",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "D4a",
+        "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+        "method": "main",
+        "stage": "multiple",
+        "stageTitle": "Nhân lại phần thương đã tìm",
+        "pool": 25,
+        "ready": false,
+        "available": 5
+      },
+      {
+        "skill": "D6",
+        "title": "3 chữ số ÷ 2 chữ số",
+        "method": "main",
+        "stage": "combine",
+        "stageTitle": "Ghép thương",
+        "pool": 35,
+        "ready": false,
+        "available": 15
+      },
+      {
+        "skill": "P4",
+        "title": "5%, 15%",
+        "method": "percent-15",
+        "stage": "ten",
+        "stageTitle": "Tìm 10%",
+        "pool": 24,
+        "ready": false,
+        "available": 4
+      },
+      {
+        "skill": "P4",
+        "title": "5%, 15%",
+        "method": "percent-15",
+        "stage": "five",
+        "stageTitle": "Chia đôi để tìm 5%",
+        "pool": 24,
+        "ready": false,
+        "available": 4
+      },
+      {
+        "skill": "P4",
+        "title": "5%, 15%",
+        "method": "percent-15",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 24,
+        "ready": false,
+        "available": 4
+      },
+      {
+        "skill": "P4",
+        "title": "5%, 15%",
+        "method": "percent-5",
+        "stage": "ten",
+        "stageTitle": "Tìm 10%",
+        "pool": 24,
+        "ready": false,
+        "available": 4
+      },
+      {
+        "skill": "P4",
+        "title": "5%, 15%",
+        "method": "percent-5",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 24,
+        "ready": false,
+        "available": 4
+      },
+      {
+        "skill": "P5",
+        "title": "x% tuỳ ý",
+        "method": "percent-general",
+        "stage": "five",
+        "stageTitle": "Tìm 5%",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "P6",
+        "title": "Tăng/giảm x%",
+        "method": "change-giảm",
+        "stage": "five",
+        "stageTitle": "Tìm 5%",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "P6",
+        "title": "Tăng/giảm x%",
+        "method": "change-tăng",
+        "stage": "five",
+        "stageTitle": "Tìm 5%",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "G_POWER_RECALL",
+        "title": "Nhớ lũy thừa cơ bản",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 23,
+        "ready": false,
+        "available": 0
+      },
+      {
+        "skill": "G_ROOT_RECALL",
+        "title": "Nhận căn chính phương · 6–50",
+        "method": "main",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 45,
+        "ready": false,
+        "available": 0
+      },
+      {
+        "skill": "G_SQUARE_METHOD",
+        "title": "Bình phương từ mốc · 13–50",
+        "method": "square",
+        "stage": "delta",
+        "stageTitle": "Tìm phần hơn mốc quen thuộc",
+        "pool": 38,
+        "ready": false,
+        "available": 18
+      },
+      {
+        "skill": "G_SQUARE_METHOD",
+        "title": "Bình phương từ mốc · 13–50",
+        "method": "square",
+        "stage": "cross",
+        "stageTitle": "Tính hai lần tích với mốc",
+        "pool": 37,
+        "ready": false,
+        "available": 17
+      },
+      {
+        "skill": "G_SQUARE_METHOD",
+        "title": "Bình phương từ mốc · 13–50",
+        "method": "square",
+        "stage": "square",
+        "stageTitle": "Bình phương phần chênh",
+        "pool": 25,
+        "ready": false,
+        "available": 0
+      },
+      {
+        "skill": "G_SQUARE_METHOD",
+        "title": "Bình phương từ mốc · 13–50",
+        "method": "square",
+        "stage": "partial",
+        "stageTitle": "Cộng với bình phương mốc",
+        "pool": 38,
+        "ready": false,
+        "available": 18
+      },
+      {
+        "skill": "G_SQUARE_METHOD",
+        "title": "Bình phương từ mốc · 13–50",
+        "method": "square",
+        "stage": "direct",
+        "stageTitle": "Làm thẳng",
+        "pool": 38,
+        "ready": false,
+        "available": 18
+      },
+      {
+        "skill": "S9",
+        "title": "n² (51–99) và √ 4 chữ số",
+        "method": "square",
+        "stage": "combine",
+        "stageTitle": "Cộng phần bình phương còn lại",
+        "pool": 49,
+        "ready": false,
+        "available": 9
+      },
+      {
+        "skill": "X2",
+        "title": "Thứ tự phép tính",
+        "method": "+(n,×(n,n))",
+        "stage": "rootr",
+        "stageTitle": "Tính tích thành phần",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "X2",
+        "title": "Thứ tự phép tính",
+        "method": "−(n,×(n,n))",
+        "stage": "rootr",
+        "stageTitle": "Tính tích thành phần",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "X6",
+        "title": "Ba phép tính",
+        "method": "−(×(n,n),÷(n,n))",
+        "stage": "rootl",
+        "stageTitle": "Tính tích thành phần",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "X6",
+        "title": "Ba phép tính",
+        "method": "−(×(n,n),÷(n,n))",
+        "stage": "rootr",
+        "stageTitle": "Tính thương thành phần",
+        "pool": 30,
+        "ready": false,
+        "available": 10
+      },
+      {
+        "skill": "X6",
+        "title": "Ba phép tính",
+        "method": "+(×(n,n),÷(n,n))",
+        "stage": "rootl",
+        "stageTitle": "Tính tích thành phần",
+        "pool": 28,
+        "ready": false,
+        "available": 8
+      },
+      {
+        "skill": "X6",
+        "title": "Ba phép tính",
+        "method": "+(×(n,n),÷(n,n))",
+        "stage": "rootr",
+        "stageTitle": "Tính thương thành phần",
+        "pool": 30,
+        "ready": false,
+        "available": 10
+      },
+      {
+        "skill": "T1",
+        "title": "Chuỗi hai tầng",
+        "method": "−(power(n),×(n,n))",
+        "stage": "rootl",
+        "stageTitle": "Tính phần lũy thừa",
+        "pool": 20,
+        "ready": false,
+        "available": 0
+      },
+      {
+        "skill": "T1",
+        "title": "Chuỗi hai tầng",
+        "method": "+(×(n,n),root(n))",
+        "stage": "rootr",
+        "stageTitle": "Tính phần căn",
+        "pool": 25,
+        "ready": false,
+        "available": 5
+      }
+    ]
+  },
+  "rows": [
+    {
+      "skill": "C1",
+      "title": "1 chữ số + 1 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "C2",
+      "title": "2 chữ số + 1 chữ số, không nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 252,
+      "ready": true
+    },
+    {
+      "skill": "C3",
+      "title": "2 chữ số + 1 chữ số, có nhớ",
+      "method": "main",
+      "stage": "bridge",
+      "stageTitle": "Cộng đến chục gần nhất",
+      "pool": 72,
+      "ready": true
+    },
+    {
+      "skill": "C3",
+      "title": "2 chữ số + 1 chữ số, có nhớ",
+      "method": "main",
+      "stage": "remainder",
+      "stageTitle": "Cộng phần còn lại",
+      "pool": 72,
+      "ready": true
+    },
+    {
+      "skill": "C3",
+      "title": "2 chữ số + 1 chữ số, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 387,
+      "ready": true
+    },
+    {
+      "skill": "C4",
+      "title": "2 chữ số − 1 chữ số, có mượn",
+      "method": "main",
+      "stage": "bridge",
+      "stageTitle": "Trừ phần đơn vị trước",
+      "pool": 63,
+      "ready": true
+    },
+    {
+      "skill": "C4",
+      "title": "2 chữ số − 1 chữ số, có mượn",
+      "method": "main",
+      "stage": "remainder",
+      "stageTitle": "Trừ phần còn lại",
+      "pool": 72,
+      "ready": true
+    },
+    {
+      "skill": "C4",
+      "title": "2 chữ số − 1 chữ số, có mượn",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 395,
+      "ready": true
+    },
+    {
+      "skill": "C5",
+      "title": "2 chữ số + 2 chữ số, không nhớ",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 266,
+      "ready": true
+    },
+    {
+      "skill": "C5",
+      "title": "2 chữ số + 2 chữ số, không nhớ",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 250,
+      "ready": true
+    },
+    {
+      "skill": "C5",
+      "title": "2 chữ số + 2 chữ số, không nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 655,
+      "ready": true
+    },
+    {
+      "skill": "C5a",
+      "title": "2 chữ số − 2 chữ số, không mượn",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 274,
+      "ready": true
+    },
+    {
+      "skill": "C5a",
+      "title": "2 chữ số − 2 chữ số, không mượn",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 287,
+      "ready": true
+    },
+    {
+      "skill": "C5a",
+      "title": "2 chữ số − 2 chữ số, không mượn",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C5b",
+      "title": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 108,
+      "ready": true
+    },
+    {
+      "skill": "C5b",
+      "title": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 231,
+      "ready": true
+    },
+    {
+      "skill": "C5b",
+      "title": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 344,
+      "ready": true
+    },
+    {
+      "skill": "C6",
+      "title": "2 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 527,
+      "ready": true
+    },
+    {
+      "skill": "C6",
+      "title": "2 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 434,
+      "ready": true
+    },
+    {
+      "skill": "C6",
+      "title": "2 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C7",
+      "title": "2 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 260,
+      "ready": true
+    },
+    {
+      "skill": "C7",
+      "title": "2 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 288,
+      "ready": true
+    },
+    {
+      "skill": "C7",
+      "title": "2 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C8",
+      "title": "3 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 736,
+      "ready": true
+    },
+    {
+      "skill": "C8",
+      "title": "3 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 673,
+      "ready": true
+    },
+    {
+      "skill": "C8",
+      "title": "3 chữ số + 2 chữ số, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C9",
+      "title": "3 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 698,
+      "ready": true
+    },
+    {
+      "skill": "C9",
+      "title": "3 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 677,
+      "ready": true
+    },
+    {
+      "skill": "C9",
+      "title": "3 chữ số − 2 chữ số, có mượn",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C9a",
+      "title": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 708,
+      "ready": true
+    },
+    {
+      "skill": "C9a",
+      "title": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 673,
+      "ready": true
+    },
+    {
+      "skill": "C9a",
+      "title": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C10",
+      "title": "3 chữ số + 3 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-2",
+      "stageTitle": "Tính phần trăm",
+      "pool": 733,
+      "ready": true
+    },
+    {
+      "skill": "C10",
+      "title": "3 chữ số + 3 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 670,
+      "ready": true
+    },
+    {
+      "skill": "C10",
+      "title": "3 chữ số + 3 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 688,
+      "ready": true
+    },
+    {
+      "skill": "C10",
+      "title": "3 chữ số + 3 chữ số, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C11",
+      "title": "3 chữ số − 3 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-2",
+      "stageTitle": "Tính phần trăm",
+      "pool": 618,
+      "ready": true
+    },
+    {
+      "skill": "C11",
+      "title": "3 chữ số − 3 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 613,
+      "ready": true
+    },
+    {
+      "skill": "C11",
+      "title": "3 chữ số − 3 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 619,
+      "ready": true
+    },
+    {
+      "skill": "C11",
+      "title": "3 chữ số − 3 chữ số, có mượn",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "−(+(n,n),n)",
+      "stage": "rootl",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 386,
+      "ready": true
+    },
+    {
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "−(+(n,n),n)",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 386,
+      "ready": true
+    },
+    {
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "−(+(n,n),n)",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 386,
+      "ready": true
+    },
+    {
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "main",
+      "stage": "place-2",
+      "stageTitle": "Tính phần trăm",
+      "pool": 382,
+      "ready": true
+    },
+    {
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 342,
+      "ready": true
+    },
+    {
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 381,
+      "ready": true
+    },
+    {
+      "skill": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 382,
+      "ready": true
+    },
+    {
+      "skill": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-3",
+      "stageTitle": "Tính phần nghìn",
+      "pool": 753,
+      "ready": true
+    },
+    {
+      "skill": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-2",
+      "stageTitle": "Tính phần trăm",
+      "pool": 676,
+      "ready": true
+    },
+    {
+      "skill": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 684,
+      "ready": true
+    },
+    {
+      "skill": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 757,
+      "ready": true
+    },
+    {
+      "skill": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-3",
+      "stageTitle": "Tính phần nghìn",
+      "pool": 751,
+      "ready": true
+    },
+    {
+      "skill": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-2",
+      "stageTitle": "Tính phần trăm",
+      "pool": 694,
+      "ready": true
+    },
+    {
+      "skill": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-1",
+      "stageTitle": "Tính phần chục",
+      "pool": 680,
+      "ready": true
+    },
+    {
+      "skill": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "method": "main",
+      "stage": "place-0",
+      "stageTitle": "Tính phần đơn vị",
+      "pool": 752,
+      "ready": true
+    },
+    {
+      "skill": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "M1",
+      "title": "Bảng nhân 2–5",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 26,
+      "ready": false,
+      "available": 6
+    },
+    {
+      "skill": "M2",
+      "title": "Bảng nhân 6–9",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 22,
+      "ready": false,
+      "available": 2
+    },
+    {
+      "skill": "M3",
+      "title": "2 chữ số × 1 chữ số, không nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 29,
+      "ready": false,
+      "available": 9
+    },
+    {
+      "skill": "M4",
+      "title": "Nhân 11",
+      "method": "main",
+      "stage": "times10",
+      "stageTitle": "Nhân với 10",
+      "pool": 79,
+      "ready": true
+    },
+    {
+      "skill": "M4",
+      "title": "Nhân 11",
+      "method": "main",
+      "stage": "add-original",
+      "stageTitle": "Cộng thêm số ban đầu",
+      "pool": 79,
+      "ready": true
+    },
+    {
+      "skill": "M4",
+      "title": "Nhân 11",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 79,
+      "ready": true
+    },
+    {
+      "skill": "M4a",
+      "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 39,
+      "ready": false,
+      "available": 19
+    },
+    {
+      "skill": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "method": "times5",
+      "stage": "halve",
+      "stageTitle": "Chia đôi",
+      "pool": 448,
+      "ready": true
+    },
+    {
+      "skill": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "method": "times5",
+      "stage": "shift",
+      "stageTitle": "Nhân với số tròn",
+      "pool": 448,
+      "ready": true
+    },
+    {
+      "skill": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "method": "times5",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 448,
+      "ready": true
+    },
+    {
+      "skill": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "method": "times25",
+      "stage": "quarter",
+      "stageTitle": "Chia cho 4",
+      "pool": 22,
+      "ready": false,
+      "available": 2
+    },
+    {
+      "skill": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "method": "times25",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 22,
+      "ready": false,
+      "available": 2
+    },
+    {
+      "skill": "M6",
+      "title": "2 chữ số × 1 chữ số, có nhớ",
+      "method": "main",
+      "stage": "product-1",
+      "stageTitle": "Nhân phần chục",
+      "pool": 63,
+      "ready": true
+    },
+    {
+      "skill": "M6",
+      "title": "2 chữ số × 1 chữ số, có nhớ",
+      "method": "main",
+      "stage": "product-0",
+      "stageTitle": "Nhân phần đơn vị",
+      "pool": 32,
+      "ready": false,
+      "available": 12
+    },
+    {
+      "skill": "M6",
+      "title": "2 chữ số × 1 chữ số, có nhớ",
+      "method": "main",
+      "stage": "sum-1",
+      "stageTitle": "Cộng các tích thành phần",
+      "pool": 415,
+      "ready": true
+    },
+    {
+      "skill": "M6",
+      "title": "2 chữ số × 1 chữ số, có nhớ",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 477,
+      "ready": true
+    },
+    {
+      "skill": "M7",
+      "title": "12–19 × 12–19",
+      "method": "main",
+      "stage": "product-0",
+      "stageTitle": "Nhân phần đơn vị",
+      "pool": 36,
+      "ready": false,
+      "available": 16
+    },
+    {
+      "skill": "M7",
+      "title": "12–19 × 12–19",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 36,
+      "ready": false,
+      "available": 16
+    },
+    {
+      "skill": "M8",
+      "title": "Số gần 100",
+      "method": "main",
+      "stage": "gap",
+      "stageTitle": "Tính phần chênh so với 100",
+      "pool": 110,
+      "ready": true
+    },
+    {
+      "skill": "M8",
+      "title": "Số gần 100",
+      "method": "main",
+      "stage": "combine",
+      "stageTitle": "Ghép phần chênh",
+      "pool": 171,
+      "ready": true
+    },
+    {
+      "skill": "M8",
+      "title": "Số gần 100",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 171,
+      "ready": true
+    },
+    {
+      "skill": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "method": "main",
+      "stage": "product-2",
+      "stageTitle": "Nhân phần trăm",
+      "pool": 63,
+      "ready": true
+    },
+    {
+      "skill": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "method": "main",
+      "stage": "product-1",
+      "stageTitle": "Nhân phần chục",
+      "pool": 63,
+      "ready": true
+    },
+    {
+      "skill": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "method": "main",
+      "stage": "product-0",
+      "stageTitle": "Nhân phần đơn vị",
+      "pool": 35,
+      "ready": false,
+      "available": 15
+    },
+    {
+      "skill": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "method": "main",
+      "stage": "sum-1",
+      "stageTitle": "Cộng các tích thành phần",
+      "pool": 453,
+      "ready": true
+    },
+    {
+      "skill": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "method": "main",
+      "stage": "sum-2",
+      "stageTitle": "Cộng các tích thành phần",
+      "pool": 615,
+      "ready": true
+    },
+    {
+      "skill": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "M10",
+      "title": "2 chữ số × 2 chữ số tổng quát",
+      "method": "main",
+      "stage": "product-1",
+      "stageTitle": "Nhân phần chục",
+      "pool": 374,
+      "ready": true
+    },
+    {
+      "skill": "M10",
+      "title": "2 chữ số × 2 chữ số tổng quát",
+      "method": "main",
+      "stage": "product-0",
+      "stageTitle": "Nhân phần đơn vị",
+      "pool": 403,
+      "ready": true
+    },
+    {
+      "skill": "M10",
+      "title": "2 chữ số × 2 chữ số tổng quát",
+      "method": "main",
+      "stage": "sum-1",
+      "stageTitle": "Cộng các tích thành phần",
+      "pool": 753,
+      "ready": true
+    },
+    {
+      "skill": "M10",
+      "title": "2 chữ số × 2 chữ số tổng quát",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "M11",
+      "title": "2 chữ số lớn × 2 chữ số lớn",
+      "method": "main",
+      "stage": "product-1",
+      "stageTitle": "Nhân phần chục",
+      "pool": 198,
+      "ready": true
+    },
+    {
+      "skill": "M11",
+      "title": "2 chữ số lớn × 2 chữ số lớn",
+      "method": "main",
+      "stage": "product-0",
+      "stageTitle": "Nhân phần đơn vị",
+      "pool": 304,
+      "ready": true
+    },
+    {
+      "skill": "M11",
+      "title": "2 chữ số lớn × 2 chữ số lớn",
+      "method": "main",
+      "stage": "sum-1",
+      "stageTitle": "Cộng các tích thành phần",
+      "pool": 759,
+      "ready": true
+    },
+    {
+      "skill": "M11",
+      "title": "2 chữ số lớn × 2 chữ số lớn",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "M12",
+      "title": "3 chữ số × 2 chữ số",
+      "method": "main",
+      "stage": "product-1",
+      "stageTitle": "Nhân phần chục",
+      "pool": 645,
+      "ready": true
+    },
+    {
+      "skill": "M12",
+      "title": "3 chữ số × 2 chữ số",
+      "method": "main",
+      "stage": "product-0",
+      "stageTitle": "Nhân phần đơn vị",
+      "pool": 598,
+      "ready": true
+    },
+    {
+      "skill": "M12",
+      "title": "3 chữ số × 2 chữ số",
+      "method": "main",
+      "stage": "sum-1",
+      "stageTitle": "Cộng các tích thành phần",
+      "pool": 699,
+      "ready": true
+    },
+    {
+      "skill": "M12",
+      "title": "3 chữ số × 2 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "D1",
+      "title": "Chia hết cho 2–5",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "D2",
+      "title": "Chia hết bảng 6–9",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "D3",
+      "title": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "method": "main",
+      "stage": "quotient",
+      "stageTitle": "Tìm thương nguyên",
+      "pool": 453,
+      "ready": true
+    },
+    {
+      "skill": "D3",
+      "title": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "method": "main",
+      "stage": "multiple",
+      "stageTitle": "Tính phần đã chia hết",
+      "pool": 91,
+      "ready": true
+    },
+    {
+      "skill": "D3",
+      "title": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "method": "main",
+      "stage": "remainder",
+      "stageTitle": "Tính số dư",
+      "pool": 271,
+      "ready": true
+    },
+    {
+      "skill": "D3",
+      "title": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 453,
+      "ready": true
+    },
+    {
+      "skill": "D4",
+      "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "method": "main",
+      "stage": "estimate",
+      "stageTitle": "Tìm phần chục của thương",
+      "pool": 84,
+      "ready": true
+    },
+    {
+      "skill": "D4",
+      "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "method": "main",
+      "stage": "left",
+      "stageTitle": "Tính phần còn lại",
+      "pool": 80,
+      "ready": true
+    },
+    {
+      "skill": "D4",
+      "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "method": "main",
+      "stage": "units",
+      "stageTitle": "Chia phần còn lại",
+      "pool": 48,
+      "ready": true
+    },
+    {
+      "skill": "D4",
+      "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 84,
+      "ready": true
+    },
+    {
+      "skill": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "method": "main",
+      "stage": "estimate",
+      "stageTitle": "Tìm phần chục của thương",
+      "pool": 200,
+      "ready": true
+    },
+    {
+      "skill": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "method": "main",
+      "stage": "multiple",
+      "stageTitle": "Nhân lại phần thương đã tìm",
+      "pool": 25,
+      "ready": false,
+      "available": 5
+    },
+    {
+      "skill": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "method": "main",
+      "stage": "left",
+      "stageTitle": "Tính phần còn lại",
+      "pool": 187,
+      "ready": true
+    },
+    {
+      "skill": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "method": "main",
+      "stage": "units",
+      "stageTitle": "Chia phần còn lại",
+      "pool": 40,
+      "ready": true
+    },
+    {
+      "skill": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "method": "main",
+      "stage": "combine",
+      "stageTitle": "Ghép thương",
+      "pool": 40,
+      "ready": true
+    },
+    {
+      "skill": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 200,
+      "ready": true
+    },
+    {
+      "skill": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "method": "main",
+      "stage": "estimate",
+      "stageTitle": "Tìm phần chục của thương",
+      "pool": 699,
+      "ready": true
+    },
+    {
+      "skill": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "method": "main",
+      "stage": "multiple",
+      "stageTitle": "Nhân lại phần thương đã tìm",
+      "pool": 119,
+      "ready": true
+    },
+    {
+      "skill": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "method": "main",
+      "stage": "left",
+      "stageTitle": "Tính phần còn lại",
+      "pool": 615,
+      "ready": true
+    },
+    {
+      "skill": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "method": "main",
+      "stage": "units",
+      "stageTitle": "Chia phần còn lại",
+      "pool": 63,
+      "ready": true
+    },
+    {
+      "skill": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "method": "main",
+      "stage": "combine",
+      "stageTitle": "Ghép thương",
+      "pool": 241,
+      "ready": true
+    },
+    {
+      "skill": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "estimate",
+      "stageTitle": "Tìm phần chục của thương",
+      "pool": 588,
+      "ready": true
+    },
+    {
+      "skill": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "multiple",
+      "stageTitle": "Nhân lại phần thương đã tìm",
+      "pool": 71,
+      "ready": true
+    },
+    {
+      "skill": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "left",
+      "stageTitle": "Tính phần còn lại",
+      "pool": 543,
+      "ready": true
+    },
+    {
+      "skill": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "units",
+      "stageTitle": "Chia phần còn lại",
+      "pool": 171,
+      "ready": true
+    },
+    {
+      "skill": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "combine",
+      "stageTitle": "Ghép thương",
+      "pool": 35,
+      "ready": false,
+      "available": 15
+    },
+    {
+      "skill": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 640,
+      "ready": true
+    },
+    {
+      "skill": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "estimate",
+      "stageTitle": "Tìm phần chục của thương",
+      "pool": 690,
+      "ready": true
+    },
+    {
+      "skill": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "multiple",
+      "stageTitle": "Nhân lại phần thương đã tìm",
+      "pool": 163,
+      "ready": true
+    },
+    {
+      "skill": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "left",
+      "stageTitle": "Tính phần còn lại",
+      "pool": 664,
+      "ready": true
+    },
+    {
+      "skill": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "units",
+      "stageTitle": "Chia phần còn lại",
+      "pool": 290,
+      "ready": true
+    },
+    {
+      "skill": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "combine",
+      "stageTitle": "Ghép thương",
+      "pool": 50,
+      "ready": true
+    },
+    {
+      "skill": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "P1",
+      "title": "10%, 50% của số tròn",
+      "method": "percent-10",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 97,
+      "ready": true
+    },
+    {
+      "skill": "P1",
+      "title": "10%, 50% của số tròn",
+      "method": "percent-50",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 241,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-75",
+      "stage": "half",
+      "stageTitle": "Chia đôi",
+      "pool": 96,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-75",
+      "stage": "quarter",
+      "stageTitle": "Chia đôi để được một phần tư",
+      "pool": 96,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-75",
+      "stage": "three",
+      "stageTitle": "Lấy ba phần tư",
+      "pool": 96,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-75",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 96,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-25",
+      "stage": "half",
+      "stageTitle": "Chia đôi",
+      "pool": 96,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-25",
+      "stage": "quarter",
+      "stageTitle": "Chia đôi để được một phần tư",
+      "pool": 96,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-25",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 96,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-20",
+      "stage": "double",
+      "stageTitle": "Nhân đôi",
+      "pool": 77,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-20",
+      "stage": "shift",
+      "stageTitle": "Chia cho 10",
+      "pool": 77,
+      "ready": true
+    },
+    {
+      "skill": "P2",
+      "title": "25%, 75%, 20%",
+      "method": "percent-20",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 77,
+      "ready": true
+    },
+    {
+      "skill": "P3",
+      "title": "Phân số của một số",
+      "method": "main",
+      "stage": "unit",
+      "stageTitle": "Tìm một phần",
+      "pool": 147,
+      "ready": true
+    },
+    {
+      "skill": "P3",
+      "title": "Phân số của một số",
+      "method": "main",
+      "stage": "scale",
+      "stageTitle": "Lấy đủ số phần",
+      "pool": 147,
+      "ready": true
+    },
+    {
+      "skill": "P3",
+      "title": "Phân số của một số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 245,
+      "ready": true
+    },
+    {
+      "skill": "P4",
+      "title": "5%, 15%",
+      "method": "percent-15",
+      "stage": "ten",
+      "stageTitle": "Tìm 10%",
+      "pool": 24,
+      "ready": false,
+      "available": 4
+    },
+    {
+      "skill": "P4",
+      "title": "5%, 15%",
+      "method": "percent-15",
+      "stage": "five",
+      "stageTitle": "Chia đôi để tìm 5%",
+      "pool": 24,
+      "ready": false,
+      "available": 4
+    },
+    {
+      "skill": "P4",
+      "title": "5%, 15%",
+      "method": "percent-15",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 24,
+      "ready": false,
+      "available": 4
+    },
+    {
+      "skill": "P4",
+      "title": "5%, 15%",
+      "method": "percent-5",
+      "stage": "ten",
+      "stageTitle": "Tìm 10%",
+      "pool": 24,
+      "ready": false,
+      "available": 4
+    },
+    {
+      "skill": "P4",
+      "title": "5%, 15%",
+      "method": "percent-5",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 24,
+      "ready": false,
+      "available": 4
+    },
+    {
+      "skill": "P5",
+      "title": "x% tuỳ ý",
+      "method": "percent-general",
+      "stage": "five",
+      "stageTitle": "Tìm 5%",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "P5",
+      "title": "x% tuỳ ý",
+      "method": "percent-general",
+      "stage": "scale",
+      "stageTitle": "Lấy đủ số phần 5%",
+      "pool": 340,
+      "ready": true
+    },
+    {
+      "skill": "P5",
+      "title": "x% tuỳ ý",
+      "method": "percent-general",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 476,
+      "ready": true
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-giảm",
+      "stage": "five",
+      "stageTitle": "Tìm 5%",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-giảm",
+      "stage": "scale",
+      "stageTitle": "Tìm phần tăng hoặc giảm",
+      "pool": 181,
+      "ready": true
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-giảm",
+      "stage": "combine",
+      "stageTitle": "Tính giá trị mới",
+      "pool": 196,
+      "ready": true
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-giảm",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 196,
+      "ready": true
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-tăng",
+      "stage": "five",
+      "stageTitle": "Tìm 5%",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-tăng",
+      "stage": "scale",
+      "stageTitle": "Tìm phần tăng hoặc giảm",
+      "pool": 181,
+      "ready": true
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-tăng",
+      "stage": "combine",
+      "stageTitle": "Tính giá trị mới",
+      "pool": 196,
+      "ready": true
+    },
+    {
+      "skill": "P6",
+      "title": "Tăng/giảm x%",
+      "method": "change-tăng",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 196,
+      "ready": true
+    },
+    {
+      "skill": "P7",
+      "title": "Tìm số gốc",
+      "method": "main",
+      "stage": "hundred",
+      "stageTitle": "Đổi về một trăm phần",
+      "pool": 117,
+      "ready": true
+    },
+    {
+      "skill": "P7",
+      "title": "Tìm số gốc",
+      "method": "main",
+      "stage": "divide",
+      "stageTitle": "Tìm số gốc",
+      "pool": 196,
+      "ready": true
+    },
+    {
+      "skill": "P7",
+      "title": "Tìm số gốc",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 196,
+      "ready": true
+    },
+    {
+      "skill": "G_POWER_RECALL",
+      "title": "Nhớ lũy thừa cơ bản",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 23,
+      "ready": false,
+      "available": 0
+    },
+    {
+      "skill": "G_ROOT_RECALL",
+      "title": "Nhận căn chính phương · 6–50",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 45,
+      "ready": false,
+      "available": 0
+    },
+    {
+      "skill": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "method": "square",
+      "stage": "delta",
+      "stageTitle": "Tìm phần hơn mốc quen thuộc",
+      "pool": 38,
+      "ready": false,
+      "available": 18
+    },
+    {
+      "skill": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "method": "square",
+      "stage": "cross",
+      "stageTitle": "Tính hai lần tích với mốc",
+      "pool": 37,
+      "ready": false,
+      "available": 17
+    },
+    {
+      "skill": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "method": "square",
+      "stage": "square",
+      "stageTitle": "Bình phương phần chênh",
+      "pool": 25,
+      "ready": false,
+      "available": 0
+    },
+    {
+      "skill": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "method": "square",
+      "stage": "partial",
+      "stageTitle": "Cộng với bình phương mốc",
+      "pool": 38,
+      "ready": false,
+      "available": 18
+    },
+    {
+      "skill": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "method": "square",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 38,
+      "ready": false,
+      "available": 18
+    },
+    {
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "root",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 49,
+      "ready": true
+    },
+    {
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "square",
+      "stage": "delta",
+      "stageTitle": "Tìm phần hơn mốc quen thuộc",
+      "pool": 49,
+      "ready": true
+    },
+    {
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "square",
+      "stage": "cross",
+      "stageTitle": "Tính hai lần tích với mốc",
+      "pool": 48,
+      "ready": true
+    },
+    {
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "square",
+      "stage": "square",
+      "stageTitle": "Bình phương phần chênh",
+      "pool": 49,
+      "ready": true
+    },
+    {
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "square",
+      "stage": "partial",
+      "stageTitle": "Cộng với bình phương mốc",
+      "pool": 49,
+      "ready": true
+    },
+    {
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "square",
+      "stage": "combine",
+      "stageTitle": "Cộng phần bình phương còn lại",
+      "pool": 49,
+      "ready": false,
+      "available": 9
+    },
+    {
+      "skill": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "method": "square",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 49,
+      "ready": true
+    },
+    {
+      "skill": "X1",
+      "title": "Tìm ẩn cộng 1 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 112,
+      "ready": true
+    },
+    {
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "+(n,×(n,n))",
+      "stage": "rootr",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "+(n,×(n,n))",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 360,
+      "ready": true
+    },
+    {
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "+(n,×(n,n))",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 391,
+      "ready": true
+    },
+    {
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "−(n,×(n,n))",
+      "stage": "rootr",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "−(n,×(n,n))",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 369,
+      "ready": true
+    },
+    {
+      "skill": "X2",
+      "title": "Thứ tự phép tính",
+      "method": "−(n,×(n,n))",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 377,
+      "ready": true
+    },
+    {
+      "skill": "X3",
+      "title": "Tìm ẩn cộng 2 chữ số",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "X4",
+      "title": "Tìm ẩn nhân",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 126,
+      "ready": true
+    },
+    {
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(−(n,n),n)",
+      "stage": "rootl",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 333,
+      "ready": true
+    },
+    {
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(−(n,n),n)",
+      "stage": "root",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 194,
+      "ready": true
+    },
+    {
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(−(n,n),n)",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 381,
+      "ready": true
+    },
+    {
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(+(n,n),n)",
+      "stage": "rootl",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 299,
+      "ready": true
+    },
+    {
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(+(n,n),n)",
+      "stage": "root",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 252,
+      "ready": true
+    },
+    {
+      "skill": "X5",
+      "title": "Có ngoặc",
+      "method": "×(+(n,n),n)",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 387,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "−(×(+(n,n),n),n)",
+      "stage": "rootll",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 228,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "−(×(+(n,n),n),n)",
+      "stage": "rootl",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 195,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "−(×(+(n,n),n),n)",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 363,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "−(×(+(n,n),n),n)",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 377,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "+(×(+(n,n),n),n)",
+      "stage": "rootll",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 235,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "+(×(+(n,n),n),n)",
+      "stage": "rootl",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 201,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "+(×(+(n,n),n),n)",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 384,
+      "ready": true
+    },
+    {
+      "skill": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "method": "+(×(+(n,n),n),n)",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 391,
+      "ready": true
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "−(×(n,n),÷(n,n))",
+      "stage": "rootl",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "−(×(n,n),÷(n,n))",
+      "stage": "rootr",
+      "stageTitle": "Tính thương thành phần",
+      "pool": 30,
+      "ready": false,
+      "available": 10
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "−(×(n,n),÷(n,n))",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 150,
+      "ready": true
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "−(×(n,n),÷(n,n))",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 384,
+      "ready": true
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "+(×(n,n),÷(n,n))",
+      "stage": "rootl",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 28,
+      "ready": false,
+      "available": 8
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "+(×(n,n),÷(n,n))",
+      "stage": "rootr",
+      "stageTitle": "Tính thương thành phần",
+      "pool": 30,
+      "ready": false,
+      "available": 10
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "+(×(n,n),÷(n,n))",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 143,
+      "ready": true
+    },
+    {
+      "skill": "X6",
+      "title": "Ba phép tính",
+      "method": "+(×(n,n),÷(n,n))",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 384,
+      "ready": true
+    },
+    {
+      "skill": "X7",
+      "title": "Hiệu hai bình phương",
+      "method": "main",
+      "stage": "difference",
+      "stageTitle": "Lấy hiệu hai bình phương",
+      "pool": 72,
+      "ready": true
+    },
+    {
+      "skill": "X7",
+      "title": "Hiệu hai bình phương",
+      "method": "main",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 72,
+      "ready": true
+    },
+    {
+      "skill": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "method": "−(power(n),root(n))",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 77,
+      "ready": true
+    },
+    {
+      "skill": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "method": "−(power(n),root(n))",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 77,
+      "ready": true
+    },
+    {
+      "skill": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "method": "−(+(root(n),power(n)),n)",
+      "stage": "rootl",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 110,
+      "ready": true
+    },
+    {
+      "skill": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "method": "−(+(root(n),power(n)),n)",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 680,
+      "ready": true
+    },
+    {
+      "skill": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "method": "−(+(root(n),power(n)),n)",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 691,
+      "ready": true
+    },
+    {
+      "skill": "X9",
+      "title": "Nhiều tầng",
+      "method": "×(+(root(n),n),n)",
+      "stage": "rootl",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 164,
+      "ready": true
+    },
+    {
+      "skill": "X9",
+      "title": "Nhiều tầng",
+      "method": "×(+(root(n),n),n)",
+      "stage": "root",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 271,
+      "ready": true
+    },
+    {
+      "skill": "X9",
+      "title": "Nhiều tầng",
+      "method": "×(+(root(n),n),n)",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 768,
+      "ready": true
+    },
+    {
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "−(power(n),×(n,n))",
+      "stage": "rootl",
+      "stageTitle": "Tính phần lũy thừa",
+      "pool": 20,
+      "ready": false,
+      "available": 0
+    },
+    {
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "−(power(n),×(n,n))",
+      "stage": "rootr",
+      "stageTitle": "Tính tích thành phần",
+      "pool": 177,
+      "ready": true
+    },
+    {
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "−(power(n),×(n,n))",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 471,
+      "ready": true
+    },
+    {
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "−(power(n),×(n,n))",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 477,
+      "ready": true
+    },
+    {
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "+(×(n,n),root(n))",
+      "stage": "rootr",
+      "stageTitle": "Tính phần căn",
+      "pool": 25,
+      "ready": false,
+      "available": 5
+    },
+    {
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "+(×(n,n),root(n))",
+      "stage": "root",
+      "stageTitle": "Ghép các kết quả trung gian",
+      "pool": 291,
+      "ready": true
+    },
+    {
+      "skill": "T1",
+      "title": "Chuỗi hai tầng",
+      "method": "+(×(n,n),root(n))",
+      "stage": "direct",
+      "stageTitle": "Làm thẳng",
+      "pool": 291,
+      "ready": true
+    }
+  ],
+  "audit": {
+    "at": "2026-10-23T16:48:04.643143+00:00",
+    "scope": "Synthetic clean owner per stage; free sprint entry; answer all 20 incorrectly without help; immediate retry_stage; one deterministic start seed; future batches reserved. Not player data, not a complete journey or repeated retries.",
+    "commit": "306ffedd99f4107f518e6de0d73206e5b9f40eb5",
+    "initialSimulationTime": 1800000000000
+  }
+}

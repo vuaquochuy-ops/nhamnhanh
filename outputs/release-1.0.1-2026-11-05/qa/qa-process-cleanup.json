@@ -1,0 +1,23 @@
+{
+  "stopped": [
+    {
+      "pid": 61895,
+      "ppid": 61885,
+      "cmd": "node --import tsx index.ts",
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 67227,
+      "ppid": 1005,
+      "cmd": "/opt/homebrew/Cellar/python@3.14/3.14.0/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python work/release-qa-20261105/keyboard-collector.py",
+      "signal": "SIGTERM"
+    },
+    {
+      "pid": 61885,
+      "ppid": 1005,
+      "cmd": "/opt/homebrew/Cellar/python@3.14/3.14.0/Frameworks/Python.framework/Versions/3.14/Resources/Python.app/Contents/MacOS/Python work/release-qa-20261105/ui-backend.py",
+      "signal": "SIGTERM"
+    }
+  ],
+  "scope": "Only known processes created by release-qa-20261105; no user or other chat services"
+}

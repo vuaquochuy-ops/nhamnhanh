@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "random_seed": 20261023,
+  "bounded_monotone_continuous_checks": 300,
+  "counterexample": {
+    "two_NGU_eight_fast": {
+      "old": 0.06855798773753206,
+      "revised": 0.06855798773753206
+    },
+    "two_NGU_eight_just_above60": {
+      "old": 0.15747457062571196,
+      "revised": 0.06862983774174997
+    }
+  },
+  "limits": "Arithmetic checks of a ranking proposal, not statistical calibration or gameplay tests."
+}

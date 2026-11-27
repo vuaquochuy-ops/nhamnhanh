@@ -1,0 +1,128 @@
+[
+  {
+    "scene": "login",
+    "pass": true,
+    "gap": 134.85720825195312,
+    "target": "Mật khẩu",
+    "measurement": "qa/keyboard-metrics/login.json"
+  },
+  {
+    "scene": "register",
+    "pass": true,
+    "gap": 179.04757690429688,
+    "target": "Số điện thoại (không bắt buộc)",
+    "measurement": "qa/keyboard-metrics/register.json"
+  },
+  {
+    "scene": "forgot",
+    "pass": true,
+    "gap": 240.00006103515625,
+    "target": "Email lấy lại mật khẩu",
+    "measurement": "qa/keyboard-metrics/forgot.json"
+  },
+  {
+    "scene": "support",
+    "pass": true,
+    "gap": 114.66671752929688,
+    "target": "Gợi ý thêm (không bắt buộc)",
+    "measurement": "qa/keyboard-metrics/support.json"
+  },
+  {
+    "scene": "reset",
+    "pass": true,
+    "gap": 125.3333740234375,
+    "target": "Nhập lại mật khẩu mới",
+    "measurement": "qa/keyboard-metrics/reset.json"
+  },
+  {
+    "scene": "recovery",
+    "pass": true,
+    "gap": 220.1905517578125,
+    "target": "Email khôi phục",
+    "measurement": "qa/keyboard-metrics/recovery.json"
+  },
+  {
+    "scene": "recovery-sheet",
+    "pass": true,
+    "gap": 305.52386474609375,
+    "target": "Email khôi phục",
+    "measurement": "qa/keyboard-metrics/recovery-sheet.json"
+  },
+  {
+    "scene": "group",
+    "pass": true,
+    "gap": 164.1905517578125,
+    "target": "Mã phòng nhóm",
+    "measurement": "qa/keyboard-metrics/group.json"
+  },
+  {
+    "scene": "spectator",
+    "pass": true,
+    "gap": 179.42852783203125,
+    "target": "Đáp án luyện tập",
+    "measurement": "qa/keyboard-metrics/spectator.json"
+  },
+  {
+    "scene": "versus",
+    "pass": true,
+    "gap": 120,
+    "target": "Mã phòng 1v1",
+    "measurement": "qa/keyboard-metrics/versus.json"
+  },
+  {
+    "scene": "invite",
+    "pass": true,
+    "gap": 163.80953979492188,
+    "target": "Tên của bạn",
+    "measurement": "qa/keyboard-metrics/invite.json"
+  },
+  {
+    "scene": "friends",
+    "pass": true,
+    "gap": 471.6190185546875,
+    "target": "Mã phòng",
+    "measurement": "qa/keyboard-metrics/friends.json"
+  },
+  {
+    "scene": "result",
+    "pass": true,
+    "gap": 38.857177734375,
+    "target": "Tên của bạn (hiện trên thẻ khoe)",
+    "measurement": "qa/keyboard-metrics/result.json"
+  },
+  {
+    "scene": "feedback",
+    "pass": true,
+    "gap": 140.5714111328125,
+    "target": "Góp ý để game cuốn hơn",
+    "measurement": "qa/keyboard-metrics/feedback.json"
+  },
+  {
+    "scene": "feedback-short",
+    "pass": true,
+    "gap": 190.4761962890625,
+    "target": "Lời nhắn của bạn",
+    "measurement": "qa/keyboard-metrics/feedback-short.json"
+  },
+  {
+    "scene": "return",
+    "pass": true,
+    "gap": 344.0000305175781,
+    "target": "Kể thêm lý do quay lại, không bắt buộc",
+    "measurement": "qa/keyboard-metrics/return.json"
+  },
+  {
+    "scene": "report",
+    "pass": true,
+    "gap": 144.76193237304688,
+    "target": "Chi tiết báo cáo (tùy chọn)",
+    "measurement": "qa/keyboard-metrics/report.json"
+  },
+  {
+    "scene": "delete",
+    "pass": true,
+    "gap": 134.85711669921875,
+    "target": "Mật khẩu xác nhận xóa tài khoản",
+    "measurement": "qa/keyboard-metrics/delete.json"
+  }
+]

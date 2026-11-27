@@ -1,0 +1,50 @@
+{
+  "method": "isolated dev fixture with persist=false; no user progress or notes writes",
+  "viewports": [
+    "320x568",
+    "390x844"
+  ],
+  "CScopes": [
+    "C7",
+    "C8",
+    "C9",
+    "C9a",
+    "C10",
+    "C11",
+    "C12-add",
+    "C12-chain",
+    "C13",
+    "C14"
+  ],
+  "CGeometry": "all ten final pending steps: entry fully above dock at y285; target visible; no horizontal overflow. Answer bottoms 270.08 to279.16.",
+  "PScopes": [
+    "P1-10",
+    "P1-50",
+    "P2-25",
+    "P2-75",
+    "P2-20",
+    "P3",
+    "P4-5",
+    "P4-15",
+    "P5",
+    "P6-up",
+    "P6-down",
+    "P7"
+  ],
+  "PGeometry": "all twelve examples at320px: expression/result aligned centers within3px and results inside equation bounds; no horizontal overflow",
+  "interactions": [
+    "C14 final3059 submitted using keypad and completed successfully; console error list empty",
+    "C7 wrong9: error shown, no accepted model result; correction not tested because browser access was disabled afterward"
+  ],
+  "screenshots": [
+    "01-C13-step-four-320.png",
+    "02-C14-complete-320.png",
+    "03-P2-75-preview-390.png"
+  ],
+  "cleanup": "Browser access disabled by Work settings; unable to reset390x844 override or close QA tab12. No further browser bypass attempted.",
+  "limits": [
+    "not a real-device test",
+    "not a full83-course browser acceptance",
+    "final C7 correction not tested in browser; automated state coverage passed"
+  ]
+}

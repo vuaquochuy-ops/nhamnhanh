@@ -1,0 +1,63 @@
+{
+  "sourceCommit": "77c7ed7",
+  "baseMain": "0b9453c",
+  "pushed": true,
+  "deployed": true,
+  "branch": "codex/admin-distribute-inline-save-20261028",
+  "railwayDeployment": "9b7ea83b-1c64-4c0c-beb4-e66a3ecb2991",
+  "railwaySuccessAtVN": "2026-10-28T15:28:58+07:00",
+  "serverTypecheck": "PASS",
+  "clientRegression": "PASS",
+  "researchRegression": "PASS",
+  "htmlVerification": {
+    "checkedAt": "2026-10-28T08:29:59.071Z",
+    "httpStatus": 200,
+    "exactHtmlMatch": true,
+    "expectedSha256": "86bc0cb2f156077573c66efc22d601c59e7fc9e2cf8c74d5f570ef868bd89e20",
+    "actualSha256": "86bc0cb2f156077573c66efc22d601c59e7fc9e2cf8c74d5f570ef868bd89e20"
+  },
+  "health": {
+    "checkedAt": "2026-10-28T08:32:01.414Z",
+    "httpStatus": 200,
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "towerRules": "t4",
+    "versusRules": "vs6",
+    "versusExperiment": null,
+    "versusStudy": {
+      "version": "versus-pairs-v1",
+      "phase": "stopped",
+      "started": 1792162972057,
+      "stoppedAt": 1793072247895,
+      "rules": "vs6"
+    },
+    "database": {
+      "ready": true,
+      "checkedAt": 1793176310840,
+      "writable": true,
+      "freeBytes": 1962135552,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1793176185833,
+        "bytes": 278313505,
+        "file": "nham-backup-20261028T082855182Z.sqlite.gz"
+      },
+      "eventLoopMaxMs": 1554,
+      "heapBytes": 94255656,
+      "reports": {
+        "active": false,
+        "cachedSnapshots": 1,
+        "lastCompletedAt": 1793176286681,
+        "lastDurationMs": 43240,
+        "lastFailureAt": null
+      }
+    },
+    "rooms": 0,
+    "players": 0
+  },
+  "liveClickSaveTested": false,
+  "noProductionMarkerEdits": true,
+  "warmReportCompleted": true,
+  "warmReportDurationMs": 43240
+}

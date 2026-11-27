@@ -1,0 +1,29 @@
+{
+  "sourceCommit": "874c5b9",
+  "method": "immutable git archive, temporary local database/server; first archive omitted dist",
+  "fullRun": {
+    "total": 145,
+    "pass": 139,
+    "fail": [
+      "test:tower-client",
+      "test:tower-screen-qa",
+      "test:copy",
+      "test:practice-client",
+      "test:training-net",
+      "test:training-library-v2-net"
+    ]
+  },
+  "reruns": {
+    "test:training-net": "PASS after attaching exported dist",
+    "test:training-library-v2-net": "PASS after attaching exported dist",
+    "test:homescreen-guide": "PASS at 3006440 and generic toolbar patch",
+    "typescript": "PASS app/server"
+  },
+  "remainingBaseline": [
+    "test:tower-client (Platform mock)",
+    "test:tower-screen-qa (process missing in VM)",
+    "test:copy (existing training copy)",
+    "test:practice-client (Platform mock)"
+  ],
+  "discardedRuns": "Earlier mutable-checkout run overlapped staging merge; transform/conflict failures are invalid evidence, not product failures."
+}

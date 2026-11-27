@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "sampleAccounts": 10,
+  "sampleRuns": 33,
+  "sampleObservations": 1250,
+  "sampleScopes": 247,
+  "sampleErrors": 133,
+  "selectedTargets": 18,
+  "checks": "Independent SQLite json_each outcome/timer/profile reconciliation, alternate Wilson and interval speed integration, distinct-item group-first selection; errors <1e-12.",
+  "timingSensitivityAccountsChanged": 1,
+  "limitations": "Timing adapter is a research filter; fingerprint reconstruction searched a sampled generator corpus, not exhaustive collision proof; no account updates.",
+  "supplementalSeedReplay": {
+    "matchedRuns": 4,
+    "checkedQuestions": 230,
+    "matchedSamples": 2
+  }
+}

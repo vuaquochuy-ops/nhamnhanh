@@ -1,0 +1,56 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "00008020-001103261104003A",
+      "com.nhamnhanh.app",
+      "--json-output",
+      "../../outputs/ipad-practice-2026-11-05/qa/ipad-launch32-retry.json"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "0232BBDC-A30D-576B-A26D-DE49F235FE2E",
+    "launchOptions" : {
+      "activatedWhenStarted" : true,
+      "arguments" : [
+
+      ],
+      "environmentVariables" : {
+        "TERM" : "dumb"
+      },
+      "platformSpecificOptions" : {
+
+      },
+      "startStopped" : false,
+      "terminateExistingInstances" : false,
+      "user" : {
+        "active" : true
+      }
+    },
+    "process" : {
+      "auditToken" : [
+        4294967295,
+        501,
+        501,
+        501,
+        501,
+        2364,
+        0,
+        6421
+      ],
+      "executable" : "file:///private/var/containers/Bundle/Application/3572D0DA-06D2-43D9-AB17-6C0BD8253B2B/NhmNhanh.app/NhmNhanh",
+      "processIdentifier" : 2364
+    }
+  }
+}

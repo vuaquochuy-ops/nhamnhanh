@@ -1,0 +1,119 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/release-qa-20261105/ui-tests/Orientation.xcodeproj -scheme KeyboardOrientation -configuration Debug -destination "platform=iOS Simulator,id=C6D2EEE8-ACD6-45B3-80EC-CC1F4C62E837" -derivedDataPath work/release-qa-20261105/UITestDerived test-without-building CODE_SIGNING_ALLOWED=NO -jobs 2
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+2026-11-05 19:16:10.882 xcodebuild[56764:2698094] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 19:16:25.428453+0700 KeyboardOrientationTests-Runner[57233:2699117] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-05 19:16:48.703.
+Test Suite 'KeyboardOrientationTests.xctest' started at 2026-11-05 19:16:48.708.
+Test Suite 'ReleaseQATests' started at 2026-11-05 19:16:48.709.
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test001HomeProbe]' started.
+    t =     0.21s Start Test at 2026-11-05 19:16:48.915
+    t =     1.02s Set Up
+    t =     1.03s Open com.nhamnhanh.app.releaseqa
+    t =     1.03s     Launch com.nhamnhanh.app.releaseqa
+    t =     2.48s         Setting up automation session
+objc[57233]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x104f94398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x108078310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =    11.09s         Wait for com.nhamnhanh.app.releaseqa to idle
+    t =    13.18s Wait for com.nhamnhanh.app.releaseqa to become Running Foreground
+    t =    21.19s Requesting snapshot of accessibility hierarchy for app with pid 57367
+    t =    21.54s Requesting snapshot of accessibility hierarchy for app with pid 57367
+QA_TREE_BEGIN
+Attributes: Application, 0x104a33980, pid: 57367, label: 'Nhẩm Nhanh QA'
+Element subtree:
+ →Application, 0x104a33980, pid: 57367, label: 'Nhẩm Nhanh QA'
+    Window (Main), 0x104a33c00, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x104a33d40, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x104a33ac0, {{0.0, 0.0}, {375.0, 667.0}}
+          Other, 0x104a31400, {{0.0, 0.0}, {375.0, 667.0}}
+            Other, 0x104a31540, {{0.0, 0.0}, {375.0, 667.0}}
+              Other, 0x107c50780, {{0.0, 0.0}, {375.0, 667.0}}
+                Other, 0x107c51b80, {{0.0, 0.0}, {375.0, 667.0}}
+                  Other, 0x107c50dc0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x107c50f00, {{0.0, 0.0}, {375.0, 602.5}}
+                    Other, 0x107c512c0, {{0.0, 0.0}, {375.0, 602.5}}
+                      Other, 0x107c51180, {{0.0, 20.0}, {375.0, 582.5}}
+                        ScrollView, 0x107c51040, {{0.0, 20.0}, {375.0, 582.5}}
+                          Other, 0x107c51400, {{0.0, 20.0}, {375.0, 697.5}}
+                            Other, 0x107c51540, {{0.0, 20.0}, {375.0, 697.5}}
+                              StaticText, 0x107c51a40, {{14.0, 41.0}, {154.0, 30.0}}, label: 'Nhẩm Nhanh.'
+                                StaticText, 0x107c51e00, {{14.0, 41.0}, {154.0, 30.0}}, label: 'Nhẩm Nhanh.'
+                              Button, 0x107c51f40, {{317.0, 34.0}, {44.0, 44.0}}, label: 'Mở cài đặt và tài khoản'
+                              StaticText, 0x107c51cc0, {{14.0, 88.0}, {347.0, 25.0}}, label: 'Nhẩm tí cho đỡ thối não.'
+                                StaticText, 0x107c52080, {{14.0, 88.0}, {347.0, 25.0}}, label: 'Nhẩm tí cho đỡ thối não.'
+                              Other, 0x107c52440, {{14.0, 123.0}, {347.0, 277.5}}
+                                Button, 0x107c52580, {{275.0, 126.5}, {72.5, 44.0}}, label: 'Xem hành trình 5 bậc'
+                                Other, 0x107c521c0, {{27.5, 139.0}, {70.0, 19.5}}
+                                StaticText, 0x107c526c0, {{35.5, 142.0}, {54.0, 13.5}}, label: 'Chơi tiếp'
+                                  StaticText, 0x107c52940, {{35.5, 142.0}, {54.0, 13.5}}, label: 'Chơi tiếp'
+                                StaticText, 0x107c52a80, {{27.5, 168.5}, {320.0, 27.5}}, label: 'Nước Rút 20 câu'
+                                  StaticText, 0x107c52300, {{27.5, 168.5}, {320.0, 27.5}}, label: 'Nước Rút 20 câu'
+                                StaticText, 0x107c52bc0, {{27.5, 204.0}, {74.5, 18.0}}, label: 'Kỷ lục · Bậc 1'
+                                  StaticText, 0x107c52e40, {{27.5, 204.0}, {74.5, 18.0}}, label: 'Kỷ lục · Bậc 1'
+                                StaticText, 0x107c52f80, {{278.5, 207.0}, {69.0, 18.0}}, label: 'Mốc lên bậc'
+                                  StaticText, 0x107c52d00, {{278.5, 207.0}, {69.0, 18.0}}, label: 'Mốc lên bậc'
+                                StaticText, 0x107c530c0, {{27.5, 222.0}, {74.5, 30.0}}, label: '—'
+                                  StaticText, 0x107c53340, {{27.5, 222.0}, {74.5, 30.0}}, label: '—'
+                                StaticText, 0x107c53480, {{296.0, 225.0}, {51.5, 24.0}}, label: '≤45s'
+                                  StaticText, 0x107c53200, {{296.0, 225.0}, {51.5, 24.0}}, label: '≤45s'
+                                Other, 0x107c535c0, {{27.5, 260.0}, {320.0, 27.0}}
+                                StaticText, 0x107c53840, {{27.5, 271.0}, {75.0, 16.0}}, label: '0/2 lượt đạt'
+                                  StaticText, 0x107c53980, {{27.5, 271.0}, {75.0, 16.0}}, label: '0/2 lượt đạt'
+                                Button, 0x107c53700, {{27.5, 295.0}, {320.0, 52.0}}, label: 'Chơi bậc 1'
+                                Button, 0x107c53ac0, {{27.5, 349.0}, {320.0, 44.0}}, label: '20 câu · Sai +2s, bỏ +3s'
+                              Button, 0x107c53c00, {{14.0, 410.5}, {168.5, 81.5}}, label: 'Chọn Cháy Não'
+                              Button, 0x107c53d40, {{192.5, 410.5}, {168.5, 81.5}}, label: 'Chọn Leo Tháp'
+                              Button, 0x107c53e80, {{14.0, 502.0}, {347.0, 62.5}}, label: 'Góc luyện tập, Hiểu cách làm, tập nhẩm rồi tự làm, →'
+                              Button, 0x107c50500, {{14.0, 586.5}, {347.0, 113.0}}, label: 'Cho tôi sin góp ý!'
+                          Other, 0x107c50a00, {{0.0, 569.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                            Other, 0x109258000, {{3.0, 596.5}, {366.0, 3.0}}
+                          Other, 0x109258140, {{0.0, 569.5}, {375.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                            Other, 0x109258280, {{3.0, 596.5}, {366.0, 3.0}}
+                    Other, 0x1092583c0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x109258500, {{0.0, 0.0}, {375.0, 667.0}}
+                      Other, 0x109258640, {{-0.2, -0.2}, {375.2, 667.2}}
+                        Other, 0x109258780, {{-0.2, -0.2}, {375.2, 667.2}}
+                        Other, 0x1092588c0, {{0.0, 0.0}, {375.0, 667.0}}
+                    Other, 0x109258a00, {{0.0, 602.5}, {375.0, 64.5}}
+                      Other, 0x109258b40, {{0.0, 610.0}, {125.0, 57.0}}, label: 'Chơi', Selected
+                      Other, 0x109258c80, {{125.0, 610.0}, {125.0, 57.0}}, label: 'Cùng bạn'
+                      Other, 0x109258dc0, {{250.0, 610.0}, {125.0, 57.0}}, label: 'Ngôi đền'
+    Window, 0x109258f00, {{0.0, 0.0}, {375.0, 667.0}}
+      Other, 0x109259040, {{0.0, 0.0}, {375.0, 667.0}}
+        Other, 0x109259180, {{0.0, 0.0}, {375.0, 667.0}}
+Path to element:
+ →Application, 0x104a33980, pid: 57367, label: 'Nhẩm Nhanh QA'
+Query chain:
+ →Find: Application 'com.nhamnhanh.app.releaseqa'
+  Output: {
+    Application, 0x1092592c0, pid: 57367, label: 'Nhẩm Nhanh QA'
+  }
+
+QA_TREE_END
+    t =    21.58s Checking existence of `StaticText (First Match)`
+    t =    21.62s Find the Application 'com.nhamnhanh.app.releaseqa'
+    t =    21.77s Added attachment named 'home-local-backend'
+    t =    21.77s Tear Down
+Test Case '-[KeyboardOrientationTests.ReleaseQATests test001HomeProbe]' passed (22.738 seconds).
+Test Suite 'ReleaseQATests' passed at 2026-11-05 19:17:11.644.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.738 (22.935) seconds
+Test Suite 'KeyboardOrientationTests.xctest' passed at 2026-11-05 19:17:11.645.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.738 (22.937) seconds
+Test Suite 'All tests' passed at 2026-11-05 19:17:11.646.
+	 Executed 1 test, with 0 failures (0 unexpected) in 22.738 (22.943) seconds
+2026-11-05 19:17:11.756 xcodebuild[56764:2698094] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 19:17:11.760 xcodebuild[56764:2698094] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 19:17:11.770 xcodebuild[56764:2698094] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 19:17:12.044 xcodebuild[56764:2698094] [MT] IDETestOperationsObserverDebug: 74.936 elapsed -- Testing started completed.
+2026-11-05 19:17:12.044 xcodebuild[56764:2698094] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-05 19:17:12.044 xcodebuild[56764:2698094] [MT] IDETestOperationsObserverDebug: 74.936 sec, +74.936 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/release-qa-20261105/UITestDerived/Logs/Test/Test-KeyboardOrientation-2026.11.05_19-15-56-+0700.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

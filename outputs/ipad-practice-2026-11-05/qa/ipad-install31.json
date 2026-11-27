@@ -1,0 +1,37 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "install",
+      "app",
+      "--device",
+      "00008020-001103261104003A",
+      "work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app",
+      "--json-output",
+      "../../outputs/ipad-practice-2026-11-05/qa/ipad-install31.json"
+    ],
+    "commandType" : "devicectl.device.install.app",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "0232BBDC-A30D-576B-A26D-DE49F235FE2E",
+    "installedApplications" : [
+      {
+        "bundleID" : "com.nhamnhanh.app",
+        "databaseSequenceNumber" : 3344,
+        "databaseUUID" : "96FA4997-0985-4A98-AEA5-4036722C931D",
+        "installationURL" : "file:///private/var/containers/Bundle/Application/CB7F701F-5519-4E56-9304-C74EED6BD1CC/NhmNhanh.app/",
+        "launchServicesIdentifier" : "unknown",
+        "options" : {
+
+        }
+      }
+    ]
+  }
+}

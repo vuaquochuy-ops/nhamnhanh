@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "timeUtc": "2026-10-26T07:01:34.787Z",
+  "timeVn": "2026-10-26 14:01:34 VN",
+  "commit": "e0062e7d7eb96fd4c41b8411bc1689750da80d82",
+  "base": "https://nham-practice-web-staging.up.railway.app",
+  "bundle": "/_expo/static/js/web/index-0304eef43eb6f72e00b0cc04fab7f9c0.js",
+  "requests": 68,
+  "checks": [
+    "new Expo v2 bundle",
+    "health200",
+    "staging API/content version",
+    "actual empty selector",
+    "learn wrong/correct",
+    "server18/20 master",
+    "reload persists completion",
+    "guest owner isolation",
+    "legacy progress/session unchanged"
+  ],
+  "scope": "Dedicated synthetic staging guests only; no ranked runs, test fixture reset, production or native actions",
+  "limits": "HTTP only; browser disabled in Work settings; no new integrated phone/audio acceptance"
+}

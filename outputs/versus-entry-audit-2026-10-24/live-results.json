@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-24T15:54:24.899Z",
+  "sourceScope": "production",
+  "roundsStarted": 0,
+  "rows": [
+    {
+      "case": "fresh identities/create/wrong-code/join/full-room",
+      "passed": true,
+      "identityApiMs": [
+        1008,
+        594,
+        491
+      ],
+      "socketWelcomeMs": [
+        192,
+        148,
+        145
+      ],
+      "createMs": 90,
+      "joinMs": 62,
+      "wrongCodeError": "Không có phòng 000000. Kiểm tra lại mã.",
+      "fullRoomError": "Phòng đã đủ 2 người."
+    },
+    {
+      "case": "sole creator disconnect invalidates room code",
+      "passed": true,
+      "error": "Không có phòng [QA]. Kiểm tra lại mã."
+    }
+  ]
+}

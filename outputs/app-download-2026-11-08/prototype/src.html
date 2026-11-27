@@ -1,0 +1,314 @@
+<title>Tải app thay icon</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;800;900&display=swap">
+<style>
+/* Layout: điện thoại bên trái, ghi chú bên phải (xếp dọc trên điện thoại). Bảng màu cố định theo game (một giao diện sáng, cố ý không có dark). */
+:root{
+  --paper:#EEF2F7; --grid:#DCE4EE; --gridMajor:#C6D3E3; --ink:#1C2A4A; --inkSoft:#5B6B8C;
+  --red:#D6362F; --hl:#FFE45C; --tick:#1E8C6E; --white:#FFFFFF; --desk:#E2E8F0;
+  --sys:#F2F2F7; --sysLine:#D1D1D6; --sysText:#111111; --sysSoft:#6E6E73; --sysBlue:#0A66D8; --gBlue:#0B57D0;
+  --newBg:#DDF3EA; --newFg:#11624C; --gone:#FBE3E1; --goneFg:#9B2620; --warnBg:#FFF6D6; --warnFg:#6B5300;
+  --scrim:rgba(17,24,39,.42); --bezel:#111827; --glass:rgba(255,255,255,.85);
+  --font:"Be Vietnam Pro",-apple-system,"Segoe UI",Roboto,sans-serif;
+  --sysfont:-apple-system,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{background:var(--desk);color:var(--ink);font-family:var(--font);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px}
+.top{max-width:1080px;margin:0 auto 14px}
+h1{font-size:22px;font-weight:900;margin:0 0 4px;text-wrap:balance}
+.sub{color:var(--inkSoft);font-size:14px;line-height:21px;margin:0;max-width:70ch}
+.wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:820px){.wrap{grid-template-columns:minmax(0,1fr)}}
+.ctl{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.ctl .lbl{font-size:12px;font-weight:800;color:var(--inkSoft);min-width:70px}
+.ctl button{font:inherit;font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--gridMajor);background:var(--white);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.ctl button.ver[aria-pressed="true"][data-v="new"]{background:var(--tick);border-color:var(--tick);color:#fff}
+button:focus-visible{outline:3px solid var(--sysBlue);outline-offset:2px}
+.nav{display:flex;gap:8px;align-items:center;margin:12px 0}
+.nav button{font:inherit;font-weight:800;font-size:14px;border-radius:10px;border:2px solid var(--ink);background:var(--white);color:var(--ink);padding:7px 12px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav .count{font-size:13px;color:var(--inkSoft);font-weight:700;font-variant-numeric:tabular-nums}
+.dots{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px}
+.dots button{font:700 12px var(--font);border:1px solid var(--gridMajor);background:var(--white);color:var(--inkSoft);border-radius:8px;padding:5px 8px;cursor:pointer;text-align:left}
+.dots button[aria-current="true"]{border-color:var(--ink);color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.notes{background:var(--white);border:1px solid var(--gridMajor);border-radius:14px;padding:16px 18px;min-width:0}
+.notes h2{margin:0 0 6px;font-size:18px;font-weight:900;line-height:24px;text-wrap:balance}
+.notes ul{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:21px;display:flex;flex-direction:column;gap:6px}
+.tag{display:inline-block;font:800 11px var(--font);letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:5px;margin-right:6px}
+.tag.new{background:var(--newBg);color:var(--newFg)}.tag.gone{background:var(--gone);color:var(--goneFg)}.tag.same{background:var(--sys);color:var(--sysSoft)}.tag.ask{background:var(--warnBg);color:var(--warnFg)}
+.who{font-size:12px;color:var(--inkSoft);font-weight:700}
+
+.device{width:100%;max-width:360px;aspect-ratio:9/19;max-height:760px;border-radius:44px;background:var(--bezel);padding:10px;position:relative}
+.screen{position:relative;width:100%;height:100%;border-radius:34px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.sb{flex:none;height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font:600 14px var(--sysfont);color:var(--sysText);position:relative;z-index:3;background:inherit}
+.sb.dark{color:#fff}
+.island{position:absolute;left:50%;top:9px;transform:translateX(-50%);width:96px;height:28px;border-radius:16px;background:#000}
+.homebar{position:absolute;left:50%;bottom:7px;transform:translateX(-50%);width:120px;height:5px;border-radius:3px;background:#111;opacity:.75;z-index:9}
+.homebar.light{background:#fff}
+.owner{position:absolute;top:13px;left:calc(50% + 54px);z-index:20;font:800 10px var(--font);letter-spacing:.06em;text-transform:uppercase;padding:3px 7px;border-radius:5px}
+.owner.game{background:var(--hl);color:var(--ink)}.owner.sys{background:#111;color:#fff}
+
+.gp{flex:1;position:relative;overflow:hidden;background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.gc{padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.brand{display:flex;justify-content:space-between;align-items:center}
+.brand b{font-size:20px;font-weight:900}
+.chip{font:800 12px var(--font);background:var(--white);border:1.5px solid var(--ink);border-radius:999px;padding:5px 10px;color:var(--ink)}
+.mode{background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:11px 12px;font-weight:800;display:flex;justify-content:space-between;font-size:15px}
+.mode small{font-weight:700;color:var(--inkSoft)}
+.res{display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:10px}
+.res .m{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--inkSoft)}
+.res .t{font-size:56px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.pill{background:var(--hl);font-weight:800;padding:3px 10px;border-radius:6px;font-size:14px;transform:rotate(-2deg)}
+.ychip{background:var(--hl);border:2px solid var(--ink);border-radius:999px;padding:8px 12px;font:800 13.5px var(--font);text-align:center;align-self:center}
+.card{background:var(--white);border:1px solid var(--gridMajor);border-radius:14px;padding:12px;display:flex;gap:10px;align-items:center}
+.card.ok{border:2px solid var(--tick);flex-direction:column;align-items:stretch}
+.card .tt{font-size:15px;font-weight:800;line-height:20px}.card .ss{font-size:12.5px;color:var(--inkSoft);font-weight:700}
+.card .x{margin-left:auto;font-weight:800;color:var(--inkSoft);font-size:16px}
+.btn{background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:12px;font:800 15px var(--font);width:100%;text-align:center}
+.btn.ghost{background:var(--white);color:var(--ink);border:2px solid var(--ink)}
+.quiet{font:700 14px var(--font);color:var(--inkSoft);text-align:center;padding:6px}
+.link{font:700 13.5px var(--font);color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-align:center;padding:2px}
+.gscrim{position:absolute;inset:0;background:var(--scrim);display:flex;flex-direction:column;justify-content:flex-end;z-index:5}
+.gsheet{background:var(--paper);border-radius:20px 20px 0 0;padding:12px 16px 26px;display:flex;flex-direction:column;gap:10px}
+.grab{width:36px;height:5px;border-radius:3px;background:var(--gridMajor);align-self:center}
+.gsheet h3{margin:0;font-size:19px;line-height:25px;font-weight:900;text-wrap:balance}
+.hd{display:flex;gap:12px;align-items:center}
+.ic{border-radius:22%;display:block;flex:none}
+.pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:19px;font-weight:700}
+.pts li{display:flex;gap:8px}.pts li::before{content:"✓";color:var(--tick);font-weight:900}
+.info{font-size:12.5px;line-height:18px;border-radius:10px;padding:8px 10px;font-weight:700}
+.info.warn{background:var(--warnBg);color:var(--warnFg)}.info.ok{background:var(--newBg);color:var(--newFg)}
+.nb{display:flex;justify-content:center;align-items:center;gap:14px;background:#3D5A80;border-radius:14px;padding:12px;font:11px var(--sysfont);color:#fff}
+.nb span{display:flex;flex-direction:column;align-items:center;gap:5px}
+.nb .tk{width:52px;height:52px;border-radius:12px;background:#111;color:#fff;display:grid;place-items:center;font-style:normal;font-size:24px}
+.nb .plus{font:900 20px var(--font);color:var(--hl)}
+.lead{margin:2px 0 0;font-size:14.5px;line-height:21px;font-weight:700}
+.vip{flex:none;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);padding:8px 12px;font-family:var(--font);position:relative;z-index:3}
+.vip .x{color:var(--gridMajor);font-size:14px;font-weight:800}.vip b{display:block;font-size:14px;font-weight:900}.vip small{display:block;font-size:11.5px;color:var(--gridMajor);font-weight:700}
+.vip .go{margin-left:auto;background:var(--hl);color:var(--ink);font-weight:900;border-radius:999px;padding:6px 16px;font-size:13.5px}
+.rh{padding:0 16px;display:flex;flex-direction:column}
+.rh .nav{display:flex;align-items:center;gap:8px;height:52px;font-weight:800;font-size:13.5px;color:var(--inkSoft)}
+.rh .nav .kb{margin-left:auto;background:var(--hl);border:2px solid var(--ink);border-radius:10px;padding:4px 8px;text-align:center;color:var(--ink);font-size:11.5px;line-height:14px}
+.rh .ttl{font-size:34px;font-weight:900;letter-spacing:-.02em;line-height:40px;margin-top:6px}
+.rh .sum{color:var(--red);font-weight:800;font-size:20px;transform:rotate(-2deg);transform-origin:left;margin:2px 0 14px}
+.rh .sec{color:var(--inkSoft);font-weight:700;font-size:13.5px;margin-bottom:8px}
+.rh .burn{background:var(--hl);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:12px;font-weight:900;font-size:22px}
+.rh .burn small{display:block;font-weight:600;font-size:12px;color:var(--inkSoft)}
+.rh .row{border-bottom:2px solid var(--ink);padding:12px 0;font-weight:900;font-size:22px}
+.rh .row small{display:block;font-weight:600;font-size:12px;color:var(--inkSoft)}
+.k1{display:flex;align-items:center;gap:10px;border:1.5px solid var(--ink);background:var(--white);border-radius:14px;padding:9px 10px;margin:0 0 14px}
+.k1 b{display:block;font-size:13.5px;font-weight:800;line-height:18px}.k1 small{display:block;font-size:12px;color:var(--inkSoft);font-weight:600}
+.k1 .go{margin-left:auto;background:var(--hl);border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;font-weight:800;font-size:12.5px}
+.k1 .x,.k2 .x{color:var(--inkSoft);font-size:14px;padding:0 2px}
+.k2{display:flex;align-items:center;gap:8px;background:var(--hl);border-bottom:2px solid var(--ink);padding:7px 16px;font-weight:800;font-size:13px}
+.k2 .go{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+.k3{font-weight:800;font-size:13.5px;margin:-6px 0 14px;display:inline-flex;gap:6px;align-items:center}
+.k3 span.m{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 2px}
+.fine{margin:0;font-size:12.5px;line-height:17px;color:var(--inkSoft);font-weight:700}
+.step{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px;font-weight:700}
+.num{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--hl);font-weight:900;font-size:13px;display:grid;place-items:center}
+
+.iab{flex:none;height:44px;background:#fff;border-bottom:1px solid #e5e5e5;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font:600 13px var(--sysfont);color:#111}
+.iab .dom{display:flex;flex-direction:column;align-items:center;line-height:15px}.iab .dom small{color:#888;font-weight:400}
+.sbtn{font-size:20px;width:36px;height:36px;display:grid;place-items:center;border-radius:10px}
+.sbtn.hot{background:var(--hl);outline:2px solid var(--ink)}
+.sysScrim{position:absolute;inset:0;background:rgba(0,0,0,.32);z-index:5}
+.sysSheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:16px 16px 0 0;padding:10px 0 28px;font:15px var(--sysfont);color:#111;z-index:6}
+.sysSheet .row{padding:13px 18px;display:flex;justify-content:space-between}
+.sysSheet .row.hot{background:#FFF6C2;font-weight:700}
+.sf26{flex:none;height:86px;padding:6px 10px 34px;display:flex;align-items:center;gap:8px;position:relative;z-index:4;background:var(--paper)}
+.sf26 .pa{flex:1;height:44px;border-radius:22px;background:var(--glass);box-shadow:0 2px 10px rgba(0,0,0,.12);display:grid;place-items:center;font:13px var(--sysfont);color:#333}
+.sf26 .rd{width:44px;height:44px;border-radius:22px;background:var(--glass);box-shadow:0 2px 10px rgba(0,0,0,.12);display:grid;place-items:center;font:18px var(--sysfont);color:#111}
+.sab{flex:none;display:flex;align-items:center;gap:9px;background:#F7F7F9;border-bottom:1px solid var(--sysLine);padding:8px 12px;font:12px var(--sysfont);color:#111;position:relative;z-index:3}
+.sab .x{color:#8e8e93;font-size:15px}.sab b{font-size:13.5px;display:block}.sab small{display:block;color:var(--sysSoft);font-size:11.5px;line-height:15px}
+.sab .get{margin-left:auto;background:#E5E5EA;color:var(--sysBlue);font-weight:700;border-radius:14px;padding:5px 14px;font-size:13px}
+.hot-ring{outline:3px solid var(--tick);outline-offset:-3px}
+.as{flex:1;background:#fff;font-family:var(--sysfont);color:#111;padding:6px 16px;display:flex;flex-direction:column;gap:14px}
+.as .bk{color:var(--sysBlue);font-size:15px}
+.as .row{display:flex;gap:14px;align-items:center}
+.as h4{margin:0;font-size:20px}.as .s{color:var(--sysSoft);font-size:13px}
+.as .get{background:var(--sysBlue);color:#fff;font-weight:700;border-radius:16px;padding:6px 20px;font-size:14px;display:inline-block;margin-top:8px}
+.as .meta{display:flex;justify-content:space-between;border-top:1px solid var(--sysLine);border-bottom:1px solid var(--sysLine);padding:10px 0;font-size:11px;color:var(--sysSoft);text-align:center}
+.as .meta b{display:block;font-size:15px;color:#555}
+.as .shots{display:flex;gap:8px}
+.as .shots div{flex:1;aspect-ratio:9/17;border-radius:12px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:12px 12px;border:1px solid var(--sysLine);display:grid;place-items:center;font:900 22px var(--font);color:var(--ink)}
+.hs{flex:1;background:#3D5A80;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px;padding:18px 16px;align-content:start}
+.hs span{display:flex;flex-direction:column;align-items:center;gap:5px;font:11px var(--sysfont);color:#fff}
+.hs i{width:56px;height:56px;border-radius:14px;background:rgba(255,255,255,.28);display:block}
+.hs .me img{outline:3px solid var(--hl);outline-offset:2px}
+.acc{display:flex;flex-direction:column;gap:10px}
+.accRow{background:var(--white);border:2px solid var(--ink);border-radius:12px;padding:11px 12px;display:flex;gap:10px;align-items:center;font-weight:800;font-size:15px}
+.accRow small{display:block;font-size:12px;color:var(--inkSoft);font-weight:700}
+.small-line{font:700 13px var(--font);color:var(--ink);text-align:center;border-top:1px dashed var(--gridMajor);padding-top:10px}
+.crTop{flex:none;height:52px;background:#fff;display:flex;align-items:center;gap:8px;padding:0 10px;border-bottom:1px solid #e3e3e3;font:13px var(--sysfont);color:#333}
+.crTop .u{flex:1;background:#F1F3F4;border-radius:20px;height:36px;display:flex;align-items:center;padding:0 12px}
+.crSheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:22px 22px 0 0;padding:18px 18px 34px;z-index:6;font:14px var(--sysfont);color:#202124;display:flex;flex-direction:column;gap:14px}
+.crSheet .acts{display:flex;justify-content:flex-end;gap:10px}.crSheet .acts span{padding:9px 18px;border-radius:20px;font-weight:600}.crSheet .acts .pri{background:var(--gBlue);color:#fff}
+@media (prefers-reduced-motion:no-preference){.gsheet,.sysSheet,.crSheet{animation:up .28s ease-out}@keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}}
+</style>
+
+<div class="top">
+  <h1>Bỏ "thêm icon", thay bằng "tải app" · Đợt 1</h1>
+  <p class="sub">Cập nhật 08/11 chiều: nhóm iPhone · Safari theo phương án 1 (bỏ dải Apple; dải dáng Apple tự vẽ chỉ ở Home, bấm Tải mở thẳng App Store; không nút ở màn kết quả; đã lên staging `33f1848`). Prototype để so luồng hiện tại với đợt 1. Chọn nhóm người chơi và bản, rồi bấm Tiếp để đi từng màn (hoặc dùng phím ← →). Chỉ là bản xem, chưa code. Nhãn góc trên màn hình cho biết ai vẽ màn đó: GAME là mình làm, APPLE/THREADS/CHROME là màn của hệ thống.</p>
+</div>
+<div class="wrap">
+  <div>
+    <div class="ctl" role="group" aria-label="Nhóm người chơi"><span class="lbl">Nhóm</span>
+      <button data-s="A">iPhone · từ Threads</button><button data-s="B">iPhone · Safari</button><button data-s="C">Đã có icon</button><button data-s="D">Android</button><button data-s="H">Dải ở Home</button></div>
+    <div class="ctl" role="group" aria-label="Phiên bản"><span class="lbl">Bản</span>
+      <button class="ver" data-v="now">Hiện tại</button><button class="ver" data-v="new">Đợt 1</button></div>
+    <div class="ctl" role="group" aria-label="Người chơi"><span class="lbl">Người chơi</span>
+      <button data-u="guest">Khách</button><button data-u="user">Đã đăng nhập</button></div>
+    <div class="device"><div class="screen" id="screen"></div></div>
+  </div>
+  <div>
+    <div class="nav"><button id="prev">← Trước</button><button id="next">Tiếp →</button><span class="count" id="count"></span></div>
+    <div class="dots" id="dots"></div>
+    <div class="notes" id="notes" aria-live="polite"></div>
+  </div>
+</div>
+
+<script>
+const ICON='{{ICON}}';
+const PB='37,29s';
+let st={s:'A',v:'new',u:'guest',i:0};
+try{const s=JSON.parse(localStorage.getItem('dl-proto')||'null');if(s)st={...st,...s,i:0};}catch(e){}
+const img=n=>`<img class="ic" src="${ICON}" width="${n}" height="${n}" alt="">`;
+const sb=(d)=>`<div class="sb${d?' dark':''}"><span>9:41</span><div class="island"></div><span>●●● 100</span></div>`;
+const owner=o=>`<div class="owner ${o==='GAME'?'game':'sys'}">${o}</div>`;
+const iab=()=>`<div class="iab"><span class="sbtn">✕</span><div class="dom">nhamnhanh.com<small>Threads</small></div><span class="sbtn">⋯</span></div>`;
+const iabHot=()=>`<div class="iab"><span class="sbtn">✕</span><div class="dom">nhamnhanh.com<small>Threads</small></div><span class="sbtn hot">⋯</span></div>`;
+const sf=()=>`<div class="sf26"><div class="rd">‹</div><div class="pa">nhamnhanh.com</div><div class="rd">⋯</div></div>`;
+const sab=(open)=>`<div class="sab"><span class="x">✕</span>${img(40)}<div><b>Nhẩm Nhanh</b><small>Toán nhẩm tốc độ</small><small>${open?'Mở trong ứng dụng':'Miễn phí · App Store'}</small></div><span class="get">${open?'Mở':'Xem'}</span></div>`;
+const gp=(inner,over='')=>`<div class="gp"><div class="gc">${inner}</div>${over}</div>`;
+const modes=`<div class="mode">Nước Rút<small>20 câu</small></div><div class="mode">Cháy Não<small>3 mạng</small></div><div class="mode">Leo Tháp<small>Tầng 1</small></div><div class="mode">Cùng bạn<small>1v1 · Đua nhóm</small></div>`;
+const home=(card='',acc='Tài khoản')=>gp(`<div class="brand"><b>Nhẩm Nhanh</b><span class="chip">${acc}</span></div>${card}${modes}`);
+const result=(chip='',over='',n=1)=>gp(`<div class="res"><span class="m">Nước Rút · ván ${n}</span><span class="t">${PB}</span><span class="pill">Kỷ lục mới!</span></div>${chip}<div class="btn">Chơi lại</div><div class="quiet">Về màn hình chính</div>`,over);
+const sheet=h=>`<div class="gscrim"><div class="gsheet"><div class="grab"></div>${h}</div></div>`;
+const user=()=>st.u==='user';
+const dlSheet=(late)=>sheet(`<div class="hd">${img(54)}<div><h3>Bớt lướt, thêm nhẩm</h3><p class="lead">Tải app, để ngay cạnh TikTok.</p></div></div>
+<p class="fine">${user()?'Đăng nhập trong app là có lại kỷ lục.':'Kỷ lục trên web không theo sang app. <u style="color:var(--ink)">Tạo tài khoản</u> để giữ.'}</p>
+<div class="btn">Tải app miễn phí</div>
+<div class="quiet">${late||'Để sau, chơi tiếp ở đây'}</div>`);
+const escSheet=()=>sheet(`<h3>Chơi trên Safari để giữ kỷ lục ${PB}</h3>
+<div class="step"><span class="num">1</span><span>Bấm ⋯ ở góc trên bên phải</span></div>
+<div class="step"><span class="num">2</span><span>Chọn “Mở trong trình duyệt”</span></div>
+<div class="quiet">Để sau, chơi tiếp ở đây</div>`);
+const hsGuide=()=>sheet(`<h3>Thêm vào màn hình chính</h3>
+<div class="step"><span class="num">1</span><span>Bấm ⋯ ở thanh dưới</span></div>
+<div class="step"><span class="num">2</span><span>Chọn Chia sẻ, rồi Xem thêm</span></div>
+<div class="step"><span class="num">3</span><span>Chọn Thêm vào MH chính, rồi bấm Thêm</span></div>
+<div class="quiet">Đóng</div>`);
+const c3=()=>sheet(`<div class="hd">${img(54)}<h3>Lưu Nhẩm Nhanh ra màn hình chính</h3></div><div class="btn">Xem cách thêm · 10 giây</div><div class="quiet">Để sau</div>`);
+const c4=`<div class="card">${img(36)}<div><div class="tt">Lưu ra màn hình chính</div><div class="ss">Mở 1 chạm như app</div></div><span class="x">✕</span></div>`;
+const welcome=`<div class="card ok"><div class="tt">Chào lại! Kỷ lục ${PB} vẫn còn</div><div class="ss">Tự ẩn sau 10 giây</div></div>`;
+const account=(entry)=>gp(`<div class="brand"><b>← Tài khoản</b></div><div class="acc">
+${user()?'<div class="accRow">huy<small style="margin-left:auto">Đã đăng nhập</small></div>':'<div class="accRow"><div>Đang chơi khách<small>Đăng nhập để giữ kỷ lục trên mọi máy</small></div></div><div class="btn">Đăng nhập</div>'}
+<div class="accRow">Ngôn ngữ<small style="margin-left:auto">Tiếng Việt</small></div>
+${entry}</div>`);
+const appStore=()=>`<div class="as"><span class="bk">‹ Quay lại</span><div class="row">${img(96)}<div><h4>Nhẩm Nhanh</h4><div class="s">Toán nhẩm tốc độ</div><span class="get">Nhận</span></div></div>
+<div class="meta"><span><b>4+</b>Tuổi</span><span><b>Giáo dục</b>Thể loại</span><span><b>VI</b>Ngôn ngữ</span></div>
+<div class="shots"><div>12×8</div><div>47+38</div><div>√169</div></div></div>`;
+const homescreen=()=>`<div class="hs"><span><i></i>Ảnh</span><span><i></i>Lịch</span><span><i></i>Threads</span><span><i></i>Zalo</span><span class="me">${img(56)}Nhẩm Nhanh</span><span><i></i>Safari</span><span><i></i>Nhạc</span><span><i></i>Cài đặt</span></div>`;
+const threadsMenu=()=>`<div class="sysScrim"></div><div class="sysSheet"><div class="row hot">Mở trong trình duyệt <span>↗</span></div><div class="row">Sao chép liên kết</div><div class="row">Chia sẻ qua…</div><div class="row">Báo cáo</div></div>`;
+const vipBar=()=>`<div class="vip"><span class="x">✕</span>${img(34)}<div><b>Lên đời bản app cho “víp”</b><small>Giao diện xịn hơn, mượt hơn web</small></div><span class="go">Tải</span></div>`;
+const play=(banner)=>gp(`<div style="display:flex;justify-content:space-between;font-weight:800;font-size:13px"><span>Kết thúc</span><span>Câu 7/20</span><span>0:18.40</span></div><div style="height:6px;border-radius:3px;background:var(--gridMajor)"><div style="width:62%;height:100%;border-radius:3px;background:var(--tick)"></div></div><div style="text-align:center;font-weight:900;font-size:${banner?42:56}px;padding:${banner?'10px 0 4px':'34px 0 10px'};font-variant-numeric:tabular-nums">47 × 8</div><div style="text-align:center;font-size:${banner?30:40}px;font-weight:900;color:var(--inkSoft)">= _</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:${banner?6:8}px;margin-top:${banner?6:14}px">${['7','8','9','4','5','6','1','2','3','Xoá','0','⌫'].map(k=>`<div style="background:var(--white);border:2px solid var(--ink);border-radius:10px;text-align:center;font-weight:800;font-size:${banner?17:20}px;padding:${banner?8:12}px 0">${k}</div>`).join('')}</div>`);
+const homeBarA=()=>`<div class="sab"><span class="x">✕</span>${img(40)}<div><b>Nhẩm Nhanh</b><small>Bớt lướt, thêm nhẩm</small><small>Miễn phí · App Store</small></div><span class="get">Tải</span></div>`;
+const homeBarB=()=>`<div style="padding:10px 12px 0;background:var(--paper)">${vipBar().replace('class="vip"','class="vip" style="border-radius:14px"')}</div>`;
+const rhome=({top='',under=''}={})=>gp(`${top}<div class="rh"><div class="nav"><span>Đăng nhập</span><span style="margin-left:auto">Bảng xếp hạng</span><span class="kb" style="margin-left:6px">Đổi bàn phím<br>123 ↔ 789</span></div><div class="ttl">Nhẩm Nhanh</div><div class="sum">7 × 8 = 56</div>${under}<div class="sec">Chơi một mình</div><div class="burn">Cháy Não<small>60 giây cháy hết mình!</small></div><div class="row">Nước Rút<small>20 câu khó dần, nhẩm nhanh về đích!</small></div><div class="row">Leo Tới Nóc<small>3 tim, leo tầng hạ trùm.</small></div></div>`).replace('<div class="gc">','<div class="gc" style="padding:0;gap:0">');
+const k1=`<div class="k1">${img(34)}<div><b>Tải app Nhẩm Nhanh</b><small>Bớt lướt, thêm nhẩm</small></div><span class="go">Tải</span><span class="x">✕</span></div>`;
+const k2=`<div class="k2">${img(22)}<span>Có app rồi · Bớt lướt, thêm nhẩm</span><span class="go">Tải ›</span><span class="x">✕</span></div>`;
+const k3=`<div class="k3">📱 <span class="m">Tải app, bớt lướt thêm nhẩm</span> ›</div>`;
+const stagingNow=`<div style="padding:8px 16px 0">${`<div class="sab" style="border:1px solid #D1D1D6;border-radius:14px">`+sab(false).slice('<div class="sab">'.length).replace('Toán nhẩm tốc độ','Bớt lướt, thêm nhẩm').replace('>Xem<','>Tải<')}</div>`;
+const yNow=`<div class="ychip">🔒 Chơi trên Safari để giữ kỷ lục</div>`;
+const yNew=`<div class="ychip">📱 Tải app Nhẩm Nhanh</div>`;
+
+const S={
+A:{name:'iPhone · mở link trong Threads / Facebook / Zalo',
+now:[
+ {t:'Kết quả ván 1: mời sang Safari',o:'GAME',v:()=>sb()+iab()+result(yNow,escSheet()),tag:'same',n:['Popup tự bật sau ván đầu, ở trong trình duyệt của Threads.','Người chơi phải tự tìm nút ⋯ của Threads. Nhiều người không tìm ra.','“Để sau” 1 lần thì popup thôi bật, nút vàng ở màn kết quả vẫn còn.']},
+ {t:'Bấm ⋯ → Mở trong trình duyệt',o:'THREADS',v:()=>sb()+iabHot()+result()+threadsMenu(),tag:'same',n:['Menu này do Threads vẽ, mình không điều khiển được.','Bước dễ rơi nhất. Khoảng 30% lượt tạo link chuyển từng bị lỗi (đã sửa một phần ngày 06/11).']},
+ {t:'Sang Safari, kỷ lục đi theo',o:'GAME',v:()=>sb()+result('',`<div style="position:absolute;left:16px;right:16px;top:12px;z-index:4" class="card ok"><div class="tt">Đã chuyển kỷ lục ${PB} sang Safari</div></div>`)+sf(),tag:'same',n:['Kỷ lục khách được mang sang bằng mã dùng 1 lần.','Người đã đăng nhập: tự đăng nhập luôn nếu trong 10 phút.']},
+ {t:'Từ ván 2: thẻ “Lưu ra màn hình chính”',o:'GAME',v:()=>sb()+home(c4)+sf(),tag:'same',n:['Người đi từ Threads sang không thấy popup thêm icon, chỉ thấy thẻ này ở Home.']},
+ {t:'Hướng dẫn 3 bước thêm icon',o:'GAME',v:()=>sb()+home(c4,'Tài khoản')+hsGuide().replace('class="gscrim"','class="gscrim" style="bottom:86px"')+sf(),tag:'same',n:['Safari 26 phải bấm thêm “Xem thêm” mới thấy mục Thêm vào MH chính.','Trang tự tải lại 1 lần để icon mang đúng mã kỷ lục.']},
+ {t:'Icon trên màn hình chính',o:'APPLE',v:()=>sb(true)+homescreen(),tag:'same',n:['Mở icon thì vào game toàn màn hình, thẻ “Chào lại” báo kỷ lục còn.','Tổng cộng: 2 lần chuyển (Threads → Safari → icon), khoảng 7–8 thao tác.']}
+],
+new:[
+ {t:'Kết quả ván 1: mời tải app',o:'GAME',v:()=>sb()+iab()+result(yNew,dlSheet()),tag:'new',n:['Thay popup “Chơi trên Safari”. Cùng chỗ, cùng lúc hiện (sau ván đầu), vẫn tính là popup duy nhất của lần chơi.','Bấm nút là sang thẳng App Store, không cần tìm nút ⋯.','Chữ bản 3 (Huy chọn thử): tiêu đề “Bớt lướt, thêm nhẩm”, một câu, một dòng nhỏ. Không khung cảnh báo, không link lưu tài khoản.','Dòng nhỏ đổi theo người chơi: khách thấy “Kỷ lục trên web không theo sang app. Tạo tài khoản để giữ.” (“Tạo tài khoản” là link mở form tạo tài khoản, tạo xong kỷ lục vào tài khoản, rồi quay lại popup), người đã đăng nhập thấy “Đăng nhập trong app là có lại kỷ lục.” Đổi nút “Người chơi” ở trên để xem.']},
+ {t:'Nếu bấm “Để sau”',o:'GAME',v:()=>sb()+iab()+result(yNew),tag:'new',n:['Giống luật hiện tại: “Để sau” 1 lần thì popup thôi bật.','Nút vàng ở màn kết quả đổi chữ thành “Tải app Nhẩm Nhanh”, luôn còn để tự bấm.']},
+ {t:'App Store',o:'APPLE',v:()=>sb()+appStore(),tag:'new',n:['Màn của Apple. Link có gắn nhãn nguồn (ví dụ web_inapp_popup) để App Store Connect đếm lượt tải từ web.','Cần thử máy thật: link App Store bấm trong Threads, Facebook, Zalo có mở được không.']},
+ {t:'Mở app lần đầu',o:'GAME',v:()=>sb()+home('',user()?'Đăng nhập':'Đăng nhập'),tag:'new',n:['Đợt 1 không đổi gì trong app. App mở như người mới.',user()?'Người đã đăng nhập: đăng nhập lại là có đủ kỷ lục, bậc, lịch sử.':'Khách: bắt đầu lại từ đầu, mất kỷ lục 1 ván. Đợt 2 (cần bản app mới) mới mang được kỷ lục khách sang.','Tổng cộng: 1 lần chuyển, khoảng 3 thao tác.']},
+ {t:'Dự phòng: app nào chặn App Store',o:'GAME',v:()=>sb()+iab()+result(yNow,escSheet()),tag:'ask',n:['Chỉ dùng nếu thử máy thật thấy một app (Threads/Facebook/Zalo…) không mở được App Store.','Riêng app đó giữ luồng Safari cũ như hiện tại.']}
+]},
+B:{name:'iPhone · mở thẳng bằng Safari',
+now:[
+ {t:'Sau ván 2: popup lưu ra màn hình chính',o:'GAME',v:()=>sb()+result('',c3(),2)+sf(),tag:'same',n:['Tối đa 1 lần cả đời trình duyệt.']},
+ {t:'Home: thẻ “Lưu ra màn hình chính”',o:'GAME',v:()=>sb()+home(c4)+sf(),tag:'same',n:['Hiện từ ván solo thứ 2. ✕ là ẩn luôn.']},
+ {t:'Tài khoản: nút thêm icon',o:'GAME',v:()=>sb()+account(`<div class="accRow">${img(28)}Thêm vào màn hình chính</div>`)+sf(),tag:'same',n:['Luôn có, kể cả khi đã ẩn thẻ ở Home.']},
+ {t:'Hướng dẫn 3 bước',o:'GAME',v:()=>sb()+home()+hsGuide().replace('class="gscrim"','class="gscrim" style="bottom:86px"')+sf(),tag:'same',n:['Kèm tải lại trang 1 lần, mã kỷ lục 30 ngày.']}
+],
+new:[
+ {t:'Home: dải tải app trên cùng (dáng Apple, Huy chọn)',o:'GAME',v:()=>sb()+homeBarA()+home()+sf(),tag:'new',n:['Dải do game tự vẽ nhưng theo dáng dải của Apple: nền xám nhạt, icon, tên, “Bớt lướt, thêm nhẩm”, nút “Tải”, ✕.','Chỉ ở Home. Vào ván là không còn, nên phép tính và bàn phím giữ đúng cỡ.','Bấm “Tải” mở thẳng trang Nhẩm Nhanh trên App Store (Huy chốt 08/11). ✕ là ẩn luôn.','Không có vòng xoay vì không phải Safari vẽ.']},
+ {t:'Trong ván: không có dải',o:'GAME',v:()=>sb()+play(false)+sf(),tag:'same',n:['Không có gì chen vào lúc đang chơi. Phép tính và bàn phím giữ đúng cỡ hiện tại.']},
+ {t:'Kết quả ván 1: không có lời mời',o:'GAME',v:()=>sb()+result()+sf(),tag:'same',n:['Bỏ nút vàng ở màn kết quả theo Huy.']},
+ {t:'Kết quả ván 2: popup tải app',o:'GAME',v:()=>sb()+result('',dlSheet('Để sau'),2)+sf(),tag:'new',n:['Giữ như bản staging: tự bật 1 lần duy nhất trên trình duyệt đó, sau ván 2.','Vẫn tính trong giới hạn 1 popup mỗi lần chơi.']},
+ {t:'Tài khoản: nút tải app',o:'GAME',v:()=>sb()+account(`<div class="accRow">${img(28)}<div>Tải app Nhẩm Nhanh<small>Bớt lướt, thêm nhẩm</small></div></div>`)+sf(),tag:'new',n:['Giữ như bản staging. Luôn có, kể cả khi đã ✕ dải ở Home.']},
+ {t:'Đã bỏ: dải Apple làm phép tính nhỏ lại',o:'APPLE',v:()=>sb()+sab(false)+play(true)+sf(),tag:'gone',n:['Lý do bỏ: dải Apple nằm cả trong ván, chiếm khoảng 80px nên phép tính và bàn phím phải thu nhỏ (Huy thấy khi thử 08/11).','Mất đi: nút “Mở” tự động khi máy đã cài app.']}
+]},
+C:{name:'Người đã thêm icon từ trước',
+now:[
+ {t:'Mở icon: thẻ Chào lại',o:'GAME',v:()=>sb()+home(welcome),tag:'same',n:['Icon cũ chạy như bình thường.']},
+ {t:'Tài khoản',o:'GAME',v:()=>sb()+account(''),tag:'same',n:['Không có lời mời gì thêm.']}
+],
+new:[
+ {t:'Mở icon: không đổi',o:'GAME',v:()=>sb()+home(welcome),tag:'same',n:['Icon cũ, mã 30 ngày cũ và thẻ “Chào lại” giữ nguyên. Không làm hỏng gì của người đã thêm.']},
+ {t:'Sau đó: dải “Lên đời bản app” trên cùng',o:'GAME',v:()=>sb()+vipBar()+home(),tag:'new',n:['Mở bằng icon thì Safari không hiện dải của Apple, nên đây là dải mình tự vẽ, nằm ngay dưới thanh trạng thái.','Chỉ hiện khi thẻ “Chào lại” đã ẩn, để không chồng hai thứ cùng lúc.','✕ là ẩn luôn. Không popup tự bật cho nhóm này.','Câu “giao diện xịn hơn” đúng vì app có bộ giao diện riêng đã refine (Home B, Tài khoản, kết quả…). Nếu sau này web và app giống hệt thì đổi câu.']},
+ {t:'Bấm “Tải”: mở popup tải app',o:'GAME',v:()=>sb()+vipBar()+home()+dlSheet('Để sau'),tag:'new',n:['Không nhảy thẳng App Store, mà mở đúng popup “Bớt lướt, thêm nhẩm”, để khách thấy dòng giữ kỷ lục và link Tạo tài khoản.','Người đã đăng nhập cũng qua popup này, dòng nhỏ báo đăng nhập trong app là có lại kỷ lục.']},
+ {t:'Tài khoản: nút tải app',o:'GAME',v:()=>sb()+account(`<div class="accRow">${img(28)}<div>Tải app Nhẩm Nhanh<small>Bớt lướt, thêm nhẩm</small></div></div>`),tag:'new',n:['Giống Safari. Luôn có, kể cả khi đã ✕ dải trên cùng.']}
+]},
+H:{name:'Dải tải app ở Home · chọn kiểu (Safari + Threads)',
+now:[
+ {t:'Staging 17:25: dải dáng Apple trên menu',o:'GAME',v:()=>sb()+rhome({top:stagingNow})+sf(),tag:'gone',n:['Huy: vị trí không ổn, trông “nhựa” (bắt chước iOS, lệch phong cách giấy ô ly + viền mực của game).']}
+],
+new:[
+ {t:'Kiểu 1 (khuyên): thẻ dưới tên game',o:'GAME',v:()=>sb()+rhome({under:k1})+sf(),tag:'new',n:['Đúng chỗ và đúng dáng thẻ “Lưu ra màn hình chính” cũ mà Huy đã duyệt: nền trắng, viền mực, nút vàng “Tải”, ✕.','Nằm trong luồng trang, không đè lên menu. Không hiện trong ván.','Bấm “Tải” mở thẳng App Store. ✕ là ẩn luôn.']},
+ {t:'Kiểu 2: dải vàng sát mép trên',o:'GAME',v:()=>sb()+rhome({top:k2})+sf(),tag:'ask',n:['Một dòng nền vàng dạ quang tràn hết chiều ngang, gạch mực dưới. Nổi bật nhất, tốn ít chỗ nhất (1 dòng).','Rủi ro: dễ trông như quảng cáo.']},
+ {t:'Kiểu 3: một dòng chữ tô dạ',o:'GAME',v:()=>sb()+rhome({under:k3})+sf(),tag:'ask',n:['Kín đáo nhất: một dòng chữ tô bút dạ dưới “7 × 8 = 56”. Không có ✕ (không chiếm chỗ đáng kể).','Rủi ro: ít người để ý.']},
+ {t:'Trong Threads (nếu bật): kiểu 1',o:'GAME',v:()=>sb()+iab()+rhome({under:k1}),tag:'ask',n:['Hiện chỉ Safari có dải; Threads dùng popup sau ván 1 + nút vàng ở kết quả.','Nếu Huy muốn, Threads cũng có cùng thẻ ở Home. Bấm “Tải” trong Threads mở App Store (tùy Threads có hỏi hay không).']}
+]},
+D:{name:'Android (chưa có trên Google Play)',
+now:[
+ {t:'Threads → tự sang Chrome',o:'GAME',v:()=>sb()+`<div class="crTop"><span>⌂</span><div class="u">nhamnhanh.com</div><span>⋮</span></div>`+home(),tag:'same',n:['Android tự mở Chrome ngay khi vào, mang theo kỷ lục.']},
+ {t:'Chrome: hộp cài ứng dụng',o:'CHROME',v:()=>sb()+`<div class="crTop"><span>⌂</span><div class="u">nhamnhanh.com</div><span>⋮</span></div>`+home()+`<div class="sysScrim"></div><div class="crSheet"><div style="display:flex;gap:12px;align-items:center">${img(44)}<div><b>Cài đặt ứng dụng</b><br>Nhẩm Nhanh · nhamnhanh.com</div></div><div class="acts"><span>Hủy</span><span class="pri">Cài đặt</span></div></div>`,tag:'same',n:['Hộp cài do Chrome vẽ, 1 chạm.']}
+],
+new:[
+ {t:'Không đổi gì',o:'GAME',v:()=>sb()+`<div class="crTop"><span>⌂</span><div class="u">nhamnhanh.com</div><span>⋮</span></div>`+home(),tag:'same',n:['Giữ nguyên toàn bộ luồng Chrome và hộp cài.','Khi app Android lên Google Play (cần 12 người test kín 14 ngày) thì làm giống iPhone.']}
+]}
+};
+
+const $=id=>document.getElementById(id);
+function list(){return S[st.s][st.v];}
+function render(){
+  const L=list();if(st.i>=L.length)st.i=L.length-1;const s=L[st.i];
+  document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===st.s));
+  document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st.v));
+  document.querySelectorAll('[data-u]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.u===st.u));
+  const dark=s.o==='APPLE'&&s.t.startsWith('Icon');
+  $('screen').innerHTML=owner(s.o)+s.v()+`<div class="homebar${dark?' light':''}"></div>`;
+  $('count').textContent=`Màn ${st.i+1}/${L.length}`;
+  $('prev').disabled=st.i===0;$('next').disabled=st.i===L.length-1;
+  $('dots').innerHTML=L.map((x,k)=>`<button data-i="${k}" aria-current="${k===st.i}">${k+1}. ${x.t}</button>`).join('');
+  const tg={new:['new','Mới / đổi'],gone:['gone','Bỏ'],same:['same','Giữ nguyên'],ask:['ask','Chờ chốt / dự phòng']}[s.tag];
+  $('notes').innerHTML=`<div class="who">${S[st.s].name} · ${st.v==='now'?'Hiện tại':'Đợt 1'}</div><h2>${s.t}</h2><span class="tag ${tg[0]}">${tg[1]}</span><ul>${s.n.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  try{localStorage.setItem('dl-proto',JSON.stringify({s:st.s,v:st.v,u:st.u}));}catch(e){}
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.s){st.s=b.dataset.s;st.i=0;}else if(b.dataset.v){st.v=b.dataset.v;st.i=0;}else if(b.dataset.u){st.u=b.dataset.u;}
+  else if(b.dataset.i){st.i=+b.dataset.i;}else if(b.id==='prev'){st.i=Math.max(0,st.i-1);}else if(b.id==='next'){st.i=Math.min(list().length-1,st.i+1);}else return;render();});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){st.i=Math.min(list().length-1,st.i+1);render();}if(e.key==='ArrowLeft'){st.i=Math.max(0,st.i-1);render();}});
+render();
+</script>

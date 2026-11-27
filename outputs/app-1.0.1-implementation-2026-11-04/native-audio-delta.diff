@@ -1,0 +1,824 @@
+diff --git a/src/audio/FeedbackReady.tsx b/src/audio/FeedbackReady.tsx
+new file mode 100644
+index 0000000..06886f4
+--- /dev/null
++++ b/src/audio/FeedbackReady.tsx
+@@ -0,0 +1,25 @@
++import {useAndroidBackAction} from '../native/useAndroidBack';
++import { useEffect, useState, type ReactNode } from 'react';
++import { ActivityIndicator, Platform, Pressable, View } from 'react-native';
++import { Text } from '../i18n/ui';
++import { colors } from '../theme';
++import { areGameSoundsReady, prepareGameSounds } from './sounds';
++import { prepareHaptics } from './haptics';
++
++/** No countdown, room connection or input starts before local cues are warm.
++ * Normally preload finishes on Home. Cold deep links take this path as well. */
++export function FeedbackReady({children,onBack}:{children:ReactNode;onBack:()=>void}){
++ const [ready,setReady]=useState(areGameSoundsReady);
++ useAndroidBackAction(onBack, !ready);
++ useEffect(()=>{
++   if(Platform.OS==='web')return;
++   let alive=true;
++   void prepareGameSounds().catch(()=>{}).then(()=>{if(alive){prepareHaptics();setReady(true);}});
++   return()=>{alive=false;};
++ },[]);
++ if(ready)return <>{children}</>;
++ return <View style={{flex:1,justifyContent:'center',alignItems:'center',gap:16,backgroundColor:colors.paper}}>
++   <ActivityIndicator color={colors.ink}/><Text>Đang chuẩn bị ván…</Text>
++   <Pressable accessibilityRole="button" onPress={onBack} style={{minHeight:44,padding:12}}><Text>Về màn hình chính</Text></Pressable>
++ </View>;
++}
+diff --git a/src/audio/androidLatency.ts b/src/audio/androidLatency.ts
+new file mode 100644
+index 0000000..14aaa52
+--- /dev/null
++++ b/src/audio/androidLatency.ts
+@@ -0,0 +1,13 @@
++import {Platform} from 'react-native';
++export type AudioLatencyProbe = {id: number; touchAt: number};
++const enabled = Platform.OS === 'android' && process.env.EXPO_PUBLIC_AUDIO_LATENCY_LOG === '1';
++let sequence = 0;
++/** Chỉ log console khi chủ động bật; không lưu phím/đáp án/danh tính hay gửi mạng. */
++export function beginAudioLatencyProbe(): AudioLatencyProbe | undefined {
++  return enabled ? {id: ++sequence, touchAt: performance.now()} : undefined;
++}
++export function logAudioLatency(probe: AudioLatencyProbe | undefined, status: 'play-command' | 'superseded' | 'unavailable' | 'muted', seek = false) {
++  if(!enabled || !probe) return;
++  console.info('[android-audio-latency]', JSON.stringify({id: probe.id, status, seek,
++    [status==='play-command'?'touchToPlayCommandMs':'elapsedMs']: Math.round((performance.now() - probe.touchAt) * 100) / 100}));
++}
+diff --git a/src/audio/bufferedFeedback.ios.ts b/src/audio/bufferedFeedback.ios.ts
+new file mode 100644
+index 0000000..949eadc
+--- /dev/null
++++ b/src/audio/bufferedFeedback.ios.ts
+@@ -0,0 +1,51 @@
++import { requireOptionalNativeModule } from 'expo';
++import { Asset } from 'expo-asset';
++
++interface FeedbackModule {
++ version:number;
++ prepareAsync:(sources:Record<string,string>)=>Promise<void>;
++ play:(name:string,volume:number,rate:number,priority:number)=>void;
++ setEnabled:(on:boolean)=>void;
++ prepareHaptics:()=>void;
++ haptic:(kind:string)=>void;
++}
++const native = requireOptionalNativeModule<FeedbackModule>('NhamFeedback');
++export const bufferedFeedbackAvailable = native?.version === 1;
++let prepared = false;
++let hapticsPrepared = false;
++let preparing:Promise<boolean>|null = null;
++
++/** Every local WAV is resolved and prepared before gameplay, never at first play. */
++export function prepareBufferedSounds(sources:Record<string,number>):Promise<boolean> {
++ if(!bufferedFeedbackAvailable||!native)return Promise.resolve(false);
++ if(prepared)return Promise.resolve(true);
++ preparing ??= (async()=>{
++   const paths:Record<string,string>={};
++   for(const [name,source] of Object.entries(sources)){
++     const asset=Asset.fromModule(source);
++     await asset.downloadAsync();
++     const uri=asset.localUri??asset.uri;
++     if(!uri.startsWith('file://'))throw Error('Local audio asset unavailable');
++     paths[name]=uri;
++   }
++   await native.prepareAsync(paths);
++   prepared=true;
++   return true;
++ })().catch(()=>false).finally(()=>{preparing=null;});
++ return preparing;
++}
++export function playBufferedSound(name:string,volume:number,rate:number,priority:number):boolean {
++ if(!prepared||!native)return false;
++ // A failure is contained here; never duplicate a cue on both backends.
++ try{native.play(name,volume,rate,priority);return true;}catch{return false;}
++}
++export function setBufferedSoundOn(on:boolean):void { try{native?.setEnabled(on);}catch{} }
++export function prepareBufferedHaptics():boolean {
++ if(!bufferedFeedbackAvailable||!native)return false;
++ try{native.prepareHaptics();hapticsPrepared=true;return true;}catch{return false;}
++}
++export function bufferedHaptic(kind:string):boolean {
++ if(!hapticsPrepared||!native)return false;
++ try{native.haptic(kind);}catch{}
++ return true;
++}
+diff --git a/src/audio/bufferedFeedback.ts b/src/audio/bufferedFeedback.ts
+new file mode 100644
+index 0000000..cee0f7b
+--- /dev/null
++++ b/src/audio/bufferedFeedback.ts
+@@ -0,0 +1,7 @@
++// Platform fallback: web keeps Web Audio, Android/older binaries use expo-audio.
++export const bufferedFeedbackAvailable = false;
++export async function prepareBufferedSounds(_sources: Record<string,number>): Promise<boolean> { return false; }
++export function playBufferedSound(_name:string,_volume:number,_rate:number,_priority:number):boolean { return false; }
++export function setBufferedSoundOn(_on:boolean):void {}
++export function prepareBufferedHaptics():boolean { return false; }
++export function bufferedHaptic(_kind:string):boolean { return false; }
+diff --git a/src/audio/haptics.ts b/src/audio/haptics.ts
+index f9c9c3c..d5e7f39 100644
+--- a/src/audio/haptics.ts
++++ b/src/audio/haptics.ts
+@@ -1,6 +1,10 @@
+ import { Platform } from 'react-native';
+ import * as Haptics from 'expo-haptics';
+ import { isOff } from '../debug';
++import { bufferedHaptic, prepareBufferedHaptics } from './bufferedFeedback';
++
++/** Prepare before a run and reuse generators for its consecutive taps. */
++export function prepareHaptics() { if(Platform.OS==='ios'&&!isOff('haptic'))prepareBufferedHaptics(); }
+ 
+ /**
+  * Rung phản hồi, dùng được trên cả app lẫn web.
+@@ -35,27 +39,36 @@ export function haptic(kind: HapticKind) {
+ }
+ 
+ function nativeHaptic(kind: HapticKind) {
+-  const ignore = () => {};
++  // Native modules may throw before returning a Promise (unavailable hardware,
++  // invalidated app context). Feedback must never terminate a touch callback.
++  const fire = (action: () => Promise<void>) => { try { void action().catch(() => {}); } catch {} };
++  if(kind==='smash'){
++    if(bufferedHaptic('heavy')){
++      setTimeout(()=>bufferedHaptic('heavy'),90);
++      setTimeout(()=>bufferedHaptic('medium'),200);
++      return;
++    }
++  } else if(bufferedHaptic(kind))return;
+   switch (kind) {
+     case 'select':
+-      return void Haptics.selectionAsync().catch(ignore);
++      return fire(() => Haptics.selectionAsync());
+     case 'light':
+-      return void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(ignore);
++      return fire(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light));
+     case 'medium':
+-      return void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(ignore);
++      return fire(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium));
+     case 'heavy':
+-      return void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy).catch(ignore);
++      return fire(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy));
+     case 'success':
+-      return void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(ignore);
++      return fire(() => Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success));
+     case 'error':
+-      return void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Error).catch(ignore);
++      return fire(() => Haptics.notificationAsync(Haptics.NotificationFeedbackType.Error));
+     case 'warning':
+-      return void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning).catch(ignore);
++      return fire(() => Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning));
+     case 'smash':
+       // Cú đập: rung mạnh, rồi dư chấn
+-      void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy).catch(ignore);
+-      setTimeout(() => void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy).catch(ignore), 90);
+-      setTimeout(() => void Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium).catch(ignore), 200);
++      fire(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy));
++      setTimeout(() => fire(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Heavy)), 90);
++      setTimeout(() => fire(() => Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)), 200);
+       return;
+   }
+ }
+diff --git a/src/audio/music.ts b/src/audio/music.ts
+index e9dbd73..aea4009 100644
+--- a/src/audio/music.ts
++++ b/src/audio/music.ts
+@@ -1,16 +1,21 @@
+ /**
+- * Nhạc nền thích ứng: 4 lớp nhạc tự sáng tác (assets/music), cùng độ dài 16 giây, chạy khớp nhịp:
++ * Nhạc nền thích ứng: 5 lớp nhạc tự sáng tác (assets/music), cùng độ dài 16 giây, chạy khớp nhịp:
+  *   A: bass + hợp âm      B: trống
+  *   C: giai điệu rải      D: cao trào (hi-hat dồn, vỗ tay, giai điệu chính)
+  *
++ *   Đền: hợp xướng, đàn lia, chuông đền (music-temple), cùng 16 giây để chạy chung pha
++ *
+  * Màn hình chính: chỉ lớp A, nhẹ nhàng.
+  * Trong trận: A + B, và combo càng "nóng" thì càng bật thêm C, D.
++ * Ngôi đền: chỉ lớp Đền, tắt hết bốn lớp kia.
+  */
+ import { Platform } from 'react-native';
+ import { AudioPlayer, createAudioPlayer } from 'expo-audio';
+-import { musicPreference } from './preferences';
++import AsyncStorage from '@react-native-async-storage/async-storage';
+ import { loadWebBuffer, onAudioUnlocked, webAudio } from './sounds';
+ import { isOff } from '../debug';
++import { publishAudioPreferences } from './preferences';
++import { prepareNativeAudio } from './nativeSession';
+ 
+ /* eslint-disable @typescript-eslint/no-require-imports */
+ const LAYERS = [
+@@ -18,22 +23,23 @@ const LAYERS = [
+   require('../../assets/music/music-b.wav'),
+   require('../../assets/music/music-c.wav'),
+   require('../../assets/music/music-d.wav'),
++  require('../../assets/music/music-temple.wav'),
+ ];
+ 
+-export type MusicScene = 'off' | 'menu' | 'game';
++export type MusicScene = 'off' | 'menu' | 'game' | 'temple';
+ 
+-/** Âm lượng từng lớp [A, B, C, D] theo cảnh và độ nóng */
++/** Âm lượng từng lớp [A, B, C, D, Đền] theo cảnh và độ nóng */
+ const MIX: Record<string, number[]> = {
+-  off: [0, 0, 0, 0],
+-  menu: [0.45, 0, 0.12, 0],
+-  game0: [0.5, 0.55, 0, 0],
+-  game1: [0.5, 0.6, 0.45, 0],
+-  game2: [0.5, 0.65, 0.5, 0.8],
+-  game3: [0.55, 0.75, 0.55, 1],
++  off: [0, 0, 0, 0, 0],
++  menu: [0.45, 0, 0.12, 0, 0],
++  temple: [0, 0, 0, 0, 0.9],
+ };
+ const MASTER = 0.5;
++const SETTING_KEY = 'settings:music';
+ const IS_WEB = Platform.OS === 'web';
+ 
++let musicOn = true;
++let preferenceRevision=0;
+ let scene: MusicScene = 'off';
+ let intensity = 0;
+ let duckUntil = 0, duckTimer: ReturnType<typeof setTimeout> | null = null;
+@@ -44,17 +50,51 @@ let starting = false;
+ let webGains: GainNode[] = [];
+ // App
+ let players: AudioPlayer[] = [];
++let nativeRunning = false;
++const nativeVolumes=new WeakMap<AudioPlayer,number>();
++let nativeActive=true,nativeFailed=false;
++let nativeSubscriptions:{remove:()=>void}[]=[];
++let recoveryTimer:ReturnType<typeof setTimeout>|null=null,recoveryAttempts=0;
++let initialization:Promise<void>|null=null;
++const nativeShouldRun=()=>musicOn&&nativeActive&&scene!=='off'&&!isOff('music');
++function cancelRecovery(){if(recoveryTimer)clearTimeout(recoveryTimer);recoveryTimer=null;}
++function scheduleRecovery(){
++  if(IS_WEB||!nativeShouldRun()||recoveryTimer||recoveryAttempts>=3)return;
++  recoveryTimer=setTimeout(()=>{
++    recoveryTimer=null;
++    recoveryAttempts++;
++    void recoverNativeMusic().catch(scheduleRecovery);
++  },600*(recoveryAttempts+1));
++}
++function disposeNativeMusic(){
++  for(const sub of nativeSubscriptions){try{sub.remove();}catch{}}
++  nativeSubscriptions=[];
++  for(const p of players){
++    try{p.pause();}catch{}
++    try{p.remove();}catch{}
++  }
++  players=[];started=false;nativeRunning=false;nativeFailed=false;
++}
++async function recoverNativeMusic(){
++  await initMusic();
++  if(isOff('music'))return;
++  await prepareNativeAudio();
++  if(!musicOn||!nativeActive){applyMix(true);return;}
++  if(nativeFailed)disposeNativeMusic();
++  startApp();applyMix(true);
++}
++
+ 
+ function targetMix(): number[] {
+-  if (!isMusicOn()) return MIX.off;
++  if (!musicOn) return MIX.off;
+   if (scene === 'game') {
+     const k = Math.min(5.6, Math.max(0, intensity));
+-    return [0.45, 0.5 + k * 0.035, Math.min(0.62, k * 0.16), Math.max(0, Math.min(0.95, (k - 1) * 0.24))];
++    return [0.45, 0.5 + k * 0.035, Math.min(0.62, k * 0.16), Math.max(0, Math.min(0.95, (k - 1) * 0.24)), 0];
+   }
+   return MIX[scene];
+ }
+ 
+-function applyMix() {
++function applyMix(force=false) {
+   const duck = Date.now() < duckUntil ? 0.3 : 1;
+   const mix = targetMix().map(v => v * duck);
+   if (IS_WEB) {
+@@ -63,9 +103,23 @@ function applyMix() {
+     webGains.forEach((g, i) => g.gain.setTargetAtTime(mix[i] * MASTER, a.ctx.currentTime, duck < 1 ? 0.018 : 0.14));
+     return;
+   }
++  const shouldRun=nativeShouldRun();
++  const allReady=!nativeFailed&&players.length===LAYERS.length&&players.every(p=>p.isLoaded!==false);
++  let applied=true;
+   players.forEach((p, i) => {
+-    p.volume = mix[i] * MASTER;
++    const volume=mix[i]*MASTER;
++    try {
++      if(nativeVolumes.get(p)!==volume){p.volume=volume;nativeVolumes.set(p,volume);}
++      // Keep even zero-volume layers running in the same phase. Only a global
++      // mute/off pauses every layer, never an individual intensity layer.
++      if(!shouldRun){if(force||nativeRunning||p.playing)p.pause();}
++      else if(allReady&&(force||!nativeRunning||p.playing===false))p.play();
++    } catch { applied=false; /* Retry on the next mix update after interruption. */ }
+   });
++  if(!shouldRun)nativeRunning=false;
++  else if(applied&&allReady)nativeRunning=true;
++  if(shouldRun&&(nativeFailed||!applied||players.length!==LAYERS.length))scheduleRecovery();
++  else if(shouldRun&&allReady&&players.every(p=>p.playing!==false)){recoveryAttempts=0;cancelRecovery();}
+ }
+ 
+ async function startWeb() {
+@@ -86,7 +140,7 @@ async function startWeb() {
+     src.buffer = buf!;
+     src.loop = true;
+     src.connect(g);
+-    src.start(at); // cả 4 lớp bắt đầu đúng cùng một thời điểm → luôn khớp nhịp
++    src.start(at); // mọi lớp bắt đầu đúng cùng một thời điểm → luôn khớp nhịp
+     return g;
+   });
+   started = true;
+@@ -95,31 +149,72 @@ async function startWeb() {
+ }
+ 
+ function startApp() {
+-  if (started) return;
+-  players = LAYERS.map((m) => {
+-    const p = createAudioPlayer(m);
++  if (started || !musicOn || !nativeActive) return;
++  const pending: AudioPlayer[] = [];
++  try { for (const m of LAYERS) {
++    const p = createAudioPlayer(m,{updateInterval:1000,keepAudioSessionActive:true});
++    pending.push(p);
+     p.loop = true;
+     p.volume = 0;
+-    return p;
+-  });
+-  players.forEach((p) => p.play());
++  }
++  players = pending;
++  for(const p of players){
++    const sub=p.addListener?.('playbackStatusUpdate',status=>{
++      if(!players.includes(p))return;
++      if(status.error){nativeFailed=true;scheduleRecovery();return;}
++      // isLoaded is separate from construction. Start every layer together after
++      // the last local asset becomes ready, and retry unexpected pauses later.
++      if(status.isLoaded&&!nativeRunning)applyMix();
++      if(nativeShouldRun()&&status.isLoaded&&status.playing===false&&p.playing===false)scheduleRecovery();
++      if(nativeShouldRun()&&status.playing&&players.every(layer=>layer.playing!==false)){
++        recoveryAttempts=0;cancelRecovery();
++      }
++    });
++    if(sub)nativeSubscriptions.push(sub);
++  }
++  // All layers share a running loop so intensity changes stay in sync. Muting
++  // pauses them through applyMix; an initially muted app never creates them.
++  nativeRunning = false;
+   started = true;
+   applyMix();
++  } catch {
++    for (const p of pending) { try { p.remove(); } catch {} }
++    disposeNativeMusic();scheduleRecovery();
++  }
+ }
+ 
+ /** Gọi một lần khi mở app */
+-export async function initMusic() {
+-  await musicPreference.init();
+-  applyMix();
++export function initMusic():Promise<void>{
++  initialization ??= initializeMusic();return initialization;
++}
++async function initializeMusic() {
++  const revision=preferenceRevision;
++  try {
++    const saved=(await AsyncStorage.getItem(SETTING_KEY)) !== 'off';
++    if(revision===preferenceRevision)musicOn=saved;
++  } catch { /* Keep the current choice if preference restoration fails. */ }
++  publishAudioPreferences({music:musicOn});
+   if (isOff('music')) return; // chế độ chẩn đoán: không nạp nhạc
+   if (IS_WEB) {
+     // Trình duyệt chỉ cho phát nhạc sau lần chạm/bấm đầu tiên
+     onAudioUnlocked(() => void startWeb());
+   } else {
++    await prepareNativeAudio();
+     startApp();
+   }
+ }
+ 
++/** Restore requested music after returning to the app, even if a player stopped. */
++export function resumeMusic(){
++  if(IS_WEB)return;
++  nativeActive=true;recoveryAttempts=0;
++  void recoverNativeMusic().catch(scheduleRecovery);
++}
++export function suspendMusic(){
++  if(IS_WEB)return;
++  nativeActive=false;cancelRecovery();applyMix(true);
++}
++
+ export function setMusicScene(s: MusicScene) {
+   scene = s;
+   if (s !== 'game') intensity = 0;
+@@ -140,11 +235,23 @@ export function duckMusic(ms = 240) {
+   duckTimer = setTimeout(() => { duckTimer = null; duckUntil = 0; applyMix(); }, ms);
+ }
+ export function isMusicOn() {
+-  return musicPreference.get();
++  return musicOn;
+ }
+ 
+ export async function setMusicOn(on: boolean) {
+-  const saved = musicPreference.set(on);
+-  applyMix();
+-  await saved;
++  preferenceRevision++;
++  musicOn = on;
++  publishAudioPreferences({music:on});
++  recoveryAttempts=0;cancelRecovery();
++  if(on&&!IS_WEB&&!isOff('music')){
++    // Do not delay saving this toggle behind session setup: an immediate second
++    // toggle must not be overwritten by the first one's late continuation.
++    void recoverNativeMusic().catch(scheduleRecovery);
++  }
++  applyMix(true);
++  try {
++    await AsyncStorage.setItem(SETTING_KEY, on ? 'on' : 'off');
++  } catch {
++    // bỏ qua
++  }
+ }
+diff --git a/src/audio/nativeSession.ts b/src/audio/nativeSession.ts
+new file mode 100644
+index 0000000..ff8d1ba
+--- /dev/null
++++ b/src/audio/nativeSession.ts
+@@ -0,0 +1,10 @@
++import { setAudioModeAsync } from 'expo-audio';
++
++let configured: Promise<void> | null = null;
++
++/** Sound and music share one session; neither may race a category change at launch. */
++export function prepareNativeAudio(): Promise<void> {
++  configured ??= Promise.resolve().then(() => setAudioModeAsync({ playsInSilentMode: false, interruptionMode: 'mixWithOthers' }))
++    .catch(() => { configured = null; });
++  return configured;
++}
+diff --git a/src/audio/preferences.ts b/src/audio/preferences.ts
+index e24e53c..21fb7df 100644
+--- a/src/audio/preferences.ts
++++ b/src/audio/preferences.ts
+@@ -1,44 +1,11 @@
+-import AsyncStorage from '@react-native-async-storage/async-storage';
+-
+-type Kind = 'sound' | 'music';
+-function preference(kind: Kind) {
+-  const key = `settings:${kind}`;
+-  let value = true;
+-  let revision = 0;
+-  let reading: Promise<void> | undefined;
+-  let writing = Promise.resolve();
+-  const listeners = new Set<() => void>();
+-  const publish = (next: boolean) => {
+-    if (value === next) return;
+-    value = next;
+-    listeners.forEach(listener => listener());
+-  };
+-  return {
+-    get: () => value,
+-    subscribe: (listener: () => void) => {
+-      listeners.add(listener);
+-      return () => { listeners.delete(listener); };
+-    },
+-    init: () => {
+-      if (!reading) {
+-        if (revision > 0) return reading = Promise.resolve();
+-        const epoch = revision;
+-        reading = AsyncStorage.getItem(key).then(saved => {
+-          // A slow storage read must not overwrite a choice made since it began.
+-          if (revision === epoch) publish(saved !== 'off');
+-        }).catch(() => {});
+-      }
+-      return reading;
+-    },
+-    set: (next: boolean) => {
+-      revision++;
+-      publish(next);
+-      // Preserve the last choice even when storage writes finish at different speeds.
+-      writing = writing.then(() => AsyncStorage.setItem(key, next ? 'on' : 'off')).catch(() => {});
+-      return writing;
+-    },
+-  };
++// Stable observable snapshot shared by all sound switches. Async preference
++// restoration must notify already-mounted controls instead of leaving 'On' stale.
++let snapshot={sound:true,music:true};
++const listeners=new Set<()=>void>();
++export const audioPreferences=()=>snapshot;
++export function subscribeAudioPreferences(listener:()=>void){listeners.add(listener);return()=>{listeners.delete(listener);};}
++export function publishAudioPreferences(patch:Partial<typeof snapshot>){
++ const next={...snapshot,...patch};
++ if(next.sound===snapshot.sound&&next.music===snapshot.music)return;
++ snapshot=next;listeners.forEach(listener=>listener());
+ }
+-
+-export const soundPreference = preference('sound');
+-export const musicPreference = preference('music');
+diff --git a/src/audio/sixSeven.ts b/src/audio/sixSeven.ts
+deleted file mode 100644
+index 58e4631..0000000
+--- a/src/audio/sixSeven.ts
++++ /dev/null
+@@ -1,12 +0,0 @@
+-import { isSoundOn, loadWebBuffer, playLoadedWebSound } from './sounds';
+-import { duckMusic } from './music';
+-const KEY = 'six-seven-f';
+-let ready = false, preparing: Promise<void> | null = null;
+-export function prepareSixSevenSound() {
+-  preparing ??= loadWebBuffer(KEY, require('../../assets/sounds/six-seven-f.mp3')).then(buffer => { ready = !!buffer; });
+-  return preparing;
+-}
+-export function playSixSevenSound(milestone: boolean) {
+-  if (!ready || milestone || !isSoundOn()) return;
+-  duckMusic(1500); playLoadedWebSound(KEY, { volume: .8, priority: 2 });
+-}
+diff --git a/src/audio/sounds.ts b/src/audio/sounds.ts
+index c3fbeb0..b58c539 100644
+--- a/src/audio/sounds.ts
++++ b/src/audio/sounds.ts
+@@ -1,9 +1,13 @@
++import {logAudioLatency, type AudioLatencyProbe} from './androidLatency';
+ import { Platform } from 'react-native';
+-import { AudioPlayer, createAudioPlayer, setAudioModeAsync } from 'expo-audio';
++import { AudioPlayer, createAudioPlayer } from 'expo-audio';
++import { prepareNativeAudio } from './nativeSession';
++import { prepareBufferedSounds, playBufferedSound, setBufferedSoundOn, prepareBufferedHaptics } from './bufferedFeedback';
+ import { Asset } from 'expo-asset';
+-import { soundPreference } from './preferences';
++import AsyncStorage from '@react-native-async-storage/async-storage';
+ import { comboFeel } from '../engine/feel';
+ import { isOff } from '../debug';
++import { publishAudioPreferences } from './preferences';
+ 
+ /* eslint-disable @typescript-eslint/no-require-imports */
+ const SOURCES = {
+@@ -62,7 +66,15 @@ export type SoundName = keyof typeof SOURCES;
+  */
+ const IS_WEB = Platform.OS === 'web';
+ 
++let enabled = true;
++let preferenceRevision=0;
+ let loaded = false;
++let initialization:Promise<void>|null=null;
++let warming:Promise<void>|null=null;
++let buffered=false;
++let gameSoundsReady=false;
++export const areGameSoundsReady=()=>IS_WEB||gameSoundsReady;
++const SETTING_KEY = 'settings:sound';
+ 
+ // ---------------- Web Audio ----------------
+ type AC = AudioContext;
+@@ -136,7 +148,7 @@ function setupWebUnlock() {
+   document.addEventListener('visibilitychange', () => { if (!document.hidden) unlock(); });
+ }
+ 
+-function playWeb(name: string, volume = 1, rate = 1, priority = 1) {
++function playWeb(name: SoundName, volume = 1, rate = 1, priority = 1) {
+   const a = webAudio(), buf = buffers.get(name);
+   if (!a || !buf || !sfxBus || a.ctx.state !== 'running') return;
+   if (voices.length >= 8) {
+@@ -152,70 +164,171 @@ function playWeb(name: string, volume = 1, rate = 1, priority = 1) {
+   src.start();
+ }
+ 
+-/** Play an already-decoded lazy effect through the existing preference/limiter/voice budget. */
+-export function playLoadedWebSound(key: string, options: { volume?: number; priority?: number } = {}) {
+-  if (!IS_WEB || !isSoundOn() || isOff('sound')) return;
+-  playWeb(key, options.volume ?? 1, 1, options.priority ?? 2);
+-}
+-
+ // ---------------- App (expo-audio) ----------------
+ /** Âm bấm phím được gọi rất dồn dập, nên dùng vài player luân phiên để không bị cắt tiếng. */
+ const KEY_POOL = 3;
+ const players = new Map<SoundName, AudioPlayer>();
+ const keyPlayers: AudioPlayer[] = [];
+ let keyIndex = 0;
++const nativeSettings=new WeakMap<AudioPlayer,{volume:number;rate:number}>();
++const nativeStarts=new WeakMap<AudioPlayer,number>();
++const nativeRewinds=new WeakMap<AudioPlayer,Promise<void>>();
++let soundEpoch=0;
++
++function rewind(p:AudioPlayer):Promise<void> {
++  const existing=nativeRewinds.get(p);
++  if(existing)return existing;
++  const pending=p.seekTo(0);
++  nativeRewinds.set(p,pending);
++  const clear=()=>{if(nativeRewinds.get(p)===pending)nativeRewinds.delete(p);};
++  void pending.then(clear,clear);
++  return pending;
++}
+ 
+-function start(p: AudioPlayer) {
++function playerFor(name: SoundName): AudioPlayer | undefined {
++  const cached = players.get(name);
++  if (cached) {
++    if(Platform.OS==='android'){players.delete(name);players.set(name,cached);}
++    return cached;
++  }
++  try {
++    // Android giới hạn AudioTrack: giữ pool phím riêng và tối đa 8 cue gần đây.
++    // Ưu tiên thu hồi cue đã dừng trước để không cắt tiếng đang phát.
++    if(Platform.OS==='android'&&players.size>=8){
++      const idle=[...players].find(([,p])=>!p.playing),old=idle??players.entries().next().value;
++      if(old){players.delete(old[0]);nativeStarts.set(old[1],(nativeStarts.get(old[1])??0)+1);old[1].remove();}
++    }
++    const player = createAudioPlayer(SOURCES[name], {keepAudioSessionActive:true,updateInterval:1000});
++    players.set(name, player);
++    return player;
++  } catch { return undefined; }
++}
++
++function configure(p:AudioPlayer,volume:number,rate:number){
++  const previous=nativeSettings.get(p);
++  // Setting an unchanged rate still enters AVPlayer and reconfigures its pitch algorithm.
++  if(previous?.volume!==volume)p.volume=volume;
++  if(previous?.rate!==rate)p.setPlaybackRate(rate);
++  nativeSettings.set(p,{volume,rate});
++}
++
++function start(p: AudioPlayer, probe?: AudioLatencyProbe) {
++  const version=(nativeStarts.get(p)??0)+1,epoch=soundEpoch;
++  nativeStarts.set(p,version);
++  // Prepared/new key voices can play now. Seeking even at zero adds an asynchronous
++  // AVPlayer round trip to every tap (including the first digit).
++  if (!nativeRewinds.has(p) && p.currentTime === 0 && !p.playing) { p.play(); logAudioLatency(probe,'play-command'); return; }
+   // Tua về đầu rồi phát, để cùng một âm có thể phát lại liên tục
+-  void p.seekTo(0).then(() => p.play()).catch(() => {});
++  void rewind(p).then(() => {
++    // A slow native seek must not start an older request, or play after the mute switch.
++    if(enabled&&epoch===soundEpoch&&nativeStarts.get(p)===version){p.play();logAudioLatency(probe,'play-command',true);}else logAudioLatency(probe,'superseded',true);
++  }).catch(() => {logAudioLatency(probe,'unavailable',true);});
+ }
+ 
+-/** Gọi một lần khi mở app: nạp sẵn mọi âm thanh để phát không bị trễ. */
+-export async function initSounds() {
+-  if (loaded) return;
+-  loaded = true;
+-  await soundPreference.init();
++/** Web preloads buffers; native prepares keys/countdown and loads other cues on demand. */
++export function initSounds():Promise<void> {
++  initialization ??= initializeSounds();
++  return initialization;
++}
++async function initializeSounds() {
++  const revision=preferenceRevision;
++  try {
++    const saved=(await AsyncStorage.getItem(SETTING_KEY)) !== 'off';
++    if(revision===preferenceRevision)enabled=saved;
++  } catch { /* Keep a newer explicit choice if storage fails. */ }
++  publishAudioPreferences({sound:enabled});
+ 
+   if (IS_WEB) {
+     setupWebUnlock();
+     // Nạp trước để khi được phép phát là có tiếng ngay
+     webAudio();
+     await Promise.all((Object.keys(SOURCES) as SoundName[]).map((n) => loadWebBuffer(n, SOURCES[n])));
++    loaded = true;
+     return;
+   }
+ 
+-  try {
+-    // Tôn trọng nút gạt im lặng của iPhone, và không làm tắt nhạc người chơi đang nghe
+-    await setAudioModeAsync({ playsInSilentMode: false, interruptionMode: 'mixWithOthers' });
+-  } catch {
+-    // bỏ qua
+-  }
+-  for (const name of Object.keys(SOURCES) as SoundName[]) {
+-    if (name === 'key') continue;
+-    players.set(name, createAudioPlayer(SOURCES[name]));
+-  }
++  await prepareNativeAudio();
++  if(!isOff('haptic'))prepareBufferedHaptics();
++  buffered = await prepareBufferedSounds(SOURCES);
++  setBufferedSoundOn(enabled);
++  if(buffered){loaded=true;return;}
++  // Fallback for Android and older development binaries: stage initial keys and
++  // countdown, then prepareGameSounds warms all other cues before gameplay.
++  playerFor('count'); playerFor('go');
+   for (let i = 0; i < KEY_POOL; i++) {
+-    const p = createAudioPlayer(SOURCES.key);
+-    p.volume = 0.5;
+-    keyPlayers.push(p);
++    try {
++      const p = createAudioPlayer(SOURCES.key,{keepAudioSessionActive:true,updateInterval:1000});
++      keyPlayers.push(p);
++      configure(p,0.35,1);
++      // Rewind idle keys when their short sound finishes, rather than waiting
++      // until the next finger arrives. Share an in-flight rewind with start().
++      p.addListener?.('playbackStatusUpdate',status=>{
++        if(status.didJustFinish){try{void rewind(p).catch(()=>{});}catch{}}
++      });
++    } catch { /* A failed optional audio voice must not reject app startup. */ }
+   }
++  loaded=true;
++}
++
++/** Native fallback warms every cue in small batches off the first touch. */
++export function prepareGameSounds():Promise<void> {
++  warming ??= (async()=>{
++    await initSounds();
++    if(!IS_WEB&&!isOff('haptic'))prepareBufferedHaptics();
++    if(IS_WEB||buffered){gameSoundsReady=true;return;}
++    const ready:Promise<void>[]=[];
++    if(Platform.OS==='android'){
++      // Nạp asset không đồng nghĩa tạo player/decoder cho mọi file WAV cùng lúc.
++      await Promise.all(Object.values(SOURCES).map(source=>Asset.fromModule(source).downloadAsync().catch(()=>null)));
++      for(const name of ['count','go'] as SoundName[]){const player=playerFor(name);if(player)ready.push(waitForPlayer(player));}
++      for(const player of keyPlayers)ready.push(waitForPlayer(player));
++      await Promise.all(ready);gameSoundsReady=true;return;
++    }
++    for(const name of Object.keys(SOURCES) as SoundName[]){
++      if(name==='key')continue;
++      const player=playerFor(name);
++      if(player)ready.push(waitForPlayer(player));
++      // Yield between assets instead of constructing dozens in one JS task.
++      await new Promise<void>(resolve=>setTimeout(resolve,0));
++    }
++    for(const player of keyPlayers)ready.push(waitForPlayer(player));
++    await Promise.all(ready);
++    gameSoundsReady=true;
++  })();
++  return warming;
+ }
+ 
+-export function play(name: SoundName, options: { volume?: number; rate?: number; priority?: number } = {}) {
+-  if (!isSoundOn() || isOff('sound')) return;
++function waitForPlayer(player:AudioPlayer):Promise<void>{
++  // Wait for the backend's ready event without an audible/muted trial playback.
++  if(player.isLoaded||typeof player.isLoaded!=='boolean')return Promise.resolve();
++  return new Promise(resolve=>{
++    let subscription:{remove:()=>void}|undefined;
++    const done=()=>{clearTimeout(timer);subscription?.remove();resolve();};
++    const timer=setTimeout(done,3000);
++    try{
++      subscription=player.addListener('playbackStatusUpdate',status=>{if(status.isLoaded||status.error)done();});
++      if(player.isLoaded)done();
++    }catch{done();}
++  });
++}
++
++export function play(name: SoundName, options: { volume?: number; rate?: number; priority?: number; latencyProbe?: AudioLatencyProbe } = {}) {
++  if (!enabled || isOff('sound')) {logAudioLatency(options.latencyProbe,'muted');return;}
+   if (IS_WEB) {
+     playWeb(name, options.volume ?? (name === 'key' ? 0.35 : 1), options.rate ?? 1, options.priority ?? (name === 'key' ? 0 : 2));
+     return;
+   }
+-  if (name === 'key') {
++  if(playBufferedSound(name,options.volume??(name==='key'?0.35:1),options.rate??1,options.priority??(name==='key'?0:2)))return;
++  try { if (name === 'key') {
+     const p = keyPlayers[keyIndex];
+-    keyIndex = (keyIndex + 1) % KEY_POOL;
+-    if (p) { p.volume = options.volume ?? 0.5; p.setPlaybackRate(options.rate ?? 1); start(p); }
++    keyIndex = (keyIndex + 1) % Math.max(1,keyPlayers.length);
++    if (p) { configure(p,options.volume ?? 0.35,options.rate ?? 1); start(p, options.latencyProbe); }else logAudioLatency(options.latencyProbe,'unavailable');
+     return;
+   }
+-  const p = players.get(name);
++  const p = loaded ? playerFor(name) : undefined;
+   // iOS chỉ cho đọc playbackRate; phải gọi hàm để đổi tốc độ phát.
+-  if (p) { p.volume = options.volume ?? 1; p.setPlaybackRate(options.rate ?? 1); start(p); }
++  if (p) { configure(p,options.volume ?? 1,options.rate ?? 1); start(p); }
++  } catch { logAudioLatency(options.latencyProbe,'unavailable'); /* Native audio can throw during interruption; gameplay must continue. */ }
+ }
+ 
+ /** Âm câu đúng cao dần theo combo, tạo cảm giác "leo thang" */
+@@ -226,9 +339,18 @@ export function playCorrect(combo: number) {
+ }
+ 
+ export function isSoundOn() {
+-  return soundPreference.get();
++  return enabled;
+ }
+ 
+ export async function setSoundOn(on: boolean) {
+-  await soundPreference.set(on);
++  preferenceRevision++;
++  if(!on)soundEpoch++;
++  enabled = on;
++  publishAudioPreferences({sound:on});
++  if(!IS_WEB)setBufferedSoundOn(on);
++  try {
++    await AsyncStorage.setItem(SETTING_KEY, on ? 'on' : 'off');
++  } catch {
++    // bỏ qua
++  }
+ }
+diff --git a/src/audio/useAudioSettings.ts b/src/audio/useAudioSettings.ts
+index 358b875..a8eabb8 100644
+--- a/src/audio/useAudioSettings.ts
++++ b/src/audio/useAudioSettings.ts
+@@ -1,10 +1,3 @@
+-import { useSyncExternalStore } from 'react';
+-import { musicPreference, soundPreference } from './preferences';
+-
+-export function useSoundOn() {
+-  return useSyncExternalStore(soundPreference.subscribe, soundPreference.get, soundPreference.get);
+-}
+-
+-export function useMusicOn() {
+-  return useSyncExternalStore(musicPreference.subscribe, musicPreference.get, musicPreference.get);
+-}
++import {useSyncExternalStore} from 'react';
++import {audioPreferences,subscribeAudioPreferences} from './preferences';
++export function useAudioSettings(){return useSyncExternalStore(subscribeAudioPreferences,audioPreferences,audioPreferences);}

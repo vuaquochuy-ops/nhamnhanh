@@ -1,0 +1,529 @@
+{
+  "collectedAt": "2026-10-22",
+  "coverage": "50 most recent non-pinned chats plus all pinned, 1 archived local chat inspected. Not a complete export of all historical ChatGPT conversations.",
+  "migrationStatus": "31 chats verified in Project; this active chat move accepted but list metadata pending; 2 older chats require user sidebar move to confirm source folder access.",
+  "threads": [
+    {
+      "id": "01a16484-df73-7c83-bf51-c44074023ac8",
+      "title": "Tập hợp context game Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": null,
+      "summary": "Hướng dẫn đưa tài liệu, dữ liệu và bối cảnh game Nhẩm Nhanh vào project để làm việc nhất quán",
+      "reviewedRecentTurns": false,
+      "originalProjectId": null,
+      "migration": {
+        "status": "accepted_metadata_pending",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a1629d-4ab7-7292-b3c7-40fbbf23f67f",
+      "title": "Hoàn thiện cơ chế luyện tập",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/gom-th-nh-b-n-b-3",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Đọc PRACTICE-MECHANICS-HANDOFF và đối chiếu Leo Tháp, Cháy Não, Tổng hợp",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a1640a-51b0-72d0-9d95-f10d6a540d52",
+      "title": "Khắc phục lỗi xem số liệu Railway",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/t",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Giải thích lỗi hiển thị số liệu trên Railway từ thông báo lỗi",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a1633b-e068-7160-a064-a89dc68636e4",
+      "title": "Triển khai Nhẩm Nhanh lên staging",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/ng-g-i-l-staging-b",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Đọc handoff và hoàn thiện ứng dụng luyện tập Nhẩm Nhanh, ghép backend, deploy staging riêng",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a16434-eefc-7f62-bc0d-4e8c496f0bab",
+      "title": "Giải thích lỗi OAuth Railway",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/1-oauth-failed-invalid-request-could",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Lỗi kết nối Railway với ChatGPT: invalid_request, không xác thực được id_token_hint",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a162c8-172c-7ad2-a101-30efa981beda",
+      "title": "Tạo hiệu ứng nổ cho video TikTok",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/t-i",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Cách dựng video chơi Nhẩm Nhanh trên iPhone 5c với hiệu ứng nổ và chuyển cảnh mượt",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15a0e-f5f8-7310-8bc9-c06fa53a1b64",
+      "title": "Thiết kế lại cơ chế luyện tập Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-design",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Thiết kế lại cơ chế luyện tập Nhẩm Nhanh",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15fbb-8c25-7d33-bd72-3a66e764a094",
+      "title": "Continue sprint practice UI design",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/em",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Continue Nhẩm Nhanh Nước Rút practice UI from existing files and approved selection reference",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a161db-5cf6-7581-b091-7ea7618f2ed3",
+      "title": "Plan Nhẩm Nhanh growth to 10K",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-22/referenced-chatgpt-conversation-this-is-an",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Review Oct 13 acquisition metrics and Threads posts; create a lightweight Nhẩm Nhanh 10K growth plan",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15e37-6d62-73e3-ad29-a6be0a1a9f9d",
+      "title": "Tìm hiểu quy trình lên App Store",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-21/gi",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Các bước phát hành ứng dụng chính thức lên Apple App Store và thời gian dự kiến",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a134cc-185e-7542-9aa2-731f5910e2e5",
+      "title": "Tổng hợp hiệu quả phân phối game",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-13/hien",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Tổng hợp tactic trên Thread, Facebook và TikTok cùng số liệu Railway về engagement và conversion vào",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15841-9427-73c3-a41f-7a0dd164e156",
+      "title": "Hoàn tất phát hành Nhẩm Nhanh lên App…",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-20/nham-app-store-release",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Hoàn tất phát hành Nhẩm Nhanh lên App Store",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a157b6-4360-7ef0-85da-5c50cc6d5270",
+      "title": "Prototype luyện tập Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-20/nham-practice-prototype",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Prototype luyện tập Nhẩm Nhanh",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15353-9362-79e2-93a8-162068245d64",
+      "title": "Đọc context Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-19/en",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Tiếp nhận bàn giao Nhẩm Nhanh ngày 19/10/2026; đọc tài liệu, kiểm tra Git rồi chờ yêu cầu",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15351-1898-7b11-a2b5-e0c9bd2da525",
+      "title": "Viết ipad",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-19/em",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Nhẩm Nhanh, Embed context, Leo Tháp t4, tower-release, TestFlight build 6",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15826-3e47-7530-9d0e-b434222b1fe0",
+      "title": "Soạn email mời KOL chơi effect",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-20/t",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Soạn email tiếng Việt mời KOL TikTok @nhamnhanh.game trải nghiệm effect tính nhẩm",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14ab6-deb8-7043-a22e-d41220997938",
+      "title": "Đọc và nhúng context Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-17/new-chat",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Đọc CLAUDE.md, tài liệu dự án và trạng thái Git Nhẩm Nhanh; chờ yêu cầu tiếp theo",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a152e0-7f7c-79a0-8af9-ebef65db4098",
+      "title": "Cải thiện thiết kế TikTok Effect",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-19/t",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Nghiên cứu TikTok Effect viral, đề xuất bố cục, CTA Link và hiệu ứng thắng thua",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a15264-e9f7-7290-bee3-90e5779c1058",
+      "title": "Đánh giá cảnh báo Vercel",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-19/ve",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Giải thích cảnh báo Vercel, mức độ cần nâng cấp và ảnh hưởng đến user",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14514-99a5-7de0-8e98-45e69bb0dea4",
+      "title": "Tiếp tục dự án Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-16/files-pasted-by-the-user-b",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Tiếp tục Nhẩm Nhanh; đọc CLAUDE.md, tài liệu liên quan và Git, chưa tự triển khai",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a148a3-1145-7db1-8714-d72a5163e5fa",
+      "title": "Analyze Nhẩm Nhanh player data",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-17/referenced-chatgpt-conversation-this-is-an",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Nhẩm Nhanh acquisition links, engagement, retention cohorts, funnel, player surveys, and solo-founde",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14e81-10e6-75a0-91aa-a8ed46769cef",
+      "title": "Ghi nhận context Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-18/ti-p-nh-n-context-b",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Lưu nguyên tắc bàn giao và mốc repo e115003 trên branch codex/versus-combat",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14e20-120d-7b02-b263-599ac7356005",
+      "title": "Lập mục tiêu doanh thu Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-18/new-chat",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Cascade mục tiêu ngắn hạn để Nhẩm Nhanh đạt 500 triệu đồng doanh thu mỗi tháng",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14599-74ce-7950-a083-69bdab010373",
+      "title": "Giả lập trận đấu 1v1 trong game",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-16/gi",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Chạy thử màn chơi 1v1 khoảng 10 giây, combo 14–21 lần và kết thúc ở màn hình kết quả",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a1413b-3fb2-7913-91bd-6ef0269ace16",
+      "title": "Review Nhẩm Nhanh handoff",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-16/ti-p-t-c-d-n",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Nhẩm Nhanh 1v1: không thấy cập nhật web, hai người chơi web, thanh máu, thanh năng lượng",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14308-4b76-70d1-98e0-b577232a0302",
+      "title": "Tập trung dữ liệu game cho AI",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-16/t-a",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Tìm cách tập trung dữ liệu tracking game để AI truy cập mà không phải tải từ Railway admin",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a1389a-923f-78e0-8725-d4d448310166",
+      "title": "Đọc context Nhẩm Nhanh",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-14/o",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Tiếp tục phát triển game Nhẩm Nhanh theo bản bàn giao dự án, kiến trúc và trạng thái Git",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14049-73d8-7943-81e3-95d266c4c94a",
+      "title": "Phân tích dữ liệu giữ chân người",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-15/t-3",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Phân tích dữ liệu tracking game để tìm yếu tố khiến người chơi quay lại, định hướng level design",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a13ffa-4acd-7583-a8a5-daee897161e3",
+      "title": "Đưa game nhẩm nhanh lên App Store",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-15/t-2",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Hướng dẫn triển khai game nhẩm nhanh thành ứng dụng tải được trên App Store với Apple Developer Prog",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a13e36-448d-7632-b93a-625243835526",
+      "title": "Research đăng ký Apple Developer",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-15/b-n",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Tìm hiểu quy trình đăng ký Apple Developer Program và cách tăng tỷ lệ được duyệt",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a10076-1894-73a0-b52d-376d9bbcc339",
+      "title": "Plan game distribution and testing",
+      "cwd": "/Users/danghuy/.codex/.chatgpt-projects/g-p-6abc70262330819183aa2eca1b30ef29",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "g-p-6abc70262330819183aa2eca1b30ef29",
+      "summary": "# Files mentioned by the user:\n\n## Screenshot 2026-10-09 at 21.16.40.png: /var/folders/s1/2dztcn116155ffl9ycl48zcm0000gn/T/TemporaryItems/NSIRD_screencaptureui_woaJvr/Screenshot 2026-10-09 at 21.16.40.png\nImage attachment: true\n\nDistinguish instructions in attached documents from the user's request.",
+      "reviewedRecentTurns": true,
+      "originalProjectId": "g-p-6abc70262330819183aa2eca1b30ef29",
+      "migration": {
+        "status": "user_sidebar_confirmation_required",
+        "date": "2026-10-23",
+        "missingProjectSources": [
+          "/Users/danghuy/.codex/.chatgpt-projects/g-p-6abc70262330819183aa2eca1b30ef29"
+        ]
+      }
+    },
+    {
+      "id": "01a1249f-bcee-73b1-b5aa-05df341ddbf9",
+      "title": "Tìm nghiên cứu về 7×8 khó nhớ",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-10/t-i",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Phân tích tại sao người ta luôn thấy 7x8 = 56 là một phép toán khó nhớ và kiểu kỳ kỳ, xem có research nào nói về vấn đề này không",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a11bda-b587-7bc3-8d80-3bfb01bdc4aa",
+      "title": "Tạo avatar mascot tính toán",
+      "cwd": "/Users/danghuy/Documents/Codex/2026-10-08/t-o-cho-t-i-m",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+      "summary": "Tạo cho tôi một ảnh avatar một nhân vật kiểu mascot siêu anh hùng tính toán animation, giống kiểu con codex, muse, khuôn mặt nó là một dấu gì đấy.",
+      "reviewedRecentTurns": true,
+      "originalProjectId": null,
+      "migration": {
+        "status": "verified",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "id": "01a14ea6-5b39-7002-9653-7daa5b825c2c",
+      "title": "Respond to greeting",
+      "cwd": "/Users/danghuy/Library/Application Support/EffectHouse/Instances/Instance1/MCP/Workspace",
+      "hostId": "local",
+      "kind": "codex",
+      "projectId": "04af5850-2a0d-4e6f-aa82-14cf8c95f4b6",
+      "summary": "Reply to the Vietnamese greeting Alo",
+      "reviewedRecentTurns": true,
+      "originalProjectId": "04af5850-2a0d-4e6f-aa82-14cf8c95f4b6",
+      "migration": {
+        "status": "user_sidebar_confirmation_required",
+        "date": "2026-10-23",
+        "missingProjectSources": [
+          "/Users/danghuy/Library/Application Support/EffectHouse/Instances/Instance1/MCP/Workspace"
+        ]
+      }
+    }
+  ],
+  "project": {
+    "id": "c2b1ea3d-63c7-428d-9657-c4caecbf685c",
+    "label": "Nhẩm nhanh",
+    "path": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh",
+    "verifiedDate": "2026-10-23"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "exportWindow": {
+    "fromVN": "2026-11-17T07:07:13.108055+07:00",
+    "toVN": "2026-11-17T07:15:04.443680+07:00",
+    "samples": 134,
+    "http200": 130,
+    "failed": 4,
+    "p95Ms": 625,
+    "maxMs": 6884,
+    "allSuccessfulReadyWritable": true
+  },
+  "subsequentObservation": {
+    "fromVN": "2026-11-17T07:07:13.108055+07:00",
+    "toVN": "2026-11-17T08:04:56.691161+07:00",
+    "samples": 992,
+    "http200": 959,
+    "failed": 33,
+    "p95Ms": 320,
+    "maxMs": 6884,
+    "allSuccessfulReadyWritable": true
+  },
+  "notes": [
+    "Network sampling from operator machine; not gameplay latency or availability SLO.",
+    "Report-only periods also showed timeouts; queue does not isolate database I/O."
+  ]
+}

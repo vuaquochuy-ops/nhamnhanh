@@ -1,0 +1,2373 @@
+{
+  "commit": "3f68a6e7f64549cff701f59415e74a4917968199",
+  "timeUtc": "2026-10-26T12:42:45.394Z",
+  "checks": [
+    {
+      "name": "bank-course-mapping",
+      "facts": 2932,
+      "mismatches": 0,
+      "examples": []
+    },
+    {
+      "name": "tower-inverse-library-route",
+      "prompt": "? × 3 = 72",
+      "source": "D4",
+      "selectedOperation": "X4",
+      "libraryCourses": [
+        {
+          "id": "D4",
+          "title": "Chia từng phần, thương hai chữ số",
+          "modes": [
+            "zen"
+          ]
+        }
+      ],
+      "unavailable": []
+    },
+    {
+      "name": "tower-inverse-wrong-course-closes-goal",
+      "trainedCourse": "D4",
+      "master": true,
+      "before": [
+        "X4"
+      ],
+      "after": []
+    },
+    {
+      "name": "guided-without-reload",
+      "master": true,
+      "cutoffKeys": [
+        "[\"library-83-20261026-fcfefb55\",\"sprint\",\"C6\",\"\"]"
+      ],
+      "context": {
+        "kind": "accuracy",
+        "source": "C6",
+        "method": "main",
+        "reason": "Synthetic case",
+        "mode": "sprint"
+      }
+    },
+    {
+      "name": "guided-after-reload",
+      "master": true,
+      "cutoffKeys": [],
+      "context": null
+    },
+    {
+      "name": "pending-guided-course",
+      "id": "ROOT13-19",
+      "title": "Căn chính phương, căn 13–19",
+      "count": 7,
+      "qualified": 7,
+      "master": false,
+      "cutoffs": 0
+    },
+    {
+      "name": "method-vote-with-old-rules",
+      "raw": [
+        {
+          "skill": "P2",
+          "mode": "accuracy",
+          "example": "75% của 160"
+        }
+      ],
+      "operation": [
+        {
+          "skill": "P2",
+          "method": "percent-25",
+          "libraryCourse": "P2-25",
+          "example": "75% của 160"
+        }
+      ],
+      "library": [
+        "P2-25"
+      ]
+    },
+    {
+      "name": "actual-blitz-pending-direction",
+      "directions": [
+        {
+          "id": "ROOT13-19",
+          "title": "Căn chính phương, căn 13–19"
+        }
+      ],
+      "unavailable": []
+    },
+    {
+      "name": "blitz-source-coverage",
+      "sources": 65,
+      "withDirection": 65,
+      "empty": []
+    },
+    {
+      "name": "blitz-course-coverage",
+      "courses": 83,
+      "matched": 83,
+      "mismatches": []
+    },
+    {
+      "name": "production-api-gate",
+      "available": false,
+      "status": 404,
+      "message": "Không có tính năng này."
+    }
+  ],
+  "findings": [
+    "Tower inverse task selects X4 but library opens another course",
+    "Reload then next phase loses guided context; pass cannot retire need",
+    "Method routing counts incompatible old-rule evidence excluded by Sprint selector"
+  ],
+  "modeRows": [
+    {
+      "source": "C1",
+      "prompts": [
+        "8 + 7",
+        "6 + 3",
+        "3 + 3"
+      ],
+      "operation": [
+        {
+          "id": "C1",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C1"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C2",
+      "prompts": [
+        "32 + 5",
+        "14 + 5",
+        "93 + 3"
+      ],
+      "operation": [
+        {
+          "id": "C2",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C2"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C3",
+      "prompts": [
+        "16 + 7",
+        "26 + 8",
+        "66 + 9"
+      ],
+      "operation": [
+        {
+          "id": "C3",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C3"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C4",
+      "prompts": [
+        "32 − 7",
+        "80 − 7",
+        "36 − 7"
+      ],
+      "operation": [
+        {
+          "id": "C4",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C4"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C5",
+      "prompts": [
+        "51 + 24",
+        "24 + 21",
+        "15 + 33"
+      ],
+      "operation": [
+        {
+          "id": "C5",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C5"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C5a",
+      "prompts": [
+        "34 − 11",
+        "85 − 24",
+        "72 − 12"
+      ],
+      "operation": [
+        {
+          "id": "C5a",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C5a"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C5b",
+      "prompts": [
+        "27 + 18",
+        "47 + 34",
+        "35 + 25"
+      ],
+      "operation": [
+        {
+          "id": "C5b",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C5b"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C6",
+      "prompts": [
+        "59 + 41",
+        "69 + 29",
+        "64 + 19"
+      ],
+      "operation": [
+        {
+          "id": "C6",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C6"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C7",
+      "prompts": [
+        "85 − 66",
+        "82 − 14",
+        "23 − 18"
+      ],
+      "operation": [
+        {
+          "id": "C7",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C7"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C8",
+      "prompts": [
+        "841 + 39",
+        "825 + 66",
+        "124 + 86"
+      ],
+      "operation": [
+        {
+          "id": "C8",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C8"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C9",
+      "prompts": [
+        "267 − 78",
+        "250 − 31",
+        "490 − 66"
+      ],
+      "operation": [
+        {
+          "id": "C9",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C9"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C9a",
+      "prompts": [
+        "288 + 25",
+        "197 + 97",
+        "348 + 73"
+      ],
+      "operation": [
+        {
+          "id": "C9a",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C9a"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C10",
+      "prompts": [
+        "245 + 157",
+        "297 + 694",
+        "116 + 578"
+      ],
+      "operation": [
+        {
+          "id": "C10",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C10"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C11",
+      "prompts": [
+        "830 − 612",
+        "881 − 566",
+        "825 − 786"
+      ],
+      "operation": [
+        {
+          "id": "C11",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C11"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C12",
+      "prompts": [
+        "2346 + 889",
+        "1941 + 609",
+        "2027 + 424"
+      ],
+      "operation": [
+        {
+          "id": "C12",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C12-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C13",
+      "prompts": [
+        "5482 + 2749",
+        "2664 + 3217",
+        "3225 + 3056"
+      ],
+      "operation": [
+        {
+          "id": "C13",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C13"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "C14",
+      "prompts": [
+        "5533 − 2474",
+        "6852 − 3546",
+        "5493 − 2885"
+      ],
+      "operation": [
+        {
+          "id": "C14",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "C14"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M1",
+      "prompts": [
+        "4 × 6",
+        "8 × 3",
+        "6 × 5"
+      ],
+      "operation": [
+        {
+          "id": "M1",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M1"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M2",
+      "prompts": [
+        "3 × 8",
+        "4 × 8",
+        "4 × 7"
+      ],
+      "operation": [
+        {
+          "id": "M2",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M2"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M3",
+      "prompts": [
+        "23 × 3",
+        "23 × 2",
+        "22 × 4"
+      ],
+      "operation": [
+        {
+          "id": "M3",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M3"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M4",
+      "prompts": [
+        "34 × 11",
+        "38 × 11",
+        "79 × 11"
+      ],
+      "operation": [
+        {
+          "id": "M4",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M4"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M4a",
+      "prompts": [
+        "27 × 3",
+        "17 × 4",
+        "24 × 4"
+      ],
+      "operation": [
+        {
+          "id": "M4a",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M4a"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M5",
+      "prompts": [
+        "36 × 25",
+        "24 × 25",
+        "96 × 25"
+      ],
+      "operation": [
+        {
+          "id": "M5",
+          "method": "times25"
+        }
+      ],
+      "library": [
+        "M5-25"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M6",
+      "prompts": [
+        "68 × 7",
+        "87 × 8",
+        "23 × 6"
+      ],
+      "operation": [
+        {
+          "id": "M6",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M6"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M7",
+      "prompts": [
+        "12 × 19",
+        "18 × 12",
+        "12 × 15"
+      ],
+      "operation": [
+        {
+          "id": "M7",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M7"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M8",
+      "prompts": [
+        "97 × 96",
+        "104 × 91",
+        "97 × 103"
+      ],
+      "operation": [
+        {
+          "id": "M8",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M8"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M9",
+      "prompts": [
+        "922 × 3",
+        "742 × 5",
+        "649 × 8"
+      ],
+      "operation": [
+        {
+          "id": "M9",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M9"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M10",
+      "prompts": [
+        "87 × 63",
+        "76 × 65",
+        "28 × 25"
+      ],
+      "operation": [
+        {
+          "id": "M10",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M10"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M11",
+      "prompts": [
+        "78 × 67",
+        "71 × 89",
+        "87 × 95"
+      ],
+      "operation": [
+        {
+          "id": "M11",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M11"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "M12",
+      "prompts": [
+        "732 × 34",
+        "750 × 45",
+        "165 × 21"
+      ],
+      "operation": [
+        {
+          "id": "M12",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "M12"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D1",
+      "prompts": [
+        "28 ÷ 4",
+        "12 ÷ 3",
+        "18 ÷ 2"
+      ],
+      "operation": [
+        {
+          "id": "D1",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D1"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D2",
+      "prompts": [
+        "56 ÷ 8",
+        "63 ÷ 7",
+        "40 ÷ 8"
+      ],
+      "operation": [
+        {
+          "id": "D2",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D2"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D3",
+      "prompts": [
+        "Dư của 47 ÷ 6",
+        "Dư của 78 ÷ 7",
+        "Dư của 91 ÷ 6"
+      ],
+      "operation": [
+        {
+          "id": "D3",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D3"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D4",
+      "prompts": [
+        "112 ÷ 4",
+        "84 ÷ 4",
+        "252 ÷ 9"
+      ],
+      "operation": [
+        {
+          "id": "D4",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D4"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D4a",
+      "prompts": [
+        "276 ÷ 6",
+        "711 ÷ 9",
+        "354 ÷ 6"
+      ],
+      "operation": [
+        {
+          "id": "D4a",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D4a"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D5",
+      "prompts": [
+        "126 ÷ 9",
+        "395 ÷ 5",
+        "573 ÷ 3"
+      ],
+      "operation": [
+        {
+          "id": "D5",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D5"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D6",
+      "prompts": [
+        "432 ÷ 18",
+        "703 ÷ 19",
+        "630 ÷ 21"
+      ],
+      "operation": [
+        {
+          "id": "D6",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D6"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "D7",
+      "prompts": [
+        "1040 ÷ 26",
+        "1054 ÷ 17",
+        "3234 ÷ 49"
+      ],
+      "operation": [
+        {
+          "id": "D7",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "D7"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "P1",
+      "prompts": [
+        "10% của 120",
+        "10% của 570",
+        "10% của 670"
+      ],
+      "operation": [
+        {
+          "id": "P1",
+          "method": "percent-10"
+        }
+      ],
+      "library": [
+        "P1-10"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "P2",
+      "prompts": [
+        "25% của 120",
+        "25% của 20",
+        "25% của 136"
+      ],
+      "operation": [
+        {
+          "id": "P2",
+          "method": "percent-25"
+        }
+      ],
+      "library": [
+        "P2-25"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "P4",
+      "prompts": [
+        "5% của 240",
+        "5% của 260",
+        "5% của 400"
+      ],
+      "operation": [
+        {
+          "id": "P4",
+          "method": "percent-5"
+        }
+      ],
+      "library": [
+        "P4-5"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "P3",
+      "prompts": [
+        "3/4 của 80",
+        "2/5 của 80",
+        "3/5 của 275"
+      ],
+      "operation": [
+        {
+          "id": "P3",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "P3"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "P5",
+      "prompts": [
+        "35% của 240",
+        "30% của 540",
+        "50% của 360"
+      ],
+      "operation": [
+        {
+          "id": "P5",
+          "method": "percent-general"
+        }
+      ],
+      "library": [
+        "P5"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "P6",
+      "prompts": [
+        "240 tăng 15%",
+        "320 tăng 40%",
+        "260 tăng 30%"
+      ],
+      "operation": [
+        {
+          "id": "P6",
+          "method": "change-tăng"
+        }
+      ],
+      "library": [
+        "P6-up"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "P7",
+      "prompts": [
+        "25% của ? là 60",
+        "75% của ? là 75",
+        "60% của ? là 348"
+      ],
+      "operation": [
+        {
+          "id": "P7",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "P7"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S1",
+      "prompts": [
+        "7²",
+        "8²",
+        "11²"
+      ],
+      "operation": [
+        {
+          "id": "G_POWER_RECALL",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "S1"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S3",
+      "prompts": [
+        "2¹¹",
+        "2⁹",
+        "2¹⁰"
+      ],
+      "operation": [
+        {
+          "id": "G_POWER_RECALL",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "S3"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S5",
+      "prompts": [
+        "4³",
+        "5³",
+        "10³"
+      ],
+      "operation": [
+        {
+          "id": "G_POWER_RECALL",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "S5"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S4",
+      "prompts": [
+        "17²",
+        "14²",
+        "15²"
+      ],
+      "operation": [
+        {
+          "id": "G_SQUARE_METHOD",
+          "method": "square"
+        }
+      ],
+      "library": [
+        "SQ13-19"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S7",
+      "prompts": [
+        "26²",
+        "29²",
+        "28²"
+      ],
+      "operation": [
+        {
+          "id": "G_SQUARE_METHOD",
+          "method": "square"
+        }
+      ],
+      "library": [
+        "SQ20-29"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S9",
+      "prompts": [
+        "63²",
+        "69²",
+        "85²"
+      ],
+      "operation": [
+        {
+          "id": "S9",
+          "method": "square"
+        }
+      ],
+      "library": [
+        "S9-square"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S2",
+      "prompts": [
+        "√64",
+        "√144",
+        "√100"
+      ],
+      "operation": [
+        {
+          "id": "G_ROOT_RECALL",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "ROOT6-12"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S6",
+      "prompts": [
+        "√289",
+        "√256",
+        "√169"
+      ],
+      "operation": [
+        {
+          "id": "G_ROOT_RECALL",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "ROOT13-19"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "S8",
+      "prompts": [
+        "√784",
+        "√1156",
+        "√1024"
+      ],
+      "operation": [
+        {
+          "id": "G_ROOT_RECALL",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "ROOT26-35"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X1",
+      "prompts": [
+        "6 + ? = 14",
+        "3 + ? = 12",
+        "6 + ? = 13"
+      ],
+      "operation": [
+        {
+          "id": "X1",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "X1"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X3",
+      "prompts": [
+        "62 + ? = 123",
+        "34 + ? = 90",
+        "65 + ? = 104"
+      ],
+      "operation": [
+        {
+          "id": "X3",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "X3"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X4",
+      "prompts": [
+        "? × 6 = 84",
+        "? × 8 = 104",
+        "? × 6 = 114"
+      ],
+      "operation": [
+        {
+          "id": "X4",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "X4"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X2",
+      "prompts": [
+        "5 + 8 × 7",
+        "12 + 5 × 4",
+        "30 + 7 × 9"
+      ],
+      "operation": [
+        {
+          "id": "X2",
+          "method": "+(n,×(n,n))"
+        }
+      ],
+      "library": [
+        "X2-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X5",
+      "prompts": [
+        "(36 + 28) × 8",
+        "(39 + 28) × 7",
+        "(16 + 35) × 5"
+      ],
+      "operation": [
+        {
+          "id": "X5",
+          "method": "×(+(n,n),n)"
+        }
+      ],
+      "library": [
+        "X5-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X5a",
+      "prompts": [
+        "(39 + 26) × 9 + 39",
+        "(31 + 16) × 4 + 48",
+        "(36 + 18) × 8 + 13"
+      ],
+      "operation": [
+        {
+          "id": "X5a",
+          "method": "+(×(+(n,n),n),n)"
+        }
+      ],
+      "library": [
+        "X5a-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X6",
+      "prompts": [
+        "9 × 3 + 30 ÷ 6",
+        "3 × 4 + 40 ÷ 5",
+        "8 × 7 + 10 ÷ 2"
+      ],
+      "operation": [
+        {
+          "id": "X6",
+          "method": "+(×(n,n),÷(n,n))"
+        }
+      ],
+      "library": [
+        "X6-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X7",
+      "prompts": [
+        "37 × 23",
+        "54 × 46",
+        "47 × 33"
+      ],
+      "operation": [
+        {
+          "id": "X7",
+          "method": "main"
+        }
+      ],
+      "library": [
+        "X7"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X8",
+      "prompts": [
+        "8² − √81",
+        "10² − √169",
+        "8² − √169"
+      ],
+      "operation": [
+        {
+          "id": "X8",
+          "method": "−(power(n),root(n))"
+        }
+      ],
+      "library": [
+        "X8-square-root"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "X9",
+      "prompts": [
+        "(√169 + 7) × 9",
+        "(√64 + 15) × 10",
+        "(√81 + 9) × 16"
+      ],
+      "operation": [
+        {
+          "id": "X9",
+          "method": "×(+(root(n),n),n)"
+        }
+      ],
+      "library": [
+        "X9"
+      ],
+      "unavailable": []
+    },
+    {
+      "source": "T1",
+      "prompts": [
+        "36 × 25 + √1024",
+        "80 × 25 + √2025",
+        "60 × 25 + √2116"
+      ],
+      "operation": [
+        {
+          "id": "T1",
+          "method": "+(×(n,n),root(n))"
+        }
+      ],
+      "library": [
+        "T1-times25-root"
+      ],
+      "unavailable": []
+    }
+  ],
+  "courseRows": [
+    {
+      "expected": "C1",
+      "source": "C1",
+      "prompts": [
+        "8 + 7",
+        "6 + 3",
+        "3 + 3"
+      ],
+      "actual": [
+        "C1"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C2",
+      "source": "C2",
+      "prompts": [
+        "32 + 5",
+        "14 + 5",
+        "93 + 3"
+      ],
+      "actual": [
+        "C2"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C3",
+      "source": "C3",
+      "prompts": [
+        "16 + 7",
+        "26 + 8",
+        "66 + 9"
+      ],
+      "actual": [
+        "C3"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C4",
+      "source": "C4",
+      "prompts": [
+        "32 − 7",
+        "80 − 7",
+        "36 − 7"
+      ],
+      "actual": [
+        "C4"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C5",
+      "source": "C5",
+      "prompts": [
+        "51 + 24",
+        "24 + 21",
+        "15 + 33"
+      ],
+      "actual": [
+        "C5"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C5a",
+      "source": "C5a",
+      "prompts": [
+        "34 − 11",
+        "85 − 24",
+        "72 − 12"
+      ],
+      "actual": [
+        "C5a"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C5b",
+      "source": "C5b",
+      "prompts": [
+        "27 + 18",
+        "47 + 34",
+        "35 + 25"
+      ],
+      "actual": [
+        "C5b"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C6",
+      "source": "C6",
+      "prompts": [
+        "59 + 41",
+        "69 + 29",
+        "64 + 19"
+      ],
+      "actual": [
+        "C6"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C7",
+      "source": "C7",
+      "prompts": [
+        "85 − 66",
+        "82 − 14",
+        "23 − 18"
+      ],
+      "actual": [
+        "C7"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C8",
+      "source": "C8",
+      "prompts": [
+        "841 + 39",
+        "825 + 66",
+        "124 + 86"
+      ],
+      "actual": [
+        "C8"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C9",
+      "source": "C9",
+      "prompts": [
+        "267 − 78",
+        "250 − 31",
+        "490 − 66"
+      ],
+      "actual": [
+        "C9"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C9a",
+      "source": "C9a",
+      "prompts": [
+        "288 + 25",
+        "197 + 97",
+        "348 + 73"
+      ],
+      "actual": [
+        "C9a"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C10",
+      "source": "C10",
+      "prompts": [
+        "245 + 157",
+        "297 + 694",
+        "116 + 578"
+      ],
+      "actual": [
+        "C10"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C11",
+      "source": "C11",
+      "prompts": [
+        "830 − 612",
+        "881 − 566",
+        "825 − 786"
+      ],
+      "actual": [
+        "C11"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C12-add",
+      "source": "C12",
+      "prompts": [
+        "2346 + 889",
+        "1941 + 609",
+        "2027 + 424"
+      ],
+      "actual": [
+        "C12-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C12-chain",
+      "source": "C12",
+      "prompts": [
+        "329 + 270 − 125",
+        "266 + 296 − 433",
+        "651 + 294 − 476"
+      ],
+      "actual": [
+        "C12-chain"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C13",
+      "source": "C13",
+      "prompts": [
+        "5482 + 2749",
+        "2664 + 3217",
+        "3225 + 3056"
+      ],
+      "actual": [
+        "C13"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "C14",
+      "source": "C14",
+      "prompts": [
+        "5533 − 2474",
+        "6852 − 3546",
+        "5493 − 2885"
+      ],
+      "actual": [
+        "C14"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M1",
+      "source": "M1",
+      "prompts": [
+        "4 × 6",
+        "8 × 3",
+        "6 × 5"
+      ],
+      "actual": [
+        "M1"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M2",
+      "source": "M2",
+      "prompts": [
+        "3 × 8",
+        "4 × 8",
+        "4 × 7"
+      ],
+      "actual": [
+        "M2"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M3",
+      "source": "M3",
+      "prompts": [
+        "23 × 3",
+        "23 × 2",
+        "22 × 4"
+      ],
+      "actual": [
+        "M3"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M4",
+      "source": "M4",
+      "prompts": [
+        "34 × 11",
+        "38 × 11",
+        "79 × 11"
+      ],
+      "actual": [
+        "M4"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M4a",
+      "source": "M4a",
+      "prompts": [
+        "27 × 3",
+        "17 × 4",
+        "24 × 4"
+      ],
+      "actual": [
+        "M4a"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M5-25",
+      "source": "M5",
+      "prompts": [
+        "36 × 25",
+        "24 × 25",
+        "96 × 25"
+      ],
+      "actual": [
+        "M5-25"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M5-5",
+      "source": "M5",
+      "prompts": [
+        "246 × 5",
+        "210 × 5",
+        "142 × 5"
+      ],
+      "actual": [
+        "M5-5"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M6",
+      "source": "M6",
+      "prompts": [
+        "68 × 7",
+        "87 × 8",
+        "23 × 6"
+      ],
+      "actual": [
+        "M6"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M7",
+      "source": "M7",
+      "prompts": [
+        "12 × 19",
+        "18 × 12",
+        "12 × 15"
+      ],
+      "actual": [
+        "M7"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M8",
+      "source": "M8",
+      "prompts": [
+        "97 × 96",
+        "104 × 91",
+        "97 × 103"
+      ],
+      "actual": [
+        "M8"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M9",
+      "source": "M9",
+      "prompts": [
+        "922 × 3",
+        "742 × 5",
+        "649 × 8"
+      ],
+      "actual": [
+        "M9"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M10",
+      "source": "M10",
+      "prompts": [
+        "87 × 63",
+        "76 × 65",
+        "28 × 25"
+      ],
+      "actual": [
+        "M10"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M11",
+      "source": "M11",
+      "prompts": [
+        "78 × 67",
+        "71 × 89",
+        "87 × 95"
+      ],
+      "actual": [
+        "M11"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "M12",
+      "source": "M12",
+      "prompts": [
+        "732 × 34",
+        "750 × 45",
+        "165 × 21"
+      ],
+      "actual": [
+        "M12"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D1",
+      "source": "D1",
+      "prompts": [
+        "28 ÷ 4",
+        "12 ÷ 3",
+        "18 ÷ 2"
+      ],
+      "actual": [
+        "D1"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D2",
+      "source": "D2",
+      "prompts": [
+        "56 ÷ 8",
+        "63 ÷ 7",
+        "40 ÷ 8"
+      ],
+      "actual": [
+        "D2"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D3",
+      "source": "D3",
+      "prompts": [
+        "Dư của 47 ÷ 6",
+        "Dư của 78 ÷ 7",
+        "Dư của 91 ÷ 6"
+      ],
+      "actual": [
+        "D3"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D4",
+      "source": "D4",
+      "prompts": [
+        "112 ÷ 4",
+        "84 ÷ 4",
+        "252 ÷ 9"
+      ],
+      "actual": [
+        "D4"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D4a",
+      "source": "D4a",
+      "prompts": [
+        "276 ÷ 6",
+        "711 ÷ 9",
+        "354 ÷ 6"
+      ],
+      "actual": [
+        "D4a"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D5",
+      "source": "D5",
+      "prompts": [
+        "126 ÷ 9",
+        "395 ÷ 5",
+        "573 ÷ 3"
+      ],
+      "actual": [
+        "D5"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D6",
+      "source": "D6",
+      "prompts": [
+        "432 ÷ 18",
+        "703 ÷ 19",
+        "630 ÷ 21"
+      ],
+      "actual": [
+        "D6"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "D7",
+      "source": "D7",
+      "prompts": [
+        "1040 ÷ 26",
+        "1054 ÷ 17",
+        "3234 ÷ 49"
+      ],
+      "actual": [
+        "D7"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P1-10",
+      "source": "P1",
+      "prompts": [
+        "10% của 120",
+        "10% của 570",
+        "10% của 670"
+      ],
+      "actual": [
+        "P1-10"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P1-50",
+      "source": "P1",
+      "prompts": [
+        "50% của 86",
+        "50% của 172",
+        "50% của 242"
+      ],
+      "actual": [
+        "P1-50"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P2-25",
+      "source": "P2",
+      "prompts": [
+        "25% của 120",
+        "25% của 20",
+        "25% của 136"
+      ],
+      "actual": [
+        "P2-25"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P2-75",
+      "source": "P2",
+      "prompts": [
+        "75% của 120",
+        "75% của 328",
+        "75% của 124"
+      ],
+      "actual": [
+        "P2-75"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P2-20",
+      "source": "P2",
+      "prompts": [
+        "20% của 150",
+        "20% của 75",
+        "20% của 250"
+      ],
+      "actual": [
+        "P2-20"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P4-5",
+      "source": "P4",
+      "prompts": [
+        "5% của 240",
+        "5% của 260",
+        "5% của 400"
+      ],
+      "actual": [
+        "P4-5"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P4-15",
+      "source": "P4",
+      "prompts": [
+        "15% của 240",
+        "15% của 320",
+        "15% của 180"
+      ],
+      "actual": [
+        "P4-15"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P3",
+      "source": "P3",
+      "prompts": [
+        "3/4 của 80",
+        "2/5 của 80",
+        "3/5 của 275"
+      ],
+      "actual": [
+        "P3"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P5",
+      "source": "P5",
+      "prompts": [
+        "35% của 240",
+        "30% của 540",
+        "50% của 360"
+      ],
+      "actual": [
+        "P5"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P6-up",
+      "source": "P6",
+      "prompts": [
+        "240 tăng 15%",
+        "320 tăng 40%",
+        "260 tăng 30%"
+      ],
+      "actual": [
+        "P6-up"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P6-down",
+      "source": "P6",
+      "prompts": [
+        "240 giảm 15%",
+        "460 giảm 40%",
+        "300 giảm 30%"
+      ],
+      "actual": [
+        "P6-down"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "P7",
+      "source": "P7",
+      "prompts": [
+        "25% của ? là 60",
+        "75% của ? là 75",
+        "60% của ? là 348"
+      ],
+      "actual": [
+        "P7"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "S1",
+      "source": "S1",
+      "prompts": [
+        "7²",
+        "8²",
+        "11²"
+      ],
+      "actual": [
+        "S1"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "S3",
+      "source": "S3",
+      "prompts": [
+        "2¹¹",
+        "2⁹",
+        "2¹⁰"
+      ],
+      "actual": [
+        "S3"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "S5",
+      "source": "S5",
+      "prompts": [
+        "4³",
+        "5³",
+        "10³"
+      ],
+      "actual": [
+        "S5"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "SQ13-19",
+      "source": "S4",
+      "prompts": [
+        "17²",
+        "14²",
+        "15²"
+      ],
+      "actual": [
+        "SQ13-19"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "SQ20-29",
+      "source": "S4",
+      "prompts": [
+        "23²",
+        "21²",
+        "24²"
+      ],
+      "actual": [
+        "SQ20-29"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "SQ30-39",
+      "source": "S7",
+      "prompts": [
+        "34²",
+        "30²",
+        "31²"
+      ],
+      "actual": [
+        "SQ30-39"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "SQ40-50",
+      "source": "S7",
+      "prompts": [
+        "43²",
+        "49²",
+        "40²"
+      ],
+      "actual": [
+        "SQ40-50"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "S9-square",
+      "source": "S9",
+      "prompts": [
+        "63²",
+        "69²",
+        "85²"
+      ],
+      "actual": [
+        "S9-square"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "ROOT6-12",
+      "source": "S2",
+      "prompts": [
+        "√64",
+        "√144",
+        "√100"
+      ],
+      "actual": [
+        "ROOT6-12"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "ROOT13-19",
+      "source": "S6",
+      "prompts": [
+        "√289",
+        "√256",
+        "√169"
+      ],
+      "actual": [
+        "ROOT13-19"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "ROOT20-25",
+      "source": "S6",
+      "prompts": [
+        "√529",
+        "√400",
+        "√576"
+      ],
+      "actual": [
+        "ROOT20-25"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "ROOT26-35",
+      "source": "S8",
+      "prompts": [
+        "√784",
+        "√1156",
+        "√1024"
+      ],
+      "actual": [
+        "ROOT26-35"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "ROOT36-50",
+      "source": "S8",
+      "prompts": [
+        "√1849",
+        "√1521",
+        "√2401"
+      ],
+      "actual": [
+        "ROOT36-50"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "S9-root",
+      "source": "S9",
+      "prompts": [
+        "√3969",
+        "√5929",
+        "√8836"
+      ],
+      "actual": [
+        "S9-root"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X1",
+      "source": "X1",
+      "prompts": [
+        "6 + ? = 14",
+        "3 + ? = 12",
+        "6 + ? = 13"
+      ],
+      "actual": [
+        "X1"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X3",
+      "source": "X3",
+      "prompts": [
+        "62 + ? = 123",
+        "34 + ? = 90",
+        "65 + ? = 104"
+      ],
+      "actual": [
+        "X3"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X4",
+      "source": "X4",
+      "prompts": [
+        "? × 6 = 84",
+        "? × 8 = 104",
+        "? × 6 = 114"
+      ],
+      "actual": [
+        "X4"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X2-add",
+      "source": "X2",
+      "prompts": [
+        "5 + 8 × 7",
+        "12 + 5 × 4",
+        "30 + 7 × 9"
+      ],
+      "actual": [
+        "X2-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X2-sub",
+      "source": "X2",
+      "prompts": [
+        "80 − 5 × 8",
+        "64 − 9 × 5",
+        "73 − 7 × 5"
+      ],
+      "actual": [
+        "X2-sub"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X5-add",
+      "source": "X5",
+      "prompts": [
+        "(36 + 28) × 8",
+        "(39 + 28) × 7",
+        "(16 + 35) × 5"
+      ],
+      "actual": [
+        "X5-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X5-sub",
+      "source": "X5",
+      "prompts": [
+        "(30 − 20) × 6",
+        "(37 − 23) × 8",
+        "(24 − 14) × 4"
+      ],
+      "actual": [
+        "X5-sub"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X5a-add",
+      "source": "X5a",
+      "prompts": [
+        "(39 + 26) × 9 + 39",
+        "(31 + 16) × 4 + 48",
+        "(36 + 18) × 8 + 13"
+      ],
+      "actual": [
+        "X5a-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X5a-sub",
+      "source": "X5a",
+      "prompts": [
+        "(23 + 12) × 5 − 11",
+        "(13 + 17) × 4 − 43",
+        "(39 + 16) × 9 − 37"
+      ],
+      "actual": [
+        "X5a-sub"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X6-add",
+      "source": "X6",
+      "prompts": [
+        "9 × 3 + 30 ÷ 6",
+        "3 × 4 + 40 ÷ 5",
+        "8 × 7 + 10 ÷ 2"
+      ],
+      "actual": [
+        "X6-add"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X6-sub",
+      "source": "X6",
+      "prompts": [
+        "9 × 8 − 28 ÷ 4",
+        "6 × 7 − 15 ÷ 5",
+        "3 × 5 − 32 ÷ 4"
+      ],
+      "actual": [
+        "X6-sub"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X7",
+      "source": "X7",
+      "prompts": [
+        "37 × 23",
+        "54 × 46",
+        "47 × 33"
+      ],
+      "actual": [
+        "X7"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X8-square-root",
+      "source": "X8",
+      "prompts": [
+        "8² − √81",
+        "10² − √169",
+        "8² − √169"
+      ],
+      "actual": [
+        "X8-square-root"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X8-root-square",
+      "source": "X8",
+      "prompts": [
+        "√144 + 9² − 19",
+        "√36 + 6² − 24",
+        "√196 + 11² − 30"
+      ],
+      "actual": [
+        "X8-root-square"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "X9",
+      "source": "X9",
+      "prompts": [
+        "(√169 + 7) × 9",
+        "(√64 + 15) × 10",
+        "(√81 + 9) × 16"
+      ],
+      "actual": [
+        "X9"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "T1-times25-root",
+      "source": "T1",
+      "prompts": [
+        "36 × 25 + √1024",
+        "80 × 25 + √2025",
+        "60 × 25 + √2116"
+      ],
+      "actual": [
+        "T1-times25-root"
+      ],
+      "unavailable": []
+    },
+    {
+      "expected": "T1-square-product",
+      "source": "T1",
+      "prompts": [
+        "46² − 28 × 14",
+        "41² − 29 × 14",
+        "45² − 27 × 19"
+      ],
+      "actual": [
+        "T1-square-product"
+      ],
+      "unavailable": []
+    }
+  ]
+}

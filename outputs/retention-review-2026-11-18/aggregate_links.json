@@ -1,0 +1,69 @@
+{
+ "snapshot_vn": "2026-11-18T15:52:19.473000+07:00",
+ "before_07_13": {
+  "no_link": {
+   "n": 180,
+   "D1": 11.1,
+   "le1_game_day0": 31.7,
+   "D1_if_ge4_games": 15.9,
+   "n_ge4": 69
+  },
+  "link_direct_game": {
+   "n": 154,
+   "D1": 14.3,
+   "le1_game_day0": 33.1,
+   "D1_if_ge4_games": 23.6,
+   "n_ge4": 55
+  },
+  "invite": {
+   "n": 134,
+   "D1": 6.7,
+   "le1_game_day0": 29.1,
+   "D1_if_ge4_games": 6.5,
+   "n_ge4": 46
+  }
+ },
+ "before_07_13_by_code_n>=60": {},
+ "after_14_16": {
+  "no_link": {
+   "n": 2681,
+   "D1": 11.1,
+   "le1_game_day0": 43.2,
+   "D1_if_ge4_games": 22.5,
+   "n_ge4": 911
+  },
+  "link_direct_game": {
+   "n": 542,
+   "D1": 7.6,
+   "le1_game_day0": 57.4,
+   "D1_if_ge4_games": 23.2,
+   "n_ge4": 125
+  },
+  "invite": {
+   "n": 431,
+   "D1": 17.6,
+   "le1_game_day0": 28.3,
+   "D1_if_ge4_games": 27.7,
+   "n_ge4": 184
+  },
+  "link_menu": {
+   "n": 2,
+   "D1": 50.0,
+   "le1_game_day0": 50.0,
+   "D1_if_ge4_games": 100.0,
+   "n_ge4": 1
+  }
+ },
+ "after_14_16_by_code_n>=60": {
+  "thread211": {
+   "n": 273,
+   "dest": "sprint",
+   "D1": 5.9
+  },
+  "thread123": {
+   "n": 196,
+   "dest": "sprint",
+   "D1": 9.2
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "atVN": "2026-11-05T21:53:51.892801+07:00",
+  "head": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+  "workingTreeClean": true,
+  "suitePass": 185,
+  "suiteTotal": 185,
+  "keyboardPass": 18,
+  "keyboardTotal": 18,
+  "normalIOS32RestoredBothDevices": true,
+  "conclusion": "ĐẠT, sẵn sàng build",
+  "reason": "Huy explicitly accepted the existing invite UI for1.0.1; no source changes or additional test claims",
+  "releaseBuildCreated": false,
+  "push": false,
+  "upload": false,
+  "deploy": false,
+  "physicalConfirmed": [
+    "Pencil",
+    "sound after Home",
+    "Universal Link to actual app/local room"
+  ],
+  "report": "../QA_REPORT.md",
+  "gallery": "../SCREENS.html",
+  "acceptanceUpdatedVN": "2026-11-05T21:57:13.686648+07:00",
+  "acceptanceDecision": "../../../docs/decisions/2026-11-05-app-invite-ui-accepted.md"
+}

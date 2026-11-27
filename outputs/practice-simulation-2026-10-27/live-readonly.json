@@ -1,0 +1,33 @@
+{
+  "at": "2026-10-27T04:20:23.697Z",
+  "source": "9755d0c",
+  "checks": [
+    {
+      "check": "health",
+      "status": 200,
+      "ready": true,
+      "environment": "production"
+    },
+    {
+      "check": "exact_source_bundle",
+      "status": 200,
+      "bundle": "/_expo/static/js/web/index-58aba8c5e7f4330e4b2e5a9c32417a1e.js",
+      "sha256": "1e682fca33962691938f0a869798bbc1398be75647396bf539620f9c3503a974",
+      "equal": true
+    },
+    {
+      "check": "production_training_compact",
+      "status": 200,
+      "environment": "production",
+      "policy": "practice-library-v2",
+      "assessmentPolicy": "small-domains-20261026-v1",
+      "completionCount": 0,
+      "directions": 0,
+      "bytes": 261
+    },
+    {
+      "check": "fixture_closed",
+      "status": 404
+    }
+  ]
+}

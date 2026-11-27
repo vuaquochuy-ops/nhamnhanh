@@ -1,0 +1,35 @@
+{
+  "atVN": "2026-10-27T18:03:05.538144+07:00",
+  "checks": [
+    {
+      "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+      "status": 200,
+      "seconds": 0.285,
+      "ok": true,
+      "storageReady": true,
+      "environment": "production",
+      "versusRules": "vs6",
+      "database": {
+        "ready": true,
+        "writable": true,
+        "error": null
+      }
+    },
+    {
+      "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/api/training?hub=1&view=library-v2",
+      "status": 200,
+      "seconds": 0.846,
+      "hasLibrary": true,
+      "policyVersion": "practice-library-v2",
+      "directionCount": 0
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/api/training?hub=1&view=library-v2",
+      "status": 200,
+      "seconds": 1.579,
+      "hasLibrary": true,
+      "policyVersion": "practice-library-v2",
+      "directionCount": 0
+    }
+  ]
+}

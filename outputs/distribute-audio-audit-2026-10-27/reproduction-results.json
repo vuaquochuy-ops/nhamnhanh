@@ -1,0 +1,26 @@
+{
+  "basis": "Exact deployed modules 331/403 from index-117d7711bbc31d72ef62b7edbe94b8a8.js",
+  "scope": "VM fixtures, NOT real-device audio measurement",
+  "results": [
+    {
+      "case": "cold-load-before-first-gesture",
+      "result": "countdown SFX discarded; first gesture starts four music layers and permits subsequent SFX"
+    },
+    {
+      "case": "one-key-file-failure",
+      "result": "count works; key remains absent after re-init, mute/unmute and further gestures; only one fetch attempt"
+    },
+    {
+      "case": "one-music-layer-failure",
+      "result": "all music absent; no retry after subsequent gestures or mute/unmute; only one attempt for failing layer"
+    },
+    {
+      "case": "external-interruption-with-page-visible",
+      "result": "all output stops while settings remain ON; no automatic statechange recovery; next pointer gesture DOES recover context"
+    },
+    {
+      "case": "context-already-running-without-page-gesture",
+      "result": "SFX work but no music until another page gesture; actual playback state not recognized during initialization"
+    }
+  ]
+}

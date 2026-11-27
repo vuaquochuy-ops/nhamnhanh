@@ -1,0 +1,245 @@
+{
+ "snapshotAtVN": "09/11/2026 13:34:39",
+ "lastReceivedAtVN": "09/11/2026 13:34:37",
+ "windowStartVN": "27/10/2026 17:06:00",
+ "unit": "visitor (thiết bị/browser) trừ khi ghi khác",
+ "testIdentitiesExcluded": 27,
+ "funnel": {
+  "visitorsWithFinishSinceLive": 7774,
+  "sawEntry": 7717,
+  "opened": 1284,
+  "openedFromMenu": 914,
+  "openedFromResult": 508,
+  "selectedCourse": 701,
+  "firstInputClient": 591,
+  "submittedServer": 606,
+  "passedAnyExam": 182,
+  "playersWhoOpened": 1159,
+  "playersWhoSubmitted": 529
+ },
+ "attemptsByPhase": {
+  "learn": {
+   "started": 994,
+   "anySubmit": 939,
+   "terminal": 915,
+   "passed": 915,
+   "endedEarly": 0
+  },
+  "practice": {
+   "started": 1310,
+   "anySubmit": 1247,
+   "terminal": 1030,
+   "passed": 1030,
+   "endedEarly": 0
+  },
+  "exam": {
+   "started": 3548,
+   "anySubmit": 3372,
+   "terminal": 2954,
+   "passed": 729,
+   "endedEarly": 827
+  }
+ },
+ "ownersByIdentityType": {
+  "g:": 545,
+  "u:": 195
+ },
+ "submitKindsByPhase": {
+  "learn": {
+   "wrong": 245,
+   "step": 1378,
+   "solved": 917
+  },
+  "practice": {
+   "step": 6477,
+   "wrong": 1927,
+   "solved": 10298
+  },
+  "exam": {
+   "qualified": 35479,
+   "slow": 6721,
+   "wrong": 5365,
+   "interrupted": 107,
+   "timeout": 13,
+   "assisted": 2
+  }
+ },
+ "examLearning": {
+  "visitorCoursePairs": 852,
+  "firstExamPassRate": 0.378,
+  "failedFirstThenRetook": 380,
+  "retakeQualifiedRateFirst_median": 0.7,
+  "retakeQualifiedRateSecond_median": 0.8,
+  "retakeImprovedShare": 0.697,
+  "passedOnSecond": 0.292,
+  "passedEventually": 0.679
+ },
+ "transferSprint": {
+  "treated": {
+   "pairs": 96,
+   "visitors": 72,
+   "srcVsOwnBase_pct_median": 0.1,
+   "nextVsSrc_pct_median": -3.1,
+   "nextVsOwnBase_pct_median": -6.6,
+   "nextFasterThanBase_share": 0.625,
+   "gapMin_median": 50.0
+  },
+  "control": {
+   "pairs": 6695,
+   "visitors": 1053,
+   "srcVsOwnBase_pct_median": -3.7,
+   "nextVsSrc_pct_median": -1.3,
+   "nextVsOwnBase_pct_median": -5.2,
+   "nextFasterThanBase_share": 0.701,
+   "gapMin_median": 1.4
+  }
+ },
+ "transferSprintMatched": {
+  "treatedPairsMatched": 96,
+  "visitors": 72,
+  "treatedMinusControl_pct_median": -1.4,
+  "shareTreatedBetterThanMatched": 0.556,
+  "note": "âm = nhanh hơn nhóm đối chứng; ghép theo tier và mức ván nguồn so nền cá nhân; quan sát, không nhân quả"
+ },
+ "d1NewVisitorsByDay0Finishes": {
+  "1|notPracticed": {
+   "n": 2396,
+   "d1": 152,
+   "rate": 0.063
+  },
+  "1|practiced": {
+   "n": 51,
+   "d1": 11,
+   "rate": 0.216
+  },
+  "10+|notPracticed": {
+   "n": 706,
+   "d1": 235,
+   "rate": 0.333
+  },
+  "10+|practiced": {
+   "n": 118,
+   "d1": 60,
+   "rate": 0.508
+  },
+  "2-3|notPracticed": {
+   "n": 2145,
+   "d1": 220,
+   "rate": 0.103
+  },
+  "2-3|practiced": {
+   "n": 77,
+   "d1": 25,
+   "rate": 0.325
+  },
+  "4-9|notPracticed": {
+   "n": 1603,
+   "d1": 262,
+   "rate": 0.163
+  },
+  "4-9|practiced": {
+   "n": 111,
+   "d1": 33,
+   "rate": 0.297
+  }
+ },
+ "d1Window": "ngày đầu 27/10/2026 … 07/11/2026, D1 đủ tới hết 08/11/2026",
+ "practiceDaysPerVisitor": {
+  "1": 524,
+  "2": 61,
+  "3": 14,
+  "4+": 7
+ },
+ "practiceVisitorsTotal": 606,
+ "topExamCourses": {
+  "C1": {
+   "started": 593,
+   "terminal": 495,
+   "passed": 173
+  },
+  "C3": {
+   "started": 406,
+   "terminal": 347,
+   "passed": 51
+  },
+  "C4": {
+   "started": 351,
+   "terminal": 309,
+   "passed": 37
+  },
+  "M4": {
+   "started": 231,
+   "terminal": 171,
+   "passed": 23
+  },
+  "C2": {
+   "started": 224,
+   "terminal": 195,
+   "passed": 93
+  },
+  "X3": {
+   "started": 127,
+   "terminal": 117,
+   "passed": 6
+  },
+  "M2": {
+   "started": 125,
+   "terminal": 109,
+   "passed": 17
+  },
+  "P2-75": {
+   "started": 115,
+   "terminal": 81,
+   "passed": 1
+  },
+  "M1": {
+   "started": 113,
+   "terminal": 95,
+   "passed": 21
+  },
+  "C6": {
+   "started": 98,
+   "terminal": 90,
+   "passed": 27
+  },
+  "M4a": {
+   "started": 98,
+   "terminal": 52,
+   "passed": 5
+  },
+  "C5": {
+   "started": 86,
+   "terminal": 77,
+   "passed": 35
+  }
+ },
+ "activeMinutesPerSubmittingVisitor": {
+  "n": 591,
+  "p25": 1.6,
+  "median": 3.4,
+  "p75": 7.9,
+  "p90": 17.5
+ },
+ "openNoSelectLastEvent": {
+  "hub:exit": 549,
+  "catalog:exit": 111,
+  "loading:exit": 61,
+  "hub:background": 47,
+  "hub:cards": 39,
+  "catalog:background": 28,
+  "run:first_input": 20,
+  "hub:view": 16
+ },
+ "weekly": {
+  "w1 27/10-02/11": {
+   "players": 2759,
+   "practiceSubmitters": 203,
+   "share": 0.059
+  },
+  "w2 03/11-09/11": {
+   "players": 5220,
+   "practiceSubmitters": 410,
+   "share": 0.07
+  }
+ }
+}

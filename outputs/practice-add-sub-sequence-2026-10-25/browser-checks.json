@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": [
+    "C5",
+    "C5a",
+    "C5b"
+  ],
+  "fixture": "tests/qa/add-sub.html mounts CoursePlayer with persist=false",
+  "checks": [
+    "C5a wrong7 leaves both results uncommitted",
+    "C5a correct24 keeps full34−10=24 and highlights1",
+    "C5a finishes23",
+    "C5 finishes71 then75",
+    "C5b finishes37 then45",
+    "320x568 input fully visible for all3 after first answer",
+    "390x844 layout and stable keyboard inspected",
+    "no horizontal overflow",
+    "console errors empty"
+  ],
+  "smallViewportAfterFix": {
+    "width": 320,
+    "height": 568,
+    "answerBottom": 268.28125,
+    "workBottom": 285,
+    "dockTop": 285
+  },
+  "limit": "Scoped fixture journeys and viewport checks, not full83-course or real-device acceptance."
+}

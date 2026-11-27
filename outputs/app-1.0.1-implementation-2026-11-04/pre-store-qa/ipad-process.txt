@@ -1,0 +1,25 @@
+ERROR: An error occurred evaluating a value using the specified filter. (com.apple.dt.CoreDeviceError error -1 (0xFFFFFFFF))
+       NSLocalizedFailureReason = Can't use in/contains operator with collection file:///usr/libexec/remindd (not a collection)
+       Backtrace = (
+       	0   CoreFoundation                      0x000000018e8f17b0 __exceptionPreprocess + 176
+       	1   libobjc.A.dylib                     0x000000018a54c65c objc_exception_throw + 88
+       	2   Foundation                          0x000000018ad54a70 -[NSInPredicateOperator performPrimitiveOperationUsingObject:andObject:] + 452
+       	3   Foundation                          0x000000018ad53048 -[NSComparisonPredicate evaluateWithObject:substitutionVariables:] + 356
+       	4   CoreDeviceCLISupport                0x000000010106e2c8 -[NSPredicate(CoreDeviceAdditions) cd_evaluateWithObject:substitutionVariables:error:] + 72
+       	5   CoreDeviceCLISupport                0x0000000101169180 _swift_implicitisolationactor_to_executor_cast + 4284
+       	6   CoreDeviceCLISupport                0x00000001010cfed0 __swift_closure_destructor.49 + 27312
+       	7   CoreDeviceCLISupport                0x00000001010d2ea0 __swift_closure_destructor.8 + 260
+       	8   CoreDeviceCLISupport                0x00000001010cca08 __swift_closure_destructor.49 + 13800
+       	9   CoreDeviceCLISupport                0x00000001010ce6d0 __swift_closure_destructor.49 + 21168
+       	10  CoreDeviceCLISupport                0x00000001010d0070 __swift_closure_destructor.49 + 27728
+       	11  devicectl                           0x0000000100a27a4c __swift_memcpy0_1 + 57656
+       	12  devicectl                           0x00000001009c51e9 __swift_noop_void_return + 20197
+       	13  CoreDeviceCLISupport                0x0000000101090d2d __swift_closure_destructor.15 + 36649
+       	14  CoreDeviceCLISupport                0x00000001010911f1 __swift_closure_destructor.15 + 37869
+       	15  devicectl                           0x00000001009c54c9 __swift_noop_void_return + 20933
+       	16  devicectl                           0x0000000100bd0f59 __swift_closure_destructor.15 + 23205
+       	17  devicectl                           0x00000001009bf51d async_MainTQ4_ + 1
+       	18  devicectl                           0x00000001009bf7c9 async_MainTY6_ + 313
+       	19  libswift_Concurrency.dylib          0x000000018e780e69 _ZL22completeTaskAndReleasePN5swift12AsyncContextEPNS_10SwiftErrorE + 1
+       )
+       Name = NSInvalidArgumentException

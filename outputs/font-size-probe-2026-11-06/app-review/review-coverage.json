@@ -1,0 +1,32 @@
+{
+  "baselineSource": "ea49fae",
+  "baselineAppleVersion": "1.0",
+  "baselineAppleBuild": "21",
+  "targetSource": "e242378a9f8db6ded647ee79d58162e9b24e5027",
+  "targetVersion": "1.0.1",
+  "targetBuild": "36",
+  "scope": "All iOS player-facing and review-relevant changes; excludes Android-only, web-only browser handoffs and operator tooling",
+  "sources": [
+    "distributed-baseline.json",
+    "../../../outputs/release-1.0.1-2026-11-05/QA_REPORT.md",
+    "git diff ea49fae..e242378",
+    "../../../outputs/font-size-probe-2026-11-06/STATUS.md"
+  ],
+  "topics": [
+    "solo results, records, ties, comparisons, question detail, tier sharing",
+    "Sprint tier rankings",
+    "direct1v1 invitation, native share, room recovery, pair history,20question rules",
+    "GroupRace lobby, host/ready states, invitation controls, standings/readability",
+    "guided/operation practice, suggestions, progress, English/resume labels, iPad layout/rotation",
+    "Pencil eraser/hint, unreadable retry, stroke reset, doubletap",
+    "auth defaults/remembered login/validation/optional recovery phone/support",
+    "default-on usage analytics with optout, technical context, privacy/name/report wording",
+    "keyboard forms/multiline sheets",
+    "audio background recovery and scene/link lifecycle",
+    "fixed game text and measured question fit",
+    "fullHome rulesVI/EN",
+    "conditional67 effect with timer/input/sound/reducedmotion",
+    "result invitation limits and feedback",
+    "ExpoUpdates compatibleJS/assets next launch"
+  ]
+}

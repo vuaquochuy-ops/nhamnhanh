@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Thử viết tay</title>
+<style>
+:root{--bg:#f6f3ec;--ink:#1d2433;--mut:#6b7385;--card:#fff;--ok:#1f9d55;--bad:#d64545;--acc:#2f5bea;--line:#dcd6c8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,system-ui,sans-serif;overscroll-behavior:none}
+body{padding:12px 16px 40px;max-width:640px;margin:0 auto;-webkit-user-select:none;user-select:none}
+h1{font-size:18px;margin:4px 0 8px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;padding:8px 12px;font:inherit;color:var(--mut)}
+.seg button.on{background:var(--acc);color:#fff}
+select,button.b{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.q{font-size:44px;font-weight:700;text-align:center;margin:14px 0 8px;letter-spacing:1px}
+.pad{position:relative;background:var(--card);border:2px solid var(--line);border-radius:14px;height:clamp(260px,45vh,420px);touch-action:none}
+.pad.ok{border-color:var(--ok)}.pad.bad{border-color:var(--bad)}
+.pad canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.pad .hint{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:#c9c3b3;font-size:20px;pointer-events:none}
+.cells{display:flex;gap:10px;justify-content:center}
+.cell{position:relative;flex:1;max-width:210px;height:clamp(240px,42vh,400px);background:var(--card);border:2px solid var(--line);border-radius:12px;touch-action:none}
+.cell.act{border-color:var(--acc)}.cell.ok{border-color:var(--ok)}.cell.bad{border-color:var(--bad)}
+.cell canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.cell .r{position:absolute;right:8px;bottom:4px;font-size:22px;color:var(--mut);font-weight:600;pointer-events:none}
+.res{text-align:center;font-size:20px;min-height:30px;margin:10px 0 2px}
+.res b{font-size:28px}
+.res.ok b{color:var(--ok)}.res.bad b{color:var(--bad)}
+.mut{color:var(--mut);font-size:13px;text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:14px;font-size:14px}
+.card table{width:100%;border-collapse:collapse}.card td{padding:3px 0}.card td:last-child{text-align:right;font-weight:600}
+.btns{display:flex;gap:8px;margin-top:10px}.btns button{flex:1}
+.pri{background:var(--acc)!important;color:#fff!important;border-color:var(--acc)!important}
+</style>
+</head>
+<body>
+<h1>Thử viết tay trả lời · bản thử local</h1>
+<div class="row">
+  <div class="seg" id="mode"><button data-m="cells" class="on">Từng ô số</button><button data-m="free">Một khung</button></div>
+  <select id="len"><option value="0">Đáp án 1–4 chữ số</option><option value="1">1 chữ số</option><option value="2">2 chữ số</option><option value="3">3 chữ số</option><option value="4">4 chữ số</option></select>
+</div>
+
+<div class="q" id="q">…</div>
+<div id="area"></div>
+<div class="res" id="res"></div>
+<div class="mut" id="sub"></div>
+
+<div class="btns">
+  <button class="b" id="clear">Xóa viết lại</button>
+  <button class="b" id="skip">Bỏ qua câu</button>
+</div>
+<div class="btns" id="mism" style="display:none">
+  <button class="b" id="mine">Tôi viết sai (không tính)</button>
+  <button class="b pri" id="next">Máy đọc sai → câu tiếp</button>
+</div>
+
+<div class="card" id="stats"></div>
+<div class="btns"><button class="b" id="exp">Tải kết quả JSON</button><button class="b" id="reset">Xóa số liệu</button></div>
+<p class="mut">Nhận dạng bằng Google Handwriting (gửi nét viết qua mạng, chỉ dùng để thử). Hãy viết ĐÚNG đáp án: nếu máy đọc khác nghĩa là máy đọc sai.</p>
+
+<script>
+const API='https://inputtools.google.com/request?ime=handwriting&app=mobilesearch&cs=1&oe=UTF-8';
+const $=id=>document.getElementById(id);
+const CONF={l:'1',I:'1','|':'1',i:'1','/':'1',ı:'1','!':'1',O:'0',o:'0',D:'0',Q:'0',S:'5',s:'5',Z:'2',z:'2',B:'8',b:'6',G:'6',g:'9',q:'9',y:'9',T:'7',A:'4',h:'4',L:'4',a:'9',e:'2',t:'7',u:'4',Y:'4',J:'1'};
+const norm=c=>[...c].map(ch=>/\d/.test(ch)?ch:(CONF[ch]||'')).join('');
+let mode='cells',lenSel=0,exp='',ans='',qText='',busy=false,done=false,tQStart=0;
+let log=[];try{log=JSON.parse(localStorage.hw||'[]')}catch(e){}
+const save=()=>{try{localStorage.hw=JSON.stringify(log)}catch(e){}};
+
+/* ---------- câu hỏi ---------- */
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+function makeQ(){
+  for(let k=0;k<200;k++){
+    const t=R(0,4);let a,b,q,r;
+    if(t==0){a=R(2,99);b=R(2,99);q=`${a} + ${b}`;r=a+b}
+    else if(t==1){a=R(20,150);b=R(2,a);q=`${a} − ${b}`;r=a-b}
+    else if(t==2){a=R(2,9);b=R(2,9);q=`${a} × ${b}`;r=a*b}
+    else if(t==3){a=R(11,99);b=R(2,9);q=`${a} × ${b}`;r=a*b}
+    else {b=R(2,9);r=R(2,99);a=b*r;q=`${a} ÷ ${b}`}
+    if(!lenSel||String(r).length==lenSel)return[q,String(r)];
+  }
+  return['5 + 4','9'];
+}
+
+/* ---------- vẽ nét ---------- */
+function ink(el,{onDown,onUp}){
+  const cv=document.createElement('canvas');el.appendChild(cv);
+  const cx=cv.getContext('2d');let strokes=[],cur=null,w=0,h=0;
+  function size(){const r=el.getBoundingClientRect(),d=devicePixelRatio||1;w=r.width;h=r.height;cv.width=w*d;cv.height=h*d;cx.setTransform(d,0,0,d,0,0);redraw()}
+  function redraw(){cx.clearRect(0,0,w,h);cx.lineCap=cx.lineJoin='round';cx.lineWidth=Math.max(4,Math.min(w,h)*.045);cx.strokeStyle='#1d2433';
+    for(const s of strokes){cx.beginPath();s[0].forEach((x,i)=>i?cx.lineTo(x,s[1][i]):cx.moveTo(x,s[1][i]));if(s[0].length==1)cx.lineTo(s[0][0]+.1,s[1][0]);cx.stroke()}}
+  const pos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+  cv.addEventListener('pointerdown',e=>{e.preventDefault();try{cv.setPointerCapture(e.pointerId)}catch(_){}onDown&&onDown();const[x,y]=pos(e);cur=[[x],[y],[Math.round(performance.now())]];strokes.push(cur);redraw()});
+  cv.addEventListener('pointermove',e=>{if(!cur)return;e.preventDefault();for(const ev of(e.getCoalescedEvents?e.getCoalescedEvents():[e])){const[x,y]=pos(ev);cur[0].push(x);cur[1].push(y);cur[2].push(Math.round(performance.now()))}redraw()});
+  const up=e=>{if(!cur)return;cur=null;onUp&&onUp()};
+  cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  cv.addEventListener('contextmenu',e=>e.preventDefault());
+  addEventListener('resize',size);setTimeout(size,0);
+  return{get strokes(){return strokes},get size(){return[w,h]},clear(){strokes=[];redraw()},resize:size};
+}
+
+/* ---------- gọi nhận dạng ---------- */
+async function recog(pad){
+  const t0=performance.now(),[w,h]=pad.size;
+  const t00=pad.strokes[0][2][0];
+  const body={app_version:.4,api_level:'537.36',device:navigator.userAgent,input_type:0,options:'enable_pre_space',
+    requests:[{writing_guide:{writing_area_width:w,writing_area_height:h},pre_context:'',max_num_results:8,max_completions:0,language:'en',
+      ink:pad.strokes.map(s=>[s[0].map(Math.round),s[1].map(Math.round),s[2].map(t=>t-t00)])}]};
+  const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const j=await r.json();
+  if(j[0]!=='SUCCESS')throw new Error('API '+j[0]);
+  return{cands:j[1][0][1],ms:Math.round(performance.now()-t0)};
+}
+
+/* ---------- giao diện nhập ---------- */
+let pads=[],cellRes=[],cellRaw=[],timer=null,lastUp=0,lat=[];
+function build(keep){
+  const a=$('area');a.innerHTML='';pads=[];cellRes=[];cellRaw=[];lat=[];done=false;busy=false;
+  $('res').className='res';$('res').textContent='';$('sub').textContent='';$('mism').style.display='none';
+  if(!keep)[qText,exp]=makeQ();$('q').textContent=qText+' = ?';tQStart=performance.now();
+  if(mode=='free'){
+    const d=document.createElement('div');d.className='pad';d.innerHTML='<div class="hint">viết đáp án ở đây</div>';a.appendChild(d);
+    pads=[ink(d,{onDown(){clearTimeout(timer);d.querySelector('.hint').style.display='none'},onUp(){lastUp=performance.now();timer=setTimeout(evalFree,750)}})];pads[0].el=d;
+  }else{
+    const c=document.createElement('div');c.className='cells';a.appendChild(c);
+    for(let i=0;i<exp.length;i++){
+      const d=document.createElement('div');d.className='cell'+(i==0?' act':'');d.innerHTML='<span class="r"></span>';c.appendChild(d);
+      const p=ink(d,{onDown(){clearTimeout(timer);if(cellRes[i]!=null){cellRes[i]=null;p.clear();d.className='cell act';d.querySelector('.r').textContent=''}act(i)},onUp(){lastUp=performance.now();timer=setTimeout(()=>evalCell(i),450)}});
+      p.el=d;pads.push(p);cellRes.push(null);cellRaw.push(null);
+    }
+  }
+}
+function act(i){pads.forEach((p,k)=>p.el.classList.toggle('act',k==i&&mode=='cells'&&cellRes[k]==null))}
+
+async function evalCell(i){
+  const p=pads[i];if(!p.strokes.length||done)return;
+  try{
+    const{cands,ms}=await recog(p);lat.push(ms);
+    cellRaw[i]=cands;
+    const m=cands.map(norm).find(s=>s.length==1);
+    cellRes[i]=m??'?';p.el.classList.remove('act');p.el.querySelector('.r').textContent=cellRes[i];
+    const nxt=cellRes.findIndex(v=>v==null);if(nxt>=0)act(nxt);
+    if(nxt<0)finish(cellRes.join(''),cellRaw);
+  }catch(e){$('sub').textContent='Lỗi mạng: '+e.message}
+}
+async function evalFree(){
+  const p=pads[0];if(!p.strokes.length||done)return;
+  try{const{cands,ms}=await recog(p);lat.push(ms);const m=cands.map(norm).find(s=>s.length>0);finish(m??'?',[cands])}
+  catch(e){$('sub').textContent='Lỗi mạng: '+e.message}
+}
+
+function finish(read,raws){
+  if(done)return;done=true;
+  const ok=read===exp;
+  const top5=mode=='cells'?[...exp].every((d,i)=>(raws[i]||[]).map(norm).slice(0,5).includes(d)):(raws[0]||[]).map(norm).slice(0,5).includes(exp);
+  const total=Math.round((lastUp-tQStart)/100)/10;
+  const e={t:Date.now(),mode,q:qText,exp,read,ok,top5,cands:raws.map(c=>(c||[]).slice(0,5)),ms:lat.reduce((a,b)=>a+b,0)/(lat.length||1)|0,sec:total,ua:/iPhone|iPad/.test(navigator.userAgent)?'ios':'other',pending:true};
+  window.lastEntry=e;
+  $('res').className='res '+(ok?'ok':'bad');
+  $('res').innerHTML=`Máy đọc: <b>${read}</b> ${ok?'✓':'✗ (đúng là '+exp+')'}`;
+  $('sub').textContent=`Nhận dạng ${e.ms} ms · viết xong sau ${total}s`;
+  pads.forEach((p,i)=>{const el=p.el;el.classList.remove('act');el.classList.add(ok?'ok':'bad')});
+  if(ok){log.push(e);save();stats();setTimeout(build,900)}
+  else{$('mism').style.display='flex'}
+}
+$('next').onclick=()=>{if(window.lastEntry){log.push(window.lastEntry);save();stats()}build()};
+$('mine').onclick=()=>{build()};
+$('skip').onclick=build;
+$('clear').onclick=()=>{clearTimeout(timer);build(true)};
+
+/* ---------- thống kê ---------- */
+function stats(){
+  const f=m=>log.filter(e=>e.mode==m);
+  const line=(name,arr)=>{if(!arr.length)return`<tr><td>${name}</td><td>chưa có</td></tr>`;
+    const ok=arr.filter(e=>e.ok).length,t5=arr.filter(e=>e.top5).length,ms=Math.round(arr.reduce((a,e)=>a+e.ms,0)/arr.length);
+    return`<tr><td>${name} (${arr.length} câu)</td><td>${Math.round(100*ok/arr.length)}% đúng · top‑5 ${Math.round(100*t5/arr.length)}% · ${ms}ms</td></tr>`};
+  const bad=log.filter(e=>!e.ok).slice(-5).reverse().map(e=>`${e.exp}→${e.read}`).join(' · ')||'—';
+  $('stats').innerHTML=`<table>${line('Từng ô số',f('cells'))}${line('Một khung',f('free'))}</table><div class="mut" style="text-align:left;margin-top:6px">Đọc sai gần đây (đúng→máy đọc): ${bad}</div>`;
+}
+$('exp').onclick=()=>{const b=new Blob([JSON.stringify(log,null,1)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='viet-tay-'+Date.now()+'.json';a.click()};
+$('reset').onclick=()=>{if(confirm('Xóa hết số liệu đã thử?')){log=[];save();stats()}};
+$('mode').onclick=e=>{const m=e.target.dataset.m;if(!m)return;mode=m;[...$('mode').children].forEach(b=>b.classList.toggle('on',b.dataset.m==m));build()};
+$('len').onchange=e=>{lenSel=+e.target.value;build()};
+/* chặn cuộn/zoom khi viết */
+document.addEventListener('touchmove',e=>{if(e.target.closest('.pad,.cell'))e.preventDefault()},{passive:false});
+stats();build();
+</script>
+</body>
+</html>

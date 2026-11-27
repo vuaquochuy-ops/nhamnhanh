@@ -1,0 +1,168 @@
+{
+  "checkedAtVN": "2026-11-02 16:54:51 +07:00",
+  "authorization": "User approved read-only production mail configuration/log inspection on 2026-11-02; no writes or deploys.",
+  "scope": {
+    "projectId": "5421b64d-f4b2-4d31-b03a-1f8ddf87ea05",
+    "environmentId": "0d13a721-4d3d-4474-be69-abc11739f754",
+    "serviceId": "8ed91cc7-20d5-47a5-9285-aea52533b4b6"
+  },
+  "service": {
+    "name": "nham-nhanh-giai-doan-1",
+    "environment": "production",
+    "branch": "main",
+    "latestDeployment": {
+      "id": "8558aa80-f9da-4deb-8f20-574b07cd077a",
+      "status": "SUCCESS",
+      "createdAt": "2026-11-02T03:10:12.822Z",
+      "url": null
+    },
+    "staged": null,
+    "stagedChangesCount": 0
+  },
+  "config": {
+    "environment": {
+      "id": "0d13a721-4d3d-4474-be69-abc11739f754",
+      "name": "production"
+    },
+    "variableNames": [
+      "ACCOUNT_MAIL_FROM",
+      "ADMIN_TOKEN",
+      "NODE_OPTIONS",
+      "PORT",
+      "RAILWAY_ENVIRONMENT",
+      "RAILWAY_ENVIRONMENT_ID",
+      "RAILWAY_ENVIRONMENT_NAME",
+      "RAILWAY_PRIVATE_DOMAIN",
+      "RAILWAY_PROJECT_ID",
+      "RAILWAY_PROJECT_NAME",
+      "RAILWAY_PUBLIC_DOMAIN",
+      "RAILWAY_SERVICE_ID",
+      "RAILWAY_SERVICE_NAME",
+      "RAILWAY_SERVICE_NHAM_NHANH_GIAI_DOAN_1_URL",
+      "RAILWAY_STATIC_URL",
+      "RAILWAY_VOLUME_ID",
+      "RAILWAY_VOLUME_MOUNT_PATH",
+      "RAILWAY_VOLUME_NAME",
+      "REPORT_HEAP_MB",
+      "RESEND_API_KEY"
+    ],
+    "sealedVariableNames": [],
+    "valuesRedacted": true,
+    "mailKeyPresent": true,
+    "mailFromPresent": true,
+    "mailKeyNonempty": null,
+    "mailKeyTrimDiffers": null,
+    "fromDomain": null
+  },
+  "http": {
+    "windowStart": "2026-10-01T00:00:00+07:00",
+    "windowEnd": "2026-11-02",
+    "postCount": 33,
+    "statuses": {
+      "200": 23,
+      "503": 10
+    },
+    "failedRequests": [
+      {
+        "atVN": "2026-10-14 17:20:26 +07:00",
+        "status": 503,
+        "durationMs": 8,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-14 19:21:35 +07:00",
+        "status": 503,
+        "durationMs": 8,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-14 19:30:50 +07:00",
+        "status": 503,
+        "durationMs": 7,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-14 19:32:22 +07:00",
+        "status": 503,
+        "durationMs": 17,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-14 19:35:15 +07:00",
+        "status": 503,
+        "durationMs": 9,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-15 01:00:53 +07:00",
+        "status": 503,
+        "durationMs": 13,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-15 01:18:33 +07:00",
+        "status": 503,
+        "durationMs": 8,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-15 01:34:29 +07:00",
+        "status": 503,
+        "durationMs": 8,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-15 15:15:49 +07:00",
+        "status": 503,
+        "durationMs": 33,
+        "upstreamErrors": ""
+      },
+      {
+        "atVN": "2026-10-15 15:36:55 +07:00",
+        "status": 503,
+        "durationMs": 18,
+        "upstreamErrors": ""
+      }
+    ],
+    "firstAcceptedAfterFailureAtVN": "2026-10-15 16:50:31 +07:00",
+    "mostRecentObservedAtVN": "2026-10-31 23:10:10 +07:00",
+    "get404Count": 1
+  },
+  "runtimeSearch": {
+    "filter": "khôi phục",
+    "windowStart": "2026-10-01T00:00:00+07:00",
+    "matchingEntries": 0,
+    "sanity": {
+      "count": 6,
+      "earliest": "2026-11-02T09:50:08.213942103Z",
+      "latest": "2026-11-02T09:53:08.343478989Z"
+    },
+    "caution": "No matching retained runtime entries is not proof that no provider failure ever happened."
+  },
+  "sources": {
+    "historicalCommit": "0716531",
+    "mailReady": "Boolean(RESEND_API_KEY && ACCOUNT_MAIL_FROM)",
+    "unavailable": "requestPasswordEmail emits mail unavailable and throws503 before account lookup/provider call when mailReady is false.",
+    "clientServer": "ApiError>=500 emits forgot server; this may describe the same request as the server unavailable event.",
+    "providerFailure": "Provider call was asynchronous: failure logs failed, but the original HTTP response remains200."
+  },
+  "limits": [
+    "No secret values, source IP, User-Agent, recipient, reset URL, cookies or body retained.",
+    "Variable names are present now; historical value audit is unavailable.",
+    "200 means accepted request, not proof of provider or inbox delivery.",
+    "Resend dashboard observations earlier in this chat cover a different recent window; do not use Last15days to rule out Oct14–15 errors.",
+    "No email test to production; no production config/code/restart/deploy change."
+  ],
+  "after": {
+    "branch": "main",
+    "deployment": "8558aa80-f9da-4deb-8f20-574b07cd077a",
+    "status": "SUCCESS",
+    "staged": null,
+    "stagedChangeCount": 0,
+    "mailVariableNames": [
+      "ACCOUNT_MAIL_FROM",
+      "RESEND_API_KEY"
+    ]
+  },
+  "unchangedDuringInspection": true
+}

@@ -1,0 +1,62 @@
+(node:38425) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "variant": "commit-before-play",
+  "actualConnection": true,
+  "at": "2026-10-27T04:31:01.955Z",
+  "source": "9755d0c",
+  "scenario": "real optimistic React player hook + real production command handler + temporary SQLite",
+  "course": "M3",
+  "prompt": "21 × 3",
+  "targetMs": 3432,
+  "budgetMs": 5720,
+  "answerElapsedMs": 2300,
+  "optimistic": "qualified",
+  "confirmed": "qualified",
+  "trace": [
+    {
+      "at": 1000000,
+      "id": "1793075461950-wuu7nbt3tma",
+      "action": "OPEN"
+    },
+    {
+      "at": 1000000,
+      "id": "1793075461952-p56yy29z5p",
+      "action": "START"
+    },
+    {
+      "at": 1000000,
+      "id": "1793075461953-tgktdv7p8vc",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1000500,
+      "id": "1793075461953-6d7jpcaq0j8",
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1000750,
+      "id": "1793075461954-nobwqpr7lhc",
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1000750,
+      "id": "1793075461954-kcrvxmzqo29",
+      "action": "BEGIN"
+    },
+    {
+      "at": 1003050,
+      "id": "1793075461955-9u09rdot51j",
+      "action": "SUBMIT",
+      "result": "qualified"
+    }
+  ],
+  "sounds": [],
+  "expected": "qualified",
+  "connection": {
+    "error": "",
+    "pending": null,
+    "activeCourse": "M3"
+  }
+}

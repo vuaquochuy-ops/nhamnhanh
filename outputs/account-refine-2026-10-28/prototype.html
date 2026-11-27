@@ -1,0 +1,210 @@
+<title>Tài khoản Nhẩm Nhanh B</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Bố cục: khung iPhone bên trái (màn Tài khoản gom nhóm), bảng đổi tình huống bên phải. Một giao diện sáng như app. */
+:root{
+  --paper:#EEF2F7;--grid:#DCE4EE;--gridMajor:#C6D3E3;--ink:#1C2A4A;--inkSoft:#5B6B8C;
+  --red:#D6362F;--redSoft:#FBE3E1;--hl:#FFE45C;--hlSoft:#FFF6C7;--tick:#1E8C6E;--tickSoft:#DDF2EA;--white:#FFFFFF;--line:#C6D3E3;--edge:#1C2A4A;
+  --sprint:#439CFF;--blitz:#F04F48;--zen:#956AFF;--page:#E3E9F1;
+  --font:-apple-system,"SF Pro Text","SF Pro Display",system-ui,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--font);padding-block:24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
+button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.stage{display:flex;gap:32px;justify-content:center;align-items:flex-start;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+.phone{width:390px;max-width:100%;height:844px;border:2px solid var(--ink);border-radius:44px;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--ink)}
+.phone.short{height:667px;border-radius:28px}
+.paper{position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
+.status{height:47px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 30px;font-size:15px;font-weight:600;position:relative}
+.short .status{height:22px;font-size:12px;padding:0 18px}
+#screen{flex:1;min-height:0;position:relative;display:flex;flex-direction:column}
+.bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px;min-height:44px;position:relative}
+.bar .t{position:absolute;left:0;right:0;text-align:center;font-size:15px;font-weight:800;pointer-events:none}
+.link{min-height:44px;padding:0 6px;font-size:14px;font-weight:600;display:flex;align-items:center;position:relative}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.pad{padding:4px 18px 24px;display:flex;flex-direction:column;gap:10px}
+.short .pad{padding:2px 14px 18px}
+h2{font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;color:var(--inkSoft);margin:8px 0 0}
+.card{background:var(--white);border:1.5px solid var(--edge);border-radius:16px;box-shadow:3px 3px 0 var(--edge)}
+.profile{display:flex;align-items:center;gap:12px;padding:14px}
+.avatar{width:52px;height:52px;border-radius:26px;background:var(--hl);border:1.5px solid var(--edge);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;flex:none}
+.profile .who{flex:1;min-width:0}
+.profile b{display:block;font-size:20px;font-weight:900;letter-spacing:-.4px}
+.profile span{font-size:13px;color:var(--inkSoft)}
+.nqchip{text-align:center;padding:6px 10px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
+.nqchip b{font-size:20px;font-weight:900;display:block;line-height:1.1}
+.nqchip span{font-size:10px;font-weight:800;letter-spacing:.5px;color:var(--inkSoft)}
+.list{background:var(--white);border:1.5px solid var(--edge);border-radius:16px;overflow:hidden}
+.li{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 14px;border-bottom:1px solid var(--line);width:100%;text-align:left}
+.li:last-child{border-bottom:0}
+.li .k{flex:1;min-width:0;font-size:15px;font-weight:600}
+.li .k small{display:block;font-size:12px;font-weight:500;color:var(--inkSoft);line-height:16px}
+.li .v{font-size:14px;color:var(--inkSoft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.li .v b{font-size:17px;color:var(--ink);font-weight:900}
+.li .chev{color:var(--inkSoft);font-size:18px}
+.li i.dot{width:10px;height:10px;border-radius:5px;background:var(--c);flex:none}
+.li.sync{background:var(--paper);min-height:44px}
+.li.sync.ok .k{color:var(--tick)}.li.sync.warn .k{color:var(--red)}
+.li.sync button{font-size:13px;font-weight:800;text-decoration:underline;min-height:36px}
+.ic{width:30px;height:30px;border-radius:9px;background:var(--paper);display:flex;align-items:center;justify-content:center;flex:none;font-size:15px}
+details.old summary{list-style:none;min-height:40px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--inkSoft);cursor:pointer}
+details.old summary::-webkit-details-marker{display:none}
+.old p{margin:0;font-size:12px;line-height:19px;color:var(--inkSoft);padding:0 4px}
+.guest{background:var(--hlSoft);padding:16px;display:flex;flex-direction:column;gap:10px}
+.guest b{font-size:19px;font-weight:900}
+.guest p{margin:0;font-size:14px;line-height:20px;color:var(--ink)}
+.btn{min-height:52px;border-radius:14px;border:1.5px solid var(--edge);box-shadow:0 3px 0 var(--edge);background:var(--hl);font-size:17px;font-weight:800;text-align:center;width:100%}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge)}
+.btn.sec{background:var(--white)}
+.btn.danger{background:var(--red);color:var(--white)}
+.btn[disabled]{opacity:.45;cursor:default}
+.foot{display:flex;justify-content:center;gap:4px;align-items:center;margin-top:10px;font-size:13px}
+.foot button{min-height:44px;padding:0 8px;font-weight:700;color:var(--inkSoft)}
+.foot button.red{color:var(--red)}
+.note{font-size:12px;line-height:18px;color:var(--inkSoft);margin:0}
+
+/* sheet */
+.overlay{position:absolute;inset:0;background:#080D1A66;display:flex;align-items:flex-end;z-index:9;animation:fade .2s}
+@keyframes fade{from{opacity:0}}
+.sheet{width:100%;max-height:90%;overflow:auto;background:var(--paper);border-top:1.5px solid var(--edge);border-radius:20px 20px 0 0;padding:12px 20px 28px;display:flex;flex-direction:column;gap:12px;animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(60px)}}
+.handle{width:36px;height:4px;border-radius:4px;background:var(--line);align-self:center}
+.sheet h3{font-size:24px;line-height:28px;font-weight:900;letter-spacing:-.8px;margin:0}
+.setting{min-height:52px;display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:600;border-bottom:1px solid var(--line);width:100%}
+.switch{width:46px;height:28px;border-radius:14px;background:var(--line);position:relative;transition:background .15s;flex:none}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:11px;background:var(--white);border:1px solid var(--edge);transition:left .15s}
+.switch.on{background:var(--tick)}.switch.on::after{left:21px}
+.layouts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.layout{border:1.5px solid var(--edge);border-radius:14px;background:var(--white);padding:10px;display:flex;flex-direction:column;gap:6px;align-items:center}
+.layout.on{background:var(--hl);box-shadow:3px 3px 0 var(--edge)}
+.layout .grid{display:grid;grid-template-columns:repeat(3,22px);gap:3px}
+.layout .grid span{height:20px;border:1px solid var(--edge);border-radius:4px;background:var(--white);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.choice{min-height:52px;display:flex;justify-content:space-between;align-items:center;padding:0 14px;border:1.5px solid var(--edge);border-radius:12px;background:var(--white);font-size:16px;font-weight:600;width:100%}
+.choice.on{background:var(--hl)}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-size:12px;font-weight:700;color:var(--inkSoft)}
+.field input{min-height:48px;border:1.5px solid var(--edge);border-radius:12px;background:var(--white);padding:0 12px;font-size:16px}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;font-size:14px;width:100%}
+.check i{width:22px;height:22px;border:1.5px solid var(--edge);border-radius:6px;background:var(--white);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900}
+.blk{display:flex;justify-content:space-between;align-items:center;min-height:48px;border-bottom:1px solid var(--line)}
+.blk button{font-size:13px;font-weight:800;border:1.5px solid var(--edge);border-radius:10px;padding:6px 10px;background:var(--white)}
+.toast{position:absolute;left:50%;bottom:40px;transform:translateX(-50%);background:var(--ink);color:var(--white);font-size:13px;font-weight:600;padding:10px 14px;border-radius:12px;z-index:10;white-space:nowrap}
+
+.panel{width:360px;max-width:100%;display:flex;flex-direction:column;gap:16px}
+.panel h1{font-size:22px;line-height:26px;font-weight:900;letter-spacing:-.6px;margin:0}
+.panel p{font-size:13px;line-height:20px;color:var(--inkSoft);margin:0}
+.group{display:flex;flex-direction:column;gap:8px}
+.group > span{font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--inkSoft)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1.5px solid var(--edge);border-radius:10px;background:var(--white);padding:7px 10px;font-size:13px;font-weight:600}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.changes{background:var(--white);border:1.5px solid var(--edge);border-radius:14px;padding:14px 16px}
+.changes ul{margin:6px 0 0;padding-left:18px;font-size:13px;line-height:20px}
+.changes li+li{margin-top:4px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="stage">
+  <div class="phone" id="phone">
+    <div class="paper"></div>
+    <div class="status"><span>9:41</span><span>●●● ▮</span></div>
+    <div id="screen"></div>
+    <div id="layer"></div>
+  </div>
+
+  <aside class="panel" aria-label="Đổi tình huống">
+    <div>
+      <h1>Tài khoản · Phương án B</h1>
+      <p>Prototype tương tác, chưa phải code app. Chạm từng dòng để mở sheet. Câu chữ form, xóa tài khoản và chặn người chơi lấy từ app; tên, số liệu là ví dụ.</p>
+    </div>
+    <div class="group"><span>Người dùng</span><div class="seg" data-key="user">
+      <button data-v="huy">Đã đăng nhập</button><button data-v="guest">Khách</button></div></div>
+    <div class="group"><span>Đồng bộ</span><div class="seg" data-key="sync">
+      <button data-v="ok">Đã đồng bộ</button><button data-v="pending">2 ván chờ</button><button data-v="rejected">1 ván bị từ chối</button></div></div>
+    <div class="group"><span>Thiết bị</span><div class="seg" data-key="ipad">
+      <button data-v="no">iPhone</button><button data-v="yes">iPad (có Apple Pencil)</button></div></div>
+    <div class="group"><span>Màn hình</span><div class="seg" data-key="device">
+      <button data-v="tall">iPhone 15 · 852pt</button><button data-v="short">iPhone SE · 667pt</button></div></div>
+    <div class="changes">
+      <b>Khác bản hiện tại</b>
+      <ul>
+        <li>Thanh trên chuẩn “← Chơi” / “Tài khoản”.</li>
+        <li>Thẻ hồ sơ: avatar, tên, @username, NQ.</li>
+        <li>Thành tích theo thứ tự home có màu; trạng thái đồng bộ một dòng thay nút Đồng bộ; hồ sơ riêng/phiên bản cũ gập.</li>
+        <li>Cài đặt gom một chỗ, kể cả Âm thanh & nhạc và Apple Pencil trên iPad.</li>
+        <li>Đăng xuất · Xóa tài khoản chữ nhỏ cuối trang; xóa vẫn cần mật khẩu + xác nhận.</li>
+        <li>Khách: thẻ mời tạo tài khoản, form mở ở bước sau.</li>
+        <li>Mục Góp ý riêng (cả khách và đã đăng nhập): mở form góp ý, thay dòng “Liên hệ xin feedback”.</li>
+      </ul>
+    </div>
+  </aside>
+</div>
+
+<script>
+const S={user:'huy',sync:'ok',ipad:'no',device:'tall',sound:true,music:true,layout:'789',lang:'vi',pencil:false,blocked:['Tèo 99','minhlol']};
+const REC={huy:[['sprint','Nước Rút','49,8s',40],['blitz','Cháy Não','58',31],['zen','Leo Tháp','30',24]],guest:[['sprint','Nước Rút','52,5s',6],['blitz','Cháy Não','41',3],['zen','Leo Tháp',null,0]]};
+const C={sprint:'var(--sprint)',blitz:'var(--blitz)',zen:'var(--zen)'};
+function syncRow(){if(S.user==='guest')return `<div class="li sync"><span class="k" style="color:var(--inkSoft);font-size:13px">Kỷ lục đang giữ trên máy này</span></div>`;
+ if(S.sync==='ok')return `<div class="li sync ok"><span class="k" style="font-size:13px">✓ Thành tích được tự động lưu sau mỗi ván.</span><button data-go="temple" data-toast="Mở Ngôi đền">Ngôi đền →</button></div>`;
+ if(S.sync==='pending')return `<div class="li sync warn"><span class="k" style="font-size:13px">2 ván đang chờ đồng bộ · nhật ký giữ trên máy</span><button data-toast="Đang thử đồng bộ…">Thử lại</button></div>`;
+ return `<div class="li sync warn"><span class="k" style="font-size:13px">Cháy Não: 1 ván chưa được xếp hạng · nhật ký giữ trên máy</span><button data-act="sheet" data-s="rejected">Xem</button></div>`;}
+function settings(){return `<h2>Cài đặt</h2><div class="list">
+  <button class="li" data-act="sheet" data-s="sound"><span class="ic">♪</span><span class="k">Âm thanh & nhạc</span><span class="v">${S.sound||S.music?'Bật':'Tắt'}</span><span class="chev">›</span></button>
+  <button class="li" data-act="sheet" data-s="keys"><span class="ic">⌨</span><span class="k">Bàn phím số</span><span class="v">${S.layout}</span><span class="chev">›</span></button>
+  ${S.ipad==='yes'?`<button class="li" data-act="sheet" data-s="pencil"><span class="ic">✎</span><span class="k">Apple Pencil<small>Viết đáp án bên phải phép tính</small></span><span class="v">${S.pencil?'Bật':'Tắt'}</span><span class="chev">›</span></button>`:''}
+  <button class="li" data-act="sheet" data-s="lang"><span class="ic">文</span><span class="k">Ngôn ngữ</span><span class="v">${S.lang==='vi'?'Tiếng Việt':'English'}</span><span class="chev">›</span></button>
+  <button class="li" data-act="sheet" data-s="safety"><span class="ic">⛨</span><span class="k">Người chơi đã chặn</span><span class="v">${S.blocked.length||'Chưa có'}</span><span class="chev">›</span></button>
+ </div>`;}
+function render(){document.getElementById('phone').classList.toggle('short',S.device==='short');const g=S.user==='guest';
+ const recs=REC[g?'guest':'huy'];
+ document.getElementById('screen').innerHTML=`<div class="bar"><button class="link" data-toast="Về màn trước">← Chơi</button><span class="t">Tài khoản</span><span></span></div>
+ <div class="scroll"><div class="pad">
+  ${g?`<section class="card guest"><b>Bạn đang chơi khách</b><p>Kỷ lục đang giữ trên máy này. Tạo tài khoản để lên Ngôi đền và giữ thành tích khi đổi máy.</p><button class="btn" data-act="sheet" data-s="register">Tạo tài khoản</button><button class="btn sec" data-act="sheet" data-s="login">Đăng nhập</button></section>`
+  :`<section class="card profile"><span class="avatar">H</span><span class="who"><b>Huy</b><span>@huy</span></span><button class="nqchip" data-act="sheet" data-s="nq"><b>121</b><span>NQ ›</span></button></section>`}
+  <h2>Thành tích${g?' trên máy':''}</h2>
+  <div class="list">${recs.map(([m,n,v,p])=>`<div class="li"><i class="dot" style="--c:${C[m]}"></i><span class="k">${n}<small>${p?`${p} lượt đã lưu`:'Chưa chơi'}</small></span><span class="v">${v?`<b>${v}</b>${m==='sprint'?'':' điểm'}`:'Chưa có kỷ lục'}</span></div>`).join('')}${syncRow()}</div>
+  ${g?'':`<details class="old"><summary>Hồ sơ riêng & phiên bản cũ +</summary><p>Nước Rút · Hồ sơ riêng: 51,0s · 3 ván thách đấu / không có mạng · không xếp hạng</p><p>Leo Tháp · t3: 41 điểm · 18 ván</p><p>Cháy Não · b7: 55 điểm · 22 ván</p></details>`}
+  ${settings()}
+  <h2>Góp ý</h2><div class="list"><button class="li" data-act="sheet" data-s="feedback" style="background:var(--hl)"><span class="ic" style="background:var(--white)">🐬</span><span class="k">Cho tôi sin góp ý!<small style="color:var(--ink)">Chê hay đề xuất đều được</small></span><span class="chev" style="color:var(--ink)">›</span></button></div>
+  ${g?'':`<h2>Khôi phục</h2><div class="list">
+   <button class="li" data-act="sheet" data-s="email"><span class="ic">@</span><span class="k">Email khôi phục<small>Dùng để đăng nhập và lấy lại mật khẩu</small></span><span class="v">h***@gmail.com</span><span class="chev">›</span></button>
+   </div>
+  <div class="foot"><button data-toast="Đã đăng xuất">Đăng xuất</button><span class="note">·</span><button class="red" data-act="sheet" data-s="delete">Xóa tài khoản</button></div>`}
+ </div></div>`;
+ document.querySelectorAll('.seg[data-key]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',S[g.dataset.key]===b.dataset.v)));}
+function sheet(id){const body={
+ sound:`<h3>Quen tay, vừa tai.</h3><button class="setting" data-tog="sound">Âm thanh<span class="switch ${S.sound?'on':''}"></span></button><button class="setting" data-tog="music">Nhạc<span class="switch ${S.music?'on':''}"></span></button>`,
+ keys:`<h3>Bàn phím số</h3><p class="note">Dùng chung mọi màn chơi và luyện tập trên máy này.</p><div class="layouts">${[['789','789456123'],['123','123456789']].map(([k,o])=>`<button class="layout ${S.layout===k?'on':''}" data-layout="${k}"><span class="grid">${[...o].map(d=>`<span>${d}</span>`).join('')}<span>Xoá</span><span>0</span><span>⌫</span></span><b>${k}</b></button>`).join('')}</div>`,
+ pencil:`<h3>Apple Pencil</h3><p class="note">Chỉ iPad, chơi đơn. Viết đáp án bên phải phép tính; bàn phím vẫn dùng được trong ván.</p><button class="setting" data-tog="pencil">Viết bằng Apple Pencil<span class="switch ${S.pencil?'on':''}"></span></button>`,
+ lang:`<h3>Ngôn ngữ</h3>${[['vi','Tiếng Việt'],['en','English']].map(([k,l])=>`<button class="choice ${S.lang===k?'on':''}" data-lang="${k}">${l}${S.lang===k?'<span>✓</span>':''}</button>`).join('')}`,
+ safety:`<h3>Người chơi đã chặn</h3><p class="note">Lựa chọn chặn được lưu theo tài khoản hoặc thiết bị đang dùng. Bạn có thể bỏ chặn ở đây.</p>${S.blocked.length?S.blocked.map(n=>`<div class="blk"><span>${n}</span><button data-unblock="${n}">Bỏ chặn</button></div>`).join(''):'<p class="note">Chưa chặn người chơi nào.</p>'}`,
+ nq:`<h3>NQ · 121</h3><p class="note" style="font-size:14px;line-height:21px;color:var(--ink)">Top 18% · Hạng #41/288 trên bảng NQ · +3 so với tuần trước.</p><p class="note">NQ là chỉ số trong game từ tốc độ và độ chính xác ở ván đã xác thực. Không phải IQ.</p>`,
+ email:`<h3>Email khôi phục</h3><p class="note">Giữ đường về với kỷ lục của bạn 🧠</p><div class="field"><label for="em">Email của bạn</label><input id="em" type="email" value="huy@gmail.com"></div><p class="note">Đổi email sẽ hủy link đặt lại mật khẩu cũ.</p><button class="btn" data-close data-toast="Đã lưu email cho tài khoản của bạn!">Lưu email</button>`,
+ feedback:`<h3>Cho tôi sin góp ý!</h3><p class="note" style="font-size:14px;line-height:20px;color:var(--ink)">Bạn có góp ý gì hay muốn cải tiến gì, cho mình xin nhé.</p><div class="field"><label for="fb">Lời nhắn của bạn</label><textarea id="fb" rows="5" placeholder="Điều bạn thích, chỗ chưa ổn, hoặc tính năng bạn muốn có…" style="border:1.5px solid var(--edge);border-radius:12px;background:var(--white);padding:10px 12px;font:inherit;font-size:16px;resize:vertical"></textarea></div><button class="btn" data-close data-toast="Đã gửi góp ý. Cảm ơn bạn!">Gửi góp ý</button>`,
+ rejected:`<h3>Ván chưa được xếp hạng</h3><p class="note" style="font-size:14px;line-height:21px;color:var(--ink)">Cháy Não: Chưa được xếp hạng. Nhật ký vẫn giữ trên máy.</p>`,
+ register:`<h3>Tạo tài khoản</h3><div class="field"><label for="n">Tên hiển thị</label><input id="n" placeholder="Tên hiển thị (tối đa 16 ký tự)"></div><div class="field"><label for="e">Email khôi phục (bắt buộc)</label><input id="e" type="email" placeholder="Email của bạn"></div><div class="field"><label for="p">Mật khẩu</label><input id="p" type="password" placeholder="Mật khẩu (ít nhất 8 ký tự)"></div><div class="field"><label for="t">Số điện thoại xin góp ý (không bắt buộc)</label><input id="t" type="tel" placeholder="Số điện thoại của bạn"></div><p class="note">Ván khách đã chơi trên máy này sẽ chuyển vào tài khoản.</p><button class="btn" data-close data-toast="Prototype: đã tạo tài khoản">Tạo tài khoản</button>`,
+ login:`<h3>Đăng nhập</h3><div class="field"><label for="u">Email hoặc tên đăng nhập</label><input id="u" placeholder="Email hoặc tên đăng nhập"></div><div class="field"><label for="pw">Mật khẩu</label><input id="pw" type="password" placeholder="Mật khẩu (ít nhất 8 ký tự)"></div><button class="btn" data-close data-toast="Prototype: đã đăng nhập">Đăng nhập</button><button class="quiet" style="min-height:44px;font-weight:700;color:var(--inkSoft)" data-toast="Mở Quên mật khẩu (giữ form email và hỗ trợ thủ công hiện tại)">Quên mật khẩu?</button>`,
+ delete:`<h3>Xóa vĩnh viễn tài khoản?</h3><p class="note" style="font-size:13px;line-height:20px;color:var(--ink)">Tài khoản, email, thông tin liên hệ, kỷ lục, NQ, tiến trình Nước Rút và dữ liệu phân tích gắn với tài khoản sẽ bị xóa. Lịch sử trận của đối thủ còn kết quả nhưng ẩn danh tính của bạn. Không thể hoàn tác.</p><div class="field"><label for="dp">Mật khẩu hiện tại</label><input id="dp" type="password" placeholder="Mật khẩu hiện tại" data-del></div><button class="check" data-delcheck><i>${S.delOk?'✓':''}</i>Tôi hiểu dữ liệu sẽ bị xóa vĩnh viễn.</button><button class="btn danger" id="delbtn" disabled data-toast="Prototype: không xóa thật">Xóa vĩnh viễn</button><button class="btn sec" data-close>Giữ tài khoản</button>`}[id];
+ S.delOk=id==='delete'?false:S.delOk;
+ document.getElementById('layer').innerHTML=`<div class="overlay" data-close-bg><div class="sheet" role="dialog" aria-modal="true"><div class="handle"></div>${body.replace('<i>✓</i>','<i></i>')}${['register','login','delete','email','feedback'].includes(id)?'':'<button class="btn" data-close>Xong</button>'}</div></div>`;S.open=id;}
+function delState(){const b=document.getElementById('delbtn');if(!b)return;const pw=document.querySelector('[data-del]').value;b.disabled=!(S.delOk&&pw.length>=8);}
+let tt;function toast(t){const l=document.getElementById('layer');const d=document.createElement('div');d.className='toast';d.textContent=t;document.getElementById('phone').appendChild(d);clearTimeout(tt);tt=setTimeout(()=>d.remove(),1800);}
+document.addEventListener('input',e=>{if(e.target.matches('[data-del]'))delState();});
+document.addEventListener('click',e=>{
+ const seg=e.target.closest('.seg[data-key] button');if(seg){S[seg.parentElement.dataset.key]=seg.dataset.v;render();return;}
+ const tog=e.target.closest('[data-tog]');if(tog){S[tog.dataset.tog]=!S[tog.dataset.tog];tog.querySelector('.switch').classList.toggle('on',S[tog.dataset.tog]);render();return;}
+ const lay=e.target.closest('[data-layout]');if(lay){S.layout=lay.dataset.layout;render();sheet('keys');return;}
+ const lg=e.target.closest('[data-lang]');if(lg){S.lang=lg.dataset.lang;render();sheet('lang');return;}
+ const ub=e.target.closest('[data-unblock]');if(ub){S.blocked=S.blocked.filter(n=>n!==ub.dataset.unblock);render();sheet('safety');return;}
+ const dc=e.target.closest('[data-delcheck]');if(dc){S.delOk=!S.delOk;dc.querySelector('i').textContent=S.delOk?'✓':'';delState();return;}
+ const sh=e.target.closest('[data-act="sheet"]');if(sh){sheet(sh.dataset.s);return;}
+ const t=e.target.closest('[data-toast]');if(t&&!t.disabled){toast(t.dataset.toast);}
+ if(e.target.closest('[data-close]')||e.target.matches('[data-close-bg]')){document.getElementById('layer').innerHTML='';}
+});
+render();
+</script>

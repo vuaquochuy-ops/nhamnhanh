@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "at": "2026-10-27T03:39:20.491Z",
+  "checks": [
+    {
+      "check": "health_vs6_experiment_stopped",
+      "ok": true,
+      "stoppedAt": 1793072247895
+    },
+    {
+      "check": "modern_authenticated",
+      "rules": "vs6",
+      "arm": "legacy",
+      "ready": 0,
+      "games": 0
+    },
+    {
+      "check": "legacy_client",
+      "rules": "vs6",
+      "arm": "legacy",
+      "ready": 0,
+      "games": 0
+    },
+    {
+      "check": "anonymous_modern",
+      "rules": "vs6",
+      "arm": "legacy",
+      "ready": 0,
+      "games": 0
+    },
+    {
+      "check": "exact_web_bundle",
+      "bundle": "index-58aba8c5e7f4330e4b2e5a9c32417a1e.js",
+      "sha256": "1e682fca33962691938f0a869798bbc1398be75647396bf539620f9c3503a974"
+    }
+  ],
+  "scope": "Only synthetic guests; no ready/start/game, no player account access, credentials held in memory only."
+}

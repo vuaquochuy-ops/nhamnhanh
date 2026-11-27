@@ -1,0 +1,41 @@
+{
+  "checkedAtVN": "2026-10-25T13:16:17.495540+07:00",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/library.html?batch=2",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/App.jsx",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/App.jsx",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/BatchTwoModels.jsx",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/batch-two-models.js",
+      "status": 200,
+      "contentMatched": true
+    },
+    {
+      "path": "/src/library/visual-models.css",
+      "status": 200,
+      "contentMatched": true
+    }
+  ],
+  "limit": "HTTP and source module verification; not browser visual QA."
+}

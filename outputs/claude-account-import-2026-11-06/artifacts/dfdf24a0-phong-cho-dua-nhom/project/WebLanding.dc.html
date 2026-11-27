@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đua nhóm web · mở link mời</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+button{font:inherit;cursor:pointer;margin:0}
+input{font:inherit}
+.paper{background-color:#EEF2F7;background-image:linear-gradient(#C6D3E3 1px,transparent 1px),linear-gradient(90deg,#C6D3E3 1px,transparent 1px),linear-gradient(#DCE4EE 1px,transparent 1px),linear-gradient(90deg,#DCE4EE 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+@keyframes nnPulse{0%,100%{opacity:1}50%{opacity:.4}}
+.pulse{animation:nnPulse 1.5s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.pulse{animation:none}}
+</style>
+</helmet>
+<div class="paper" style="width: 390px; height: 844px; border: 1.5px solid #1C2A4A; border-radius: 40px; overflow: hidden; box-sizing: border-box; font-family: -apple-system, system-ui, 'Segoe UI', sans-serif; color: #1C2A4A; display: flex; flex-direction: column">
+<div style="height: 47px; flex-shrink: 0"></div>
+<div style="flex: 1; padding: 8px 24px 24px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C; margin-top: 12px">LỜI MỜI ĐUA NHÓM</div>
+<div style="font-size: 28px; line-height: 33px; font-weight: 900; letter-spacing: -0.7px">{{title}}</div>
+<div style="border: 2px solid #1C2A4A; border-radius: 18px; background: {{ticketBg}}; transform: {{ticketTilt}}; margin: 6px 0 8px">
+<div style="padding: 18px; display: flex; align-items: center; gap: 12px">
+<div style="flex: 1"><div style="font-size: 11px; font-weight: 900; letter-spacing: 1px">PHÒNG</div><div style="font-size: 38px; font-weight: 900; font-variant-numeric: tabular-nums; text-decoration: {{codeDeco}}; text-decoration-color: #D6362F">482 913</div></div>
+<sc-if value="{{ok}}" hint-placeholder-val="{{ true }}"><span style="width: 48px; height: 48px; border-radius: 24px; background: #1C2A4A; color: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; transform: rotate(-8deg)">2–8</span></sc-if>
+</div>
+<div style="border-top: 1.5px dashed #5B6B8C; padding: 14px 18px; display: flex; align-items: center; gap: 10px">
+<sc-if value="{{ok}}" hint-placeholder-val="{{ true }}">
+<span class="pulse" style="width: 10px; height: 10px; border-radius: 5px; background: #1E8C6E; flex-shrink: 0"></span>
+<span style="font-size: 14px; font-weight: 700">Hội đang chờ trong phòng · 30 câu · 3 tim</span>
+</sc-if>
+<sc-if value="{{closed}}" hint-placeholder-val="{{ false }}">
+<span style="flex: 1; font-size: 13px; line-height: 19px; color: #1C2A4A">Phòng đã đóng hoặc đã đủ 8 người. Nhắn bạn gửi link mới, hoặc tự tạo phòng rồi mời lại.</span>
+<span style="flex-shrink: 0; font-size: 18px; font-weight: 900; color: #D6362F; border: 3px solid #D6362F; padding: 3px 6px; transform: rotate(-8deg)">ĐÃ ĐÓNG</span>
+</sc-if>
+</div>
+</div>
+<label for="mname" style="font-size: 15px; font-weight: 700">Tên của bạn</label>
+<input id="mname" value="" placeholder="Để cả hội biết ai đang gáy" maxlength="16" style="min-height: 52px; border: 2px solid #1C2A4A; border-radius: 12px; padding: 0 14px; font-size: 18px; background: #FFFFFF; color: #1C2A4A">
+<div style="flex: 1"></div>
+<sc-if value="{{ok}}" hint-placeholder-val="{{ true }}">
+<button style="min-height: 54px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFE45C; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 18px; font-weight: 800">Vào phòng →</button>
+<div style="font-size: 13px; color: #5B6B8C; text-align: center">Chơi khách, không cần tài khoản</div>
+<button style="min-height: 40px; border: 0; background: transparent; color: #5B6B8C; font-size: 14px; font-weight: 600; text-decoration: underline">Không vào phòng này? Tự tạo phòng</button>
+</sc-if>
+<sc-if value="{{closed}}" hint-placeholder-val="{{ false }}">
+<button style="min-height: 54px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFE45C; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 18px; font-weight: 800">Tạo phòng mới</button>
+<button style="min-height: 48px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFFFFF; color: #1C2A4A; font-size: 16px; font-weight: 800">Nhập mã phòng khác</button>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"preset":{"editor":"enum","options":["ok","closed"],"default":"ok"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var closed = this.props.preset === 'closed';
+    return {
+      ok: !closed, closed: closed,
+      title: closed ? 'Không vào được phòng' : 'Bạn được rủ vào đua nhóm!',
+      ticketBg: closed ? '#C6D3E3' : '#FFE45C',
+      ticketTilt: closed ? 'none' : 'rotate(-1.5deg)',
+      codeDeco: closed ? 'line-through' : 'none'
+    };
+  }
+}
+</script>
+</body>
+</html>

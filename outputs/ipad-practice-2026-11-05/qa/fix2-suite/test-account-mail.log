@@ -1,0 +1,1 @@
+PASS mail reliability: bounded serialized queue, same-key/body retry, rate Retry-After, no retry on quota/config errors, 3-attempt bound, stale-link suppression, aggregate-only state/logs, recovery clears global block. Provider accepted is not inbox delivery.

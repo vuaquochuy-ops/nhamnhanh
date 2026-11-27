@@ -1,0 +1,13 @@
+bank-course-mapping {"facts":2932,"mismatches":0,"examples":[]}
+tower-inverse-library-route {"prompt":"? × 3 = 72","source":"D4","selectedOperation":"X4","libraryCourses":[{"id":"D4","title":"Chia từng phần, thương hai chữ số","modes":["zen"]}],"unavailable":[]}
+tower-inverse-wrong-course-closes-goal {"trainedCourse":"D4","master":true,"before":["X4"],"after":[]}
+guided-without-reload {"master":true,"cutoffKeys":["[\"library-83-20261026-fcfefb55\",\"sprint\",\"C6\",\"\"]"],"context":{"kind":"accuracy","source":"C6","method":"main","reason":"Synthetic case","mode":"sprint"}}
+guided-after-reload {"master":true,"cutoffKeys":[],"context":null}
+pending-guided-course {"id":"ROOT13-19","title":"Căn chính phương, căn 13–19","count":7,"qualified":7,"master":false,"cutoffs":0}
+method-vote-with-old-rules {"raw":[{"skill":"P2","mode":"accuracy","example":"75% của 160"}],"operation":[{"skill":"P2","method":"percent-25","libraryCourse":"P2-25","example":"75% của 160"}],"library":["P2-25"]}
+actual-blitz-pending-direction {"directions":[{"id":"ROOT13-19","title":"Căn chính phương, căn 13–19"}],"unavailable":[]}
+blitz-source-coverage {"sources":65,"withDirection":65,"empty":[]}
+blitz-course-coverage {"courses":83,"matched":83,"mismatches":[]}
+production-api-gate {"available":false,"status":404,"message":"Không có tính năng này."}
+(node:89292) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

@@ -1,0 +1,7 @@
+# Latest user-supplied speed contract
+The user's latest message supersedes the older audit gap for C8. It is authorization to design the new flow in this chat's Figma native design, not backend implementation or deployment.
+M comes from existing selected valid Sprint logs, no new baseline test. Eligibility >=5 independently correct in >=2 valid Sprint runs; slower than benchmark in >=2; exclude test/support/unreliable timing; no mixing seconds from other modes.
+C8 example M4.97,T3.67; locked3stages4.54,4.11,3.67; may skip easier stages in same batch. If enough correctness evidence, go directly to speed; method optional. C8 batch8,>=7 independentcorrect, mean ALL correct same complete validtimingbatch. Batch simultaneouslypractice+confirmation, no extra test. Wrong/help doesn't create debt/reset stage or forcefoundation.
+Example7/8 and4.05 creditsstages1&2,next3.67. Finaltitle Đạt mục tiêu luyện tốc độ, CTA Thử sức Nước Rút. Realgameperformance determinestransfer/progression. P2 retains12>=11; no globalquota substitution.
+Current scope extends existing shared UI components without restyling: C8 entry times + new speed screens, sharedtest14numberedHUD and16titleapprovedearlier. Unapprovedproposals5–7 deferred; originalguide/#27retained.
+Do not claim observedplayerM/Tfresh; these are user's explicit fixturevalues. Productionengine notimplemented. 8-question content distribution has not been newly specified inthismessage; do not silently declare equal2-per4types approved.

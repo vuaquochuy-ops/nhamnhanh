@@ -1,0 +1,281 @@
+{
+  "at": "2026-10-27T04:20:03.481Z",
+  "source": "9755d0c",
+  "scenario": "real optimistic React player hook + real production command handler + temporary SQLite",
+  "course": "M3",
+  "prompt": "33 × 3",
+  "targetMs": 3432,
+  "budgetMs": 5720,
+  "answerElapsedMs": 2300,
+  "optimistic": "timeout",
+  "confirmed": "timeout",
+  "trace": [
+    {
+      "at": 1000000,
+      "action": "OPEN"
+    },
+    {
+      "at": 1000000,
+      "action": "START"
+    },
+    {
+      "at": 1000000,
+      "action": "BEGIN"
+    },
+    {
+      "at": 1000500,
+      "action": "SUBMIT",
+      "result": "qualified"
+    },
+    {
+      "at": 1000750,
+      "action": "EXAM_NEXT"
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    },
+    {
+      "at": 1007970,
+      "action": "BATCH",
+      "steps": [
+        "BEGIN",
+        "TIMEOUT"
+      ],
+      "status": 409,
+      "error": "Câu chưa hết giờ."
+    }
+  ],
+  "sounds": [
+    "wrongClear"
+  ],
+  "expected": "One timeout row saved and ability to continue",
+  "failedRequests": 13,
+  "serverState": {
+    "version": "library-review-v1-20261025",
+    "courseId": "M3",
+    "view": "run",
+    "phase": "exam",
+    "index": 1,
+    "values": {},
+    "selected": null,
+    "chosen": [],
+    "input": "",
+    "error": null,
+    "hint": 0,
+    "helps": 0,
+    "mistakes": 0,
+    "expanded": false,
+    "direct": false,
+    "solved": false,
+    "rows": [],
+    "examRows": [
+      {
+        "kind": "qualified",
+        "correct": true,
+        "qualified": true,
+        "typed": "39",
+        "elapsed": 500,
+        "question": {
+          "prompt": "13 × 3",
+          "answer": 39,
+          "source": "M3",
+          "targetMs": 3432,
+          "d": 2.2,
+          "intro": "Tách một thừa số theo hàng. Nhân từng phần với thừa số còn lại rồi cộng các tích; giữ đúng giá trị chục, trăm.",
+          "nodes": [
+            {
+              "id": "n1",
+              "op": "mul",
+              "args": [
+                10,
+                3
+              ],
+              "dependsOn": [],
+              "expression": "10 × 3",
+              "value": 30,
+              "label": "Nhân phần 10",
+              "why": "Tính số lần của cùng một phần.",
+              "role": "compute",
+              "trivial": false
+            },
+            {
+              "id": "n2",
+              "op": "mul",
+              "args": [
+                3,
+                3
+              ],
+              "dependsOn": [],
+              "expression": "3 × 3",
+              "value": 9,
+              "label": "Nhân phần 3",
+              "why": "Tính số lần của cùng một phần.",
+              "role": "compute",
+              "trivial": false
+            },
+            {
+              "id": "n3",
+              "op": "add",
+              "args": [
+                "n1",
+                "n2"
+              ],
+              "dependsOn": [
+                "n1",
+                "n2"
+              ],
+              "expression": "{n1} + {n2}",
+              "value": 39,
+              "label": "Ghép các tích thành phần",
+              "why": "Gộp đúng các phần vừa tìm được.",
+              "role": "compute",
+              "trivial": false
+            }
+          ],
+          "kind": "steps",
+          "config": {},
+          "model": null,
+          "factKey": "M3:13 × 3"
+        }
+      }
+    ],
+    "result": null,
+    "active": false,
+    "paused": false,
+    "assisted": false,
+    "interrupted": false,
+    "elapsed": 0,
+    "repair": false,
+    "repairDone": false,
+    "completion": {
+      "M3": {}
+    },
+    "hasSession": true,
+    "runId": 2,
+    "micro": false,
+    "assessment": {
+      "count": 20,
+      "minQualified": 18,
+      "pending": false
+    },
+    "simulated": false,
+    "endedEarly": false
+  }
+}

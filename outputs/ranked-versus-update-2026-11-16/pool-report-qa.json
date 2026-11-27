@@ -1,0 +1,20 @@
+{
+  "unit": "deduplicated answer observations, human-versus-human rated pool matches only",
+  "cutoffVN": "2026-11-16 04:24:20",
+  "excludedTestIdentities": 0,
+  "rows": [
+    {
+      "pool": "null",
+      "skill": "C4",
+      "band": 1600,
+      "answers": 3,
+      "accuracy": 0.3333333333333333,
+      "skipRate": 0.3333333333333333,
+      "correctMs": {
+        "p10": 2000,
+        "p50": 2000,
+        "p90": 2000
+      }
+    }
+  ]
+}

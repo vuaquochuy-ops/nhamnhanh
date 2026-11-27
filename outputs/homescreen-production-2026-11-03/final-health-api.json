@@ -1,0 +1,81 @@
+{
+  "at": "2026-11-03T09:29:40.936906+00:00",
+  "checks": [
+    {
+      "url": "https://nham-nhanh-giai-doan-1-production.up.railway.app/health",
+      "status": 200,
+      "ms": 205,
+      "json": true,
+      "health": {
+        "ok": true,
+        "environment": "production",
+        "storageReady": true,
+        "towerRules": "t4",
+        "versusRules": "vs6",
+        "versusExperiment": null,
+        "versusStudy": {
+          "version": "versus-pairs-v1",
+          "phase": "stopped",
+          "started": 1792162972057,
+          "stoppedAt": 1793072247895,
+          "rules": "vs6"
+        },
+        "database": {
+          "ready": true,
+          "checkedAt": 1793698181107,
+          "writable": true,
+          "freeBytes": 2335039488,
+          "error": null,
+          "backup": {
+            "lastSuccessAt": 1793697326165,
+            "bytes": 647304654,
+            "file": "nham-backup-20261103T091310509Z.sqlite.gz"
+          },
+          "eventLoopMaxMs": 5792,
+          "heapBytes": 145246904,
+          "reports": {
+            "active": false,
+            "cachedSnapshots": 1,
+            "lastCompletedAt": 1793697936764,
+            "lastDurationMs": 197726,
+            "lastFailureAt": null,
+            "discardedJobs": 2,
+            "lastDiscardedAt": 1793697736875
+          }
+        },
+        "rooms": 3,
+        "players": 7
+      }
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/api/me",
+      "status": 200,
+      "ms": 524,
+      "json": true
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/api/sprint-mastery",
+      "status": 200,
+      "ms": 533,
+      "json": true
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/api/leaderboard?mode=blitz",
+      "status": 200,
+      "ms": 736,
+      "json": true
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/api/leaderboard?mode=zen",
+      "status": 200,
+      "ms": 830,
+      "json": true
+    },
+    {
+      "url": "https://nham-nhanh.vercel.app/api/leaderboard?mode=sprint&tier=5",
+      "status": 200,
+      "ms": 535,
+      "json": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "environment": "production",
+  "storageReady": true,
+  "towerRules": "t4",
+  "versusRules": "vs6",
+  "versusExperiment": null,
+  "versusStudy": {
+    "version": "versus-pairs-v1",
+    "phase": "stopped",
+    "started": 1792162972057,
+    "stoppedAt": 1793072247895,
+    "rules": "vs6"
+  },
+  "database": {
+    "ready": true,
+    "checkedAt": 1794596628396,
+    "writable": true,
+    "freeBytes": 13860229120,
+    "error": null,
+    "backup": {
+      "lastSuccessAt": 1794596292018,
+      "bytes": 1573112393,
+      "file": "nham-backup-20261113T185234838Z.sqlite.gz",
+      "cacheAdvice": {
+        "supported": true,
+        "files": 3,
+        "bytes": 4573802821,
+        "residentBeforeBytes": 1573113856,
+        "residentAfterBytes": 0,
+        "failures": 0,
+        "elapsedMs": 2618
+      }
+    },
+    "eventLoopMaxMs": 20569,
+    "heapBytes": 122925472,
+    "rssBytes": 214593536,
+    "externalBytes": 5415178,
+    "containerMemory": {
+      "currentBytes": 9273585664,
+      "anonymousBytes": 164384768,
+      "fileBytes": 9020334080,
+      "inactiveFileBytes": 8999227392
+    },
+    "reports": {
+      "active": false,
+      "cachedSnapshots": 1,
+      "lastCompletedAt": 1794596482684,
+      "lastDurationMs": 169637,
+      "lastFailureAt": null,
+      "discardedJobs": 0,
+      "lastDiscardedAt": null,
+      "heapMiB": 8192,
+      "lastResources": {
+        "peakRssBytes": 4766154752,
+        "heapUsedBytes": 4550986640
+      }
+    }
+  },
+  "rooms": 8,
+  "players": 0
+}

@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "examples": [
+    {
+      "case": "630÷21, choose21×30",
+      "options": [
+        {
+          "id": "trial10",
+          "factor": 10,
+          "value": 210,
+          "label": "21 × 10 = 210",
+          "valid": true
+        },
+        {
+          "id": "trial20",
+          "factor": 20,
+          "value": 420,
+          "label": "21 × 20 = 420",
+          "valid": true
+        },
+        {
+          "id": "trial30",
+          "factor": 30,
+          "value": 630,
+          "label": "21 × 30 = 630",
+          "valid": false
+        }
+      ],
+      "error": "630 không nhỏ hơn 630. Hãy chọn một phần nhỏ hơn tổng."
+    },
+    {
+      "case": "630÷21, trial10",
+      "values": {
+        "trial10": 210,
+        "trial20": 420,
+        "trial30": 630,
+        "chunk": 210,
+        "factor": 10,
+        "left": 420,
+        "tail": 20,
+        "final": 30
+      }
+    },
+    {
+      "case": "630÷21, trial20",
+      "values": {
+        "trial10": 210,
+        "trial20": 420,
+        "trial30": 630,
+        "chunk": 420,
+        "factor": 20,
+        "left": 210,
+        "tail": 10,
+        "final": 30
+      }
+    },
+    {
+      "case": "960÷20, enter960",
+      "error": "Nhập một bội dương của 20, nhỏ hơn 960."
+    },
+    {
+      "case": "960÷20, enter940",
+      "values": {
+        "chunk": 940,
+        "factor": 47,
+        "tail": 1,
+        "left": 20,
+        "final": 48
+      }
+    },
+    {
+      "case": "exam restart C6",
+      "first": "C6:81 + 29",
+      "indices": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    }
+  ],
+  "domainChecks": 2932
+}

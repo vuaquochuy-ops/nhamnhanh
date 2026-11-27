@@ -1,0 +1,90 @@
+{
+  "checked_vn": "2026-11-04 23:47:36",
+  "results": [
+    {
+      "name": "QA account login",
+      "pass": true
+    },
+    {
+      "name": "escape login carry",
+      "pass": true,
+      "freshSession": true,
+      "sourceStillValid": true,
+      "meCorrect": true,
+      "secureHttpOnlyCookie": true,
+      "noSourceSessionInBody": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "escape already signed in to same account",
+      "pass": true,
+      "noExtraSessionCookie": true,
+      "sessionPreserved": true
+    },
+    {
+      "name": "escape invalid code",
+      "pass": true,
+      "status": 410,
+      "noSessionIssued": true
+    },
+    {
+      "name": "escape guest handoff",
+      "pass": true,
+      "snapshotPreserved": true,
+      "stillGuest": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "escape revoked source fallback",
+      "pass": true,
+      "progressHttp": 200,
+      "loginSkip": "revoked"
+    },
+    {
+      "name": "homescreen login carry",
+      "pass": true,
+      "freshSession": true,
+      "sourceStillValid": true,
+      "meCorrect": true,
+      "secureHttpOnlyCookie": true,
+      "noSourceSessionInBody": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "homescreen already signed in to same account",
+      "pass": true,
+      "noExtraSessionCookie": true,
+      "sessionPreserved": true
+    },
+    {
+      "name": "homescreen signed source refresh then carry",
+      "pass": true
+    },
+    {
+      "name": "homescreen invalid code",
+      "pass": true,
+      "status": 410,
+      "noSessionIssued": true
+    },
+    {
+      "name": "homescreen guest handoff",
+      "pass": true,
+      "snapshotPreserved": true,
+      "stillGuest": true,
+      "replayStatus": 410
+    },
+    {
+      "name": "homescreen revoked source fallback",
+      "pass": true,
+      "progressHttp": 200,
+      "loginSkip": "revoked"
+    }
+  ],
+  "telemetryHttp": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "physicalIphone": "Pending"
+}

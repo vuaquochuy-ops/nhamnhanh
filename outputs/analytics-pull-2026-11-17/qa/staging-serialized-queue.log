@@ -1,0 +1,6 @@
+(node:6122) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS FIFO, aborted wait, per-source isolation and idempotent release
+[report] {"kind":"stats","reason":"failed","heapMiB":768,"elapsedMs":895}
+PASS real backup/report/export share one lane; failed report releases I/O slot
+PASS queued export timeout and shutdown do not leave stale locks or orphan workers

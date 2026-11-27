@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "sourceHead": "c34b286c26a17ad3df11def0d56fa72333647849",
+  "sourceCount": 65,
+  "units": 83,
+  "compiledTargetMappings": 26521,
+  "uniqueDestinationForEveryCompiledTarget": true,
+  "workedEquations": 394,
+  "retriesChecked": 83,
+  "stages": 244,
+  "limitations": [
+    "Độ phủ toàn bộ kho compiler hiện hành, không phải liệt kê hết mọi kết hợp toán học của generator lớn.",
+    "Số học/ánh xạ qua, chưa kiểm nghiệm hiệu quả học hoặc visualQA browser.",
+    "N/ngưỡng miền nhỏ, miền mức và nấc học đều Draft chờ Huy review.",
+    "Chưa thay game/selector/cutoff, chưa deploy."
+  ]
+}

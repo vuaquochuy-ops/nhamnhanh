@@ -1,0 +1,5 @@
+
+> test:i18n-ui
+> node localizationuitest.cjs
+
+PASS: 1256 actual screen renders in English/Vietnamese across four sizes, including names, web Home, Account, mastery, keys, question, desktop and results. Host rendering only; device layout QA still required.

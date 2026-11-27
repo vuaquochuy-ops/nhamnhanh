@@ -1,0 +1,58 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "00008110-000E504201A0401E",
+      "--timeout",
+      "15",
+      "--json-output",
+      "../../outputs/release-1.0.1-2026-11-05/qa/iphone-qa-launch-mirroring.json",
+      "com.nhamnhanh.app"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+    "launchOptions" : {
+      "activatedWhenStarted" : true,
+      "arguments" : [
+
+      ],
+      "environmentVariables" : {
+        "TERM" : "dumb"
+      },
+      "platformSpecificOptions" : {
+
+      },
+      "startStopped" : false,
+      "terminateExistingInstances" : false,
+      "user" : {
+        "active" : true
+      }
+    },
+    "process" : {
+      "auditToken" : [
+        4294967295,
+        501,
+        501,
+        501,
+        501,
+        7876,
+        0,
+        21330
+      ],
+      "executable" : "file:///private/var/containers/Bundle/Application/5A2D8DBE-4362-483A-8AA3-4696839F2488/NhamReleaseQA-device.app/NhmNhanh",
+      "processIdentifier" : 7876
+    }
+  }
+}

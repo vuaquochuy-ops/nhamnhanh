@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QA bản 39 · phương án</title>
+<style>
+:root{--ink:#1C2A4A;--soft:#5A6B88;--paper:#EEF2F7;--red:#D6362F;--hi:#FFE45C;--tick:#1F9D6B;--night:#0F2A2A;--panel:#16393A;--gold:#F4CD55;--parch:#F4EBD6;--line:#2C5455}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#F6F7F9;color:#1C2A4A}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:20px;margin:40px 0 6px;padding-top:16px;border-top:2px solid #DDE3EC}
+.sub{color:var(--soft);margin:0 0 16px}
+.cause{background:#fff;border:1px solid #DDE3EC;border-radius:12px;padding:12px 14px;margin:10px 0}
+.cause b{color:var(--red)}
+.opts{display:flex;flex-wrap:wrap;gap:20px;margin-top:12px}
+.opt{flex:1 1 300px;max-width:360px}
+.opt h3{font-size:15px;margin:0 0 6px}
+.rec{display:inline-block;background:var(--tick);color:#fff;font-size:11px;font-weight:800;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.note{font-size:13px;color:var(--soft);margin-top:8px}
+.phone{width:100%;max-width:340px;border:10px solid #111;border-radius:34px;overflow:hidden;background:var(--paper);position:relative}
+.screen{position:relative;padding:14px 14px 18px;min-height:200px}
+.grid{background-image:linear-gradient(#D9E2EE 1px,transparent 1px),linear-gradient(90deg,#D9E2EE 1px,transparent 1px);background-size:22px 22px}
+.band{background:var(--red);color:#fff;border-radius:10px;text-align:center;padding:6px 8px;font-weight:900;position:relative}
+.band small{display:block;font-weight:700;font-size:12px}
+.speed{display:flex;gap:3px;margin:10px 0 2px}.speed i{flex:1;height:6px;border-radius:3px;background:var(--red)}.speed i.off{background:#C8D3E2}
+.q{font-size:54px;font-weight:900;letter-spacing:-1px;margin:6px 0 0}
+.eq{font-size:26px;color:var(--soft);font-weight:900}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}.pad span{background:#fff;border:2px solid var(--ink);border-bottom-width:4px;border-radius:10px;text-align:center;font-weight:900;font-size:20px;padding:6px 0}
+.nguS{position:absolute;right:10px;top:-12px;background:var(--paper);border:2px solid var(--red);color:var(--red);border-radius:7px;font-weight:900;font-size:20px;padding:0 6px;transform:rotate(-6deg)}
+.nguB{position:absolute;left:50%;top:84px;transform:translateX(-50%) rotate(-4deg);font-size:54px;font-weight:900;color:var(--red);text-shadow:3px 3px 0 #fff,-2px -2px 0 #fff;letter-spacing:2px}
+.crack{position:absolute;left:28%;top:118px;width:44%;height:2px;background:var(--ink);transform:rotate(8deg);opacity:.6}
+.dim{opacity:.35}
+.strip{display:flex;align-items:center;gap:6px;height:22px}
+.badge{width:18px;height:18px;border-radius:50%;background:#F4EBD6;border:2px dashed #3F7D5A;flex:none}
+.badge.big{width:28px;height:28px;margin-top:10px}
+.strip .nm{flex:1;font-weight:700;font-size:15px}.strip .num{font-weight:900;font-size:18px}
+.track{height:4px;background:#C8D3E2;border-radius:2px;margin-top:2px;position:relative}.track b{position:absolute;left:0;top:0;bottom:0;width:20%;background:var(--ink);border-radius:2px}
+.bad{outline:2px dashed var(--red);outline-offset:2px}
+.reveal{height:420px;position:relative;color:var(--parch);text-align:center;overflow:hidden}
+.sky{position:absolute;inset:0 0 50% 0;background:linear-gradient(#6CB6E6,#DCEBF4)}
+.roof{position:absolute;left:0;right:0;top:50%;height:22px;background:#A6573C}
+.wall{position:absolute;left:0;right:0;top:calc(50% + 22px);bottom:28%;background:linear-gradient(#C9B08F,#4A3F33)}
+.grass{position:absolute;left:0;right:0;bottom:0;height:28%;background:#2C4A2F}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,9,22,.25),rgba(6,9,22,.55) 45%,rgba(6,9,22,.9) 80%)}
+.rv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.seal{width:110px;height:110px;border-radius:50%;background:#F4EBD6;border:4px dashed #3F7D5A;color:#2E6B47;display:flex;align-items:center;justify-content:center;font:900 40px Georgia,serif}
+.lbl{color:#F4CD55;font-size:11px;font-weight:800;letter-spacing:3px}
+.tn{font:700 34px Georgia,serif;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.gbtn{background:var(--hi);color:var(--ink);font-weight:900;border:2px solid #111;border-bottom-width:4px;border-radius:12px;padding:8px 40px;margin-top:8px}
+.dark{background:var(--night);color:#E9F1EA}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px}
+.card.light{background:#fff;border:2px solid var(--ink);color:var(--ink)}
+.ttl{font:700 20px Georgia,serif;color:var(--gold);display:flex;justify-content:space-between;align-items:baseline}
+.card.light .ttl{color:var(--ink)}
+.ttl span{font:14px -apple-system,sans-serif;color:#9FB6B0}
+.card.light .ttl span{color:var(--soft)}
+.chips{display:flex;gap:6px;margin:10px 0}.chips span{flex:1;text-align:center;border:1px solid var(--line);border-radius:10px;padding:6px 0;font-weight:800;font-size:13px}
+.card.light .chips span{border-color:#C8D3E2}
+.chips span.on{background:#F7D58A;color:var(--ink);border-color:#F7D58A}
+.card.light .chips span.on{background:var(--hi);border-color:var(--ink)}
+.row{display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid rgba(128,140,160,.25)}
+.row .n{width:20px;color:#8EA3A0;font-size:12px}
+.row .m{flex:1}.row .m b{font-size:17px}.row .m .ok{color:var(--tick)}.row .m small{display:block;font-size:12px;color:#9FB6B0}
+.card.light .row .m small{color:var(--soft)}
+.row .t{font-weight:800;font-size:13px}.row .t.slow{color:#E68A2E}
+.pr{border:1px solid #B49B5D;color:var(--gold);border-radius:8px;font-weight:800;font-size:12px;padding:3px 8px}
+.card.light .pr{color:var(--ink);border-color:var(--ink)}
+.s{text-decoration:line-through;color:var(--red)}
+.tier{font-size:11px;font-weight:800;padding:1px 6px;border-radius:5px;background:#EEF2F7;color:var(--soft)}
+.tier.ngu{background:#FDE4E2;color:var(--red)}
+.cells{display:flex;gap:5px;margin-top:8px}.cells i{flex:1;height:22px;border-radius:6px;background:#1E4546;font-style:normal;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.cells i.l{background:#4B3240;color:#FF9C93}.cells i.w{background:#1F4E3D;color:#7FF0C2}.cells i.xl{box-shadow:inset 0 0 0 2px #B49B5D}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:12px;overflow:hidden;font-size:14px}
+td,th{border-bottom:1px solid #E4E9F0;padding:7px 10px;text-align:left;vertical-align:top}th{background:#F0F3F8}
+code{background:#EEF2F7;border-radius:4px;padding:0 4px;font-size:13px}
+.sum{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px}
+.sum li{margin:3px 0}
+</style>
+</head>
+<body><div class="wrap">
+<h1>QA bản TestFlight 39 · nguyên nhân và phương án</h1>
+<p class="sub">17/11 · Chưa sửa gì. Mỗi mục: nguyên nhân (đã đọc code) → phương án, mục giao diện có hình mô phỏng. Huy chọn rồi mình mới làm. Mục nào cũng có trên web thì sửa chung.</p>
+
+<div class="sum"><b>Huy chọn nhanh (mình khuyên):</b>
+<ol>
+<li>NGU Leo Tháp: <b>B</b> (rơi to nhưng nằm trên vạch tốc độ, không đè phép tính)</li>
+<li>Chơi lại Học Hành: ẩn phép tính trong lúc đếm 3-2-1, không dựng lại màn (không cần chọn)</li>
+<li>Phong độ sau xếp lớp: <b>A</b> (tính cả 3 trận xếp lớp)</li>
+<li>Bỏ cuộc: hiện màn kết quả THUA của trận đó (không cần chọn)</li>
+<li>Link 1v1: <b>A</b> (bản thử nối staging cũng mở app) + đưa AASA lên production khi phát hành</li>
+<li>Tiếng Anh: sửa hết danh sách (không cần chọn)</li>
+<li>Tên trong trận Đấu hạng: căn giữa + huy hiệu nhỏ (không cần chọn)</li>
+<li>Màn xếp lớp xong: thêm lớp tối dưới chữ như mockup (không cần chọn)</li>
+<li>Xem lại câu ở chế độ thường: <b>A</b> (thẻ "Các câu đã làm" ngay trong màn kết quả)</li>
+</ol></div>
+
+<!-- 1 -->
+<h2>1. Leo Tháp: không có chữ NGU rơi xuống</h2>
+<div class="cause"><b>Nguyên nhân:</b> Leo Tháp hết giờ là trừ tim và sang câu mới ngay. Chữ NGU rơi to gắn với khung câu cũ nên bị xoá khi đổi câu; vì vậy code tắt hẳn NGU ở Leo Tháp (<code>GameScreen.tsx:225 timeoutLoss={mode==='zen'}</code>). Chỉ còn băng đỏ "NGU! HẾT GIỜ −1 ❤". Web cũng vậy.</div>
+<div class="opts">
+<div class="opt"><h3>A · NGU nhỏ, nhanh (như Học Hành)</h3>
+<div class="phone"><div class="screen grid">
+<div class="band">NGU! HẾT GIỜ −1 ❤<small>6 + 5 = 11</small><span class="nguS">NGU!</span></div>
+<div class="speed"><i></i><i></i><i></i><i class="off"></i></div>
+<div class="q">8 + 3</div><div class="eq">= __</div>
+<div class="pad"><span>7</span><span>8</span><span>9</span></div>
+</div></div>
+<p class="note">Con dấu nhỏ ở góc băng đỏ, tan sau 0,6 s. Giống hệt Học Hành. Không đè phép tính.</p></div>
+<div class="opt"><h3>B · NGU rơi to, đặt trên vạch tốc độ <span class="rec">Khuyên</span></h3>
+<div class="phone"><div class="screen grid">
+<div class="band">NGU! HẾT GIỜ −1 ❤<small>6 + 5 = 11</small></div>
+<div class="nguB">NGU!</div><div class="crack"></div>
+<div class="speed"><i></i><i></i><i></i><i class="off"></i></div>
+<div class="q" style="margin-top:34px">8 + 3</div><div class="eq">= __</div>
+<div class="pad"><span>7</span><span>8</span><span>9</span></div>
+</div></div>
+<p class="note">Chữ NGU to rơi xuống vạch tốc độ + vết nứt, rồi tan sau 0,9 s (Đua nhóm dài 1,5 s). Nằm ở lớp riêng ngoài khung câu nên đổi câu không mất. Không đè phép tính. Giữ cảm giác "ăn NGU" quen thuộc của Leo Tháp.</p></div>
+</div>
+
+<!-- 2 -->
+<h2>2. Học Hành: bấm Chơi lại vẫn hơi nháy khu phép tính</h2>
+<div class="cause"><b>Nguyên nhân:</b> bản 39 giữ màn chơi cũ dưới số 3, nhưng khi đề mới về, màn chơi được <b>dựng lại từ đầu</b> (đổi mã lượt) và phép tính đổi từ câu cũ sang câu 1 mới ngay dưới lớp số đếm (lớp này mờ 85%, vẫn nhìn xuyên được) → thấy nháy.</div>
+<div class="opts"><div class="opt"><h3>Cách sửa (không cần chọn)</h3>
+<div class="phone"><div class="screen grid" style="min-height:240px">
+<div class="dim"><div class="speed"><i class="off"></i><i class="off"></i><i class="off"></i></div><div class="q" style="color:transparent;text-shadow:none">00</div><div class="eq">= __</div></div>
+<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:120px;font-weight:900">3</div>
+</div></div>
+<p class="note">Trong lúc đếm 3-2-1 (cả lúc chờ đề mới), khu phép tính để trống, chỉ hiện khung. Dùng lại đúng màn chơi, không dựng lại. Áp dụng cả web.</p></div></div>
+
+<!-- 3 -->
+<h2>3. Đấu hạng: chơi xong 3 trận xếp lớp, Phong độ vẫn trống</h2>
+<div class="cause"><b>Nguyên nhân:</b> không phải lỗi app. Server cố ý <b>bỏ trận xếp lớp khỏi Phong độ</b> (<code>server/ranked/store.ts</code>: chỉ lấy trận sau khi đã có bậc). Nên sau 3 trận xếp lớp, 10 ô Phong độ trống, "Best No post-placement matches yet"; phải đánh thêm 1 trận mới có ô đầu tiên. Sửa ở server (dùng chung web + app).</div>
+<div class="opts">
+<div class="opt"><h3>A · Phong độ tính cả 3 trận xếp lớp <span class="rec">Khuyên</span></h3>
+<div class="phone dark"><div class="screen"><div class="card"><div class="lbl">PHONG ĐỘ</div>
+<div class="cells"><i class="w xl">T</i><i class="l xl">B</i><i class="l xl">B</i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p class="note" style="color:#9FB6B0">Viền vàng = trận xếp lớp. Tỉ lệ thắng 1/3.</p></div></div></div>
+<p class="note">Ngay sau xếp lớp đã có 3 ô. Trận xếp lớp có viền vàng để phân biệt.</p></div>
+<div class="opt"><h3>B · Giữ như cũ (chỉ trận sau xếp lớp)</h3>
+<div class="phone dark"><div class="screen"><div class="card"><div class="lbl">PHONG ĐỘ</div>
+<div class="cells"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<p class="note" style="color:#9FB6B0">Chưa có trận nào sau xếp lớp.</p></div></div></div>
+<p class="note">Đúng luật ban đầu (§9 "Phong độ bỏ trận xếp lớp"). Sửa câu "Best No post-placement…" cho dễ hiểu.</p></div>
+</div>
+
+<!-- 4 -->
+<h2>4. Bỏ cuộc thì không ra màn kết quả, về thẳng sảnh</h2>
+<div class="cause"><b>Nguyên nhân:</b> nút "Rời trận" chỉ rời phòng rồi tải lại sảnh (<code>RankedFlow.tsx</code>: <code>v.leave(); refresh()</code>), không lấy kết quả trận. Server vẫn ghi thua. Web cũng vậy (web chỉ sửa trường hợp tải lại trang).<br><b>Cách sửa:</b> trước khi rời, nhớ mã trận; rời xong mở ngay màn kết quả THUA của trận đó (lấy từ server như khi tải lại trang), có đủ điểm bị trừ, Phong độ, nút Tìm trận tiếp. Mất mạng thì về sảnh kèm dòng "Trận đã tính thua". Áp dụng web + app. Đấu 1v1 với bạn: rà thêm, nếu cũng mất kết quả thì sửa cùng.</div>
+
+<!-- 5 -->
+<h2>5. Mở link 1v1 thì vào web, không vào app</h2>
+<div class="cause"><b>Nguyên nhân (2 chỗ):</b><br>
+① Bản 39 nối staging nên link mời là <code>staging.nhamnhanh.com/vs/…</code>, nhưng app chỉ đăng ký mở link của <code>nhamnhanh.com</code> và <code>nham-nhanh.vercel.app</code>.<br>
+② Tệp AASA trên cả <code>nhamnhanh.com</code> và <code>staging.nhamnhanh.com</code> chưa có đường dẫn <code>/vs/*</code> (mình vừa kiểm tra trực tiếp). Bản sửa AASA đang nằm ở nhánh riêng, chưa lên production.</div>
+<table><tr><th>Phương án</th><th>Việc phải làm</th><th>Ghi chú</th></tr>
+<tr><td><b>A</b> <span class="rec">Khuyên</span></td><td>Thêm <code>staging.nhamnhanh.com</code> vào app (chỉ bản thử) + AASA staging có <code>/vs/*</code>. Khi phát hành: AASA production có <code>/vs/*</code>.</td><td>Đổi phần native → cần build TestFlight mới (40). Thử được link ngay trên bản staging.</td></tr>
+<tr><td><b>B</b></td><td>Chỉ sửa AASA production khi đẩy web production.</td><td>Bản thử staging vẫn mở web; chỉ thử được sau khi production lên.</td></tr></table>
+
+<!-- 6 -->
+<h2>6. Còn sót tiếng Anh</h2>
+<table><tr><th>Chỗ</th><th>Thấy</th><th>Nguyên nhân</th></tr>
+<tr><td>Sảnh, dòng điểm</td><td>"1384 pts (ước tính)"</td><td>Chữ "(ước tính)" ghép rời, không qua bộ dịch</td></tr>
+<tr><td>Phong độ</td><td>"Best No post-placement matches yet"</td><td>Ghép "Cao nhất" + câu báo trống thành một dòng</td></tr>
+<tr><td>Các câu đã làm</td><td>"Sai · 1", "Chậm · 2", "Tất cả · 25"</td><td>Nhãn ghép với số thành một chuỗi nên không khớp bộ dịch</td></tr>
+<tr><td>Thẻ điểm kết quả</td><td>"Grade 5 · promoted · provisiona…" bị cắt</td><td>Một dòng quá dài trên điện thoại; cần xuống dòng</td></tr>
+<tr><td>Màn xếp lớp xong</td><td>Toàn bộ tiếng Việt: XẾP LỚP XONG, Lớp 4, "từ giờ mỗi trận…", Tiếp tục, chữ trên huy hiệu</td><td>Bộ dịch có đủ câu nhưng màn này vẫn ra tiếng Việt; cần tái hiện để tìm đúng chỗ (nghi màn này mở trong cửa sổ riêng nên không nhận ngôn ngữ). Sẽ kiểm trên giả lập khi sửa.</td></tr>
+<tr><td>Trong trận 1v1/Đấu hạng (VI)</td><td>"Vừa", "Cấp 2/Cấp 3/Thần đồng", "Combo"</td><td>Bản tiếng Việt, đúng. Không phải lỗi.</td></tr></table>
+
+<!-- 7 -->
+<h2>7. Trong trận Đấu hạng, tên bị lẹm xuống thanh tiến độ</h2>
+<div class="cause"><b>Nguyên nhân:</b> hàng tên căn theo <b>đường chân chữ</b> (baseline). Khi chèn huy hiệu (hình tròn, không phải chữ), iOS kéo chữ xuống cho chân chữ ngang đáy huy hiệu → tên tụt khỏi hàng cao 22 px, đè lên thanh tiến độ.</div>
+<div class="opts">
+<div class="opt"><h3>Bây giờ</h3><div class="phone"><div class="screen">
+<div class="strip" style="align-items:flex-start"><span class="badge big"></span><span class="nm bad" style="margin-top:14px">ba Thủy</span><span class="num">19</span> câu</div>
+<div class="track"><b></b></div></div></div></div>
+<div class="opt"><h3>Sửa: căn giữa, huy hiệu 18 px</h3><div class="phone"><div class="screen">
+<div class="strip"><span class="badge"></span><span class="nm">ba Thủy</span><span class="num">19</span> câu</div>
+<div class="track"><b></b></div></div></div>
+<p class="note">Giống bản web vừa sửa (<code>f119a90</code>) + căn giữa hàng khi có huy hiệu.</p></div>
+</div>
+
+<!-- 8 -->
+<h2>8. Màn "Xếp lớp xong": chữ bị ăn vào nền</h2>
+<div class="cause"><b>Nguyên nhân:</b> lớp tối phủ cảnh (để chữ luôn đọc được, như mockup) viết bằng kiểu CSS chỉ chạy trên web; trên app bị bỏ qua → chữ vàng "XẾP LỚP XONG" nằm thẳng trên mái ngói/tường sáng của cảnh lớp 4 (ban ngày).</div>
+<div class="opts">
+<div class="opt"><h3>Bây giờ (app)</h3><div class="phone"><div class="reveal"><div class="sky"></div><div class="roof"></div><div class="wall"></div><div class="grass"></div>
+<div class="rv" style="justify-content:flex-start;padding-top:70px"><div class="seal">4</div><div class="lbl" style="margin-top:56px">XẾP LỚP XONG · 1 THẮNG, 2 THUA</div><div class="tn">Lớp 4</div><div style="font-size:13px">1305 điểm · từ giờ mỗi trận đều tính điểm</div><div class="gbtn">Tiếp tục</div></div></div></div></div>
+<div class="opt"><h3>Sửa: có lớp tối như mockup</h3><div class="phone"><div class="reveal"><div class="sky"></div><div class="roof"></div><div class="wall"></div><div class="grass"></div><div class="shade"></div>
+<div class="rv" style="justify-content:flex-start;padding-top:70px"><div class="seal">4</div><div class="lbl" style="margin-top:56px">XẾP LỚP XONG · 1 THẮNG, 2 THUA</div><div class="tn">Lớp 4</div><div style="font-size:13px">1305 điểm · từ giờ mỗi trận đều tính điểm</div><div class="gbtn">Tiếp tục</div></div></div></div>
+<p class="note">Vẽ lớp tối bằng thư viện hình có sẵn trong app (không đổi phần native). Áp dụng cho mọi cảnh bậc.</p></div>
+</div>
+
+<!-- 9 -->
+<h2>9. Mới: xem lại câu sai / chậm / tất cả ở Nước Rút, Cháy Não, Leo Tháp</h2>
+<div class="cause">Hiện app <b>chưa có</b> chỗ xem lại câu ở chế độ thường (nút "Xem lại bài vừa chơi" có trong code nhưng app không bật). Dữ liệu từng câu đã có sẵn trong ván (phép tính, số đã nhập, đúng/sai, thời gian, dạng câu) nên không cần server.<br>
+<b>"Chậm" là gì?</b> Đấu hạng so với lịch sử trên server. Chế độ thường đề xuất: câu <b>đúng nhưng thanh tốc độ đã về vùng NGU</b> (đúng cái người chơi vừa thấy trên màn). Mỗi dòng ghi thêm mức Thần đồng / Cấp 3 / Cấp 2 / NGU.</div>
+<div class="opts">
+<div class="opt"><h3>A · Thẻ "Các câu đã làm" trong màn kết quả <span class="rec">Khuyên</span></h3>
+<div class="phone"><div class="screen grid">
+<div class="card light"><div class="ttl">Các câu đã làm <span>20 câu</span></div>
+<div class="chips"><span class="on">Sai · 3</span><span>Chậm · 2</span><span>Tất cả · 20</span></div>
+<div class="row"><span class="n">4</span><div class="m"><b>47 × 3 = <span class="ok">141</span></b><small>Bạn nhập <span class="s">131</span> · Nhân với số 1 chữ số</small></div><span class="t">2,8s</span><span class="pr">Luyện</span></div>
+<div class="row"><span class="n">9</span><div class="m"><b>78 + 35 = <span class="ok">113</span></b><small>Bỏ qua · Cộng 2 chữ số có nhớ</small></div><span class="t">—</span><span class="pr">Luyện</span></div>
+<div class="row"><span class="n">15</span><div class="m"><b>96 − 48 = <span class="ok">48</span></b><small>Hết giờ · Trừ 2 chữ số có mượn</small></div><span class="t">5,0s</span><span class="pr">Luyện</span></div>
+<div style="border:2px solid var(--ink);border-radius:10px;text-align:center;font-weight:800;padding:7px;margin-top:8px">Luyện các dạng vừa sai và chậm</div>
+</div>
+<div class="pad" style="opacity:.25"><span>Chơi lại</span><span>·</span><span>Về Home</span></div>
+</div></div>
+<p class="note">Nằm dưới phần điểm/mục tiêu, trên nút cuối. Mở sẵn tab Sai (không sai thì mở Chậm, rồi Tất cả). Giao diện sáng theo chế độ thường, bố cục giống Đấu hạng. Bấm "Luyện" mở góc luyện tập đúng dạng.</p></div>
+<div class="opt"><h3>B · Nút "Xem lại các câu" → trang riêng</h3>
+<div class="phone"><div class="screen grid">
+<div style="border:2px solid var(--ink);border-radius:12px;background:#fff;padding:10px;font-weight:800;display:flex;justify-content:space-between"><span>Xem lại các câu</span><span style="color:var(--red)">3 sai · 2 chậm ›</span></div>
+<p class="note">Bấm mở trang riêng có cùng nội dung như A (lọc + danh sách + Luyện), nút ← về kết quả.</p>
+</div></div>
+<p class="note">Màn kết quả gọn hơn nhưng thêm một bước bấm; người chơi dễ bỏ qua.</p></div>
+</div>
+<div class="opts"><div class="opt" style="max-width:none"><h3>Dòng "Chậm" (tab Chậm)</h3>
+<div class="phone" style="max-width:340px"><div class="screen grid"><div class="card light">
+<div class="chips"><span>Sai · 3</span><span class="on">Chậm · 2</span><span>Tất cả · 20</span></div>
+<div class="row"><span class="n">7</span><div class="m"><b>64 + 21 = <span class="ok">85</span></b><small>Cộng 2 chữ số không nhớ</small></div><span class="tier ngu">NGU</span><span class="t slow">4,6s</span><span class="pr">Luyện</span></div>
+<div class="row"><span class="n">12</span><div class="m"><b>8 × 7 = <span class="ok">56</span></b><small>Bảng cửu chương</small></div><span class="tier ngu">NGU</span><span class="t slow">3,9s</span><span class="pr">Luyện</span></div>
+<p class="note">Chậm: đúng nhưng thanh tốc độ đã về vùng NGU.</p></div></div></div></div></div>
+
+<h2>Thứ tự làm sau khi Huy duyệt</h2>
+<p>Lỗi rõ (2, 4, 6, 7, 8) làm ngay · 1, 3, 9 theo lựa chọn · 5 cần build mới. Mục 3 (server) và 1, 2, 4, 6, 8 báo chat web sửa cùng. Xong gom một bản TestFlight 40.</p>
+</div></body></html>

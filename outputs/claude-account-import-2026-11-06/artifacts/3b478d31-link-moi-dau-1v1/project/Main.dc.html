@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chủ phòng chờ bạn</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+a{color:#1C2A4A}a:hover{color:#5B6B8C}
+@keyframes nnPulse{0%,100%{opacity:1}50%{opacity:.35}}
+.nn-pulse{animation:nnPulse 1.4s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.nn-pulse{animation:none}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background-color: #EEF2F7; background-image: linear-gradient(#DCE4EE 1px, transparent 1px), linear-gradient(90deg, #DCE4EE 1px, transparent 1px); background-size: 24px 24px; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #1C2A4A; display: flex; flex-direction: column">
+  <div style="flex-grow: 1; padding: 18px 20px 0; display: flex; flex-direction: column; gap: 16px">
+    <div style="display: flex; align-items: flex-end; justify-content: space-between">
+      <div style="display: flex; flex-direction: column; gap: 2px">
+        <div style="font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #5B6B8C">ĐẤU 1V1</div>
+        <div style="font-size: 32px; line-height: 36px; font-weight: 900; letter-spacing: -1px">Phòng của bạn</div>
+      </div>
+      <div style="font-size: 17px; font-weight: 800; color: #D6362F; transform: rotate(-4deg); padding-bottom: 4px">ai nhanh hơn?</div>
+    </div>
+
+    <div style="display: flex; align-items: center; gap: 8px">
+      <div style="flex: 1; min-width: 0; background: #FFFFFF; border: 2px solid #1C2A4A; border-radius: 16px; padding: 14px 10px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+        <div style="width: 52px; height: 52px; border-radius: 26px; background: #FFE45C; border: 2px solid #1C2A4A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">H</div>
+        <div style="font-size: 18px; font-weight: 800">Huy</div>
+        <div style="font-size: 12px; font-weight: 700; color: #5B6B8C; background: #EEF2F7; border-radius: 999px; padding: 3px 10px">Bạn</div>
+      </div>
+      <div style="width: 46px; height: 46px; flex-shrink: 0; border-radius: 23px; background: #1C2A4A; color: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 900; transform: rotate(-8deg)">VS</div>
+      <div style="flex: 1; min-width: 0; border: 2px dashed #5B6B8C; border-radius: 16px; padding: 14px 10px; display: flex; flex-direction: column; align-items: center; gap: 8px; background: rgba(255,255,255,0.5)">
+        <div class="nn-pulse" style="width: 52px; height: 52px; border-radius: 26px; border: 2px dashed #5B6B8C; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 900; color: #5B6B8C">?</div>
+        <div style="font-size: 18px; font-weight: 800; color: #5B6B8C">Bạn của bạn</div>
+        <div style="font-size: 12px; font-weight: 700; color: #5B6B8C">Đang chờ…</div>
+      </div>
+    </div>
+
+    <div style="background: #FFFFFF; border: 2px solid #1C2A4A; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+      <div style="padding: 16px 16px 14px; display: flex; flex-direction: column; gap: 4px">
+        <div style="font-size: 20px; font-weight: 900">Mời bạn vào đấu</div>
+        <div style="font-size: 14px; line-height: 20px; color: #5B6B8C">Bạn bấm link là vào thẳng phòng này, không cần gõ mã.</div>
+      </div>
+      <div style="border-top: 2px dashed #C6D3E3; margin: 0 12px"></div>
+      <div style="padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px">
+        <div style="display: flex; align-items: center; justify-content: space-between">
+          <div style="font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #5B6B8C">MÃ PHÒNG</div>
+          <div style="font-size: 30px; line-height: 36px; font-weight: 900; letter-spacing: 3px; background: #FFE45C; padding: 0 10px; border-radius: 6px; font-variant-numeric: tabular-nums">482 913</div>
+        </div>
+        <a href="Share-Message.dc.html" style="min-height: 54px; border-radius: 14px; background: #1C2A4A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 17px; font-weight: 800; text-decoration: none">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFE45C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg>
+          Gửi link mời
+        </a>
+        <div style="display: flex; gap: 8px">
+          <button style="flex: 1; min-height: 44px; border: 1.5px solid #C6D3E3; border-radius: 12px; background: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 700; color: #1C2A4A">Sao chép link</button>
+          <button style="flex: 1; min-height: 44px; border: 1.5px solid #C6D3E3; border-radius: 12px; background: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 700; color: #1C2A4A">Sao chép mã</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="padding: 12px 20px 18px; display: flex; flex-direction: column; gap: 2px">
+    <button style="height: 56px; border: none; border-radius: 14px; background: #1C2A4A; color: #FFFFFF; font-family: inherit; font-size: 18px; font-weight: 800">Sẵn sàng</button>
+    <a href="#" style="min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 600; color: #5B6B8C; text-decoration: none">Rời phòng</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

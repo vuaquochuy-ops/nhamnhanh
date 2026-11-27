@@ -1,0 +1,24 @@
+{
+  "timeUtc": "2026-10-26T16:33:00.583Z",
+  "base": "https://nham-nhanh-giai-doan-1-production.up.railway.app",
+  "status": 200,
+  "ok": true,
+  "environment": "production",
+  "storageReady": true,
+  "database": {
+    "ready": true,
+    "checkedAt": 1793032353097,
+    "writable": true,
+    "freeBytes": 2987548672,
+    "error": null,
+    "backup": {
+      "lastSuccessAt": 1793032305598,
+      "bytes": 174576251,
+      "file": "nham-backup-20261026T163114153Z.sqlite.gz"
+    },
+    "eventLoopMaxMs": 41607,
+    "heapBytes": 87546768
+  },
+  "towerRules": "t4",
+  "versusRules": "vs7"
+}

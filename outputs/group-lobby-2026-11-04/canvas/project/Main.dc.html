@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Phòng chờ Đua nhóm · đề xuất</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+button{font:inherit;cursor:pointer;margin:0}
+.paper{background-color:#EEF2F7;background-image:linear-gradient(#C6D3E3 1px,transparent 1px),linear-gradient(90deg,#C6D3E3 1px,transparent 1px),linear-gradient(#DCE4EE 1px,transparent 1px),linear-gradient(90deg,#DCE4EE 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+.sim:hover{background:#FFFFFF}
+@keyframes nnPulse{0%,100%{opacity:1}50%{opacity:.4}}
+@keyframes nnPop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.06);opacity:1}100%{transform:scale(1)}}
+@keyframes nnStamp{0%{transform:scale(1.8) rotate(-8deg);opacity:0}100%{transform:scale(1) rotate(-8deg);opacity:1}}
+.pulse{animation:nnPulse 1.5s ease-in-out infinite}
+.pop{animation:nnPop .38s cubic-bezier(.3,1.5,.5,1) both}
+.stamp{animation:nnStamp .28s ease-out both}
+@media (prefers-reduced-motion: reduce){.pulse,.pop,.stamp{animation:none}}
+a{color:#1C2A4A}a:hover{color:#5B6B8C}
+</style>
+</helmet>
+<div style="{{rootStyle}}">
+<sc-if value="{{showSim}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 12px; border: 1.5px dashed #5B6B8C; border-radius: 12px; margin-top: 8px">
+<div style="font-size: 12px; font-weight: 700; color: #5B6B8C">Xem nhanh case — không có trong app</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px">
+<sc-for list="{{presets}}" as="p" hint-placeholder-count="6">
+<button class="sim" onClick="{{p.go}}" style="{{p.style}}">{{p.label}}</button>
+</sc-for>
+</div>
+<div style="font-size: 12px; font-weight: 700; color: #5B6B8C; margin-top: 4px">Giả lập bạn bè</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px">
+<button class="sim" onClick="{{addFriend}}" style="min-height: 36px; border: 1px solid #C6D3E3; border-radius: 8px; background: #EEF2F7; color: #1C2A4A; font-size: 12px; font-weight: 600">+ Bạn vào</button>
+<button class="sim" onClick="{{friendsReady}}" style="min-height: 36px; border: 1px solid #C6D3E3; border-radius: 8px; background: #EEF2F7; color: #1C2A4A; font-size: 12px; font-weight: 600">Bạn bè sẵn sàng</button>
+<button class="sim" onClick="{{dropFriend}}" style="min-height: 36px; border: 1px solid #C6D3E3; border-radius: 8px; background: #EEF2F7; color: #1C2A4A; font-size: 12px; font-weight: 600">Rớt / nối mạng</button>
+</div>
+</div>
+</sc-if>
+
+<div class="paper" style="position: relative; width: 390px; height: 844px; border: 1.5px solid #1C2A4A; border-radius: 40px; overflow: hidden; display: flex; flex-direction: column; box-sizing: border-box; flex-shrink: 0">
+<div style="height: 47px; flex-shrink: 0"></div>
+<div style="display: flex; align-items: center; min-height: 44px; padding: 0 12px; flex-shrink: 0">
+<button aria-label="Rời phòng đua nhóm" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M11 6l-6 6 6 6"></path></svg>
+</button>
+<div style="flex: 1; text-align: center; font-size: 16px; font-weight: 800">Đua nhóm</div>
+<div style="min-width: 88px; display: flex; justify-content: flex-end">
+</div>
+</div>
+
+<div style="flex: 1; min-height: 0; overflow-y: auto; padding: 4px 20px 18px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px; margin-top: 4px">
+<div style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C">ĐUA NHÓM · PHÒNG 482 913</div>
+<div style="display: flex; align-items: center; gap: 8px">
+<div style="flex: 1; min-width: 0; font-size: 28px; line-height: 33px; font-weight: 900; letter-spacing: -0.7px"><sc-if value="{{justJoined}}" hint-placeholder-val="{{ false }}"><span style="color: #1E8C6E">✓ </span></sc-if>{{title}}</div>
+<span style="flex-shrink: 0; font-size: 17px; font-weight: 800; font-style: italic; color: #D6362F; transform: rotate(-5deg); display: inline-block">{{accent}}</span>
+</div>
+</div>
+
+<sc-if value="{{showInviteCard}}" hint-placeholder-val="{{ false }}">
+<div style="box-sizing: border-box; width: 100%; border: 1.5px solid #1C2A4A; border-radius: 18px; background: #FFFFFF; box-shadow: 3px 3px 0 #1C2A4A; padding: 12px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 10px; min-width: 0">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 15px; line-height: 19px; font-weight: 900">Mời thêm hội</span>
+<span style="font-size: 12px; line-height: 16px; font-weight: 700; color: #5B6B8C">{{seatsLeft}}</span>
+</div>
+<button onClick="{{copyCode}}" aria-label="Sao chép mã phòng 482 913" style="flex-shrink: 0; height: 36px; border: 0; border-radius: 8px; padding: 0 8px; background: #FFE45C; color: #1C2A4A; font-size: 18px; font-weight: 900; letter-spacing: 1px; font-variant-numeric: tabular-nums">482 913</button>
+</div>
+<div style="display: flex; align-items: center; gap: 8px; min-width: 0">
+<button onClick="{{copyLink}}" style="flex: 1; min-width: 0; height: 44px; border: 0; border-radius: 12px; padding: 0 10px; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 15px; font-weight: 800; white-space: nowrap; overflow: hidden; color: #FFFFFF; background: {{copyBg}}">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"></path><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>
+<span style="overflow: hidden; text-overflow: ellipsis">{{copyLabel}}</span>
+</button>
+<button onClick="{{share}}" aria-label="Gửi lời mời qua ứng dụng khác" style="flex-shrink: 0; width: 44px; height: 44px; border: 1.5px solid #1C2A4A; border-radius: 10px; background: #FFFFFF; color: #1C2A4A; display: flex; align-items: center; justify-content: center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"></path><path d="M7 8l5-5 5 5"></path><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"></path></svg>
+</button>
+<button onClick="{{openSheet}}" aria-label="Hiện mã QR" style="flex-shrink: 0; width: 44px; height: 44px; border: 1.5px solid #1C2A4A; border-radius: 10px; background: #FFFFFF; color: #1C2A4A; display: flex; align-items: center; justify-content: center">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6"></rect><rect x="14" y="4" width="6" height="6"></rect><rect x="4" y="14" width="6" height="6"></rect><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"></path></svg>
+</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{copyFail}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border: 1.5px dashed #D6362F; border-radius: 12px; background: #FFFFFF">
+<span style="font-size: 13px; line-height: 18px; font-weight: 800">Trình duyệt trong Zalo chặn tự sao chép</span>
+<span style="font-size: 12px; line-height: 17px; color: #5B6B8C">Nhấn giữ link bên dưới rồi chọn Sao chép:</span>
+<input readonly aria-label="Link mời vào phòng" value="nham-nhanh.vercel.app/?group=482913" style="height: 40px; border: 1.5px solid #1C2A4A; border-radius: 10px; padding: 0 10px; font-size: 14px; font-weight: 700; color: #1C2A4A; background: #FFF6CC">
+</div>
+</sc-if>
+
+<div style="position: relative">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px">
+<span style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C">HỘI TRONG PHÒNG</span>
+<span style="width: 40px; height: 40px; border-radius: 20px; background: #1C2A4A; color: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900; transform: rotate(-8deg); font-variant-numeric: tabular-nums">{{countLabel}}</span>
+</div>
+<sc-if value="{{big}}" hint-placeholder-val="{{ true }}">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<sc-for list="{{rows}}" as="m" hint-placeholder-count="2">
+<div class="pop" style="position: relative; border: 2px solid #1C2A4A; border-radius: 16px; background: {{m.cardBg}}; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 7px; min-width: 0; opacity: {{m.opacity}}">
+<div style="width: 46px; height: 46px; border-radius: 23px; border: 1.5px solid #1C2A4A; background: {{m.avatarBg}}; color: {{m.avatarFg}}; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">{{m.initial}}</div>
+<div style="max-width: 100%; font-size: 16px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{m.label}}</div>
+<span style="padding: 3px 7px; border-radius: 10px; font-size: 11px; line-height: 15px; font-weight: 800; background: {{m.tagBg}}; color: {{m.tagFg}}">{{m.status}}</span>
+<sc-if value="{{m.crown}}" hint-placeholder-val="{{ false }}">
+<span class="stamp" style="position: absolute; top: -10px; right: -6px; padding: 2px 6px; border: 2.5px solid #1E8C6E; border-radius: 6px; background: #FFFFFF; color: #146B53; font-size: 11px; font-weight: 900; letter-spacing: 0.5px">SẴN SÀNG</span>
+</sc-if>
+</div>
+</sc-for>
+<sc-for list="{{emptySlots}}" as="e" hint-placeholder-count="1">
+<button onClick="{{e.onPress}}" style="border: 2px dashed #5B6B8C; border-radius: 16px; background: transparent; padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 7px; color: #5B6B8C; min-width: 0">
+<span class="pulse" style="width: 46px; height: 46px; border-radius: 23px; border: 1.5px dashed #1C2A4A; background: #EEF2F7; color: #1C2A4A; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900">{{e.glyph}}</span>
+<span style="font-size: 15px; font-weight: 800; color: #1C2A4A">{{e.label}}</span>
+<span style="padding: 3px 7px; border-radius: 10px; background: #EEF2F7; font-size: 11px; line-height: 15px; font-weight: 700; color: #5B6B8C">{{e.sub}}</span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{compact}}" hint-placeholder-val="{{ false }}">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{rows}}" as="m" hint-placeholder-count="2">
+<div class="pop" style="display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 8px; border: 1.5px solid #1C2A4A; border-radius: 12px; background: {{m.cardBg}}; min-width: 0; opacity: {{m.opacity}}">
+<div style="position: relative; flex-shrink: 0; width: 30px; height: 30px; border-radius: 15px; border: 1.5px solid #1C2A4A; background: {{m.avatarBg}}; color: {{m.avatarFg}}; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900">{{m.initial}}<sc-if value="{{m.crown}}" hint-placeholder-val="{{ false }}"><span class="stamp" aria-hidden="true" style="position: absolute; right: -6px; bottom: -5px; width: 15px; height: 15px; border-radius: 8px; border: 1.5px solid #FFFFFF; background: #146B53; color: #FFFFFF; font-size: 9px; line-height: 15px; text-align: center; font-weight: 900; transform: none">✓</span></sc-if></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column">
+<span style="font-size: 14px; line-height: 18px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{m.label}}</span>
+<span style="font-size: 11px; line-height: 14px; font-weight: 700; color: {{m.miniFg}}">{{m.status}}</span>
+</div>
+</div>
+</sc-for>
+<sc-for list="{{emptySlots}}" as="e" hint-placeholder-count="1">
+<button onClick="{{e.onPress}}" style="display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 8px; border: 1.5px dashed #5B6B8C; border-radius: 12px; background: transparent; min-width: 0; text-align: left">
+<span class="pulse" style="flex-shrink: 0; width: 30px; height: 30px; border-radius: 15px; border: 1.5px dashed #1C2A4A; background: #EEF2F7; color: #1C2A4A; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 900">{{e.glyph}}</span>
+<span style="display: flex; flex-direction: column; min-width: 0"><span style="font-size: 14px; line-height: 18px; font-weight: 800; color: #1C2A4A">{{e.label}}</span><span style="font-size: 11px; line-height: 14px; font-weight: 700; color: #5B6B8C">{{e.sub}}</span></span>
+</button>
+</sc-for>
+</div>
+</sc-if>
+</div>
+
+<sc-if value="{{alone}}" hint-placeholder-val="{{ true }}">
+<div style="border: 2px solid #1C2A4A; border-radius: 18px; background: #FFFFFF; overflow: hidden">
+<div style="padding: 15px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 21px; font-weight: 900">Rủ hội vào nhẩm</div>
+<div style="font-size: 13px; line-height: 19px; color: #5B6B8C">Bạn bè bấm link là vào thẳng phòng này, không cần gõ mã. Chơi khách, không cần tài khoản.</div>
+</div>
+<div style="border-top: 1.5px dashed #C6D3E3; padding: 15px; display: flex; flex-direction: column; gap: 11px">
+<div style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C">MÃ PHÒNG</div>
+<div style="align-self: flex-start; font-size: 40px; line-height: 49px; font-weight: 900; letter-spacing: 2px; padding: 0 9px; background: #FFE45C; font-variant-numeric: tabular-nums">482 913</div>
+<button onClick="{{share}}" style="height: 56px; border: 0; border-radius: 14px; background: #1C2A4A; color: #EEF2F7; font-size: 18px; font-weight: 800"><span style="color: #FFE45C">↗ </span>Gửi link mời</button>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<button onClick="{{copyLink}}" style="min-height: 44px; border: 1.5px solid #1C2A4A; border-radius: 12px; background: #FFFFFF; color: #1C2A4A; font-size: 13px; font-weight: 800">{{copyShort}}</button>
+<button onClick="{{copyCode}}" style="min-height: 44px; border: 1.5px solid #1C2A4A; border-radius: 12px; background: #FFFFFF; color: #1C2A4A; font-size: 13px; font-weight: 800">Sao chép mã</button>
+<button onClick="{{openSheet}}" style="min-height: 44px; border: 1.5px solid #1C2A4A; border-radius: 12px; background: #FFFFFF; color: #1C2A4A; font-size: 13px; font-weight: 800">Hiện QR</button>
+</div>
+</div>
+</div>
+</sc-if>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center">
+<span style="padding: 4px 10px; border: 1.5px solid #1C2A4A; border-radius: 999px; background: #FFFFFF; font-size: 13px; font-weight: 800">30 câu</span>
+<span style="padding: 4px 10px; border: 1.5px solid #1C2A4A; border-radius: 999px; background: #FFFFFF; font-size: 13px; font-weight: 800">3 tim</span>
+<span style="padding: 4px 10px; border: 1.5px solid #1C2A4A; border-radius: 999px; background: #FFFFFF; font-size: 13px; font-weight: 800">Tối đa 3 phút</span>
+<button onClick="{{toggleRules}}" aria-expanded="{{rulesOpen}}" style="min-height: 32px; padding: 0 8px; border: 0; background: transparent; color: #1C2A4A; font-size: 13px; font-weight: 800; text-decoration: underline">{{rulesLabel}}</button>
+</div>
+<sc-if value="{{rulesOpen}}" hint-placeholder-val="{{ false }}">
+<div style="font-size: 14px; line-height: 21px; color: #5B6B8C">Sai / bỏ qua / chạm NGU: −1 tim. Combo 5 gửi câu phạt cho đối thủ. Câu phạt không cộng điểm. Độ khó theo nhịp của bạn. Điểm buổi cộng theo thứ hạng ván, không cộng NQ.</div>
+</sc-if>
+</div>
+
+<div style="flex-shrink: 0; padding: 12px 20px 30px; display: flex; flex-direction: column; gap: 6px; background: #EEF2F7; border-top: 1.5px solid #1C2A4A">
+<sc-if value="{{inApp}}" hint-placeholder-val="{{ false }}">
+<button onClick="{{openEscape}}" style="display: flex; align-items: center; gap: 6px; min-height: 32px; padding: 0 10px; border: 1px dashed #5B6B8C; border-radius: 999px; background: #FFF6CC; color: #1C2A4A; font-size: 12px; line-height: 16px; font-weight: 700; align-self: center; max-width: 100%">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1C2A4A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>
+<span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Đang chơi trong Messenger · kết quả chỉ lưu tạm</span>
+<span style="flex-shrink: 0; font-weight: 900; text-decoration: underline">Mở Safari ›</span>
+</button>
+</sc-if>
+<div style="font-size: 13px; line-height: 18px; font-weight: 700; color: #5B6B8C; text-align: center">{{footerLine}}</div>
+<sc-if value="{{isNotReady}}" hint-placeholder-val="{{ false }}">
+<button onClick="{{toggleReady}}" style="min-height: 52px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFE45C; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 17px; font-weight: 800">Sẵn sàng đấu</button>
+<button onClick="{{toggleWatch}}" style="min-height: 40px; border: 0; background: transparent; color: #5B6B8C; font-size: 15px; font-weight: 600">Ngồi xem ván này</button>
+</sc-if>
+<sc-if value="{{isWaiting}}" hint-placeholder-val="{{ false }}">
+<button onClick="{{toggleReady}}" style="min-height: 52px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFFFFF; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 17px; font-weight: 800">✓ Đã sẵn sàng · Huỷ</button>
+<button onClick="{{toggleWatch}}" style="min-height: 40px; border: 0; background: transparent; color: #5B6B8C; font-size: 15px; font-weight: 600">Ngồi xem ván này</button>
+</sc-if>
+<sc-if value="{{isWatching}}" hint-placeholder-val="{{ false }}">
+<button onClick="{{toggleWatch}}" style="min-height: 52px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFE45C; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 17px; font-weight: 800">Vào đấu</button>
+<div style="min-height: 40px; display: flex; align-items: center; justify-content: center; color: #5B6B8C; font-size: 14px">Ngồi xem không giữ cả hội chờ</div>
+</sc-if>
+</div>
+
+<sc-if value="{{toast}}" hint-placeholder-val="{{ false }}">
+<div role="status" style="position: absolute; left: 20px; right: 20px; bottom: 150px; padding: 12px 14px; border-radius: 12px; background: #1C2A4A; color: #FFFFFF; font-size: 14px; line-height: 20px; font-weight: 600; text-align: center">{{toast}}</div>
+</sc-if>
+
+<sc-if value="{{sheet}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; background: rgba(28,42,74,0.55); display: flex; align-items: center; justify-content: center; padding: 16px">
+<div role="dialog" aria-label="Mã QR vào phòng" style="width: 100%; box-sizing: border-box; background: #EEF2F7; border: 2px solid #1C2A4A; border-radius: 20px; padding: 14px 20px 20px; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<div style="width: 100%; display: flex; justify-content: space-between; align-items: center">
+<span style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C">ĐUA NHÓM · PHÒNG 482 913</span>
+<button onClick="{{closeSheet}}" aria-label="Đóng" style="width: 44px; height: 44px; border: 0; background: transparent; color: #1C2A4A; font-size: 28px">×</button>
+</div>
+<div style="font-size: 24px; font-weight: 900">Quét là vào phòng</div>
+<div style="width: 200px; height: 200px; border: 2px solid #1C2A4A; border-radius: 12px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; color: #5B6B8C; font-size: 14px; font-weight: 700">[Mã QR thật]</div>
+<div style="font-size: 12px; line-height: 18px; color: #5B6B8C; text-align: center">Đưa máy cho bạn ngồi cạnh quét · Chơi khách</div>
+<button onClick="{{shareFromSheet}}" style="width: 100%; height: 52px; border: 0; border-radius: 14px; background: #1C2A4A; color: #EEF2F7; font-size: 17px; font-weight: 800"><span style="color: #FFE45C">↗ </span>Gửi link mời</button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{escapeOpen}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; background: rgba(28,42,74,0.55); display: flex; align-items: flex-end">
+<div role="dialog" aria-label="Giữ kết quả bằng Safari" style="width: 100%; box-sizing: border-box; background: #EEF2F7; border-top: 2px solid #1C2A4A; border-radius: 22px 22px 0 0; padding: 18px 20px 34px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<span style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C">ĐANG MỞ TRONG MESSENGER</span>
+<button onClick="{{closeEscape}}" aria-label="Đóng" style="width: 44px; height: 44px; border: 0; background: transparent; color: #1C2A4A; font-size: 28px">×</button>
+</div>
+<div style="font-size: 24px; line-height: 29px; font-weight: 900">Giữ kết quả bằng Safari</div>
+<div style="font-size: 14px; line-height: 21px; color: #5B6B8C">Trong Messenger, tên và thành tích của bạn chỉ lưu tạm. Mở bằng Safari để lần sau vào lại vẫn còn.</div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 12px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFFFFF">
+<div style="display: flex; gap: 10px; align-items: center"><span style="flex-shrink: 0; width: 26px; height: 26px; border-radius: 13px; background: #1C2A4A; color: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900">1</span><span style="font-size: 15px; font-weight: 700">Bấm ⋯ ở góc trên bên phải</span></div>
+<div style="display: flex; gap: 10px; align-items: center"><span style="flex-shrink: 0; width: 26px; height: 26px; border-radius: 13px; background: #1C2A4A; color: #FFE45C; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 900">2</span><span style="font-size: 15px; font-weight: 700">Chọn “Mở trong trình duyệt”</span></div>
+</div>
+<div style="font-size: 13px; line-height: 19px; font-weight: 700; padding: 8px 10px; border-radius: 10px; background: #DFF3EA; color: #146B53">Sang Safari bạn vẫn ở phòng 482 913, giữ nguyên tên và điểm buổi.</div>
+<button onClick="{{copyEscape}}" style="min-height: 50px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFFFFF; color: #1C2A4A; font-size: 16px; font-weight: 800">{{escapeCopyLabel}}</button>
+<button onClick="{{closeEscape}}" style="min-height: 40px; border: 0; background: transparent; color: #5B6B8C; font-size: 15px; font-weight: 600">Để sau</button>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{counting}}" hint-placeholder-val="{{ false }}">
+<div aria-live="assertive" style="position: absolute; inset: 0; background: rgba(238,242,247,0.94); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px">
+<div style="font-size: 11px; font-weight: 900; letter-spacing: 1px; color: #5B6B8C">CẢ HỘI ĐÃ SẴN SÀNG</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<sc-for list="{{faces}}" as="f" hint-placeholder-count="3">
+<span style="width: 40px; height: 40px; border-radius: 20px; border: 1.5px solid #1C2A4A; background: {{f.bg}}; color: {{f.fg}}; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 900">{{f.initial}}</span>
+</sc-for>
+</div>
+<div class="pop" style="font-size: 132px; line-height: 140px; font-weight: 900; font-variant-numeric: tabular-nums">{{countdown}}</div>
+<span style="font-size: 22px; font-weight: 800; font-style: italic; color: #D6362F; transform: rotate(-5deg); display: inline-block">ai ngu nhất lộ diện!</span>
+<button onClick="{{toggleReady}}" style="margin-top: 18px; min-height: 44px; padding: 0 16px; border: 1.5px solid #1C2A4A; border-radius: 12px; background: #FFFFFF; color: #1C2A4A; font-size: 15px; font-weight: 700">Khoan, huỷ sẵn sàng</button>
+</div>
+</sc-if>
+
+<sc-if value="{{started}}" hint-placeholder-val="{{ false }}">
+<div style="position: absolute; inset: 0; background: #EEF2F7; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 32px; text-align: center">
+<div class="stamp" style="font-size: 34px; font-weight: 900; color: #D6362F; border: 4px solid #D6362F; padding: 6px 14px; border-radius: 8px">VÀO TRẬN!</div>
+<div style="font-size: 14px; line-height: 21px; color: #5B6B8C">Prototype dừng ở đây. Màn chơi, kết quả và ngai vàng giữ nguyên như app.</div>
+<button onClick="{{backToLobby}}" style="min-height: 52px; padding: 0 20px; border: 1.5px solid #1C2A4A; border-radius: 14px; background: #FFE45C; box-shadow: 0 3px 0 #1C2A4A; color: #1C2A4A; font-size: 17px; font-weight: 800">Về phòng chờ</button>
+</div>
+</sc-if>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"preset":{"editor":"enum","options":["new","joined","waitme","waiting","watching","full","countdown","iab","inapp","inapp_sheet"],"default":"new"},"showSim":{"editor":"boolean","default":true},"compact":{"editor":"boolean","default":true},"$preview":{"width":430,"height":1060}}'>
+var FRIENDS = ['Minh', 'Lan', 'Tùng', 'Vy', 'Khoa', 'My', 'Đức'];
+var PRESETS = [['new', 'Mới tạo phòng'], ['joined', 'Bạn vừa vào'], ['waitme', 'Cả hội chờ bạn'], ['waiting', 'Bạn đã sẵn sàng'], ['watching', 'Ngồi xem'], ['full', 'Đủ 8 người'], ['countdown', 'Đếm ngược']];
+function mem(id, name, ready, extra) { return Object.assign({ id: id, name: name, ready: !!ready, watching: false, connected: true }, extra || {}); }
+function build(key) {
+  var me = mem('me', 'Huy', false);
+  var base = { members: [me], next: 0, sheet: false, toast: '', rulesOpen: false, countdown: 0, started: false, lastJoined: '', preset: key };
+  if (key === 'joined') return Object.assign(base, { members: [me, mem('f0', 'Minh')], next: 1, lastJoined: 'Minh' });
+  if (key === 'waitme') return Object.assign(base, { members: [me, mem('f0', 'Minh', true), mem('f1', 'Lan', true), mem('f2', 'Tùng', true), mem('f3', 'Vy', true)], next: 4 });
+  if (key === 'waiting') return Object.assign(base, { members: [mem('me', 'Huy', true), mem('f0', 'Minh', true), mem('f1', 'Lan'), mem('f2', 'Tùng', true, { connected: false })], next: 3 });
+  if (key === 'watching') return Object.assign(base, { members: [mem('me', 'Huy', false, { watching: true }), mem('f0', 'Minh', true), mem('f1', 'Lan')], next: 2 });
+  if (key === 'iab') return Object.assign(base, { members: [me, mem('f0', 'Minh', true), mem('f1', 'Lan')], next: 2, iab: true, copyFail: true });
+  if (key === 'inapp') return Object.assign(base, { members: [me, mem('f0', 'Minh', true), mem('f1', 'Lan')], next: 2, inApp: true });
+  if (key === 'inapp_sheet') return Object.assign(base, { members: [me, mem('f0', 'Minh', true), mem('f1', 'Lan')], next: 2, inApp: true, escapeOpen: true });
+  if (key === 'full') return Object.assign(base, { members: [me, mem('f0', 'Minh', true), mem('f1', 'Lan', true), mem('f2', 'Tùng'), mem('f3', 'Vy', true), mem('f4', 'Khoa'), mem('f5', 'My', true), mem('f6', 'Đức', true)], next: 7 });
+  if (key === 'countdown') return Object.assign(base, { members: [mem('me', 'Huy', true), mem('f0', 'Minh', true), mem('f1', 'Lan', true)], next: 2, countdown: 3 });
+  return base;
+}
+function joinNames(list) {
+  if (list.length <= 1) return list.join('');
+  return list.slice(0, -1).join(', ') + ' và ' + list[list.length - 1];
+}
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = build(props.preset || 'new');
+  }
+  componentDidUpdate(prev) {
+    if (prev.preset !== this.props.preset) this.load(this.props.preset || 'new');
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+    clearTimeout(this.toastTimer);
+    clearTimeout(this.copyTimer);
+  }
+  load(key) {
+    clearInterval(this.timer);
+    this.timer = null;
+    var self = this;
+    this.setState(build(key), function () { if (key === 'countdown' && self.props.showSim !== false) { self.setState({ countdown: 0 }, function () { self.check(); }); } });
+  }
+  update(fn) {
+    var self = this;
+    this.setState(function (s) { return fn(s); }, function () { self.check(); });
+  }
+  setMembers(fn) {
+    this.update(function (s) { return { lastJoined: '', members: s.members.map(fn) }; });
+  }
+  flash(text) {
+    var self = this;
+    clearTimeout(this.toastTimer);
+    this.setState({ toast: text });
+    this.toastTimer = setTimeout(function () { self.setState({ toast: '' }); }, 2400);
+  }
+  check() {
+    var s = this.state;
+    var parts = s.members.filter(function (m) { return !m.watching; });
+    var allReady = parts.length >= 2 && parts.every(function (m) { return m.ready && m.connected; });
+    var self = this;
+    if (!allReady) {
+      clearInterval(this.timer);
+      this.timer = null;
+      if (s.countdown) this.setState({ countdown: 0 });
+      return;
+    }
+    if (this.timer || s.started) return;
+    this.setState({ countdown: 3 });
+    this.timer = setInterval(function () {
+      var c = self.state.countdown - 1;
+      if (c <= 0) { clearInterval(self.timer); self.timer = null; self.setState({ countdown: 0, started: true }); }
+      else self.setState({ countdown: c });
+    }, 900);
+  }
+  renderVals() {
+    var self = this;
+    var s = this.state;
+    var showSim = this.props.showSim !== false;
+    var me = s.members[0];
+    var others = s.members.slice(1);
+    var parts = s.members.filter(function (m) { return !m.watching; });
+    var readyParts = parts.filter(function (m) { return m.ready && m.connected; });
+    var alone = s.members.length === 1;
+    var enough = parts.length >= 2;
+    var stage = alone ? 'alone' : me.watching ? 'watching' : me.ready ? 'waiting' : 'notready';
+    var pending = others.filter(function (m) { return !m.watching && !(m.ready && m.connected); });
+    var offline = pending.filter(function (m) { return !m.connected; });
+    var notReady = pending.filter(function (m) { return m.connected; });
+
+    var title = 'Phòng của bạn', accent = 'ai ngu nhất?', banter = '', justJoined = false;
+    if (stage === 'watching') { title = 'Bạn ngồi hóng'; accent = 'xem ai gục'; banter = 'Ván này bạn xem hội đấu. Ván sau vào phá đảo!'; }
+    else if (stage === 'notready') {
+      if (s.lastJoined) { title = s.lastJoined + ' đã vào phòng'; accent = 'đông vui rồi'; justJoined = true; }
+      else if (enough && pending.length === 0) { title = 'Cả hội chờ mỗi bạn'; accent = 'nhanh lên!'; }
+      else { title = s.members.length + ' người trong phòng'; accent = 'chiến thôi'; }
+      banter = 'Lần đầu hội này đấu. Ván này mở bảng, ai bét bị ghi tên!';
+    } else if (stage === 'waiting') {
+      if (!enough) { title = 'Chờ thêm người đấu'; accent = 'buồn ghê'; }
+      else if (notReady.length) { title = 'Chờ ' + joinNames(notReady.map(function (m) { return m.name; })); accent = 'run à?'; }
+      else { title = 'Chờ ' + joinNames(offline.map(function (m) { return m.name; })) + ' nối lại'; accent = 'mạng lag'; }
+      banter = notReady.length ? joinNames(notReady.map(function (m) { return m.name; })) + ' vẫn chưa dám bấm. Ai sợ thì nói nhé!' : 'Có người rớt mạng. Nối lại xong là vào trận.';
+    }
+
+    var footerLine = alone ? 'Cần thêm 1 người để bắt đầu · gửi link ở trên' : s.members.length >= 8 ? readyParts.length + '/' + parts.length + ' sẵn sàng · phòng đã đủ 8 người' :readyParts.length + '/' + parts.length + ' sẵn sàng · đủ hội là tự đếm ngược' + (enough ? '' : ' · cần ít nhất 2 người đấu');
+
+    var rows = s.members.map(function (m) {
+      var isMe = m.id === 'me';
+      var off = !m.connected;
+      var ready = m.ready && !off && !m.watching;
+      return {
+        label: isMe ? m.name + ' · Bạn' : m.name,
+        initial: m.name.charAt(0).toUpperCase(),
+        cardBg: isMe ? '#FFF6CC' : '#FFFFFF',
+        avatarBg: isMe ? '#FFE45C' : '#1C2A4A',
+        avatarFg: isMe ? '#1C2A4A' : '#FFFFFF',
+        opacity: off ? 0.6 : 1,
+        status: off ? 'Đang nối lại…' : m.watching ? 'Ngồi xem' : ready ? 'Sẵn sàng' : 'Chưa sẵn sàng',
+        tagBg: off ? '#FDECEB' : ready ? '#146B53' : '#EEF2F7',
+        tagFg: off ? '#A8231D' : ready ? '#FFFFFF' : '#5B6B8C',
+        miniFg: off ? '#A8231D' : ready ? '#146B53' : '#5B6B8C',
+        crown: ready
+      };
+    });
+    var invite = function () { self.flash('Mở bảng chia sẻ iOS · Zalo, Messenger, tin nhắn…'); };
+    var copyFromSlot = function () {
+      clearTimeout(self.copyTimer);
+      self.setState({ copied: true });
+      self.copyTimer = setTimeout(function () { self.setState({ copied: false }); }, 1800);
+    };
+    var emptySlots = alone
+      ? [{ glyph: '?', label: 'Bạn của bạn', sub: 'Đang chờ…', onPress: copyFromSlot }]
+      : s.members.length < 8 ? [{ glyph: '+', label: 'Mời thêm', sub: 'Còn ' + (8 - s.members.length) + ' ghế', onPress: copyFromSlot }] : [];
+
+    var presets = PRESETS.map(function (p) {
+      var on = s.preset === p[0];
+      return {
+        label: p[1],
+        go: function () { self.load(p[0]); },
+        style: 'min-height: 32px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 700; ' + (on ? 'border: 1.5px solid #1C2A4A; background: #1C2A4A; color: #FFFFFF;' : 'border: 1px solid #C6D3E3; background: #EEF2F7; color: #1C2A4A;')
+      };
+    });
+
+    return {
+      rootStyle: showSim
+        ? 'width: 430px; height: 1060px; box-sizing: border-box; padding: 0 20px; display: flex; flex-direction: column; gap: 14px; font-family: -apple-system, system-ui, \'Segoe UI\', sans-serif; color: #1C2A4A; background: #F6F8FB'
+        : 'width: 390px; height: 844px; font-family: -apple-system, system-ui, \'Segoe UI\', sans-serif; color: #1C2A4A; display: flex',
+      showSim: showSim,
+      presets: presets,
+      alone: alone,
+      showInviteCard: !alone && s.members.length < 8,
+      seatsLeft: 'Còn ' + (8 - s.members.length) + ' ghế · gửi lại thoải mái',
+      big: this.props.compact === false,
+      compact: this.props.compact !== false,
+      copyShort: s.copied ? '✓ Đã chép' : 'Sao chép link',
+      ticketTitle: alone ? 'Rủ hội vào nhẩm' : 'Mời thêm hội',
+      ticketSub: alone ? 'Bấm link là vào thẳng phòng' : 'Còn ' + (8 - s.members.length) + ' ghế · gửi lại thoải mái',
+      showCodeChip: !alone,
+      title: title,
+      accent: accent,
+      justJoined: justJoined,
+      showBanter: !!banter,
+      banter: banter,
+      countLabel: s.members.length + '/8',
+      rows: rows,
+      emptySlots: emptySlots,
+      faces: parts.map(function (m) { return { initial: m.name.charAt(0).toUpperCase(), bg: m.id === 'me' ? '#FFE45C' : '#1C2A4A', fg: m.id === 'me' ? '#1C2A4A' : '#FFFFFF' }; }),
+      footerLine: footerLine,
+      isNotReady: stage === 'notready',
+      isWaiting: stage === 'waiting',
+      isWatching: stage === 'watching',
+      rulesOpen: s.rulesOpen,
+      rulesLabel: s.rulesOpen ? 'Ẩn luật ⌃' : 'Luật ⌄',
+      toast: s.toast,
+      sheet: s.sheet,
+      counting: s.countdown > 0,
+      countdown: s.countdown,
+      started: s.started,
+      share: invite,
+      shareFromSheet: function () { self.setState({ sheet: false }); invite(); },
+      openSheet: function () { self.setState({ sheet: true }); },
+      closeSheet: function () { self.setState({ sheet: false }); },
+      copyCode: function () { self.flash('Đã sao chép mã 482 913'); },
+      copyLink: function () {
+        if (s.iab) { self.setState({ copyFail: true }); return; }
+        clearTimeout(self.copyTimer);
+        self.setState({ copied: true });
+        self.copyTimer = setTimeout(function () { self.setState({ copied: false }); }, 1800);
+      },
+      copyLabel: s.copied ? '✓ Đã chép, dán vào nhóm chat' : 'Sao chép link mời',
+      copyBg: s.copied ? '#146B53' : '#1C2A4A',
+      copyFail: !!s.copyFail,
+      inApp: !!s.inApp,
+      escapeOpen: !!s.escapeOpen,
+      openEscape: function () { self.setState({ escapeOpen: true }); },
+      closeEscape: function () { self.setState({ escapeOpen: false, escapeCopied: false }); },
+      copyEscape: function () { self.setState({ escapeCopied: true }); },
+      escapeCopyLabel: s.escapeCopied ? '✓ Đã chép link. Mở Safari và dán vào thanh địa chỉ' : 'Hoặc sao chép link để dán vào Safari',
+      copyStyle: 'flex: 1; min-width: 0; height: 40px; border: 0; border-radius: 10px; display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; ' + (s.copied ? 'background: #146B53; color: #FFFFFF;' : 'background: #1C2A4A; color: #FFFFFF;'),
+      toggleRules: function () { self.setState({ rulesOpen: !s.rulesOpen }); },
+      toggleReady: function () { self.setMembers(function (m) { return m.id === 'me' ? Object.assign({}, m, { ready: !m.ready, watching: false }) : m; }); },
+      toggleWatch: function () { self.setMembers(function (m) { return m.id === 'me' ? Object.assign({}, m, { watching: !m.watching, ready: false }) : m; }); },
+      addFriend: function () {
+        self.update(function (st) {
+          if (st.members.length >= 8 || st.started) return {};
+          var n = FRIENDS[st.next % FRIENDS.length];
+          return { members: st.members.concat([mem('f' + st.next, n)]), next: st.next + 1, lastJoined: n, preset: '' };
+        });
+      },
+      friendsReady: function () { self.update(function (st) { return { lastJoined: '', preset: '', members: st.members.map(function (m) { return m.id === 'me' || m.watching ? m : Object.assign({}, m, { ready: true }); }) }; }); },
+      dropFriend: function () {
+        self.update(function (st) {
+          if (st.members.length < 2) return {};
+          var last = st.members.length - 1;
+          return { lastJoined: '', preset: '', members: st.members.map(function (m, i) { return i === last ? Object.assign({}, m, { connected: !m.connected }) : m; }) };
+        });
+      },
+      backToLobby: function () { self.update(function (st) { return { started: false, members: st.members.map(function (m) { return Object.assign({}, m, { ready: false }); }) }; }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "checkedAtVN": "2026-11-02T17:00:27.059311+07:00",
+  "dns": [
+    {
+      "kind": "dkim",
+      "name": "resend._domainkey.mail.nhamnhanh.com",
+      "type": "TXT",
+      "hasRecord": true,
+      "dkimPublicKeyPresent": true,
+      "target": null,
+      "exit": 0
+    },
+    {
+      "kind": "return_path",
+      "name": "send.mail.nhamnhanh.com",
+      "type": "CNAME",
+      "hasRecord": true,
+      "dkimPublicKeyPresent": null,
+      "target": "send.forge.rmta.net.",
+      "exit": 0
+    },
+    {
+      "kind": "regional_return_path",
+      "name": "rsend.mail.nhamnhanh.com",
+      "type": "CNAME",
+      "hasRecord": true,
+      "dkimPublicKeyPresent": null,
+      "target": "rsend-apne1.forge.rmta.net.",
+      "exit": 0
+    }
+  ]
+}

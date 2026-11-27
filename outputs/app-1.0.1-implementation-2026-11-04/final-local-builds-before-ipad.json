@@ -1,0 +1,67 @@
+{
+  "branch": "codex/app-1.0.1-20261104",
+  "head": "818b51f9a61093eaf1f34a3be339d0f42dbb7d72",
+  "appBase": "119240b",
+  "firstWeb": "98b7ff0",
+  "webMerged": "a236f21a99e574179347356e07d328b5685766df",
+  "merge": "14fb07ce0e392badb19c5b65dc4132e5929052d3",
+  "ios": {
+    "version": "1.0.1",
+    "build": 30,
+    "source": "818b51f9a61093eaf1f34a3be339d0f42dbb7d72",
+    "signing": "Apple Development",
+    "installedDevices": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "build": 30,
+        "installedAck": "keyboard-iphone30-install-retry.json",
+        "verified": "keyboard-iphone30-installed-version-final.txt",
+        "launch": "keyboard-iphone30-launch-final.log",
+        "launchStatus": "Not verified: final CoreDevice launch timeout; readback30 succeeded"
+      },
+      {
+        "device": "iPad Air 3 / iPadOS 18.7.8",
+        "build": 30,
+        "installedAck": "keyboard-ipad30-install.json",
+        "verified": "keyboard-ipad30-installed-version.txt",
+        "launch": "locked; prior build29 launched; current30 launch blocked by lock screen",
+        "launchStatus": "Not verified: lock screen"
+      }
+    ],
+    "sha256": {
+      "executable": "501067e342d2262fda530c250cc392d93fe82fae874b2583b1162a3369464611",
+      "jsBundle": "bd0c082d7abc479d0482bf6b065904aaa8dd5cad02df206541a30acbdc04fb4b"
+    },
+    "verification": "keyboard-ios30-verification.log"
+  },
+  "android": {
+    "version": "1.0.1",
+    "build": 8,
+    "source": "818b51f9a61093eaf1f34a3be339d0f42dbb7d72",
+    "signing": "local debug",
+    "sha256": "f30525b385e5908fa574ab6f427d4aae6a0fbe62305101af850177bf2816c58d",
+    "installedSha256": "f30525b385e5908fa574ab6f427d4aae6a0fbe62305101af850177bf2816c58d",
+    "installed": "Pixel_8 / API36 / arm64-v8a / gesture navigation",
+    "verification": "keyboard-android8-verification.log",
+    "elf16KB": "keyboard-android8-elf.json"
+  },
+  "upload": false,
+  "deploy": false,
+  "releaseEntrypoint": "index.ts",
+  "screenshotFixtureExcluded": true,
+  "keyboard": {
+    "testSuites": 184,
+    "allHavePassEvidence": true,
+    "tests": "keyboard-tests-summary.json",
+    "screenshots": 90,
+    "gallery": "keyboard-screens/index.html",
+    "report": "KEYBOARD_FIX_2026-11-05.md",
+    "physicalKeyboardFloatingScribbleAndAndroidPhysical": "pending",
+    "source": "818b51f9a61093eaf1f34a3be339d0f42dbb7d72",
+    "orientationTests": [
+      "keyboard-orientation-portrait.log",
+      "keyboard-orientation-safe-area-landscape.log"
+    ]
+  },
+  "previousMetadata": "final-local-builds-before-keyboard.json"
+}

@@ -1,0 +1,9 @@
+simctl boot 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7
+simctl bootstatus 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7 -b
+simctl spawn 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7 defaults
+simctl install 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7 /Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/DerivedData-lobby-sim/Build/Products/Release-iphonesimulator/NhmNhanh.app
+simctl get_app_container 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7 com.nhamnhanh.app.keyboardqa
+simctl launch --terminate-running-process 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7
+simctl io 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7 screenshot
+large feedback gap= 138.99996312459302 keyboard= {'width': 428, 'screenX': 0, 'height': 347, 'screenY': 579} error= None
+simctl terminate 8C3F6E28-7569-4C57-B62A-697BEBDE4FE7 com.nhamnhanh.app.keyboardqa

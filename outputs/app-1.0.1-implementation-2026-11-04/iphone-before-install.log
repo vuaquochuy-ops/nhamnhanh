@@ -1,0 +1,10 @@
+ERROR: The developer disk image could not be mounted on this device. (com.apple.dt.CoreDeviceError error 12040 (0x2F08))
+       DeviceIdentifier = 52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6
+       ----------------------------------------
+           The developer disk image could not be mounted on this device. (com.apple.dt.CoreDeviceError error 12040 (0x2F08))
+           DeviceIdentifier = 52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6
+           NSURL = file:///Library/Developer/DeveloperDiskImages/iOS_DDI/
+       ----------------------------------------
+               The operation failed because the device was still locked. (com.apple.dt.CoreDeviceError error 10003 (0x2713))
+               NSLocalizedRecoverySuggestion = Unlock the device and try again.
+               NSLocalizedFailureReason = The device is currently locked.

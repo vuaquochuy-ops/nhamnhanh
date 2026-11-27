@@ -1,0 +1,94 @@
+{
+  "backend": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "environment": "production",
+      "storageReady": true,
+      "towerRules": "t4",
+      "versusRules": "vs6",
+      "versusExperiment": null,
+      "versusStudy": {
+        "version": "versus-pairs-v1",
+        "phase": "stopped",
+        "started": 1792162972057,
+        "stoppedAt": 1793072247895,
+        "rules": "vs6"
+      },
+      "database": {
+        "ready": true,
+        "checkedAt": 1793696730296,
+        "writable": true,
+        "freeBytes": 2602622976,
+        "error": null,
+        "backup": {
+          "lastSuccessAt": 1793693537374,
+          "bytes": 610348418,
+          "file": "nham-backup-20261103T081008915Z.sqlite.gz"
+        },
+        "eventLoopMaxMs": 6682,
+        "heapBytes": 134915408,
+        "reports": {
+          "active": true,
+          "cachedSnapshots": 0,
+          "lastCompletedAt": 1793694651433,
+          "lastDurationMs": 186157,
+          "lastFailureAt": null,
+          "discardedJobs": 3,
+          "lastDiscardedAt": 1793696551399
+        }
+      },
+      "rooms": 5,
+      "players": 14
+    }
+  },
+  "web": {
+    "status": 200,
+    "body": null,
+    "bundle": [
+      "/_expo/static/js/web/index-ae5c044966dfef2aeb9762cde7c73349.js"
+    ]
+  },
+  "staging": {
+    "status": 200,
+    "body": {
+      "ok": true,
+      "environment": "staging",
+      "storageReady": true,
+      "towerRules": "t4",
+      "versusRules": "vs6",
+      "versusExperiment": null,
+      "versusStudy": {
+        "version": "versus-pairs-v1",
+        "phase": "stopped",
+        "started": 1792727758389,
+        "stoppedAt": 1793444847920,
+        "rules": "vs6"
+      },
+      "database": {
+        "ready": true,
+        "checkedAt": 1793696726607,
+        "writable": true,
+        "freeBytes": 4602093568,
+        "error": null,
+        "backup": {
+          "lastSuccessAt": 1793694082507,
+          "bytes": 15342631,
+          "file": "nham-backup-20261103T082118080Z.sqlite.gz"
+        },
+        "eventLoopMaxMs": 122,
+        "heapBytes": 90226600,
+        "reports": {
+          "active": false,
+          "cachedSnapshots": 1,
+          "lastCompletedAt": 1793694088046,
+          "lastDurationMs": 444,
+          "lastFailureAt": null
+        }
+      },
+      "rooms": 0,
+      "players": 0
+    }
+  },
+  "at": "2026-11-03T09:05:32.974610+00:00"
+}

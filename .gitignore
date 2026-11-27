@@ -1,6 +1,8 @@
 # Hub context and game are separate repositories if versioned later.
 game/
 game-ios/
+game-staging/
+game-web/
 work/
 data/raw/
 *.sqlite
@@ -14,3 +16,7 @@ data/raw/
 *.p12
 *.mobileprovision
 .DS_Store
+
+# Android store artifacts (never commit AAB files)
+/outputs/release-1.0.1-2026-11-05/android/
+outputs/android-1.0.2-play-2026-11-25/android/

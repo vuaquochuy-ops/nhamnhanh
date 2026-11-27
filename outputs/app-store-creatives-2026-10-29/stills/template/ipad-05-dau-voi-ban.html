@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>ipad-05-dau-voi-ban</title><link rel="stylesheet" href="pop.css"><link rel="stylesheet" href="temple.css">
+<style>
+html, body { width:2064px; height:2752px; }
+.frame { width:2064px; height:2752px; background-size: auto, 384px 384px, 384px 384px, 96px 96px, 96px 96px;
+  background-image: radial-gradient(ellipse 1200px 1200px at 50% 1300px, rgba(255,228,92,.38) 0%, rgba(255,228,92,0) 70%),
+    linear-gradient(var(--grid-major) 4px, transparent 4px), linear-gradient(90deg, var(--grid-major) 4px, transparent 4px),
+    linear-gradient(var(--grid) 2px, transparent 2px), linear-gradient(90deg, var(--grid) 2px, transparent 2px); }
+.logo { top: 240px; gap: 40px; }
+.logo img { width: 200px; height: 200px; border-radius: 48px; }
+.logo .word { font-size: 156px; letter-spacing: -5px; }
+.tablet { position:absolute; width:var(--w); aspect-ratio: 2064 / 2752; padding: calc(var(--w) * .028); background: var(--ink);
+  border-radius: calc(var(--w) * .07); box-shadow: 24px 30px 0 0 rgba(28,42,74,.85), 0 80px 120px rgba(28,42,74,.25); transform: rotate(var(--r)); }
+.tablet img { display:block; width:100%; height:100%; object-fit:cover; border-radius: calc(var(--w) * .045); }
+.pop { padding: 36px; border-width: 14px; border-radius: 52px;
+  box-shadow: 0 0 0 9px var(--ink), 22px 24px 0 9px var(--ink), 0 0 120px 40px rgba(255,228,92,.75); }
+.key { border-width: 9px; }
+.caption { left: 80px; right: 80px; bottom: 300px; }
+.caption p { font-size: 96px; margin-top: 40px; }
+.pen { position:absolute; z-index:6; text-shadow:0 0 8px #fff,0 0 16px #fff,0 0 24px #fff; color:#D6362F; font-family:"Bradley Hand",sans-serif; font-weight:700; transform:rotate(var(--r)); white-space:nowrap }
+svg.ink { position:absolute; overflow:visible } .tag { position:absolute; z-index:5; padding:26px 44px; background:#FFE45C; color:#1C2A4A; font-weight:900; font-size:76px; letter-spacing:-1px; border-radius:30px; border:8px solid #1C2A4A; box-shadow:16px 18px 0 0 #1C2A4A; transform:rotate(var(--r)); white-space:nowrap } .tag.red { background:#D6362F; color:#fff } .tag.big { font-size:104px; padding:30px 56px } .tag.mini { background:#fff; font-size:58px; padding:16px 30px; border-width:6px; box-shadow:10px 12px 0 0 #1C2A4A } svg.ink path { fill:none; stroke:#D6362F; stroke-width:12; stroke-linecap:round; stroke-linejoin:round }
+</style></head>
+<body><div class="frame band-yellow ">
+  <div class="logo"><img src="../captures-ipad/icon.png" alt=""><span class="word">Nhẩm Nhanh<i>.</i></span></div>
+  <div class="key white" style="--s:240px;--r:-14deg;left:-40px;top:70px">1</div>
+  <div class="key white" style="--s:240px;--r:14deg;right:-40px;top:70px">0</div>
+  <div class="tablet" style="--w:940px;--r:-8deg;left:20px;top:700px"><img src="../captures-ipad/ipad-vs-live.png" alt=""></div>
+  <div class="tablet" style="--w:940px;--r:8deg;left:1100px;top:700px"><img src="../captures-ipad/ipad-vs-result.png" alt=""></div>
+  <div class="key red" style="--s:300px;--r:-6deg;left:880px;top:1420px">VS</div>
+  <div class="pop" style="--r:6deg;left:1040px;top:600px;width:980px"><img src="../captures-ipad/crop-vs-banner.png" alt=""></div>
+  <div class="burst " style="left:1960px;top:1300px;width:100px;height:100px;--r:10deg"></div>
+  <div class="burst red" style="left:760px;top:560px;width:70px;height:70px;--r:20deg"></div>
+  <div class="burst ink" style="left:160px;top:1620px;width:60px;height:60px;--r:10deg"></div>
+  <div class="wave" style="height:900px"><svg viewBox="0 0 2064 900" preserveAspectRatio="none"><path d="M0 120 C 400 220, 820 20, 1250 110 S 1810 200, 2064 80 L2064 900 L0 900Z" fill="#FFE45C"/><path d="M0 120 C 400 220, 820 20, 1250 110 S 1810 200, 2064 80" fill="none" stroke="#1C2A4A" stroke-width="9"/></svg></div>
+  <div class="caption"><h1 style="font-size:263px;white-space:nowrap">ĐẤU VỚI BẠN</h1><p>Ai nhẩm nhanh hơn, <em>đấu là biết.</em></p></div>
+</div></body></html>

@@ -1,0 +1,28 @@
+{
+  "environment": "staging",
+  "commit": "ab22305",
+  "deployment": "89effe29-6d4f-42fc-9cc0-b4350463844b",
+  "exportMs": 3348,
+  "gzipBytes": 2331284,
+  "plainBytes": 20328448,
+  "tables": 36,
+  "missing": [],
+  "snapshotAt": 1794872778424,
+  "lastReceivedAt": 1794872638624,
+  "serializedQueue": "PASS",
+  "queueObserved": {
+    "backup": 1,
+    "report": 1,
+    "analytics": 1
+  },
+  "resume": "PASS",
+  "checksum": "PASS",
+  "sqliteCounts": "PASS",
+  "readyRecovery": "PASS",
+  "gameSelftest": "PASS",
+  "healthSamples": 18,
+  "healthMaxMs": 20,
+  "scope": "actual staging source; shared scheduler tested within private operator process; game health and selftest against actual stage service",
+  "snapshotAtVN": "2026-11-17T06:46:18.424000+07:00",
+  "lastReceivedAtVN": "2026-11-17T06:43:58.624000+07:00"
+}

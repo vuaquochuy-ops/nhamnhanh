@@ -1,0 +1,40 @@
+{
+  "checked_vn": "2026-11-05 12:32:25",
+  "base": "https://nham-nhanh.vercel.app",
+  "productionUsesExistingFlaggedTestProfile": true,
+  "noRankedPlaysCreated": true,
+  "results": [
+    {
+      "name": "test account signed in",
+      "pass": true
+    },
+    {
+      "name": "return survey claimed seen skipped on test profile",
+      "pass": true
+    },
+    {
+      "name": "new tab same day returns seen_today",
+      "pass": true
+    },
+    {
+      "name": "seen_today tracking HTTP accepted",
+      "pass": true
+    },
+    {
+      "name": "escape login carried to fresh browser and one-use preserved",
+      "pass": true
+    },
+    {
+      "name": "homescreen login carried to fresh browser and one-use preserved",
+      "pass": true
+    },
+    {
+      "name": "1v1 create and join invitation link code",
+      "pass": true
+    },
+    {
+      "name": "group create and join invitation link code",
+      "pass": true
+    }
+  ]
+}

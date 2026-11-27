@@ -1,0 +1,40 @@
+{
+  "at_vn": "2026-10-27T15:54:42.215899+07:00",
+  "commit": "0d22fd988e424eff715362106fb575552ef8a0f1",
+  "state": "success",
+  "statuses": [
+    {
+      "context": "Vercel",
+      "state": "success",
+      "target_url": "https://vercel.com/huys-projects-aeb16828/nham-nhanh/4JDETX1d9Bwk62A8WLm5SMChAHNE",
+      "updated_at": "2026-10-27T08:54:09Z"
+    },
+    {
+      "context": "remarkable-quietude - nham-nhanh-giai-doan-1",
+      "state": "success",
+      "target_url": "https://railway.com/project/5421b64d-f4b2-4d31-b03a-1f8ddf87ea05/service/8ed91cc7-20d5-47a5-9285-aea52533b4b6?id=b3aaa48b-04a3-4ecb-936b-c0aed955428d&environmentId=0d13a721-4d3d-4474-be69-abc11739f754",
+      "updated_at": "2026-10-27T08:54:12Z"
+    }
+  ],
+  "expected_bundle": "index-9b6efbb7ea48ad57ff57cc6f94bd32a3.js",
+  "expected_sha256": "646d0c16d37d287e58f8146778f5588d4e853572f2cccd36414bf8911d699af4",
+  "web": {
+    "url": "https://nham-nhanh.vercel.app/_expo/static/js/web/index-9b6efbb7ea48ad57ff57cc6f94bd32a3.js",
+    "sha256": "646d0c16d37d287e58f8146778f5588d4e853572f2cccd36414bf8911d699af4",
+    "exact_match": true,
+    "bytes": 4913621
+  },
+  "health": {
+    "ok": true,
+    "environment": "production",
+    "storageReady": true,
+    "versusRules": "vs6",
+    "versusExperiment": null
+  },
+  "database": {
+    "ready": true,
+    "writable": true,
+    "error": null
+  },
+  "pass": true
+}

@@ -1,0 +1,62 @@
+{
+  "source_commit": "d322d2aa8c932c3ae2b72a681dfeae46c5d59d5b",
+  "branch": "claude/app-1.0.2-20261116",
+  "working_tree": "",
+  "baseline_commit": "144470202e534ad092667b02baf61b4403533568",
+  "diff_stat": " App.tsx                      |   2 +\n public/app-update.json       |   7 +++\n server/appupdatetest.cjs     |  36 ++++++++++++++\n server/package.json          |   1 +\n src/i18n/en.json             |  10 +++-\n src/update/AppUpdateGate.tsx | 114 +++++++++++++++++++++++++++++++++++++++++++\n src/update/appUpdate.ts      |  48 ++++++++++++++++++\n 7 files changed, 217 insertions(+), 1 deletion(-)\n",
+  "changed_files": [
+    "App.tsx",
+    "public/app-update.json",
+    "server/appupdatetest.cjs",
+    "server/package.json",
+    "src/i18n/en.json",
+    "src/update/AppUpdateGate.tsx",
+    "src/update/appUpdate.ts"
+  ],
+  "scope_check": "PASS; exactly the allowed seven files, one update-prompt commit",
+  "files": [
+    {
+      "file": "App.tsx",
+      "sha256": "dac580d1451a64f628f6f64347b5119a133928efc099b68222a4cf41226d50cb"
+    },
+    {
+      "file": "public/app-update.json",
+      "sha256": "f601ea3fcd26a43e39ed0a1f86f31e9fa44d576e48fd352d276e044aaedee88b"
+    },
+    {
+      "file": "server/appupdatetest.cjs",
+      "sha256": "879fbe784382ebd6eceb4234072d18776d3efdb43c5654033677a1ed181af5b2"
+    },
+    {
+      "file": "server/package.json",
+      "sha256": "a723a291915bac96924ef58ca096c4e07bedbd7f09b26e41d57d6d72eb176c8a"
+    },
+    {
+      "file": "src/i18n/en.json",
+      "sha256": "a67d1bdd133e758af9cf024aeb0cf02109e830be839d0a2ce614c09aeef01d0f"
+    },
+    {
+      "file": "src/update/AppUpdateGate.tsx",
+      "sha256": "e05f153fbfea6796023ada97ff6d10508935264ba6804ded18bd42f64f96556e"
+    },
+    {
+      "file": "src/update/appUpdate.ts",
+      "sha256": "dd8a4a0339008e03b2b3c3dcad4164258e0530c34ef37c7776450fec2ef83476"
+    }
+  ],
+  "live_update_configuration": {
+    "path": "/app-update.json",
+    "checked_at_vn": "2026-11-18T06:25:38.886814+07:00",
+    "status": 200,
+    "configuration": {
+      "ios": {
+        "latest": "1.0.1",
+        "minimum": "0",
+        "store": "https://apps.apple.com/app/id6823474910"
+      }
+    }
+  },
+  "reason_for_no_new_feature_text": "The only change is the app-update gate. At checked public config, current 1.0.2 is above latest 1.0.1 and minimum 0; updateDecision returns none. This describes that configuration, not a promise for future config changes.",
+  "materials": "Same content as build 42; only build numbers/file references/captions updated.",
+  "release_evidence": "CURRENT.md reports TestFlight 43 VALID/IN_BETA_TESTING at 05:55 VN and Huy confirmed soft/force QA at 06:22; no direct ASC access in this task."
+}

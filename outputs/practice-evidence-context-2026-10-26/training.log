@@ -1,0 +1,30 @@
+(node:95595) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS 29 original domains / 146 types / 94442 canonical questions stay unchanged
+PASS free stage selection grants no completion/credits/probes
+PASS wrong/help retain type, require fresh question
+PASS P2 mixed/speed 8/7, precise speed T=3340
+PASS 27 calibrated forms create fresh eight-question batches and enforce accuracy, timing, target
+PASS benchmark selection never borrows another Sprint tier and is frozen at start
+PASS live recommendation wiring uses the evidence tier and never free-practice fallback
+PASS root domain adds 169 and confirms eight unique roots without reusing an old timing benchmark
+PASS persisted twelve-question batch keeps its locked 11/12 contract on resume
+PASS C8 1:2:1:4 / 8:7 / mean includes slow correct
+PASS invalid timing preserves correctness; 75% guide retains 67×3
+PASS suspend/restore preserves progress and rejects stale question
+PASS guided speed direct, M 4970 -> 4540/4110/3670; 4050 earns two
+PASS guided C8 two failed probes -> foundation -> A, never regress on error
+PASS guided C8 probes credit A then B; P2 advanced success skips foundation without completion
+PASS SQLite isolation, idempotency, payload/revision conflicts
+PASS valid Sprint logs produce M; marked tests excluded
+PASS exhausted pool keeps unfinished type
+PASS every free stage and every guided route terminates without invented quotas
+PASS all authored examples have a usable guide; preview cannot grant credit
+PASS all finite content guides use integer intermediates ending in the correct answer
+PASS free path continues explicitly only after pass; no credits granted by navigation
+PASS specific guides teach table multiplication, division, powers, borrow and carry
+PASS every guided domain has a usable fallback after both probes fail
+PASS exhausted stage can resume for review after 24h without losing progress
+PASS an exhausted speed batch retries after 24h with its original target
+PASS verified guest claim transfers saved practice once and separates previous guest
+27 training acceptance groups passed

@@ -1,0 +1,99 @@
+{
+  "checked_vn": "2026-11-05T12:45:32+07:00",
+  "origin": {
+    "status": 200,
+    "url": "https://nham-nhanh.vercel.app/.well-known/apple-app-site-association",
+    "contentType": "application/json",
+    "vs": true,
+    "appIDs": [
+      "FARB3T6LA6.com.nhamnhanh.app"
+    ],
+    "components": [
+      {
+        "#": "no_universal_links",
+        "exclude": true
+      },
+      {
+        "/": "/",
+        "?": {
+          "group": "??????"
+        }
+      },
+      {
+        "/": "/",
+        "?": {
+          "vs": "??????"
+        }
+      },
+      {
+        "/": "/",
+        "?": {
+          "c": "?*"
+        }
+      },
+      {
+        "/": "/",
+        "?": {
+          "mode": "sprint"
+        }
+      },
+      {
+        "/": "/",
+        "#": "reset=*"
+      },
+      {
+        "/": "/r/*"
+      }
+    ],
+    "cacheControl": "public, max-age=3600",
+    "age": "987"
+  },
+  "appleCdn": {
+    "status": 200,
+    "url": "https://app-site-association.cdn-apple.com/a/v1/nham-nhanh.vercel.app",
+    "contentType": "application/json",
+    "vs": true,
+    "appIDs": [
+      "FARB3T6LA6.com.nhamnhanh.app"
+    ],
+    "components": [
+      {
+        "#": "no_universal_links",
+        "exclude": true
+      },
+      {
+        "/": "/",
+        "?": {
+          "group": "??????"
+        }
+      },
+      {
+        "/": "/",
+        "?": {
+          "vs": "??????"
+        }
+      },
+      {
+        "/": "/",
+        "?": {
+          "c": "?*"
+        }
+      },
+      {
+        "/": "/",
+        "?": {
+          "mode": "sprint"
+        }
+      },
+      {
+        "/": "/",
+        "#": "reset=*"
+      },
+      {
+        "/": "/r/*"
+      }
+    ],
+    "cacheControl": "max-age=3600,public",
+    "age": "807"
+  }
+}

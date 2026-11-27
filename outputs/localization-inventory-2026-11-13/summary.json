@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-11-13T23:17:38.433471+07:00",
+  "unit": "candidate = unique baseline + file + extraction kind + normalized text; occurrences and distinct text are separate",
+  "baselines": [
+    {
+      "name": "web",
+      "checkout": "work/production-batch-20261110",
+      "commit": "771986b989a69d93d165622021e7409914a7fae4",
+      "branch": "codex/production-batch-20261110",
+      "dirty": false
+    },
+    {
+      "name": "native",
+      "checkout": "work/app-1.0.1-20261104",
+      "commit": "e242378a9f8db6ded647ee79d58162e9b24e5027",
+      "branch": "codex/app-font-fit-20261106",
+      "dirty": false
+    }
+  ],
+  "parser": {
+    "path": "/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/blitz-link-20261113/node_modules/typescript/lib/typescript.js",
+    "sha256": "569177652966bd528c319171c7dd22860dbf72bde116cbc4f644f1d02bb12e39"
+  },
+  "counts": {
+    "web": {
+      "trackedFiles": 797,
+      "fileScopes": {
+        "outside-runtime-scope": 87,
+        "scan": 444,
+        "asset-manual-review": 75,
+        "configuration-or-other": 10,
+        "test-or-type-only": 181
+      },
+      "candidateGroups": 9003,
+      "occurrences": 46563,
+      "distinctCandidateText": 6021,
+      "candidateFiles": 279,
+      "bySurface": {
+        "account-email-server": 35,
+        "account-safety": 59,
+        "game-content-engine": 554,
+        "internal-server-review": 95,
+        "localization-runtime": 9,
+        "multiplayer": 188,
+        "native-platform": 1,
+        "player-server-review": 257,
+        "practice-client": 3510,
+        "practice-server-content": 2566,
+        "share": 6,
+        "static-web": 429,
+        "ui-game-review": 1294
+      },
+      "byKind": {
+        "literal": 2658,
+        "template": 452,
+        "jsx-attribute": 181,
+        "jsx-text": 792,
+        "concatenation": 50,
+        "json-value": 4495,
+        "html-text": 343,
+        "html-attribute": 32
+      }
+    },
+    "native": {
+      "trackedFiles": 1046,
+      "fileScopes": {
+        "outside-runtime-scope": 240,
+        "scan": 512,
+        "asset-manual-review": 69,
+        "third-party-license-review": 1,
+        "configuration-or-other": 18,
+        "test-or-type-only": 206
+      },
+      "candidateGroups": 9239,
+      "occurrences": 46792,
+      "distinctCandidateText": 6080,
+      "candidateFiles": 307,
+      "bySurface": {
+        "account-email-server": 35,
+        "account-safety": 65,
+        "game-content-engine": 581,
+        "internal-server-review": 91,
+        "localization-runtime": 9,
+        "multiplayer": 212,
+        "native-platform": 203,
+        "player-server-review": 250,
+        "practice-client": 3533,
+        "practice-server-content": 2707,
+        "share": 15,
+        "static-web": 206,
+        "ui-game-review": 1332
+      },
+      "byKind": {
+        "literal": 2967,
+        "template": 478,
+        "jsx-attribute": 203,
+        "jsx-text": 881,
+        "concatenation": 50,
+        "json-value": 4495,
+        "swift-string": 3,
+        "html-attribute": 3,
+        "html-text": 159
+      }
+    }
+  },
+  "catalogComparison": {
+    "src/i18n/en.json": {
+      "webKeys": 2646,
+      "nativeKeys": 2757,
+      "commonKeys": 2631
+    },
+    "src/training/localized/en.json": {
+      "webKeys": 1327,
+      "nativeKeys": 1329,
+      "commonKeys": 1327
+    }
+  }
+}

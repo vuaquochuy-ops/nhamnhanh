@@ -1,0 +1,25 @@
+{
+  "before": {
+    "commit": "77c7ed75b703d3e175f0c703ea704af46e89cdd0",
+    "deployment": "9b7ea83b-1c64-4c0c-beb4-e66a3ecb2991",
+    "failure": [
+      {
+        "timestamp": "2026-10-30T15:15:49.394348218Z",
+        "message": "[report] {\"kind\":\"research-cache\",\"reason\":\"memory\",\"heapMiB\":2048,\"elapsedMs\":74311,\"code\":null,\"signal\":\"SIGABRT\"}"
+      }
+    ],
+    "serviceMemory": {
+      "hours": 6,
+      "currentGB": 4.539420672,
+      "maxGB": 6.697551872,
+      "limitGB": 8
+    }
+  },
+  "release": {
+    "id": "529f5f11-a892-4610-afc8-ade2f639e335",
+    "status": "SUCCESS",
+    "commit": "c2e6ebf4273cfef3f49f4a42f46fa9f9abe37c9c",
+    "createdAt": "2026-10-30T15:31:52.086Z",
+    "updatedAt": "2026-10-30T15:32:27.235Z"
+  }
+}

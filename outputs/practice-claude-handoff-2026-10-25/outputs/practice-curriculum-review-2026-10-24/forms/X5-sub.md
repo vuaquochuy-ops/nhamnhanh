@@ -1,0 +1,85 @@
+# 73. Tính ngoặc trừ rồi nhân
+
+**Draft — chờ Huy review** · `X5-sub` · nguồn X5.
+
+## Người chơi thấy đầu tiên
+
+**(25 − 13) × 4 = 48**
+
+Ngoặc nói phần nào được làm trước. Tính cả ngoặc, thay bằng một số, rồi nhân với số bên ngoài.
+
+Minh họa dự kiến (chưa render): Ô ngoặc được tô màu; thẻ kết quả ngoặc trượt thay vào đúng vị trí.
+
+## Hướng dẫn từng bước
+
+### 1. Tính trong ngoặc
+
+**25 − 13 = 12**
+
+Ngoặc được làm trước phép nhân ở ngoài.
+
+Nếu sai: Không nhân riêng 13 với 4 rồi bỏ các thành phần khác.
+
+### 2. Nhân kết quả
+
+**12 × 4 = 48**
+
+Dùng toàn bộ giá trị trong ngoặc.
+
+Nếu sai: Đóng ngoặc không có nghĩa là kết thúc phép tính.
+
+Tách tiếp nếu phép con còn khó: 10 × 4 = 40; 2 × 4 = 8; 40 + 8 = 48.
+
+## Từ học sang luyện
+
+Nội dung bước đề xuất để review; một dòng giải thích/kiểm tra không tự trở thành gate bắt buộc.
+
+1. Tính trong ngoặc: 25 − 13 = ? — Bước học có hướng dẫn. Việc tách thành bài chấm độc lập và kho câu cần review theo dạng; không tự gate20câu cho mọi dòng giải.
+2. Nhân kết quả: 12 × 4 = ? — Bước học có hướng dẫn. Việc tách thành bài chấm độc lập và kho câu cần review theo dạng; không tự gate20câu cho mọi dòng giải.
+3. Làm thẳng cả phép tính: (25 − 13) × 4 — 20 câu / đạt 18 câu đúng và kịp mốc. Không gộp nhánh khác để lấp kho; bước con mới chưa đủ kho phải được review riêng.
+
+Câu thử lại: **(26 − 13) × 4 = 52**.
+
+Nền hỗ trợ: Có thể mở ngay phần hướng dẫn; kiến thức nền được gợi ý khi cần, không khóa bằng log cá nhân.
+
+Phạm vi/biến thể: Phủ ngoặc ra số tròn và không tròn; tích có thể phải tách số hỗ trợ.
+
+## Sinh câu và benchmark
+
+Giữ generator gốc của các mã nguồn; lọc theo method và miền ở mapping.json. Không sinh thêm miền số chỉ để đủ câu.
+
+Dùng cùng một câu đích cho ví dụ và các bước cấu thành. Sinh câu đích mới trước rồi tính các bước bằng đúng phương pháp đã duyệt.
+
+Bài làm thẳng: lấy đúng một dạng/mức, xáo thứ tự, ưu tiên chưa gặp/gặp lâu. Không chặn luyện lại; không dùng đảo đề để giả tăng số fact.
+
+Kho con ít: vẫn dạy và cho thử có hỗ trợ; chưa tự biến thành bài20câu bằng cách kéo nội dung khác vào.
+
+Câu được giúp hoặc đã thấy đáp án chỉ tính lượt học; không cấp đạt độc lập. Bài ngắn hữu hạn cần hợp đồng phủ/exposure mới trước khi implement.
+
+Giữ hợp đồng hiện tại cho bài làm thẳng: 20 câu / đạt 18 câu đúng và kịp mốc. Không gộp nhánh khác để lấp kho; bước con mới chưa đủ kho phải được review riêng.
+
+Mốc làm thẳng hiện có: 6.24–6.24 giây, theo nguồn. Từng câu làm thẳng: 60% × max(3000, round(2600 × d)) ms; lấy d của đúng nguồn và tác vụ. Giữ nguồn d khi miền mới đi qua nhiều nguồn.
+
+Bước giải thích/kiểm tra không có gate thời gian. Bài chấm thao tác mới cần cấu hình lại atom/weight theo phương pháp được duyệt; chưa gán giây mới trong bản nội dung này.
+
+## Xử lý lỗi
+
+Giữ nguyên câu và câu trả lời vừa nhập; hiện đáp án đúng, chỉ rõ bước có thể kiểm tra. Không khẳng định người chơi có một lỗi tư duy cụ thể chỉ từ đáp án.
+
+Mở một gợi ý trước; có thể xem đủ các bước. Khi cần tích con hoặc căn còn khó, mở hướng dẫn con tại chỗ.
+
+Cho nhập sửa không chạy giờ; sau khi hiểu, chuyển câu khác cùng kiểu. Câu đã lộ lời giải không trở thành câu đạt độc lập.
+
+Nếu đúng nhưng chậm: công nhận phần đúng, ghi rõ chưa kịp mốc, không gọi là sai toán.
+
+Hết thời gian: hiện riêng trạng thái hết giờ, sau đó vẫn mở cách làm; không đoán nguyên nhân.
+
+## Huy review
+
+- [ ] Dạng và phạm vi đúng
+- [ ] Cách giải thích dễ hiểu
+- [ ] Các bước có mục đích rõ
+- [ ] Ví dụ/sai/thử lại đủ
+- [ ] Chia bài/N/ngưỡng được duyệt riêng
+
+Góp ý: …

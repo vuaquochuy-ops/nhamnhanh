@@ -1,0 +1,35 @@
+{
+  "sourceCommit": "76e20d7",
+  "baseMain": "d36f57b",
+  "pushed": true,
+  "deployed": true,
+  "railwayDeployment": "fbd9c6f4-3aa8-42b0-a19f-0d75d3524579",
+  "railwaySuccessAtVN": "2026-10-28T14:07:47+07:00",
+  "vercelSuccessAtVN": "2026-10-28T14:07:46+07:00",
+  "htmlVerification": {
+    "checkedAt": "2026-10-28T07:10:28.936Z",
+    "httpStatus": 200,
+    "exactHtmlMatch": true,
+    "expectedSha256": "dc2c9db9bdd281c7d383ce2f948f8315465b7761f9f132959d0b4fd50b5cc5e7",
+    "actualSha256": "dc2c9db9bdd281c7d383ce2f948f8315465b7761f9f132959d0b4fd50b5cc5e7"
+  },
+  "healthHttpStatus": 200,
+  "database": {
+    "ready": true,
+    "checkedAt": 1793171410240,
+    "writable": true,
+    "freeBytes": 1992601600,
+    "error": null,
+    "backup": {
+      "lastSuccessAt": 1793171315117,
+      "bytes": 275030429,
+      "file": "nham-backup-20261028T070744652Z.sqlite.gz"
+    },
+    "eventLoopMaxMs": 253,
+    "heapBytes": 88696064
+  },
+  "localQa": "server TS + 4 suites + Safari synthetic preview PASS",
+  "liveReportLoadVerified": false,
+  "liveReportVerificationLimit": "Safari CUA timed out repeatedly, including 60s attempt; no fresh authenticated report request observed",
+  "transient502": true
+}

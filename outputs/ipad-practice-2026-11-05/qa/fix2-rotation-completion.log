@@ -1,0 +1,176 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/ipad-practice/orientation-tests/Orientation.xcodeproj -scheme KeyboardOrientation -sdk iphonesimulator -destination "platform=iOS Simulator,id=7F7F492A-AFFE-477D-AAFE-34608094AE15" -derivedDataPath work/ipad-practice/UITestDerived -resultBundlePath ../../outputs/ipad-practice-2026-11-05/qa/fix2-rotation-completion.xcresult test-without-building CODE_SIGNING_ALLOWED=NO -jobs 2
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator27.1
+
+Writing result bundle at path:
+	/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/ipad-practice-2026-11-05/qa/fix2-rotation-completion.xcresult
+
+2026-11-05 18:50:29.503 xcodebuild[50309:2620051] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 18:51:14.816790+0700 KeyboardOrientationTests-Runner[50465:2622701] [Default] Running tests...
+2026-11-05 18:51:15.573146+0700 KeyboardOrientationTests-Runner[50465:2622701] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+objc[50465]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x106ba0398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10a078310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-05 18:52:05.665.
+Test Suite 'KeyboardOrientationTests.xctest' started at 2026-11-05 18:52:05.696.
+Test Suite 'OrientationTests' started at 2026-11-05 18:52:05.719.
+Test Case '-[KeyboardOrientationTests.OrientationTests testDomPracticeRotatesWithoutLosingInput]' started.
+    t =     0.06s Start Test at 2026-11-05 18:52:05.782
+    t =     4.00s Set Up
+    t =     4.00s Setting device orientation to Portrait
+    t =     4.07s     Device orientation changed to Portrait
+    t =     5.08s     Wait for com.apple.springboard to idle
+    t =     6.19s Open com.nhamnhanh.app.ipadpracticeqa
+    t =     6.19s     Launch com.nhamnhanh.app.ipadpracticeqa
+    t =     7.26s         Setting up automation session
+    t =    11.59s         Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    13.17s Wait for com.nhamnhanh.app.ipadpracticeqa to become Running Foreground
+    t =    13.17s Waiting 15.0s for "1" Button to exist
+    t =    14.26s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    14.26s         Checking existence of `"1" Button`
+    t =    14.36s         Capturing element debug description
+    t =    15.22s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    15.23s         Checking existence of `"1" Button`
+    t =    16.52s         Capturing element debug description
+    t =    17.20s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    17.20s         Checking existence of `"1" Button`
+    t =    17.32s Ignoring failure to get hierarchy for remote element in process 51009 (Error getting main window kAXErrorServerNotFound)
+    t =    17.33s         Capturing element debug description
+    t =    18.19s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    18.19s         Checking existence of `"1" Button`
+    t =    18.21s Ignoring failure to get hierarchy for remote element in process 51009 (Error getting main window kAXErrorServerNotFound)
+    t =    18.21s         Capturing element debug description
+    t =    19.19s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    19.19s         Checking existence of `"1" Button`
+    t =    19.21s Ignoring failure to get hierarchy for remote element in process 51009 (Error getting main window kAXErrorServerNotFound)
+    t =    19.21s         Capturing element debug description
+    t =    20.19s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    20.19s         Checking existence of `"1" Button`
+    t =    20.21s Ignoring failure to get hierarchy for remote element in process 51009 (Error getting main window kAXErrorServerNotFound)
+    t =    20.21s         Capturing element debug description
+    t =    21.19s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    21.19s         Checking existence of `"1" Button`
+    t =    21.20s Ignoring failure to get hierarchy for remote element in process 51009 (Error getting main window kAXErrorServerNotFound)
+    t =    21.20s         Capturing element debug description
+    t =    22.18s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    22.18s         Checking existence of `"1" Button`
+    t =    22.31s         Capturing element debug description
+    t =    23.19s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    23.19s         Checking existence of `"1" Button`
+    t =    23.41s         Capturing element debug description
+    t =    24.27s     Checking `Expect predicate `existsNoRetry == 1` for object "1" Button`
+    t =    24.29s         Checking existence of `"1" Button`
+    t =    24.51s Tap "1" Button
+    t =    24.51s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    24.52s     Find the "1" Button
+    t =    24.56s     Check for interrupting elements affecting "1" Button
+    t =    24.96s         Wait for com.apple.springboard to idle
+    t =    25.48s     Synthesize event
+    t =    26.06s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    27.81s Waiting 5.0s for Any (First Match) to exist
+    t =    28.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    28.89s         Checking existence of `Any (First Match)`
+    t =    28.96s         Capturing element debug description
+    t =    29.82s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    29.82s         Checking existence of `Any (First Match)`
+    t =    29.87s         Capturing element debug description
+    t =    30.86s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    30.86s         Checking existence of `Any (First Match)`
+    t =    30.91s         Capturing element debug description
+    t =    31.88s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    31.91s         Checking existence of `Any (First Match)`
+    t =    32.02s         Capturing element debug description
+    t =    32.82s     Checking `Expect predicate `existsNoRetry == 1` for object Any (First Match)`
+    t =    32.82s         Checking existence of `Any (First Match)`
+    t =    32.94s         Capturing element debug description
+    t =    32.94s     Checking existence of `Any (First Match)`
+    t =    33.00s Collecting debug information to assist test failure triage
+    t =    33.00s     Requesting snapshot of accessibility hierarchy for app with pid 50979
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/ipad-practice/orientation-tests/OrientationTests.swift:35: error: -[KeyboardOrientationTests.OrientationTests testDomPracticeRotatesWithoutLosingInput] : XCTAssertTrue failed
+    t =    34.81s Tear Down
+Test Case '-[KeyboardOrientationTests.OrientationTests testDomPracticeRotatesWithoutLosingInput]' failed (35.613 seconds).
+Test Case '-[KeyboardOrientationTests.OrientationTests testPracticeRotatesWithoutLosingInput]' started.
+    t =     0.00s Start Test at 2026-11-05 18:52:41.379
+    t =     0.12s Set Up
+    t =     0.12s Setting device orientation to Portrait
+    t =     0.32s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =     0.32s     Wait for com.apple.springboard to idle
+    t =     0.34s Open com.nhamnhanh.app.ipadpracticeqa
+    t =     0.34s     Launch com.nhamnhanh.app.ipadpracticeqa
+    t =     0.34s         Terminate com.nhamnhanh.app.ipadpracticeqa:50979
+    t =     4.16s         Setting up automation session
+    t =    12.31s         Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    15.17s Wait for com.nhamnhanh.app.ipadpracticeqa to become Running Foreground
+    t =    15.18s Waiting 15.0s for "285 + 48" StaticText to exist
+    t =    16.26s     Checking `Expect predicate `existsNoRetry == 1` for object "285 + 48" StaticText`
+    t =    16.27s         Checking existence of `"285 + 48" StaticText`
+    t =    16.52s         Capturing element debug description
+    t =    17.27s     Checking `Expect predicate `existsNoRetry == 1` for object "285 + 48" StaticText`
+    t =    17.27s         Checking existence of `"285 + 48" StaticText`
+    t =    17.33s Tap "1" Button
+    t =    17.33s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    17.34s     Find the "1" Button
+    t =    17.38s     Check for interrupting elements affecting "1" Button
+    t =    17.55s         Wait for com.apple.springboard to idle
+    t =    17.67s     Synthesize event
+    t =    18.27s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    18.28s Tap "2" Button
+    t =    18.28s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    18.29s     Find the "2" Button
+    t =    18.34s     Check for interrupting elements affecting "2" Button
+    t =    18.96s         Wait for com.apple.springboard to idle
+    t =    18.98s     Synthesize event
+    t =    19.29s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    19.29s Waiting 5.0s for "QA input 12" Other to exist
+    t =    20.34s     Checking `Expect predicate `existsNoRetry == 1` for object "QA input 12" Other`
+    t =    20.34s         Checking existence of `"QA input 12" Other`
+    t =    20.41s Setting device orientation to Landscape Left
+    t =    20.42s     Device orientation changed to Landscape Left
+    t =    21.18s     Interface orientation changed to Landscape Right
+    t =    21.18s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    21.19s     Wait for com.apple.springboard to idle
+    t =    22.28s Find the Application 'com.nhamnhanh.app.ipadpracticeqa'
+    t =    22.33s Find the Application 'com.nhamnhanh.app.ipadpracticeqa'
+    t =    22.37s Checking existence of `"285 + 48" StaticText`
+    t =    22.41s Checking existence of `"QA input 12" Other`
+    t =    22.44s Find the Application 'com.nhamnhanh.app.ipadpracticeqa'
+    t =    22.94s Added attachment named 'practice-input-12-landscape'
+    t =    22.94s Find the "0" Button
+    t =    22.99s Setting device orientation to Portrait
+    t =    23.00s     Device orientation changed to Portrait
+    t =    23.24s     Interface orientation changed to Portrait
+    t =    23.25s     Wait for com.nhamnhanh.app.ipadpracticeqa to idle
+    t =    23.64s     Wait for com.apple.springboard to idle
+    t =    25.01s Find the Application 'com.nhamnhanh.app.ipadpracticeqa'
+    t =    25.04s Find the Application 'com.nhamnhanh.app.ipadpracticeqa'
+    t =    25.16s Checking existence of `"285 + 48" StaticText`
+    t =    25.33s Checking existence of `"QA input 12" Other`
+    t =    25.44s Find the Application 'com.nhamnhanh.app.ipadpracticeqa'
+    t =    25.88s Added attachment named 'practice-input-12-portrait'
+    t =    25.88s Find the "0" Button
+    t =    25.94s Tear Down
+Test Case '-[KeyboardOrientationTests.OrientationTests testPracticeRotatesWithoutLosingInput]' passed (41.853 seconds).
+Test Suite 'OrientationTests' failed at 2026-11-05 18:53:23.235.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 77.467 (77.516) seconds
+Test Suite 'KeyboardOrientationTests.xctest' failed at 2026-11-05 18:53:23.237.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 77.467 (77.541) seconds
+Test Suite 'All tests' failed at 2026-11-05 18:53:23.238.
+	 Executed 2 tests, with 1 failure (0 unexpected) in 77.467 (77.573) seconds
+2026-11-05 18:53:23.500 xcodebuild[50309:2620051] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 18:53:23.511 xcodebuild[50309:2620051] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 18:53:23.538 xcodebuild[50309:2620051] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 18:56:46.748 xcodebuild[50309:2620051] [MT] IDETestOperationsObserverDebug: 378.998 elapsed -- Testing started completed.
+2026-11-05 18:56:46.748 xcodebuild[50309:2620051] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-05 18:56:46.748 xcodebuild[50309:2620051] [MT] IDETestOperationsObserverDebug: 379.004 sec, +379.004 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/outputs/ipad-practice-2026-11-05/qa/fix2-rotation-completion.xcresult
+
+Failing tests:
+	OrientationTests.testDomPracticeRotatesWithoutLosingInput()
+
+** TEST EXECUTE FAILED **
+
+Testing started

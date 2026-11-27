@@ -1,0 +1,541 @@
+diff --git a/src/components/QuestionBoard.tsx b/src/components/QuestionBoard.tsx
+index 7924ee7..9590ddd 100644
+--- a/src/components/QuestionBoard.tsx
++++ b/src/components/QuestionBoard.tsx
+@@ -3,7 +3,7 @@ import {t} from '../i18n/core';
+ import {useLanguage} from '../i18n/store';
+ import {AnimatedText} from '../i18n/ui';
+ import { Pressable as CopyPressable, Text, View as CopyView } from '../i18n/ui';
+-import {questionFontSize} from './questionTypography';
++import {questionFontSize,nativeQuestionFontSize} from './questionTypography';
+ import { fixedBoardLayout } from './fixedBoardLayout';
+ import { ComboFeedback } from './ComboFeedback';
+ import { comboFeel } from '../engine/feel';
+@@ -24,18 +24,30 @@ import { play } from '../audio/sounds';
+ import { haptic } from '../audio/haptics';
+ import { SPEED_TIERS } from '../engine/speed';
+ import { MAX_LEVEL, difficultyName } from '../engine/questions';
+-
+-import type {BoardFeedback} from '../engine/boardFeedback';
+-export type {BoardFeedback} from '../engine/boardFeedback';
++import {nativeColors} from '../native/palette';
++
++export interface BoardFeedback {
++  energyDelta?:number;
++  /** Tăng mỗi lần chấm một câu */
++  id: number;
++  kind: 'none' | 'correct' | 'wrong' | 'skip';
++  /** Phản hồi thuộc câu trước; không tô đỏ hay rung ô nhập của câu mới. */
++  advanced?: boolean;
++  reason?: 'wrong' | 'skip' | 'timeout';
++  answer?: string;
++  penalty?: string;
++  prevCombo: number;
++  milestone: boolean;
++  points: number;
++  /** Mốc tốc độ của câu vừa đúng (-1 nếu sai / chưa có) */
++  tier: number;
++  /** Chữ hậu quả bật lên cạnh ô đáp án: "+48" (xanh) hoặc "+2s" / "−20" (đỏ) */
++  pop: { text: string; bad: boolean } | null;
++  /** Zen: vừa lên cấp hành trình */
++  levelUp?: { level: number; title: string; unlock?: string } | null;
++}
+ 
+ interface Props {
+-  sixSevenAnchor?: boolean;
+-  benchmarkMs?: number;
+-  practiceFeedback?: {text:string;positive:boolean};
+-  /** Server-owned practice sends slot count without revealing the answer. */
+-  answerLength?: number;
+-  practice?: boolean;
+-  missingAnswer?: boolean;
+   question: Question;
+   input: string;
+   level: number;
+@@ -60,7 +72,10 @@ interface Props {
+   startedAt?: number;
+   timeoutLoss?: boolean;
+   stableLayout?: boolean;
+-  freezeSpeedWhenInactive?:boolean;
++  /** Native solo HUD reserves its own skip row; fit the remaining board without moving keys. */
++  nativeArena?: boolean;
++  /** Native Pencil canvas stays still while question/feedback animations continue. */
++  answerSurface?: ReactNode;
+   /** Điểm chạm đất theo cửa sổ, để nhóm giữ hiệu ứng khi câu/khối chơi đã chuyển. */
+   onSmashAnchor?: (point:{x:number;y:number})=>void;
+ }
+@@ -69,7 +84,7 @@ interface Props {
+  * Khối giữa màn hình: phép tính, ô đáp án và toàn bộ hiệu ứng combo.
+  * Dùng chung cho chơi đơn và 1v1.
+  */
+-export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, question, input, level, combo, feedback, scale = 1, questionKey, active = true, onSkip, skipCost, inputStore, badge, durationMs, startedAt, timeoutLoss, stableLayout=false,onSmashAnchor,freezeSpeedWhenInactive=false,answerLength,practice=false,missingAnswer=false,benchmarkMs,practiceFeedback }: Props) {
++export const QuestionBoard = memo(function QuestionBoard({ question, input, level, combo, feedback, scale = 1, questionKey, active = true, onSkip, skipCost, inputStore, badge, durationMs, startedAt, timeoutLoss, stableLayout=false,nativeArena=false,answerSurface,onSmashAnchor }: Props) {
+   useLanguage();
+   const big = scale !== 1;
+   const feel = comboFeel(combo);
+@@ -79,8 +94,10 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+   const [boardW, setBoardW] = useState(0);
+   const [boardH, setBoardH] = useState(0);
+   const viewport=useWindowDimensions();
+-  const baseQ = questionFontSize(boardH,scale,viewport);
+-  const fixed=stableLayout?fixedBoardLayout(boardH,baseQ):null;
++  const baseQ = nativeArena ? nativeQuestionFontSize(boardH,viewport) : questionFontSize(boardH,scale,viewport);
++  const layout=stableLayout||nativeArena?fixedBoardLayout(boardH,baseQ):null;
++  // Keep question and answer together as on web; a tall tablet must not push the answer to the keys.
++  const fixed=nativeArena&&layout?{...layout,question:Math.min(layout.question,Math.ceil(baseQ*1.4))}:layout;
+   const compact = !big && boardH > 0 && boardH < 290;
+   const tiny = compact && boardH < 195;
+   const denseMeta=stableLayout&&boardW>0&&boardW<400;
+@@ -100,7 +117,7 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+     quake.stopAnimation(); quake.setValue(0);
+   }, [questionKey]);
+   const onNgu = useCallback(() => {
+-    if (isOff('fx') || timeoutLoss || benchmarkMs!==undefined) return;
++    if (isOff('fx') || timeoutLoss) return;
+     smashQuestion.current = currentQuestion.current;
+     setSmashId((n) => n + 1);
+     if (smashTimer.current) clearTimeout(smashTimer.current);
+@@ -120,16 +137,14 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+   const avail = Math.max(0, boardW - (big ? 0 : 48));
+   const qText = t(question.text);
+   // Chữ số đậm rộng khoảng 0.6 cỡ chữ, khoảng trắng hẹp hơn
+-  const qEm = qText.replace(/ /g, '').length * 0.6 + (qText.split(' ').length - 1) * 0.3;
+-  const shortPractice = practice && tiny;
+-  const fittedBaseQ = shortPractice ? Math.min(baseQ, Math.max(14, (boardH - 56) / 1.2)) : baseQ;
+-  const qFont = boardW ? Math.min(fittedBaseQ, (avail * 0.96) / qEm) : fittedBaseQ;
++  const qEm = qText.replace(/ /g, '').length * 0.6 + (qText.split(' ').length - 1) * 0.3 + (answerSurface?1.2:0);
++  const qFont = boardW ? Math.min(answerSurface?80:baseQ, (avail * (answerSurface?0.44:0.96)) / qEm) : baseQ;
+ 
+-  const len = answerLength ?? String(question.answer).length;
++  const len = String(question.answer).length;
+   const baseSlot = (tiny ? 27 : compact ? 34 : GRID * 2) * scale;
+   const gap = 6 * Math.sqrt(scale);
+   // Chừa chỗ cho dấu "=" (~0.9 ô) rồi chia đều phần còn lại cho các ô đáp án
+-  const slotW = boardW ? Math.min(baseSlot, (avail * 0.96) / (len + (missingAnswer?1.8:0.9)) - gap) : baseSlot;
++  const slotW = boardW ? Math.min(baseSlot, (avail * 0.96) / (len + 0.9) - gap) : baseSlot;
+   const unit = slotW / (GRID * 2); // 1 ở cỡ gốc trên điện thoại
+ 
+   const sz = {
+@@ -165,7 +180,7 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+       slide.setValue(0);
+       Animated.timing(slide, {
+         toValue: 1,
+-        duration: 140,
++        duration: 100,
+         easing: Easing.out(Easing.cubic),
+         useNativeDriver: true,
+       }).start();
+@@ -188,7 +203,7 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+ 
+     if (feedback.kind === 'skip') {
+       slide.setValue(0);
+-      Animated.timing(slide, { toValue: 1, duration: 160, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start();
++      Animated.timing(slide, { toValue: 1, duration: 100, easing: Easing.out(Easing.cubic), useNativeDriver: true }).start();
+     }
+ 
+     if (feedback.kind === 'wrong' || (feedback.kind === 'skip' && feedback.prevCombo >= COMBO_MILESTONE)) {
+@@ -220,8 +235,6 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+ 
+   }
+ 
+-  useEffect(()=>{if(!practiceFeedback||IS_WEB)return;tierPop.setValue(0);Animated.timing(tierPop,{toValue:1,duration:650,useNativeDriver:true}).start();},[feedback.id]);
+-
+   const slots = Array.from({ length: len }, (_, i) => input[i] ?? '');
+   const tier = combo >= 10 ? 3 : combo >= COMBO_MILESTONE ? 2 : combo >= 2 ? 1 : 0;
+   const showWrongLine = feedback.kind === 'wrong' && !feedback.advanced && input === '';
+@@ -229,7 +242,7 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+   const quakeMotion = useWebMotion(!stableLayout && fx && smashId && smashQuestion.current === questionKey ? `${questionKey}:${smashId}` : null, QUAKE, { duration: 260, delay: DROP_MS });
+   const slideMotion = useWebMotion<Text>(ok || (fx && feedback.kind === 'skip') ? feedback.id : null, QUESTION_IN, { duration: 100, easing: 'ease-out' });
+   const comboMotion = useWebMotion(ok ? feedback.id : null, [{ transform: `rotate(${tier === 1 ? -2 : -4}deg) scale(${feel.pulse})` }, { transform: `rotate(${tier === 1 ? -2 : -4}deg) scale(1)` }], { duration: 180, easing: 'ease-out' });
+-  const tierMotion = useWebMotion<Text>(practiceFeedback?feedback.id:ok && feedback.tier >= 0 ? feedback.id : null, TIER_OUT, { duration: 650 });
++  const tierMotion = useWebMotion<Text>(ok && feedback.tier >= 0 ? feedback.id : null, TIER_OUT, { duration: 650 });
+   const shakeMotion = useWebMotion(fx && feedback.kind === 'wrong' && !feedback.advanced ? feedback.id : null, QUAKE, { duration: 220 });
+   const pointsMotion = useWebMotion<Text>(fx && feedback.pop && !feedback.pop.bad ? feedback.id : null, FLOAT_OUT, { duration: 750 });
+   const outlineMotion = useWebMotion(ok ? feedback.id : null, [
+@@ -239,7 +252,6 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+ 
+   return (
+     <Animated.View
+-      nativeID={sixSevenAnchor ? 'solo-sixseven-board' : undefined}
+       ref={quakeMotion}
+       {...webLayer()}
+       style={[
+@@ -247,10 +259,9 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+         { paddingTop: compact ? 38 : 76, paddingBottom: 6 },
+         compact && styles.boardCompact,
+         big && styles.boardBig,
+-        practice && !tiny && {paddingTop:0,paddingBottom:24},
+-        shortPractice && {paddingTop:8,paddingBottom:6},
+-        fixed&&{justifyContent:'flex-start',paddingTop:fixed.feedback,paddingBottom:fixed.bottom},
+-        !IS_WEB && !stableLayout && {
++        fixed&&{justifyContent:nativeArena?'center':'flex-start',paddingTop:fixed.feedback,paddingBottom:fixed.bottom},
++        !!answerSurface&&{width:'100%',maxWidth:900,alignSelf:'center',justifyContent:'flex-start',paddingTop:Math.max(44,(boardH-340)*0.32),paddingBottom:0},
++        !IS_WEB && !stableLayout && !answerSurface && {
+           transform: [
+             { translateX: quake },
+             { translateY: quake.interpolate({ inputRange: [-20, 20], outputRange: [9, -9] }) },
+@@ -259,8 +270,8 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+       ]}
+       onLayout={(e) => { setBoardW(e.nativeEvent.layout.width); setBoardH(e.nativeEvent.layout.height); }}
+     >
+-      <View style={[styles.metaRow,practice&&{display:'none'}, compact && styles.metaCompact,fixed&&{height:fixed.meta,minHeight:fixed.meta,flexShrink:0,flexWrap:'nowrap',display:fixed.meta?'flex':'none'}]}>
+-        <CopyView style={[styles.diffRow,benchmarkMs!==undefined&&{opacity:0}]} accessibilityLabel={`Độ khó: ${t(difficultyName(question.diff))}`}>
++      <View style={[styles.metaRow, compact && styles.metaCompact,fixed&&{height:fixed.meta,minHeight:fixed.meta,flexShrink:0,flexWrap:'nowrap',display:fixed.meta?'flex':'none'}]}>
++        <CopyView style={styles.diffRow} accessibilityLabel={`Độ khó: ${t(difficultyName(question.diff))}`}>
+           <Text numberOfLines={stableLayout?1:undefined} style={[styles.level,stableLayout&&{fontSize:12}, question.diff >= 4 && styles.levelHard]}>{difficultyName(question.diff)}</Text>
+           <View style={[styles.dots,denseMeta&&!!badge&&{display:'none'}]}>
+             {Array.from({ length: MAX_LEVEL }, (_, i) => (
+@@ -303,19 +314,17 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+           }}
+         >
+           <SpeedBar
+-            benchmarkMs={benchmarkMs}
+-            onNgu={benchmarkMs===undefined?onNgu:undefined}
++            onNgu={onNgu}
+             questionKey={questionKey}
+             active={active}
+             level={question.diff}
+-            answerLength={len}
++            answerLength={String(question.answer).length}
+             big={big}
+             compact={stableLayout||compact}
+             durationMs={durationMs}
+             startedAt={startedAt}
+-            freezeWhenInactive={freezeSpeedWhenInactive}
+           />
+-          {(practiceFeedback||tierPopValue.current >= 0) && (
++          {tierPopValue.current >= 0 && (
+             <AnimatedText
+               ref={tierMotion}
+               pointerEvents="none"
+@@ -324,7 +333,6 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+                 big && styles.tierPopBig,
+                 tierPopValue.current === 0 && styles.tierPopElite,
+                 tierPopValue.current === SPEED_TIERS.length - 1 && styles.tierPopNgu,
+-                practiceFeedback&&{backgroundColor:practiceFeedback.positive?colors.tick:colors.redPen,color:colors.paper},
+                 IS_WEB ? { opacity: 0 } : {
+                   opacity: tierPop.interpolate({ inputRange: [0, 0.12, 0.7, 1], outputRange: [0, 1, 1, 0] }),
+                   transform: [
+@@ -334,33 +342,35 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+                 },
+               ]}
+             >
+-              {practiceFeedback?.text??`${SPEED_TIERS[tierPopValue.current]?.name}!`}
++              {SPEED_TIERS[tierPopValue.current]?.name}!
+             </AnimatedText>
+           )}
+         </View>
+       ) : (
+-        <View style={[styles.spacer,shortPractice&&{display:'none'}]} />
++        <View style={styles.spacer} />
+       )}
+ 
+-      {benchmarkMs===undefined&&<ComboFeedback feedback={feedback} combo={combo} compact={stableLayout||compact} />}
+-      <QuestionFrame height={fixed?.question}>
++      <ComboFeedback feedback={feedback} combo={combo} compact={stableLayout||compact} />
++      <QuestionFrame height={answerSurface?Math.max(224,fixed?.question??0):fixed?.question}>
++      <PencilFrame surface={answerSurface}>
+       <AnimatedText
+         ref={slideMotion}
+         style={[
+           styles.question,
+           sz.question,
++          !!answerSurface&&{width:'44%',flexShrink:0,textAlign:'right'},
+           !IS_WEB && {
+-            opacity: slide.interpolate({ inputRange: [0, 1], outputRange: [0.2, 1] }),
+-            transform: [{ translateX: slide.interpolate({ inputRange: [0, 1], outputRange: [36, 0] }) }],
++            opacity: slide.interpolate({ inputRange: [0, 1], outputRange: [0.65, 1] }),
++            transform: [{ translateX: slide.interpolate({ inputRange: [0, 1], outputRange: [12, 0] }) }],
+           },
+         ]}
+       >
+-        {qText}
++        {qText}{answerSurface?' =':''}
+       </AnimatedText>
++      </PencilFrame>
+       </QuestionFrame>
+ 
+-      <Animated.View ref={shakeMotion} style={[styles.answerRow, compact && { marginTop: 4 },fixed&&{height:fixed.answer,marginTop:0,flexShrink:0}, !IS_WEB && { transform: [{ translateX: shake }] }]}>
+-        <>{missingAnswer&&<Text style={[sz.digit,{color:colors.inkSoft,marginRight:slotW*.15}]}>?</Text>}</>
++      {!answerSurface&&<Animated.View ref={shakeMotion} style={[styles.answerRow, compact && { marginTop: 4 },fixed&&{height:fixed.answer,marginTop:0,flexShrink:0}, !IS_WEB && { transform: [{ translateX: shake }] }]}>
+         <CopyView style={[styles.eqWrap, eq.wrap]} accessibilityLabel="bằng">
+           <View style={[styles.eqBar, eq.bar]} />
+           <View style={eq.gap} />
+@@ -375,7 +385,7 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+             </View>
+           ))
+         )}
+-      </Animated.View>
++      </Animated.View>}
+ 
+       {onSkip && (
+         <View style={[styles.skipRow, compact && { marginTop: 6 }, big && styles.skipRowBig]}>
+@@ -384,7 +394,7 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+             accessibilityRole="button"
+             accessibilityLabel={`Bỏ qua câu này${t(String(skipCost ? `, phạt ${skipCost}` : ''))}`}
+             hitSlop={8}
+-            style={({ pressed }) => [styles.skipBtn, pressed && styles.skipBtnPressed]}
++            style={({ pressed }) => [styles.skipBtn,!IS_WEB&&styles.nativeSkip, pressed && styles.skipBtnPressed]}
+           >
+             <Text style={styles.skipText}>
+               Bỏ qua{skipCost ? <Text style={styles.skipCost}>{`  ${skipCost}`}</Text> : null}
+@@ -415,8 +425,10 @@ export const QuestionBoard = memo(function QuestionBoard({ sixSevenAnchor, quest
+       )}
+ 
+ 
+-      {benchmarkMs===undefined && questionKey !== undefined && !isOff('fx') && (
+-        <GroundSmash trigger={smashId} clearKey={questionKey} originX={ground.x} originY={ground.y} big={big} />
++      {questionKey !== undefined && !isOff('fx') && (
++        <View pointerEvents="none" style={answerSurface?[StyleSheet.absoluteFill,{bottom:undefined,height:Math.max(0,ground.y+28),overflow:'hidden'}]:StyleSheet.absoluteFill}>
++          <GroundSmash trigger={smashId} clearKey={questionKey} originX={ground.x} originY={ground.y} big={big} />
++        </View>
+       )}
+     </Animated.View>
+   );
+@@ -426,6 +438,10 @@ function QuestionFrame({height,children}:{height?:number;children:ReactNode}){
+   return height===undefined?<>{children}</>:<View testID="versus-question-frame" style={{height,flexShrink:0,justifyContent:'center'}}>{children}</View>;
+ }
+ 
++function PencilFrame({surface,children}:{surface?:ReactNode;children:ReactNode}){
++  return surface?<View style={{flexDirection:'row',alignItems:'center',gap:16}}>{children}{surface}</View>:<>{children}</>;
++}
++
+ /** Các ô đáp án — tự vẽ lại khi gõ số, không kéo theo cả khối câu hỏi */
+ const AnswerSlots = memo(function AnswerSlots({
+   store,
+@@ -523,6 +539,7 @@ const styles = StyleSheet.create({
+     backgroundColor: colors.paper,
+   },
+   skipBtnPressed: { backgroundColor: colors.keyPressed },
++  nativeSkip:{backgroundColor:nativeColors.surface,borderColor:nativeColors.line,borderWidth:1},
+   skipText: { fontSize: 14, fontWeight: '700', color: colors.inkSoft },
+   skipCost: { color: colors.redPen, fontWeight: '800' },
+   skipKey: { color: colors.gridMajor, fontWeight: '700' },
+diff --git a/src/engine/useGame.ts b/src/engine/useGame.ts
+index d53e310..7587754 100644
+--- a/src/engine/useGame.ts
++++ b/src/engine/useGame.ts
+@@ -1,4 +1,3 @@
+-import {SixSevenClock,isSixSeven,type SixSevenPort} from './sixSeven';
+ import {AppState} from 'react-native';
+ import {trainingLibraryEnabled} from '../training/featureFlag';
+ import {capture,attachReview,type Attempt} from '../practice/model';
+@@ -16,7 +15,7 @@ import { useZen } from './useZen';
+ import type { BoardFeedback } from '../components/QuestionBoard';
+ import { failureFeedback, answerFeedback } from '../audio/feedback';
+ import { play } from '../audio/sounds';
+-import { InputGuard, InputStamp, inputNow } from './inputGuard';
++import { InputGuard, InputStamp } from './inputGuard';
+ import { budgetMsForD } from './speed';
+ import { beginPlay, PlayTracking, trackSkills } from '../account/track';
+ 
+@@ -37,6 +36,7 @@ export function penaltyText(mode: ModeId | 'versus', penalty: number): string |
+ export { applyKey } from './input';
+ export type { Key } from './input';
+ import { Key, applyKey } from './input';
++import {completeWrittenAnswer} from '../pencil/recognition';
+ 
+ /** Variant fingerprint is analytics-only; source generation and replay are frozen. */
+ export function towerMeasureMeta(q:Run['question']){
+@@ -45,7 +45,7 @@ export function towerMeasureMeta(q:Run['question']){
+  return {...q.tower,variant:hash.toString(16).padStart(8,'0')};
+ }
+ 
+-export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: number, mastery?: MasteryPlayContext, onAbandon?: (r:RunResult)=>void, sixSeven?: SixSevenPort) {
++export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: number, mastery?: MasteryPlayContext, onAbandon?: (r:RunResult)=>void) {
+   const cfg = MODES[mode];
+   const masteryContext=mastery?{masteryMeasure:MASTERY_MEASURE_VERSION,masteryTicket:mastery.ticket,sprintTier:mastery.tier,masteryVersion:MASTERY_VERSION,masteryPassesBefore:mastery.passes,masteryCompletedBefore:mastery.completed==null?undefined:+mastery.completed,masteryVerified:+!!mastery.verified}:{};
+ 
+@@ -70,15 +70,6 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+   const [questionVersion, nextVersion] = useReducer((n: number) => n + 1, 0);
+   const tracking = useRef<PlayTracking | null>(null);
+   useEffect(() => () => { tracking.current?.quit(); trackSkills(mode, log.current); }, []);
+-  const egg = useRef(new SixSevenClock()).current;
+-  const heldQuestion = useRef<Run['question'] | null>(null);
+-  const lockedInputRange = useRef<[number, number] | null>(null);
+-  const isSixSevenLocked = useCallback((at?: number) => {
+-    const range = lockedInputRange.current;
+-    return egg.locked(Date.now()) || (at !== undefined && !!range && at >= range[0] && at < range[1]);
+-  }, [egg]);
+-  const settleEgg = () => { if (egg.settle(Date.now())) { heldQuestion.current = null; force(); } };
+-  const eggData = () => sixSeven ? egg.snapshot(Date.now()) : {};
+   const elapsed = useRef(0);
+   const startAt = useRef(0);
+   const questionStartAt = useRef(0);
+@@ -94,12 +85,12 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+   onFinishRef.current = onFinish;
+ 
+   /** Thời gian của ván: Sprint tính cả thời gian phạt; các chế độ khác là thời gian thật */
+-  const gameTime = (now: number) => now - startAt.current - egg.excluded(now) + (mode === 'sprint' ? run.penalty : 0);
++  const gameTime = (now: number) => now - startAt.current + (mode === 'sprint' ? run.penalty : 0);
+ 
+   const finish = useCallback(
+     (ms: number,cause='manual') => {
+       if (phaseRef.current === 'done') return;
+-      tracking.current?.finish({...eggData(),...(mode==='zen'?{towerMeasure:'tower-measure-v2',towerContent:'tower-content-v1',towerEnd:cause}:{}),resultValue:ms, ...masteryContext,skipped:run.skipped,penalty:run.penalty,skill:run.question.skill,questionLevel:run.level,questionD:run.question.d,score: run.score, correct: run.correct, wrong: run.wrong, floor: mode === 'zen' ? zen.summary().floor : undefined, level: usesSkillLadder(mode) ? run.maxLadder : undefined });
++      tracking.current?.finish({...(mode==='zen'?{towerMeasure:'tower-measure-v2',towerContent:'tower-content-v1',towerEnd:cause}:{}),resultValue:ms, ...masteryContext,skipped:run.skipped,penalty:run.penalty,skill:run.question.skill,questionLevel:run.level,questionD:run.question.d,score: run.score, correct: run.correct, wrong: run.wrong, floor: mode === 'zen' ? zen.summary().floor : undefined, level: usesSkillLadder(mode) ? run.maxLadder : undefined });
+       phaseRef.current = 'done';
+       elapsed.current = ms;
+       setPhase('done');
+@@ -143,7 +134,7 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+       clearInterval(id);
+       startAt.current = Date.now();
+       questionStartAt.current = startAt.current;
+-      tracking.current = beginPlay(mode, () => ({ ...eggData(), ...masteryContext,skipped:run.skipped,penalty:run.penalty,skill:run.question.skill,questionLevel:run.level,questionD:run.question.d,score: run.score, correct: run.correct, wrong: run.wrong, floor: mode === 'zen' ? zen.summary().floor : undefined, level: usesSkillLadder(mode) ? run.maxLadder : undefined }));
++      tracking.current = beginPlay(mode, () => ({ ...masteryContext,skipped:run.skipped,penalty:run.penalty,skill:run.question.skill,questionLevel:run.level,questionD:run.question.d,score: run.score, correct: run.correct, wrong: run.wrong, floor: mode === 'zen' ? zen.summary().floor : undefined, level: usesSkillLadder(mode) ? run.maxLadder : undefined }));
+       if(mode==='zen'&&run.question.tower)tracking.current?.present?.(towerMeasureMeta(run.question)!);
+       if(mastery?.ticket)void api('sprint-mastery-activate',{ticket:mastery.ticket},{timeoutMs:5000}).catch(()=>{});
+       phaseRef.current = 'playing';
+@@ -158,21 +149,10 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+   // các con số thời gian tự cập nhật trong component riêng (xem components/live.tsx).
+   useEffect(() => {
+     if (phase !== 'playing' || !cfg.durationMs) return;
+-    const left = Math.max(0, cfg.durationMs - gameTime(Date.now()));
+-    if (heldQuestion.current) return;
++    const left = Math.max(0, cfg.durationMs - (Date.now() - startAt.current));
+     const id = setTimeout(() => finish(cfg.durationMs!), left);
+     return () => clearTimeout(id);
+-  }, [phase, cfg.durationMs, finish, questionVersion, !!heldQuestion.current]);
+-
+-  // Wall-clock deadline, independent of animation completion and background frame delivery.
+-  useEffect(() => {
+-    if (!sixSeven || phase !== 'playing' || !heldQuestion.current) return;
+-    const settle = () => settleEgg();
+-    const timer = setTimeout(settle, Math.max(0, egg.deadline() - Date.now()));
+-    const visible = () => { if (!document.hidden) settle(); };
+-    document.addEventListener('visibilitychange', visible);
+-    return () => { clearTimeout(timer); document.removeEventListener('visibilitychange', visible); };
+-  }, [phase, questionVersion, !!heldQuestion.current]);
++  }, [phase, cfg.durationMs, finish]);
+ 
+   /** Thời gian đã chơi (Sprint gồm cả thời gian phạt). Gọi lúc nào cũng được, không gây vẽ lại. */
+   const getElapsed = useCallback(() => {
+@@ -194,8 +174,7 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+   };
+ 
+   const lose = (reason: 'wrong' | 'timeout' | 'skip', typed = -1) => {
+-    if (mode !== 'zen' || phaseRef.current !== 'playing' || egg.locked(Date.now())) return;
+-    settleEgg();
++    if (mode !== 'zen' || phaseRef.current !== 'playing') return;
+     const now = Date.now(); const prevCombo = run.combo;
+     if (reason === 'skip') run.skipped++; else run.wrong++;
+     captureReview(reason==='timeout'?'timedOut':reason==='skip'?'skipped':'wrong',typed<0?null:typed,now-questionStartAt.current);
+@@ -216,31 +195,31 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+   const loseRef = useRef(lose); loseRef.current = lose;
+   // Hết giờ được chấm bởi luật chơi, không phụ thuộc hoạt ảnh.
+   useEffect(() => {
+-    if (mode !== 'zen' || phase !== 'playing' || recovering || heldQuestion.current) return;
++    if (mode !== 'zen' || phase !== 'playing' || recovering) return;
+     const left = questionStartAt.current + zen.budget() - Date.now();
+     const version = guard.version;
+     const id = setTimeout(() => { if (guard.version === version) loseRef.current('timeout'); }, Math.max(0, left));
+     return () => clearTimeout(id);
+-  }, [mode, phase, recovering, questionVersion, !!heldQuestion.current]);
++  }, [mode, phase, recovering, questionVersion]);
+ 
+   const press = useCallback(
+-    (key: Key, stamp?: InputStamp) => {
+-      if (phaseRef.current === 'playing' && isSixSevenLocked(stamp?.at)) { egg.discard(); return; }
+-      settleEgg();
++    (key: Key, stamp?: InputStamp, written?: string) => {
++      const complete=written===undefined?null:completeWrittenAnswer(written,String(run.question.answer).length);
++      if(written!==undefined&&complete===null)return;
+       if (!guard.accepts(stamp)) return;
+       if (phaseRef.current !== 'playing') return;
+-      if (cfg.durationMs && gameTime(Date.now()) >= cfg.durationMs) { finish(cfg.durationMs); return; }
++      if (cfg.durationMs && Date.now() - startAt.current >= cfg.durationMs) { finish(cfg.durationMs); return; }
+       if (mode === 'zen' && Date.now() >= questionStartAt.current + zen.budget()) { loseRef.current('timeout'); return; }
+       inputDiagnostic('acceptedInputs');
+-      if (/^[0-9]$/.test(key)) tracking.current?.firstInput();
+-      const res = applyKey(input.current, key, String(run.question.answer).length);
++      if (written!==undefined||/^[0-9]$/.test(key)) tracking.current?.firstInput();
++      // A recognized answer is atomic: never truncate it or feed leftover digits into a new question.
++      const res = complete!==null?{input:'',submit:complete}:applyKey(input.current, key, String(run.question.answer).length);
+       input.current = res.input;
+       inputStore.set(res.input);
+       // Chỉ gõ thêm/xoá số: chỉ ô đáp án vẽ lại, không vẽ lại cả màn hình
+       if (res.submit === null) return;
+ 
+       const now = Date.now();
+-      const answeredQuestion = run.question;
+       const q = run.question.text, answerText = `${run.question.text} = ${run.question.answer}`;
+       const level = run.level;
+       const thinkMs = now - questionStartAt.current;
+@@ -291,20 +270,7 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+             ? { text: penaltyText(mode, o.penalty)!, bad: true }
+             : null,
+       };
+-      const terminal = !!cfg.target && run.correct >= cfg.target;
+-      if (sixSeven && isSixSeven(o.ok, answeredQuestion.answer)) {
+-        const duration = sixSeven.duration();
+-        const deadline = egg.trigger(now, duration, terminal);
+-        if (!terminal) {
+-          heldQuestion.current = answeredQuestion;
+-          const inputAt = inputNow(); lockedInputRange.current = [inputAt, inputAt + duration];
+-        }
+-        // Consume ordinary board FX here; combo audio was already given priority above.
+-        feedback.current = { ...feedback.current, kind: 'none', pop: null, levelUp: undefined };
+-        questionStartAt.current = deadline;
+-        sixSeven.show(duration, o.milestone, terminal);
+-      } else if (o.ok || usesSkillLadder(mode)) questionStartAt.current = now;
+-      if (o.ok || usesSkillLadder(mode)) { guard.advance(); nextVersion(); }
++      if (o.ok || usesSkillLadder(mode)) { questionStartAt.current = now; guard.advance(); nextVersion(); }
+ 
+       if (stopIfExhausted()) return;
+       if (cfg.target && run.correct >= cfg.target) {
+@@ -316,13 +282,19 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+     [cfg.target, finish, run],
+   );
+ 
++  const submitWritten=useCallback((text:string,stamp:InputStamp)=>press('clear',stamp,text),[press]);
++  const beginWritten=useCallback((stamp:InputStamp)=>{
++    if(!guard.accepts(stamp)||phaseRef.current!=='playing')return;
++    if(cfg.durationMs&&Date.now()-startAt.current>=cfg.durationMs)return;
++    if(mode==='zen'&&Date.now()>=questionStartAt.current+zen.budget())return;
++    tracking.current?.firstInput();
++  },[]);
++
+   /** Bỏ qua câu hiện tại (Sprint +3s, Blitz −30 điểm, Leo tháp −1 tim) */
+   const skip = useCallback((stamp?: InputStamp) => {
+-    if (phaseRef.current === 'playing' && isSixSevenLocked(stamp?.at)) { egg.discard(); return; }
+-    settleEgg();
+     if (!guard.accepts(stamp)) return;
+     if (phaseRef.current !== 'playing') return;
+-    if (cfg.durationMs && gameTime(Date.now()) >= cfg.durationMs) { finish(cfg.durationMs); return; }
++    if (cfg.durationMs && Date.now() - startAt.current >= cfg.durationMs) { finish(cfg.durationMs); return; }
+     if (mode === 'zen') { loseRef.current(Date.now() >= questionStartAt.current + zen.budget() ? 'timeout' : 'skip'); return; }
+     const now = Date.now();
+     const q = run.question.text;
+@@ -359,21 +331,18 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+     elapsed.current = phaseRef.current === 'playing' ? gameTime(Date.now()) : 0;
+     if(onAbandonRef.current&&log.current.length&&elapsed.current>0){onAbandonRef.current({mode,seed:run.stream.seed,rules:RULESET[mode],...(mastery?{sprintTier:mastery.tier,masteryVersion:MASTERY_VERSION}:{}),durationMs:elapsed.current,correct:run.correct,wrong:run.wrong,bestCombo:run.bestCombo,score:run.score,maxLevel:run.maxLevel,skipped:run.skipped,penalty:run.penalty,log:log.current,trainingTimingValid:reviewRows.current.length===log.current.length&&reviewRows.current.every(r=>!r.interrupted&&!r.speedExcluded&&Number.isFinite(r.ms)),trainingQuestionTiming:log.current.map((q,i)=>{const r=reviewRows.current[i];return !!r&&r.q===q.q&&!r.interrupted&&!r.speedExcluded&&Number.isFinite(r.ms);})});}
+     phaseRef.current = 'done';
+-    sixSeven?.cancel();
+     tracking.current?.quit(reason);
+     setPhase('done');
+     return true;
+   }, [mode, run]);
+ 
+   const endNow = useCallback(() => {
+-    if (phaseRef.current !== 'playing') return;
++    if (phaseRef.current !== 'playing') return false;
+     finish(gameTime(Date.now()));
++    return true;
+   }, [finish]);
+ 
+   return {
+-    isSixSevenLocked,
+-    displayQuestion: heldQuestion.current ?? run.question,
+-    sixSevenActive: !!heldQuestion.current,
+     poolExhausted,
+     masteryTier:mastery?.tier,
+     run,
+@@ -391,6 +360,8 @@ export function useGame(mode: ModeId, onFinish: (r: RunResult) => void, seed?: n
+     phase,
+     countdown,
+     press,
++    submitWritten,
++    beginWritten,
+     skip,
+     endNow,
+     abandon,

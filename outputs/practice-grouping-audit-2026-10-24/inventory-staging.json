@@ -1,0 +1,4204 @@
+{
+  "head": "c34b286c26a17ad3df11def0d56fa72333647849",
+  "contentVersion": "practice-operation-v1/content-2026-10-23-v2",
+  "sourceCount": 65,
+  "itemCount": 60,
+  "methodCount": 74,
+  "groups": [
+    {
+      "id": "G_POWER_RECALL",
+      "title": "Nhớ lũy thừa cơ bản",
+      "kind": "power-recall",
+      "members": [
+        "S1",
+        "S3",
+        "S5"
+      ],
+      "rule": "Luyện nhớ bình phương 3–12, các lũy thừa 2⁷–2¹¹ và lập phương 3–10."
+    },
+    {
+      "id": "G_ROOT_RECALL",
+      "title": "Nhận căn chính phương · 6–50",
+      "kind": "root-recall",
+      "members": [
+        "S2",
+        "S6",
+        "S8"
+      ],
+      "rule": "Tìm căn của các số chính phương có căn từ 6 đến 50."
+    },
+    {
+      "id": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "kind": "square-from-base",
+      "members": [
+        "S4",
+        "S7"
+      ],
+      "rule": "Tính bình phương 13–50 bằng cách tách quanh mốc 10 hoặc 25."
+    }
+  ],
+  "items": [
+    {
+      "id": "C1",
+      "title": "1 chữ số + 1 chữ số",
+      "members": [
+        "C1"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 28,
+          "sources": [
+            "C1"
+          ],
+          "sourceCounts": {
+            "C1": 28
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 28
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "2 chữ số + 1 chữ số, không nhớ",
+      "members": [
+        "C2"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 252,
+          "sources": [
+            "C2"
+          ],
+          "sourceCounts": {
+            "C2": 252
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 252
+            }
+          ],
+          "roles": [
+            {
+              "id": "units",
+              "title": "Tính ở hàng đơn vị",
+              "pool": 19,
+              "sample": "2 + 5",
+              "retained": false
+            },
+            {
+              "id": "combine",
+              "title": "Ghép lại với phần chục",
+              "pool": 63,
+              "sample": "50 + 7",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "2 chữ số + 1 chữ số, có nhớ",
+      "members": [
+        "C3"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 387,
+          "sources": [
+            "C3"
+          ],
+          "sourceCounts": {
+            "C3": 387
+          },
+          "stages": [
+            {
+              "id": "bridge",
+              "title": "Cộng đến chục gần nhất",
+              "pool": 72
+            },
+            {
+              "id": "remainder",
+              "title": "Cộng phần còn lại",
+              "pool": 72
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 387
+            }
+          ],
+          "roles": [
+            {
+              "id": "bridge",
+              "title": "Cộng đến chục gần nhất",
+              "pool": 72,
+              "sample": "43 + 7",
+              "retained": true
+            },
+            {
+              "id": "remainder",
+              "title": "Cộng phần còn lại",
+              "pool": 72,
+              "sample": "50 + 2",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "2 chữ số − 1 chữ số, có mượn",
+      "members": [
+        "C4"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 395,
+          "sources": [
+            "C4"
+          ],
+          "sourceCounts": {
+            "C4": 395
+          },
+          "stages": [
+            {
+              "id": "bridge",
+              "title": "Trừ phần đơn vị trước",
+              "pool": 63
+            },
+            {
+              "id": "remainder",
+              "title": "Trừ phần còn lại",
+              "pool": 72
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 395
+            }
+          ],
+          "roles": [
+            {
+              "id": "bridge",
+              "title": "Trừ phần đơn vị trước",
+              "pool": 63,
+              "sample": "86 − 6",
+              "retained": true
+            },
+            {
+              "id": "remainder",
+              "title": "Trừ phần còn lại",
+              "pool": 72,
+              "sample": "80 − 1",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "2 chữ số + 2 chữ số, không nhớ",
+      "members": [
+        "C5"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 655,
+          "sources": [
+            "C5"
+          ],
+          "sourceCounts": {
+            "C5": 655
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 266
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 250
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 655
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 266,
+              "sample": "45 + 50",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 250,
+              "sample": "95 + 4",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C5a",
+      "title": "2 chữ số − 2 chữ số, không mượn",
+      "members": [
+        "C5a"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C5a"
+          ],
+          "sourceCounts": {
+            "C5a": 768
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 274
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 287
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 274,
+              "sample": "35 − 20",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 287,
+              "sample": "15 − 1",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C5b",
+      "title": "2 chữ số nhỏ + 2 chữ số, có nhớ",
+      "members": [
+        "C5b"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 344,
+          "sources": [
+            "C5b"
+          ],
+          "sourceCounts": {
+            "C5b": 344
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 108
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 231
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 344
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 108,
+              "sample": "18 + 20",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 231,
+              "sample": "38 + 5",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "2 chữ số + 2 chữ số, có nhớ",
+      "members": [
+        "C6"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C6"
+          ],
+          "sourceCounts": {
+            "C6": 768
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 527
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 434
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 527,
+              "sample": "48 + 50",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 434,
+              "sample": "98 + 7",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "title": "2 chữ số − 2 chữ số, có mượn",
+      "members": [
+        "C7"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C7"
+          ],
+          "sourceCounts": {
+            "C7": 768
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 260
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 288
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 260,
+              "sample": "92 − 20",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 288,
+              "sample": "72 − 5",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "title": "3 chữ số + 2 chữ số, có nhớ",
+      "members": [
+        "C8"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C8"
+          ],
+          "sourceCounts": {
+            "C8": 768
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 736
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 673
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 736,
+              "sample": "251 + 30",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 673,
+              "sample": "281 + 9",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "title": "3 chữ số − 2 chữ số, có mượn",
+      "members": [
+        "C9"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C9"
+          ],
+          "sourceCounts": {
+            "C9": 768
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 698
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 677
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 698,
+              "sample": "230 − 20",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 677,
+              "sample": "210 − 8",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C9a",
+      "title": "3 chữ số + 2 chữ số, nhớ hai hàng",
+      "members": [
+        "C9a"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C9a"
+          ],
+          "sourceCounts": {
+            "C9a": 768
+          },
+          "stages": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 708
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 673
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 708,
+              "sample": "238 + 90",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 673,
+              "sample": "328 + 7",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "3 chữ số + 3 chữ số, có nhớ",
+      "members": [
+        "C10"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C10"
+          ],
+          "sourceCounts": {
+            "C10": 768
+          },
+          "stages": [
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 733
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 670
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 688
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 733,
+              "sample": "331 + 100",
+              "retained": true
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 670,
+              "sample": "431 + 90",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 688,
+              "sample": "521 + 9",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "3 chữ số − 3 chữ số, có mượn",
+      "members": [
+        "C11"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C11"
+          ],
+          "sourceCounts": {
+            "C11": 768
+          },
+          "stages": [
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 618
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 613
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 619
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 618,
+              "sample": "485 − 200",
+              "retained": true
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 613,
+              "sample": "285 − 60",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 619,
+              "sample": "225 − 7",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "members": [
+        "C12"
+      ],
+      "methods": [
+        {
+          "id": "−(+(n,n),n)",
+          "pool": 386,
+          "sources": [
+            "C12"
+          ],
+          "sourceCounts": {
+            "C12": 386
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 386
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 386
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 386
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 386,
+              "sample": "327 + 200",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 386,
+              "sample": "527 − 388",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "main",
+          "pool": 382,
+          "sources": [
+            "C12"
+          ],
+          "sourceCounts": {
+            "C12": 382
+          },
+          "stages": [
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 382
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 342
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 381
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 382
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 382,
+              "sample": "8562 + 500",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 381,
+              "sample": "9062 + 8",
+              "retained": true
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 342,
+              "sample": "5008 + 80",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "4 chữ số + 4 chữ số, có nhớ",
+      "members": [
+        "C13"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C13"
+          ],
+          "sourceCounts": {
+            "C13": 768
+          },
+          "stages": [
+            {
+              "id": "place-3",
+              "title": "Tính phần nghìn",
+              "pool": 753
+            },
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 676
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 684
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 757
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-3",
+              "title": "Tính phần nghìn",
+              "pool": 753,
+              "sample": "5166 + 3000",
+              "retained": true
+            },
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 676,
+              "sample": "8166 + 100",
+              "retained": true
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 684,
+              "sample": "8266 + 90",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 757,
+              "sample": "8356 + 5",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "4 chữ số − 4 chữ số, có mượn",
+      "members": [
+        "C14"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "C14"
+          ],
+          "sourceCounts": {
+            "C14": 768
+          },
+          "stages": [
+            {
+              "id": "place-3",
+              "title": "Tính phần nghìn",
+              "pool": 751
+            },
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 694
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 680
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 752
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "place-3",
+              "title": "Tính phần nghìn",
+              "pool": 751,
+              "sample": "9670 − 3000",
+              "retained": true
+            },
+            {
+              "id": "place-1",
+              "title": "Tính phần chục",
+              "pool": 680,
+              "sample": "6670 − 20",
+              "retained": true
+            },
+            {
+              "id": "place-0",
+              "title": "Tính phần đơn vị",
+              "pool": 752,
+              "sample": "6650 − 4",
+              "retained": true
+            },
+            {
+              "id": "place-2",
+              "title": "Tính phần trăm",
+              "pool": 694,
+              "sample": "1221 − 400",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M1",
+      "title": "Bảng nhân 2–5",
+      "members": [
+        "M1"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 26,
+          "sources": [
+            "M1"
+          ],
+          "sourceCounts": {
+            "M1": 26
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 26
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "Bảng nhân 6–9",
+      "members": [
+        "M2"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 22,
+          "sources": [
+            "M2"
+          ],
+          "sourceCounts": {
+            "M2": 22
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 22
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "2 chữ số × 1 chữ số, không nhớ",
+      "members": [
+        "M3"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 29,
+          "sources": [
+            "M3"
+          ],
+          "sourceCounts": {
+            "M3": 29
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 29
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 9,
+              "sample": "3 × 20",
+              "retained": false
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 4,
+              "sample": "3 × 3",
+              "retained": false
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 24,
+              "sample": "60 + 9",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "Nhân 11",
+      "members": [
+        "M4"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 79,
+          "sources": [
+            "M4"
+          ],
+          "sourceCounts": {
+            "M4": 79
+          },
+          "stages": [
+            {
+              "id": "times10",
+              "title": "Nhân với 10",
+              "pool": 79
+            },
+            {
+              "id": "add-original",
+              "title": "Cộng thêm số ban đầu",
+              "pool": 79
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 79
+            }
+          ],
+          "roles": [
+            {
+              "id": "times10",
+              "title": "Nhân với 10",
+              "pool": 79,
+              "sample": "96 × 10",
+              "retained": true
+            },
+            {
+              "id": "add-original",
+              "title": "Cộng thêm số ban đầu",
+              "pool": 79,
+              "sample": "960 + 96",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M4a",
+      "title": "2 chữ số nhỏ × 3 hoặc 4, có nhớ",
+      "members": [
+        "M4a"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 39,
+          "sources": [
+            "M4a"
+          ],
+          "sourceCounts": {
+            "M4a": 39
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 39
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 6,
+              "sample": "4 × 20",
+              "retained": false
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 12,
+              "sample": "4 × 4",
+              "retained": false
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 39,
+              "sample": "80 + 16",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "members": [
+        "M5"
+      ],
+      "methods": [
+        {
+          "id": "times5",
+          "pool": 448,
+          "sources": [
+            "M5"
+          ],
+          "sourceCounts": {
+            "M5": 448
+          },
+          "stages": [
+            {
+              "id": "halve",
+              "title": "Chia đôi",
+              "pool": 448
+            },
+            {
+              "id": "shift",
+              "title": "Nhân với số tròn",
+              "pool": 448
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 448
+            }
+          ],
+          "roles": [
+            {
+              "id": "halve",
+              "title": "Chia đôi",
+              "pool": 448,
+              "sample": "706 ÷ 2",
+              "retained": true
+            },
+            {
+              "id": "shift",
+              "title": "Nhân với số tròn",
+              "pool": 448,
+              "sample": "353 × 10",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "times25",
+          "pool": 22,
+          "sources": [
+            "M5"
+          ],
+          "sourceCounts": {
+            "M5": 22
+          },
+          "stages": [
+            {
+              "id": "quarter",
+              "title": "Chia cho 4",
+              "pool": 22
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 22
+            }
+          ],
+          "roles": [
+            {
+              "id": "quarter",
+              "title": "Chia cho 4",
+              "pool": 22,
+              "sample": "80 ÷ 4",
+              "retained": true
+            },
+            {
+              "id": "shift",
+              "title": "Nhân với số tròn",
+              "pool": 22,
+              "sample": "20 × 100",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "2 chữ số × 1 chữ số, có nhớ",
+      "members": [
+        "M6"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 477,
+          "sources": [
+            "M6"
+          ],
+          "sourceCounts": {
+            "M6": 477
+          },
+          "stages": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 63
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 32
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 415
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 477
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 63,
+              "sample": "7 × 80",
+              "retained": true
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 32,
+              "sample": "7 × 3",
+              "retained": true
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 415,
+              "sample": "560 + 21",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "title": "12–19 × 12–19",
+      "members": [
+        "M7"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 36,
+          "sources": [
+            "M7"
+          ],
+          "sourceCounts": {
+            "M7": 36
+          },
+          "stages": [
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 36
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 36
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 8,
+              "sample": "18 × 10",
+              "retained": false
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 36,
+              "sample": "18 × 7",
+              "retained": true
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 36,
+              "sample": "180 + 126",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "title": "Số gần 100",
+      "members": [
+        "M8"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 171,
+          "sources": [
+            "M8"
+          ],
+          "sourceCounts": {
+            "M8": 171
+          },
+          "stages": [
+            {
+              "id": "gap",
+              "title": "Tính phần chênh so với 100",
+              "pool": 110
+            },
+            {
+              "id": "combine",
+              "title": "Ghép phần chênh",
+              "pool": 171
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 171
+            }
+          ],
+          "roles": [
+            {
+              "id": "hundred",
+              "title": "Nhân với 100",
+              "pool": 18,
+              "sample": "105 × 100",
+              "retained": false
+            },
+            {
+              "id": "gap",
+              "title": "Tính phần chênh so với 100",
+              "pool": 110,
+              "sample": "105 × 9",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Ghép phần chênh",
+              "pool": 171,
+              "sample": "10500 − 945",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M9",
+      "title": "3 chữ số × 1 chữ số",
+      "members": [
+        "M9"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "M9"
+          ],
+          "sourceCounts": {
+            "M9": 768
+          },
+          "stages": [
+            {
+              "id": "product-2",
+              "title": "Nhân phần trăm",
+              "pool": 63
+            },
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 63
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 35
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 453
+            },
+            {
+              "id": "sum-2",
+              "title": "Cộng các tích thành phần",
+              "pool": 615
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-2",
+              "title": "Nhân phần trăm",
+              "pool": 63,
+              "sample": "6 × 800",
+              "retained": true
+            },
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 63,
+              "sample": "6 × 60",
+              "retained": true
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 35,
+              "sample": "6 × 7",
+              "retained": true
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 453,
+              "sample": "4800 + 360",
+              "retained": true
+            },
+            {
+              "id": "sum-2",
+              "title": "Cộng các tích thành phần",
+              "pool": 615,
+              "sample": "5160 + 42",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M10",
+      "title": "2 chữ số × 2 chữ số tổng quát",
+      "members": [
+        "M10"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "M10"
+          ],
+          "sourceCounts": {
+            "M10": 768
+          },
+          "stages": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 374
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 403
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 753
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 374,
+              "sample": "27 × 70",
+              "retained": true
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 403,
+              "sample": "27 × 3",
+              "retained": true
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 753,
+              "sample": "1890 + 81",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M11",
+      "title": "2 chữ số lớn × 2 chữ số lớn",
+      "members": [
+        "M11"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "M11"
+          ],
+          "sourceCounts": {
+            "M11": 768
+          },
+          "stages": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 198
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 304
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 759
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 198,
+              "sample": "84 × 60",
+              "retained": true
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 304,
+              "sample": "84 × 2",
+              "retained": true
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 759,
+              "sample": "5040 + 168",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M12",
+      "title": "3 chữ số × 2 chữ số",
+      "members": [
+        "M12"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "M12"
+          ],
+          "sourceCounts": {
+            "M12": 768
+          },
+          "stages": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 645
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 598
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 699
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "product-1",
+              "title": "Nhân phần chục",
+              "pool": 645,
+              "sample": "732 × 10",
+              "retained": true
+            },
+            {
+              "id": "product-0",
+              "title": "Nhân phần đơn vị",
+              "pool": 598,
+              "sample": "732 × 8",
+              "retained": true
+            },
+            {
+              "id": "sum-1",
+              "title": "Cộng các tích thành phần",
+              "pool": 699,
+              "sample": "7320 + 5856",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "title": "Chia hết cho 2–5",
+      "members": [
+        "D1"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 28,
+          "sources": [
+            "D1"
+          ],
+          "sourceCounts": {
+            "D1": 28
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 28
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "title": "Chia hết bảng 6–9",
+      "members": [
+        "D2"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 28,
+          "sources": [
+            "D2"
+          ],
+          "sourceCounts": {
+            "D2": 28
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 28
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "title": "Số dư (2 chữ số ÷ 1 chữ số)",
+      "members": [
+        "D3"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 453,
+          "sources": [
+            "D3"
+          ],
+          "sourceCounts": {
+            "D3": 453
+          },
+          "stages": [
+            {
+              "id": "quotient",
+              "title": "Tìm thương nguyên",
+              "pool": 453
+            },
+            {
+              "id": "multiple",
+              "title": "Tính phần đã chia hết",
+              "pool": 91
+            },
+            {
+              "id": "remainder",
+              "title": "Tính số dư",
+              "pool": 271
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 453
+            }
+          ],
+          "roles": [
+            {
+              "id": "quotient",
+              "title": "Tìm thương nguyên",
+              "pool": 453,
+              "sample": "Thương nguyên của 30 ÷ 7",
+              "retained": true
+            },
+            {
+              "id": "multiple",
+              "title": "Tính phần đã chia hết",
+              "pool": 91,
+              "sample": "4 × 7",
+              "retained": true
+            },
+            {
+              "id": "remainder",
+              "title": "Tính số dư",
+              "pool": 271,
+              "sample": "30 − 28",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "title": "2–3 chữ số ÷ 1 chữ số, thương 2 chữ số",
+      "members": [
+        "D4"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 84,
+          "sources": [
+            "D4"
+          ],
+          "sourceCounts": {
+            "D4": 84
+          },
+          "stages": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 84
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 80
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 48
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 84
+            }
+          ],
+          "roles": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 84,
+              "sample": "Phần chục của thương 184 ÷ 8",
+              "retained": true
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 12,
+              "sample": "8 × 20",
+              "retained": false
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 80,
+              "sample": "184 − 160",
+              "retained": true
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 48,
+              "sample": "24 ÷ 8",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 14,
+              "sample": "20 + 3",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D4a",
+      "title": "3 chữ số ÷ 1 chữ số, thương 31–79",
+      "members": [
+        "D4a"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 200,
+          "sources": [
+            "D4a"
+          ],
+          "sourceCounts": {
+            "D4a": 200
+          },
+          "stages": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 200
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 25
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 187
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 40
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 40
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 200
+            }
+          ],
+          "roles": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 200,
+              "sample": "Phần chục của thương 532 ÷ 7",
+              "retained": true
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 25,
+              "sample": "7 × 70",
+              "retained": true
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 187,
+              "sample": "532 − 490",
+              "retained": true
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 40,
+              "sample": "42 ÷ 7",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 40,
+              "sample": "70 + 6",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "title": "3 chữ số ÷ 1 chữ số",
+      "members": [
+        "D5"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "D5"
+          ],
+          "sourceCounts": {
+            "D5": 768
+          },
+          "stages": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 699
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 119
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 615
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 63
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 241
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 699,
+              "sample": "Phần chục của thương 798 ÷ 6",
+              "retained": true
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 119,
+              "sample": "6 × 130",
+              "retained": true
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 615,
+              "sample": "798 − 780",
+              "retained": true
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 63,
+              "sample": "18 ÷ 6",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 241,
+              "sample": "130 + 3",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D6",
+      "title": "3 chữ số ÷ 2 chữ số",
+      "members": [
+        "D6"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 640,
+          "sources": [
+            "D6"
+          ],
+          "sourceCounts": {
+            "D6": 640
+          },
+          "stages": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 588
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 71
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 543
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 171
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 35
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 640
+            }
+          ],
+          "roles": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 588,
+              "sample": "Phần chục của thương 351 ÷ 27",
+              "retained": true
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 71,
+              "sample": "27 × 10",
+              "retained": true
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 543,
+              "sample": "351 − 270",
+              "retained": true
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 171,
+              "sample": "81 ÷ 27",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 35,
+              "sample": "10 + 3",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D7",
+      "title": "4 chữ số ÷ 2 chữ số",
+      "members": [
+        "D7"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "D7"
+          ],
+          "sourceCounts": {
+            "D7": 768
+          },
+          "stages": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 690
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 163
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 664
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 290
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 50
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "estimate",
+              "title": "Tìm phần chục của thương",
+              "pool": 690,
+              "sample": "Phần chục của thương 2268 ÷ 36",
+              "retained": true
+            },
+            {
+              "id": "multiple",
+              "title": "Nhân lại phần thương đã tìm",
+              "pool": 163,
+              "sample": "36 × 60",
+              "retained": true
+            },
+            {
+              "id": "left",
+              "title": "Tính phần còn lại",
+              "pool": 664,
+              "sample": "2268 − 2160",
+              "retained": true
+            },
+            {
+              "id": "units",
+              "title": "Chia phần còn lại",
+              "pool": 290,
+              "sample": "108 ÷ 36",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Ghép thương",
+              "pool": 50,
+              "sample": "60 + 3",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P1",
+      "title": "10%, 50% của số tròn",
+      "members": [
+        "P1"
+      ],
+      "methods": [
+        {
+          "id": "percent-10",
+          "pool": 97,
+          "sources": [
+            "P1"
+          ],
+          "sourceCounts": {
+            "P1": 97
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 97
+            }
+          ],
+          "roles": []
+        },
+        {
+          "id": "percent-50",
+          "pool": 241,
+          "sources": [
+            "P1"
+          ],
+          "sourceCounts": {
+            "P1": 241
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 241
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "25%, 75%, 20%",
+      "members": [
+        "P2"
+      ],
+      "methods": [
+        {
+          "id": "percent-75",
+          "pool": 96,
+          "sources": [
+            "P2"
+          ],
+          "sourceCounts": {
+            "P2": 96
+          },
+          "stages": [
+            {
+              "id": "half",
+              "title": "Chia đôi",
+              "pool": 96
+            },
+            {
+              "id": "quarter",
+              "title": "Chia đôi để được một phần tư",
+              "pool": 96
+            },
+            {
+              "id": "three",
+              "title": "Lấy ba phần tư",
+              "pool": 96
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 96
+            }
+          ],
+          "roles": [
+            {
+              "id": "half",
+              "title": "Chia đôi",
+              "pool": 96,
+              "sample": "80 ÷ 2",
+              "retained": true
+            },
+            {
+              "id": "quarter",
+              "title": "Chia đôi để được một phần tư",
+              "pool": 96,
+              "sample": "40 ÷ 2",
+              "retained": true
+            },
+            {
+              "id": "three",
+              "title": "Lấy ba phần tư",
+              "pool": 96,
+              "sample": "20 × 3",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "percent-25",
+          "pool": 96,
+          "sources": [
+            "P2"
+          ],
+          "sourceCounts": {
+            "P2": 96
+          },
+          "stages": [
+            {
+              "id": "half",
+              "title": "Chia đôi",
+              "pool": 96
+            },
+            {
+              "id": "quarter",
+              "title": "Chia đôi để được một phần tư",
+              "pool": 96
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 96
+            }
+          ],
+          "roles": [
+            {
+              "id": "half",
+              "title": "Chia đôi",
+              "pool": 96,
+              "sample": "212 ÷ 2",
+              "retained": true
+            },
+            {
+              "id": "quarter",
+              "title": "Chia đôi để được một phần tư",
+              "pool": 96,
+              "sample": "106 ÷ 2",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "percent-20",
+          "pool": 77,
+          "sources": [
+            "P2"
+          ],
+          "sourceCounts": {
+            "P2": 77
+          },
+          "stages": [
+            {
+              "id": "double",
+              "title": "Nhân đôi",
+              "pool": 77
+            },
+            {
+              "id": "shift",
+              "title": "Chia cho 10",
+              "pool": 77
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 77
+            }
+          ],
+          "roles": [
+            {
+              "id": "double",
+              "title": "Nhân đôi",
+              "pool": 77,
+              "sample": "185 × 2",
+              "retained": true
+            },
+            {
+              "id": "shift",
+              "title": "Chia cho 10",
+              "pool": 77,
+              "sample": "370 ÷ 10",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Phân số của một số",
+      "members": [
+        "P3"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 245,
+          "sources": [
+            "P3"
+          ],
+          "sourceCounts": {
+            "P3": 245
+          },
+          "stages": [
+            {
+              "id": "unit",
+              "title": "Tìm một phần",
+              "pool": 147
+            },
+            {
+              "id": "scale",
+              "title": "Lấy đủ số phần",
+              "pool": 147
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 245
+            }
+          ],
+          "roles": [
+            {
+              "id": "unit",
+              "title": "Tìm một phần",
+              "pool": 147,
+              "sample": "235 ÷ 5",
+              "retained": true
+            },
+            {
+              "id": "scale",
+              "title": "Lấy đủ số phần",
+              "pool": 147,
+              "sample": "47 × 2",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "5%, 15%",
+      "members": [
+        "P4"
+      ],
+      "methods": [
+        {
+          "id": "percent-15",
+          "pool": 24,
+          "sources": [
+            "P4"
+          ],
+          "sourceCounts": {
+            "P4": 24
+          },
+          "stages": [
+            {
+              "id": "ten",
+              "title": "Tìm 10%",
+              "pool": 24
+            },
+            {
+              "id": "five",
+              "title": "Chia đôi để tìm 5%",
+              "pool": 24
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 24
+            }
+          ],
+          "roles": [
+            {
+              "id": "ten",
+              "title": "Tìm 10%",
+              "pool": 24,
+              "sample": "300 ÷ 10",
+              "retained": true
+            },
+            {
+              "id": "five",
+              "title": "Chia đôi để tìm 5%",
+              "pool": 24,
+              "sample": "30 ÷ 2",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Cộng 10% và 5%",
+              "pool": 24,
+              "sample": "30 + 15",
+              "retained": false
+            }
+          ]
+        },
+        {
+          "id": "percent-5",
+          "pool": 24,
+          "sources": [
+            "P4"
+          ],
+          "sourceCounts": {
+            "P4": 24
+          },
+          "stages": [
+            {
+              "id": "ten",
+              "title": "Tìm 10%",
+              "pool": 24
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 24
+            }
+          ],
+          "roles": [
+            {
+              "id": "ten",
+              "title": "Tìm 10%",
+              "pool": 24,
+              "sample": "480 ÷ 10",
+              "retained": true
+            },
+            {
+              "id": "five",
+              "title": "Chia đôi để tìm 5%",
+              "pool": 24,
+              "sample": "48 ÷ 2",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "title": "x% tuỳ ý",
+      "members": [
+        "P5"
+      ],
+      "methods": [
+        {
+          "id": "percent-general",
+          "pool": 476,
+          "sources": [
+            "P5"
+          ],
+          "sourceCounts": {
+            "P5": 476
+          },
+          "stages": [
+            {
+              "id": "five",
+              "title": "Tìm 5%",
+              "pool": 28
+            },
+            {
+              "id": "scale",
+              "title": "Lấy đủ số phần 5%",
+              "pool": 340
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 476
+            }
+          ],
+          "roles": [
+            {
+              "id": "five",
+              "title": "Tìm 5%",
+              "pool": 28,
+              "sample": "520 ÷ 20",
+              "retained": true
+            },
+            {
+              "id": "scale",
+              "title": "Lấy đủ số phần 5%",
+              "pool": 340,
+              "sample": "26 × 8",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6",
+      "title": "Tăng/giảm x%",
+      "members": [
+        "P6"
+      ],
+      "methods": [
+        {
+          "id": "change-giảm",
+          "pool": 196,
+          "sources": [
+            "P6"
+          ],
+          "sourceCounts": {
+            "P6": 196
+          },
+          "stages": [
+            {
+              "id": "five",
+              "title": "Tìm 5%",
+              "pool": 28
+            },
+            {
+              "id": "scale",
+              "title": "Tìm phần tăng hoặc giảm",
+              "pool": 181
+            },
+            {
+              "id": "combine",
+              "title": "Tính giá trị mới",
+              "pool": 196
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 196
+            }
+          ],
+          "roles": [
+            {
+              "id": "five",
+              "title": "Tìm 5%",
+              "pool": 28,
+              "sample": "60 ÷ 20",
+              "retained": true
+            },
+            {
+              "id": "scale",
+              "title": "Tìm phần tăng hoặc giảm",
+              "pool": 181,
+              "sample": "3 × 8",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Tính giá trị mới",
+              "pool": 196,
+              "sample": "60 − 24",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "change-tăng",
+          "pool": 196,
+          "sources": [
+            "P6"
+          ],
+          "sourceCounts": {
+            "P6": 196
+          },
+          "stages": [
+            {
+              "id": "five",
+              "title": "Tìm 5%",
+              "pool": 28
+            },
+            {
+              "id": "scale",
+              "title": "Tìm phần tăng hoặc giảm",
+              "pool": 181
+            },
+            {
+              "id": "combine",
+              "title": "Tính giá trị mới",
+              "pool": 196
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 196
+            }
+          ],
+          "roles": [
+            {
+              "id": "five",
+              "title": "Tìm 5%",
+              "pool": 28,
+              "sample": "80 ÷ 20",
+              "retained": true
+            },
+            {
+              "id": "scale",
+              "title": "Tìm phần tăng hoặc giảm",
+              "pool": 181,
+              "sample": "4 × 6",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Tính giá trị mới",
+              "pool": 196,
+              "sample": "80 + 24",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7",
+      "title": "Tìm số gốc",
+      "members": [
+        "P7"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 196,
+          "sources": [
+            "P7"
+          ],
+          "sourceCounts": {
+            "P7": 196
+          },
+          "stages": [
+            {
+              "id": "hundred",
+              "title": "Đổi về một trăm phần",
+              "pool": 117
+            },
+            {
+              "id": "divide",
+              "title": "Tìm số gốc",
+              "pool": 196
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 196
+            }
+          ],
+          "roles": [
+            {
+              "id": "hundred",
+              "title": "Đổi về một trăm phần",
+              "pool": 117,
+              "sample": "108 × 100",
+              "retained": true
+            },
+            {
+              "id": "divide",
+              "title": "Tìm số gốc",
+              "pool": 196,
+              "sample": "10800 ÷ 20",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G_POWER_RECALL",
+      "title": "Nhớ lũy thừa cơ bản",
+      "members": [
+        "S1",
+        "S3",
+        "S5"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 23,
+          "sources": [
+            "S1",
+            "S3",
+            "S5"
+          ],
+          "sourceCounts": {
+            "S1": 10,
+            "S3": 5,
+            "S5": 8
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 23
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "G_ROOT_RECALL",
+      "title": "Nhận căn chính phương · 6–50",
+      "members": [
+        "S2",
+        "S6",
+        "S8"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 45,
+          "sources": [
+            "S2",
+            "S6",
+            "S8"
+          ],
+          "sourceCounts": {
+            "S2": 7,
+            "S6": 13,
+            "S8": 25
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 45
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "members": [
+        "S4",
+        "S7"
+      ],
+      "methods": [
+        {
+          "id": "square",
+          "pool": 38,
+          "sources": [
+            "S4",
+            "S7"
+          ],
+          "sourceCounts": {
+            "S4": 13,
+            "S7": 25
+          },
+          "stages": [
+            {
+              "id": "delta",
+              "title": "Tìm phần hơn mốc quen thuộc",
+              "pool": 38
+            },
+            {
+              "id": "cross",
+              "title": "Tính hai lần tích với mốc",
+              "pool": 37
+            },
+            {
+              "id": "square",
+              "title": "Bình phương phần chênh",
+              "pool": 25
+            },
+            {
+              "id": "partial",
+              "title": "Cộng với bình phương mốc",
+              "pool": 38
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 38
+            }
+          ],
+          "roles": [
+            {
+              "id": "delta",
+              "title": "Tìm phần hơn mốc quen thuộc",
+              "pool": 38,
+              "sample": "23 − 10",
+              "retained": true
+            },
+            {
+              "id": "cross",
+              "title": "Tính hai lần tích với mốc",
+              "pool": 37,
+              "sample": "20 × 13",
+              "retained": true
+            },
+            {
+              "id": "square",
+              "title": "Bình phương phần chênh",
+              "pool": 25,
+              "sample": "13²",
+              "retained": true
+            },
+            {
+              "id": "partial",
+              "title": "Cộng với bình phương mốc",
+              "pool": 38,
+              "sample": "100 + 260",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Cộng phần bình phương còn lại",
+              "pool": 38,
+              "sample": "360 + 169",
+              "retained": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "members": [
+        "S9"
+      ],
+      "methods": [
+        {
+          "id": "root",
+          "pool": 49,
+          "sources": [
+            "S9"
+          ],
+          "sourceCounts": {
+            "S9": 49
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 49
+            }
+          ],
+          "roles": []
+        },
+        {
+          "id": "square",
+          "pool": 49,
+          "sources": [
+            "S9"
+          ],
+          "sourceCounts": {
+            "S9": 49
+          },
+          "stages": [
+            {
+              "id": "delta",
+              "title": "Tìm phần hơn mốc quen thuộc",
+              "pool": 49
+            },
+            {
+              "id": "cross",
+              "title": "Tính hai lần tích với mốc",
+              "pool": 48
+            },
+            {
+              "id": "square",
+              "title": "Bình phương phần chênh",
+              "pool": 49
+            },
+            {
+              "id": "partial",
+              "title": "Cộng với bình phương mốc",
+              "pool": 49
+            },
+            {
+              "id": "combine",
+              "title": "Cộng phần bình phương còn lại",
+              "pool": 49
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 49
+            }
+          ],
+          "roles": [
+            {
+              "id": "delta",
+              "title": "Tìm phần hơn mốc quen thuộc",
+              "pool": 49,
+              "sample": "64 − 50",
+              "retained": true
+            },
+            {
+              "id": "cross",
+              "title": "Tính hai lần tích với mốc",
+              "pool": 48,
+              "sample": "100 × 14",
+              "retained": true
+            },
+            {
+              "id": "square",
+              "title": "Bình phương phần chênh",
+              "pool": 49,
+              "sample": "14²",
+              "retained": true
+            },
+            {
+              "id": "partial",
+              "title": "Cộng với bình phương mốc",
+              "pool": 49,
+              "sample": "2500 + 1400",
+              "retained": true
+            },
+            {
+              "id": "combine",
+              "title": "Cộng phần bình phương còn lại",
+              "pool": 49,
+              "sample": "3900 + 196",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X1",
+      "title": "Tìm ẩn cộng 1 chữ số",
+      "members": [
+        "X1"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 112,
+          "sources": [
+            "X1"
+          ],
+          "sourceCounts": {
+            "X1": 112
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 112
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "X2",
+      "title": "Thứ tự phép tính",
+      "members": [
+        "X2"
+      ],
+      "methods": [
+        {
+          "id": "+(n,×(n,n))",
+          "pool": 391,
+          "sources": [
+            "X2"
+          ],
+          "sourceCounts": {
+            "X2": 391
+          },
+          "stages": [
+            {
+              "id": "rootr",
+              "title": "Tính tích thành phần",
+              "pool": 28
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 360
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 391
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootr",
+              "title": "Tính tích thành phần",
+              "pool": 28,
+              "sample": "3 × 6",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 360,
+              "sample": "28 + 18",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "−(n,×(n,n))",
+          "pool": 377,
+          "sources": [
+            "X2"
+          ],
+          "sourceCounts": {
+            "X2": 377
+          },
+          "stages": [
+            {
+              "id": "rootr",
+              "title": "Tính tích thành phần",
+              "pool": 28
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 369
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 377
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootr",
+              "title": "Tính tích thành phần",
+              "pool": 28,
+              "sample": "5 × 9",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 369,
+              "sample": "56 − 45",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X3",
+      "title": "Tìm ẩn cộng 2 chữ số",
+      "members": [
+        "X3"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 768,
+          "sources": [
+            "X3"
+          ],
+          "sourceCounts": {
+            "X3": 768
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "X4",
+      "title": "Tìm ẩn nhân",
+      "members": [
+        "X4"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 126,
+          "sources": [
+            "X4"
+          ],
+          "sourceCounts": {
+            "X4": 126
+          },
+          "stages": [
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 126
+            }
+          ],
+          "roles": []
+        }
+      ]
+    },
+    {
+      "id": "X5",
+      "title": "Có ngoặc",
+      "members": [
+        "X5"
+      ],
+      "methods": [
+        {
+          "id": "×(−(n,n),n)",
+          "pool": 381,
+          "sources": [
+            "X5"
+          ],
+          "sourceCounts": {
+            "X5": 381
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 333
+            },
+            {
+              "id": "root",
+              "title": "Tính tích thành phần",
+              "pool": 194
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 381
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 333,
+              "sample": "43 − 36",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Tính tích thành phần",
+              "pool": 194,
+              "sample": "7 × 7",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "×(+(n,n),n)",
+          "pool": 387,
+          "sources": [
+            "X5"
+          ],
+          "sourceCounts": {
+            "X5": 387
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 299
+            },
+            {
+              "id": "root",
+              "title": "Tính tích thành phần",
+              "pool": 252
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 387
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 299,
+              "sample": "39 + 17",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Tính tích thành phần",
+              "pool": 252,
+              "sample": "56 × 9",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "members": [
+        "X5a"
+      ],
+      "methods": [
+        {
+          "id": "−(×(+(n,n),n),n)",
+          "pool": 377,
+          "sources": [
+            "X5a"
+          ],
+          "sourceCounts": {
+            "X5a": 377
+          },
+          "stages": [
+            {
+              "id": "rootll",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 228
+            },
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 195
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 363
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 377
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootll",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 228,
+              "sample": "32 + 20",
+              "retained": true
+            },
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 195,
+              "sample": "52 × 5",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 363,
+              "sample": "260 − 22",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "+(×(+(n,n),n),n)",
+          "pool": 391,
+          "sources": [
+            "X5a"
+          ],
+          "sourceCounts": {
+            "X5a": 391
+          },
+          "stages": [
+            {
+              "id": "rootll",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 235
+            },
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 201
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 384
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 391
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootll",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 235,
+              "sample": "29 + 17",
+              "retained": true
+            },
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 201,
+              "sample": "46 × 4",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 384,
+              "sample": "184 + 25",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X6",
+      "title": "Ba phép tính",
+      "members": [
+        "X6"
+      ],
+      "methods": [
+        {
+          "id": "−(×(n,n),÷(n,n))",
+          "pool": 384,
+          "sources": [
+            "X6"
+          ],
+          "sourceCounts": {
+            "X6": 384
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 28
+            },
+            {
+              "id": "rootr",
+              "title": "Tính thương thành phần",
+              "pool": 30
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 150
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 384
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 28,
+              "sample": "5 × 3",
+              "retained": true
+            },
+            {
+              "id": "rootr",
+              "title": "Tính thương thành phần",
+              "pool": 30,
+              "sample": "15 ÷ 3",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 150,
+              "sample": "15 − 5",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "+(×(n,n),÷(n,n))",
+          "pool": 384,
+          "sources": [
+            "X6"
+          ],
+          "sourceCounts": {
+            "X6": 384
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 28
+            },
+            {
+              "id": "rootr",
+              "title": "Tính thương thành phần",
+              "pool": 30
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 143
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 384
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 28,
+              "sample": "8 × 4",
+              "retained": true
+            },
+            {
+              "id": "rootr",
+              "title": "Tính thương thành phần",
+              "pool": 30,
+              "sample": "10 ÷ 2",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 143,
+              "sample": "32 + 5",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X7",
+      "title": "Hiệu hai bình phương",
+      "members": [
+        "X7"
+      ],
+      "methods": [
+        {
+          "id": "main",
+          "pool": 72,
+          "sources": [
+            "X7"
+          ],
+          "sourceCounts": {
+            "X7": 72
+          },
+          "stages": [
+            {
+              "id": "difference",
+              "title": "Lấy hiệu hai bình phương",
+              "pool": 72
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 72
+            }
+          ],
+          "roles": [
+            {
+              "id": "mid-square",
+              "title": "Bình phương mốc giữa",
+              "pool": 8,
+              "sample": "70²",
+              "retained": false
+            },
+            {
+              "id": "gap-square",
+              "title": "Bình phương phần chênh",
+              "pool": 9,
+              "sample": "3²",
+              "retained": false
+            },
+            {
+              "id": "difference",
+              "title": "Lấy hiệu hai bình phương",
+              "pool": 72,
+              "sample": "4900 − 9",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "members": [
+        "X8"
+      ],
+      "methods": [
+        {
+          "id": "−(power(n),root(n))",
+          "pool": 77,
+          "sources": [
+            "X8"
+          ],
+          "sourceCounts": {
+            "X8": 77
+          },
+          "stages": [
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 77
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 77
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Tính phần lũy thừa",
+              "pool": 7,
+              "sample": "9²",
+              "retained": false
+            },
+            {
+              "id": "rootr",
+              "title": "Tính phần căn",
+              "pool": 11,
+              "sample": "√64",
+              "retained": false
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 77,
+              "sample": "81 − 8",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "−(+(root(n),power(n)),n)",
+          "pool": 691,
+          "sources": [
+            "X8"
+          ],
+          "sourceCounts": {
+            "X8": 691
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 110
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 680
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 691
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootll",
+              "title": "Tính phần căn",
+              "pool": 11,
+              "sample": "√64",
+              "retained": false
+            },
+            {
+              "id": "rootlr",
+              "title": "Tính phần lũy thừa",
+              "pool": 10,
+              "sample": "8²",
+              "retained": false
+            },
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 110,
+              "sample": "8 + 64",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 680,
+              "sample": "72 − 7",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "X9",
+      "title": "Nhiều tầng",
+      "members": [
+        "X9"
+      ],
+      "methods": [
+        {
+          "id": "×(+(root(n),n),n)",
+          "pool": 768,
+          "sources": [
+            "X9"
+          ],
+          "sourceCounts": {
+            "X9": 768
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 164
+            },
+            {
+              "id": "root",
+              "title": "Tính tích thành phần",
+              "pool": 271
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 768
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootll",
+              "title": "Tính phần căn",
+              "pool": 15,
+              "sample": "√169",
+              "retained": false
+            },
+            {
+              "id": "rootl",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 164,
+              "sample": "13 + 3",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Tính tích thành phần",
+              "pool": 271,
+              "sample": "16 × 7",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "title": "Chuỗi hai tầng",
+      "members": [
+        "T1"
+      ],
+      "methods": [
+        {
+          "id": "−(power(n),×(n,n))",
+          "pool": 477,
+          "sources": [
+            "T1"
+          ],
+          "sourceCounts": {
+            "T1": 477
+          },
+          "stages": [
+            {
+              "id": "rootl",
+              "title": "Tính phần lũy thừa",
+              "pool": 20
+            },
+            {
+              "id": "rootr",
+              "title": "Tính tích thành phần",
+              "pool": 177
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 471
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 477
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Tính phần lũy thừa",
+              "pool": 20,
+              "sample": "44²",
+              "retained": true
+            },
+            {
+              "id": "rootr",
+              "title": "Tính tích thành phần",
+              "pool": 177,
+              "sample": "19 × 28",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 471,
+              "sample": "1936 − 532",
+              "retained": true
+            }
+          ]
+        },
+        {
+          "id": "+(×(n,n),root(n))",
+          "pool": 291,
+          "sources": [
+            "T1"
+          ],
+          "sourceCounts": {
+            "T1": 291
+          },
+          "stages": [
+            {
+              "id": "rootr",
+              "title": "Tính phần căn",
+              "pool": 25
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 291
+            },
+            {
+              "id": "direct",
+              "title": "Làm thẳng",
+              "pool": 291
+            }
+          ],
+          "roles": [
+            {
+              "id": "rootl",
+              "title": "Tính tích thành phần",
+              "pool": 19,
+              "sample": "76 × 25",
+              "retained": false
+            },
+            {
+              "id": "rootr",
+              "title": "Tính phần căn",
+              "pool": 25,
+              "sample": "√1849",
+              "retained": true
+            },
+            {
+              "id": "root",
+              "title": "Ghép các kết quả trung gian",
+              "pool": 291,
+              "sample": "1900 + 43",
+              "retained": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "group": "G_POWER_RECALL",
+      "mode": "sprint",
+      "weakSource": "S3",
+      "result": {
+        "correct": 18,
+        "qualified": 18,
+        "total": 20,
+        "passed": true,
+        "timingInvalid": 0
+      },
+      "bySource": {
+        "S3": {
+          "seen": 5,
+          "qualified": 3
+        },
+        "S5": {
+          "seen": 7,
+          "qualified": 7
+        },
+        "S1": {
+          "seen": 8,
+          "qualified": 8
+        }
+      },
+      "oldEvidenceIncluded": {
+        "S1": false,
+        "S3": false,
+        "S5": false
+      },
+      "completionKeys": [
+        "practice-operation-v1/content-2026-10-23-v2|G_POWER_RECALL|main|direct"
+      ],
+      "goalKeys": [
+        "[\"practice-operation-v1/content-2026-10-23-v2\",\"sprint\",\"G_POWER_RECALL\",\"main\"]"
+      ]
+    },
+    {
+      "group": "G_POWER_RECALL",
+      "mode": "blitz",
+      "weakSource": "S3",
+      "result": {
+        "correct": 18,
+        "qualified": 18,
+        "total": 20,
+        "passed": true,
+        "timingInvalid": 0
+      },
+      "bySource": {
+        "S5": {
+          "seen": 7,
+          "qualified": 7
+        },
+        "S3": {
+          "seen": 5,
+          "qualified": 3
+        },
+        "S1": {
+          "seen": 8,
+          "qualified": 8
+        }
+      },
+      "oldEvidenceIncluded": {
+        "S1": false,
+        "S3": false,
+        "S5": false
+      },
+      "completionKeys": [
+        "practice-operation-v1/content-2026-10-23-v2|G_POWER_RECALL|main|direct"
+      ],
+      "goalKeys": [
+        "[\"practice-operation-v1/content-2026-10-23-v2\",\"blitz\",\"G_POWER_RECALL\",\"main\"]"
+      ]
+    },
+    {
+      "group": "G_ROOT_RECALL",
+      "mode": "sprint",
+      "weakSource": "S2",
+      "result": {
+        "correct": 18,
+        "qualified": 18,
+        "total": 20,
+        "passed": true,
+        "timingInvalid": 0
+      },
+      "bySource": {
+        "S6": {
+          "seen": 7,
+          "qualified": 7
+        },
+        "S8": {
+          "seen": 6,
+          "qualified": 6
+        },
+        "S2": {
+          "seen": 7,
+          "qualified": 5
+        }
+      },
+      "oldEvidenceIncluded": {
+        "S2": false,
+        "S6": false,
+        "S8": false
+      },
+      "completionKeys": [
+        "practice-operation-v1/content-2026-10-23-v2|G_ROOT_RECALL|main|direct"
+      ],
+      "goalKeys": [
+        "[\"practice-operation-v1/content-2026-10-23-v2\",\"sprint\",\"G_ROOT_RECALL\",\"main\"]"
+      ]
+    },
+    {
+      "group": "G_ROOT_RECALL",
+      "mode": "blitz",
+      "weakSource": "S2",
+      "result": {
+        "correct": 18,
+        "qualified": 18,
+        "total": 20,
+        "passed": true,
+        "timingInvalid": 0
+      },
+      "bySource": {
+        "S2": {
+          "seen": 7,
+          "qualified": 5
+        },
+        "S8": {
+          "seen": 6,
+          "qualified": 6
+        },
+        "S6": {
+          "seen": 7,
+          "qualified": 7
+        }
+      },
+      "oldEvidenceIncluded": {
+        "S2": false,
+        "S6": false,
+        "S8": false
+      },
+      "completionKeys": [
+        "practice-operation-v1/content-2026-10-23-v2|G_ROOT_RECALL|main|direct"
+      ],
+      "goalKeys": [
+        "[\"practice-operation-v1/content-2026-10-23-v2\",\"blitz\",\"G_ROOT_RECALL\",\"main\"]"
+      ]
+    },
+    {
+      "group": "G_SQUARE_METHOD",
+      "mode": "sprint",
+      "weakSource": "S4",
+      "result": {
+        "correct": 18,
+        "qualified": 18,
+        "total": 20,
+        "passed": true,
+        "timingInvalid": 0
+      },
+      "bySource": {
+        "S4": {
+          "seen": 10,
+          "qualified": 8
+        },
+        "S7": {
+          "seen": 10,
+          "qualified": 10
+        }
+      },
+      "oldEvidenceIncluded": {
+        "S4": false,
+        "S7": false
+      },
+      "completionKeys": [
+        "practice-operation-v1/content-2026-10-23-v2|G_SQUARE_METHOD|square|direct"
+      ],
+      "goalKeys": [
+        "[\"practice-operation-v1/content-2026-10-23-v2\",\"sprint\",\"G_SQUARE_METHOD\",\"square\"]"
+      ]
+    },
+    {
+      "group": "G_SQUARE_METHOD",
+      "mode": "blitz",
+      "weakSource": "S4",
+      "result": {
+        "correct": 18,
+        "qualified": 18,
+        "total": 20,
+        "passed": true,
+        "timingInvalid": 0
+      },
+      "bySource": {
+        "S7": {
+          "seen": 10,
+          "qualified": 10
+        },
+        "S4": {
+          "seen": 10,
+          "qualified": 8
+        }
+      },
+      "oldEvidenceIncluded": {
+        "S4": false,
+        "S7": false
+      },
+      "completionKeys": [
+        "practice-operation-v1/content-2026-10-23-v2|G_SQUARE_METHOD|square|direct"
+      ],
+      "goalKeys": [
+        "[\"practice-operation-v1/content-2026-10-23-v2\",\"blitz\",\"G_SQUARE_METHOD\",\"square\"]"
+      ]
+    }
+  ]
+}

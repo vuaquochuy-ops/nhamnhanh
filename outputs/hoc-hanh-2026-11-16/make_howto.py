@@ -1,7 +1,7 @@
 """"Xem cách làm" cho 12 dạng mới (39 nấc), cùng định dạng với "Hiểu cách làm" của thư viện luyện tập
 (learning-library.json: prompt, answer, intro, nodes[{id, expression, value, label, why, dependsOn}], kind 'steps').
 Người chơi tự điền từng bước; {nX} là kết quả bước trước; □ là chỗ cần điền trong bước "tìm số còn thiếu".
-Mỗi bước được tính lại để chắc đúng. Draft 16/11/2026, chờ Huy duyệt trước production.
+Mỗi bước được tính lại để chắc đúng. Huy đã duyệt 16/11/2026.
 Chạy: python3 -I make_howto.py → hoc-hanh-howto-moi.json + hoc-hanh-howto-moi.md"""
 import json, os, re
 
@@ -152,10 +152,10 @@ for nid, prompt, ans, intro, steps in H:
         v = ev(expr, vals); vals[f'n{i}'] = v
         nodes.append(dict(id=f'n{i}', expression=expr, value=v, label=label, why=why, dependsOn=re.findall(r'\{(n\d+)\}', expr)))
     assert nodes[-1]['value'] == ans, (nid, nodes[-1]['value'], ans)
-    out.append(dict(nac=nid, prompt=prompt, promptLabel=LABEL.get(nid), answer=ans, intro=intro, nodes=nodes, kind='steps', status='Draft 16/11, chờ Huy duyệt'))
+    out.append(dict(nac=nid, prompt=prompt, promptLabel=LABEL.get(nid), answer=ans, intro=intro, nodes=nodes, kind='steps', status='Huy đã duyệt 16/11'))
 here = os.path.dirname(os.path.abspath(__file__))
 json.dump(out, open(os.path.join(here, 'hoc-hanh-howto-moi.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-md = ['# "Xem cách làm" 12 dạng mới (Draft, chờ Huy duyệt)', '', 'Cùng kiểu "Hiểu cách làm" của thư viện luyện tập: người chơi tự điền từng bước. {nX} là kết quả bước trước.', '']
+md = ['# "Xem cách làm" 12 dạng mới (Huy đã duyệt 16/11)', '', 'Cùng kiểu "Hiểu cách làm" của thư viện luyện tập: người chơi tự điền từng bước. {nX} là kết quả bước trước.', '']
 for h in out:
     md.append(f"## {h['nac']} · {h['prompt']}" + (f" ({h['promptLabel']})" if h['promptLabel'] else '') + f" = {h['answer']}")
     md.append(f"_{h['intro']}_")

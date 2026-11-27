@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-11-05T18:50:57.531Z",
+  "id": "3599cd71-9abc-41d8-b995-ba8a20e1b2c6",
+  "status": "FINISHED",
+  "completedAt": "2026-11-05T18:50:49.733Z",
+  "error": null,
+  "phases": [
+    {
+      "time": "2026-11-05T18:50:42.660Z",
+      "phase": "PRE_UPLOAD_ARTIFACTS_HOOK",
+      "marker": "START_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:42.661Z",
+      "phase": "PRE_UPLOAD_ARTIFACTS_HOOK",
+      "marker": "END_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:42.661Z",
+      "phase": "UPLOAD_APPLICATION_ARCHIVE",
+      "marker": "START_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.359Z",
+      "phase": "UPLOAD_APPLICATION_ARCHIVE",
+      "marker": "END_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.362Z",
+      "phase": "SAVE_CACHE",
+      "marker": "START_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.363Z",
+      "phase": "SAVE_CACHE",
+      "marker": "END_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.364Z",
+      "phase": "CACHE_STATS",
+      "marker": "START_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.365Z",
+      "phase": "CACHE_STATS",
+      "marker": "END_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.366Z",
+      "phase": "ON_BUILD_SUCCESS_HOOK",
+      "marker": "START_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.368Z",
+      "phase": "ON_BUILD_SUCCESS_HOOK",
+      "marker": "END_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.368Z",
+      "phase": "ON_BUILD_COMPLETE_HOOK",
+      "marker": "START_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:46.370Z",
+      "phase": "ON_BUILD_COMPLETE_HOOK",
+      "marker": "END_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:49.084Z",
+      "phase": "UPLOAD_BUILD_ARTIFACTS",
+      "marker": "START_PHASE"
+    },
+    {
+      "time": "2026-11-05T18:50:49.087Z",
+      "phase": "UPLOAD_BUILD_ARTIFACTS",
+      "marker": "END_PHASE"
+    }
+  ]
+}

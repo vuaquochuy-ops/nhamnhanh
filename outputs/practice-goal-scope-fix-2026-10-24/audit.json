@@ -1,0 +1,262 @@
+{
+  "contentVersion": "practice-operation-v1/content-2026-10-23-v2",
+  "items": 60,
+  "methods": 74,
+  "multiMethodItems": [
+    {
+      "id": "C12",
+      "title": "4 chữ số + 3 chữ số, hoặc chuỗi 3 số",
+      "methods": [
+        {
+          "id": "−(+(n,n),n)",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "327 + 200 − 388"
+        },
+        {
+          "id": "main",
+          "title": "Tách thao tác rồi làm thẳng",
+          "example": "8562 + 508"
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "×25 hai chữ số / ×5 ba chữ số",
+      "methods": [
+        {
+          "id": "times5",
+          "title": "Nhân 5 bằng chia 2 rồi nhân 10",
+          "example": "706 × 5"
+        },
+        {
+          "id": "times25",
+          "title": "Nhân 25 bằng chia 4 rồi nhân 100",
+          "example": "80 × 25"
+        }
+      ]
+    },
+    {
+      "id": "P1",
+      "title": "10%, 50% của số tròn",
+      "methods": [
+        {
+          "id": "percent-10",
+          "title": "Nhẩm 10%",
+          "example": "10% của 850"
+        },
+        {
+          "id": "percent-50",
+          "title": "Nhẩm 50%",
+          "example": "50% của 80"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "25%, 75%, 20%",
+      "methods": [
+        {
+          "id": "percent-75",
+          "title": "Nhẩm 75%",
+          "example": "75% của 80"
+        },
+        {
+          "id": "percent-25",
+          "title": "Nhẩm 25%",
+          "example": "25% của 212"
+        },
+        {
+          "id": "percent-20",
+          "title": "Nhẩm 20%",
+          "example": "20% của 185"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "5%, 15%",
+      "methods": [
+        {
+          "id": "percent-15",
+          "title": "Nhẩm 15%",
+          "example": "15% của 300"
+        },
+        {
+          "id": "percent-5",
+          "title": "Nhẩm 5%",
+          "example": "5% của 480"
+        }
+      ]
+    },
+    {
+      "id": "P6",
+      "title": "Tăng/giảm x%",
+      "methods": [
+        {
+          "id": "change-giảm",
+          "title": "Tính phần trăm rồi giảm",
+          "example": "60 giảm 40%"
+        },
+        {
+          "id": "change-tăng",
+          "title": "Tính phần trăm rồi tăng",
+          "example": "80 tăng 30%"
+        }
+      ]
+    },
+    {
+      "id": "S9",
+      "title": "n² (51–99) và √ 4 chữ số",
+      "methods": [
+        {
+          "id": "root",
+          "title": "Nhận ra số chính phương",
+          "example": "√5329"
+        },
+        {
+          "id": "square",
+          "title": "Bình phương từ một mốc quen thuộc",
+          "example": "64²"
+        }
+      ]
+    },
+    {
+      "id": "X2",
+      "title": "Thứ tự phép tính",
+      "methods": [
+        {
+          "id": "+(n,×(n,n))",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "28 + 3 × 6"
+        },
+        {
+          "id": "−(n,×(n,n))",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "56 − 5 × 9"
+        }
+      ]
+    },
+    {
+      "id": "X5",
+      "title": "Có ngoặc",
+      "methods": [
+        {
+          "id": "×(−(n,n),n)",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "(43 − 36) × 7"
+        },
+        {
+          "id": "×(+(n,n),n)",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "(39 + 17) × 9"
+        }
+      ]
+    },
+    {
+      "id": "X5a",
+      "title": "Có ngoặc rồi cộng/trừ thêm",
+      "methods": [
+        {
+          "id": "−(×(+(n,n),n),n)",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "(32 + 20) × 5 − 22"
+        },
+        {
+          "id": "+(×(+(n,n),n),n)",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "(29 + 17) × 4 + 25"
+        }
+      ]
+    },
+    {
+      "id": "X6",
+      "title": "Ba phép tính",
+      "methods": [
+        {
+          "id": "−(×(n,n),÷(n,n))",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "5 × 3 − 15 ÷ 3"
+        },
+        {
+          "id": "+(×(n,n),÷(n,n))",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "8 × 4 + 10 ÷ 2"
+        }
+      ]
+    },
+    {
+      "id": "X8",
+      "title": "Hỗn hợp luỹ thừa/căn",
+      "methods": [
+        {
+          "id": "−(power(n),root(n))",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "9² − √64"
+        },
+        {
+          "id": "−(+(root(n),power(n)),n)",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "√64 + 8² − 7"
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "title": "Chuỗi hai tầng",
+      "methods": [
+        {
+          "id": "−(power(n),×(n,n))",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "44² − 19 × 28"
+        },
+        {
+          "id": "+(×(n,n),root(n))",
+          "title": "Tính từng phần theo thứ tự phép tính",
+          "example": "76 × 25 + √1849"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "G_POWER_RECALL",
+      "title": "Nhớ lũy thừa cơ bản",
+      "kind": "power-recall",
+      "members": [
+        "S1",
+        "S3",
+        "S5"
+      ],
+      "rule": "Luyện nhớ bình phương 3–12, các lũy thừa 2⁷–2¹¹ và lập phương 3–10."
+    },
+    {
+      "id": "G_ROOT_RECALL",
+      "title": "Nhận căn chính phương · 6–50",
+      "kind": "root-recall",
+      "members": [
+        "S2",
+        "S6",
+        "S8"
+      ],
+      "rule": "Tìm căn của các số chính phương có căn từ 6 đến 50."
+    },
+    {
+      "id": "G_SQUARE_METHOD",
+      "title": "Bình phương từ mốc · 13–50",
+      "kind": "square-from-base",
+      "members": [
+        "S4",
+        "S7"
+      ],
+      "rule": "Tính bình phương 13–50 bằng cách tách quanh mốc 10 hoặc 25."
+    }
+  ],
+  "tested": {
+    "sourceBranchComparisons": 11692,
+    "selectorJourneys": 54,
+    "modes": [
+      "sprint",
+      "blitz"
+    ]
+  }
+}

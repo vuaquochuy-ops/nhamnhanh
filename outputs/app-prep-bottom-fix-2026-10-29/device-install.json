@@ -1,0 +1,39 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "install",
+      "app",
+      "--device",
+      "00008110-000E504201A0401E",
+      "work/DerivedData/Build/Products/Release-iphoneos/NhmNhanh.app",
+      "--timeout",
+      "60",
+      "--json-output",
+      "../../outputs/app-prep-bottom-fix-2026-10-29/device-install.json"
+    ],
+    "commandType" : "devicectl.device.install.app",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6",
+    "installedApplications" : [
+      {
+        "bundleID" : "com.nhamnhanh.app",
+        "databaseSequenceNumber" : 3088,
+        "databaseUUID" : "E06CF1A9-3EDA-4D6A-9816-582DCA94CB97",
+        "installationURL" : "file:///private/var/containers/Bundle/Application/BCAB9F0A-66E7-4A91-8D00-6B5902621F5B/NhmNhanh.app/",
+        "launchServicesIdentifier" : "unknown",
+        "options" : {
+
+        }
+      }
+    ]
+  }
+}

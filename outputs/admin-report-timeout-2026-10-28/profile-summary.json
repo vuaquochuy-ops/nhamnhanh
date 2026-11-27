@@ -1,0 +1,1358 @@
+{
+  "sourceCommit": "89cd7a4e3ef9089b54037fdb1bd1844e12077a34",
+  "snapshotAtVN": "2026-10-28T12:00:42.409+07:00",
+  "lastReceivedAtVN": "2026-10-28T12:00:40.722+07:00",
+  "snapshotResearchEvents": 843626,
+  "reportEventsAtOrBeforeSnapshot": 843625,
+  "researchDataMiB": 685.31,
+  "allPayloadsEqual": true,
+  "runs": {
+    "node24": {
+      "phases": [
+        {
+          "stage": "events_decoded",
+          "elapsedMs": 8500,
+          "heapMiB": 1226
+        },
+        {
+          "stage": "people_built",
+          "elapsedMs": 8672,
+          "heapMiB": 1234
+        },
+        {
+          "stage": "cohort_enriched",
+          "elapsedMs": 8802,
+          "heapMiB": 1189
+        },
+        {
+          "stage": "links_begin",
+          "elapsedMs": 8850,
+          "heapMiB": 1189
+        },
+        {
+          "stage": "summary_done",
+          "elapsedMs": 9607,
+          "heapMiB": 1246
+        },
+        {
+          "stage": "towerReport:begin",
+          "elapsedMs": 9645,
+          "heapMiB": 1220
+        },
+        {
+          "stage": "towerReport:end",
+          "ms": 434,
+          "elapsedMs": 10079
+        },
+        {
+          "stage": "pairStudyReport:begin",
+          "elapsedMs": 10079,
+          "heapMiB": 1269
+        },
+        {
+          "stage": "pairStudyReport:end",
+          "ms": 3443,
+          "elapsedMs": 13522
+        },
+        {
+          "stage": "versusMetrics:begin",
+          "elapsedMs": 13522,
+          "heapMiB": 1300
+        },
+        {
+          "stage": "versusMetrics:end",
+          "ms": 96,
+          "elapsedMs": 13618
+        },
+        {
+          "stage": "groupSessionReport:begin",
+          "elapsedMs": 13618,
+          "heapMiB": 1255
+        },
+        {
+          "stage": "groupSessionReport:end",
+          "ms": 4,
+          "elapsedMs": 13622
+        },
+        {
+          "stage": "sprintMasteryReport:begin",
+          "elapsedMs": 13622,
+          "heapMiB": 1257
+        },
+        {
+          "stage": "sprintMasteryReport:end",
+          "ms": 2435,
+          "elapsedMs": 16057
+        },
+        {
+          "stage": "returnSurveyReport:begin",
+          "elapsedMs": 16057,
+          "heapMiB": 1356
+        },
+        {
+          "stage": "returnSurveyReport:end",
+          "ms": 45,
+          "elapsedMs": 16102
+        },
+        {
+          "stage": "retentionMotives:begin",
+          "elapsedMs": 16102,
+          "heapMiB": 1367
+        },
+        {
+          "stage": "retentionMotives:end",
+          "ms": 99,
+          "elapsedMs": 16201
+        },
+        {
+          "stage": "activationReport:begin",
+          "elapsedMs": 16201,
+          "heapMiB": 1369
+        },
+        {
+          "stage": "activationReport:end",
+          "ms": 318,
+          "elapsedMs": 16519
+        },
+        {
+          "stage": "engagementReport:begin",
+          "elapsedMs": 16519,
+          "heapMiB": 1345
+        },
+        {
+          "stage": "engagementReport:end",
+          "ms": 4648,
+          "elapsedMs": 21167
+        },
+        {
+          "stage": "practiceReport:begin",
+          "elapsedMs": 21167,
+          "heapMiB": 1657
+        },
+        {
+          "stage": "practiceReport:end",
+          "ms": 94,
+          "elapsedMs": 21262
+        },
+        {
+          "stage": "libraryReport:begin",
+          "elapsedMs": 21262,
+          "heapMiB": 1637
+        },
+        {
+          "stage": "libraryReport:end",
+          "ms": 2060,
+          "elapsedMs": 23322
+        },
+        {
+          "stage": "feelReport:begin",
+          "elapsedMs": 23323,
+          "heapMiB": 1600
+        },
+        {
+          "stage": "feelReport:end",
+          "ms": 743,
+          "elapsedMs": 24065
+        },
+        {
+          "stage": "surveyFeedbackReport:begin",
+          "elapsedMs": 24095,
+          "heapMiB": 1640
+        },
+        {
+          "stage": "surveyFeedbackReport:end",
+          "ms": 65,
+          "elapsedMs": 24161
+        }
+      ],
+      "completion": {
+        "complete": true,
+        "computeMs": 24393,
+        "heapMiB": 1668
+      },
+      "payload": {
+        "jsonBytes": 4055371,
+        "sha256": "9ae26d0b8d4591ad4c22c42b2ac89b230c20ab341fa09da193e8db371646a3d6"
+      },
+      "queries": [
+        {
+          "sql": "SELECT * FROM research_events WHERE occurred<=? ORDER BY occurred,event",
+          "prepare": 1,
+          "calls": 843625,
+          "ms": 4227
+        },
+        {
+          "sql": "SELECT owner FROM versus_study_event_owners WHERE event=?",
+          "prepare": 1,
+          "calls": 606871,
+          "ms": 3068
+        },
+        {
+          "sql": "SELECT DISTINCT e.visitor FROM research_events e JOIN research_flags f ON (f.identity=e.visitor OR f.identity=e.user_id) WHERE f.is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1883
+        },
+        {
+          "sql": "SELECT DISTINCT e.visitor FROM research_events e JOIN research_flags f\n  ON (f.identity=e.visitor OR f.identity=e.user_id) WHERE f.is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1540
+        },
+        {
+          "sql": "SELECT 1 FROM research_events WHERE visitor=? AND occurred<? AND mode='versus' AND type IN ('start','first_input') AND json_extract(data,'$.rules')='vs7' LIMIT 1",
+          "prepare": 115,
+          "calls": 115,
+          "ms": 147
+        },
+        {
+          "sql": "SELECT tier,version,status,duration,passed,promoted_to,completed_now,activated,finished_at,before_state,after_state FROM sprint_mastery_attempts WHERE ticket=?",
+          "prepare": 1,
+          "calls": 13568,
+          "ms": 105
+        },
+        {
+          "sql": "SELECT owner FROM versus_aliases WHERE alias=?",
+          "prepare": 4176,
+          "calls": 4176,
+          "ms": 34
+        },
+        {
+          "sql": "SELECT motive FROM research_surveys WHERE submitted IS NOT NULL AND submitted<=? AND motive IS NOT NULL AND (visitor=? OR (user_id=? AND user_id IS NOT NULL)) ORDER BY submitted DESC LIMIT 1",
+          "prepare": 200,
+          "calls": 200,
+          "ms": 19
+        },
+        {
+          "sql": "SELECT id,created FROM research_arrivals WHERE code=? AND created BETWEEN ? AND ?",
+          "prepare": 19,
+          "calls": 19,
+          "ms": 15
+        },
+        {
+          "sql": "SELECT * FROM training_library_events WHERE created<=? ORDER BY created,rowid",
+          "prepare": 1,
+          "calls": 5012,
+          "ms": 11
+        },
+        {
+          "sql": "SELECT alias FROM versus_aliases WHERE owner=?",
+          "prepare": 660,
+          "calls": 660,
+          "ms": 5
+        },
+        {
+          "sql": "SELECT * FROM versus_study_matches WHERE scheduled<=?",
+          "prepare": 1,
+          "calls": 628,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?) AND first_seen<=?",
+          "prepare": 257,
+          "calls": 257,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT arm,rules,cause,duration,players FROM versus_observations WHERE started BETWEEN ? AND ? AND created<=?",
+          "prepare": 1,
+          "calls": 767,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT * FROM research_surveys WHERE submitted IS NOT NULL AND submitted<=?",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT * FROM research_return_surveys WHERE opened BETWEEN ? AND ? ORDER BY opened DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name=?",
+          "prepare": 323,
+          "calls": 323,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT bout,result FROM group_rounds WHERE created>=? AND created<=?",
+          "prepare": 1,
+          "calls": 492,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT play,finished,rules,ranked,duration,floor,correct FROM tower_receipts WHERE finished<=?",
+          "prepare": 1,
+          "calls": 1314,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT 1 FROM versus_study_exposures e JOIN versus_study_devices d ON e.owner=d.owner WHERE d.visitor=? AND e.first_seen<?",
+          "prepare": 115,
+          "calls": 115,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT * FROM research_survey_manual WHERE first_response=0 AND submitted BETWEEN ? AND ? ORDER BY submitted DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM versus_study_exposures WHERE owner=? AND first_seen<?",
+          "prepare": 152,
+          "calls": 152,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?)",
+          "prepare": 146,
+          "calls": 146,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT count(*) n FROM group_bouts WHERE json_extract(summary,'$.closed.closedAt')>=? AND json_extract(summary,'$.closed.closedAt')<=?",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?,?) AND first_seen<=?",
+          "prepare": 30,
+          "calls": 30,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM research_feedback WHERE created BETWEEN ? AND ? ORDER BY created DESC LIMIT 200",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM research_links ORDER BY created DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='versus_study_assignments'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM versus_study_assignments WHERE assigned<=? ORDER BY assigned,id",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?) AND first_seen<=?",
+          "prepare": 39,
+          "calls": 39,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT value FROM sprint_mastery_meta WHERE key=?",
+          "prepare": 9,
+          "calls": 9,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?,?)",
+          "prepare": 50,
+          "calls": 50,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM research_surveys WHERE version=? AND submitted BETWEEN ? AND ? ORDER BY submitted DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT value FROM versus_study_meta WHERE key='stopped-at'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+          "prepare": 2,
+          "calls": 2,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_flags",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT activated FROM tower_rollouts WHERE version='t4'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM versus_study_encounters WHERE joined<=?",
+          "prepare": 1,
+          "calls": 225,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?,?,?,?,?,?,?) AND first_seen<=?",
+          "prepare": 4,
+          "calls": 4,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM versus_study_plans WHERE started<=? ORDER BY started DESC,id DESC LIMIT 1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='training_library_events'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?,?,?)",
+          "prepare": 8,
+          "calls": 8,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='versus_observations'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name='group_rounds'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name='group_bouts'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT identity FROM research_flags WHERE is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        }
+      ]
+    },
+    "node22": {
+      "phases": [
+        {
+          "stage": "events_decoded",
+          "elapsedMs": 8494,
+          "heapMiB": 1176
+        },
+        {
+          "stage": "people_built",
+          "elapsedMs": 8660,
+          "heapMiB": 1199
+        },
+        {
+          "stage": "cohort_enriched",
+          "elapsedMs": 8711,
+          "heapMiB": 1201
+        },
+        {
+          "stage": "links_begin",
+          "elapsedMs": 8732,
+          "heapMiB": 1201
+        },
+        {
+          "stage": "summary_done",
+          "elapsedMs": 9475,
+          "heapMiB": 1214
+        },
+        {
+          "stage": "towerReport:begin",
+          "elapsedMs": 9512,
+          "heapMiB": 1219
+        },
+        {
+          "stage": "towerReport:end",
+          "ms": 492,
+          "elapsedMs": 10005
+        },
+        {
+          "stage": "pairStudyReport:begin",
+          "elapsedMs": 10005,
+          "heapMiB": 1235
+        },
+        {
+          "stage": "pairStudyReport:end",
+          "ms": 3311,
+          "elapsedMs": 13316
+        },
+        {
+          "stage": "versusMetrics:begin",
+          "elapsedMs": 13316,
+          "heapMiB": 1270
+        },
+        {
+          "stage": "versusMetrics:end",
+          "ms": 104,
+          "elapsedMs": 13420
+        },
+        {
+          "stage": "groupSessionReport:begin",
+          "elapsedMs": 13420,
+          "heapMiB": 1272
+        },
+        {
+          "stage": "groupSessionReport:end",
+          "ms": 6,
+          "elapsedMs": 13426
+        },
+        {
+          "stage": "sprintMasteryReport:begin",
+          "elapsedMs": 13426,
+          "heapMiB": 1258
+        },
+        {
+          "stage": "sprintMasteryReport:end",
+          "ms": 3671,
+          "elapsedMs": 17097
+        },
+        {
+          "stage": "returnSurveyReport:begin",
+          "elapsedMs": 17097,
+          "heapMiB": 1371
+        },
+        {
+          "stage": "returnSurveyReport:end",
+          "ms": 46,
+          "elapsedMs": 17143
+        },
+        {
+          "stage": "retentionMotives:begin",
+          "elapsedMs": 17143,
+          "heapMiB": 1368
+        },
+        {
+          "stage": "retentionMotives:end",
+          "ms": 106,
+          "elapsedMs": 17250
+        },
+        {
+          "stage": "activationReport:begin",
+          "elapsedMs": 17250,
+          "heapMiB": 1375
+        },
+        {
+          "stage": "activationReport:end",
+          "ms": 365,
+          "elapsedMs": 17615
+        },
+        {
+          "stage": "engagementReport:begin",
+          "elapsedMs": 17615,
+          "heapMiB": 1370
+        },
+        {
+          "stage": "engagementReport:end",
+          "ms": 5908,
+          "elapsedMs": 23523
+        },
+        {
+          "stage": "practiceReport:begin",
+          "elapsedMs": 23523,
+          "heapMiB": 1411
+        },
+        {
+          "stage": "practiceReport:end",
+          "ms": 78,
+          "elapsedMs": 23601
+        },
+        {
+          "stage": "libraryReport:begin",
+          "elapsedMs": 23601,
+          "heapMiB": 1404
+        },
+        {
+          "stage": "libraryReport:end",
+          "ms": 1342,
+          "elapsedMs": 24944
+        },
+        {
+          "stage": "feelReport:begin",
+          "elapsedMs": 24944,
+          "heapMiB": 1420
+        },
+        {
+          "stage": "feelReport:end",
+          "ms": 774,
+          "elapsedMs": 25718
+        },
+        {
+          "stage": "surveyFeedbackReport:begin",
+          "elapsedMs": 25747,
+          "heapMiB": 1448
+        },
+        {
+          "stage": "surveyFeedbackReport:end",
+          "ms": 67,
+          "elapsedMs": 25814
+        }
+      ],
+      "completion": {
+        "complete": true,
+        "computeMs": 26042,
+        "heapMiB": 1451
+      },
+      "payload": {
+        "jsonBytes": 4055371,
+        "sha256": "9ae26d0b8d4591ad4c22c42b2ac89b230c20ab341fa09da193e8db371646a3d6"
+      },
+      "queries": [
+        {
+          "sql": "SELECT * FROM research_events WHERE occurred<=? ORDER BY occurred,event",
+          "prepare": 1,
+          "calls": 843625,
+          "ms": 4786
+        },
+        {
+          "sql": "SELECT owner FROM versus_study_event_owners WHERE event=?",
+          "prepare": 1,
+          "calls": 606871,
+          "ms": 2989
+        },
+        {
+          "sql": "SELECT DISTINCT e.visitor FROM research_events e JOIN research_flags f ON (f.identity=e.visitor OR f.identity=e.user_id) WHERE f.is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1145
+        },
+        {
+          "sql": "SELECT DISTINCT e.visitor FROM research_events e JOIN research_flags f\n  ON (f.identity=e.visitor OR f.identity=e.user_id) WHERE f.is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 564
+        },
+        {
+          "sql": "SELECT tier,version,status,duration,passed,promoted_to,completed_now,activated,finished_at,before_state,after_state FROM sprint_mastery_attempts WHERE ticket=?",
+          "prepare": 1,
+          "calls": 13568,
+          "ms": 112
+        },
+        {
+          "sql": "SELECT 1 FROM research_events WHERE visitor=? AND occurred<? AND mode='versus' AND type IN ('start','first_input') AND json_extract(data,'$.rules')='vs7' LIMIT 1",
+          "prepare": 115,
+          "calls": 115,
+          "ms": 83
+        },
+        {
+          "sql": "SELECT owner FROM versus_aliases WHERE alias=?",
+          "prepare": 4176,
+          "calls": 4176,
+          "ms": 31
+        },
+        {
+          "sql": "SELECT motive FROM research_surveys WHERE submitted IS NOT NULL AND submitted<=? AND motive IS NOT NULL AND (visitor=? OR (user_id=? AND user_id IS NOT NULL)) ORDER BY submitted DESC LIMIT 1",
+          "prepare": 200,
+          "calls": 200,
+          "ms": 18
+        },
+        {
+          "sql": "SELECT id,created FROM research_arrivals WHERE code=? AND created BETWEEN ? AND ?",
+          "prepare": 19,
+          "calls": 19,
+          "ms": 15
+        },
+        {
+          "sql": "SELECT * FROM training_library_events WHERE created<=? ORDER BY created,rowid",
+          "prepare": 1,
+          "calls": 5012,
+          "ms": 13
+        },
+        {
+          "sql": "SELECT alias FROM versus_aliases WHERE owner=?",
+          "prepare": 660,
+          "calls": 660,
+          "ms": 4
+        },
+        {
+          "sql": "SELECT * FROM research_return_surveys WHERE opened BETWEEN ? AND ? ORDER BY opened DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT bout,result FROM group_rounds WHERE created>=? AND created<=?",
+          "prepare": 1,
+          "calls": 492,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?) AND first_seen<=?",
+          "prepare": 257,
+          "calls": 257,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT * FROM research_surveys WHERE submitted IS NOT NULL AND submitted<=?",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT play,finished,rules,ranked,duration,floor,correct FROM tower_receipts WHERE finished<=?",
+          "prepare": 1,
+          "calls": 1314,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT arm,rules,cause,duration,players FROM versus_observations WHERE started BETWEEN ? AND ? AND created<=?",
+          "prepare": 1,
+          "calls": 767,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name=?",
+          "prepare": 323,
+          "calls": 323,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT 1 FROM versus_study_exposures e JOIN versus_study_devices d ON e.owner=d.owner WHERE d.visitor=? AND e.first_seen<?",
+          "prepare": 115,
+          "calls": 115,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT 1 FROM versus_study_exposures WHERE owner=? AND first_seen<?",
+          "prepare": 152,
+          "calls": 152,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?)",
+          "prepare": 146,
+          "calls": 146,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT count(*) n FROM group_bouts WHERE json_extract(summary,'$.closed.closedAt')>=? AND json_extract(summary,'$.closed.closedAt')<=?",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='versus_study_assignments'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM research_feedback WHERE created BETWEEN ? AND ? ORDER BY created DESC LIMIT 200",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM research_links ORDER BY created DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM versus_study_matches WHERE scheduled<=?",
+          "prepare": 1,
+          "calls": 628,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM versus_study_assignments WHERE assigned<=? ORDER BY assigned,id",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT value FROM versus_study_meta WHERE key='stopped-at'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT value FROM sprint_mastery_meta WHERE key=?",
+          "prepare": 9,
+          "calls": 9,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?) AND first_seen<=?",
+          "prepare": 39,
+          "calls": 39,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?,?) AND first_seen<=?",
+          "prepare": 30,
+          "calls": 30,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?,?)",
+          "prepare": 50,
+          "calls": 50,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_surveys WHERE version=? AND submitted BETWEEN ? AND ? ORDER BY submitted DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT activated FROM tower_rollouts WHERE version='t4'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+          "prepare": 2,
+          "calls": 2,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM versus_study_encounters WHERE joined<=?",
+          "prepare": 1,
+          "calls": 225,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM versus_study_plans WHERE started<=? ORDER BY started DESC,id DESC LIMIT 1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?,?,?,?,?,?,?) AND first_seen<=?",
+          "prepare": 4,
+          "calls": 4,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_survey_manual WHERE first_response=0 AND submitted BETWEEN ? AND ? ORDER BY submitted DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='training_library_events'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?,?,?)",
+          "prepare": 8,
+          "calls": 8,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='versus_observations'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_flags",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name='group_rounds'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name='group_bouts'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT identity FROM research_flags WHERE is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        }
+      ]
+    },
+    "diagnosticCandidateNode22": {
+      "phases": [
+        {
+          "stage": "events_decoded",
+          "elapsedMs": 7787,
+          "heapMiB": 1177
+        },
+        {
+          "stage": "people_built",
+          "elapsedMs": 7935,
+          "heapMiB": 1199
+        },
+        {
+          "stage": "cohort_enriched",
+          "elapsedMs": 7985,
+          "heapMiB": 1202
+        },
+        {
+          "stage": "links_begin",
+          "elapsedMs": 8005,
+          "heapMiB": 1202
+        },
+        {
+          "stage": "summary_done",
+          "elapsedMs": 8756,
+          "heapMiB": 1214
+        },
+        {
+          "stage": "towerReport:begin",
+          "elapsedMs": 8793,
+          "heapMiB": 1219
+        },
+        {
+          "stage": "towerReport:end",
+          "ms": 512,
+          "elapsedMs": 9304
+        },
+        {
+          "stage": "pairStudyReport:begin",
+          "elapsedMs": 9305,
+          "heapMiB": 1228
+        },
+        {
+          "stage": "pairStudyReport:end",
+          "ms": 608,
+          "elapsedMs": 9912
+        },
+        {
+          "stage": "versusMetrics:begin",
+          "elapsedMs": 9913,
+          "heapMiB": 1348
+        },
+        {
+          "stage": "versusMetrics:end",
+          "ms": 102,
+          "elapsedMs": 10015
+        },
+        {
+          "stage": "groupSessionReport:begin",
+          "elapsedMs": 10015,
+          "heapMiB": 1350
+        },
+        {
+          "stage": "groupSessionReport:end",
+          "ms": 3,
+          "elapsedMs": 10018
+        },
+        {
+          "stage": "sprintMasteryReport:begin",
+          "elapsedMs": 10018,
+          "heapMiB": 1352
+        },
+        {
+          "stage": "sprintMasteryReport:end",
+          "ms": 3394,
+          "elapsedMs": 13411
+        },
+        {
+          "stage": "returnSurveyReport:begin",
+          "elapsedMs": 13411,
+          "heapMiB": 1463
+        },
+        {
+          "stage": "returnSurveyReport:end",
+          "ms": 44,
+          "elapsedMs": 13456
+        },
+        {
+          "stage": "retentionMotives:begin",
+          "elapsedMs": 13456,
+          "heapMiB": 1458
+        },
+        {
+          "stage": "retentionMotives:end",
+          "ms": 107,
+          "elapsedMs": 13562
+        },
+        {
+          "stage": "activationReport:begin",
+          "elapsedMs": 13562,
+          "heapMiB": 1466
+        },
+        {
+          "stage": "activationReport:end",
+          "ms": 363,
+          "elapsedMs": 13926
+        },
+        {
+          "stage": "engagementReport:begin",
+          "elapsedMs": 13926,
+          "heapMiB": 1461
+        },
+        {
+          "stage": "engagementReport:end",
+          "ms": 4075,
+          "elapsedMs": 18000
+        },
+        {
+          "stage": "practiceReport:begin",
+          "elapsedMs": 18001,
+          "heapMiB": 1414
+        },
+        {
+          "stage": "practiceReport:end",
+          "ms": 79,
+          "elapsedMs": 18080
+        },
+        {
+          "stage": "libraryReport:begin",
+          "elapsedMs": 18080,
+          "heapMiB": 1407
+        },
+        {
+          "stage": "libraryReport:end",
+          "ms": 193,
+          "elapsedMs": 18273
+        },
+        {
+          "stage": "feelReport:begin",
+          "elapsedMs": 18273,
+          "heapMiB": 1423
+        },
+        {
+          "stage": "feelReport:end",
+          "ms": 796,
+          "elapsedMs": 19069
+        },
+        {
+          "stage": "surveyFeedbackReport:begin",
+          "elapsedMs": 19098,
+          "heapMiB": 1438
+        },
+        {
+          "stage": "surveyFeedbackReport:end",
+          "ms": 68,
+          "elapsedMs": 19166
+        }
+      ],
+      "completion": {
+        "complete": true,
+        "variant": "candidate2",
+        "node": "v22.23.4",
+        "sqlite": "3.53.4",
+        "computeMs": 19314,
+        "heapMiB": 1454
+      },
+      "payload": {
+        "jsonBytes": 4055371,
+        "sha256": "9ae26d0b8d4591ad4c22c42b2ac89b230c20ab341fa09da193e8db371646a3d6"
+      },
+      "queries": [
+        {
+          "sql": "SELECT * FROM research_events WHERE occurred<=? ORDER BY occurred,event",
+          "prepare": 1,
+          "calls": 843625,
+          "ms": 4676
+        },
+        {
+          "sql": "SELECT event,owner FROM versus_study_event_owners",
+          "prepare": 1,
+          "calls": 333381,
+          "ms": 196
+        },
+        {
+          "sql": "SELECT tier,version,status,duration,passed,promoted_to,completed_now,activated,finished_at,before_state,after_state FROM sprint_mastery_attempts WHERE ticket=?",
+          "prepare": 1,
+          "calls": 13568,
+          "ms": 82
+        },
+        {
+          "sql": "SELECT motive FROM research_surveys WHERE submitted IS NOT NULL AND submitted<=? AND motive IS NOT NULL AND (visitor=? OR (user_id=? AND user_id IS NOT NULL)) ORDER BY submitted DESC LIMIT 1",
+          "prepare": 200,
+          "calls": 200,
+          "ms": 18
+        },
+        {
+          "sql": "SELECT owner FROM versus_aliases WHERE alias=?",
+          "prepare": 2505,
+          "calls": 2505,
+          "ms": 17
+        },
+        {
+          "sql": "SELECT id,created FROM research_arrivals WHERE code=? AND created BETWEEN ? AND ?",
+          "prepare": 19,
+          "calls": 19,
+          "ms": 17
+        },
+        {
+          "sql": "SELECT 1 FROM research_events WHERE visitor=? AND occurred<? AND mode='versus' AND type IN ('start','first_input') AND json_extract(data,'$.rules')='vs7' LIMIT 1",
+          "prepare": 115,
+          "calls": 115,
+          "ms": 11
+        },
+        {
+          "sql": "SELECT * FROM training_library_events WHERE created<=? ORDER BY created,rowid",
+          "prepare": 1,
+          "calls": 5012,
+          "ms": 7
+        },
+        {
+          "sql": "SELECT alias FROM versus_aliases WHERE owner=?",
+          "prepare": 660,
+          "calls": 660,
+          "ms": 4
+        },
+        {
+          "sql": "SELECT play,finished,rules,ranked,duration,floor,correct FROM tower_receipts WHERE finished<=?",
+          "prepare": 1,
+          "calls": 1314,
+          "ms": 3
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name=?",
+          "prepare": 323,
+          "calls": 323,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?) AND first_seen<=?",
+          "prepare": 257,
+          "calls": 257,
+          "ms": 2
+        },
+        {
+          "sql": "SELECT * FROM research_return_surveys WHERE opened BETWEEN ? AND ? ORDER BY opened DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT activated FROM tower_rollouts WHERE version='t4'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM versus_study_exposures e JOIN versus_study_devices d ON e.owner=d.owner WHERE d.visitor=? AND e.first_seen<?",
+          "prepare": 115,
+          "calls": 115,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM research_surveys WHERE submitted IS NOT NULL AND submitted<=?",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM versus_study_exposures WHERE owner=? AND first_seen<?",
+          "prepare": 152,
+          "calls": 152,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?)",
+          "prepare": 146,
+          "calls": 146,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT arm,rules,cause,duration,players FROM versus_observations WHERE started BETWEEN ? AND ? AND created<=?",
+          "prepare": 1,
+          "calls": 767,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='versus_study_assignments'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM research_links ORDER BY created DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM versus_study_assignments WHERE assigned<=? ORDER BY assigned,id",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT bout,result FROM group_rounds WHERE created>=? AND created<=?",
+          "prepare": 1,
+          "calls": 492,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT * FROM versus_study_matches WHERE scheduled<=?",
+          "prepare": 1,
+          "calls": 628,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='training_library_events'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT value FROM sprint_mastery_meta WHERE key=?",
+          "prepare": 9,
+          "calls": 9,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT count(*) n FROM group_bouts WHERE json_extract(summary,'$.closed.closedAt')>=? AND json_extract(summary,'$.closed.closedAt')<=?",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 1
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?) AND first_seen<=?",
+          "prepare": 39,
+          "calls": 39,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_surveys WHERE version=? AND submitted BETWEEN ? AND ? ORDER BY submitted DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?,?)",
+          "prepare": 50,
+          "calls": 50,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?,?) AND first_seen<=?",
+          "prepare": 30,
+          "calls": 30,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT value FROM versus_study_meta WHERE key='stopped-at'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM versus_study_encounters WHERE joined<=?",
+          "prepare": 1,
+          "calls": 225,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM versus_study_plans WHERE started<=? ORDER BY started DESC,id DESC LIMIT 1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_survey_manual WHERE first_response=0 AND submitted BETWEEN ? AND ? ORDER BY submitted DESC",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+          "prepare": 2,
+          "calls": 2,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_feedback WHERE created BETWEEN ? AND ? ORDER BY created DESC LIMIT 200",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT DISTINCT e.visitor FROM research_flags f CROSS JOIN research_events e\n  ON (f.identity=e.visitor OR f.identity=e.user_id) WHERE f.is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE name='versus_observations'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM research_flags WHERE is_test=1 AND identity IN (?,?,?)",
+          "prepare": 8,
+          "calls": 8,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT DISTINCT visitor FROM versus_study_devices WHERE owner IN (?,?,?,?,?,?,?,?) AND first_seen<=?",
+          "prepare": 4,
+          "calls": 4,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT DISTINCT e.visitor FROM research_flags f CROSS JOIN research_events e ON (f.identity=e.visitor OR f.identity=e.user_id) WHERE f.is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT identity FROM research_flags WHERE is_test=1",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name='group_rounds'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT * FROM research_flags",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        },
+        {
+          "sql": "SELECT 1 FROM sqlite_master WHERE type='table' AND name='group_bouts'",
+          "prepare": 1,
+          "calls": 1,
+          "ms": 0
+        }
+      ]
+    }
+  },
+  "limits": [
+    "macOS local measurements, not production container timings",
+    "Snapshot export has source-declared indexes reconstructed in private copy; actual production sqlite catalog and statistics not inspected",
+    "Full-report unfiltered comparison only; not release regression coverage",
+    "Diagnostic candidate only; production source unchanged"
+  ]
+}

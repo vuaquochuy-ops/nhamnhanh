@@ -1,0 +1,870 @@
+{
+  "schema": "sprint-calibration-20261023-v1",
+  "rules": "sprint-mastery-v3",
+  "snapshotAt": "2026-10-23T14:20:15+07:00",
+  "lastReceivedAt": "2026-10-23T14:20:08+07:00",
+  "windowDays": 30,
+  "definition": "Median of per-profile means of valid correct-answer times; at most two passing attempts in the first official clearance window of three activated attempts.",
+  "snapshotHash": "f85f491396a0325eaa81aa5a70e056bee4dfe6f45c0eb65dc6ad86e5e576fd49",
+  "generatorHash": "8350c9e4f6fea39c2d5841ced69c4110ae93b3b124f3a8b31fbf434b938dce60",
+  "rulesHash": "5b026a55223a61fcb2c05aef7ca9e09a089c87e61dba89e17cb7513049ed9f89",
+  "eligibleRuns": 445,
+  "quality": {},
+  "excluded": {
+    "interrupted_or_active_mismatch": 7
+  },
+  "evaluationProfilesExcluded": 10,
+  "testProfilesExcluded": 2,
+  "statistics": {
+    "1": [
+      {
+        "skill": "C1",
+        "profiles": 125,
+        "correctQuestions": 293,
+        "rawBenchmarkMs": 801.25,
+        "targetMs": 810,
+        "status": "full"
+      },
+      {
+        "skill": "C2",
+        "profiles": 93,
+        "correctQuestions": 132,
+        "rawBenchmarkMs": 1292,
+        "targetMs": 1300,
+        "status": "full"
+      },
+      {
+        "skill": "C3",
+        "profiles": 125,
+        "correctQuestions": 598,
+        "rawBenchmarkMs": 1768.75,
+        "targetMs": 1770,
+        "status": "full"
+      },
+      {
+        "skill": "C4",
+        "profiles": 83,
+        "correctQuestions": 120,
+        "rawBenchmarkMs": 2113,
+        "targetMs": 2120,
+        "status": "full"
+      },
+      {
+        "skill": "C5",
+        "profiles": 125,
+        "correctQuestions": 649,
+        "rawBenchmarkMs": 1999.25,
+        "targetMs": 2000,
+        "status": "full"
+      },
+      {
+        "skill": "C5a",
+        "profiles": 118,
+        "correctQuestions": 392,
+        "rawBenchmarkMs": 2056.107142857143,
+        "targetMs": 2060,
+        "status": "full"
+      },
+      {
+        "skill": "C5b",
+        "profiles": 73,
+        "correctQuestions": 181,
+        "rawBenchmarkMs": 2493,
+        "targetMs": 2500,
+        "status": "full"
+      },
+      {
+        "skill": "D1",
+        "profiles": 98,
+        "correctQuestions": 142,
+        "rawBenchmarkMs": 966.75,
+        "targetMs": 970,
+        "status": "full"
+      },
+      {
+        "skill": "D2",
+        "profiles": 82,
+        "correctQuestions": 126,
+        "rawBenchmarkMs": 1260.0,
+        "targetMs": 1260,
+        "status": "full"
+      },
+      {
+        "skill": "M1",
+        "profiles": 125,
+        "correctQuestions": 293,
+        "rawBenchmarkMs": 813.5,
+        "targetMs": 820,
+        "status": "full"
+      },
+      {
+        "skill": "M2",
+        "profiles": 125,
+        "correctQuestions": 314,
+        "rawBenchmarkMs": 1297.5,
+        "targetMs": 1300,
+        "status": "full"
+      },
+      {
+        "skill": "M3",
+        "profiles": 125,
+        "correctQuestions": 636,
+        "rawBenchmarkMs": 1491,
+        "targetMs": 1500,
+        "status": "full"
+      },
+      {
+        "skill": "M4",
+        "profiles": 112,
+        "correctQuestions": 360,
+        "rawBenchmarkMs": 2632.5,
+        "targetMs": 2640,
+        "status": "full"
+      },
+      {
+        "skill": "M4a",
+        "profiles": 73,
+        "correctQuestions": 176,
+        "rawBenchmarkMs": 2933.5,
+        "targetMs": 2940,
+        "status": "full"
+      },
+      {
+        "skill": "P1",
+        "profiles": 84,
+        "correctQuestions": 124,
+        "rawBenchmarkMs": 1642.5,
+        "targetMs": 1650,
+        "status": "full"
+      },
+      {
+        "skill": "S1",
+        "profiles": 11,
+        "correctQuestions": 15,
+        "rawBenchmarkMs": 1383,
+        "targetMs": 1390,
+        "status": "provisional"
+      },
+      {
+        "skill": "S2",
+        "profiles": 119,
+        "correctQuestions": 429,
+        "rawBenchmarkMs": 1025,
+        "targetMs": 1030,
+        "status": "full"
+      }
+    ],
+    "2": [
+      {
+        "skill": "C1",
+        "profiles": 56,
+        "correctQuestions": 116,
+        "rawBenchmarkMs": 750.0,
+        "targetMs": 750,
+        "status": "full"
+      },
+      {
+        "skill": "C2",
+        "profiles": 43,
+        "correctQuestions": 62,
+        "rawBenchmarkMs": 1367,
+        "targetMs": 1370,
+        "status": "full"
+      },
+      {
+        "skill": "C3",
+        "profiles": 56,
+        "correctQuestions": 133,
+        "rawBenchmarkMs": 1572.375,
+        "targetMs": 1580,
+        "status": "full"
+      },
+      {
+        "skill": "C4",
+        "profiles": 28,
+        "correctQuestions": 38,
+        "rawBenchmarkMs": 1898.0,
+        "targetMs": 1900,
+        "status": "provisional"
+      },
+      {
+        "skill": "C5",
+        "profiles": 56,
+        "correctQuestions": 176,
+        "rawBenchmarkMs": 2044.8333333333333,
+        "targetMs": 2050,
+        "status": "full"
+      },
+      {
+        "skill": "C5a",
+        "profiles": 54,
+        "correctQuestions": 153,
+        "rawBenchmarkMs": 2183.333333333333,
+        "targetMs": 2190,
+        "status": "full"
+      },
+      {
+        "skill": "C5b",
+        "profiles": 45,
+        "correctQuestions": 64,
+        "rawBenchmarkMs": 2480,
+        "targetMs": 2480,
+        "status": "full"
+      },
+      {
+        "skill": "C6",
+        "profiles": 56,
+        "correctQuestions": 336,
+        "rawBenchmarkMs": 2917.583333333333,
+        "targetMs": 2920,
+        "status": "full"
+      },
+      {
+        "skill": "D1",
+        "profiles": 43,
+        "correctQuestions": 57,
+        "rawBenchmarkMs": 973,
+        "targetMs": 980,
+        "status": "full"
+      },
+      {
+        "skill": "D2",
+        "profiles": 42,
+        "correctQuestions": 57,
+        "rawBenchmarkMs": 1133.5,
+        "targetMs": 1140,
+        "status": "full"
+      },
+      {
+        "skill": "M1",
+        "profiles": 56,
+        "correctQuestions": 114,
+        "rawBenchmarkMs": 734.75,
+        "targetMs": 740,
+        "status": "full"
+      },
+      {
+        "skill": "M2",
+        "profiles": 56,
+        "correctQuestions": 128,
+        "rawBenchmarkMs": 1221.5,
+        "targetMs": 1230,
+        "status": "full"
+      },
+      {
+        "skill": "M3",
+        "profiles": 56,
+        "correctQuestions": 181,
+        "rawBenchmarkMs": 1406.0,
+        "targetMs": 1410,
+        "status": "full"
+      },
+      {
+        "skill": "M4",
+        "profiles": 55,
+        "correctQuestions": 141,
+        "rawBenchmarkMs": 2469.25,
+        "targetMs": 2470,
+        "status": "full"
+      },
+      {
+        "skill": "M4a",
+        "profiles": 42,
+        "correctQuestions": 60,
+        "rawBenchmarkMs": 2639.25,
+        "targetMs": 2640,
+        "status": "full"
+      },
+      {
+        "skill": "P1",
+        "profiles": 27,
+        "correctQuestions": 33,
+        "rawBenchmarkMs": 1577,
+        "targetMs": 1580,
+        "status": "provisional"
+      },
+      {
+        "skill": "S1",
+        "profiles": 4,
+        "correctQuestions": 6,
+        "rawBenchmarkMs": 1490.75,
+        "targetMs": 1500,
+        "status": "insufficient"
+      },
+      {
+        "skill": "S2",
+        "profiles": 54,
+        "correctQuestions": 161,
+        "rawBenchmarkMs": 951.875,
+        "targetMs": 960,
+        "status": "full"
+      },
+      {
+        "skill": "X3",
+        "profiles": 56,
+        "correctQuestions": 224,
+        "rawBenchmarkMs": 3280.625,
+        "targetMs": 3290,
+        "status": "full"
+      }
+    ],
+    "3": [
+      {
+        "skill": "C1",
+        "profiles": 27,
+        "correctQuestions": 56,
+        "rawBenchmarkMs": 844,
+        "targetMs": 850,
+        "status": "full"
+      },
+      {
+        "skill": "C2",
+        "profiles": 21,
+        "correctQuestions": 27,
+        "rawBenchmarkMs": 1370,
+        "targetMs": 1370,
+        "status": "provisional"
+      },
+      {
+        "skill": "C3",
+        "profiles": 26,
+        "correctQuestions": 58,
+        "rawBenchmarkMs": 1754.75,
+        "targetMs": 1760,
+        "status": "full"
+      },
+      {
+        "skill": "C4",
+        "profiles": 4,
+        "correctQuestions": 5,
+        "rawBenchmarkMs": 1995.75,
+        "targetMs": 2000,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C5",
+        "profiles": 23,
+        "correctQuestions": 84,
+        "rawBenchmarkMs": 2001.75,
+        "targetMs": 2010,
+        "status": "full"
+      },
+      {
+        "skill": "C5a",
+        "profiles": 20,
+        "correctQuestions": 45,
+        "rawBenchmarkMs": 2231.25,
+        "targetMs": 2240,
+        "status": "full"
+      },
+      {
+        "skill": "C5b",
+        "profiles": 15,
+        "correctQuestions": 38,
+        "rawBenchmarkMs": 2547.75,
+        "targetMs": 2550,
+        "status": "provisional"
+      },
+      {
+        "skill": "C6",
+        "profiles": 27,
+        "correctQuestions": 108,
+        "rawBenchmarkMs": 2626.75,
+        "targetMs": 2630,
+        "status": "full"
+      },
+      {
+        "skill": "C7",
+        "profiles": 27,
+        "correctQuestions": 54,
+        "rawBenchmarkMs": 2628,
+        "targetMs": 2630,
+        "status": "full"
+      },
+      {
+        "skill": "D1",
+        "profiles": 23,
+        "correctQuestions": 29,
+        "rawBenchmarkMs": 943,
+        "targetMs": 950,
+        "status": "provisional"
+      },
+      {
+        "skill": "D2",
+        "profiles": 4,
+        "correctQuestions": 5,
+        "rawBenchmarkMs": 1007.0,
+        "targetMs": 1010,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M1",
+        "profiles": 27,
+        "correctQuestions": 58,
+        "rawBenchmarkMs": 685,
+        "targetMs": 690,
+        "status": "full"
+      },
+      {
+        "skill": "M2",
+        "profiles": 27,
+        "correctQuestions": 64,
+        "rawBenchmarkMs": 1173.5,
+        "targetMs": 1180,
+        "status": "full"
+      },
+      {
+        "skill": "M3",
+        "profiles": 19,
+        "correctQuestions": 60,
+        "rawBenchmarkMs": 1347.25,
+        "targetMs": 1350,
+        "status": "provisional"
+      },
+      {
+        "skill": "M4",
+        "profiles": 21,
+        "correctQuestions": 38,
+        "rawBenchmarkMs": 2415,
+        "targetMs": 2420,
+        "status": "provisional"
+      },
+      {
+        "skill": "M4a",
+        "profiles": 9,
+        "correctQuestions": 21,
+        "rawBenchmarkMs": 2641.5,
+        "targetMs": 2650,
+        "status": "provisional"
+      },
+      {
+        "skill": "M6",
+        "profiles": 27,
+        "correctQuestions": 54,
+        "rawBenchmarkMs": 4214,
+        "targetMs": 4220,
+        "status": "full"
+      },
+      {
+        "skill": "P1",
+        "profiles": 5,
+        "correctQuestions": 5,
+        "rawBenchmarkMs": 1430,
+        "targetMs": 1430,
+        "status": "insufficient"
+      },
+      {
+        "skill": "S1",
+        "profiles": 1,
+        "correctQuestions": 1,
+        "rawBenchmarkMs": 1122,
+        "targetMs": 1130,
+        "status": "insufficient"
+      },
+      {
+        "skill": "S2",
+        "profiles": 26,
+        "correctQuestions": 54,
+        "rawBenchmarkMs": 926.0,
+        "targetMs": 930,
+        "status": "full"
+      },
+      {
+        "skill": "X2",
+        "profiles": 27,
+        "correctQuestions": 108,
+        "rawBenchmarkMs": 2710,
+        "targetMs": 2710,
+        "status": "full"
+      },
+      {
+        "skill": "X3",
+        "profiles": 27,
+        "correctQuestions": 108,
+        "rawBenchmarkMs": 2865.75,
+        "targetMs": 2870,
+        "status": "full"
+      }
+    ],
+    "4": [
+      {
+        "skill": "C1",
+        "profiles": 10,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 599.25,
+        "targetMs": 600,
+        "status": "provisional"
+      },
+      {
+        "skill": "C2",
+        "profiles": 8,
+        "correctQuestions": 9,
+        "rawBenchmarkMs": 1177.0,
+        "targetMs": 1180,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C3",
+        "profiles": 10,
+        "correctQuestions": 19,
+        "rawBenchmarkMs": 1411.0,
+        "targetMs": 1420,
+        "status": "provisional"
+      },
+      {
+        "skill": "C4",
+        "profiles": 2,
+        "correctQuestions": 3,
+        "rawBenchmarkMs": 1458.25,
+        "targetMs": 1460,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C5",
+        "profiles": 7,
+        "correctQuestions": 19,
+        "rawBenchmarkMs": 2022.3333333333333,
+        "targetMs": 2030,
+        "status": "provisional"
+      },
+      {
+        "skill": "C5a",
+        "profiles": 7,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 2594,
+        "targetMs": 2600,
+        "status": "provisional"
+      },
+      {
+        "skill": "C5b",
+        "profiles": 6,
+        "correctQuestions": 6,
+        "rawBenchmarkMs": 1508.0,
+        "targetMs": 1510,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C6",
+        "profiles": 10,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 2255.5,
+        "targetMs": 2260,
+        "status": "provisional"
+      },
+      {
+        "skill": "C7",
+        "profiles": 10,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 2141.5,
+        "targetMs": 2150,
+        "status": "provisional"
+      },
+      {
+        "skill": "C8",
+        "profiles": 10,
+        "correctQuestions": 40,
+        "rawBenchmarkMs": 3770.0,
+        "targetMs": 3770,
+        "status": "provisional"
+      },
+      {
+        "skill": "D1",
+        "profiles": 9,
+        "correctQuestions": 11,
+        "rawBenchmarkMs": 849,
+        "targetMs": 850,
+        "status": "provisional"
+      },
+      {
+        "skill": "D2",
+        "profiles": 1,
+        "correctQuestions": 1,
+        "rawBenchmarkMs": 844,
+        "targetMs": 850,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M1",
+        "profiles": 10,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 679.0,
+        "targetMs": 680,
+        "status": "provisional"
+      },
+      {
+        "skill": "M2",
+        "profiles": 1,
+        "correctQuestions": 2,
+        "rawBenchmarkMs": 1075.5,
+        "targetMs": 1080,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M3",
+        "profiles": 9,
+        "correctQuestions": 30,
+        "rawBenchmarkMs": 1053.5,
+        "targetMs": 1060,
+        "status": "provisional"
+      },
+      {
+        "skill": "M4",
+        "profiles": 6,
+        "correctQuestions": 8,
+        "rawBenchmarkMs": 1779.25,
+        "targetMs": 1780,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M4a",
+        "profiles": 5,
+        "correctQuestions": 7,
+        "rawBenchmarkMs": 1946,
+        "targetMs": 1950,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M5",
+        "profiles": 10,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 3513.25,
+        "targetMs": 3520,
+        "status": "provisional"
+      },
+      {
+        "skill": "M6",
+        "profiles": 10,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 3007.75,
+        "targetMs": 3010,
+        "status": "provisional"
+      },
+      {
+        "skill": "P2",
+        "profiles": 10,
+        "correctQuestions": 40,
+        "rawBenchmarkMs": 3355.125,
+        "targetMs": 3360,
+        "status": "provisional"
+      },
+      {
+        "skill": "S2",
+        "profiles": 8,
+        "correctQuestions": 15,
+        "rawBenchmarkMs": 879.4166666666667,
+        "targetMs": 880,
+        "status": "provisional"
+      },
+      {
+        "skill": "X2",
+        "profiles": 10,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 2877.0,
+        "targetMs": 2880,
+        "status": "provisional"
+      },
+      {
+        "skill": "X3",
+        "profiles": 10,
+        "correctQuestions": 40,
+        "rawBenchmarkMs": 2451.875,
+        "targetMs": 2460,
+        "status": "provisional"
+      }
+    ],
+    "5": [
+      {
+        "skill": "C1",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 734,
+        "targetMs": 740,
+        "status": "provisional"
+      },
+      {
+        "skill": "C2",
+        "profiles": 4,
+        "correctQuestions": 6,
+        "rawBenchmarkMs": 1007.5,
+        "targetMs": 1010,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C3",
+        "profiles": 1,
+        "correctQuestions": 1,
+        "rawBenchmarkMs": 1101,
+        "targetMs": 1110,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C4",
+        "profiles": 3,
+        "correctQuestions": 4,
+        "rawBenchmarkMs": 1431,
+        "targetMs": 1440,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C5",
+        "profiles": 1,
+        "correctQuestions": 2,
+        "rawBenchmarkMs": 1884,
+        "targetMs": 1890,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C5a",
+        "profiles": 2,
+        "correctQuestions": 4,
+        "rawBenchmarkMs": 2372.6666666666665,
+        "targetMs": 2380,
+        "status": "insufficient"
+      },
+      {
+        "skill": "C6",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 2040.5,
+        "targetMs": 2050,
+        "status": "provisional"
+      },
+      {
+        "skill": "C7",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 1790,
+        "targetMs": 1790,
+        "status": "provisional"
+      },
+      {
+        "skill": "C8",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 2947.5,
+        "targetMs": 2950,
+        "status": "provisional"
+      },
+      {
+        "skill": "C9",
+        "profiles": 5,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 3897.5,
+        "targetMs": 3900,
+        "status": "provisional"
+      },
+      {
+        "skill": "D1",
+        "profiles": 3,
+        "correctQuestions": 4,
+        "rawBenchmarkMs": 805,
+        "targetMs": 810,
+        "status": "insufficient"
+      },
+      {
+        "skill": "D2",
+        "profiles": 2,
+        "correctQuestions": 3,
+        "rawBenchmarkMs": 827.0,
+        "targetMs": 830,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M1",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 477,
+        "targetMs": 480,
+        "status": "provisional"
+      },
+      {
+        "skill": "M3",
+        "profiles": 2,
+        "correctQuestions": 4,
+        "rawBenchmarkMs": 1159.75,
+        "targetMs": 1160,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M4",
+        "profiles": 4,
+        "correctQuestions": 7,
+        "rawBenchmarkMs": 1967.8333333333335,
+        "targetMs": 1970,
+        "status": "insufficient"
+      },
+      {
+        "skill": "M5",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 2314,
+        "targetMs": 2320,
+        "status": "provisional"
+      },
+      {
+        "skill": "M6",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 2010,
+        "targetMs": 2010,
+        "status": "provisional"
+      },
+      {
+        "skill": "P1",
+        "profiles": 2,
+        "correctQuestions": 2,
+        "rawBenchmarkMs": 1559.5,
+        "targetMs": 1560,
+        "status": "insufficient"
+      },
+      {
+        "skill": "P2",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 2304,
+        "targetMs": 2310,
+        "status": "provisional"
+      },
+      {
+        "skill": "P3",
+        "profiles": 5,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 3347.25,
+        "targetMs": 3350,
+        "status": "provisional"
+      },
+      {
+        "skill": "S2",
+        "profiles": 2,
+        "correctQuestions": 3,
+        "rawBenchmarkMs": 929.5,
+        "targetMs": 930,
+        "status": "insufficient"
+      },
+      {
+        "skill": "X2",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 1818.5,
+        "targetMs": 1820,
+        "status": "provisional"
+      },
+      {
+        "skill": "X3",
+        "profiles": 5,
+        "correctQuestions": 10,
+        "rawBenchmarkMs": 2276,
+        "targetMs": 2280,
+        "status": "provisional"
+      },
+      {
+        "skill": "X5",
+        "profiles": 5,
+        "correctQuestions": 20,
+        "rawBenchmarkMs": 3288.75,
+        "targetMs": 3290,
+        "status": "provisional"
+      }
+    ]
+  }
+}

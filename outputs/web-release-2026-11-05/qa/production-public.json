@@ -1,0 +1,35 @@
+{
+  "checked_vn": "2026-11-05T12:31:43+07:00",
+  "base": "https://nham-nhanh.vercel.app",
+  "aasa": {
+    "status": 200,
+    "contentType": "application/json",
+    "redirect": false,
+    "vs": true,
+    "allPreviousLinks": true,
+    "exact": true
+  },
+  "privacy.html": {
+    "status": 200,
+    "exact": true,
+    "appOptOutSentence": true,
+    "recoveryPhonePreserved": true,
+    "webToggleAdded": false
+  },
+  "privacy.en.html": {
+    "status": 200,
+    "exact": true,
+    "appOptOutSentence": true,
+    "recoveryPhonePreserved": true,
+    "webToggleAdded": false
+  },
+  "bundle": {
+    "path": "/_expo/static/js/web/index-ebd628fef86dbcf1a867d5b0561fa972.js",
+    "sha256": "9bfb930355223b60f21a8a3af12bb1f23427651bf13126901482ed81ca12041c",
+    "exact": true
+  },
+  "android_assetlinks": {
+    "validJson": false,
+    "error": "HTTP Error 404: Not Found"
+  }
+}

@@ -1,0 +1,139 @@
+
+HUNK 0 APP:
+let enabled = true;
+let preferenceRevision=0;
+let loaded = false;
+let initialization:Promise<void>|null=null;
+let warming:Promise<void>|null=null;
+let buffered=false;
+let gameSoundsReady=false;
+export const areGameSoundsReady=()=>IS_WEB||gameSoundsReady;
+const SETTING_KEY = 'settings:sound';
+WEB:
+let loaded = false;
+
+
+HUNK 1 APP:
+function playerFor(name: SoundName): AudioPlayer | undefined {
+  const cached = players.get(name);
+  if (cached) {
+    if(Platform.OS==='android'){players.delete(name);players.set(name,cached);}
+    return cached;
+  }
+  try {
+    // Android giới hạn AudioTrack: giữ pool phím riêng và tối đa 8 cue gần đây.
+    // Ưu tiên thu hồi cue đã dừng trước để không cắt tiếng đang phát.
+    if(Platform.OS==='android'&&players.size>=8){
+      const idle=[...players].find(([,p])=>!p.playing),old=idle??players.entries().next().value;
+      if(old){players.delete(old[0]);nativeStarts.set(old[1],(nativeStarts.get(old[1])??0)+1);old[1].remove();}
+    }
+    const player = createAudioPlayer(SOURCES[name], {keepAudioSessionActive:true,updateInterval:1000});
+    players.set(name, player);
+    return player;
+  } catch { return undefined; }
+}
+
+function configure(p:AudioPlayer,volume:number,rate:number){
+  const previous=nativeSettings.get(p);
+  // Setting an unchanged rate still enters AVPlayer and reconfigures its pitch algorithm.
+  if(previous?.volume!==volume)p.volume=volume;
+  if(previous?.rate!==rate)p.setPlaybackRate(rate);
+  nativeSettings.set(p,{volume,rate});
+}
+
+function start(p: AudioPlayer, probe?: AudioLatencyProbe) {
+  const version=(nativeStarts.get(p)??0)+1,epoch=soundEpoch;
+  nativeStarts.set(p,version);
+  // Prepared/new key voices can play now. Seeking even at zero adds an asynchronous
+  // AVPlayer round trip to every tap (including the first digit).
+  if (!nativeRewinds.has(p) && p.currentTime === 0 && !p.playing) { p.play(); logAudioLatency(probe,'play-command'); return; }
+  // Tua về đầu rồi phát, để cùng một âm có thể phát lại liên tục
+  void rewind(p).then(() => {
+    // A slow native seek must not start an older request, or play after the mute switch.
+    if(enabled&&epoch===soundEpoch&&nativeStarts.get(p)===version){p.play();logAudioLatency(probe,'play-command',true);}else logAudioLatency(probe,'superseded',true);
+  }).catch(() => {logAudioLatency(probe,'unavailable',true);});
+}
+
+/** Web preloads buffers; native prepares keys/countdown and loads other cues on demand. */
+export function initSounds():Promise<void> {
+  initialization ??= initializeSounds();
+  return initialization;
+}
+async function initializeSounds() {
+  const revision=preferenceRevision;
+  try {
+    const saved=(await AsyncStorage.getItem(SETTING_KEY)) !== 'off';
+    if(revision===preferenceRevision)enabled=saved;
+  } catch { /* Keep a newer explicit choice if storage fails. */ }
+  publishAudioPreferences({sound:enabled});
+WEB:
+/** Gọi một lần khi mở app: nạp sẵn mọi âm thanh để phát không bị trễ. */
+export async function initSounds() {
+  if (loaded) return;
+  loaded = true;
+  await soundPreference.init();
+
+
+HUNK 2 APP:
+/** Native fallback warms every cue in small batches off the first touch. */
+export function prepareGameSounds():Promise<void> {
+  warming ??= (async()=>{
+    await initSounds();
+    if(!IS_WEB&&!isOff('haptic'))prepareBufferedHaptics();
+    if(IS_WEB||buffered){gameSoundsReady=true;return;}
+    const ready:Promise<void>[]=[];
+    if(Platform.OS==='android'){
+      // Nạp asset không đồng nghĩa tạo player/decoder cho mọi file WAV cùng lúc.
+      await Promise.all(Object.values(SOURCES).map(source=>Asset.fromModule(source).downloadAsync().catch(()=>null)));
+      for(const name of ['count','go'] as SoundName[]){const player=playerFor(name);if(player)ready.push(waitForPlayer(player));}
+      for(const player of keyPlayers)ready.push(waitForPlayer(player));
+      await Promise.all(ready);gameSoundsReady=true;return;
+    }
+    for(const name of Object.keys(SOURCES) as SoundName[]){
+      if(name==='key')continue;
+      const player=playerFor(name);
+      if(player)ready.push(waitForPlayer(player));
+      // Yield between assets instead of constructing dozens in one JS task.
+      await new Promise<void>(resolve=>setTimeout(resolve,0));
+    }
+    for(const player of keyPlayers)ready.push(waitForPlayer(player));
+    await Promise.all(ready);
+    gameSoundsReady=true;
+  })();
+  return warming;
+}
+
+function waitForPlayer(player:AudioPlayer):Promise<void>{
+  // Wait for the backend's ready event without an audible/muted trial playback.
+  if(player.isLoaded||typeof player.isLoaded!=='boolean')return Promise.resolve();
+  return new Promise(resolve=>{
+    let subscription:{remove:()=>void}|undefined;
+    const done=()=>{clearTimeout(timer);subscription?.remove();resolve();};
+    const timer=setTimeout(done,3000);
+    try{
+      subscription=player.addListener('playbackStatusUpdate',status=>{if(status.isLoaded||status.error)done();});
+      if(player.isLoaded)done();
+    }catch{done();}
+  });
+}
+
+export function play(name: SoundName, options: { volume?: number; rate?: number; priority?: number; latencyProbe?: AudioLatencyProbe } = {}) {
+  if (!enabled || isOff('sound')) {logAudioLatency(options.latencyProbe,'muted');return;}
+WEB:
+export function play(name: SoundName, options: { volume?: number; rate?: number; priority?: number } = {}) {
+  if (!isSoundOn() || isOff('sound')) return;
+
+
+HUNK 3 APP:
+  preferenceRevision++;
+  if(!on)soundEpoch++;
+  enabled = on;
+  publishAudioPreferences({sound:on});
+  if(!IS_WEB)setBufferedSoundOn(on);
+  try {
+    await AsyncStorage.setItem(SETTING_KEY, on ? 'on' : 'off');
+  } catch {
+    // bỏ qua
+  }
+WEB:
+  await soundPreference.set(on);

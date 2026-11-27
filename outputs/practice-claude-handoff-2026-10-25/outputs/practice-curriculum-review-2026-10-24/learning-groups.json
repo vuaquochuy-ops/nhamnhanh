@@ -1,0 +1,638 @@
+{
+  "status": "Draft phân loại để cùng Huy thảo luận, chưa triển khai",
+  "basis": "Theo cách dạy dự kiến và thao tác người học cần tự quyết; không phải phân loại bất biến của toán hoặc kết quả đo người chơi.",
+  "units": [
+    {
+      "id": "C1",
+      "title": "Cộng một chữ số",
+      "primaryGroup": "recall",
+      "notes": "Nhớ tổng nhỏ; bù10là cách hỗ trợ có thể dùng, không phải gate chung."
+    },
+    {
+      "id": "C2",
+      "title": "Cộng thêm số nhỏ, không qua chục",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C3",
+      "title": "Cộng qua hàng chục",
+      "primaryGroup": "construct",
+      "notes": "Tự tìm chục tiếp theo và số cần bù; tách số cộng theo phần còn thiếu."
+    },
+    {
+      "id": "C4",
+      "title": "Trừ qua hàng chục",
+      "primaryGroup": "construct",
+      "notes": "Tự tách số trừ để đi qua chục; trường hợp số tròn chục không tạo bước trừ0."
+    },
+    {
+      "id": "C5",
+      "title": "Cộng hai số không nhớ",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C5a",
+      "title": "Trừ hai số không mượn",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C6",
+      "title": "Cộng hai số có nhớ",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C7",
+      "title": "Trừ hai số có mượn",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C8",
+      "title": "Cộng số ba chữ số với số hai chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C9",
+      "title": "Trừ số hai chữ số khỏi số ba chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C9a",
+      "title": "Cộng có nhớ liên tiếp hai hàng",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C10",
+      "title": "Cộng hai số ba chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C11",
+      "title": "Trừ hai số ba chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C12-add",
+      "title": "Cộng số bốn chữ số với số ba chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C12-chain",
+      "title": "Cộng rồi trừ trong chuỗi ba số",
+      "primaryGroup": "coordinate",
+      "notes": "Thứ tự cộng/trừ và giữ kết quả giữa; phủ cả tổng tròn và không tròn."
+    },
+    {
+      "id": "C13",
+      "title": "Cộng hai số bốn chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "C14",
+      "title": "Trừ hai số bốn chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M1",
+      "title": "Bảng nhân 2–5",
+      "primaryGroup": "recall",
+      "notes": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "M2",
+      "title": "Bảng nhân 6–9",
+      "primaryGroup": "recall",
+      "notes": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M4",
+      "title": "Nhân 11",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M4a",
+      "title": "Nhân số hai chữ số nhỏ có nhớ",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M5-25",
+      "title": "Nhân 25 bằng chia trước",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M5-5",
+      "title": "Nhân 5 bằng chia trước",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M7",
+      "title": "Nhân các số từ 12 đến 19",
+      "primaryGroup": "procedure",
+      "notes": "Nền8×17cần tách80+56hoặc nối bài nhân2chữsố×1chữsố, không bỏ qua."
+    },
+    {
+      "id": "M8",
+      "title": "Nhân các số gần 100",
+      "primaryGroup": "construct",
+      "notes": "Dưới/trên100là biến thể của bù trừ; cách khai thác cảhai số gần100là phương pháp khác cần chọn riêng."
+    },
+    {
+      "id": "M9",
+      "title": "Nhân số ba chữ số với một chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M10",
+      "title": "Nhân hai số hai chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M11",
+      "title": "Nhân hai số hai chữ số lớn",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "M12",
+      "title": "Nhân số ba chữ số với hai chữ số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "D1",
+      "title": "Chia hết theo bảng 2–5",
+      "primaryGroup": "recall",
+      "notes": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "D2",
+      "title": "Chia hết theo bảng 6–9",
+      "primaryGroup": "recall",
+      "notes": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "D3",
+      "title": "Tìm số dư",
+      "primaryGroup": "construct",
+      "notes": "Tìm bội lớn nhất không vượt số bị chia rồi tìm dư; dư nhỏ hơn số chia."
+    },
+    {
+      "id": "D4",
+      "title": "Chia từng phần, thương hai chữ số",
+      "primaryGroup": "construct",
+      "notes": "Tìm phần thương tròn theo số chia/số bị chia; không đưa sẵn20."
+    },
+    {
+      "id": "D4a",
+      "title": "Chia từng phần, thương 31–79",
+      "primaryGroup": "construct",
+      "notes": "Chọn mốc thương31–79, phần còn lại dùng cùng số chia."
+    },
+    {
+      "id": "D5",
+      "title": "Chia số ba chữ số cho một chữ số",
+      "primaryGroup": "construct",
+      "notes": "Thương có thể3chữ số; chọn phần trăm/chục phù hợp, không giả định chỉ phần chục."
+    },
+    {
+      "id": "D6",
+      "title": "Chia số ba chữ số cho hai chữ số",
+      "primaryGroup": "construct",
+      "notes": "Chọn mốc hoặc biến đổi số chia hợp lệ; bản thân18×20không đo việc tự chọn20."
+    },
+    {
+      "id": "D7",
+      "title": "Chia số bốn chữ số cho hai chữ số",
+      "primaryGroup": "construct",
+      "notes": "Ước lượng/so bội để tìm phần thương; bản thân27×60không đo việc tự chọn60."
+    },
+    {
+      "id": "P1-10",
+      "title": "Lấy một phần mười",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P1-50",
+      "title": "Lấy một nửa",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P2-25",
+      "title": "Lấy một phần tư",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P2-75",
+      "title": "Lấy ba phần tư",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P2-20",
+      "title": "Lấy một phần năm",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P4-5",
+      "title": "Tìm 5% từ 10%",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P4-15",
+      "title": "Ghép 10% và 5%",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P3",
+      "title": "Tìm phân số của một số",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P5",
+      "title": "Tìm phần trăm là bội của 5%",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P6-up",
+      "title": "Tìm giá trị sau khi tăng",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P6-down",
+      "title": "Tìm giá trị sau khi giảm",
+      "primaryGroup": "procedure",
+      "notes": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "P7",
+      "title": "Tìm số gốc khi biết một tỷ lệ",
+      "primaryGroup": "construct",
+      "notes": "Dựng quan hệ tỷ lệ đã biết với toàn bộ;25%không đại diện đủ40/60/75%."
+    },
+    {
+      "id": "S1",
+      "title": "Nhớ bình phương 3–12",
+      "primaryGroup": "recall",
+      "notes": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "S3",
+      "title": "Nhớ lũy thừa của 2",
+      "primaryGroup": "recall",
+      "notes": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "S5",
+      "title": "Nhớ lập phương 3–10",
+      "primaryGroup": "recall",
+      "notes": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "SQ13-19",
+      "title": "Bình phương 13–19",
+      "primaryGroup": "procedure",
+      "notes": "Mức số cố định mốc10/20/30/40; học nghĩa hình bốn phần trước khi luyện tính. Biến thể đúngmốc không tạo×0."
+    },
+    {
+      "id": "SQ20-29",
+      "title": "Bình phương 20–29",
+      "primaryGroup": "procedure",
+      "notes": "Mức số cố định mốc10/20/30/40; học nghĩa hình bốn phần trước khi luyện tính. Biến thể đúngmốc không tạo×0."
+    },
+    {
+      "id": "SQ30-39",
+      "title": "Bình phương 30–39",
+      "primaryGroup": "procedure",
+      "notes": "Mức số cố định mốc10/20/30/40; học nghĩa hình bốn phần trước khi luyện tính. Biến thể đúngmốc không tạo×0."
+    },
+    {
+      "id": "SQ40-50",
+      "title": "Bình phương 40–50",
+      "primaryGroup": "procedure",
+      "notes": "Mức số cố định mốc10/20/30/40; học nghĩa hình bốn phần trước khi luyện tính. Biến thể đúngmốc không tạo×0."
+    },
+    {
+      "id": "S9-square",
+      "title": "Bình phương 51–99",
+      "primaryGroup": "construct",
+      "notes": "Tự chọn mốc quen thuộc; không bỏ dạy độchênh²khó."
+    },
+    {
+      "id": "ROOT6-12",
+      "title": "Căn chính phương, căn 6–12",
+      "primaryGroup": "recall",
+      "notes": "Tìm khoảng, ứng viên và kiểm tra bình phương; không đưa đáp án căn để nhân lại rồi gọi là đã dạy cách tìm."
+    },
+    {
+      "id": "ROOT13-19",
+      "title": "Căn chính phương, căn 13–19",
+      "primaryGroup": "construct",
+      "notes": "Tìm khoảng, ứng viên và kiểm tra bình phương; không đưa đáp án căn để nhân lại rồi gọi là đã dạy cách tìm."
+    },
+    {
+      "id": "ROOT20-25",
+      "title": "Căn chính phương, căn 20–25",
+      "primaryGroup": "construct",
+      "notes": "Tìm khoảng, ứng viên và kiểm tra bình phương; không đưa đáp án căn để nhân lại rồi gọi là đã dạy cách tìm."
+    },
+    {
+      "id": "ROOT26-35",
+      "title": "Căn chính phương, căn 26–35",
+      "primaryGroup": "construct",
+      "notes": "Tìm khoảng, ứng viên và kiểm tra bình phương; không đưa đáp án căn để nhân lại rồi gọi là đã dạy cách tìm."
+    },
+    {
+      "id": "ROOT36-50",
+      "title": "Căn chính phương, căn 36–50",
+      "primaryGroup": "construct",
+      "notes": "Tìm khoảng, ứng viên và kiểm tra bình phương; không đưa đáp án căn để nhân lại rồi gọi là đã dạy cách tìm."
+    },
+    {
+      "id": "S9-root",
+      "title": "Căn chính phương, căn 51–99",
+      "primaryGroup": "construct",
+      "notes": "Tìm khoảng, ứng viên và kiểm tra bình phương; không đưa đáp án căn để nhân lại rồi gọi là đã dạy cách tìm."
+    },
+    {
+      "id": "X1",
+      "title": "Tìm số hạng còn thiếu một chữ số",
+      "primaryGroup": "construct",
+      "notes": "Không phải mọi câu có mẹo đẹp hoặc một cách đúng duy nhất. Phương pháp dạy khác có thể đổi phân loại; không chấm sai lời giải hợp lệ chỉ vì khác đường mẫu."
+    },
+    {
+      "id": "X3",
+      "title": "Tìm số hạng còn thiếu hai chữ số",
+      "primaryGroup": "construct",
+      "notes": "Không phải mọi câu có mẹo đẹp hoặc một cách đúng duy nhất. Phương pháp dạy khác có thể đổi phân loại; không chấm sai lời giải hợp lệ chỉ vì khác đường mẫu."
+    },
+    {
+      "id": "X4",
+      "title": "Tìm thừa số còn thiếu",
+      "primaryGroup": "construct",
+      "notes": "Không phải mọi câu có mẹo đẹp hoặc một cách đúng duy nhất. Phương pháp dạy khác có thể đổi phân loại; không chấm sai lời giải hợp lệ chỉ vì khác đường mẫu."
+    },
+    {
+      "id": "X2-add",
+      "title": "Nhân trước, cộng sau",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X2-sub",
+      "title": "Nhân trước, trừ sau",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X5-add",
+      "title": "Tính ngoặc cộng rồi nhân",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X5-sub",
+      "title": "Tính ngoặc trừ rồi nhân",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X5a-add",
+      "title": "Ngoặc, nhân, rồi cộng",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X5a-sub",
+      "title": "Ngoặc, nhân, rồi trừ",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X6-add",
+      "title": "Nhân và chia rồi cộng",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X6-sub",
+      "title": "Nhân và chia rồi trừ",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X7",
+      "title": "Nhân hai số cách đều một mốc",
+      "primaryGroup": "construct",
+      "notes": "Nhận hai số cách đều mốc; tự tìm mốc và độ chênh trước bình phương."
+    },
+    {
+      "id": "X8-square-root",
+      "title": "Bình phương rồi trừ căn",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X8-root-square",
+      "title": "Căn cộng bình phương rồi trừ",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "X9",
+      "title": "Căn trong ngoặc rồi nhân",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "T1-times25-root",
+      "title": "Nhân 25 cộng căn lớn",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    },
+    {
+      "id": "T1-square-product",
+      "title": "Bình phương lớn trừ một tích",
+      "primaryGroup": "coordinate",
+      "notes": "Tự nhận thứ tự và giữ kết quả của các cụm. Nếu cụm con còn khó, cần hỗ trợ đúng kỹ năng con."
+    }
+  ],
+  "groups": [
+    {
+      "id": "recall",
+      "title": "Hiểu ý nghĩa rồi luyện nhớ",
+      "ids": [
+        "C1",
+        "M1",
+        "M2",
+        "D1",
+        "D2",
+        "S1",
+        "S3",
+        "S5",
+        "ROOT6-12"
+      ],
+      "criterion": "Đích chính là nhớ cặp kết quả quen thuộc; hình/nhóm giúp hiểu hoặc nhớ lại, không bắt tách một thuật toán dài mỗi câu.",
+      "example": "7×8: thấy7nhóm8, gắn với56, thử lại cùng kiểu rồi trộn. Không bắt pass một bài5×8và một bài2×8trước mọi lượt.",
+      "risk": "C1có thể dạy bù10để nhớ, căn6–12phải hiểu phép ngược; không khẳng định người học đã thuộc hoặc không cần cách dựng."
+    },
+    {
+      "id": "procedure",
+      "title": "Thực hiện và phối hợp quy trình đã rõ",
+      "ids": [
+        "C2",
+        "C5",
+        "C5a",
+        "C5b",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C9a",
+        "C10",
+        "C11",
+        "C12-add",
+        "C13",
+        "C14",
+        "M3",
+        "M4",
+        "M4a",
+        "M5-25",
+        "M5-5",
+        "M6",
+        "M7",
+        "M9",
+        "M10",
+        "M11",
+        "M12",
+        "P1-10",
+        "P1-50",
+        "P2-25",
+        "P2-75",
+        "P2-20",
+        "P4-5",
+        "P4-15",
+        "P3",
+        "P5",
+        "P6-up",
+        "P6-down",
+        "SQ13-19",
+        "SQ20-29",
+        "SQ30-39",
+        "SQ40-50"
+      ],
+      "criterion": "Sau khi hiểu rule, đường tính nhất quán; đích luyện là làm được phép con, giữ giá trị và tự nối từ câu gốc. Ít yêu cầu chọn chiến lược theo cấu trúc mới.",
+      "example": "Nhân11: n×10→10n+n→n×11. Cần lượt cầu nối còn nguyên đề, gợi ý ít dần; không chỉ chuyển đột ngột từ phép con rời sang câu đích.",
+      "risk": "Tách theo hàng vẫn phải được dạy. M7còn8×17thì đó là nền cần hỗ trợ/tập, không tự coi là thao tác dễ. Dù pass phép con vẫn cần kiểm tra làm thẳng."
+    },
+    {
+      "id": "construct",
+      "title": "Nhận ra cấu trúc và tự dựng cách giải",
+      "ids": [
+        "C3",
+        "C4",
+        "M8",
+        "D3",
+        "D4",
+        "D4a",
+        "D5",
+        "D6",
+        "D7",
+        "P7",
+        "S9-square",
+        "ROOT13-19",
+        "ROOT20-25",
+        "ROOT26-35",
+        "ROOT36-50",
+        "S9-root",
+        "X1",
+        "X3",
+        "X4",
+        "X7"
+      ],
+      "criterion": "Có một quyết định phụ thuộc đề: chọn mốc/phần tách, tìm khoảng/ứng viên, nhận phần–toàn bộ hoặc suy ra phép ngược. Phải luyện chính quyết định ấy trong ngữ cảnh câu đích.",
+      "example": "16+7: tự tìm mốc20, phần thiếu4và phần còn3. 432÷18: tìm phần thương tròn, thay vì được cho sẵn18×20.",
+      "risk": "Không phải mọi câu có mẹo đẹp hoặc một cách đúng duy nhất. Phương pháp dạy khác có thể đổi phân loại; không chấm sai lời giải hợp lệ chỉ vì khác đường mẫu."
+    },
+    {
+      "id": "coordinate",
+      "title": "Đọc cấu trúc và phối hợp nhiều kỹ năng",
+      "ids": [
+        "C12-chain",
+        "X2-add",
+        "X2-sub",
+        "X5-add",
+        "X5-sub",
+        "X5a-add",
+        "X5a-sub",
+        "X6-add",
+        "X6-sub",
+        "X8-square-root",
+        "X8-root-square",
+        "X9",
+        "T1-times25-root",
+        "T1-square-product"
+      ],
+      "criterion": "Khó chính có thể là biết phần nào làm trước và giữ nhiều kết quả. Có thể chứa cả kỹ năng nhớ, quy trình và nhận diện từ các nhóm kia; không tạo một chiến lược mới cho mỗi dấu.",
+      "example": "30−3×4: tự nhận cụm nhân trước, giữ30vàdấu−, thay cụm bằng12rồi tính18. Không chỉ hỏi3×4và30−12ởhai câu rời.",
+      "risk": "X8/X9/T1còn yêu cầu căn/bình phương khó: có nhu cầu nhận diện lồng bên trong. Không gán nhóm phối hợp để bỏ mất phần học đó."
+    }
+  ],
+  "checked": {
+    "units": 83,
+    "assignedExactlyOnce": true
+  },
+  "unchanged": [
+    "viewer",
+    "curriculum",
+    "question banks",
+    "game",
+    "selector",
+    "benchmarks",
+    "pass policy"
+  ]
+}

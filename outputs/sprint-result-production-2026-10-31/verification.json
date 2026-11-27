@@ -1,0 +1,81 @@
+{
+  "verifiedAtVN": "2026-10-31T22:18:00.147877+07:00",
+  "web": "https://nham-nhanh.vercel.app",
+  "backend": "https://nham-nhanh-giai-doan-1-production.up.railway.app",
+  "commit": "25de3eb8971b7dd5ffe7997ae2049999d9eda5a0",
+  "health": {
+    "ok": true,
+    "storageReady": true,
+    "databaseReady": true,
+    "databaseWritable": true,
+    "backup": {
+      "lastSuccessAt": 1793459797422,
+      "bytes": 453937077,
+      "file": "nham-backup-20261031T151510123Z.sqlite.gz"
+    },
+    "requestMs": 316.6,
+    "eventLoopMaxMs": 56
+  },
+  "artifact": {
+    "path": "/_expo/static/js/web/index-9670bad29cac38cda30372736348d824.js",
+    "sha256": "75e5bd278338e6995272a8d2c30c5a2ade4674c3219fb4f0064722dd891b7d6d",
+    "localByteMatch": false,
+    "appVersion": "2026-10-31-sprint-result",
+    "embeddedSnapshotAt": 1793459452400
+  },
+  "ticket": {
+    "masteryVersion": "sprint-mastery-v3",
+    "sprintTier": 1,
+    "fieldTotal": 2527,
+    "fieldVersion": "sprint-mastery-v3",
+    "fieldAgeMs": 77046,
+    "quantiles": 201,
+    "requestMs": 1016.4
+  },
+  "startup": {
+    "containerStartUTC": "2026-10-31T15:15:10.639752534Z",
+    "listeningUTC": "2026-10-31T15:16:43.911676321Z",
+    "totalSeconds": 93.272,
+    "temporary502Observed": true,
+    "note": "Includes the existing pre-migration backup and initialization; index creation time is not separately instrumented."
+  },
+  "rollout": {
+    "webSuccessVN": "2026-10-31T22:15:02+07:00",
+    "railwaySuccessVN": "2026-10-31T22:15:12.958+07:00",
+    "backendListeningVN": "2026-10-31T22:16:43.911676+07:00",
+    "postCohortStartVN": "2026-10-31T22:16:44+07:00",
+    "transitionExcluded": "22:15:02–22:16:44 VN",
+    "railwayDeployment": "27a9ec9e-caa1-4294-b857-a2f95c03d275",
+    "vercelDeployment": "5Py5KPhpwMLmuY6y66HTbGPiiKSb"
+  },
+  "browserSmoke": {
+    "url": "https://nham-nhanh.vercel.app/",
+    "completedQuestions": 20,
+    "correct": 20,
+    "wrong": 0,
+    "guestSave": "confirmed",
+    "displayedDuration": "1:25.31",
+    "position": "Bạn kém hơn 92% người chơi Bậc 1.",
+    "title": "Học sinh lớp 10",
+    "goals": [
+      "lớp 11",
+      "Lên Bậc 2"
+    ],
+    "viewports": [
+      1280,
+      375
+    ],
+    "horizontalOverflow": false,
+    "consoleErrors": 0,
+    "productionKeyToDomMs": null,
+    "timingLimit": "Browser read-only DOM scope does not expose MutationObserver construction; no precise production key-to-DOM number is claimed. Local instrumented QA from the approved staging handoff remains 10.3ms desktop / 6.6ms mobile."
+  },
+  "productionTracking": {
+    "snapshotAtVN": "2026-10-31T22:26:57.188000+07:00",
+    "lastReceivedAtVN": "2026-10-31T22:26:55.342000+07:00",
+    "views": 1,
+    "allRequiredFieldsPresent": true,
+    "source": "ticket",
+    "insightMs": 0.5
+  }
+}

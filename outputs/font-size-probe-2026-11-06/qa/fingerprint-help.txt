@@ -1,0 +1,13 @@
+
+Description
+Generate fingerprint for use in expo-updates runtime version
+
+Usage
+  $ npx expo-updates fingerprint:generate --platform <platform>
+
+  Options
+  --platform <string>                  Platform to generate a fingerprint for
+  --workflow <string>                  Workflow to use for fingerprint generation, and auto-detected if not provided
+  --debug                              Whether to include verbose debug information in output
+  -h, --help                           Output usage information
+    

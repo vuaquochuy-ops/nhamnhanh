@@ -1,0 +1,19 @@
+{
+  "description": "Full fixed 4 GiB file of existing private SQLite snapshot; stream only, no player queries, no production changes; host benchmark not a Railway timing guarantee",
+  "results": [
+    {
+      "level": 6,
+      "inputBytes": 4339343360,
+      "compressedBytes": 592451211,
+      "elapsedMs": 34144,
+      "inputSha256": "a9dfa9954712666d45ff9335be5d37db15c04fd3c6d4de61e05f658089e59c00"
+    },
+    {
+      "level": 1,
+      "inputBytes": 4339343360,
+      "compressedBytes": 731059595,
+      "elapsedMs": 14774,
+      "inputSha256": "a9dfa9954712666d45ff9335be5d37db15c04fd3c6d4de61e05f658089e59c00"
+    }
+  ]
+}

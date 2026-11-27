@@ -1,0 +1,672 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nhẩm Nhanh · Số liệu</title>
+<style>body{font:14px system-ui;margin:16px;color:#1b2a5c}table{border-collapse:collapse;margin:8px 0 24px}td,th{border:1px solid #c9d2ee;padding:4px 8px;text-align:right}th{background:#fff3a3}td:first-child,th:first-child{text-align:left}h2{margin:16px 0 0}input{padding:6px}</style>
+<h1>Nhẩm Nhanh · Số liệu</h1>
+<form id=f><input id=k type=password placeholder="Khoá quản trị" autocomplete=off> <button>Xem</button> <span id=m></span></form><nav id=report-groups aria-label="Nhóm số liệu"><button type=button data-scope=summary aria-pressed=true aria-controls=research>Funnel, phân phối & khảo sát</button> <button type=button data-scope=gameplay aria-pressed=false aria-controls=research>Tải hành vi chơi chi tiết</button></nav><p id=report-group-note class=muted>Funnel, nguồn phân phối và khảo sát tải trước. Hành vi chơi chi tiết chỉ được tính khi bạn chọn tải.</p><div id=research-status role=status aria-live=polite>Bấm Xem để tải funnel, phân phối và khảo sát.</div><div id=research></div><details id=research-tools hidden><summary>Quản lý link và đánh dấu kiểm thử</summary><div id=research-tools-body></div></details><details id=legacy-report><summary>Số liệu cũ và hiệu chỉnh độ khó (gồm dữ liệu trước đợt thử, chưa loại kiểm thử)</summary><button type=button id=legacy-refresh>Tải lại số liệu cũ</button><div id=o></div></details>
+<script>
+const modeName=m=>({sprint:"Nước Rút",blitz:"Cháy Não",zen:"Leo Tới Nóc",versus:"Đấu 1v1",group:"Đua nhóm"})[m]||m;
+const o=document.getElementById('o'),m=document.getElementById('m');
+const t=(h,rows)=>{const e=document.createElement('table');const r=e.insertRow();h.forEach(x=>{const c=document.createElement('th');c.textContent=x;r.appendChild(c)});rows.forEach(a=>{const r=e.insertRow();a.forEach(x=>{r.insertCell().textContent=x==null?'':x})});return e};
+const d=n=>n?new Date(n).toLocaleString('vi-VN'):'';
+const s=(x,txt)=>{const e=document.createElement('h2');e.textContent=txt;o.append(e,x)};
+document.getElementById('f').onsubmit=async ev=>{ev.preventDefault();m.textContent='Đang tải…';
+ const r=await fetch('/api/admin/stats',{headers:{Authorization:'Bearer '+document.getElementById('k').value}});
+ if(!r.ok){m.textContent=r.status===404?'Sai khoá hoặc chưa bật.':r.status===429?'Đạt giới hạn tải báo cáo. Hãy thử lại sau.':'Báo cáo cũ chưa tải được (HTTP '+r.status+').';return}m.textContent='';const j=await r.json();o.textContent='';
+ s(t(['Lượt mở web','Người đến (thiết bị)','Tài khoản','Lượt bắt đầu chơi','Lượt chơi xong'],[[j.totals.visits,j.totals.visitors,j.totals.accounts,j.totals.starts,j.totals.finishes]]),'Tổng');
+ s(t(['Mở web rồi đi (chưa chơi)','Chơi đúng 1 ván','Chơi từ 2 ván','Quay lại ngày khác'],[[j.funnel.opened_only,j.funnel.one_play,j.funnel.repeat_play,j.funnel.came_back]]),'Người chơi (thiết bị)');
+ s(t(['Chế độ','Lượt chơi','Số người','Chơi xong','Bỏ giữa chừng','% chơi xong','Tổng giây chơi','TB giây/ván xong','TB giây khi bỏ','TB câu đúng khi bỏ'],j.modes.map(x=>[modeName(x.mode),x.starts,x.players,x.finishes,x.quits,x.starts?Math.round(100*x.finishes/x.starts)+'%':'',x.total_sec,x.avg_finish_sec,x.avg_quit_sec,x.avg_quit_correct])),'Từng chế độ');
+ s(t(['Chế độ','Số người bấm chơi lần cuối ở đây'],j.lastMode.map(x=>[modeName(x.mode),x.visitors])),'Chế độ chơi gần nhất trước khi rời');
+ s(t(['Tầng','Kết thúc (hết tim/xong)','Bỏ giữa chừng'],j.zenFloors.map(x=>[x.floor,x.finished,x.quit])),'Leo Tới Nóc: ván dừng ở tầng nào');
+ s(t(['Thiết bị','Người','Lượt mở'],j.devices.map(x=>[x.device==='mobile'?'Điện thoại':'Máy tính',x.visitors,x.visits])),'Thiết bị');
+ s(t(['Bảng quy đổi','Người có NQ','Đã ổn định (đủ câu)','Cần để top % tính từ người thật','Số câu để hết "đang ước lượng"'],[[j.nqSummary.version,j.nqSummary.rated,j.nqSummary.settled,j.nqSummary.needForRealTop,j.nqSummary.provisionalBelow]]),'NQ: tổng quan (người đã đăng nhập)');
+ s(t(['NQ','Đã ổn định','Đang ước lượng'],j.nqBuckets.map(x=>[x.bucket+'–'+(x.bucket+9),x.settled,x.provisional])),'NQ: phân bố (dùng để hiệu chỉnh bảng quy đổi)');
+ s(t(['Ván Cháy Não (tính level)','Level cao nhất TB','Level cao nhất của 1 ván','Câu đúng TB','Câu sai TB'],[[j.blitzSummary.runs,j.blitzSummary.avg_level,j.blitzSummary.max_level,j.blitzSummary.avg_correct,j.blitzSummary.avg_wrong]]),'Cháy Não: tốc độ leo');
+ s(t(['Level cao nhất đạt được','Số ván'],j.blitzLevels.map(x=>[(x.bucket>=100?'100':x.bucket+'–'+(x.bucket+9)),x.runs])),'Cháy Não: phân bố level cao nhất (nhiều ván dừng ở đâu)');
+ s(t(['Mã','Dạng câu','d ước lượng (s)','Số lần thử','% đúng','% bỏ qua','Trung vị đo được (s)','Đo / ước lượng'],j.skills.map(x=>[x.id,x.name,x.d,x.n,x.accuracy,x.skipped,x.median,x.ratio])),'Dạng câu: độ khó ước lượng so với đo được (tỉ lệ > 1 = khó hơn dự đoán)');
+ s(t(['Ngày','Người đến','Lượt mở','Bắt đầu chơi','Chơi xong'],j.days.map(x=>[x.day,x.visitors,x.visits,x.starts,x.finishes])),'30 ngày gần nhất');
+ s(t(['Tài khoản','Tên','Bắt đầu chơi','Ván đã lưu','Lần cuối'],j.accounts.map(x=>[x.username,x.name,x.starts,x.saved_runs,d(x.last)])),'Người đã đăng ký');
+ s(t(['Thiết bị','Tài khoản','Lượt mở','Bắt đầu chơi','Chơi xong','Lần đầu','Lần cuối'],j.visitors.map(x=>[x.visitor,x.accounts.join(', ')||'khách',x.visits,x.starts,x.finishes,d(x.first),d(x.last)])),'Từng thiết bị (khách + người đã đăng ký)')};
+</script>
+<style>#report-groups{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}#report-groups button{min-height:44px}#report-groups button[aria-pressed=true]{background:#1b2a5c;color:#fff}#report-groups button:focus-visible{outline:3px solid #1b2a5c;outline-offset:3px}button{cursor:pointer;padding:8px}input,select,textarea{font:inherit;margin:4px;max-width:95%}.box{padding:12px;border:1px solid #c9d2ee;margin:12px 0;border-radius:8px}.scroll{overflow:auto}.muted{color:#596788}.link-result{margin:12px 0;padding:14px;background:#fff3a3;border:2px solid #1b2a5c;border-radius:8px}.link-result input{display:block;width:min(650px,95%);background:white}.error{color:#b42318;font-weight:600}label{display:inline-block}pre{white-space:pre-wrap;word-break:break-word}a{color:#1b2a5c}</style>
+<script>
+const research=document.getElementById('research'),researchStatus=document.getElementById('research-status');
+const rate=(n,total)=>total?Math.round(100*n/total)+'%':'—';
+const destinationName=x=>x==='sprint'?'Nước Rút':'Màn hình chính';
+const labels={mastery:'Chinh phục',social:'Cạnh tranh xã hội',short_fun:'Giải trí ngắn',less_scrolling:'Thay thế lướt',practice:'Luyện tính nhẩm',curious:'Tò mò / khác',under18:'Dưới 18','18_19':'18–19','20_24':'20–24','25_29':'25–29', '30plus':'Từ 30',private:'Không muốn trả lời',unanswered:'Chưa trả lời',visit:'Mở game',interaction:'Chạm / gõ',first_input:'Nhập số đầu tiên',combo_reach:'Chạm mốc combo',start:'Bắt đầu ván',finish:'Hoàn thành ván',quit:'Rời ván',heartbeat:'Nhịp thời gian',session_end:'Đóng trang',survey_open:'Mở khảo sát A',survey_seen:'Thấy khảo sát A',survey_skip:'Bỏ qua A',survey_submit:'Trả lời A',room_create:'Yêu cầu tạo phòng',room_join:'Yêu cầu vào phòng',share:'Chia sẻ kết quả'};
+const auth=()=>({Authorization:'Bearer '+document.getElementById('k').value,'Content-Type':'application/json','X-Nham-Client':'1'});
+async function call(path,body){const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),60000);try{const r=await fetch('/api/admin/'+path,{headers:auth(),method:body?'POST':'GET',body:body?JSON.stringify(body):undefined,signal:abort.signal});let j;try{j=await r.json();}catch{throw new Error('Server chưa trả về dữ liệu. Hãy thử lại.');}if(!r.ok)throw new Error(r.status===503&&j.error?j.error:r.status===502||r.status===503||r.status===504?'Máy chủ báo cáo đang gián đoạn (HTTP '+r.status+'). Hãy thử lại sau.':r.status===429?'Đã đạt giới hạn tải báo cáo. Hãy chờ rồi thử lại.':j.error||j.message||'Chưa tải được (HTTP '+r.status+')');return j;}catch(e){if(e.name==='AbortError')throw new Error('Kết nối quá lâu. Hãy thử lại.');throw e;}finally{clearTimeout(timer);}}
+const el=(tag,txt)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;return e;};
+const table=(h,rows,decorate)=>{
+ const wrap=el('div'),body=el('div'),nav=el('div'),pageSize=150;wrap.className='scroll';
+ const state=typeof reportTableState==='undefined'?null:reportTableState,key=state?(reportTableIndex++)+':'+h.join('|'):'';
+ let page=Math.min(state?.get(key)??0,Math.max(0,Math.ceil(rows.length/pageSize)-1));
+ const previous=el('button','Trang trước'),next=el('button','Trang sau'),label=el('span');previous.type=next.type='button';label.setAttribute('aria-live','polite');
+ const draw=()=>{state?.set(key,page);body.textContent='';const start=page*pageSize,grid=t(h,rows.slice(start,start+pageSize));if(decorate)grid.querySelectorAll('tr').forEach((row,i)=>{if(i)decorate(row,start+i-1);});body.append(grid);label.textContent=' '+(rows.length?start+1:0)+'–'+Math.min(start+pageSize,rows.length)+' / '+rows.length+' dòng ';previous.disabled=page===0;next.disabled=start+pageSize>=rows.length;};
+ previous.onclick=()=>{page--;draw();};next.onclick=()=>{page++;draw();};nav.append(previous,label,next);if(rows.length>pageSize)wrap.append(nav);wrap.append(body);draw();return wrap;
+};
+const section=(target,title,body)=>{target.append(el('h2',title),body);};
+const control=(parent,label,type='text',value='')=>{const l=el('label',label+' '),x=el('input');x.type=type;x.value=value;l.append(x);parent.append(l);return x;};
+const dateVN=ms=>ms==null?'':new Date(ms+7*3600000).toISOString().slice(0,16);
+const readDateVN=input=>input.value?Date.parse(input.value+':00+07:00'):null;
+
+function renderPairStudy(v,parent){
+ if(!v?.available)return;
+ const box=el('div');box.className='box';parent.append(box);
+ section(box,'A/B 1v1 · số trận hoàn thành mỗi cặp trong 7 ngày',el('p',v.note));
+ const plan=v.plan,phase=v.stoppedAt!=null?'Đã dừng · mọi trận mới dùng vs6':plan.phase==='pilot'?'Pilot · kiểm tra gán nhánh và log':'Đo chính · kế hoạch đã khóa';
+ box.append(el('strong',phase),el('p','Bắt đầu '+d(plan.started)+(plan.enroll_until?' · Hết tuyển '+d(plan.enroll_until)+' · Đọc đủ 7 ngày cho toàn mẫu từ '+d(plan.enroll_until+7*86400000):' · Chưa chốt kế hoạch đo chính.')));
+ if(plan.phase==='main')box.append(el('p','Mức tăng tối thiểu '+plan.mde+'% · '+plan.sample+' cặp đủ 7 ngày mỗi nhánh · '+plan.recruit_days+' ngày tuyển. Cơ sở cỡ mẫu: '+plan.rationale));
+ if(v.stoppedAt!=null)box.append(el('p','Dừng lúc '+d(v.stoppedAt)+' · Số liệu được đóng tại mốc dừng; cặp chưa đủ 168 giờ không trở thành mẫu hoàn chỉnh. Đây là quyết định sản phẩm, không phải kết luận thắng/thua thống kê.'));
+ const labels={control:'A · vs6',combat:'B · vs7',preview:'Preview',legacy:'App cũ',unassigned:'Thiếu danh tính'};
+ box.append(table(['Loại gán','Cặp/bản gán'],Object.entries(v.diagnostics).map(([k,n])=>[labels[k]||k,n])));
+ const why={missing_identity:'Thiếu danh tính xác minh',prior_vs7_late:'Log tới trễ xác nhận đã thấy vs7 trước gán',identity_collision:'Hai danh tính được nối về cùng người',identity_merge_duplicate:'Cặp đã có bản gán sớm hơn sau khi nối alias',test:'Tài khoản/thiết bị kiểm thử',prior_vs7:'Đã có bằng chứng thấy vs7',preview:'Chơi thử chỉ định',legacy:'Client cũ',unassigned:'Thiếu danh tính, ngoài A/B',after_enrollment:'Sau hạn tuyển mẫu',account_deleted:'Tài khoản tự xóa'};
+ box.append(table(['Lý do ngoài mẫu chính (có thể trùng)','Số bản gán'],Object.entries(v.exclusions).map(([k,n])=>[why[k]||k,n])));
+ const q=v.quality;
+ box.append(table(['Kiểm tra tỷ lệ cặp A/B','A','B','p nhị thức hai phía','SRM p<0,0005'],[{name:'Toàn cặp A/B hợp lệ',...q.allRandom},{name:'Mẫu chính',...q.primary},...q.byHistory.map(x=>({name:x.history==='new'?'Cặp mới':'Cặp từng đấu',...x}))].map(x=>[x.name,x.a,x.b,x.p==null?'—':x.p.toPrecision(4),x.failed?'LỆCH — cần điều tra':'Chưa phát hiện lệch'])));
+ box.append(el('p','unassigned: '+q.unassigned+' — không có đủ hai credential hợp lệ; đã phân loại, ngoài A/B. Không đánh giá 50/50 bằng số trận hoặc số người. “Cặp mới” nghĩa là chưa có trận trong lịch sử đã ghi. Lẫn nhánh không bị loại sau gán.'));
+ box.append(table(['Nhánh · đặc điểm trước gán','Hai người mới chơi 1v1','Một người có kinh nghiệm','Cả hai có kinh nghiệm','Cặp thiếu mã thiết bị'],v.groups.map(g=>[labels[g.arm],g.bothNew,g.oneExperienced,g.bothExperienced,g.missingDevice])));
+ const status={stopped:'Đã dừng thử nghiệm, giữ dữ liệu lịch sử',pilot:'Đang pilot, chưa dùng để chọn bản thắng',waiting_for_full_window:'Chờ hết tuyển và đủ cửa sổ 168 giờ của toàn mẫu',insufficient_sample:'Chưa đủ cỡ mẫu đã chốt',srm_failed:'SRM lệch, cần điều tra trước khi đọc tác động'};
+ box.append(el('p',v.status.length?v.status.map(s=>status[s]||s).join(' · '):'Đã đủ điều kiện đọc mô tả; chưa tự kết luận nhân quả hoặc bản thắng.'));
+ box.append(table(['Nhánh','Cặp mẫu chính','Đủ 7 ngày',v.stoppedAt!=null?'Chưa đủ 168 giờ khi dừng':'Đang chờ','Lẫn nhánh','0 trận hoàn thành','Trận hoàn thành/cặp','Hoàn thành ≥2 / cặp đủ 7 ngày','Bắt đầu ≥2 / cặp đủ 7 ngày','Ngày có nhập/cặp','Ngày quay lại/cặp'],v.groups.map(g=>[labels[g.arm],g.assigned,g.mature,g.pending,g.mixed,v.reveal?g.zeroCompleted:'Đang khóa',v.reveal?(g.completedPerPair.mean?.toFixed(2)??'—'):'Đang khóa',v.reveal?g.second+' ('+rate(g.second,g.mature)+')':'Đang khóa',v.reveal?g.secondStarted+' ('+rate(g.secondStarted,g.mature)+')':'Đang khóa',v.reveal?(g.daysPerPair.mean?.toFixed(2)??'—'):'Đang khóa',v.reveal?(g.returnDaysPerPair.mean?.toFixed(2)??'—'):'Đang khóa'])));
+ if(v.reveal)box.append(el('p','Chênh lệch B/A: '+(v.lift==null?'chưa tính được (thiếu mẫu hoặc A=0)':v.lift.toFixed(1)+'%')+'. Mỗi cặp chỉ tính một lần; gồm cặp có 0 trận.'));
+ if(v.reveal)box.append(table(['Nhóm trước khi gán','Nhánh','Cặp đủ 7 ngày','Trận hoàn thành/cặp'],v.groups.flatMap(g=>g.history.map(h=>[h.history==='new'?'Mới':'Từng đấu',labels[g.arm],h.n,h.completedPerPair.mean?.toFixed(2)??'—']))));
+ box.append(table(['Nhánh · cặp đủ 7 ngày','Trận bắt đầu','Bỏ chủ động','Tỷ lệ bỏ','Lỗi/ngắt kỹ thuật','Tỷ lệ lỗi/lượt đếm ngược','Thiếu kết thúc','Lần đủ 2 người','Đã vào trận','Tỷ lệ vào trận','Chờ bắt đầu TB (giây)'],v.groups.map(g=>[labels[g.arm],g.starts,g.quit,rate(g.quit,g.starts),g.technical,rate(g.technical,g.attempts),g.missing,g.encounters,g.converted,rate(g.converted,g.encounters),g.waitSeconds.mean?.toFixed(1)??'—'])));
+ box.append(table(['Nhánh','Cặp đủ đo toàn game','Cặp thiếu đo','Ván có nhập/cặp · toàn game','Hoàn thành/cặp · toàn game','Phút chủ động/cặp · toàn game','Ván có nhập/cặp · chế độ khác','Phút chủ động/cặp · chế độ khác'],v.groups.map(g=>[labels[g.arm],g.gameStartsPerPair.n,g.missingGamePairs,g.gameStartsPerPair.mean?.toFixed(2)??'—',g.gameFinishedPerPair.mean?.toFixed(2)??'—',g.gameMinutesPerPair.mean?.toFixed(2)??'—',g.otherStartsPerPair.mean?.toFixed(2)??'—',g.otherMinutesPerPair.mean?.toFixed(2)??'—'])));
+ box.append(el('p','Lỗi kỹ thuật vẫn giữ cặp trong mẫu số chính, trận không hoàn thành không tăng tử số. Phút chủ động lấy mẫu đo trong cửa sổ, không kéo số sau 7 ngày vào. Bảng toàn game chỉ có cặp đủ dữ liệu của cả hai người; xem số thiếu đo trước khi so sánh. Những người xuất hiện ở nhiều cặp làm các cặp phụ thuộc nhau.'));
+ if(plan.phase==='pilot'&&v.stoppedAt==null){
+  const pooled=v.planning.pooled;
+  box.append(el('p','Lập cỡ mẫu từ pilot gộp hai nhánh: '+pooled.n+' cặp đủ 7 ngày · trung bình '+(pooled.mean?.toFixed(2)??'—')+' · phương sai '+(pooled.variance?.toFixed(2)??'—')+'. '+v.planning.assumptions));
+  const form=el('form');form.className='box';form.append(el('strong','Chốt trước khi bắt đầu đo chính'));
+  const mde=control(form,'Mức tăng tối thiểu đáng triển khai (%)','number'),sample=control(form,'Cỡ mẫu cần đủ 7 ngày mỗi nhánh','number'),days=control(form,'Số ngày tuyển mẫu','number'),rationale=control(form,'Cơ sở tính cỡ mẫu / xử lý người trùng cặp'),confirmation=control(form,'Nhập BAT DAU DO CHINH để xác nhận');
+  mde.min='0.1';mde.max='200';mde.step='0.1';sample.min='20';days.min='7';days.max='180';[mde,sample,days,rationale,confirmation].forEach(x=>x.required=true);
+  const estimate=el('p');form.append(estimate);mde.oninput=()=>{const delta=pooled.mean*Number(mde.value)/100;estimate.textContent=pooled.n>1&&delta>0?'Ước tính độc lập khoảng '+Math.ceil(2*(1.96+0.84)**2*pooled.variance/delta**2)+' cặp/nhánh; cần tăng mẫu nếu người trùng cặp. Công thức: '+v.planning.sampleFormula:'Chưa có đủ pilot 7 ngày để ước tính từ dữ liệu này.';};
+  const checked=control(form,'Đã kiểm tra pilot: gán nhánh, log, SRM và lý do ngoài mẫu','checkbox');checked.required=true;
+  const submit=el('button','Khóa kế hoạch và bắt đầu đo chính'),out=el('p');form.append(submit,out);box.append(form);
+  form.onsubmit=async e=>{e.preventDefault();submit.disabled=true;out.textContent='Đang lưu kế hoạch…';try{await call('versus-study/start',{qualityReviewed:checked.checked,mde:Number(mde.value),sample:Number(sample.value),recruitDays:Number(days.value),rationale:rationale.value,confirmation:confirmation.value});out.textContent='Đã khóa kế hoạch.';await loadResearch();}catch(x){out.textContent=x.message;}finally{submit.disabled=false;}};
+ }
+}
+
+
+const activationRatio=(n,d)=>d?Math.round(n/d*1000)/10+'%':'Chưa đủ mẫu';
+function renderActivation(j,target){
+ if(!j)return;
+ const box=el('div');box.className='box';box.id='activation';target.append(box);
+ box.append(el('h2','Lần chơi đầu · phễu có thứ tự'),el('p',j.firstMeasured==null?'Chưa nhận dữ liệu activation-v1. Các bảng trước đây vẫn giữ nguyên.':'Bắt đầu nhận '+j.version+': '+d(j.firstMeasured)+'. Dữ liệu cũ chưa có phiên đo mới không được điền thành 0.'));
+ box.append(el('p','Đếm thiết bị/trình duyệt mới có lần mở giao diện game hợp lệ đầu tiên trong khoảng ngày. Chỉ mở trang khôi phục mật khẩu hoặc trang tài khoản chưa tạo lượt vào game hợp lệ. Người đã có lịch sử chơi cũ được ghi riêng, không nhận lại là người mới. Đây là tín hiệu hành vi, không bảo đảm mọi thiết bị đều là một người thật.'));
+ box.append(el('p','Bộ lọc hành vi được giữ khi chuyển giữa hai nhóm báo cáo, áp dụng tại lần mở hợp lệ đầu tiên; chế độ lấy theo lựa chọn/chuẩn bị ván đầu tiên. Lọc chế độ loại nhóm chưa chọn chế độ. Các bước sau theo đúng thiết bị, phiên và mã ván; không lọc lại kết quả hoặc lần quay lại theo trình duyệt/phiên bản lúc đó.'));
+ section(box,'Độ phủ và thời gian quan sát',table(['Thiết bị mới có phiên đo','Phiên đầu đủ quan sát','Phiên đầu còn theo dõi','Có lịch sử chơi cũ','Lịch sử cũ chưa xác định','Thiếu phiên đầu','Bộ nhớ không lưu bền','Chỉ khôi phục mật khẩu','Dữ liệu trước bản đo'],[[j.devices,j.observed,j.pending,j.coverage.existing,j.coverage.unknown,j.coverage.missingFirst,j.coverage.memoryOnly,j.coverage.recoveryOnly,j.coverage.legacy]]));
+ box.append(el('p','Phiên đo được giữ khi tải lại trang, hết sau 30 phút không hoạt động. Phiên đầu đủ quan sát khi đã hết khoảng này hoặc đã thấy phiên tiếp theo. pagehide/đóng tab không tự kết luận mất người chơi. Cột hiện tại cho thấy tiến độ mới nhận; tỷ lệ chỉ dùng phiên đầu đủ quan sát.'));
+ const names={opened:'Mở giao diện game hợp lệ',interacted:'Có tương tác trong game',played:'Nhập số được nhận ở ván đầu',finished:'Hoàn thành chính ván chơi thật đầu',result:'Thấy kết quả của ván đầu',second:'Nhập số ở ván hai sau kết quả ván đầu'};
+ section(box,'Phễu lần đầu · cùng nhóm, đúng thứ tự',table(['Bước','Đã ghi nhận hiện tại','Trong phiên đủ quan sát','Tỷ lệ / bước trước','Tỷ lệ / mở game'],j.steps.map(x=>[names[x.id],x.current,x.n,x.fromPrevious==null?'Chưa đủ mẫu':(x.fromPrevious*100).toFixed(1)+'%',x.fromOpened==null?'Chưa đủ mẫu':(x.fromOpened*100).toFixed(1)+'%'])));
+ box.append(el('p','Chơi thật bắt đầu ở số đầu tiên qua input guard, không phải lúc ván tự mở/đếm ngược. Tương tác gồm sự kiện chạm/gõ trusted của trình duyệt hoặc phím số đã được game nhận. Bỏ ván đầu rồi hoàn thành ván thứ ba không được cộng vào hoàn thành ván đầu. Ván hai ở phễu phải có nhập số sau khi đã thấy kết quả ván đầu; có thể đổi chế độ.'));
+ section(box,'Điểm chưa qua bước · phiên đầu đủ quan sát',table(['Có chuẩn bị/chọn ván nhưng chưa nhập số','Ván chơi thật đầu ghi nhận quit','Ván chơi thật đầu thiếu kết thúc','Có nhập số nhưng thiếu thứ tự tương tác'],[[j.diagnostics.preparedNoInput,j.diagnostics.firstPlayQuit,j.diagnostics.firstPlayUnresolved,j.diagnostics.interactionMissing]]));
+ const pathName=x=>x==='automatic'?'Tự mở từ link':'Chủ động';
+ section(box,'Lần đầu theo đường vào đầu tiên',table(['Đường vào','Thiết bị đã chuẩn bị ván','Chơi thật','Hoàn thành ván thật đầu','Chơi ván hai sau kết quả'],j.paths.map(x=>[pathName(x.value),x.devices,x.played,x.finished,x.second])));
+ section(box,'Lần đầu theo chế độ chuẩn bị đầu tiên',table(['Chế độ','Thiết bị đã chọn/chuẩn bị','Chơi thật','Hoàn thành ván thật đầu','Chơi ván hai sau kết quả'],j.modes.map(x=>[modeName(x.value),x.devices,x.played,x.finished,x.second])));
+ section(box,'Retention chơi thật · D1 / D7',table(['Ngày nhập số đầu (VN)','Thiết bị chơi thật','Đủ D1','Chơi thật đúng D1','Tỷ lệ','Đủ D7','Chơi thật đúng D7','Tỷ lệ'],j.retention.map(x=>[x.day,x.devices,x.d1Eligible,x.d1Returned,activationRatio(x.d1Returned,x.d1Eligible),x.d7Eligible,x.d7Returned,activationRatio(x.d7Returned,x.d7Eligible)])));
+ box.append(el('p','Quay lại phải có số được nhận ở một ván, có thể chơi chế độ khác. Mở app/đăng nhập hoặc tự chạy đếm ngược chưa đủ. Chờ hết ngày D1/D7 theo UTC+7 mới vào mẫu số. Đây là bảng mới, không thay bảng retention dựa trên start trước đây.'));
+ const ahaNames={combo5:'Combo ×5 ở ván đầu',combo10:'Combo ×10 ở ván đầu',finished:'Hoàn thành ván đầu',record:'Cải thiện kỷ lục có sẵn ở ván đầu'};
+ section(box,'Ứng viên aha · tương quan với chơi tiếp và D1',table(['Ứng viên','Nhóm','Thiết bị đủ quan sát','Có nhập ở một ván tiếp trong phiên','Tỷ lệ chơi tiếp','Đủ D1','Chơi thật D1','Tỷ lệ D1'],j.aha.flatMap(a=>a.groups.map(x=>[ahaNames[a.id],x.reached?'Đạt':'Chưa đạt',x.n,x.replayed,activationRatio(x.replayed,x.n),x.d1Eligible,x.d1Returned,activationRatio(x.d1Returned,x.d1Eligible)]))));
+ box.append(el('p','Aha là giả thuyết cần thử nghiệm, không phải quan hệ nhân quả. Bảng này chỉ đọc ván chơi thật đầu ở phiên đầu đã đủ quan sát. Chơi tiếp ở bảng aha gồm cả gỡ lại sau quit; khác bước ván hai nghiêm ngặt của phễu. Bản ghi kỷ lục đầu tiên được tách khỏi cải thiện một kỷ lục đã có; chỉ số kỷ lục không đo được: '+(j.aha.find(x=>x.id==='record')?.unmeasured??0)+' thiết bị. Không suy kỷ lục từ dữ liệu còn thiếu.'));
+}
+
+
+function masteryCount(s){return s&&s.meanMs!=null?s.meanMs.toFixed(2):'—';}
+function masterySample(s){return s?s.n:0;}
+function masteryFold(target,label,render){const details=el('details'),title=el('summary',label),body=el('div');details.append(title,body);let loaded=false;details.ontoggle=()=>{if(details.open&&!loaded){loaded=true;render(body);}};target.append(details);}
+function renderMasteryImpact(j,target,title){
+ const box=el('div');box.className='box';target.append(box);box.append(el('h2',title),el('p',j.rollout?'Mốc ghi nhận phiên bản: '+d(j.rollout):'Chưa ghi nhận rollout. Chỉ có baseline.'));
+ const rows=j.periods;
+ section(box,'Thời gian và số ván trong phiên Nước Rút',table(['Giai đoạn','Thiết bị có nhập','Ván bắt đầu / có nhập','Xong','Restart giữa ván','Phiên','Giây hiện/phiên TB','Trung vị','Phiên có thời gian','Ván xong/phiên TB'],rows.map(x=>[x.period==='before'?'Trước':'Sau',x.devices,x.plays+' / '+x.entered,x.finished,x.restarted,x.sessions,elapsed(x.activePerSession.meanMs),elapsed(x.activePerSession.p50Ms),masterySample(x.activePerSession),masteryCount(x.finishedPerSession)])));
+ section(box,'Chủ động chơi và chơi tiếp',table(['Giai đoạn','Ván có nhập/người TB','Ván xong/người TB','Giây hiện/người TB','Giây có thao tác/phiên TB · N','Chơi tiếp ≤30s / đủ quan sát','Tỷ lệ','Chưa đủ 30s'],rows.map(x=>[x.period==='before'?'Trước':'Sau',masteryCount(x.playsPerDevice),masteryCount(x.finishedPerDevice),elapsed(x.activePerDevice.meanMs),elapsed(x.inputActivePerSession.meanMs)+' · '+masterySample(x.inputActivePerSession),x.replayed+'/'+x.replayEligible,ratio(x.replayed,x.replayEligible),x.replayPending])));
+ const retention=[];for(const x of rows)for(const scope of ['sprintRetention','gameRetention']){const r=x[scope];retention.push([x.period==='before'?'Trước':'Sau',scope==='sprintRetention'?'Nước Rút':'Bất kỳ chế độ',r.devices,r.d1Returned+'/'+r.d1Eligible,ratio(r.d1Returned,r.d1Eligible),r.d7Returned+'/'+r.d7Eligible,ratio(r.d7Returned,r.d7Eligible),r.threeDays+'/'+r.weekEligible]);}
+ section(box,'Quay lại riêng Nước Rút và quay lại game · người mới chơi Nước Rút',table(['Giai đoạn','Phạm vi','Nhóm','D1 quay lại/đủ ngày','Tỷ lệ','D7 quay lại/đủ ngày','Tỷ lệ','Chơi ≥3 ngày/D0–D6'],retention));
+ section(box,'Tổng 7×24 giờ từ ván Nước Rút đầu · chỉ người đã đủ cửa sổ',table(['Giai đoạn','Đủ / chưa đủ 7 ngày','Giây Nước Rút/người TB · N','Trung vị','Ván có nhập/người TB','Ván xong/người TB','Phiên/người TB','Ngày lịch có chơi TB','Giây toàn game/người TB · N'],rows.map(x=>{const w=x.week;return [x.period==='before'?'Trước':'Sau',w.eligible+' / '+w.pending,elapsed(w.time.meanMs)+' · '+w.time.n,elapsed(w.time.p50Ms),masteryCount(w.plays),masteryCount(w.finished),masteryCount(w.sessions),masteryCount(w.days),elapsed(w.gameTime.meanMs)+' · '+w.gameTime.n];})));
+ const p=j.paired;
+ section(box,'Người chơi Nước Rút cũ · chính họ trước/sau 7×24 giờ',table(['Tiếp xúc lần đầu','Đủ cả hai cửa sổ','Chưa đủ 7 ngày sau','Thiếu lịch sử trước'],[[p.exposed,p.eligible,p.pending,p.insufficientHistory]]));
+ section(box,'Thay đổi trên cùng nhóm người chơi cũ',table(['Chỉ số / người / 7 ngày','Trước','Sau','Mẫu trước / sau'],[
+ ['Thời gian hiện trong Nước Rút',elapsed(p.beforeTime.meanMs),elapsed(p.afterTime.meanMs),p.beforeTime.n+' / '+p.afterTime.n],
+ ['Thời gian có thao tác',elapsed(p.beforeInputTime.meanMs),elapsed(p.afterInputTime.meanMs),p.beforeInputTime.n+' / '+p.afterInputTime.n],
+ ['Ván có nhập',masteryCount(p.beforePlays),masteryCount(p.afterPlays),p.eligible],['Ván hoàn thành',masteryCount(p.beforeFinished),masteryCount(p.afterFinished),p.eligible],['Ngày lịch có chơi',masteryCount(p.beforeDays),masteryCount(p.afterDays),p.eligible]]));
+ box.append(el('p','Trước/sau dùng cùng định nghĩa và cùng bộ lọc. Nhóm sau chỉ nhận ván có nhãn mastery đang xét; '+(rows.find(x=>x.period==='after')?.legacyAfter??0)+' ván khác nhãn sau rollout được giữ ngoài nhóm. Nhóm quay lại bắt đầu từ ván đầu có nhập số, không lấy lượt tự mở chưa nhập. D1/D7 là đúng ngày kế tiếp/ngày thứ 7 kể từ ngày nhập số đầu theo giờ Việt Nam; chỉ đưa vào mẫu số sau khi hết ngày. Nhóm trước có cửa sổ kết thúc trước rollout.'));
+ box.append(el('p','Chơi tiếp cần ván Nước Rút mới có nhập số, cùng phiên và bắt đầu trong 30 giây sau xem kết quả; đợi đủ 30 giây mới chốt mẫu số. Thời gian hiện loại tab ẩn và không cộng phạt, nhưng có thể gồm để máy mở; thời gian có thao tác chỉ tính cửa sổ 30 giây sau phím/thao tác được nhận, không khẳng định người chơi tập trung. Số 0 chỉ dùng khi đã đo; thiếu đo hiện —. Ván bị mất kết thúc chỉ giữ thời gian tới nhịp cuối.'));
+ box.append(el('p','Cửa sổ 7×24 giờ có thể chạm tám ngày lịch; chỉ số ≥3 ngày dùng D0–D6 riêng. Thời gian ván dài hơn do đề khó chưa chứng minh sticky tăng. So trước–sau và các nhóm lên bậc/thất bại là mô tả tương quan, chưa phải thử nghiệm có nhóm đối chứng.'));
+}
+function renderMasteryEdition(j,target){
+ const box=el('div');box.className='box';target.append(box);const edition=j.version.replace('sprint-mastery-','');
+ box.append(el('h2','Nước Rút · tiến trình '+edition),el('p','Đơn vị: thiết bị/trình duyệt, chưa gộp nhiều thiết bị thành một người. Dùng bộ lọc engagement chung và loại kiểm thử chung. Lọc ngày theo lúc bắt đầu ván, giữ lịch sử trước đó để xác định người cũ/lần đầu.'));
+ if(j.filters?.mode&&j.filters.mode!=='sprint')box.append(el('p','Đang chọn chế độ khác Nước Rút nên bảng này không có ván. Chọn Nước Rút hoặc mọi chế độ để xem.'));
+ const f=j.first;
+ masteryFold(box,'Ván đầu, baseline và các mốc thời gian',body=>{
+ section(body,'Ván Nước Rút đầu tiên quan sát được',table(['Thiết bị','Hoàn thành ván đầu','Bỏ ván đầu','Thiếu kết thúc'],[[f.devices,f.firstFinished,f.firstQuit,f.firstUnresolved]]));
+ section(body,'Thời gian ván đầu',table(['Phép đo','Mẫu','Trung bình','Trung vị','P90'],[
+ ['Ván đầu xong: thời gian thực',f.wall.n,elapsed(f.wall.meanMs),elapsed(f.wall.p50Ms),elapsed(f.wall.p90Ms)],['Ván đầu xong: đã cộng phạt',f.scored.n,elapsed(f.scored.meanMs),elapsed(f.scored.p50Ms),elapsed(f.scored.p90Ms)],['Lần đầu hoàn thành',f.firstCompletion.n,elapsed(f.firstCompletion.meanMs),elapsed(f.firstCompletion.p50Ms),elapsed(f.firstCompletion.p90Ms)],['Lượt tới lần đầu hoàn thành',f.attemptsToFirstCompletion.n,masteryCount(f.attemptsToFirstCompletion),f.attemptsToFirstCompletion.p50Ms??'—',f.attemptsToFirstCompletion.p90Ms??'—']]));
+ section(body,'Ván đầu đạt mốc sau phạt',table(['Mốc','Có thời gian','Đạt','Tỷ lệ'],f.thresholds.map(x=>[x.seconds+' giây',x.measured,x.met,ratio(x.met,x.measured)])));
+ body.append(el('p','Ván đầu là lần đầu quan sát được trong toàn lịch sử, chưa chứng minh lần đầu trong đời. Thời gian trung bình chỉ tính người hoàn thành và có đo.'));
+ });
+ section(box,'Từng bậc · chỉ đề '+edition,table(['Bậc','Thiết bị','Bắt đầu / nhập thật','Xong / bỏ','Restart','Thiếu kết thúc','Trung vị sau phạt','Server xong / đạt','Server lên/xong bậc 5','Đã thử bậc kế','Lượt đo được tới lên bậc TB','Client ghi nhận lên bậc'],j.tiers.map(x=>[x.tier,x.devices,x.starts+' / '+x.entered,x.finished+' / '+x.quit,x.restarted,x.unresolved,elapsed(x.time.p50Ms),x.verifiedFinished+' / '+x.verifiedPassed,x.verifiedPromoted,x.tier===5?'—':x.triedNext,masteryCount(x.attemptsToPromote),x.promoted])));
+ const labels={one_pass:'Đạt chuẩn, còn 1/2 · server',promoted:'Lên bậc · server',failed:'Không đạt chuẩn · server',near_miss:'Không đạt, thiếu ≤5 giây',completed:'Chinh phục bậc 5',viewed_one_pass:'Đã thấy 1/2 trên kết quả',viewed_promoted:'Đã thấy lên bậc trên kết quả'};
+ section(box,'Sau các mốc chinh phục, người chơi có tiếp tục không?',table(['Mốc','Thiết bị','Chơi tiếp ≤30s/đủ quan sát','Tỷ lệ','Nước Rút D1/đủ ngày','Tỷ lệ','Nước Rút D7/đủ ngày','Tỷ lệ','Thử bậc mới/đủ 7 ngày'],j.milestones.map(x=>[labels[x.kind],x.devices,x.replayed+'/'+x.replayEligible,ratio(x.replayed,x.replayEligible),x.sprintRetention.d1Returned+'/'+x.sprintRetention.d1Eligible,ratio(x.sprintRetention.d1Returned,x.sprintRetention.d1Eligible),x.sprintRetention.d7Returned+'/'+x.sprintRetention.d7Eligible,ratio(x.sprintRetention.d7Returned,x.sprintRetention.d7Eligible),x.nextTierWithin7+'/'+x.nextTierEligible])));
+ box.append(el('p','Mỗi dòng lấy mốc đầu tiên của mỗi thiết bị trong khoảng chọn. Nhóm có thể trùng người; không cộng các dòng. Mốc server dùng thời điểm xác nhận nếu có; mốc đã thấy cần sự kiện trên màn kết quả. Snapshot 1/2 và lượt đã thấy chỉ đo từ mastery-measure-v1; lịch sử thiếu không được coi là chưa đạt/chưa nhìn thấy. Thử bậc mới là có nhập số ở bậc vừa mở trong 7×24 giờ.'));
+ const q=j.quality;
+ box.append(el('p','Snapshot server bắt đầu nhận: '+(j.measurementSince.server?d(j.measurementSince.server):'Chưa đo')+' · Tracking UI mới bắt đầu nhận: '+(j.measurementSince.client?d(j.measurementSince.client):'Chưa đo')+'. Đây là mốc bắt đầu nhận dữ liệu, không giả lập ngược lịch sử.'));
+ section(box,'Độ phủ dữ liệu · không biến thiếu tracking thành rời game',table(['Bắt đầu / nhập thật','Có ticket / nối server','Client xong / server xong','Thiếu kết thúc','Có thời gian hiện / có thao tác','Client trước / server trước / sau','Có thấy kết quả xác nhận','Thiếu nhãn app'],[[q.starts+' / '+q.entered,q.withTicket+' / '+q.serverLinked,q.finished+' / '+q.serverFinished,q.unresolved,q.visibleTimeMeasured+' / '+q.inputTimeMeasured,q.startStateMeasured+' / '+q.beforeStateMeasured+' / '+q.afterStateMeasured,q.verifiedResultShown,q.appMissing]]));
+ section(box,'Phạm vi xác nhận',table(['Loại','Ván'],j.scopes.map(x=>[x.scope==='server'?'Có ticket nối được server':x.scope==='local'?'Ngoại tuyến/chưa xác nhận':'Lịch sử chưa đo rõ',x.starts])));
+ masteryFold(box,'Nguồn, thiết bị, người mới/cũ, luật và bản game',body=>{for(const [key,title] of [['source','Nguồn đến'],['device','Thiết bị'],['audience','Người mới/cũ theo ngày đến game'],['rules','Phiên bản luật'],['app','Bản app']])section(body,title,table(['Nhóm','Giai đoạn','Thiết bị có nhập','Bắt đầu','Xong'],j.breakdowns[key].flatMap(x=>x.periods.map(p=>[x.value,p.period==='before'?'Trước':'Sau',p.devices,p.plays,p.finished]))));});
+ masteryFold(box,'Dạng câu · thời gian, sai và bỏ qua',body=>section(body,'Dạng câu',table(['Bậc (0=cũ)','Dạng','Thiết bị','Lượt','Sai','Bỏ','Đúng có thời gian','Trung vị đúng','P90 đúng'],j.skills.map(x=>[x.tier,x.skill,x.devices,x.n,x.wrong,x.skip,x.correct.n,elapsed(x.correct.p50Ms),elapsed(x.correct.p90Ms)]))));
+}
+function renderSprintMastery(j,target){
+ if(!j)return;
+ renderMasteryImpact(j,target,'Nước Rút · hiệu quả từ khi có 5 bậc');
+ const current=j.adjustment||j;
+ renderMasteryEdition(current,target);
+ if(j.adjustment)masteryFold(target,'So sánh riêng trước/sau lần chỉnh đề '+current.version.replace('sprint-mastery-',''),body=>renderMasteryImpact(current,body,'Hiệu quả riêng phiên bản đề hiện tại'));
+ if(j.calibration)masteryFold(target,'Báo cáo lịch sử v1/v2 · giữ nguyên dữ liệu',body=>{renderMasteryEdition(j,body);renderMasteryImpact(j.calibration,body,'Hiệu chỉnh đề v2');renderMasteryEdition(j.calibration,body);});
+}
+
+
+let engagementFilters={};
+const engagementNames={screen_view:'Thấy màn hình',mode_select:'Chọn chế độ',play_ready:'Ván sẵn sàng',first_submit:'Nộp đáp án đầu',result_view:'Thấy kết quả',result_action:'Sau kết quả',page_exit:'Đóng/rời trang',auth_flow:'Tài khoản',layout_open:'Mở chọn bàn phím',layout_change:'Đổi bàn phím',client_error:'Lỗi client',
+ finished:'Hoàn thành',restarted:'Chơi lại ngay trong trận',restart:'Chơi lại ngay trong trận',left:'Thoát chủ động',interrupted:'Ngắt kết nối / đối thủ rời',lost:'Mất dấu sau nhịp cuối',recent:'Chưa đủ thời gian kết luận',
+ manual:'Chủ động',automatic:'Tự mở từ link',calculator:'789 ở trên',phone:'123 ở trên',account:'Đã đăng nhập',guest:'Khách',new:'Ngày đầu đến',returning:'Ngày sau lần đến đầu',mobile:'Điện thoại / khung nhỏ',desktop:'Máy tính / khung lớn',
+ menu:'Màn chính',entry:'Mở ván từ link',game:'Màn chơi',result:'Kết quả',leaderboard:'Ngôi đền não to',challenge:'Thách đấu','password-reset':'Đặt lại mật khẩu',
+ correct:'Đúng',wrong:'Sai',skip:'Bỏ qua',timeout:'Hết giờ',login:'Đăng nhập',register:'Đăng ký',restore:'Khôi phục phiên',session:'Phiên đăng nhập',forgot:'Quên mật khẩu',support:'Khôi phục thủ công',received:'Đã nhận yêu cầu thủ công',reset:'Đặt mật khẩu mới',mail:'Gửi thư khôi phục',
+ open:'Mở',attempt:'Thử',success:'Thành công',accepted:'Nhận yêu cầu (chưa xác nhận gửi thư)',expired:'Hết hiệu lực',credentials:'Thông tin đăng nhập chưa đúng',rate_limited:'Giới hạn yêu cầu',server:'Lỗi server / dịch vụ chưa sẵn sàng',invalid:'Dữ liệu/link chưa hợp lệ',network:'Lỗi mạng',provider_accepted:'Nhà cung cấp nhận thư (chưa xác nhận giao)',failed:'Gửi thất bại',unavailable:'Chưa cấu hình gửi thư',retry:'Chơi lại',ready:'Sẵn sàng đấu lại',leave:'Rời phòng',direct:'Trực tiếp / chưa có nguồn'};
+const en=x=>engagementNames[x]||labels[x]||x;
+const ratio=(n,total)=>total?Math.round(n/total*1000)/10+'%':'—';
+const elapsed=x=>x==null?'Chưa có dữ liệu':(x/1000).toFixed(2)+'s';
+
+function renderLibrary(p,box){
+ if(!p)return;
+ box.append(el('h2','Thư viện luyện mới · thời gian và engagement'));
+ box.append(el('p',p.available?'Đo từ '+d(p.firstMeasured)+' · '+p.version+'. Thời gian là ước lượng tương tác theo tab, không phải đo sự chú ý.':'Chưa có dữ liệu thư viện mới trong bộ lọc. Không điền ngược dữ liệu lịch sử.'));
+ section(box,'Tiếp cận và sử dụng',table(['Thiết bị thấy lối vào','Thiết bị có dữ liệu','Tài khoản','Thiết bị khách','Lượt vào','Có chọn bài','Có bắt đầu mới','Có thực hành'],[[p.entryDevices,p.devices,p.accounts,p.guestDevices,p.visits,p.selectedVisits,p.startedVisits,p.engagedVisits]]));
+ section(box,'Các lượt học / tập / tự làm · server xác nhận',table(['Bắt đầu mới','Hoàn thành trong kỳ','Đạt phần','Master mới','Kết thúc sớm','Tiếp tục bài','Bắt đầu chưa có kết quả','Thao tác trả lời'],[[p.starts,p.completed,p.passed,p.firstMaster,p.endedEarly,p.resumed,p.unfinished,p.submissions]]));
+ box.append(el('p','Một lượt vào có thể làm nhiều phần. Hoàn thành trong kỳ gồm cả lượt bắt đầu trước kỳ; không chia trực tiếp cho bắt đầu mới. Master mới chỉ tính lần đầu server xác nhận tự làm đạt. Chưa có kết quả không đồng nghĩa bỏ cuộc.'));
+ const t=p.totalTimes;
+ section(box,'Thời gian · tổng theo lượt vào',table(['Cả lượt','Trang hiển thị','Có tương tác gần đây','Học','Tập','Tự làm','Xem/chọn bài','Trợ giúp','Chờ/lỗi chặn','Tạm dừng'],[[elapsed(t.elapsedMs),elapsed(t.visibleMs),elapsed(t.activeMs),elapsed(t.learnMs),elapsed(t.practiceMs),elapsed(t.examMs),elapsed(t.browseMs),elapsed(t.helpMs),elapsed(t.waitMs),elapsed(t.pauseMs)]]));
+ section(box,'Độ dài lần sử dụng',table(['Trung vị thời gian hoạt động','P75 thời gian hoạt động'],[[elapsed(p.medianActiveMs),elapsed(p.p75ActiveMs)]]));
+ box.append(el('p','Hoạt động: trang hiển thị và trong 60 giây sau thao tác, loại chờ thao tác chặn và tạm dừng. Học/tập/tự làm không cộng thời gian trợ giúp. Nhịp 15 giây; đóng đột ngột có thể thiếu đoạn cuối. Thời gian đọc lâu không thao tác vẫn nằm trong thời gian hiển thị. Các tab đồng thời có thể chồng thời gian.'));
+ section(box,'Độ sâu trong lần vào có thực hành',table(['Lượt vào làm ít nhất 2 phần/lượt','Trung vị lượt làm','Trung vị câu đã chấm'],[[p.continuedVisits,p.medianAttemptsPerEngagedVisit,p.medianQuestionsPerEngagedVisit]]));
+ section(box,'Ngày thực hành trong khoảng chọn',table(['Số ngày luyện','Thiết bị'],p.daysDistribution.map(x=>[x.days,x.devices])));
+ section(box,'Thực hành theo ngày Việt Nam',table(['Ngày','Thiết bị','Tài khoản'],p.daily.map(x=>[x.day,x.devices,x.accounts])));
+ section(box,'Quay lại luyện · theo thiết bị, ngày Việt Nam',table(['Ngày','Đã đủ cửa sổ','Quay lại đúng ngày','Tỷ lệ','Chưa đủ ngày'],p.retention.map(x=>['D'+x.day,x.eligible,x.returned,ratio(x.returned,x.eligible),x.pending])));
+ section(box,'Quay lại luyện · tài khoản xác thực riêng',table(['Ngày','Đã đủ cửa sổ','Quay lại đúng ngày','Tỷ lệ','Chưa đủ ngày'],p.accountRetention.map(x=>['D'+x.day,x.eligible,x.returned,ratio(x.returned,x.eligible),x.pending])));
+ box.append(el('p','Ngày đầu có nhập được nhận hoặc thao tác trả lời server; mở trang đơn thuần không tính quay lại luyện. D1/D7 đợi hết ngày đích. Thiết bị không đồng nghĩa người; lịch sử khách không tự đổi thành tài khoản.'));
+ section(box,'Nguồn vào luyện',table(['Nguồn','Lượt vào','Chọn bài','Bắt đầu mới','Có thực hành'],p.sources.map(x=>[en(x.source),x.visits,x.selected,x.started,x.engaged])));
+ section(box,'Từng dạng / phần / nguồn / phiên bản',table(['Dạng','Phần','Nguồn','Nội dung / chấm','Bắt đầu mới','Hoàn thành','Đạt phần','Master mới','Kết thúc sớm','Câu đã chấm','Lần gửi','Lần sai','Câu sai tự làm','Đạt tốc độ','Chậm','Trợ giúp','Gián đoạn','Hết giờ'],p.courses.map(x=>[x.title,{learn:'Học',practice:'Tập',exam:'Tự làm'}[x.phase]||x.phase,x.origin,x.contentVersion+' / '+x.assessmentPolicy,x.starts,x.completed,x.passed,x.firstMaster,x.endedEarly,x.questions,x.submissions,x.wrongSubmissions,x.wrong,x.qualified,x.slow,x.assisted,x.interrupted,x.timeout])));
+ section(box,'Điểm rời / thay màn · không suy lý do',table(['Dạng','Phần','Màn','Vị trí câu','Lượt'],p.drops.map(x=>[x.title,x.phase||'—',x.page||'—',x.index==null?'—':x.index+1,x.n])));
+ section(box,'Tìm / lọc · không lưu chữ tìm kiếm',table(['Loại','Lựa chọn','Lần','Tìm không có kết quả'],p.filters.map(x=>[x.filter,x.option,x.n,x.empty])));
+ section(box,'Bước hay vướng trong học/tập',table(['Dạng','Phần','Bước','Loại bước','Lần thử','Sai'],p.steps.map(x=>[x.title,x.phase,x.step,x.role,x.submissions,x.wrong])));
+ section(box,'Thời gian từng dạng · tổng hoạt động',table(['Dạng','Lượt vào','Hoạt động','Trung vị/lượt','Học','Tập','Tự làm','Trợ giúp'],p.courseTimes.map(x=>[x.title,x.visits,elapsed(x.times.activeMs),elapsed(x.medianActiveMs),elapsed(x.times.learnMs),elapsed(x.times.practiceMs),elapsed(x.times.examMs),elapsed(x.times.helpMs)])));
+ section(box,'Thẻ thực sự thấy → chọn',table(['Dạng','Nguồn','Lượt vào thấy thẻ','Có thấy rồi chọn'],p.cards.map(x=>[x.title,x.origin,x.visibleVisits,x.selectedVisits])));
+ box.append(el('p','Thẻ thấy: ít nhất 50% trong vùng nhìn trong 1 giây liên tục. Không coi render là thấy; thiếu hỗ trợ quan sát thì không bịa impression.'));
+ section(box,'Tải / lưu / lỗi',table(['Loại','Trạng thái cuối','Lần','Trung vị'],p.loads.map(x=>[x.operation,x.state,x.n,elapsed(x.medianMs)])));
+ section(box,'Hành vi thư viện',table(['Hành vi','Lượt sự kiện'],p.actions.map(x=>[x.action,x.n])));
+ box.append(el('p','Kết quả server không có liên kết hành vi: '+p.unlinkedServerEvents+' sự kiện. Bảng mới giữ riêng luyện cũ; không cộng luyện vào ván xếp hạng, NQ hoặc activation game.'));
+ box.append(el('p','Khi lọc chế độ: kết quả server theo đúng mục tiêu của lượt làm; hành vi và thời gian theo toàn lượt vào có hướng luyện chế độ đó, có thể gồm hoạt động khác trong cùng lượt vào.'));
+}
+
+function renderPracticeDetails(j,box){
+ renderLibrary(j.library,box);
+ if(j.practice){const p=j.practice;
+  section(box,'Luyện tập · hành trình riêng',table(['Lượt vào','Lượt vào có chọn dạng','Lượt vào có bắt đầu','Lượt luyện','Có nhập','Hoàn thành','Thoát có ghi nhận','Mất dấu >60s','Còn gần đây','Có dùng cách giải'],[[p.visits,p.selectedVisits,p.startedVisits,p.starts,p.inputs,p.completed,p.left,p.lost,p.recent,p.helped]]));
+  box.append(el('p',p.available?'Chỉ đo từ practice-measure-v1. Một lượt vào có thể luyện nhiều lượt. Mất dấu không chứng minh chủ động bỏ. Thẻ ghi nhận là đã dựng trong danh sách, không chứng minh đã cuộn vào tầm nhìn.':'Chưa có tracking luyện tập mới; không điền ngược lịch sử.'));
+  section(box,'Trạng thái góc luyện → chọn chơi',table(['Trạng thái đã thấy','Lượt vào','Lượt vào có chọn chế độ chơi'],p.hubStates.map(x=>[x.status,x.visits,x.selectedGame])));
+  section(box,'Nguồn vào luyện',table(['Nguồn','Lượt vào','Lượt vào có luyện','Lượt luyện'],p.sources.map(x=>[en(x.source),x.opens,x.startedVisits,x.runs])));
+  section(box,'Thẻ dạng đã dựng → chọn',table(['Mode','Skill','Dạng','Có khuyến nghị','Có lịch sử','Lượt vào có thẻ','Lượt vào chọn sau khi dựng'],p.cards.map(x=>[modeName(x.mode),x.skill,x.group,x.recommended,x.historical,x.renderedVisits,x.selectedVisits])));
+  section(box,'Hành động luyện · lượt sự kiện',table(['Hành động','Lượt'],p.actions.map(x=>[x.action,x.n])));
+  section(box,'Thời gian luyện · loại thời gian dừng/nền',table(['Trung vị thời gian luyện','Trung vị xem cách giải','Lượt luyện quay lại chế độ','Ván sau luyện có kết quả','Ván chưa có đủ mẫu cùng dạng'],[[elapsed(p.medianActiveMs),elapsed(p.medianHelpMs),p.returnedPractices,p.transferGames,p.noComparableGame]]));
+  section(box,'Kết quả luyện theo đúng dạng và mốc',table(['Mode','Skill','Dạng','Mốc','Lượt câu','Độc lập','Đúng độc lập','Sai lần đầu','Bỏ qua','Có trợ giúp','Kịp mốc'],p.groups.map(x=>[modeName(x.mode),x.skill,x.group,elapsed(x.targetMs),x.n,x.independent,x.correct,x.wrong,x.skipped,x.assisted,x.fast])));
+  section(box,'Điểm ngắt lượt luyện',table(['Trạng thái','Loại lượt','Mode','Skill','Vị trí câu','Lý do được ghi','Lượt'],p.drops.map(x=>[x.state,x.kind,x.mode?modeName(x.mode):'—',x.skill??'—',x.index??'—',x.reason??'—',x.n])));
+  section(box,'Tải dữ liệu luyện',table(['Nơi gọi','Nguồn','Trạng thái cuối','Lượt','Trung vị'],p.loads.map(x=>[x.origin,x.source,x.state,x.n,elapsed(x.medianMs)])));
+  section(box,'Sau luyện → chơi thật · so sánh quan sát',table(['Mode','Skill','Dạng','Cặp đủ mẫu','Từ lượt luyện hoàn thành','Đúng trước/n','Đúng sau/n','Thời gian đúng trước','Thời gian đúng sau'],p.transfer.map(x=>[modeName(x.mode),x.skill,x.group,x.pairs,x.completedPairs,x.beforeCorrect+'/'+x.beforeN,x.afterCorrect+'/'+x.afterN,elapsed(x.beforeMeanMs),elapsed(x.afterMeanMs)])));
+  box.append(el('p','Liên kết luyện gần nhất trong 24 giờ, cùng chủ trên thiết bị. Mỗi cặp cần ít nhất 3 câu độc lập trước và sau trong cùng dạng, mode, luật và mốc thời gian. Không có baseline thì chưa kết luận tiến bộ; không so tốc độ khi chỉ có mẫu đúng ở một phía. Đây là quan sát, chưa chứng minh luyện gây cải thiện. Không cộng lượt luyện vào ván xếp hạng hay thay đổi định nghĩa activation/retention cũ.'));
+ }
+
+}
+function renderEngagement(j,target,activation){
+ if(!j)return;
+ const box=el('div');box.className='box';box.id='engagement';target.append(box);
+ box.append(el('h2','Engagement chi tiết · bổ sung'),el('p',j.firstMeasured==null?'Chưa nhận dữ liệu mới. Dữ liệu và bảng cũ vẫn giữ nguyên.':'Bắt đầu ghi nhận: '+d(j.firstMeasured)+' · '+j.version+'. Không điền số 0 thay dữ liệu lịch sử thiếu.'));
+ const form=el('form');
+ const names={mode:'Chế độ',device:'Thiết bị',browser:'Trình duyệt',app:'Phiên bản app',auth:'Tài khoản',layout:'Bàn phím',source:'Nguồn mỗi lần vào',audience:'Ngày đầu / quay lại'};
+ const controls={};
+ Object.entries(names).forEach(([key,name])=>{const l=el('label',name+' '),s=el('select');s.setAttribute('aria-label','Engagement: '+name);const all=el('option','Tất cả');all.value='';s.append(all);(j.options[key]||[]).forEach(value=>{const op=el('option',key==='mode'?modeName(value):en(value));op.value=value;s.append(op);});s.value=engagementFilters[key]||'';controls[key]=s;l.append(s);form.append(l);});
+ form.oninput=()=>{sourceEditing=true;};form.append(el('button','Lọc engagement'));const status=el('span');form.append(status);form.onsubmit=async e=>{e.preventDefault();sourceEditing=false;engagementFilters=Object.fromEntries(Object.entries(controls).map(([k,s])=>[k,s.value]));try{await loadResearch();document.getElementById('engagement')?.scrollIntoView({block:'start'});}catch(x){status.textContent=x.message;}};box.append(form);
+ box.append(el('p','Bộ lọc này chỉ áp dụng khối engagement mới. Khoảng ngày và loại thiết bị thử dùng chung báo cáo; mốc distribute vẫn chỉ áp dụng bảng nguồn cũ. Số lượng theo thiết bị trình duyệt, phiên và ván được ghi rõ; không đồng nghĩa số người.'));
+ renderActivation(activation,box);
+
+ if(!j.events){box.append(el('p','Chưa có dữ liệu mới khớp bộ lọc.'));return;}
+ section(box,'Các mốc hành trình · thiết bị và lượt sự kiện',table(['Mốc','Thiết bị','Sự kiện','Trung vị từ lúc ván sẵn sàng'],j.steps.map(x=>[en(x.type),x.devices,x.events,elapsed(x.medianMs)])));
+ box.append(el('p','Các mốc không phải phễu tuyệt đối: một thiết bị có thể chơi nhiều ván, đi thẳng từ link và quay lại màn trước. Bảng dưới so sánh trên cùng nhóm ván bắt đầu.'));
+ section(box,'Vào ván chủ động / tự mở từ link',table(['Đường vào','Bắt đầu (ván)','Nhập số đầu','Tỷ lệ / bắt đầu','Nộp đầu','Tỷ lệ / bắt đầu','Hoàn thành','Tỷ lệ / bắt đầu'],j.paths.map(x=>[en(x.entry),x.started,x.entered,ratio(x.entered,x.started),x.submitted,ratio(x.submitted,x.started),x.finished,ratio(x.finished,x.started)])));
+ section(box,'Trước ván đầu · theo phiên',table(['Phiên có đo','Phiên bắt đầu ván','Tỷ lệ / phiên','Trung vị chọn mode → sẵn sàng'],[[j.sessions.total,j.sessions.started,ratio(j.sessions.started,j.sessions.total),elapsed(j.sessions.prepareMedianMs)]]));
+ section(box,'Phiên chưa bắt đầu ván · màn hình cuối ghi nhận',table(['Màn cuối','Phiên','Đã chọn mode','Ghi nhận đóng trang','Còn trong 60 giây quan sát'],j.sessions.prePlay.map(x=>[en(x.screen),x.sessions,x.selected,x.closed,x.recent])));
+ box.append(el('p','Phiên chưa bắt đầu ván có thể chỉ vào xem hoặc đang thao tác. Màn cuối ghi nhận giúp tìm nơi bị ngắt, không tự kết luận nguyên nhân. Thời gian chuẩn bị gồm hướng dẫn/đếm ngược nếu có.'));
+ section(box,'Màn hình được thấy',table(['Màn hình','Thiết bị','Lượt thấy'],j.screens.map(x=>[en(x.screen),x.devices,x.views])));
+ section(box,'Cách ván dừng',table(['Trạng thái','Ván','Tỷ lệ / ván bắt đầu'],j.ends.map(x=>[en(x.state),x.count,ratio(x.count,j.input.runs)])));
+ box.append(el('p','Không có finish/quit không tự coi là bỏ game. Đóng/rời trang là tín hiệu pagehide được nhận, có thể gồm điều hướng hoặc đưa trang vào bộ nhớ quay lại. Mất dấu: không có kết thúc và đã hơn 60 giây từ sự kiện cuối; không chứng minh mất mạng hay chủ động thoát.'));
+ if(j.restarts)section(box,'Chơi lại ngay trong trận',table(['Ván dở bấm chơi lại','Ván mới bắt đầu bằng nút chơi lại','Ván dở có ván tiếp theo liên kết'],[[j.restarts.requested,j.restarts.started,j.restarts.linked]]));
+ section(box,'Điểm ngắt trong ván',table(['Trạng thái','Số lượt câu đã xử lý','Dạng câu đang hiện','Bậc hiện tại','Kết quả câu trước','Lỗi liên tiếp','Ván','Trung vị thời lượng'],j.drops.map(x=>[en(x.state),x.progress,x.skill,x.level,en(x.outcome),x.streak,x.n,elapsed(x.medianMs)])));
+ section(box,'Kết quả theo dạng câu · lượt xử lý câu',table(['Dạng','Bậc','Lượt','Đúng','Sai','Bỏ','Hết giờ','Trung vị trả lời'],j.questions.map(x=>[x.skill??'Chưa phân loại',x.level??'Chưa ghi',x.n,x.correct,x.wrong,x.skip,x.timeout,elapsed(x.medianMs)])));
+ box.append(el('p','Câu được gom và gửi theo heartbeat/cuối ván; mất dấu có thể thiếu đoạn cuối. Multiplayer gồm phản hồi dự đoán và hiệu chỉnh, không dùng bảng này thay kết quả chính thức. Leo Tới Nóc chưa có mã kỹ năng đầy đủ nên có nhóm Chưa phân loại.'));
+ section(box,'Sau màn kết quả · cùng chế độ',table(['Ván đã thấy kết quả','Có ván tiếp theo liên kết','Tỷ lệ chơi tiếp'],[[j.results.viewed,j.results.replayed,ratio(j.results.replayed,j.results.viewed)]]));
+ section(box,'Hành động sau kết quả',table(['Hành động','Lượt'],j.results.actions.map(x=>[en(x.action),x.n])));
+ section(box,'Đăng nhập và lấy lại tài khoản · lượt sự kiện',table(['Bước','Kết quả','Lượt'],j.auth.map(x=>[en(x.action),en(x.status),x.n])));
+ if(j.keyboard){section(box,'Khám phá nút đổi bàn phím · cùng phiên',table(['Thiết bị mở bảng chọn','Lượt mở','Thiết bị đổi sau khi mở','Thiết bị bắt đầu ván sau đổi'],[[j.keyboard.openedDevices,j.keyboard.opens,j.keyboard.changedAfterOpenDevices,j.keyboard.playedAfterChangeDevices]]));section(box,'Đổi bố cục bàn phím',table(['Thiết bị có đo','Thiết bị bắt đầu ván','Thiết bị đã đổi ≥1 lần','Lượt đổi'],[[j.keyboard.devices,j.keyboard.players,j.keyboard.changedDevices,j.keyboard.changes]]));section(box,'Bố cục đã chọn và sử dụng',table(['Bố cục','Thiết bị đổi sang','Lượt đổi sang','Thiết bị bắt đầu ván với bố cục','Ván bắt đầu'],j.keyboard.layouts.map(x=>[en(x.layout),x.changedDevices,x.changes,x.players,x.runs])));box.append(el('p','Đếm theo thiết bị/trình duyệt trong khoảng và bộ lọc hiện tại. Một thiết bị có thể dùng cả hai bố cục. Lượt mở chỉ đo từ bản keyboard-discovery; không điền lại lịch sử cũ. Phễu yêu cầu mở → đổi → bắt đầu ván với bố cục đã đổi, cùng phiên. Không suy không đổi là không biết nút.'));}
+ section(box,'Chẩn đoán nhập số',table(['Ván có đo','Thao tác đã nhận','Bỏ vì dấu câu cũ','Bỏ pointer lặp','Lỗi client ghi nhận'],[[j.input.runs,j.input.accepted,j.input.stale,j.input.duplicates,j.input.clientErrors]]));
+ box.append(el('p','Không lưu nội dung phím, mật khẩu, email hoặc stack lỗi. Bộ đếm không nhận biết lần chạm mà trình duyệt chưa nhận. Chưa đo độ trễ vẽ ô nhập nếu chưa có cách đo đáng tin cậy.'));
+ section(box,'Quay lại đúng D1 / D7 · nhóm ngày chơi đầu',table(['Ngày chơi đầu (VN)','Thiết bị mới chơi','Đủ quan sát D1','Chơi đúng D1','Tỷ lệ','Đủ quan sát D7','Chơi đúng D7','Tỷ lệ'],j.retention.map(x=>[x.day,x.devices,x.d1Eligible,x.d1Returned,ratio(x.d1Returned,x.d1Eligible),x.d7Eligible,x.d7Returned,ratio(x.d7Returned,x.d7Eligible)])));
+ box.append(el('p','Chỉ tính người có ván đầu được đo bằng schema mới. Đợi hết ngày D1/D7 theo UTC+7 mới đưa vào mẫu số; quay lại phải bắt đầu ván đúng ngày đó. Không đủ thời gian hiện —, không coi là thất bại.'));
+}
+
+
+function renderTower(w,target){
+ if(!w)return;
+ const history={old_tower:'Từng chơi tháp cũ',other_game:'Đã chơi game, chưa thấy tháp cũ',new_game:'Chưa thấy lịch sử trước rollout'};
+ const pct=x=>x==null?'—':(100*x).toFixed(1)+'%';
+ const ci=x=>!x||!x.total?'Chưa đủ cửa sổ':x.n+'/'+x.total+' · '+pct(x.rate)+' ['+pct(x.low)+'–'+pct(x.high)+']';
+ section(target,'Leo Tháp · trước / sau sửa lỗi',table(['Luật','Lịch sử trước rollout','Thiết bị bắt đầu / nhập','Ván có nhập','Hết tim','Tự dừng','Rời','Cạn kho','Thiếu kết thúc','Tầng trung vị','Giây hiện trung vị','Chơi tiếp ≤30s','D1 tháp · CI95%','Chờ D1','D7 tháp · CI95%','Chờ D7','D1 toàn game','D7 toàn game'],w.groups.map(g=>[g.rules,history[g.towerHistory],g.devices+'/'+g.enteredDevices,g.entered,g.hearts,g.manual,g.quit,g.exhausted,g.missing,g.medianFloor??'—',g.medianActiveMs==null?'—':Math.round(g.medianActiveMs/1000),g.replayed+'/'+g.replayEligible,ci(g.d1),g.d1Pending,ci(g.d7),g.d7Pending,g.d1Game+'/'+g.d1Eligible,g.d7Game+'/'+g.d7Eligible])));
+ target.append(el('p',w.unit+' Mốc t4: '+(w.rollout?d(w.rollout):'chưa có ticket')+'. Người từng chơi tháp cũ = có first_input Leo Tháp luật cũ trước mốc t4 trên cùng thiết bị. Không thấy lịch sử không chứng minh là người mới. D1/D7 tính lần đầu có nhập của từng phiên bản trong toàn bộ lịch sử, đợi hết ngày UTC+7; lọc ngày không tạo lại cohort. Quay lại tháp có thể ở bất kỳ phiên bản nào. CI95% theo thiết bị, không phải kiểm định bản mới thắng. Thiếu terminal không coi là bỏ cuộc.'));
+ if(w.legacyAdoption.rollout!==null){const a=w.legacyAdoption;section(target,'Leo Tháp · người chơi tháp cũ có quay lại?',table(['Thiết bị chơi tháp cũ 7 ngày trước rollout','Quay lại nhập ở game trong 7 ngày sau','Đã thử t4 trong 7 ngày sau','Vẫn chơi tháp cũ','Cửa sổ'],[[a.devices,a.returnedGame,a.triedT4,a.continuedLegacyTower,a.observationComplete?'Đủ 7 ngày':'Đang thu thập']]));target.append(el('p','Nhóm này giữ cả người chưa thử t4, không chỉ người đã quay lại. Cửa sổ cố định theo rollout, áp dụng cờ test và bộ lọc thiết bị/nguồn của lần chơi tháp cũ; không đổi theo bộ lọc ngày bên trên. Không quay lại chưa chứng minh do bản sửa, vì họ có thể chưa thấy bản mới. Bản app/tab cũ vẫn chơi t3; các cột quay lại có thể cùng chứa một thiết bị.'));}
+ section(target,'Leo Tháp · cohort cố định theo ngày đầu chơi phiên bản',table(['Ngày VN','Luật','Lịch sử','Thiết bị cohort','D1 tháp','D7 tháp'],w.cohorts.map(c=>[c.day,c.rules,history[c.towerHistory],c.devices,c.d1Returned+'/'+c.d1Eligible,c.d7Returned+'/'+c.d7Eligible])));
+ section(target,'Leo Tháp · nhịp từng tầng',table(['Luật','Tầng','Thiết bị','Lượt ván tới','Qua trùm','Hết tim tại đây','Tự dừng','Rời','Thiếu kết thúc','Câu lần đầu','Đúng lần đầu','Hết giờ lần đầu','Câu thay thế','Câu8 đúng / câu','Trùm đúng / câu','ms đúng trùm','Đã hiện chưa trả lời'],w.floors.map(f=>[f.rules,f.floor,f.devices,f.reached,f.cleared,f.hearts,f.manual,f.quit,f.missing,f.first.n,rate(f.first.correct,f.first.n),f.first.timeout,f.replacement.n,f.prepare.correct+'/'+f.prepare.n,f.boss.correct+'/'+f.boss.n,f.boss.medianCorrectMs??'—',f.unanswered])));
+ target.append(el('p','Lượt tới tầng chỉ gồm có bằng chứng câu đã hiện/đã trả lời. Qua trùm chỉ tính có câu9 đúng, không tự suy từ tầng cao nhất. Câu8/trùm ở bảng này chỉ lấy lần đầu, chưa ghép cặp cùng người để kết luận trùm khó hơn. Tầng cũ và mới không cùng thang năng lực. Câu chưa trả lời không tính sai; tầng đã tới có thể là ván đang chơi.'));
+ section(target,'Leo Tháp · chất lượng câu và trùm',table(['Luật','Profile','Vị trí','Vai trò','Lần gặp','Thiết bị','Câu','Đúng','Sai','Bỏ','Hết giờ','ms trả lời','ms đúng','Ngân sách ms'],w.profiles.map(p=>[p.rules,p.profile,p.slot,p.role,p.attempt,p.devices,p.n,rate(p.correct,p.n),p.wrong,p.skip,p.timeout,p.medianMs,p.medianCorrectMs??'—',p.medianBudgetMs??'—'])));
+ section(target,'Leo Tháp · kết thúc → lưu được server xác nhận',table(['Luật','Lịch sử','Ván finish','Server xác nhận','Client báo lưu, thiếu biên nhận','Đang chờ lỗi mạng/server','Bị từ chối','Chỉ giữ trên máy','Đang gửi','Đã xếp hàng','Chưa có đo lưu','Play trùng thiết bị'],w.groups.filter(g=>g.rules==='t4').map(g=>[g.rules,history[g.towerHistory],g.saves.finished,g.saves.serverConfirmed,g.saves.missingReceipt,g.saves.pending,g.saves.rejected,g.saves.local,g.saves.attempt,g.saves.queued,g.saves.unobserved,g.saves.ambiguous])));
+ section(target,'Leo Tháp · chẩn đoán gửi lại và lỗi đồng bộ',table(['Luật','Trạng thái','Bước','HTTP (0=mạng)','Ván khác nhau','Thiết bị'],w.saveEvents.map(s=>[s.rules,s.state,s.stage,s.code??'—',s.plays,s.devices])));
+ target.append(el('p','Biên nhận server bất biến gắn một play ở lần tổng kết đầu; gửi lại không nhân ván. Bảng trạng thái dùng biên nhận ưu tiên hơn client, tính tới thời điểm cuối cửa sổ. Bảng chẩn đoán là lịch sử: một ván lỗi rồi lưu được có thể xuất hiện cả hai trạng thái. Không suy lỗi lưu từ việc thiếu telemetry; ván trước phiên bản đo lưu để riêng. Trạng thái offline/hàng đợi có thể tới trễ.'));
+ section(target,'Leo Tháp · tiến bộ cùng chuẩn qua nhiều ngày',table(['Luật','Profile','Nguồn','Vai trò','Ngân sách ms','Thiết bị ghép cặp','Câu ngày nền / ngày sau','Thay đổi đúng trung vị (điểm %)','Cặp đủ câu đúng','Thay đổi ms đúng trung vị'],w.progress.map(p=>[p.rules,p.profile,p.skill,p.role,p.budgetMs,p.devices,p.earlyN+'/'+p.lateN,p.medianAccuracyDelta==null?'—':(100*p.medianAccuracyDelta).toFixed(1),p.speedPairs,p.medianCorrectMsDelta??'—'])));
+ target.append(el('p','Mỗi cặp là cùng thiết bị/profile/nguồn/vai trò/ngân sách; chỉ lần thử đầu, mỗi biến thể một lần trong cửa sổ. Cần ≥5 biến thể ở ngày nền và ngày sau; tốc độ cần ≥3 câu đúng mỗi ngày. So ngày đủ mẫu đầu với ngày đủ mẫu cuối, không chọn ngày tốt nhất; mỗi thiết bị có trọng số ngang nhau trong từng hàng. Dương ở đúng, âm ở ms là tiến bộ quan sát. Chưa chứng minh mastery hay chuyển giao, và bỏ sót người không quay lại. Dữ liệu v1 thiếu dấu biến thể không tự điền.'));
+ target.append(el('p','Đo v2 đầu tiên (đã loại test): '+(w.firstMeasureV2?d(w.firstMeasureV2):'chưa nhận')+'. Chất lượng dữ liệu: '+w.coverage.unclassified+' câu chưa phân loại; '+w.coverage.missingVariants+' lần đầu thiếu dấu biến thể; '+w.coverage.ambiguousPlays+' play xuất hiện ở nhiều thiết bị. '+w.coverage.unlinkedServerReceipts+' biên nhận toàn server chưa nối play (không áp dụng bộ lọc cohort, không gọi là người thật).'));
+}
+
+
+const analyticsBox=el('details'),analyticsSummary=el('summary','Kết nối dữ liệu cho Codex · chỉ đọc'),analyticsStatus=el('p'),analyticsList=el('div'),analyticsCreate=el('button','Tạo kết nối Codex · tải cấu hình'),analyticsRefresh=el('button','Xem các kết nối');
+analyticsCreate.type=analyticsRefresh.type='button';
+analyticsBox.append(analyticsSummary,el('p','Cấp quyền đọc tracking, kết quả chơi và khảo sát trong 365 ngày. Không cấp quyền quản trị, mật khẩu, phiên đăng nhập, danh bạ hoặc dữ liệu phòng đang chơi. File cấu hình chứa khóa riêng: giữ trên máy của bạn, không gửi vào chat hay đưa lên Git. Có thể thu hồi bên dưới.'),analyticsCreate,analyticsRefresh,analyticsStatus,analyticsList);researchStatus.after(analyticsBox);
+async function loadAnalyticsKeys(){const j=await call('analytics-keys');analyticsList.textContent='';for(const k of j.keys){const row=el('p',k.label+' · tạo '+new Date(k.created).toLocaleString('vi-VN')+' · hạn '+new Date(k.expires).toLocaleDateString('vi-VN')+(k.revoked?' · Đã thu hồi':k.expires<=Date.now()?' · Hết hạn':''));if(!k.revoked&&k.expires>Date.now()){const revoke=el('button','Thu hồi kết nối này');revoke.type='button';revoke.onclick=async()=>{try{await call('analytics-keys/revoke',{id:k.id});await loadAnalyticsKeys();analyticsStatus.textContent='Đã thu hồi. Bản dữ liệu đã tải trước đó trên máy vẫn còn.';}catch(e){analyticsStatus.textContent=e.message;}};row.append(revoke);}analyticsList.append(row);}}
+analyticsRefresh.onclick=()=>void loadAnalyticsKeys().catch(e=>analyticsStatus.textContent=e.message);
+analyticsCreate.onclick=async()=>{analyticsCreate.disabled=true;try{const k=await call('analytics-keys',{}),config={version:'analytics-v1',url:location.origin+'/api/analytics/snapshot',token:k.token,expires:k.expires};const blob=new Blob([JSON.stringify(config)],{type:'application/json'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='nham-nhanh-analytics.json';a.hidden=true;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);analyticsStatus.textContent='Đã tạo quyền chỉ đọc và tải cấu hình. Trên máy chạy Codex, dùng scripts/pull-analytics.py --import-config với file vừa tải. Khóa chỉ xuất hiện trong file này; nếu mất file, thu hồi rồi tạo mới.';await loadAnalyticsKeys();}catch(e){analyticsStatus.textContent=e.message;}finally{analyticsCreate.disabled=false;}};
+
+
+function renderSafety(target){
+ const box=el('div');box.className='box';target.append(box);box.append(el('h2','An toàn người chơi và hỗ trợ trực tiếp'),el('p','Kiểm tra hộp thư thường xuyên. Chính sách tên: tự do biệt danh, chỉ chặn từ ngữ phân biệt chủng tộc; không ẩn tên hay hạn chế chỉ vì có tiếng lóng hoặc chửi tục. Đọc báo cáo trước khi xử lý; không tự phạt chỉ vì có nhiều báo cáo. Phản hồi hỗ trợ hiển thị cho người có mã yêu cầu riêng tư.'));
+ const load=el('button','Xem báo cáo và yêu cầu hỗ trợ');load.type='button';const result=el('div'),status=el('p');status.setAttribute('role','status');box.append(load,status,result);
+ const refresh=async()=>{load.disabled=true;status.textContent='Đang tải…';try{const data=await call('safety');result.textContent='';status.textContent='Đã tải.';
+  result.append(el('h3','Báo cáo người chơi'));
+  for(const row of data.reports){const card=el('div');card.className='box';card.append(el('p',row.name+' · '+row.reason+' · '+row.status+' · '+d(row.created)),el('p',row.detail||'Không có chi tiết.'));
+   const actions=el('select');for(const[v,label]of [['dismiss','Đóng, không xử lý người chơi'],['hide_name','Ẩn tên công khai'],['suspend','Hạn chế tính năng công khai'],['restore','Gỡ hạn chế']]){const o=el('option',label);o.value=v;actions.append(o);}const apply=el('button','Áp dụng xử lý');apply.type='button';apply.onclick=async()=>{apply.disabled=true;try{await call('safety/resolve',{id:row.id,action:actions.value});await refresh();}catch(e){status.textContent=e.message;}finally{apply.disabled=false;}};card.append(actions,apply);result.append(card);}
+  if(!data.reports.length)result.append(el('p','Chưa có báo cáo.'));
+  result.append(el('h3','Hỗ trợ trực tiếp'));
+  for(const row of data.support){const card=el('div');card.className='box';card.append(el('p',row.id+' · '+row.kind+' · '+row.status+' · '+d(row.created)),el('p',row.message),el('p','Email: '+(row.email||'Không có')+' · Tên đăng nhập: '+(row.username||'Không có')));
+   const reply=el('textarea');reply.rows=4;reply.maxLength=3000;reply.value=row.reply||'';reply.setAttribute('aria-label','Phản hồi yêu cầu hỗ trợ');const send=el('button','Lưu phản hồi cho người gửi');send.type='button';send.onclick=async()=>{send.disabled=true;try{await call('support/resolve',{id:row.id,reply:reply.value});await refresh();}catch(e){status.textContent=e.message;}finally{send.disabled=false;}};card.append(reply,send);result.append(card);}
+  if(!data.support.length)result.append(el('p','Chưa có yêu cầu.'));
+ }catch(e){status.textContent=e.message;}finally{load.disabled=false;}};load.onclick=refresh;
+}
+
+
+function renderManualRecovery(target){
+ const box=el('div');box.className='box';box.id='manual-recovery';target.append(box);
+ box.append(el('h2','Yêu cầu lấy lại tài khoản · xử lý thủ công'),el('p','Người chơi gửi tên đăng nhập còn nhớ và số điện thoại tại Quên mật khẩu. Thông tin này do họ tự khai, chưa được xác minh. Tra soát và xác nhận đúng chủ tài khoản trước khi cấp mật khẩu mới. Bạn tự liên hệ/gửi mật khẩu qua số điện thoại; hệ thống không gửi SMS hay email.'));
+ const filter=el('select');filter.setAttribute('aria-label','Trạng thái yêu cầu lấy lại tài khoản');
+ [['open','Cần xử lý'],['done','Đã xử lý'],['all','Tất cả']].forEach(([v,n])=>{const o=el('option',n);o.value=v;filter.append(o);});
+ const loadButton=el('button','Xem yêu cầu lấy lại tài khoản');loadButton.type='button';
+ const status=el('p');status.setAttribute('role','status');const list=el('div'),more=el('button','Tải yêu cầu cũ hơn');more.type='button';more.hidden=true;let next=null,busy=false;
+ box.append(filter,loadButton,status,list,more);
+ const card=r=>{
+  const c=el('div');c.className='box';const state={pending:'Chờ tra soát',issued:'Đã cấp mật khẩu · chưa đánh dấu xong',done:'Đã xử lý'};
+  const heading=el('strong','#'+r.id.slice(0,8).toUpperCase()+' · '+state[r.status]);
+  c.append(heading,el('p','Tên còn nhớ: '+r.username+' · SĐT nhận mật khẩu: '+r.phone+' · Gửi lúc: '+d(r.created)));
+  if(r.note)c.append(el('p','Gợi ý thêm: '+r.note));
+  if(r.resolvedUsername)c.append(el('p','Tài khoản đã cấp: @'+r.resolvedUsername+' · '+r.resolvedName));
+  if(r.status==='done')return c;
+  const form=el('form'),query=control(form,'Tra tài khoản theo tên đăng nhập, tên hiển thị hoặc email','text',r.resolvedUsername||r.username);query.minLength=2;query.maxLength=254;query.required=true;
+  const find=el('button','Tra tài khoản');form.append(find);const candidates=el('div'),detail=el('p'),credential=el('div');detail.setAttribute('role','status');
+  let chosen=null,issuing=false,closed=false;const checked=el('input');checked.type='checkbox';const confirm=el('label','Tôi đã tra soát và xác nhận đúng chủ tài khoản ');confirm.append(checked);
+  const issue=el('button',r.status==='issued'?'Tạo lại mật khẩu mới để gửi thủ công':'Tạo mật khẩu mới để gửi thủ công');issue.type='button';issue.disabled=true;
+  const update=()=>{issue.disabled=issuing||closed||!chosen||!checked.checked;};checked.onchange=update;
+  form.onsubmit=async e=>{e.preventDefault();if(find.disabled)return;find.disabled=true;candidates.textContent='Đang tra…';chosen=null;checked.checked=false;update();
+   try{const out=await call('account-recovery-lookup?query='+encodeURIComponent(query.value));candidates.textContent='';
+    if(!out.accounts.length)candidates.append(el('p','Chưa tìm thấy. Thử tên khác hoặc liên hệ người chơi để hỏi thêm thông tin; không tự tạo tài khoản thay thế.'));
+    out.accounts.forEach(a=>{const row=el('div');row.append(el('p','@'+a.username+' · '+a.name+' · Email cũ: '+(a.email||'Chưa có')+' · SĐT liên hệ cũ: '+(a.oldPhone||'Chưa có')+(a.recoveryPhone?' · SĐT khôi phục: '+a.recoveryPhone:'')));
+      const choose=el('button','Chọn @'+a.username);choose.type='button';choose.onclick=()=>{chosen=a;checked.checked=false;detail.textContent='Đã chọn @'+a.username+' · '+a.name+'. Hãy xác nhận đã tra soát trước khi cấp.';update();};row.append(choose);candidates.append(row);});
+   }catch(x){candidates.textContent=x.message;}finally{find.disabled=false;}
+  };
+  issue.onclick=async()=>{if(issue.disabled)return;issuing=true;issue.disabled=true;done.disabled=true;detail.textContent='Đang cấp mật khẩu mới…';
+   try{const out=await call('account-recovery-password',{id:r.id,userId:chosen.id,confirmed:checked.checked,...(r.status==='issued'?{replace:true,issuedAt:r.issued}:{})});
+    r.status='issued';r.issued=out.issued;heading.textContent='#'+r.id.slice(0,8).toUpperCase()+' · '+state.issued;
+    credential.textContent='';credential.append(el('strong','Mật khẩu mới cho @'+out.username+' · '+out.name),el('p','Chỉ hiển thị trong phản hồi này, không lưu mật khẩu rõ. Tự gửi cho chủ tài khoản qua số điện thoại ở trên. Mật khẩu cũ và các phiên đăng nhập cũ đã hết hiệu lực; kỷ lục và NQ giữ nguyên.'));
+    const text='Tên đăng nhập: '+out.username+'\nMật khẩu mới: '+out.password+'\nĐăng nhập tại https://nham-nhanh.vercel.app';const value=el('textarea');value.readOnly=true;value.rows=4;value.value=text;value.setAttribute('aria-label','Thông tin đăng nhập mới để gửi thủ công');value.style.width='100%';value.onclick=()=>value.select();
+    const copy=el('button','Sao chép để tự gửi qua số điện thoại');copy.type='button';copy.onclick=async()=>{try{await navigator.clipboard.writeText(text);detail.textContent='Đã sao chép. Bạn tự gửi cho đúng người chơi qua số điện thoại.';}catch{value.focus();value.select();detail.textContent='Nhấn ⌘C hoặc Ctrl+C để sao chép phần đã chọn.';}};
+    credential.append(value,copy);detail.textContent='Đã cấp mật khẩu mới. Hãy sao chép trước khi tải lại trang. Nếu mất phản hồi, tải lại danh sách và chọn Tạo lại mật khẩu mới.';find.disabled=true;checked.disabled=true;
+   }catch(x){detail.textContent=x.message;issuing=false;update();}finally{issuing=false;done.disabled=closed;}
+  };
+  const done=el('button','Đánh dấu đã xử lý');done.type='button';done.onclick=async()=>{done.disabled=true;try{await call('account-recovery-done',{id:r.id});closed=true;heading.textContent='#'+r.id.slice(0,8).toUpperCase()+' · '+state.done;detail.textContent='Đã đánh dấu xử lý xong.';done.hidden=true;issue.disabled=true;find.disabled=true;checked.disabled=true;}catch(x){detail.textContent=x.message;done.disabled=false;}};
+  c.append(form,candidates,confirm,el('p','Cấp mật khẩu sẽ thay mật khẩu hiện tại và đăng xuất các phiên của đúng tài khoản đã chọn. Chỉ thực hiện sau khi xác nhận chủ tài khoản.'),issue,detail,credential,done);return c;
+ };
+ const load=async append=>{if(busy)return;busy=true;loadButton.disabled=true;more.disabled=true;status.textContent='Đang tải yêu cầu…';
+  try{const out=await call('account-recovery-requests?status='+filter.value+(append&&next?'&before='+next:''));if(!append)list.textContent='';out.requests.forEach(r=>list.append(card(r)));next=out.next;more.hidden=!next;status.textContent=out.requests.length?'Đã tải '+out.requests.length+' yêu cầu'+(next?' · còn yêu cầu cũ hơn.':'.'):'Chưa có yêu cầu trong nhóm này.';}
+  catch(x){status.textContent=x.message;}finally{busy=false;loadButton.disabled=false;more.disabled=false;}
+ };
+ loadButton.onclick=()=>void load(false);more.onclick=()=>void load(true);
+}
+
+
+function renderChannelFlow(x,target){
+ if(!x)return;
+ const names={card_eligible:'Thẻ Home đủ điều kiện',card_shown:'Thấy thẻ Home',card_add:'Bấm Thêm ở thẻ',card_close:'Ẩn thẻ',sheet_shown:'Thấy popup cài',sheet_add:'Bấm thêm ở popup',sheet_later:'Để sau popup',sheet_suppressed:'Không hỏi theo rule',guide_open:'Mở hướng dẫn',guide_ready:'Hướng dẫn đã chuẩn bị xong',guide_prepare_failed:'Lỗi chuẩn bị',guide_retry:'Thử chuẩn bị lại',guide_close:'Đóng hướng dẫn',guide_reload:'Safari tải lại',guide_resumed:'Mở lại sau tải lại',guide_done:'Đã hiểu, làm ngay',hint_hidden:'Nhãn chỉ nút đã ẩn',install_prompt:'Hỏi cài của Chrome',install_accepted:'Chấp nhận cài',install_dismissed:'Từ chối cài',installed:'Trình duyệt báo đã cài',standalone_first_open:'Mở icon đầu tiên',standalone_restore_ok:'Khôi phục thành công',standalone_restore_failed:'Khôi phục thất bại',snapshot_refresh_failed:'Làm mới bản chụp lỗi',account_entry_shown:'Thấy nút Tài khoản',welcome_shown:'Thấy thẻ Chào lại/lỗi',welcome_login_shown:'Thấy form đăng nhập icon',welcome_login_later:'Chọn chơi khách',welcome_error_continue:'Lỗi icon: chơi tiếp',welcome_error_login:'Lỗi icon: đăng nhập',auto_attempt:'Tự chuyển Chrome',auto_fallback:'Tự chuyển chưa thành công',prompt_shown:'Thấy popup chuyển',prompt_later:'Để sau',prompt_copy:'Sao chép link chuyển',chip_shown:'Thấy nút vàng',chip_click:'Bấm nút vàng',handoff_created:'Tạo mã chuyển',handoff_redeemed:'Dùng mã chuyển',handoff_failed:'Chuyển lỗi',handoff_expired:'Mã chuyển không còn dùng được',arrival_error_shown:'Thấy màn lỗi chuyển',arrival_retry:'Thử lại chuyển',arrival_continue:'Tiếp tục chơi',invite_shown:'Thấy khối mời',invite_share:'Bấm gửi lời mời',invite_shared:'Share/copy lời mời hoàn tất',invite_cancel:'Hủy share',invite_copy_link:'Sao chép link mời',invite_copy_code:'Sao chép mã',invite_failed:'Lỗi share/copy',invite_open:'Mở link mời',invite_join_auto:'Tự vào từ link',invite_join_manual:'Nhập tên rồi vào',invite_join_ok:'Vào từ link thành công',invite_join_failed:'Vào từ link lỗi',invite_create_instead:'Chọn tạo phòng khác',invite_dismiss:'Bỏ lời mời',room_join:'Yêu cầu vào phòng',room_view:'Thấy phòng'};
+ const reason={from_app:'Đã chuyển từ app',prompted:'Đã hỏi',closed:'Đã ẩn thẻ',hidden:'Trang bị ẩn (dấu hiệu gián tiếp)',blur:'Mất focus',tap:'Chạm trang',timeout:'Hết20giây',network:'Mạng/server',payload:'Quá dung lượng',used:'Đã dùng',expired:'Hết hạn',missing:'Thiếu mã/dữ liệu',storage:'Bộ nhớ',loading:'Đang chuẩn bị',ready:'Sẵn sàng',error:'Lỗi',not_found:'Không có phòng',full:'Đủ người',same_owner:'Cùng chủ',blocked:'Bị chặn',suspended:'Bị hạn chế'};
+ target.append(el('h2','Chuyển trình duyệt & màn hình chính'));
+ const range=el('form'),from=control(range,'Từ (giờ VN)','datetime-local',engagementFilters.channelSince?dateVN(+engagementFilters.channelSince):''),to=control(range,'Đến (giờ VN)','datetime-local',engagementFilters.channelUntil?dateVN(+engagementFilters.channelUntil):'');
+ range.append(el('button','Lọc lời mời và chuyển kênh'));range.onsubmit=e=>{e.preventDefault();const a=readDateVN(from),b=readDateVN(to);if(a!==null&&b!==null&&a>b){m.textContent='Thời điểm bắt đầu phải trước thời điểm kết thúc.';return;}engagementFilters.channelSince=a===null?'':String(a);engagementFilters.channelUntil=b===null?'':String(b);void loadResearch().catch(e=>m.textContent=e.message);};target.append(range);
+ target.append(el('p','Đang đọc '+(x.since?dateVN(x.since).replace('T',' '):'từ đầu đo')+' → '+dateVN(x.until).replace('T',' ')+' (VN). Bộ lọc thời gian này chỉ áp dụng khu lời mời/chuyển kênh. '+x.unit));
+ section(target,'Theo ngày · thiết bị và lượt',table(['Ngày VN','Luồng','Thiết bị','Lượt'],x.days.map(r=>[r.day,({homescreen_flow:'Màn hình chính',escape_flow:'Chuyển trình duyệt',versus_invite:'Link1v1',room_join:'Yêu cầu vào1v1',room_view:'Thấy phòng1v1'})[r.event]||r.event,r.devices,r.events])));
+ section(target,'Chuyển từ app',table(['Ngày VN','App nguồn','Cách chuyển','Bước','Thiết bị','Lượt'],x.escape.map(r=>[r.day,r.sourceInApp,r.mechanism==='auto'?'Android tự chuyển':r.mechanism==='prompt'?'Popup':'Chưa đo',names[r.action]||r.action,r.devices,r.events])));
+ section(target,'Thêm vào màn hình chính',table(['Ngày VN','Từ app','Máy','Bước','Lối vào','Lý do/trạng thái','Thiết bị','Lượt'],x.homescreen.map(r=>[r.day,r.fromApp==='1'?'Có':r.fromApp==='0'?'Không':'Chưa đo',r.platform,names[r.action]||r.action,({card:'Thẻ Home',sheet:'Popup',account:'Tài khoản'})[r.source]||r.source,reason[r.reason]||r.reason,r.devices,r.events])));
+ const facts=x.server;section(target,'Mã từ server · không phụ thuộc event client',table(['Loại mã','Tạo','Dùng','Hết hạn chưa dùng','Yêu cầu dùng lại bị410'],facts.flows.map(r=>[r.flow==='escape'?'Chuyển từ app':'Màn hình chính',r.created,r.redeemed,r.expired,r.reusedRejected])));
+ section(target,'Đăng nhập khi chuyển kênh · server',table(['Luồng','Đã đăng nhập ở nơi đi (mã tạo trong kỳ)','Mang được đăng nhập (mã dùng trong kỳ)','Lý do không mang (mã dùng trong kỳ)'],facts.flows.map(r=>[r.flow==='escape'?'Chuyển từ app':'Màn hình chính',r.loginSource??0,r.loginCarried??0,(r.loginSkipped??[]).filter(x=>x.count).map(x=>({expired:'Quá 10 phút',revoked:'Phiên nguồn đã thu hồi',other_account:'Đích có tài khoản khác',error:'Lỗi đăng nhập'}[x.reason]+': '+x.count)).join('; ')||'—'])));
+ target.append(el('p','Số mã/lượt server theo thời điểm tương ứng trong khoảng lọc, loại cờ test hiện hành khi nối được chủ hoặc visitor. Không backfill; bắt đầu có ledger từ '+(facts.measuredFrom?dateVN(facts.measuredFrom):'chưa có mã mới')+'. Bộ lọc browser/auth/nguồn trên client không áp vào bảng server. hidden chỉ là dấu hiệu gián tiếp, không chứng minh đã mở bảng Chia sẻ.'));
+ section(target,'Quay lại sau ngày cài · so sánh quan sát',table(['Nhóm','Thiết bị','Đủ D1','Quay lại D1','Tỷ lệD1','Đủ D7','Quay lại D7','Tỷ lệD7'],Object.entries(x.retention).map(([k,r])=>[k==='installed'?'Có tín hiệu cài/mở icon (ván standalone)':'Đã thấy thẻ, chưa có tín hiệu cài (ván bất kỳ)',r.devices,r.d1Eligible,r.d1Returned,rate(r.d1Returned,r.d1Eligible),r.d7Eligible,r.d7Returned,rate(r.d7Returned,r.d7Eligible)])));
+ target.append(el('p','Mốc nhóm cài: tín hiệu installed/standalone_first_open đầu tiên; nhóm so: card_shown đầu tiên và chưa có tín hiệu cài tới cuối kỳ. Chỉ lấy mốc trong khoảng lọc. Đủ theo dõi khi trọn ngày VN D1/D7 đã qua. Thiếu tín hiệu không chứng minh chưa cài. Đây không phải thử nghiệm đối chứng hoặc kết luận nhân quả.'));
+ section(target,'Link mời đấu1v1',table(['Ngày VN','Bước','Vào bằng','Lịch sử cặp','Lỗi','Thiết bị','Lượt'],x.invite.map(r=>[r.day,names[r.action]||r.action,r.joinVia,r.pairTotal,reason[r.inviteError]||r.inviteError,r.devices,r.events])));
+ if(facts.rooms){const r=facts.rooms;section(target,'Phòng có người thứ hai · server',table(['Phòng tạo trong kỳ','Đã có người thứ2 tới cuối kỳ','Tỷ lệ','Người thứ2 vào bằng link','Tỷ lệ/phòng tạo','Bằng mã','Tỷ lệ/phòng tạo'],[[r.created,r.withSecond,rate(r.withSecond,r.created),r.byJoinVia.find(x=>x.joinVia==='link')?.rooms??0,rate(r.byJoinVia.find(x=>x.joinVia==='link')?.rooms??0,r.created),r.byJoinVia.find(x=>x.joinVia==='code')?.rooms??0,rate(r.byJoinVia.find(x=>x.joinVia==='code')?.rooms??0,r.created)]]));}
+ target.append(el('p','Các bước client đếm visitor/lượt, không phải số phòng hay số tin nhắn đã gửi. Bảng phòng server đếm một lần mỗi phòng, theo ngày tạo và lần đầu có người thứ hai; không ghi mã phòng hoặc tên vào event.'));
+}
+
+const recoveryInbox=el('div');research.after(recoveryInbox);renderSafety(recoveryInbox);renderManualRecovery(recoveryInbox);
+const mailBox=el('details'),mailSummary=el('summary','Thư khôi phục tài khoản'),mailRefresh=el('button','Tải trạng thái gửi mail'),mailResult=el('p');mailRefresh.type='button';mailResult.setAttribute('aria-live','polite');mailBox.append(mailSummary,mailRefresh,mailResult);document.getElementById('f').after(mailBox);
+mailRefresh.onclick=async()=>{mailRefresh.disabled=true;mailResult.textContent='Đang kiểm tra…';try{const x=await call('mail-status'),at=n=>n?new Date(n).toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'}):'Chưa có';mailResult.textContent=(x.configured?'Có cấu hình mail. ':'Thiếu cấu hình mail. ')+(x.unavailable?'Đang tạm ngừng nhận yêu cầu gửi. ':'Đang nhận yêu cầu gửi. ')+'Nhà cung cấp nhận gần nhất: '+at(x.lastSuccess)+'. Lỗi gần nhất: '+at(x.lastFailure)+' · '+(x.lastError||'—')+' · HTTP '+x.providerStatus+'. Thử lại từ: '+at(x.blockedUntil)+'. Đã nhận: '+x.accepted+'; lỗi gửi: '+x.failed+'; lần thử lại: '+x.retries+'; đang chờ: '+x.pending+'. Quota dùng ngày/tháng: '+(x.dailyUsed??'chưa có')+'/'+(x.monthlyUsed??'chưa có')+'. Nhà cung cấp nhận thư chưa xác nhận thư đã vào hộp thư. Không có email, số điện thoại hoặc link đặt lại trong trạng thái này.';}catch(e){mailResult.textContent=e.message;}finally{mailRefresh.disabled=false;}};
+const backupBox=el('details'),backupSummary=el('summary','Sao lưu database'),backupResult=el('p'),backupCreate=el('button','Tạo bản sao lưu mới'),backupDownload=el('button','Tải bản sao gần nhất');
+backupCreate.type=backupDownload.type='button';backupBox.append(backupSummary,el('p','Bản sao chứa toàn bộ dữ liệu riêng tư, phiên đăng nhập và mật khẩu đã băm. Giữ file ở nơi an toàn. Bản tải về giúp có bản sao ngoài Railway; bản sao trên cùng volume không bảo vệ khi mất volume.'),backupCreate,backupDownload,backupResult);research.after(backupBox);
+backupCreate.onclick=async()=>{backupCreate.disabled=true;backupResult.textContent='Đang tạo bản sao nhất quán…';try{const copy=await call('backup',{});backupResult.textContent='Đã tạo '+copy.file+' · '+Math.round(copy.bytes/1024)+' KB. Bấm tải để lưu ngoài Railway.';}catch(e){backupResult.textContent=e.message+' Có thể kiểm tra và tải lại sau.';}finally{backupCreate.disabled=false;}};
+backupDownload.onclick=async()=>{backupDownload.disabled=true;backupResult.textContent='Đang tải bản sao…';try{const r=await fetch('/api/admin/backup/download',{headers:auth()});if(!r.ok)throw Error('Chưa tải được bản sao (HTTP '+r.status+'). Tạo bản mới rồi thử lại.');const blob=await r.blob(),url=URL.createObjectURL(blob),link=el('a');link.href=url;link.download=r.headers.get('Content-Disposition')?.match(/filename="([^"]+)"/)?.[1]||'nham-backup.sqlite.gz';link.hidden=true;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);backupResult.textContent='Đã chuyển bản sao tới trình duyệt. Kiểm tra file trong Downloads và thử restore riêng trước khi cần dùng.';}catch(e){backupResult.textContent=e.message;}finally{backupDownload.disabled=false;}};
+const legacySubmit=document.getElementById('f').onsubmit,legacyPanel=document.getElementById('legacy-report');let legacyLoaded=false;
+document.getElementById('f').onsubmit=e=>{e.preventDefault();m.textContent='';};
+const loadLegacy=async()=>{await legacySubmit({preventDefault(){}});legacyLoaded=true;};
+legacyPanel.addEventListener('toggle',()=>{if(legacyPanel.open&&!legacyLoaded)void loadLegacy().catch(e=>m.textContent=e.message);});
+document.getElementById('legacy-refresh').onclick=()=>void loadLegacy().catch(e=>m.textContent=e.message);
+let periodSince='',periodUntil='',researchScope='summary',afterDistribution=false,researchBusy=false,lastResearchLoaded=null,refreshTimer=null,renderedSnapshot='',renderedRevision='',sourceEditing=false,researchQueued=false,researchQueuedForce=false;
+const researchQuery=()=>{const since=periodSince?Date.parse(periodSince+'T00:00:00+07:00'):0,until=periodUntil&&periodUntil<new Date(Date.now()+7*3600000).toISOString().slice(0,10)?Date.parse(periodUntil+'T23:59:59.999+07:00'):'live';const extra=Object.entries(engagementFilters).filter(([k,v])=>v).map(([k,v])=>'&eng_'+k+'='+encodeURIComponent(v)).join('');return 'research?async=1&progressive=1&scope='+researchScope+'&since='+since+'&until='+until+'&afterDistribution='+(afterDistribution?'1':'0')+extra;};
+async function loadResearch(force=false,automatic=false){
+ if(researchBusy){if(!automatic){researchQueued=true;researchQueuedForce=researchQueuedForce||force;}return;}
+ clearTimeout(refreshTimer);researchBusy=true;researchStatus.className='';researchStatus.textContent='Đang kiểm tra bản số liệu mới…';
+ const key=researchQuery(),started=Date.now();
+ if(typeof loadResearchTools==='function')void loadResearchTools();
+ try{
+  let first=true;
+  while(true){
+   const known=renderedSnapshot.startsWith(key+':')?renderedSnapshot.slice(key.length+1):'';
+   const out=await call(key+(force&&first?'&refresh=1':'')+(known?'&known='+encodeURIComponent(known):''));first=false;
+   if(researchQuery()!==key)return;
+   if(renderedRevision&&out.revision!==renderedRevision){research.textContent='';if(typeof reportRegions!=='undefined')reportRegions.clear();renderedSnapshot='';lastResearchLoaded=null;}
+   renderedRevision=out.revision;
+   if(sourceEditing&&lastResearchLoaded)return;
+   if(out.status==='failed')throw Error(out.error);
+   if(out.status==='ready'||out.status==='partial'){
+    const snapshot=key+':'+(out.token??(out.snapshotAt+':'+out.completedAt));
+    if(renderedSnapshot!==snapshot&&out.value){
+     renderResearchData({...out.value,snapshotStamp:out.snapshotAt,errors:out.errors},key+':'+out.revision);
+     renderedSnapshot=snapshot;
+    }
+    lastResearchLoaded=new Date(out.through);
+    researchStatus.textContent='Số liệu đến '+lastResearchLoaded.toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})+' (giờ Việt Nam).'+(out.status==='partial'?' Đang tải các nhóm còn lại…':out.refreshing||out.waiting?' Đang cập nhật bản mới…':out.error?' Chưa cập nhật được: '+out.error:'');
+    if(out.error){researchStatus.className='error';break;}
+    if(!out.refreshing&&!out.waiting)break;
+   }else researchStatus.textContent=lastResearchLoaded
+    ?'Đang tính theo bộ lọc mới. Các bảng bên dưới vẫn là kết quả trước.'
+    :(researchScope==='summary'?'Đang tính funnel, phân phối và khảo sát.':'Đang tính hành vi chơi chi tiết.');
+   if(Date.now()-started>720000)throw Error('Báo cáo vẫn đang tính nền. Bấm Xem để kiểm tra tiếp, không tạo thêm job trùng.');
+   await new Promise(resolve=>setTimeout(resolve,8000));
+  }
+  researchStatus.append(el('span',' Tự cập nhật mỗi 30 phút. '));const update=el('button','Cập nhật ngay');update.type='button';update.onclick=()=>void loadResearch(true).catch(()=>{});researchStatus.append(el('span',' '),update);
+ }catch(x){researchStatus.className='error';researchStatus.textContent='Chưa tải được báo cáo mới: '+x.message+(lastResearchLoaded?' Đang giữ số liệu đến '+lastResearchLoaded.toLocaleString('vi-VN',{timeZone:'Asia/Ho_Chi_Minh'})+'.':'')+' ';const retry=el('button','Thử tải lại báo cáo mới');retry.type='button';retry.onclick=()=>void loadResearch().catch(()=>{});researchStatus.append(retry);throw x;}
+ finally{researchBusy=false;if(researchQueued){const forceQueued=researchQueuedForce;researchQueued=false;researchQueuedForce=false;queueMicrotask(()=>void loadResearch(forceQueued).catch(()=>{}));}else refreshTimer=setTimeout(()=>{if(document.visibilityState==='visible'&&document.getElementById('k').value)void loadResearch(false,true).catch(()=>{});},1800000);}
+}
+const reportRegions=new Map();
+let reportView='';
+let reportTableState=null,reportTableIndex=0;
+function renderResearchData(j,view='standalone'){
+ if(reportView!==view){
+  const filter=reportRegions.get('filters');
+  reportRegions.clear();research.textContent='';reportView=view;
+  if(filter){research.append(filter.node);reportRegions.set('filters',filter);}
+ }
+ const scroll=window.scrollY;
+ const draw=(name,ready,render)=>{
+  const summary=['filters','overview','retention','sources-before','activation','channels','profiles','sessions','feedback'].includes(name);
+  if(name!=='filters'&&((researchScope==='summary')!==summary))return;
+  let region=reportRegions.get(name);
+  if(!region){
+   const node=el('div');research.append(node);
+   region={node,state:new Map(),loaded:false,stamp:null};reportRegions.set(name,region);
+  }
+  if(!ready){
+   if(j.errors?.[name]&&!region.loaded)region.node.textContent=j.errors[name];
+   else if(!region.loaded&&j.snapshotStamp&&['retention','activation','versus','tower','mastery','engagement','practice','feel','channels','details'].includes(name))region.node.textContent='Đang tải '+({retention:'khảo sát quay lại',activation:'phễu lần đầu',versus:'đấu 1v1 và đua nhóm',tower:'Leo Tháp',mastery:'Nước Rút',engagement:'hành vi',practice:'luyện tập',feel:'combo',channels:'lời mời và chuyển kênh',details:'bảng chi tiết'})[name]+'…';
+   return;
+  }
+  if(region.loaded&&(name==='filters'||region.stamp===j.snapshotStamp))return;
+  reportTableState=region.state;reportTableIndex=0;
+  const content=el('div');
+  try{
+   render(content);region.node.replaceChildren(content);
+   region.stamp=j.snapshotStamp;region.loaded=true;
+  }catch{
+   if(!region.loaded)region.node.textContent='Chưa hiển thị được nhóm này. Bấm Cập nhật ngay để thử lại.';
+  }finally{reportTableState=null;}
+ };
+ draw('filters',true,research=>{
+ const filter=el('form');const from=control(filter,'Đến lần đầu từ','date',periodSince),to=control(filter,'Đọc hành vi tới','date',periodUntil);const after=control(filter,'Từng nguồn: chỉ tính từ mốc distribute','checkbox');after.checked=afterDistribution;filter.append(el('button','Lọc ngày'));filter.onsubmit=async e=>{e.preventDefault();sourceEditing=false;periodSince=from.value;periodUntil=to.value;afterDistribution=after.checked;try{await loadResearch();}catch(x){m.textContent=x.message;}};research.append(filter);
+ });
+ draw('overview',!!j.totals,research=>{
+ research.append(el('h2','Đợt distribute · '+j.version));
+ research.append(el('p','Đếm theo thiết bị/trình duyệt, khách và tài khoản. Nguồn bài là nguồn lần đầu; link chuyển tiếp vẫn giữ nguồn bài gốc. Chỉ tính tracking mới; đã loại '+j.excluded+' thiết bị kiểm thử.'));
+ const p=j.totals;
+ section(research,'Phễu người mới',table(['Tải game','Đã chạm / gõ','Đã nhập số','Bắt đầu ván','Hoàn thành ≥1 ván','Chơi lại sau ván đầu','Quay lại chơi ngày khác','Đủ 7 ngày quan sát','Chơi ≥3 ngày / 7 ngày'],[[p.loaded,p.interacted,p.entered,p.started,p.finished,p.replayed,p.returned,p.mature,p.threeDays]]));
+ research.append(el('p','Cột ≥3 ngày chỉ đọc trên '+p.mature+' thiết bị đã đủ 7 ngày từ ngày chơi đầu, theo giờ Việt Nam. Chưa đủ thời gian không được tính là thất bại. Thời gian là lúc màn hình game đang hiện; thoát đột ngột giữ đến nhịp cuối (~20 giây).'));
+ section(research,'Từng bài đăng / nguồn lần đầu',table(['Mã','Group','Loại','Thông điệp','Điểm đến','Đọc từ mốc (giờ VN)','Yêu cầu tới link','Lượt game tải được','Thiết bị mở link này','Thiết bị mới','Đã chạm / gõ','Đã nhập số','Bắt đầu ván','Hoàn thành','Trả lời A','Quay lại','Đủ 7 ngày','≥3 ngày / 7 ngày'],j.links.map(x=>[x.code,x.community,x.kind,x.message,destinationName(x.destination),afterDistribution?(x.distributed_at==null?'Chưa đặt mốc · toàn bộ':dateVN(x.readFrom).replace('T',' ')):'Toàn bộ khoảng lọc',x.requests,x.loads,x.visitDevices,x.loaded,x.interacted,x.entered,x.started,x.finished,x.answered,x.returned,x.mature,x.threeDays])));
+ research.append(el('p','Tải game chưa chứng minh là người thật. Đã chạm / gõ: có sự kiện tương tác từ trình duyệt; đã nhập số: đã nhập ít nhất một số trong ván đang chơi. Link Nước Rút có thể bắt đầu tự động trước khi nhập. Hai tín hiệu mới chỉ đo từ bản cập nhật này, số 0 ở lịch sử không có nghĩa là chưa tương tác. Không tự kết luận bot từ việc chưa chơi.'));
+ research.append(el('p','Bộ lọc mốc distribute chỉ áp dụng bảng từng nguồn; phễu chung vẫn dùng khoảng ngày ở trên. Thiết bị mới và các bước sau thuộc nhóm đến lần đầu trong khoảng đọc. Link chưa đặt mốc vẫn tính toàn bộ.'));
+ research.append(el('p','Yêu cầu tới link có thể gồm bot xem trước; lượt game tải được xác nhận app đã chạy. Không có lượt xem bài đăng nên chưa có tỷ lệ bấm trên lượt xem.'));
+ section(research,'Khảo sát A',table(['Thiết bị thấy thẻ','Đã bỏ qua ít nhất một lần','Đã trả lời'],[[j.survey.seen,j.survey.skipped,j.survey.submitted]]));
+ research.append(el('p','A: sau ván hoàn thành đầu tiên; lời mời cá heo ngay trên nút chơi lại, sau hiệu ứng kết quả. Tổng cộng tối đa hai lần mời kể cả A cũ, lần sau ở ngày và phiên khác. Góp ý cho phép mở chủ động. B/C chưa được bật tự động.'));
+ const surveyFeedback=j.survey.feedback;
+ if(surveyFeedback){
+   if(surveyFeedback.promptBudgetEras)section(research,'Khảo sát A trước và sau G1–G4',table(['Giai đoạn','Đã thấy','Đã mở','Bỏ qua','Đã gửi'],surveyFeedback.promptBudgetEras.map(r=>[r.era==='footer_row'?'Dòng chân màn hình':'Thẻ cũ',r.seen,r.opened,r.skipped,r.submitted])));
+   section(research,'Khảo sát A mở rộng · '+surveyFeedback.version,table(['Thiết bị thấy lời mời','Thiết bị mở khảo sát (gồm chủ động)','Đã đóng / bỏ qua','Đã gửi ít nhất một câu'],[[surveyFeedback.seen,surveyFeedback.opened,surveyFeedback.skipped,surveyFeedback.submitted]]));
+   research.append(el('p','Mỗi chiều có số câu trả lời riêng. Bỏ trống không tính là điểm thấp; độ khó đọc theo quá dễ / vừa sức / quá khó, không cộng vào điểm hài lòng. Câu trả lời A cũ và tuổi/lý do đã có được giữ nguyên.'));
+   section(research,'Cảm nhận theo từng chế độ',table(['Chế độ','Chiều đánh giá','Số trả lời','Phân bố 5 mức'],surveyFeedback.byMode.filter(x=>x.responses).flatMap(x=>x.dimensions.map(dim=>[modeName(x.mode),dim.name,dim.answered,dim.counts.map(c=>c.label+': '+c.count+(dim.answered?' ('+Math.round(c.count/dim.answered*100)+'%)':'')).join(' · ')]))));
+   section(research,'Ý muốn chơi tiếp và hành vi sau góp ý',table(['Chế độ','Số phản hồi','Muốn / rất muốn chơi tiếp','Đã bắt đầu ván sau khi gửi'],surveyFeedback.byMode.filter(x=>x.responses).map(x=>[modeName(x.mode),x.responses,x.dimensions.find(dim=>dim.key==='replay').counts.slice(3).reduce((n,c)=>n+c.count,0),x.playedAfter])));
+   research.append(el('p','Ý muốn là câu trả lời tự nguyện; chơi sau góp ý là hành vi đã quan sát tới mốc lọc. Người vừa gửi chưa có đủ thời gian theo dõi, không kết luận họ bỏ game. Hai cột có thể có mẫu số khác nhau vì câu hỏi được phép bỏ qua.'));
+   const scale={fun:['Rất chán','Hơi chán','Bình thường','Thú vị','Rất thú vị'],difficulty:['Quá dễ','Hơi dễ','Vừa sức','Hơi khó','Quá khó'],input:['Rất vướng','Hơi vướng','Bình thường','Mượt','Rất mượt'],replay:['Hoàn toàn không muốn','Không muốn lắm','Chưa biết','Muốn','Rất muốn']};
+   const rating=(r,key)=>r[key]==null?'Chưa trả lời':scale[key][r[key]-1];
+   const responseRow=r=>[r.visitor,r.mode?modeName(r.mode):'Màn chính / chưa chơi',r.device==null?'Chưa ghi nhận':r.device==='mobile'?'Điện thoại':'Máy tính',d(r.submitted),rating(r,'fun'),rating(r,'difficulty'),rating(r,'input'),rating(r,'replay'),r.note||'—'];
+   const responseHeaders=['Thiết bị','Chế độ','Thiết bị chơi','Thời điểm','Thú vị','Độ khó','Nhập đáp án','Muốn chơi tiếp','Đổi gì để game cuốn hơn?'];
+   section(research,'Phản hồi A gần nhất (tối đa 200)',table(responseHeaders,surveyFeedback.responses.map(responseRow)));
+   section(research,'Góp ý chủ động thêm (tối đa 200)',table(responseHeaders,(surveyFeedback.additionalResponses||[]).map(responseRow)));
+   research.append(el('p','Trước khi hoàn thành A, thẻ cá heo mở bốn câu đánh giá và câu hỏi mở. Sau khi hoàn thành A, thẻ chỉ xin một lời nhắn góp ý/cải tiến. Các lời nhắn thêm lưu riêng, không ghi đè và không tăng mẫu số thống kê A.'));
+ }
+ });
+ draw('retention',!!j.returnSurvey,research=>{
+ if(j.returnSurvey){
+   const rs=j.returnSurvey;
+   if(rs.promptBudgetEras)section(research,'Khảo sát quay lại trước và sau G1–G4',table(['Giai đoạn','Đã cấp','Đã hiện','Bỏ qua','Đã gửi'],rs.promptBudgetEras.map(r=>[r.era==='prompt_budget'?'Sau G1–G4':'Trước G1–G4',r.claimed,r.seen,r.skipped,r.submitted])));
+   section(research,'Lý do quay lại · khảo sát sau ván',table(['Lượt mời đã cấp','Đã hiện','Bỏ qua','Đã trả lời'],[[rs.claimed,rs.seen,rs.skipped,rs.submitted]]));
+   research.append(el('p','Chỉ hỏi sau ván hoàn thành ở ngày khác ngày đã chơi trước đó (UTC+7). Mỗi người trả lời một lần; tối đa hai lượt mời cách nhau 7 ngày. Lượt mời đã cấp nhưng chưa thấy không tính vào mẫu số đã hiện. Mẫu tự chọn, không suy nguyên nhân chỉ từ tỷ lệ trả lời.'));
+   section(research,'Phân bố lý do quay lại',table(['Lý do chính','Số trả lời','Tỷ lệ trong người trả lời'],rs.reasons.map(r=>[r.label,r.n,rs.submitted?Math.round(r.n/rs.submitted*100)+'%':'—'])));
+   section(research,'A → lần trước → lần quay lại → hành vi sau lời mời',table(['Thiết bị','Động lực A trước lời mời','Ngày quay lại','Mode đầu có nhập số','Mode vừa hoàn thành','Nguồn lần này','Ván trước','Kỷ lục trước / kết quả trước','Hiện / bỏ qua / gửi','Lý do','Lời nhắn','Ván bắt đầu sau lời mời'],rs.responses.map(r=>[r.visitor,labels[r.motive]||r.motive||'Chưa đo',r.return_day,modeName(r.firstReturnMode)||'Chưa đo',modeName(r.mode),JSON.parse(r.source).link||JSON.parse(r.source).source||'trực tiếp',r.prior_play,r.previousResult?JSON.stringify(r.previousResult):'Chưa đo', [r.seen,r.skipped,r.submitted].map(d).join(' / '),rs.reasons.find(v=>v.id===r.reason)?.label||'',r.note||'',r.startsAfter])));
+ }
+ if(j.retentionMotives){
+   const rm=j.retentionMotives,rate=(n,total)=>total?Math.round(100*n/total)+'%':'—';
+   section(research,'Khảo sát A ngày đầu → quay lại thực tế',table(['Chiều','Câu trả lời','Thiết bị','Đủ D1','Quay lại D1','Tỷ lệ D1','Đủ D7','Quay lại D7','Tỷ lệ D7','Đủ 7 ngày','Chơi ≥3 ngày / 7 ngày'],rm.groups.map(r=>[r.dimension==='motive'?'Động lực':r.dimension==='replay'?'Muốn chơi thêm':'Nhập đáp án',r.key==='unanswered'?'Chưa trả lời':r.dimension==='motive'?(labels[r.key]||r.key):(r.dimension==='replay'?['Hoàn toàn không muốn','Không muốn lắm','Chưa biết','Muốn','Rất muốn']:['Rất vướng','Hơi vướng','Bình thường','Mượt','Rất mượt'])[Number(r.key)-1],r.n,r.d1Eligible,r.d1Returned,rate(r.d1Returned,r.d1Eligible),r.d7Eligible,r.d7Returned,rate(r.d7Returned,r.d7Eligible),r.threeDayEligible,r.threeDayReturned])));
+   research.append(el('p','Đơn vị thiết bị. Chỉ dùng câu trả lời A gửi trong ngày chơi đầu, trước kết quả quay lại; trả lời muộn/thiếu là Chưa trả lời. Chơi thật: có nhập số hoặc ván hoàn thành có câu đúng; lịch sử thiếu bằng chứng không tự điền 0. Đợi hết ngày D1/D7 mới đưa vào mẫu số. Chưa gộp thiết bị theo tài khoản trong bảng này; không kết luận quan hệ nhân quả. Thiết bị chưa có khảo sát ngày đầu: '+rm.coverage.noEarlySurvey+'. Chưa có bằng chứng chơi: '+rm.coverage.noPlayEvidence+'.'));
+ }
+ });
+ draw('sources-before',!!j.links,research=>{
+ const prior=j.links.filter(x=>x.beforeDistribution);
+ if(prior.length)section(research,'Truy cập trước mốc distribute (trong khoảng ngày lọc)',table(['Mã','Mốc (giờ VN)','Yêu cầu tới link','Lượt tải game','Thiết bị tải game'],prior.map(x=>[x.code,dateVN(x.distributed_at).replace('T',' '),x.beforeDistribution.requests,x.beforeDistribution.loads,x.beforeDistribution.devices])));
+ });
+ draw('versus',!!j.pairStudy,research=>{
+ renderPairStudy(j.pairStudy,research);
+ if(j.versus){const v=j.versus;const label={control:'A · câu phạt',combat:'B · đấu máu',preview:'Chơi thử chỉ định · ngoài A/B',legacy:'App cũ',unassigned:'Thiếu danh tính',historical:'Trước thí nghiệm'};
+ section(research,'1v1 · cơ chế mới có giữ người chơi hơn?',table(['Nhánh','Thiết bị','Lẫn nhánh','Ván nhập thật','Hoàn thành','Rời','Thiếu kết thúc','Ván/phiên TB','Phút chủ động/phiên TB','Phút chủ động/ngày chơi TB','Thiếu đo phút'],v.groups.map(g=>[label[g.arm],g.devices,g.mixedDevices,g.entered,g.finished,g.quit,g.missingTerminal,g.playsPerSession.mean?.toFixed(2)??'—',g.inputMinutesPerSession.mean?.toFixed(2)??'—',g.inputMinutesPerDeviceDay.mean?.toFixed(2)??'—',g.missingInputTime])));
+ section(research,'1v1 · chơi tiếp và quay lại',table(['Nhánh','Đã xem kết quả','Bấm sẵn sàng','Đủ 30s','Vào ván tiếp ≤30s','Tỷ lệ chơi tiếp','Chưa đủ 30s','Đủ D1','D1 1v1','Tỷ lệ D1','D1 toàn game','Chờ D1','Đủ D7','D7 1v1','Tỷ lệ D7','D7 toàn game','Chờ D7'],v.groups.map(g=>[label[g.arm],g.viewed,g.ready,g.replayEligible,g.replayed,rate(g.replayed,g.replayEligible),g.replayPending,g.d1Eligible,g.d1Returned,rate(g.d1Returned,g.d1Eligible),g.d1Game,g.retentionPendingD1,g.d7Eligible,g.d7Returned,rate(g.d7Returned,g.d7Eligible),g.d7Game,g.retentionPendingD7])));
+ section(research,'1v1 · độ dài và khoảnh khắc chiến đấu',table(['Nhánh','Giây trung vị','Giây P90','Trận >90s','Combo15+','Thoát nguy hiểm','Thắng sau bị dẫn ≥40 máu'],v.groups.map(g=>[label[g.arm],g.durationSeconds.p50?.toFixed(1)??'—',g.durationSeconds.p90?.toFixed(1)??'—',g.over90,g.combo15,g.escaped,g.comeback])));
+ research.append(el('p',v.unit+' '+v.time+' Lọc ván theo thời điểm bắt đầu; loại test theo cờ hiện hành. Số lượt client là của từng người, không phải trận. Chưa tự tuyên bố nhánh thắng.'));
+ section(research,'1v1 · sự thật server sau rollout',table(['Nhánh','Cặp','Trận','Hoàn thành','Rời/hủy','Sát thương đối thủ','Tự mất máu','Máu hồi'],v.server.map(g=>[label[g.arm],g.pairs,g.matches,g.finished,g.quit,g.damage,g.selfDamage,g.healed])));research.append(el('p','Bảng server gồm cả kiểm thử, không áp dụng bộ lọc cohort/thiết bị/nguồn. Mỗi trận một dòng, ghi idempotent. Không dùng làm mẫu số retention.'));
+ }
+ if(j.groupSession?.available){const g=j.groupSession;section(research,'Đua nhóm · ván được server chốt',table(['Buổi có ván','Buổi đã chốt','Ván tính điểm','Buổi chơi ≥2 ván','Ván huỷ','Lượt tham gia','Lượt rời giữa ván','Thời gian ván TB (giây)'],[[g.bouts,g.finalizedBouts??'—',g.rounds,g.replayedBouts,g.cancelled,g.participations,g.left,g.meanRoundMs==null?'—':Math.round(g.meanRoundMs/1000)]]));research.append(el('p','Buổi đã chốt tính theo thời điểm chốt, mỗi buổi một bản ghi. Các chỉ số ván theo thời điểm kết thúc trong khoảng ngày: mỗi ván một bản ghi, không nhân theo số người. Bảng server gồm mọi phòng, kể cả kiểm thử; chưa áp dụng bộ lọc thiết bị, nguồn, tài khoản hoặc mốc distribute. Buổi có nhiều ván ngoài khoảng ngày có thể chỉ được tính một ván trong khoảng này.'));}
+ });
+ draw('tower',!!j.tower,research=>renderTower(j.tower,research));
+ draw('mastery',!!j.sprintMastery,research=>renderSprintMastery(j.sprintMastery,research));
+ draw('activation',!!j.activation,research=>renderActivation(j.activation,research));
+ draw('engagement',!!j.engagement?.options,research=>{
+ renderEngagement(j.engagement,research);
+ if(j.engagement?.group){const g=j.engagement.group;section(research,'Đua nhóm · hành vi trên client',table(['Hành động','Lượt','Thiết bị'],g.actions.map(x=>[({close_vote:'Đồng ý chốt buổi',close_cancel:'Rút đồng ý chốt',finalized:'Nhận kết quả chốt trực tiếp',throne_seen:'Mở vinh danh',throne_impact:'Cú đập vinh danh',throne_skip:'Bỏ qua cinematic',throne_share:'Bấm khoe ngai vàng',throne_share_success:'Share xác nhận hoàn tất',throne_share_opened:'Mở bảng chia sẻ native',throne_share_download:'Tải ảnh',throne_share_cancel:'Hủy chia sẻ',throne_share_failed:'Lỗi chia sẻ'})[x.action]||x.action,x.events,x.devices])));research.append(el('p','Áp dụng cùng cohort, loại thiết bị kiểm thử và bộ lọc engagement. Chỉ đo từ group-session-v1. Mở QR / sao chép / mở bảng share không chứng minh đã gửi hay người nhận đã quét. invite_shared là client xác nhận hoàn tất share; không quy thành lượt mời thành công. Vinh danh group-throne-v1: finalized là client nhận chuyển tiếp chốt buổi; không phải số buổi duy nhất. Share native chỉ ghi mở bảng chia sẻ, không suy thành gửi ảnh thành công.'));}
+ });
+ draw('channels',!!j.channelFlow,research=>{
+   renderChannelFlow(j.channelFlow,research);
+   if(j.promptSuppressions)section(research,'Lời mời bị chặn',table(['Lời mời','Lý do','Số sự kiện'],j.promptSuppressions.map(r=>[r.invite,r.reason,r.events])));
+ });
+ draw('practice',!!(j.practiceDetails||j.engagement?.practice),research=>renderPracticeDetails(j.practiceDetails??j.engagement,research));
+ draw('profiles',!!j.profiles,research=>{
+ section(research,'Profile và lý do đến thử',table(['Nhóm tuổi / động lực','Thiết bị','Trả lời A','Chơi lại','Quay lại chơi','Đủ 7 ngày','≥3 ngày / 7 ngày','Chế độ / thời gian'],j.profiles.map(x=>[x.key.split('|').map(k=>labels[k]||k).join(' / '),x.visitors,x.answered,x.replayed,x.returned,x.mature,x.threeDays,x.modes.filter(r=>r.plays).map(r=>modeName(r.mode)+': '+r.plays+' ván / '+r.seconds+'s').join('; ')])));
+ section(research,'Chế độ chơi và thời gian thực',table(['Chế độ','Ván bắt đầu thật','Giây nhìn màn hình game'],j.totals.modes.map(x=>[modeName(x.mode),x.plays,x.seconds])));
+ });
+ draw('feel',!!j.feel,research=>{
+ if(j.feel){
+   const rows=j.feel.rows;
+   section(research,'Chơi lại nhanh và trung vị theo người chơi',table(['Chế độ','Thiết bị chơi','Ván bắt đầu','Trung vị ván / thiết bị','Ván đã xong','Ván đã rời','Rời rồi chơi lại cùng chế độ ≤30s','Rời đã đủ 30s quan sát','Không chơi lại nhanh'],rows.map(x=>[modeName(x.mode),x.players,x.starts,x.medianPlays??'—',x.finished,x.quits,x.retried,x.quitObserved,x.noQuickRetry])));
+   research.append(el('p','Chơi lại nhanh là hành vi đã thấy, chưa tự kết luận săn kỷ lục hay chán. Không chơi lại trong 30 giây cũng không chứng minh đã bỏ game. Ván thiếu sự kiện kết thúc không bị coi là bỏ. Trung vị đếm theo thiết bị/trình duyệt.'));
+   section(research,'Combo và phản hồi · '+j.feel.version,table(['Chế độ','Ván có đo mới','Có kết thúc để đọc hậu quả','Đạt ×5','×10','×15','×20','×30','Trung vị combo cao nhất (ván kết thúc)','Đứt chuỗi ≥5','Lỗi / bỏ / hết giờ','Trả lời tiếp ≤10s sau lỗi'],rows.map(x=>[modeName(x.mode),x.measured,x.terminal,...x.milestones.map(m=>m.runs),x.maxComboMedian??'—',x.breaks,x.errors,x.answeredAfterError])));
+   research.append(el('p','Mỗi mốc chỉ đếm một lần mỗi ván; không thu số người chơi gõ. Các chỉ số lỗi/đứt/tiếp tục chỉ lấy ván có kết thúc. Trả lời tiếp gồm đúng, sai hoặc bấm bỏ qua; không tính việc tự hết giờ. Dữ liệu trước feel-v2 chưa đo; số 0 với mẫu 0 không có nghĩa là hiệu ứng không hoạt động.'));
+   section(research,'Phiên bản luật trong mẫu đang đọc',table(['Chế độ','Luật','Số ván'],rows.flatMap(x=>x.versions.map(v=>[modeName(x.mode),v.rules,v.runs]))));
+ }
+ });
+ draw('sessions',!!j.lastModes,research=>{
+ section(research,'Chế độ cuối phiên đã rời',table(['Chế độ','Số phiên'],j.lastModes.map(x=>[modeName(x.mode),x.sessions])));
+ research.append(el('p','Phiên đã rời: đóng trang hoặc không có sự kiện ≥30 phút. Đây là dấu dừng chơi, không tự kết luận người chơi chán.'));
+ });
+ draw('details',!!j.visitors,research=>{
+ const list=table(['Thiết bị (bấm để xem)','Tài khoản ID','Nguồn đầu','Nguồn lần vào gần nhất','Chạm / gõ','Nhập số','Bắt đầu','Hoàn thành','Ngày chơi','Chế độ chính','Lần đầu','Lần cuối'],j.visitors.map(x=>[x.visitor,x.users.join(', ')||'khách',x.source.link||x.source.source||'trực tiếp',x.currentSource?.link||x.currentSource?.source||'trực tiếp',x.interacted?'Có':'Chưa ghi nhận',x.entered?'Có':'Chưa ghi nhận',x.starts,x.finishes,x.days,modeName(x.main),d(x.first),d(x.last)]),(row,i)=>{const cell=row.cells[0],v=j.visitors[i].visitor;cell.style.cursor='pointer';cell.onclick=()=>void showTimeline(v);});section(research,'Từng thiết bị: nguồn → ván → khảo sát → quay lại',list);
+ section(research,'Ván chơi khi đã đăng nhập trên từng tài khoản',table(['Tài khoản ID','Thiết bị','Ván bắt đầu','Ván hoàn thành'],j.accounts.map(x=>[x.user,x.devices,x.starts,x.finishes])));
+ const contacts=el('div'),seeContacts=el('button','Xem liên hệ xin feedback');seeContacts.type='button';const contactResult=el('div');
+ seeContacts.onclick=async()=>{seeContacts.disabled=true;try{const out=await call('contacts');contactResult.textContent='';contactResult.append(table(['Tài khoản','Tên','Email tự nguyện','Số điện thoại tự nguyện','Đã cung cấp lúc'],out.contacts.map(x=>[x.username,x.name,x.email||'—',x.phone||'—',d(x.created)])));if(!out.contacts.length)contactResult.append(el('p','Chưa có ai để lại thông tin liên hệ.'));}catch(x){contactResult.textContent=x.message;}finally{seeContacts.disabled=false;}};
+ contacts.append(el('p','Chỉ dùng các liên hệ tự nguyện này để xin feedback về game.'),seeContacts,contactResult);section(research,'Liên hệ xin feedback (riêng tư)',contacts);
+ const recoveryEmailPanel=el('div'),seeRecovery=el('button','Xem email khôi phục');seeRecovery.type='button';const recoveryResult=el('div');
+ seeRecovery.onclick=async()=>{seeRecovery.disabled=true;try{const out=await call('recovery-emails');recoveryResult.textContent='';recoveryResult.append(el('p',out.mailReady?'Dịch vụ gửi email đã có cấu hình.':'Chưa cấu hình dịch vụ gửi email: cần RESEND_API_KEY và ACCOUNT_MAIL_FROM trên Railway.'));recoveryResult.append(table(['Tài khoản','Tên','Email khôi phục','Trạng thái','Đã lưu lúc'],out.accounts.map(x=>[x.username,x.name,x.email||'—',x.email?'Đã lưu':'Chưa bổ sung',x.created?d(x.created):'—'])));}catch(x){recoveryResult.textContent=x.message;}finally{seeRecovery.disabled=false;}};
+ recoveryEmailPanel.append(el('p','Email dùng để lấy lại tài khoản, không tự dùng xin feedback. Không gộp tài khoản trùng email.'),seeRecovery,recoveryResult);section(research,'Email khôi phục (riêng tư)',recoveryEmailPanel);
+
+ section(research,'Đánh dấu đã lưu',table(['ID','Kiểm thử','Ghi chú'],j.flags.map(x=>[x.identity,x.is_test?'Có':'Không',x.note])));
+ });
+ draw('feedback',!!j.feedback,research=>{
+ section(research,'Góp ý gần nhất',table(['Thiết bị','Chế độ','Thời điểm','Góp ý'],j.feedback.map(x=>[x.visitor,modeName(x.mode)||'màn chính',d(x.created),x.message])));
+ });
+ if(!document.getElementById('timeline')){const detail=el('div');detail.id='timeline';research.append(detail);}
+ if(window.scrollY!==scroll)window.scrollTo(0,scroll);
+}
+document.getElementById('report-groups').querySelectorAll('button').forEach(button=>{
+ button.onclick=()=>{
+  const next=button.dataset.scope;if(next===researchScope)return;
+  researchScope=next;sourceEditing=false;research.textContent='';reportRegions.clear();renderedSnapshot='';renderedRevision='';lastResearchLoaded=null;
+  document.getElementById('report-groups').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.scope===researchScope)));
+  document.getElementById('report-group-note').textContent=researchScope==='summary'?'Funnel, nguồn phân phối và khảo sát tải trước. Hành vi chơi chi tiết chỉ được tính khi bạn chọn tải.':'Đang xem hành vi chơi chi tiết: từng chế độ, combo, luyện tập và từng thiết bị. Funnel, phân phối và khảo sát có báo cáo riêng.';
+  if(document.getElementById('k').value)void loadResearch().catch(()=>{});
+ };
+});
+let toolsReady=false,toolsBusy=false;
+async function loadResearchTools(){
+ const panel=document.getElementById('research-tools'),body=document.getElementById('research-tools-body');
+ if(toolsReady||toolsBusy)return;
+ panel.hidden=false;toolsBusy=true;
+ try{
+  const data=await call('research-links');
+  body.textContent='';
+  renderResearchTools(data,body);toolsReady=true;
+ }catch{
+  body.textContent='Chưa tải được danh sách link.';
+  const retry=el('button','Thử tải danh sách link');retry.type='button';retry.onclick=()=>void loadResearchTools();body.append(retry);
+ }finally{toolsBusy=false;}
+}
+function renderResearchTools(j,research){
+ const recovery=el('form');recovery.className='box';
+ recovery.append(el('h2','Giúp người chơi quên mật khẩu'),el('p','Nhập tên đăng nhập sau khi xác nhận đúng người chơi. Link có hạn 30 phút và chỉ dùng một lần. Tạo link mới sẽ thay link cũ; mật khẩu và các phiên hiện tại chưa đổi.'));
+ const resetUser=control(recovery,'Tên đăng nhập');resetUser.setAttribute('aria-label','Tên đăng nhập cần đặt lại');resetUser.autocomplete='off';resetUser.required=true;
+ const resetButton=el('button','Tạo link đặt lại mật khẩu');recovery.append(resetButton);
+ const resetResult=el('div');resetResult.setAttribute('role','status');resetResult.setAttribute('aria-live','polite');recovery.append(resetResult);
+ recovery.onsubmit=async e=>{
+   e.preventDefault();if(resetButton.disabled)return;resetButton.disabled=true;resetResult.textContent='Đang tạo…';
+   try{
+     const out=await call('password-reset',{username:resetUser.value.trim().toLowerCase()});
+     resetResult.textContent='';resetResult.className='link-result';resetResult.append(el('strong','Link cho @'+out.username+' · '+out.name),el('p','Hết hạn: '+d(out.expires)+'. Gửi riêng cho người này. Họ tự đặt mật khẩu mới; kỷ lục giữ nguyên.'));
+     const url=el('input');url.type='text';url.readOnly=true;url.value=out.url;url.setAttribute('aria-label','Link đặt lại mật khẩu');url.onclick=()=>url.select();
+     const copy=el('button','Sao chép link đặt lại');copy.type='button';const copied=el('span');
+     copy.onclick=async()=>{try{await navigator.clipboard.writeText(out.url);copied.textContent=' Đã sao chép!';}catch{url.focus();url.select();copied.textContent=' Nhấn ⌘C hoặc Ctrl+C để sao chép link đã chọn.';}};
+     resetResult.append(url,copy,copied);
+   }catch(x){resetResult.className='error';resetResult.textContent=x.message;}finally{resetButton.disabled=false;}
+ };research.append(recovery);
+
+ const create=el('form');create.className='box';create.append(el('h3','Tạo link riêng cho bài đăng'));
+ const code=control(create,'Mã (vd g01_p01)'),community=control(create,'Tên group'),kind=el('select');[['game','Game'],['math','Toán'],['other','Khác']].forEach(([v,n])=>{const op=el('option',n);op.value=v;kind.append(op)});create.append(kind);
+ const message=control(create,'Thông điệp','text','Giới thiệu chung'),campaign=control(create,'Chiến dịch','text','4-tuan'),post=control(create,'Link bài (có thể để trống)');
+ const linkNoteInput=control(create,'Ghi chú (có thể bổ sung sau)');linkNoteInput.maxLength=2000;post.type='url';post.maxLength=500;
+ const destinationLabel=el('label','Điểm đến '),destination=el('select');destination.setAttribute('aria-label','Điểm đến');
+ [['menu','Màn hình chính'],['sprint','Nước Rút — vào chơi ngay']].forEach(([v,n])=>{const op=el('option',n);op.value=v;destination.append(op);});destinationLabel.append(destination);create.append(destinationLabel);
+ const distributed=control(create,'Bắt đầu distribute (giờ Việt Nam, có thể để trống)','datetime-local');
+ create.append(el('p','Link Nước Rút vào chơi ngay. Bạn có thể để trống link bài đăng và ghi chú rồi bổ sung trong bảng bên dưới.'));
+ const submit=el('button','Tạo link');create.append(submit);
+ const result=el('div');result.setAttribute('role','status');result.setAttribute('aria-live','polite');create.append(result);
+ const sourceWrap=el('div');
+ const linkOf=x=>'https://nham-nhanh.vercel.app/r/'+x.code;
+ const renderSources=()=>{
+   sourceWrap.textContent='';
+   if(!j.links.length){sourceWrap.append(el('p','Chưa có link nào. Điền tên group và bấm Tạo link ở trên.'));return;}
+   const rows=table(['Mã','Link để đăng','Điểm đến','Bài đăng','Ghi chú','Mốc distribute (giờ Việt Nam)'],j.links.map(x=>[x.code,linkOf(x),destinationName(x.destination),'','','']),(row,i)=>{const item=j.links[i],cell=row.cells[1];cell.textContent='';const a=el('a',linkOf(item));a.href=linkOf(item);a.target='_blank';a.rel='noopener';cell.append(a);
+     const postCell=row.cells[3],noteCell=row.cells[4],postInput=el('input'),noteInput=el('textarea'),detailsSave=el('button','Lưu bài đăng & ghi chú'),detailsState=el('span');
+     postInput.type='url';postInput.maxLength=500;postInput.value=item.post_url||'';postInput.placeholder='https://…';postInput.style.width='260px';postInput.setAttribute('aria-label','Link bài đăng '+item.code);
+     noteInput.rows=2;noteInput.maxLength=2000;noteInput.value=item.note||'';noteInput.placeholder='Ghi chú cho link này';noteInput.style.width='220px';noteInput.setAttribute('aria-label','Ghi chú '+item.code);
+     detailsSave.type='button';detailsSave.setAttribute('aria-label','Lưu bài đăng và ghi chú '+item.code);detailsState.setAttribute('role','status');detailsState.setAttribute('aria-live','polite');
+     postInput.oninput=noteInput.oninput=()=>{detailsState.textContent='Chưa lưu';detailsState.className='';};
+     detailsSave.onclick=async()=>{if(detailsSave.disabled)return;detailsSave.disabled=true;postInput.readOnly=noteInput.readOnly=true;detailsState.className='';detailsState.textContent='Đang lưu…';try{const out=await call('link-details',{code:item.code,post_url:postInput.value,note:noteInput.value});item.post_url=out.post_url;item.note=out.note;postInput.value=out.post_url;noteInput.value=out.note;detailsState.textContent='Đã lưu. Bạn có thể sửa tiếp link khác; bấm Xem khi muốn cập nhật báo cáo.';}catch(e){detailsState.className='error';detailsState.textContent=e.message||'Chưa lưu được. Hãy thử lại.';}finally{detailsSave.disabled=false;postInput.readOnly=noteInput.readOnly=false;}};
+     postCell.append(postInput);noteCell.append(noteInput,detailsSave,detailsState);
+     const periodCell=row.cells[5],input=el('input');input.type='datetime-local';input.value=dateVN(item.distributed_at);input.setAttribute('aria-label','Mốc distribute '+item.code);
+     const save=el('button','Lưu mốc');save.type='button';save.setAttribute('aria-label','Lưu mốc '+item.code);const state=el('span');state.setAttribute('role','status');
+     input.oninput=()=>{state.className='';state.textContent='Chưa lưu';};
+     save.onclick=async()=>{if(save.disabled)return;save.disabled=true;input.readOnly=true;state.className='';state.textContent='Đang lưu…';try{const at=readDateVN(input);await call('link-distribution',{code:item.code,distributed_at:at});item.distributed_at=at;input.value=dateVN(at);state.textContent='Đã lưu mốc'+(at===null?' (để trống)':' '+dateVN(at).replace('T',' '))+' (giờ Việt Nam). Bạn có thể sửa tiếp link khác; bấm Xem khi muốn tính lại báo cáo theo mốc mới.';}catch(x){state.className='error';state.textContent=x.message||'Chưa lưu được. Hãy thử lại.';}finally{save.disabled=false;input.readOnly=false;}};
+     periodCell.append(input,save,state);
+   });
+   sourceWrap.append(rows);
+ };
+ code.setAttribute('placeholder','vd g01_p01');community.setAttribute('placeholder','Tên group bạn sẽ đăng bài');
+ code.onblur=()=>{code.value=code.value.trim().toLowerCase();};
+ create.onsubmit=async e=>{
+   e.preventDefault();if(submit.disabled)return;
+   code.value=code.value.trim().toLowerCase();result.textContent='';result.className='';
+   if(!/^[a-z0-9_-]{3,40}$/.test(code.value)){result.className='error';result.textContent='Chưa tạo được: mã cần 3–40 chữ không dấu, số, _ hoặc -, không có khoảng trắng.';code.focus();return;}
+   if(!community.value.trim()){result.className='error';result.textContent='Chưa tạo được: bạn cần điền Tên group.';community.focus();return;}
+   if(!message.value.trim()){result.className='error';result.textContent='Chưa tạo được: bạn cần điền Thông điệp.';message.focus();return;}
+   const input={code:code.value,community:community.value.trim(),kind:kind.value,message:message.value,campaign:campaign.value,post_url:post.value,note:linkNoteInput.value,destination:destination.value,distributed_at:readDateVN(distributed)};
+   submit.disabled=true;submit.textContent='Đang tạo…';result.textContent='Đang tạo link…';
+   try{
+     const out=await call('link',input);
+     result.textContent='';result.className='link-result';result.append(el('strong',out.reused?'Link này đã có sẵn — bạn có thể sao chép bên dưới:':'Đã tạo link thành công — sao chép link này để đăng bài:'));
+     result.append(el('p','Điểm đến: '+destinationName(input.destination)));
+     const url=el('input');url.type='text';url.readOnly=true;url.value=out.url;url.setAttribute('aria-label','Link vừa tạo');url.onclick=()=>url.select();result.append(url);
+     const copy=el('button','Sao chép link');copy.type='button';const copied=el('span');copied.setAttribute('role','status');
+     copy.onclick=async()=>{try{await navigator.clipboard.writeText(out.url);copied.textContent=' Đã sao chép!';}catch{url.focus();url.select();copied.textContent=' Link đã được chọn. Nhấn ⌘C trên Mac hoặc Ctrl+C để sao chép.';}};
+     const open=el('a','Mở link');open.href=out.url;open.target='_blank';open.rel='noopener';result.append(copy,' ',open,copied);
+     if(!j.links.some(x=>x.code===input.code))j.links.unshift(input);renderSources();
+     result.scrollIntoView({block:'nearest'});
+   }catch(x){result.className='error';result.textContent='Chưa tạo được: '+(x.message||'Kiểm tra kết nối và thử lại.');}
+   finally{submit.disabled=false;submit.textContent='Tạo link';}
+ };research.append(create);renderSources();research.append(sourceWrap);
+ const flag=el('form');flag.className='box';const identity=control(flag,'ID thiết bị hoặc tài khoản'),test=control(flag,'Kiểm thử','checkbox'),note=control(flag,'Ghi chú / lần chủ động nhắc quay lại');flag.append(el('button','Lưu đánh dấu'));const status=el('p');flag.append(status);
+ flag.onsubmit=async e=>{e.preventDefault();try{await call('flag',{identity:identity.value.trim(),is_test:test.checked,note:note.value});sourceEditing=false;await loadResearch();}catch(x){status.textContent=x.message;}};const markSelf=el('button','Đánh dấu trình duyệt này là kiểm thử');markSelf.type='button';
+ markSelf.onclick=async()=>{try{const v=localStorage.getItem('visitor:v1');if(!v||!/^[a-f0-9]{32}$/.test(v))throw new Error('Trình duyệt này chưa có mã chơi. Mở game trước hoặc dùng ID thiết bị ở bảng trên.');await call('flag',{identity:v,is_test:true,note:'Trình duyệt quản trị thử game'});sourceEditing=false;await loadResearch();}catch(x){status.textContent=x.message;}};flag.append(markSelf);research.append(flag);
+}
+async function showTimeline(visitor,before){const target=document.getElementById('timeline');if(!before)target.textContent='Đang tải…';try{const j=await call('timeline?visitor='+visitor+(before?'&before='+encodeURIComponent(before):''));if(!before)target.textContent='';target.querySelector('[data-more]')?.remove();section(target,'Dòng thời gian: '+visitor,table(['Thời điểm','Sự kiện','Chế độ','Phiên','Ván','Nguồn','Chi tiết'],j.events.map(x=>[d(x.occurred),en(x.type),modeName(x.mode),x.session.slice(0,8),x.play?.slice(0,8)||'',x.source.link||x.source.source||'',JSON.stringify(x.data)])));if(j.nextCursor){const more=el('button','Tải 500 sự kiện trước');more.dataset.more='1';more.onclick=async()=>{more.disabled=true;try{await showTimeline(visitor,j.nextCursor);}finally{more.disabled=false;}};target.append(more);}if(!before)target.scrollIntoView({behavior:'smooth'});}catch(x){target.append(el('p',x.message));}}
+
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&lastResearchLoaded&&!researchBusy&&document.getElementById('k').value)void loadResearch(false,true).catch(()=>{});});
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();sourceEditing=false;try{await loadResearch(true);}catch{/* Trạng thái và nút thử lại do loadResearch hiển thị. */}});
+</script></html>

@@ -1,0 +1,46 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project work/ipad-practice/orientation-tests/Orientation.xcodeproj -scheme KeyboardOrientation -sdk iphonesimulator -destination "platform=iOS Simulator,id=7F7F492A-AFFE-477D-AAFE-34608094AE15" -derivedDataPath work/ipad-practice/UITestDerived test-without-building CODE_SIGNING_ALLOWED=NO -jobs 2
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator27.1
+
+2026-11-05 18:56:55.160 xcodebuild[52394:2647601] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 18:58:46.042252+0700 KeyboardOrientationTests-Runner[53186:2656673] [Default] Running tests...
+2026-11-05 18:58:46.281465+0700 KeyboardOrientationTests-Runner[53186:2656673] [UIKit App Config] Update the Info.plist: Launch screens will soon be required.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'All tests' started at 2026-11-05 18:59:11.441.
+Test Suite 'KeyboardOrientationTests.xctest' started at 2026-11-05 18:59:11.446.
+Test Suite 'OrientationTests' started at 2026-11-05 18:59:11.447.
+Test Case '-[KeyboardOrientationTests.OrientationTests testDomPracticeRotatesWithoutLosingInput]' started.
+    t =     0.02s Start Test at 2026-11-05 18:59:11.462
+    t =     0.49s Set Up
+    t =     0.50s Setting device orientation to Portrait
+    t =     0.51s     Device orientation changed to Portrait
+    t =     0.56s     Wait for com.apple.springboard to idle
+    t =     0.75s Open com.nhamnhanh.app.ipadpracticeqa
+    t =     0.75s     Launch com.nhamnhanh.app.ipadpracticeqa
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/ipad-practice/orientation-tests/OrientationTests.swift:30: error: -[KeyboardOrientationTests.OrientationTests testDomPracticeRotatesWithoutLosingInput] : Failed to launch com.nhamnhanh.app.ipadpracticeqa: The request to open "com.nhamnhanh.app.ipadpracticeqa" failed. The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks"). (Underlying Error: The operation couldn’t be completed. Application failed preflight checks)
+    t =     1.33s Tear Down
+objc[53186]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x107dcc398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.bseTji/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1088a0310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+Test Case '-[KeyboardOrientationTests.OrientationTests testDomPracticeRotatesWithoutLosingInput]' failed (2.113 seconds).
+Test Case '-[KeyboardOrientationTests.OrientationTests testPracticeRotatesWithoutLosingInput]' started.
+    t =     0.00s Start Test at 2026-11-05 18:59:13.577
+    t =     0.05s Set Up
+    t =     0.06s         Setting device orientation to Portrait
+    t =     0.22s             Wait for com.apple.springboard to idle
+    t =     0.24s         Open com.nhamnhanh.app.ipadpracticeqa
+    t =     0.24s             Launch com.nhamnhanh.app.ipadpracticeqa
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/app-1.0.1-20261104/work/ipad-practice/orientation-tests/OrientationTests.swift:8: error: -[KeyboardOrientationTests.OrientationTests testPracticeRotatesWithoutLosingInput] : Failed to launch com.nhamnhanh.app.ipadpracticeqa: The request to open "com.nhamnhanh.app.ipadpracticeqa" failed. The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks"). (Underlying Error: The operation couldn’t be completed. Application failed preflight checks)
+    t =     0.28s Tear Down
+Test Case '-[KeyboardOrientationTests.OrientationTests testPracticeRotatesWithoutLosingInput]' failed (0.370 seconds).
+Test Suite 'OrientationTests' failed at 2026-11-05 18:59:13.947.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 2.483 (2.501) seconds
+Test Suite 'KeyboardOrientationTests.xctest' failed at 2026-11-05 18:59:13.953.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 2.483 (2.507) seconds
+Test Suite 'All tests' failed at 2026-11-05 18:59:13.954.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 2.483 (2.513) seconds
+2026-11-05 18:59:14.177 xcodebuild[52394:2647601] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 18:59:14.186 xcodebuild[52394:2647601] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-11-05 18:59:14.200 xcodebuild[52394:2647601] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+** BUILD INTERRUPTED **

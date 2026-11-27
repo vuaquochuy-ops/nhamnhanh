@@ -1,0 +1,6 @@
+✓ Một lần chạm/re-entry chỉ nhập một lần; ngón khác và lần chạm mới vẫn nhận ngay
+✓ 11/22/33 nhập đủ, sự kiện câu cũ bị bỏ; câu mới nhận phím ngay
+✓ Đấu nhóm không đợi xác nhận; cập nhật đối thủ/ack cũ không làm mất câu dự đoán; sai chuyển ngay
+✓ Server chấm hết giờ: thao tác của đề dự đoán khác không trừ thêm tim; kết quả cuối theo server
+✓ 1v1 dự đoán ngay, bỏ ack trận khác/trùng, dựng lại đúng khi server từ chối
+✓ Nhật ký Zen chuyển ngay và nhật ký cũ chờ 900 ms đều được xác minh

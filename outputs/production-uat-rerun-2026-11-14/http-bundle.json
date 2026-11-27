@@ -1,0 +1,61 @@
+{
+  "at": "2026-11-14T02:49:57.856187+07:00",
+  "checks": [
+    {
+      "host": "https://nhamnhanh.com",
+      "status": 200,
+      "bundle": "/_expo/static/js/web/index-7505f4bf3cb3c2ff821599b76b306ab6.js",
+      "sha256": "cb413f4e65d64440f65f0e418c546bddf014cf18b49eea4fff1efe72772cba00",
+      "smartBanner": false
+    },
+    {
+      "host": "https://nhamnhanh.com",
+      "route": "/vs/123456",
+      "status": 200,
+      "userAgent": "Mozilla/5.0",
+      "og": "https://nhamnhanh.com/vs/123456?utm_source=friend&utm_medium=versus_invite"
+    },
+    {
+      "host": "https://nhamnhanh.com",
+      "route": "/vs/123456?fbclid=uat",
+      "status": 200,
+      "userAgent": "facebookexternalhit/1.1",
+      "og": "https://nhamnhanh.com/vs/123456?utm_source=friend&utm_medium=versus_invite"
+    },
+    {
+      "host": "https://nhamnhanh.com",
+      "route": "/?vs=123456&utm_source=friend&utm_medium=versus_invite",
+      "status": 200,
+      "userAgent": "facebookexternalhit/1.1",
+      "og": "https://nhamnhanh.com/vs/123456?utm_source=friend&utm_medium=versus_invite"
+    },
+    {
+      "host": "https://nham-nhanh.vercel.app",
+      "status": 200,
+      "bundle": "/_expo/static/js/web/index-7505f4bf3cb3c2ff821599b76b306ab6.js",
+      "sha256": "cb413f4e65d64440f65f0e418c546bddf014cf18b49eea4fff1efe72772cba00",
+      "smartBanner": false
+    },
+    {
+      "host": "https://nham-nhanh.vercel.app",
+      "route": "/vs/123456",
+      "status": 200,
+      "userAgent": "Mozilla/5.0",
+      "og": "https://nham-nhanh.vercel.app/vs/123456?utm_source=friend&utm_medium=versus_invite"
+    },
+    {
+      "host": "https://nham-nhanh.vercel.app",
+      "route": "/vs/123456?fbclid=uat",
+      "status": 200,
+      "userAgent": "facebookexternalhit/1.1",
+      "og": "https://nham-nhanh.vercel.app/vs/123456?utm_source=friend&utm_medium=versus_invite"
+    },
+    {
+      "host": "https://nham-nhanh.vercel.app",
+      "route": "/?vs=123456&utm_source=friend&utm_medium=versus_invite",
+      "status": 200,
+      "userAgent": "facebookexternalhit/1.1",
+      "og": "https://nham-nhanh.vercel.app/vs/123456?utm_source=friend&utm_medium=versus_invite"
+    }
+  ]
+}

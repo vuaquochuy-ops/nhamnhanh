@@ -1,0 +1,27 @@
+// Executes exact public production audio modules in isolated Web Audio fixtures.
+// No browser/profile/player data, production writes, or app source changes.
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const dir=__dirname,bundle=fs.readFileSync(path.join(dir,'production-bundle.js'),'utf8'),defs=new Map();
+for(const line of bundle.split('\n')){const m=line.match(/},(\d+),\[[^\n]*?\]\);$/);if(m)defs.set(+m[1],line);}
+const flush=async()=>{for(let i=0;i<8;i++)await new Promise(r=>setImmediate(r));};
+function fixture({initial='suspended',fail=''}={}){
+ const events=new Map(),requests=[],starts=[],resumes=[],contexts=[],settings=new Map();
+ class Node{constructor(){this.gain={value:1,setTargetAtTime(){}};for(const k of ['threshold','knee','ratio','attack','release','playbackRate'])this[k]={value:0};}connect(n){return n;}disconnect(){}start(at){starts.push({buffer:this.buffer,loop:!!this.loop,at});}stop(){}}
+ class AC{constructor(){this.state=initial;this.destination={};this.currentTime=0;this.listeners=new Map();contexts.push(this);}createGain(){return new Node();}createDynamicsCompressor(){return new Node();}createBufferSource(){return new Node();}decodeAudioData(data,ok){ok({uri:data});}resume(){resumes.push(this.state);this.state='running';return Promise.resolve();}addEventListener(n,f){this.listeners.set(n,f);}}
+ const loaded=new Map([[121,{}],[332,{}],[338,{Asset:{fromModule:m=>({uri:m})}}],[321,{getItem:async k=>settings.get(k)??null,setItem:async(k,v)=>settings.set(k,v)}],[359,{comboFeel:()=>({stage:0,power:0,progress:0})}],[360,{isOff:()=>false}]]);
+ let env;
+ function req(id){if(loaded.has(id))return loaded.get(id);const mod={exports:{}};loaded.set(id,mod.exports);env.__d=(fn,id,deps)=>fn({},req,null,null,mod,mod.exports,deps);assert(defs.has(id),'Module '+id);vm.runInContext(defs.get(id),env);loaded.set(id,mod.exports);return mod.exports;}
+ env=vm.createContext({window:{AudioContext:AC},document:{hidden:false,addEventListener:(n,fn)=>{if(!events.has(n))events.set(n,[]);events.get(n).push(fn);}},fetch:async uri=>{requests.push(uri);if(uri.includes(fail)&&fail)throw Error('synthetic one-file failure');return {arrayBuffer:async()=>uri};},console,setTimeout,clearTimeout,Date,Map,Promise});
+ const sounds=req(331),music=req(403);
+ return {sounds,music,starts,requests,resumes,contexts,gesture:async()=>{for(const fn of events.get('pointerdown')??[])fn();await flush();}};
+}
+(async()=>{
+ const results=[];
+ let f=fixture();await f.sounds.initSounds();await f.music.initMusic();f.music.setMusicScene('game');f.sounds.play('count');assert.equal(f.starts.length,0);await f.gesture();f.sounds.play('count');assert.equal(f.starts.filter(x=>x.loop).length,4);assert.equal(f.starts.filter(x=>!x.loop).length,1);results.push({case:'cold-load-before-first-gesture',result:'countdown SFX discarded; first gesture starts four music layers and permits subsequent SFX'});
+ f=fixture({fail:'/key.'});await f.sounds.initSounds();await f.gesture();f.sounds.play('key');f.sounds.play('count');assert.equal(f.starts.length,1);await f.sounds.initSounds();await f.sounds.setSoundOn(false);await f.sounds.setSoundOn(true);await f.gesture();f.sounds.play('key');assert.equal(f.starts.length,1);assert.equal(f.requests.filter(x=>x.includes('/key.')).length,1);results.push({case:'one-key-file-failure',result:'count works; key remains absent after re-init, mute/unmute and further gestures; only one fetch attempt'});
+ f=fixture({fail:'/music-b.'});await f.sounds.initSounds();await f.music.initMusic();f.music.setMusicScene('game');await f.gesture();assert.equal(f.starts.length,0);await f.gesture();await f.music.setMusicOn(false);await f.music.setMusicOn(true);await flush();assert.equal(f.starts.length,0);assert.equal(f.requests.filter(x=>x.includes('/music-b.')).length,1);results.push({case:'one-music-layer-failure',result:'all music absent; no retry after subsequent gestures or mute/unmute; only one attempt for failing layer'});
+ f=fixture();await f.sounds.initSounds();await f.music.initMusic();f.music.setMusicScene('game');await f.gesture();const c=f.contexts[0],n=f.starts.length;c.state='interrupted';for(const fn of c.listeners.values())fn();c.onstatechange?.();f.sounds.play('count');await flush();assert.equal(f.starts.length,n);assert.equal(c.state,'interrupted');assert(f.sounds.isSoundOn()&&f.music.isMusicOn());await f.gesture();f.sounds.play('count');assert.equal(f.starts.length,n+1);results.push({case:'external-interruption-with-page-visible',result:'all output stops while settings remain ON; no automatic statechange recovery; next pointer gesture DOES recover context'});
+ f=fixture({initial:'running'});await f.sounds.initSounds();await f.music.initMusic();f.music.setMusicScene('game');f.sounds.play('count');await flush();assert.equal(f.starts.filter(x=>x.loop).length,0);assert.equal(f.starts.filter(x=>!x.loop).length,1);await f.gesture();assert.equal(f.starts.filter(x=>x.loop).length,4);results.push({case:'context-already-running-without-page-gesture',result:'SFX work but no music until another page gesture; actual playback state not recognized during initialization'});
+ fs.writeFileSync(path.join(dir,'reproduction-results.json'),JSON.stringify({basis:'Exact deployed modules 331/403 from index-117d7711bbc31d72ef62b7edbe94b8a8.js',scope:'VM fixtures, NOT real-device audio measurement',results},null,2));
+ console.log(JSON.stringify(results,null,2));
+})().catch(e=>{console.error(e);process.exitCode=1;});

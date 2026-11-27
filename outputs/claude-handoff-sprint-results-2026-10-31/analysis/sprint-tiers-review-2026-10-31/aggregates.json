@@ -1,0 +1,3006 @@
+{
+  "snapshotAtVN": "2026-10-31T14:13:59.897000+07:00",
+  "lastReceivedAtVN": "2026-10-31T14:13:55.856000+07:00",
+  "v3_rolloutVN": "2026-10-16T01:50:00.233000+07:00",
+  "server": [
+    {
+      "tier": 1,
+      "owners_started": 3577,
+      "owners_finished": 2513,
+      "activated": 15594,
+      "finished": 7823,
+      "uncompleted_ticket": 7771,
+      "reserved": 1150,
+      "passed": 1312,
+      "pass_per_finish": {
+        "n": 1312,
+        "den": 7823,
+        "pct": 16.77
+      },
+      "finish_per_ticket": {
+        "n": 7823,
+        "den": 15594,
+        "pct": 50.17
+      },
+      "duration_seconds": {
+        "n": 7823,
+        "median": 56.803,
+        "p90": 83.585,
+        "mean": 61.462
+      },
+      "owners_promoted": 380,
+      "promoted_per_started": {
+        "n": 380,
+        "den": 3577,
+        "pct": 10.62
+      },
+      "mature7_promoted": {
+        "n": 139,
+        "den": 802,
+        "pct": 17.33
+      },
+      "attempts_to_promote": {
+        "n": 380,
+        "median": 3.0,
+        "p90": 16.0,
+        "mean": 7.403
+      },
+      "hours_to_promote": {
+        "n": 380,
+        "median": 0.078,
+        "p90": 22.376,
+        "mean": 11.316
+      },
+      "next_started": 335,
+      "last7_owners": 2830,
+      "last7_attempts": 11938,
+      "improvement_first_to_best_later_3plus_seconds": {
+        "n": 873,
+        "median": 11.745,
+        "p90": 34.137,
+        "mean": 15.566
+      },
+      "owner_attempts": {
+        "n": 3577,
+        "median": 2.0,
+        "p90": 9.0,
+        "mean": 4.36
+      }
+    },
+    {
+      "tier": 2,
+      "owners_started": 335,
+      "owners_finished": 310,
+      "activated": 2283,
+      "finished": 1277,
+      "uncompleted_ticket": 1006,
+      "reserved": 150,
+      "passed": 440,
+      "pass_per_finish": {
+        "n": 440,
+        "den": 1277,
+        "pct": 34.46
+      },
+      "finish_per_ticket": {
+        "n": 1277,
+        "den": 2283,
+        "pct": 55.94
+      },
+      "duration_seconds": {
+        "n": 1277,
+        "median": 53.212,
+        "p90": 73.576,
+        "mean": 56.312
+      },
+      "owners_promoted": 150,
+      "promoted_per_started": {
+        "n": 150,
+        "den": 335,
+        "pct": 44.78
+      },
+      "mature7_promoted": {
+        "n": 66,
+        "den": 124,
+        "pct": 53.23
+      },
+      "attempts_to_promote": {
+        "n": 150,
+        "median": 3.0,
+        "p90": 14.0,
+        "mean": 6.78
+      },
+      "hours_to_promote": {
+        "n": 150,
+        "median": 0.075,
+        "p90": 30.926,
+        "mean": 9.145
+      },
+      "next_started": 140,
+      "last7_owners": 223,
+      "last7_attempts": 1355,
+      "improvement_first_to_best_later_3plus_seconds": {
+        "n": 155,
+        "median": 13.277,
+        "p90": 40.594,
+        "mean": 16.725
+      },
+      "owner_attempts": {
+        "n": 335,
+        "median": 3.0,
+        "p90": 14.6,
+        "mean": 6.815
+      }
+    },
+    {
+      "tier": 3,
+      "owners_started": 140,
+      "owners_finished": 132,
+      "activated": 1466,
+      "finished": 787,
+      "uncompleted_ticket": 679,
+      "reserved": 68,
+      "passed": 243,
+      "pass_per_finish": {
+        "n": 243,
+        "den": 787,
+        "pct": 30.88
+      },
+      "finish_per_ticket": {
+        "n": 787,
+        "den": 1466,
+        "pct": 53.68
+      },
+      "duration_seconds": {
+        "n": 787,
+        "median": 58.153,
+        "p90": 80.263,
+        "mean": 61.659
+      },
+      "owners_promoted": 81,
+      "promoted_per_started": {
+        "n": 81,
+        "den": 140,
+        "pct": 57.86
+      },
+      "mature7_promoted": {
+        "n": 32,
+        "den": 55,
+        "pct": 58.18
+      },
+      "attempts_to_promote": {
+        "n": 81,
+        "median": 5.0,
+        "p90": 17.0,
+        "mean": 8.086
+      },
+      "hours_to_promote": {
+        "n": 81,
+        "median": 0.085,
+        "p90": 21.83,
+        "mean": 11.902
+      },
+      "next_started": 77,
+      "last7_owners": 91,
+      "last7_attempts": 658,
+      "improvement_first_to_best_later_3plus_seconds": {
+        "n": 82,
+        "median": 11.936,
+        "p90": 32.438,
+        "mean": 15.141
+      },
+      "owner_attempts": {
+        "n": 140,
+        "median": 5.0,
+        "p90": 21.3,
+        "mean": 10.471
+      }
+    },
+    {
+      "tier": 4,
+      "owners_started": 77,
+      "owners_finished": 67,
+      "activated": 1392,
+      "finished": 530,
+      "uncompleted_ticket": 862,
+      "reserved": 75,
+      "passed": 90,
+      "pass_per_finish": {
+        "n": 90,
+        "den": 530,
+        "pct": 16.98
+      },
+      "finish_per_ticket": {
+        "n": 530,
+        "den": 1392,
+        "pct": 38.07
+      },
+      "duration_seconds": {
+        "n": 530,
+        "median": 69.966,
+        "p90": 98.157,
+        "mean": 73.883
+      },
+      "owners_promoted": 24,
+      "promoted_per_started": {
+        "n": 24,
+        "den": 77,
+        "pct": 31.17
+      },
+      "mature7_promoted": {
+        "n": 10,
+        "den": 32,
+        "pct": 31.25
+      },
+      "attempts_to_promote": {
+        "n": 24,
+        "median": 6.5,
+        "p90": 56.1,
+        "mean": 21.667
+      },
+      "hours_to_promote": {
+        "n": 24,
+        "median": 0.099,
+        "p90": 47.892,
+        "mean": 15.045
+      },
+      "next_started": 23,
+      "last7_owners": 54,
+      "last7_attempts": 684,
+      "improvement_first_to_best_later_3plus_seconds": {
+        "n": 45,
+        "median": 22.592,
+        "p90": 59.579,
+        "mean": 31.669
+      },
+      "owner_attempts": {
+        "n": 77,
+        "median": 8.0,
+        "p90": 41.8,
+        "mean": 18.078
+      }
+    },
+    {
+      "tier": 5,
+      "owners_started": 23,
+      "owners_finished": 21,
+      "activated": 752,
+      "finished": 227,
+      "uncompleted_ticket": 525,
+      "reserved": 71,
+      "passed": 65,
+      "pass_per_finish": {
+        "n": 65,
+        "den": 227,
+        "pct": 28.63
+      },
+      "finish_per_ticket": {
+        "n": 227,
+        "den": 752,
+        "pct": 30.19
+      },
+      "duration_seconds": {
+        "n": 227,
+        "median": 70.302,
+        "p90": 104.209,
+        "mean": 72.181
+      },
+      "owners_promoted": 12,
+      "promoted_per_started": {
+        "n": 12,
+        "den": 23,
+        "pct": 52.17
+      },
+      "mature7_promoted": {
+        "n": 5,
+        "den": 10,
+        "pct": 50.0
+      },
+      "attempts_to_promote": {
+        "n": 12,
+        "median": 5.5,
+        "p90": 18.6,
+        "mean": 8.25
+      },
+      "hours_to_promote": {
+        "n": 12,
+        "median": 0.088,
+        "p90": 7.401,
+        "mean": 1.992
+      },
+      "next_started": 0,
+      "last7_owners": 16,
+      "last7_attempts": 343,
+      "improvement_first_to_best_later_3plus_seconds": {
+        "n": 16,
+        "median": 23.644,
+        "p90": 44.662,
+        "mean": 26.699
+      },
+      "owner_attempts": {
+        "n": 23,
+        "median": 8.0,
+        "p90": 51.8,
+        "mean": 32.696
+      }
+    }
+  ],
+  "client": [
+    {
+      "tier": 1,
+      "devices_started": 3763,
+      "devices_input": 3263,
+      "starts": 16384,
+      "input_plays": 14805,
+      "finished": 8251,
+      "quit": 5437,
+      "restart": 3972,
+      "unresolved": 2696,
+      "no_input": 1579,
+      "finish_per_input": {
+        "n": 8251,
+        "den": 14805,
+        "pct": 55.73
+      },
+      "quit_reasons": {
+        "restart": 3972,
+        "navigation": 1425,
+        "question_pool_exhausted": 34,
+        "background": 6
+      },
+      "quick_replay30": {
+        "n": 4441,
+        "den": 8251,
+        "pct": 53.82
+      },
+      "retention_from_first_tier_input": {
+        "d1_sprint": {
+          "n": 217,
+          "den": 3079,
+          "pct": 7.05
+        },
+        "d1_game": {
+          "n": 304,
+          "den": 3079,
+          "pct": 9.87
+        },
+        "d7_sprint": {
+          "n": 20,
+          "den": 744,
+          "pct": 2.69
+        },
+        "d7_game": {
+          "n": 41,
+          "den": 744,
+          "pct": 5.51
+        }
+      },
+      "active_seconds": {
+        "n": 16384,
+        "median": 40.772,
+        "p90": 68.13,
+        "mean": 39.257
+      }
+    },
+    {
+      "tier": 2,
+      "devices_started": 341,
+      "devices_input": 340,
+      "starts": 2425,
+      "input_plays": 2344,
+      "finished": 1380,
+      "quit": 908,
+      "restart": 677,
+      "unresolved": 137,
+      "no_input": 81,
+      "finish_per_input": {
+        "n": 1380,
+        "den": 2344,
+        "pct": 58.87
+      },
+      "quit_reasons": {
+        "navigation": 228,
+        "restart": 677,
+        "question_pool_exhausted": 2,
+        "background": 1
+      },
+      "quick_replay30": {
+        "n": 873,
+        "den": 1380,
+        "pct": 63.26
+      },
+      "retention_from_first_tier_input": {
+        "d1_sprint": {
+          "n": 72,
+          "den": 316,
+          "pct": 22.78
+        },
+        "d1_game": {
+          "n": 91,
+          "den": 316,
+          "pct": 28.8
+        },
+        "d7_sprint": {
+          "n": 11,
+          "den": 127,
+          "pct": 8.66
+        },
+        "d7_game": {
+          "n": 22,
+          "den": 127,
+          "pct": 17.32
+        }
+      },
+      "active_seconds": {
+        "n": 2425,
+        "median": 43.273,
+        "p90": 62.509,
+        "mean": 39.32
+      }
+    },
+    {
+      "tier": 3,
+      "devices_started": 143,
+      "devices_input": 140,
+      "starts": 1529,
+      "input_plays": 1474,
+      "finished": 821,
+      "quit": 612,
+      "restart": 478,
+      "unresolved": 96,
+      "no_input": 55,
+      "finish_per_input": {
+        "n": 821,
+        "den": 1474,
+        "pct": 55.7
+      },
+      "quit_reasons": {
+        "restart": 478,
+        "navigation": 134
+      },
+      "quick_replay30": {
+        "n": 572,
+        "den": 821,
+        "pct": 69.67
+      },
+      "retention_from_first_tier_input": {
+        "d1_sprint": {
+          "n": 46,
+          "den": 129,
+          "pct": 35.66
+        },
+        "d1_game": {
+          "n": 50,
+          "den": 129,
+          "pct": 38.76
+        },
+        "d7_sprint": {
+          "n": 7,
+          "den": 55,
+          "pct": 12.73
+        },
+        "d7_game": {
+          "n": 14,
+          "den": 55,
+          "pct": 25.45
+        }
+      },
+      "active_seconds": {
+        "n": 1529,
+        "median": 47.423,
+        "p90": 68.589,
+        "mean": 42.769
+      }
+    },
+    {
+      "tier": 4,
+      "devices_started": 80,
+      "devices_input": 79,
+      "starts": 1440,
+      "input_plays": 1384,
+      "finished": 541,
+      "quit": 737,
+      "restart": 560,
+      "unresolved": 162,
+      "no_input": 56,
+      "finish_per_input": {
+        "n": 541,
+        "den": 1384,
+        "pct": 39.09
+      },
+      "quit_reasons": {
+        "restart": 560,
+        "navigation": 177
+      },
+      "quick_replay30": {
+        "n": 394,
+        "den": 541,
+        "pct": 72.83
+      },
+      "retention_from_first_tier_input": {
+        "d1_sprint": {
+          "n": 23,
+          "den": 74,
+          "pct": 31.08
+        },
+        "d1_game": {
+          "n": 30,
+          "den": 74,
+          "pct": 40.54
+        },
+        "d7_sprint": {
+          "n": 4,
+          "den": 33,
+          "pct": 12.12
+        },
+        "d7_game": {
+          "n": 12,
+          "den": 33,
+          "pct": 36.36
+        }
+      },
+      "active_seconds": {
+        "n": 1440,
+        "median": 44.343,
+        "p90": 78.737,
+        "mean": 43.97
+      }
+    },
+    {
+      "tier": 5,
+      "devices_started": 27,
+      "devices_input": 27,
+      "starts": 794,
+      "input_plays": 757,
+      "finished": 242,
+      "quit": 518,
+      "restart": 448,
+      "unresolved": 34,
+      "no_input": 37,
+      "finish_per_input": {
+        "n": 242,
+        "den": 757,
+        "pct": 31.97
+      },
+      "quit_reasons": {
+        "restart": 448,
+        "navigation": 70
+      },
+      "quick_replay30": {
+        "n": 178,
+        "den": 242,
+        "pct": 73.55
+      },
+      "retention_from_first_tier_input": {
+        "d1_sprint": {
+          "n": 10,
+          "den": 27,
+          "pct": 37.04
+        },
+        "d1_game": {
+          "n": 14,
+          "den": 27,
+          "pct": 51.85
+        },
+        "d7_sprint": {
+          "n": 3,
+          "den": 14,
+          "pct": 21.43
+        },
+        "d7_game": {
+          "n": 6,
+          "den": 14,
+          "pct": 42.86
+        }
+      },
+      "active_seconds": {
+        "n": 794,
+        "median": 31.377,
+        "p90": 82.903,
+        "mean": 41.014
+      }
+    }
+  ],
+  "post_promotion": [
+    {
+      "tier": 1,
+      "owners": 380,
+      "mapped_devices": 380,
+      "tried_next": 334,
+      "any_server_sprint_after": 338,
+      "calendar_d1_sprint": {
+        "n": 77,
+        "den": 353,
+        "pct": 21.81
+      },
+      "calendar_d1_game": {
+        "n": 97,
+        "den": 353,
+        "pct": 27.48
+      },
+      "seven_day_eligible": 137,
+      "sprint_after_within7": {
+        "n": 126,
+        "den": 137,
+        "pct": 91.97
+      }
+    },
+    {
+      "tier": 2,
+      "owners": 150,
+      "mapped_devices": 150,
+      "tried_next": 140,
+      "any_server_sprint_after": 140,
+      "calendar_d1_sprint": {
+        "n": 50,
+        "den": 139,
+        "pct": 35.97
+      },
+      "calendar_d1_game": {
+        "n": 56,
+        "den": 139,
+        "pct": 40.29
+      },
+      "seven_day_eligible": 65,
+      "sprint_after_within7": {
+        "n": 57,
+        "den": 65,
+        "pct": 87.69
+      }
+    },
+    {
+      "tier": 3,
+      "owners": 81,
+      "mapped_devices": 81,
+      "tried_next": 77,
+      "any_server_sprint_after": 77,
+      "calendar_d1_sprint": {
+        "n": 23,
+        "den": 76,
+        "pct": 30.26
+      },
+      "calendar_d1_game": {
+        "n": 28,
+        "den": 76,
+        "pct": 36.84
+      },
+      "seven_day_eligible": 31,
+      "sprint_after_within7": {
+        "n": 31,
+        "den": 31,
+        "pct": 100.0
+      }
+    },
+    {
+      "tier": 4,
+      "owners": 24,
+      "mapped_devices": 24,
+      "tried_next": 23,
+      "any_server_sprint_after": 23,
+      "calendar_d1_sprint": {
+        "n": 10,
+        "den": 24,
+        "pct": 41.67
+      },
+      "calendar_d1_game": {
+        "n": 12,
+        "den": 24,
+        "pct": 50.0
+      },
+      "seven_day_eligible": 10,
+      "sprint_after_within7": {
+        "n": 10,
+        "den": 10,
+        "pct": 100.0
+      }
+    },
+    {
+      "tier": 5,
+      "owners": 12,
+      "mapped_devices": 12,
+      "tried_next": 0,
+      "any_server_sprint_after": 10,
+      "calendar_d1_sprint": {
+        "n": 4,
+        "den": 12,
+        "pct": 33.33
+      },
+      "calendar_d1_game": {
+        "n": 7,
+        "den": 12,
+        "pct": 58.33
+      },
+      "seven_day_eligible": 5,
+      "sprint_after_within7": {
+        "n": 5,
+        "den": 5,
+        "pct": 100.0
+      }
+    }
+  ],
+  "cohorts": [
+    {
+      "label": "before_v3",
+      "devices": 2238,
+      "new_to_game_same_day": 2202,
+      "d1_sprint": {
+        "n": 129,
+        "den": 2020,
+        "pct": 6.39
+      },
+      "d1_game": {
+        "n": 197,
+        "den": 2020,
+        "pct": 9.75
+      },
+      "d7_sprint": {
+        "n": 0,
+        "den": 0,
+        "pct": null
+      },
+      "d7_game": {
+        "n": 0,
+        "den": 0,
+        "pct": null
+      }
+    },
+    {
+      "label": "v3_first7days",
+      "devices": 498,
+      "new_to_game_same_day": 446,
+      "d1_sprint": {
+        "n": 51,
+        "den": 498,
+        "pct": 10.24
+      },
+      "d1_game": {
+        "n": 70,
+        "den": 498,
+        "pct": 14.06
+      },
+      "d7_sprint": {
+        "n": 10,
+        "den": 498,
+        "pct": 2.01
+      },
+      "d7_game": {
+        "n": 15,
+        "den": 498,
+        "pct": 3.01
+      }
+    },
+    {
+      "label": "v3_after_first7",
+      "devices": 2537,
+      "new_to_game_same_day": 2459,
+      "d1_sprint": {
+        "n": 121,
+        "den": 2358,
+        "pct": 5.13
+      },
+      "d1_game": {
+        "n": 172,
+        "den": 2358,
+        "pct": 7.29
+      },
+      "d7_sprint": {
+        "n": 0,
+        "den": 30,
+        "pct": 0.0
+      },
+      "d7_game": {
+        "n": 1,
+        "den": 30,
+        "pct": 3.33
+      }
+    },
+    {
+      "label": "all_v3",
+      "devices": 3035,
+      "new_to_game_same_day": 2905,
+      "d1_sprint": {
+        "n": 172,
+        "den": 2856,
+        "pct": 6.02
+      },
+      "d1_game": {
+        "n": 242,
+        "den": 2856,
+        "pct": 8.47
+      },
+      "d7_sprint": {
+        "n": 10,
+        "den": 528,
+        "pct": 1.89
+      },
+      "d7_game": {
+        "n": 16,
+        "den": 528,
+        "pct": 3.03
+      }
+    }
+  ],
+  "quality": {
+    "flags_rows": 0,
+    "excluded_devices": 0,
+    "v3_client_starts": 22572,
+    "v3_client_input": 20764,
+    "orphan_client_plays": 0,
+    "tickets_in_client": 21501,
+    "reused_tickets": 31,
+    "plays_reusing_tickets": 68,
+    "false_completion_if_ticket_join": 20,
+    "client_apps": {
+      "unknown": 4920,
+      "2026-10-14-engagement-layout": 394,
+      "2026-10-14-mobile-combo": 126,
+      "2026-10-14-gold-chime": 318,
+      "2026-10-14-color-tiers": 1155,
+      "2026-10-14-versus-results": 1683,
+      "2026-10-15-activation": 84,
+      "2026-10-15-manual-recovery": 51,
+      "2026-10-15-dual-recovery": 154,
+      "2026-10-15-keyboard-discovery": 728,
+      "2026-10-15-return-survey": 52,
+      "2026-10-16-sprint-mastery": 10,
+      "2026-10-16-solo-restart": 2,
+      "2026-10-16-mastery-v2": 6,
+      "2026-10-16-mastery-v3": 18,
+      "2026-10-16-unique-questions": 35,
+      "2026-10-16-mastery-measure": 473,
+      "2026-10-16-release-hardening": 515,
+      "2026-10-16-group-session": 485,
+      "2026-10-16-versus-combat": 172,
+      "2026-10-16-versus-feedback": 32,
+      "2026-10-16-versus-pairs": 28,
+      "2026-10-16-shared-question-size": 63,
+      "2026-10-16-group-throne": 208,
+      "2026-10-17-sprint-direct-entry": 1778,
+      "2026-10-19-tower-contract": 41,
+      "2026-10-19-tower-measure-v2": 721,
+      "2026-10-20-practice-v1": 83,
+      "2026-10-20-practice-measure-v1": 5247,
+      "2026-10-27-library-measure-v1": 12731
+    }
+  },
+  "skills": [
+    {
+      "tier": 1,
+      "skill": "M1",
+      "devices": 3229,
+      "n": 23339,
+      "outcomes": {
+        "correct": 19310,
+        "wrong": 3260,
+        "skip": 769
+      },
+      "error_pct": 17.26,
+      "correct_ms": {
+        "n": 19310,
+        "median": 1138.0,
+        "p90": 2228.1,
+        "mean": 1838.449
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "C1",
+      "devices": 3236,
+      "n": 23497,
+      "outcomes": {
+        "correct": 19351,
+        "wrong": 3382,
+        "skip": 764
+      },
+      "error_pct": 17.64,
+      "correct_ms": {
+        "n": 19351,
+        "median": 1165.0,
+        "p90": 2256.0,
+        "mean": 1471.939
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "D1",
+      "devices": 2487,
+      "n": 9749,
+      "outcomes": {
+        "correct": 8624,
+        "wrong": 1108,
+        "skip": 17
+      },
+      "error_pct": 11.54,
+      "correct_ms": {
+        "n": 8624,
+        "median": 1204.0,
+        "p90": 2187.7,
+        "mean": 1463.42
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "M2",
+      "devices": 3129,
+      "n": 24436,
+      "outcomes": {
+        "correct": 20264,
+        "wrong": 4069,
+        "skip": 103
+      },
+      "error_pct": 17.07,
+      "correct_ms": {
+        "n": 20264,
+        "median": 1683.5,
+        "p90": 3163.1,
+        "mean": 2071.405
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "C3",
+      "devices": 3027,
+      "n": 36030,
+      "outcomes": {
+        "correct": 31962,
+        "wrong": 3956,
+        "skip": 112
+      },
+      "error_pct": 11.29,
+      "correct_ms": {
+        "n": 31962,
+        "median": 2232.0,
+        "p90": 3729.0,
+        "mean": 2497.472
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "D2",
+      "devices": 2179,
+      "n": 7611,
+      "outcomes": {
+        "correct": 6440,
+        "wrong": 1146,
+        "skip": 25
+      },
+      "error_pct": 15.39,
+      "correct_ms": {
+        "n": 6440,
+        "median": 1568.5,
+        "p90": 3068.1,
+        "mean": 1894.826
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "C5",
+      "devices": 2577,
+      "n": 24945,
+      "outcomes": {
+        "wrong": 2109,
+        "correct": 22801,
+        "skip": 35
+      },
+      "error_pct": 8.59,
+      "correct_ms": {
+        "n": 22801,
+        "median": 2584.0,
+        "p90": 3987.0,
+        "mean": 2779.717
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "C4",
+      "devices": 2169,
+      "n": 7618,
+      "outcomes": {
+        "correct": 6052,
+        "wrong": 1525,
+        "skip": 41
+      },
+      "error_pct": 20.56,
+      "correct_ms": {
+        "n": 6052,
+        "median": 2692.5,
+        "p90": 4563.4,
+        "mean": 3128.553
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "P1",
+      "devices": 2144,
+      "n": 7252,
+      "outcomes": {
+        "correct": 5685,
+        "wrong": 1377,
+        "skip": 190
+      },
+      "error_pct": 21.61,
+      "correct_ms": {
+        "n": 5685,
+        "median": 2208.0,
+        "p90": 4820.8,
+        "mean": 3189.783
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "M3",
+      "devices": 2564,
+      "n": 24847,
+      "outcomes": {
+        "correct": 23052,
+        "wrong": 1771,
+        "skip": 24
+      },
+      "error_pct": 7.22,
+      "correct_ms": {
+        "n": 23052,
+        "median": 1917.0,
+        "p90": 3455.0,
+        "mean": 2146.004
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "M4",
+      "devices": 2098,
+      "n": 11821,
+      "outcomes": {
+        "correct": 8508,
+        "wrong": 2999,
+        "skip": 314
+      },
+      "error_pct": 28.03,
+      "correct_ms": {
+        "n": 8508,
+        "median": 3636.5,
+        "p90": 6644.9,
+        "mean": 4684.701
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "C5a",
+      "devices": 1963,
+      "n": 11115,
+      "outcomes": {
+        "correct": 10150,
+        "wrong": 958,
+        "skip": 7
+      },
+      "error_pct": 8.68,
+      "correct_ms": {
+        "n": 10150,
+        "median": 2688.0,
+        "p90": 4348.0,
+        "mean": 2920.598
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "S2",
+      "devices": 1953,
+      "n": 10987,
+      "outcomes": {
+        "correct": 10396,
+        "wrong": 567,
+        "skip": 24
+      },
+      "error_pct": 5.38,
+      "correct_ms": {
+        "n": 10396,
+        "median": 1202.0,
+        "p90": 2118.0,
+        "mean": 1531.299
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "C5b",
+      "devices": 906,
+      "n": 3415,
+      "outcomes": {
+        "correct": 3160,
+        "wrong": 255
+      },
+      "error_pct": 7.47,
+      "correct_ms": {
+        "n": 3160,
+        "median": 3104.5,
+        "p90": 5020.6,
+        "mean": 3309.427
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "M4a",
+      "devices": 939,
+      "n": 3709,
+      "outcomes": {
+        "correct": 2819,
+        "wrong": 854,
+        "skip": 36
+      },
+      "error_pct": 24.0,
+      "correct_ms": {
+        "n": 2819,
+        "median": 3759.0,
+        "p90": 6396.0,
+        "mean": 4189.13
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "C2",
+      "devices": 2533,
+      "n": 9724,
+      "outcomes": {
+        "correct": 9016,
+        "wrong": 686,
+        "skip": 22
+      },
+      "error_pct": 7.28,
+      "correct_ms": {
+        "n": 9016,
+        "median": 1769.0,
+        "p90": 2829.5,
+        "mean": 1948.475
+      }
+    },
+    {
+      "tier": 1,
+      "skill": "S1",
+      "devices": 1006,
+      "n": 2260,
+      "outcomes": {
+        "correct": 1855,
+        "wrong": 378,
+        "skip": 27
+      },
+      "error_pct": 17.92,
+      "correct_ms": {
+        "n": 1855,
+        "median": 1746.0,
+        "p90": 3023.2,
+        "mean": 2146.314
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "M1",
+      "devices": 340,
+      "n": 2766,
+      "outcomes": {
+        "correct": 2570,
+        "wrong": 149,
+        "skip": 47
+      },
+      "error_pct": 7.09,
+      "correct_ms": {
+        "n": 2570,
+        "median": 883.0,
+        "p90": 1502.7,
+        "mean": 895.47
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C1",
+      "devices": 340,
+      "n": 2776,
+      "outcomes": {
+        "correct": 2540,
+        "wrong": 181,
+        "skip": 55
+      },
+      "error_pct": 8.5,
+      "correct_ms": {
+        "n": 2540,
+        "median": 908.5,
+        "p90": 1464.3,
+        "mean": 891.75
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C2",
+      "devices": 279,
+      "n": 1264,
+      "outcomes": {
+        "correct": 1186,
+        "wrong": 77,
+        "skip": 1
+      },
+      "error_pct": 6.17,
+      "correct_ms": {
+        "n": 1186,
+        "median": 1460.0,
+        "p90": 2261.0,
+        "mean": 1575.15
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "M2",
+      "devices": 337,
+      "n": 2937,
+      "outcomes": {
+        "correct": 2712,
+        "wrong": 221,
+        "skip": 4
+      },
+      "error_pct": 7.66,
+      "correct_ms": {
+        "n": 2712,
+        "median": 1295.0,
+        "p90": 2264.0,
+        "mean": 1486.201
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C3",
+      "devices": 336,
+      "n": 3537,
+      "outcomes": {
+        "correct": 3256,
+        "wrong": 279,
+        "skip": 2
+      },
+      "error_pct": 7.94,
+      "correct_ms": {
+        "n": 3256,
+        "median": 1777.0,
+        "p90": 2956.5,
+        "mean": 1960.765
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C6",
+      "devices": 338,
+      "n": 5882,
+      "outcomes": {
+        "correct": 4835,
+        "wrong": 934,
+        "skip": 113
+      },
+      "error_pct": 17.8,
+      "correct_ms": {
+        "n": 4835,
+        "median": 3195.0,
+        "p90": 5095.2,
+        "mean": 3443.267
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C4",
+      "devices": 260,
+      "n": 963,
+      "outcomes": {
+        "correct": 824,
+        "wrong": 139
+      },
+      "error_pct": 14.43,
+      "correct_ms": {
+        "n": 824,
+        "median": 2284.5,
+        "p90": 3953.4,
+        "mean": 2497.993
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C5",
+      "devices": 329,
+      "n": 2812,
+      "outcomes": {
+        "correct": 2582,
+        "wrong": 228,
+        "skip": 2
+      },
+      "error_pct": 8.18,
+      "correct_ms": {
+        "n": 2582,
+        "median": 2223.0,
+        "p90": 3302.9,
+        "mean": 2898.156
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "M3",
+      "devices": 328,
+      "n": 2808,
+      "outcomes": {
+        "correct": 2614,
+        "wrong": 194
+      },
+      "error_pct": 6.91,
+      "correct_ms": {
+        "n": 2614,
+        "median": 1473.0,
+        "p90": 2583.7,
+        "mean": 1670.97
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "X3",
+      "devices": 332,
+      "n": 4292,
+      "outcomes": {
+        "correct": 3096,
+        "wrong": 1104,
+        "skip": 92
+      },
+      "error_pct": 27.87,
+      "correct_ms": {
+        "n": 3096,
+        "median": 3493.5,
+        "p90": 6075.5,
+        "mean": 3888.07
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "M4",
+      "devices": 294,
+      "n": 1705,
+      "outcomes": {
+        "correct": 1519,
+        "wrong": 181,
+        "skip": 5
+      },
+      "error_pct": 10.91,
+      "correct_ms": {
+        "n": 1519,
+        "median": 2895.0,
+        "p90": 4858.2,
+        "mean": 3156.257
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C5a",
+      "devices": 294,
+      "n": 1718,
+      "outcomes": {
+        "correct": 1584,
+        "wrong": 134
+      },
+      "error_pct": 7.8,
+      "correct_ms": {
+        "n": 1584,
+        "median": 2299.5,
+        "p90": 3665.5,
+        "mean": 2457.48
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "S2",
+      "devices": 285,
+      "n": 1624,
+      "outcomes": {
+        "correct": 1595,
+        "wrong": 29
+      },
+      "error_pct": 1.79,
+      "correct_ms": {
+        "n": 1595,
+        "median": 1000.0,
+        "p90": 1412.2,
+        "mean": 1084.24
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "M4a",
+      "devices": 212,
+      "n": 498,
+      "outcomes": {
+        "wrong": 81,
+        "correct": 417
+      },
+      "error_pct": 16.27,
+      "correct_ms": {
+        "n": 417,
+        "median": 3229.0,
+        "p90": 5338.0,
+        "mean": 3387.525
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "D1",
+      "devices": 288,
+      "n": 1240,
+      "outcomes": {
+        "correct": 1176,
+        "wrong": 63,
+        "skip": 1
+      },
+      "error_pct": 5.16,
+      "correct_ms": {
+        "n": 1176,
+        "median": 984.0,
+        "p90": 1528.0,
+        "mean": 1093.514
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "D2",
+      "devices": 258,
+      "n": 1013,
+      "outcomes": {
+        "correct": 924,
+        "wrong": 88,
+        "skip": 1
+      },
+      "error_pct": 8.79,
+      "correct_ms": {
+        "n": 924,
+        "median": 1253.5,
+        "p90": 2211.5,
+        "mean": 1453.892
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "C5b",
+      "devices": 204,
+      "n": 470,
+      "outcomes": {
+        "correct": 441,
+        "wrong": 29
+      },
+      "error_pct": 6.17,
+      "correct_ms": {
+        "n": 441,
+        "median": 2635.0,
+        "p90": 4054.0,
+        "mean": 2753.673
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "P1",
+      "devices": 246,
+      "n": 916,
+      "outcomes": {
+        "correct": 759,
+        "wrong": 148,
+        "skip": 9
+      },
+      "error_pct": 17.14,
+      "correct_ms": {
+        "n": 759,
+        "median": 1764.0,
+        "p90": 4235.8,
+        "mean": 3730.622
+      }
+    },
+    {
+      "tier": 2,
+      "skill": "S1",
+      "devices": 65,
+      "n": 129,
+      "outcomes": {
+        "correct": 117,
+        "wrong": 11,
+        "skip": 1
+      },
+      "error_pct": 9.3,
+      "correct_ms": {
+        "n": 117,
+        "median": 1377.0,
+        "p90": 2136.8,
+        "mean": 1513.547
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "M1",
+      "devices": 140,
+      "n": 1549,
+      "outcomes": {
+        "correct": 1513,
+        "wrong": 36
+      },
+      "error_pct": 2.32,
+      "correct_ms": {
+        "n": 1513,
+        "median": 825.0,
+        "p90": 1317.8,
+        "mean": 835.551
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C1",
+      "devices": 140,
+      "n": 1562,
+      "outcomes": {
+        "correct": 1505,
+        "wrong": 56,
+        "skip": 1
+      },
+      "error_pct": 3.65,
+      "correct_ms": {
+        "n": 1505,
+        "median": 856.0,
+        "p90": 1380.2,
+        "mean": 942.084
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "D1",
+      "devices": 118,
+      "n": 729,
+      "outcomes": {
+        "wrong": 36,
+        "correct": 693
+      },
+      "error_pct": 4.94,
+      "correct_ms": {
+        "n": 693,
+        "median": 941.0,
+        "p90": 1401.0,
+        "mean": 1035.118
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C6",
+      "devices": 140,
+      "n": 2472,
+      "outcomes": {
+        "correct": 2222,
+        "wrong": 246,
+        "skip": 4
+      },
+      "error_pct": 10.11,
+      "correct_ms": {
+        "n": 2222,
+        "median": 2926.5,
+        "p90": 4549.9,
+        "mean": 3147.277
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "X3",
+      "devices": 138,
+      "n": 2493,
+      "outcomes": {
+        "correct": 2056,
+        "wrong": 430,
+        "skip": 7
+      },
+      "error_pct": 17.53,
+      "correct_ms": {
+        "n": 2056,
+        "median": 3265.0,
+        "p90": 5760.0,
+        "mean": 3595.528
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "M2",
+      "devices": 140,
+      "n": 1699,
+      "outcomes": {
+        "correct": 1595,
+        "wrong": 104
+      },
+      "error_pct": 6.12,
+      "correct_ms": {
+        "n": 1595,
+        "median": 1217.0,
+        "p90": 2021.4,
+        "mean": 1391.572
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "X2",
+      "devices": 135,
+      "n": 2422,
+      "outcomes": {
+        "correct": 1908,
+        "wrong": 503,
+        "skip": 11
+      },
+      "error_pct": 21.22,
+      "correct_ms": {
+        "n": 1908,
+        "median": 3278.5,
+        "p90": 5884.3,
+        "mean": 3883.358
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "D2",
+      "devices": 72,
+      "n": 224,
+      "outcomes": {
+        "correct": 193,
+        "wrong": 31
+      },
+      "error_pct": 13.84,
+      "correct_ms": {
+        "n": 193,
+        "median": 1174.0,
+        "p90": 2102.6,
+        "mean": 1409.808
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "P1",
+      "devices": 62,
+      "n": 205,
+      "outcomes": {
+        "correct": 188,
+        "wrong": 17
+      },
+      "error_pct": 8.29,
+      "correct_ms": {
+        "n": 188,
+        "median": 1702.5,
+        "p90": 3972.2,
+        "mean": 2351.532
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C4",
+      "devices": 63,
+      "n": 198,
+      "outcomes": {
+        "correct": 174,
+        "wrong": 24
+      },
+      "error_pct": 12.12,
+      "correct_ms": {
+        "n": 174,
+        "median": 2277.5,
+        "p90": 4119.2,
+        "mean": 2538.937
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C7",
+      "devices": 133,
+      "n": 1131,
+      "outcomes": {
+        "correct": 915,
+        "wrong": 184,
+        "skip": 32
+      },
+      "error_pct": 19.1,
+      "correct_ms": {
+        "n": 915,
+        "median": 3281.0,
+        "p90": 5642.6,
+        "mean": 3500.788
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "M3",
+      "devices": 127,
+      "n": 1463,
+      "outcomes": {
+        "correct": 1383,
+        "wrong": 79,
+        "skip": 1
+      },
+      "error_pct": 5.47,
+      "correct_ms": {
+        "n": 1383,
+        "median": 1437.0,
+        "p90": 2499.0,
+        "mean": 1607.476
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "M6",
+      "devices": 133,
+      "n": 1195,
+      "outcomes": {
+        "correct": 821,
+        "wrong": 366,
+        "skip": 8
+      },
+      "error_pct": 31.3,
+      "correct_ms": {
+        "n": 821,
+        "median": 4673.0,
+        "p90": 7557.0,
+        "mean": 5208.011
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C2",
+      "devices": 127,
+      "n": 753,
+      "outcomes": {
+        "correct": 719,
+        "wrong": 34
+      },
+      "error_pct": 4.52,
+      "correct_ms": {
+        "n": 719,
+        "median": 1349.0,
+        "p90": 1988.0,
+        "mean": 1447.613
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C3",
+      "devices": 135,
+      "n": 1651,
+      "outcomes": {
+        "correct": 1535,
+        "wrong": 116
+      },
+      "error_pct": 7.03,
+      "correct_ms": {
+        "n": 1535,
+        "median": 1724.0,
+        "p90": 2804.4,
+        "mean": 1898.957
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C5",
+      "devices": 116,
+      "n": 1513,
+      "outcomes": {
+        "correct": 1397,
+        "wrong": 116
+      },
+      "error_pct": 7.67,
+      "correct_ms": {
+        "n": 1397,
+        "median": 2202.0,
+        "p90": 3220.0,
+        "mean": 2301.313
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "S2",
+      "devices": 123,
+      "n": 682,
+      "outcomes": {
+        "correct": 674,
+        "wrong": 8
+      },
+      "error_pct": 1.17,
+      "correct_ms": {
+        "n": 674,
+        "median": 968.0,
+        "p90": 1321.4,
+        "mean": 1019.739
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "M4",
+      "devices": 124,
+      "n": 689,
+      "outcomes": {
+        "correct": 625,
+        "wrong": 62,
+        "skip": 2
+      },
+      "error_pct": 9.29,
+      "correct_ms": {
+        "n": 625,
+        "median": 2620.0,
+        "p90": 4394.8,
+        "mean": 3212.941
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C5a",
+      "devices": 124,
+      "n": 714,
+      "outcomes": {
+        "correct": 655,
+        "wrong": 59
+      },
+      "error_pct": 8.26,
+      "correct_ms": {
+        "n": 655,
+        "median": 2230.0,
+        "p90": 3556.2,
+        "mean": 2380.994
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "M4a",
+      "devices": 81,
+      "n": 317,
+      "outcomes": {
+        "correct": 280,
+        "wrong": 37
+      },
+      "error_pct": 11.67,
+      "correct_ms": {
+        "n": 280,
+        "median": 3144.0,
+        "p90": 5093.8,
+        "mean": 3209.307
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "C5b",
+      "devices": 89,
+      "n": 344,
+      "outcomes": {
+        "correct": 326,
+        "wrong": 18
+      },
+      "error_pct": 5.23,
+      "correct_ms": {
+        "n": 326,
+        "median": 2533.0,
+        "p90": 3803.0,
+        "mean": 2600.951
+      }
+    },
+    {
+      "tier": 3,
+      "skill": "S1",
+      "devices": 19,
+      "n": 40,
+      "outcomes": {
+        "correct": 39,
+        "wrong": 1
+      },
+      "error_pct": 2.5,
+      "correct_ms": {
+        "n": 39,
+        "median": 1482.0,
+        "p90": 2096.2,
+        "mean": 1607.718
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C1",
+      "devices": 79,
+      "n": 1454,
+      "outcomes": {
+        "correct": 1401,
+        "wrong": 53
+      },
+      "error_pct": 3.65,
+      "correct_ms": {
+        "n": 1401,
+        "median": 810.0,
+        "p90": 1200.0,
+        "mean": 781.595
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "M1",
+      "devices": 79,
+      "n": 1475,
+      "outcomes": {
+        "correct": 1429,
+        "wrong": 45,
+        "skip": 1
+      },
+      "error_pct": 3.12,
+      "correct_ms": {
+        "n": 1429,
+        "median": 766.0,
+        "p90": 1183.0,
+        "mean": 788.321
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C2",
+      "devices": 74,
+      "n": 701,
+      "outcomes": {
+        "correct": 681,
+        "wrong": 20
+      },
+      "error_pct": 2.85,
+      "correct_ms": {
+        "n": 681,
+        "median": 1279.0,
+        "p90": 1820.0,
+        "mean": 1348.399
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C6",
+      "devices": 79,
+      "n": 1357,
+      "outcomes": {
+        "correct": 1208,
+        "wrong": 148,
+        "skip": 1
+      },
+      "error_pct": 10.98,
+      "correct_ms": {
+        "n": 1208,
+        "median": 2611.5,
+        "p90": 3924.2,
+        "mean": 2757.75
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C3",
+      "devices": 77,
+      "n": 1428,
+      "outcomes": {
+        "correct": 1355,
+        "wrong": 72,
+        "skip": 1
+      },
+      "error_pct": 5.11,
+      "correct_ms": {
+        "n": 1355,
+        "median": 1601.0,
+        "p90": 2490.6,
+        "mean": 1739.939
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "X3",
+      "devices": 79,
+      "n": 1959,
+      "outcomes": {
+        "correct": 1675,
+        "wrong": 269,
+        "skip": 15
+      },
+      "error_pct": 14.5,
+      "correct_ms": {
+        "n": 1675,
+        "median": 3018.0,
+        "p90": 5118.0,
+        "mean": 3251.336
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C8",
+      "devices": 79,
+      "n": 1879,
+      "outcomes": {
+        "correct": 1630,
+        "wrong": 223,
+        "skip": 26
+      },
+      "error_pct": 13.25,
+      "correct_ms": {
+        "n": 1630,
+        "median": 4025.5,
+        "p90": 6193.8,
+        "mean": 4296.135
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C5",
+      "devices": 69,
+      "n": 1091,
+      "outcomes": {
+        "correct": 1032,
+        "wrong": 59
+      },
+      "error_pct": 5.41,
+      "correct_ms": {
+        "n": 1032,
+        "median": 2098.5,
+        "p90": 3021.2,
+        "mean": 2190.878
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "X2",
+      "devices": 79,
+      "n": 1109,
+      "outcomes": {
+        "correct": 962,
+        "wrong": 146,
+        "skip": 1
+      },
+      "error_pct": 13.26,
+      "correct_ms": {
+        "n": 962,
+        "median": 2794.0,
+        "p90": 4936.5,
+        "mean": 3125.563
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "M5",
+      "devices": 79,
+      "n": 1248,
+      "outcomes": {
+        "correct": 800,
+        "wrong": 352,
+        "skip": 96
+      },
+      "error_pct": 35.9,
+      "correct_ms": {
+        "n": 800,
+        "median": 4602.0,
+        "p90": 8444.8,
+        "mean": 5442.17
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C7",
+      "devices": 76,
+      "n": 889,
+      "outcomes": {
+        "correct": 765,
+        "wrong": 124
+      },
+      "error_pct": 13.95,
+      "correct_ms": {
+        "n": 765,
+        "median": 2912.0,
+        "p90": 4855.0,
+        "mean": 3086.247
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C5a",
+      "devices": 58,
+      "n": 309,
+      "outcomes": {
+        "correct": 276,
+        "wrong": 33
+      },
+      "error_pct": 10.68,
+      "correct_ms": {
+        "n": 276,
+        "median": 2372.0,
+        "p90": 3851.0,
+        "mean": 2498.442
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "P2",
+      "devices": 76,
+      "n": 2076,
+      "outcomes": {
+        "correct": 1214,
+        "wrong": 627,
+        "skip": 235
+      },
+      "error_pct": 41.52,
+      "correct_ms": {
+        "n": 1214,
+        "median": 3894.0,
+        "p90": 8106.3,
+        "mean": 4908.871
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "M4",
+      "devices": 57,
+      "n": 272,
+      "outcomes": {
+        "correct": 259,
+        "wrong": 12,
+        "skip": 1
+      },
+      "error_pct": 4.78,
+      "correct_ms": {
+        "n": 259,
+        "median": 2376.0,
+        "p90": 4568.4,
+        "mean": 2818.259
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "M6",
+      "devices": 74,
+      "n": 801,
+      "outcomes": {
+        "correct": 622,
+        "wrong": 173,
+        "skip": 6
+      },
+      "error_pct": 22.35,
+      "correct_ms": {
+        "n": 622,
+        "median": 4222.0,
+        "p90": 7074.0,
+        "mean": 4591.109
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "M4a",
+      "devices": 41,
+      "n": 105,
+      "outcomes": {
+        "correct": 96,
+        "wrong": 9
+      },
+      "error_pct": 8.57,
+      "correct_ms": {
+        "n": 96,
+        "median": 2663.0,
+        "p90": 5482.5,
+        "mean": 3064.76
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "D1",
+      "devices": 70,
+      "n": 668,
+      "outcomes": {
+        "correct": 659,
+        "wrong": 9
+      },
+      "error_pct": 1.35,
+      "correct_ms": {
+        "n": 659,
+        "median": 868.0,
+        "p90": 1211.0,
+        "mean": 928.789
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "M3",
+      "devices": 71,
+      "n": 1076,
+      "outcomes": {
+        "correct": 1036,
+        "wrong": 39,
+        "skip": 1
+      },
+      "error_pct": 3.72,
+      "correct_ms": {
+        "n": 1036,
+        "median": 1349.0,
+        "p90": 2266.5,
+        "mean": 1490.312
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "S2",
+      "devices": 54,
+      "n": 274,
+      "outcomes": {
+        "correct": 273,
+        "wrong": 1
+      },
+      "error_pct": 0.36,
+      "correct_ms": {
+        "n": 273,
+        "median": 945.0,
+        "p90": 1245.8,
+        "mean": 988.011
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "D2",
+      "devices": 36,
+      "n": 132,
+      "outcomes": {
+        "correct": 121,
+        "wrong": 11
+      },
+      "error_pct": 8.33,
+      "correct_ms": {
+        "n": 121,
+        "median": 1075.0,
+        "p90": 1861.0,
+        "mean": 1240.446
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "P1",
+      "devices": 29,
+      "n": 108,
+      "outcomes": {
+        "correct": 96,
+        "wrong": 12
+      },
+      "error_pct": 11.11,
+      "correct_ms": {
+        "n": 96,
+        "median": 2008.0,
+        "p90": 4013.5,
+        "mean": 2377.979
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C5b",
+      "devices": 37,
+      "n": 87,
+      "outcomes": {
+        "correct": 83,
+        "wrong": 4
+      },
+      "error_pct": 4.6,
+      "correct_ms": {
+        "n": 83,
+        "median": 2204.0,
+        "p90": 3501.0,
+        "mean": 2238.373
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "S1",
+      "devices": 15,
+      "n": 26,
+      "outcomes": {
+        "correct": 25,
+        "wrong": 1
+      },
+      "error_pct": 3.85,
+      "correct_ms": {
+        "n": 25,
+        "median": 1265.0,
+        "p90": 1670.4,
+        "mean": 1324
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "M2",
+      "devices": 45,
+      "n": 239,
+      "outcomes": {
+        "correct": 226,
+        "wrong": 13
+      },
+      "error_pct": 5.44,
+      "correct_ms": {
+        "n": 226,
+        "median": 1233.0,
+        "p90": 2021.0,
+        "mean": 1465.31
+      }
+    },
+    {
+      "tier": 4,
+      "skill": "C4",
+      "devices": 44,
+      "n": 142,
+      "outcomes": {
+        "correct": 130,
+        "wrong": 12
+      },
+      "error_pct": 8.45,
+      "correct_ms": {
+        "n": 130,
+        "median": 2219.0,
+        "p90": 4025.3,
+        "mean": 2484.485
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "M1",
+      "devices": 27,
+      "n": 756,
+      "outcomes": {
+        "correct": 751,
+        "wrong": 5
+      },
+      "error_pct": 0.66,
+      "correct_ms": {
+        "n": 751,
+        "median": 747.0,
+        "p90": 1062.0,
+        "mean": 709.461
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C1",
+      "devices": 27,
+      "n": 755,
+      "outcomes": {
+        "correct": 740,
+        "wrong": 15
+      },
+      "error_pct": 1.99,
+      "correct_ms": {
+        "n": 740,
+        "median": 732.0,
+        "p90": 1032.0,
+        "mean": 672.578
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "D1",
+      "devices": 26,
+      "n": 355,
+      "outcomes": {
+        "correct": 347,
+        "wrong": 8
+      },
+      "error_pct": 2.25,
+      "correct_ms": {
+        "n": 347,
+        "median": 800.0,
+        "p90": 1044.8,
+        "mean": 840.014
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C6",
+      "devices": 27,
+      "n": 731,
+      "outcomes": {
+        "wrong": 78,
+        "correct": 653
+      },
+      "error_pct": 10.67,
+      "correct_ms": {
+        "n": 653,
+        "median": 2296.0,
+        "p90": 3409.6,
+        "mean": 2393.559
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "X3",
+      "devices": 27,
+      "n": 665,
+      "outcomes": {
+        "correct": 590,
+        "wrong": 74,
+        "skip": 1
+      },
+      "error_pct": 11.28,
+      "correct_ms": {
+        "n": 590,
+        "median": 2691.0,
+        "p90": 4479.4,
+        "mean": 2872.692
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C9",
+      "devices": 27,
+      "n": 964,
+      "outcomes": {
+        "correct": 847,
+        "wrong": 117
+      },
+      "error_pct": 12.14,
+      "correct_ms": {
+        "n": 847,
+        "median": 4128.0,
+        "p90": 6696.4,
+        "mean": 4369.29
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "X2",
+      "devices": 27,
+      "n": 541,
+      "outcomes": {
+        "correct": 478,
+        "wrong": 63
+      },
+      "error_pct": 11.65,
+      "correct_ms": {
+        "n": 478,
+        "median": 2510.0,
+        "p90": 4379.9,
+        "mean": 2730.364
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "X5",
+      "devices": 27,
+      "n": 887,
+      "outcomes": {
+        "wrong": 178,
+        "correct": 695,
+        "skip": 14
+      },
+      "error_pct": 21.65,
+      "correct_ms": {
+        "n": 695,
+        "median": 4285.0,
+        "p90": 8554.0,
+        "mean": 4806.364
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C7",
+      "devices": 27,
+      "n": 450,
+      "outcomes": {
+        "wrong": 47,
+        "correct": 403
+      },
+      "error_pct": 10.44,
+      "correct_ms": {
+        "n": 403,
+        "median": 2346.0,
+        "p90": 3954.0,
+        "mean": 2519.734
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "P3",
+      "devices": 27,
+      "n": 836,
+      "outcomes": {
+        "correct": 595,
+        "wrong": 140,
+        "skip": 101
+      },
+      "error_pct": 28.83,
+      "correct_ms": {
+        "n": 595,
+        "median": 4593.0,
+        "p90": 9063.6,
+        "mean": 5217.331
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "M2",
+      "devices": 12,
+      "n": 31,
+      "outcomes": {
+        "correct": 31
+      },
+      "error_pct": 0.0,
+      "correct_ms": {
+        "n": 31,
+        "median": 1137.0,
+        "p90": 1814.0,
+        "mean": 1396.871
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "M6",
+      "devices": 27,
+      "n": 377,
+      "outcomes": {
+        "correct": 337,
+        "wrong": 40
+      },
+      "error_pct": 10.61,
+      "correct_ms": {
+        "n": 337,
+        "median": 3433.0,
+        "p90": 6417.2,
+        "mean": 3837.134
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C8",
+      "devices": 27,
+      "n": 354,
+      "outcomes": {
+        "correct": 329,
+        "wrong": 25
+      },
+      "error_pct": 7.06,
+      "correct_ms": {
+        "n": 329,
+        "median": 3642.0,
+        "p90": 5994.6,
+        "mean": 3797.878
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "D2",
+      "devices": 21,
+      "n": 170,
+      "outcomes": {
+        "correct": 159,
+        "wrong": 11
+      },
+      "error_pct": 6.47,
+      "correct_ms": {
+        "n": 159,
+        "median": 966.0,
+        "p90": 1388.4,
+        "mean": 1039.264
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "M5",
+      "devices": 25,
+      "n": 410,
+      "outcomes": {
+        "correct": 299,
+        "wrong": 75,
+        "skip": 36
+      },
+      "error_pct": 27.07,
+      "correct_ms": {
+        "n": 299,
+        "median": 3238.0,
+        "p90": 5987.2,
+        "mean": 3607.87
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "P2",
+      "devices": 25,
+      "n": 322,
+      "outcomes": {
+        "correct": 258,
+        "wrong": 56,
+        "skip": 8
+      },
+      "error_pct": 19.88,
+      "correct_ms": {
+        "n": 258,
+        "median": 3744.5,
+        "p90": 7272.8,
+        "mean": 4327.186
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C2",
+      "devices": 26,
+      "n": 390,
+      "outcomes": {
+        "correct": 382,
+        "wrong": 8
+      },
+      "error_pct": 2.05,
+      "correct_ms": {
+        "n": 382,
+        "median": 1098.0,
+        "p90": 1478.6,
+        "mean": 1161.173
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "P1",
+      "devices": 23,
+      "n": 153,
+      "outcomes": {
+        "correct": 147,
+        "wrong": 6
+      },
+      "error_pct": 3.92,
+      "correct_ms": {
+        "n": 147,
+        "median": 1635.0,
+        "p90": 3430.6,
+        "mean": 2044.007
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "M4",
+      "devices": 22,
+      "n": 149,
+      "outcomes": {
+        "correct": 140,
+        "wrong": 9
+      },
+      "error_pct": 6.04,
+      "correct_ms": {
+        "n": 140,
+        "median": 2258.5,
+        "p90": 3600.2,
+        "mean": 2457.657
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "M3",
+      "devices": 17,
+      "n": 98,
+      "outcomes": {
+        "wrong": 6,
+        "correct": 92
+      },
+      "error_pct": 6.12,
+      "correct_ms": {
+        "n": 92,
+        "median": 1169.5,
+        "p90": 1946.1,
+        "mean": 1318.065
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C5",
+      "devices": 19,
+      "n": 96,
+      "outcomes": {
+        "correct": 90,
+        "wrong": 6
+      },
+      "error_pct": 6.25,
+      "correct_ms": {
+        "n": 90,
+        "median": 2162.0,
+        "p90": 3504.1,
+        "mean": 2314.289
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C4",
+      "devices": 26,
+      "n": 191,
+      "outcomes": {
+        "correct": 176,
+        "wrong": 15
+      },
+      "error_pct": 7.85,
+      "correct_ms": {
+        "n": 176,
+        "median": 1828.0,
+        "p90": 2963.5,
+        "mean": 1981.506
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C3",
+      "devices": 16,
+      "n": 62,
+      "outcomes": {
+        "correct": 57,
+        "wrong": 5
+      },
+      "error_pct": 8.06,
+      "correct_ms": {
+        "n": 57,
+        "median": 1763.0,
+        "p90": 2455.0,
+        "mean": 1832.877
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "S2",
+      "devices": 21,
+      "n": 135,
+      "outcomes": {
+        "correct": 134,
+        "wrong": 1
+      },
+      "error_pct": 0.74,
+      "correct_ms": {
+        "n": 134,
+        "median": 899.5,
+        "p90": 1113.0,
+        "mean": 895.075
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "C5a",
+      "devices": 24,
+      "n": 148,
+      "outcomes": {
+        "correct": 130,
+        "wrong": 18
+      },
+      "error_pct": 12.16,
+      "correct_ms": {
+        "n": 130,
+        "median": 2072.5,
+        "p90": 3399.0,
+        "mean": 2176.085
+      }
+    },
+    {
+      "tier": 5,
+      "skill": "S1",
+      "devices": 3,
+      "n": 4,
+      "outcomes": {
+        "correct": 4
+      },
+      "error_pct": 0.0,
+      "correct_ms": {
+        "n": 4,
+        "median": 1161.5,
+        "p90": 1271.8,
+        "mean": 1141
+      }
+    }
+  ],
+  "boards": [
+    {
+      "tier": 1,
+      "finishes": 1874,
+      "accounts": 335,
+      "ranked_finishes": 1693
+    },
+    {
+      "tier": 2,
+      "finishes": 785,
+      "accounts": 134,
+      "ranked_finishes": 0
+    },
+    {
+      "tier": 3,
+      "finishes": 491,
+      "accounts": 71,
+      "ranked_finishes": 0
+    },
+    {
+      "tier": 4,
+      "finishes": 325,
+      "accounts": 35,
+      "ranked_finishes": 0
+    },
+    {
+      "tier": 5,
+      "finishes": 183,
+      "accounts": 13,
+      "ranked_finishes": 0
+    }
+  ],
+  "server_state": [
+    {
+      "tier": 1,
+      "completed": 0,
+      "n": 3540
+    },
+    {
+      "tier": 2,
+      "completed": 0,
+      "n": 230
+    },
+    {
+      "tier": 3,
+      "completed": 0,
+      "n": 69
+    },
+    {
+      "tier": 4,
+      "completed": 0,
+      "n": 57
+    },
+    {
+      "tier": 5,
+      "completed": 0,
+      "n": 12
+    },
+    {
+      "tier": 5,
+      "completed": 1,
+      "n": 12
+    }
+  ],
+  "extra": {
+    "attempt_concentration": [
+      {
+        "tier": 1,
+        "owners": 3577,
+        "attempts": 15594,
+        "top1_pct": 1.86,
+        "top3_pct": 4.22
+      },
+      {
+        "tier": 2,
+        "owners": 335,
+        "attempts": 2283,
+        "top1_pct": 5.3,
+        "top3_pct": 10.29
+      },
+      {
+        "tier": 3,
+        "owners": 140,
+        "attempts": 1466,
+        "top1_pct": 6.68,
+        "top3_pct": 17.26
+      },
+      {
+        "tier": 4,
+        "owners": 77,
+        "attempts": 1392,
+        "top1_pct": 9.2,
+        "top3_pct": 25.22
+      },
+      {
+        "tier": 5,
+        "owners": 23,
+        "attempts": 752,
+        "top1_pct": 28.46,
+        "top3_pct": 62.63
+      }
+    ],
+    "after_complete5": {
+      "owners": 12,
+      "continued": 10,
+      "attempts": 72,
+      "finishes": 33,
+      "active_after_completion_last7": 6,
+      "hours_first_v3_to_complete5": {
+        "n": 12,
+        "median": 0.347,
+        "p90": 24.182,
+        "mean": 5.965
+      }
+    },
+    "first_ever_sprint_is_v3_retention": {
+      "devices": 3016,
+      "d1_sprint": {
+        "n": 172,
+        "den": 2837,
+        "pct": 6.06
+      },
+      "d1_game": {
+        "n": 242,
+        "den": 2837,
+        "pct": 8.53
+      },
+      "d7_sprint": {
+        "n": 10,
+        "den": 526,
+        "pct": 1.9
+      },
+      "d7_game": {
+        "n": 16,
+        "den": 526,
+        "pct": 3.04
+      }
+    },
+    "new_tier_actual_input": [
+      {
+        "from_tier": 1,
+        "observed_any": {
+          "n": 334,
+          "den": 380,
+          "pct": 87.89
+        },
+        "within7_mature": {
+          "n": 127,
+          "den": 137,
+          "pct": 92.7
+        }
+      },
+      {
+        "from_tier": 2,
+        "observed_any": {
+          "n": 136,
+          "den": 150,
+          "pct": 90.67
+        },
+        "within7_mature": {
+          "n": 57,
+          "den": 65,
+          "pct": 87.69
+        }
+      },
+      {
+        "from_tier": 3,
+        "observed_any": {
+          "n": 76,
+          "den": 81,
+          "pct": 93.83
+        },
+        "within7_mature": {
+          "n": 31,
+          "den": 31,
+          "pct": 100.0
+        }
+      },
+      {
+        "from_tier": 4,
+        "observed_any": {
+          "n": 23,
+          "den": 24,
+          "pct": 95.83
+        },
+        "within7_mature": {
+          "n": 10,
+          "den": 10,
+          "pct": 100.0
+        }
+      }
+    ],
+    "checks": "passed: unique tickets, tier partition, client terminals, pass<=finish<=start, completion table parity",
+    "tier1_journey": {
+      "tier1_owners": 3577,
+      "tier1_owners_started5": 23,
+      "tier1_owners_completed5": 12,
+      "completed5_starting_v3_at_tier1": 12,
+      "minutes_first_tier1_to_complete5_median": 20.847091666666664,
+      "minutes_first_tier1_to_complete5_min": 7.145933333333334,
+      "minutes_first_tier1_to_complete5_max": 1650.77175
+    },
+    "verified_mastery_account_boards": [
+      {
+        "tier": 1,
+        "finishes": 1693,
+        "accounts": 331,
+        "ranked_finishes": 1693
+      },
+      {
+        "tier": 2,
+        "finishes": 716,
+        "accounts": 134,
+        "ranked_finishes": 0
+      },
+      {
+        "tier": 3,
+        "finishes": 464,
+        "accounts": 71,
+        "ranked_finishes": 0
+      },
+      {
+        "tier": 4,
+        "finishes": 321,
+        "accounts": 35,
+        "ranked_finishes": 0
+      },
+      {
+        "tier": 5,
+        "finishes": 169,
+        "accounts": 13,
+        "ranked_finishes": 0
+      }
+    ]
+  }
+}

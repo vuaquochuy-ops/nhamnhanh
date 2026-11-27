@@ -1,0 +1,33 @@
+  ✓ danh mục: 65 dạng, mã duy nhất, đúng đường, d tăng dần trong từng đường
+  ✓ mọi dạng câu: đáp án là số nguyên 0–99999, đề không lỗi
+  ✓ tính chất từng dạng: nhớ / mượn / chia hết / căn đúng
+  ✓ dạng giữa thang không trộn biến thể khởi động: phân số rút gọn, tìm ẩn, luỹ thừa và chia
+  ✓ trọng số: mỗi đường chỉ xuất hiện từ level mở khoá
+  ✓ chuyển level mượt: phân bố câu đổi ≤ 8% giữa hai level liền nhau
+  ✓ độ khó trung bình bám d(L) ở giữa thang và không bao giờ giảm khi level tăng
+  ✓ nhãn bậc 1–5 suy ra từ d
+  ✓ cùng seed và cùng chuỗi level → cùng dãy đề; khác seed → khác
+  ✓ Blitz: bắt đầu level 1; 8 câu đầu đều, sau đó leo chậm dần và có trần 100
+  ✓ Blitz: sai hạ mức theo vùng khó, đổi câu, mất combo và 20 điểm
+  ✓ Blitz: bỏ qua hạ mức theo vùng khó, đổi câu, mất 30 điểm
+  ✓ điểm và thanh tốc độ tính từ d
+  ✓ 1v1 dùng thang mượt chung seed, cùng lộ trình độ khó với chơi đơn
+  ✓ câu liên tiếp khi đúng: không tụt d, không nhảy d quá 30%, bám mức mục tiêu
+  ✓ Sprint: cùng seed có cùng 20 câu, mỗi bước mục tiêu tăng dưới 13%
+  ✓ Sprint: sai/bỏ qua hạ mức và đổi câu, giữ điểm phạt và ba câu hồi phục
+  ✓ Blitz b7: sau 20 câu đúng theo đường cong, mục tiêu tăng dưới 13% mỗi câu đầu
+  ✓ ba chế độ: độ khó mục tiêu tăng đều tám câu đầu, bước giảm dần về sau; câu 20 ở L39
+  ✓ các vùng trung gian có nhiều dạng và không lặp ngay một dạng khi còn lựa chọn
+  ✓ dạng trung gian: hai hàng nhớ, trừ không mượn, chia hết, biểu thức đúng
+  ✓ đề thực tế: cuối 20 câu có thử thách rõ hơn khởi động, không luẩn quẩn nhóm dễ
+  ✓ server chấm lại ván Blitz thang kỹ năng: điểm và level khớp với engine
+  ✓ server gắn d và mã kỹ năng từ engine, không tin số client gửi
+  ✓ server từ chối nhật ký bị sửa
+  ✓ Sprint: câu thang mượt có d và mã kỹ năng; server gắn d và đúng/sai từ engine, bỏ qua cờ `correct` giả
+  ✓ Leo tháp: server chấm lại, gắn d và cờ hết giờ từ engine
+  ✓ câu bậc cũ (next / special) đều có d ước lượng hợp lý
+  ✓ phiên bản luật: Sprint s7, Blitz b8, tháp t4
+  ✓ mọi chế độ: sai vùng khó hạ nhanh, ba câu đúng giữ mức, câu thứ tư chỉ tăng một bước nhỏ
+  ✓ không sinh 2 mũ 12 ở bất kỳ seed nào của dạng S3
+
+PASS: 31 nhóm kiểm tra thang kỹ năng.

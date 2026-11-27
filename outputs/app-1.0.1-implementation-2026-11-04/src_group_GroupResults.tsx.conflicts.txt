@@ -1,0 +1,129 @@
+
+HUNK 0 APP:
+import { Animated, Platform, StyleSheet } from 'react-native';
+import { colors,num } from '../theme';
+import { nativeCard } from '../native/palette';
+WEB:
+import { Platform, StyleSheet } from 'react-native';
+import { colors,num } from '../theme';
+
+
+HUNK 1 APP:
+import { NativeMotion, at, useNativeTween } from '../components/useNativeMotion';
+const WEB=Platform.OS==='web';
+WEB:
+
+
+HUNK 2 APP:
+ // Native: cùng lịch bằng native driver (thanh dài → trượt → vương miện → tem); giảm chuyển động đứng ở trạng thái cuối.
+ const slideN=useNativeTween(key&&dy?key:null,{duration:SLIDE_MS,delay:SLIDE_AT,easing:'slide'});
+ const growN=useNativeTween(key&&r.before!==row.points?key+':g':null,{duration:GROW_MS,delay:GROW_AT,easing:'grow'});
+ const chipN=useNativeTween(key&&place?key+':a':null,{duration:360,delay:GROW_AT});
+ const moveN=useNativeTween(key&&delta?key+':m':null,{duration:340,delay:total});
+ const crownN=useNativeTween(key&&sole?key+':c':null,{duration:crownFrom!==null?520:400,delay:CROWN_AT,easing:'easeOut'});
+ const ghostN=useNativeTween(oldBadge?key+':old':null,{duration:150,delay:oldUntil});
+ const stampN=useNativeTween(animate&&result.bottom===row.id?result.id+':stamp':null,{duration:320,delay:STAMP_AT});
+ const from=row.points?Math.max(0,r.before)/row.points:0;
+ const pop=(v:Animated.Value,o:number[],y:number[],sc:number[])=>({opacity:at(v,[0,.6,1],o),transform:[{translateY:at(v,[0,.6,1],y)},{scale:at(v,[0,.6,1],sc)}]});
+ const crownStyle=crownFrom!==null?{opacity:at(crownN,[0,.5,1],[0,1,1]),transform:[{translateY:at(crownN,[0,.5,1],[crownFrom,crownFrom/2-34,0])},{rotate:at(crownN,[0,.5,1],['0deg','-20deg','0deg'])}]}:{transform:[{scale:at(crownN,[0,.5,1],[1,1.35,1])}]};
+ const width=`${max?Math.max(row.points?3:0,Math.round(row.points/max*100)):0}%` as const;
+ return <Animated.View ref={slide} style={[s.row,sole&&s.leader,row.id===myId&&s.me,dy>0&&{zIndex:2},!WEB&&{transform:[{translateY:at(slideN,[0,1],[dy,0])}]}]}>
+  <View style={s.rankCol}>
+   <NativeMotion style={!WEB&&sole&&crownStyle}><Text ref={crown} style={[s.rank,sole&&s.crown]}>{sole?'♛':row.rank}</Text></NativeMotion>
+   {oldBadge&&(WEB?<Text ref={ghost} style={[s.rank,ghostCrown&&s.crown,s.ghost,{opacity:0},sole&&{backgroundColor:'#FFF6CC'}]}>{oldBadge}</Text>
+    :<Animated.Text style={[s.rank,ghostCrown&&s.crown,s.ghost,sole&&{backgroundColor:'#FFF6CC'},{opacity:at(ghostN,[0,1],[1,0])}]}>{oldBadge}</Animated.Text>)}
+  </View>
+  <View style={s.identity}>
+   <View style={s.nameLine}><Text numberOfLines={1} style={s.name}><Text verbatim>{row.name}</Text>{row.id===myId?' · Bạn':''}</Text>
+    {place&&<NativeMotion style={!WEB&&[{flexShrink:0},pop(chipN,[0,1,1],[8,-3,0],[.6,1.15,1])]}><Text ref={chip} numberOfLines={1} style={[s.chip,(place.left||result.reason==='cancelled')&&s.chipMuted]}>{awardText(place,row,result)}</Text></NativeMotion>}
+    {delta!==0&&!!place&&<NativeMotion style={!WEB&&{opacity:at(moveN,[0,.6,1],[0,1,1]),transform:[{scale:at(moveN,[0,.6,1],[.4,1.3,1])}]}}><Text ref={move} style={[s.movement,{color:delta>0?colors.tick:colors.inkSoft}]}>{delta>0?'↑':'↓'}{Math.abs(delta)}</Text></NativeMotion>}</View>
+   <View style={s.track}><Animated.View ref={grow} style={[s.bar,{width},sole?s.barLeader:row.id===myId?s.barMe:null,!WEB&&{transformOrigin:'left',transform:[{scaleX:at(growN,[0,1],[from,1])}]}]}/></View>
+   <Text numberOfLines={1} style={s.meta}>{row.played} ván · {row.places[0]} lần nhất{!present?' · Đã rời':present.connected===false?' · Nối lại…':''}</Text>
+  </View>
+  <Text style={s.total}>{points}</Text>
+  {result.bottom===row.id&&!place?.left&&<Animated.View ref={stamp} style={[s.stamp,!WEB&&{opacity:at(stampN,[0,.7,1],[0,1,1]),transform:[{scale:at(stampN,[0,.7,1],[1.9,.94,1])},{rotate:at(stampN,[0,.7,1],['-12deg','-5deg','-5deg'])}]}]}><Text style={s.stampText}>BÉT VÁN · NGU NHẤT PHÒNG</Text></Animated.View>}
+ </Animated.View>;
+WEB:
+ const width=`${max?Math.max(row.points?3:0,Math.round(row.points/max*100)):0}%` as const;
+ return <View ref={slide} style={[s.row,sole&&s.leader,row.id===myId&&s.me,dy>0&&{zIndex:2}]}>
+  <View style={s.rankCol}>
+   <Text ref={crown} style={[s.rank,sole&&s.crown]}>{sole?'♛':row.rank}</Text>
+   {oldBadge&&<Text ref={ghost} style={[s.rank,ghostCrown&&s.crown,s.ghost,{opacity:0},sole&&{backgroundColor:'#FFF6CC'}]}>{oldBadge}</Text>}
+  </View>
+  <View style={s.identity}>
+   <View style={s.nameLine}><Text numberOfLines={1} style={s.name}><Text verbatim>{row.name}</Text>{row.id===myId?' · Bạn':''}</Text>
+    {place&&<Text ref={chip} numberOfLines={1} style={[s.chip,(place.left||result.reason==='cancelled')&&s.chipMuted]}>{awardText(place,row,result)}</Text>}
+    {delta!==0&&!!place&&<Text ref={move} style={[s.movement,{color:delta>0?colors.tick:colors.inkSoft}]}>{delta>0?'↑':'↓'}{Math.abs(delta)}</Text>}</View>
+   <View style={s.track}><View ref={grow} style={[s.bar,{width},sole?s.barLeader:row.id===myId?s.barMe:null]}/></View>
+   <Text numberOfLines={1} style={s.meta}>{row.played} ván · {row.places[0]} lần nhất{!present?' · Đã rời':present.connected===false?' · Nối lại…':''}</Text>
+  </View>
+  <Text style={s.total}>{points}</Text>
+  {result.bottom===row.id&&!place?.left&&<View ref={stamp} style={s.stamp}><Text style={s.stampText}>BÉT VÁN · NGU NHẤT PHÒNG</Text></View>}
+ </View>;
+}
+/** Bảng tổng buổi dạng đua thanh điểm: mở theo thứ tự trước ván, thanh dài thêm điểm vừa cộng rồi các hàng trượt về hạng mới. */
+function RaceBoard({room,myId,animate,rows}:{room:GroupSnapshot;myId:string;animate:boolean;rows:RaceRow[]}){
+ const session=room.session!,max=Math.max(1,...session.standings.map(r=>r.points));
+ const leader=rows.find(r=>r.row.rank===1&&session.standings.filter(x=>x.rank===1).length===1);
+ const oldLeader=leader&&session.last!.leaderChanged?rows.find(r=>r.row.previousRank===1&&r.row.id!==leader.row.id):undefined;
+ const crownFrom=leader&&oldLeader?(oldLeader.newIndex-leader.newIndex)*ROW_H:null;
+ const banner=useWebMotion<Text>(animate&&oldLeader?session.last!.id+':overtake':null,[{opacity:0,transform:'scale(.3) rotate(-8deg)'},{opacity:1,transform:'scale(1.12) rotate(3deg)',offset:.6},{opacity:1,transform:'scale(1) rotate(-2deg)'}],{duration:380,delay:CROWN_AT+200});
+ return <>
+  {leader&&oldLeader&&<Text ref={banner} verbatim style={[s.overtake,animate&&Platform.OS==='web'&&{opacity:0}]}>{t('{0} vượt {1}!',{'0':leader.row.name,'1':oldLeader.row.name})}</Text>}
+  <View style={s.race}>{rows.map(r=><RaceLine key={session.last!.id+r.row.id} r={r} max={max} myId={myId} room={room} animate={animate} crownFrom={r===leader?crownFrom:null} ghostCrown={r===oldLeader}/>)}</View>
+ </>;
+}
+const hearts=(n:number)=>'♥'.repeat(Math.max(0,n))+'♡'.repeat(Math.max(0,3-n));
+/** Chi tiết ván vừa rồi: bốn ô số của bạn rồi bảng hạng ván với thanh câu đúng, tim và câu phạt còn lại. */
+function RoundDetail({result,mine,myId}:{result:GroupRound;mine:GroupRoundPlayer;myId:string}){
+ const tiles:[string,string][]=[['Câu đúng',`${mine.correct}/30`],['Combo tốt nhất',`×${mine.bestCombo}`],['Gửi phạt',String(mine.sent)],['Nhận phạt',String(mine.received)]];
+ return <View style={s.detail}>
+  <View style={s.tiles}>{tiles.map(([label,value])=><View key={label} style={s.tile}><Text verbatim style={s.tileValue}>{value}</Text><Text style={s.tileLabel}>{label}</Text></View>)}</View>
+  <View style={s.detailLine}><Text verbatim style={s.hearts}>{hearts(mine.hearts)}</Text><Text style={s.meta}>{mine.debt} câu phạt còn lại · {mine.score.toLocaleString(localeTag())} điểm giải toán</Text></View>
+  <Text style={s.metaSoft}>Điểm giải toán không phải điểm buổi. Thứ hạng ván theo luật đua.</Text>
+  <Text style={s.detailHead}>Thứ hạng ván {result.number}</Text>
+  {[...result.players].sort((a,b)=>a.place-b.place).map(p=><View key={p.id} style={[s.placeRow,p.id===myId&&s.placeMe]}>
+   <View style={[s.placeBadge,p.place===1&&!p.left&&s.placeFirst]}><Text style={s.placeNum}>{p.place}</Text></View>
+   <View style={s.placeMain}>
+    <Text numberOfLines={1} style={s.placeName}><Text verbatim>{p.name}</Text>{p.id===myId?' · Bạn':''}</Text>
+    {p.left?<Text style={s.meta}>Rời trận</Text>:<View style={s.placeTrack}><View style={[s.placeBar,{width:`${Math.round(Math.min(30,p.correct)/30*100)}%`},p.id===myId&&s.barMe]}/></View>}
+   </View>
+   {!p.left&&<View style={s.placeStats}><Text verbatim style={s.placeCorrect}>{p.correct}/30</Text><Text verbatim style={s.heartsSmall}>{hearts(p.hearts)}</Text>{p.debt>0&&<Text style={s.debt}>{p.debt} câu phạt</Text>}</View>}
+  </View>)}
+ </View>;
+
+
+HUNK 3 APP:
+  <View style={s.boardShell}><View style={s.board}>
+   <View style={s.boardHead}><Text style={s.boardTitle}>{session.closed?'AI ĐÃ LÀM TRÙM?':'AI ĐANG LÀM TRÙM?'}</Text><Text style={s.meta}>CẢ BUỔI · {session.rounds} VÁN</Text></View>
+   {rows.length?<RaceBoard room={room} myId={myId} animate={animate} rows={rows}/>:<Text style={s.empty}>Buổi này chưa có ván tính điểm.</Text>}
+   {room.members.filter(m=>!session.standings.some(r=>r.id===m.id)).map(m=><View key={m.id} style={s.newcomer}><Text style={s.secondary}><Text verbatim>{m.name}</Text>{m.id===myId?' · Bạn':''}</Text><Text style={s.meta}>Mới vào · Chưa chơi</Text></View>)}
+  </View></View>
+WEB:
+  <View style={s.board}>
+   <View style={s.boardHead}><Text style={s.boardTitle}>{session.closed?'AI ĐÃ LÀM TRÙM?':'AI ĐANG LÀM TRÙM?'}</Text><Text style={s.meta}>CẢ BUỔI · {session.rounds} VÁN</Text></View>
+   {rows.length?<RaceBoard room={room} myId={myId} animate={animate} rows={rows}/>:<Text style={s.empty}>Buổi này chưa có ván tính điểm.</Text>}
+   {room.members.filter(m=>!session.standings.some(r=>r.id===m.id)).map(m=><View key={m.id} style={s.newcomer}><Text style={s.secondary}><Text verbatim>{m.name}</Text>{m.id===myId?' · Bạn':''}</Text><Text style={s.meta}>Mới vào · Chưa chơi</Text></View>)}
+  </View>
+
+
+HUNK 4 APP:
+const s=StyleSheet.create({root:{gap:14},roundStrip:{alignSelf:'center',borderRadius:10,borderWidth:1.5,borderColor:colors.ink,backgroundColor:'#FFF6CC',paddingVertical:7,paddingHorizontal:14},roundText:{fontSize:14,lineHeight:21,fontWeight:'700',color:colors.ink,textAlign:'center'},
+ boardShell:{...nativeCard,borderWidth:0},board:{borderWidth:1.5,borderColor:colors.ink,borderRadius:18,overflow:'hidden',backgroundColor:colors.key},boardHead:{padding:14,gap:5},boardTitle:{fontSize:23,fontWeight:'900',color:colors.ink},
+ race:{position:'relative'},
+ row:{height:ROW_H,flexDirection:'row',alignItems:'center',gap:10,paddingHorizontal:12,borderTopWidth:1,borderColor:colors.gridMajor,backgroundColor:colors.key},
+ leader:{backgroundColor:'#FFF6CC'},me:{borderLeftWidth:4,borderLeftColor:colors.ink,paddingLeft:8},
+ rankCol:{width:30,alignItems:'center',justifyContent:'center'},rank:{fontSize:24,fontWeight:'900',color:colors.inkSoft,textAlign:'center',...num},crown:{color:'#C99A06',fontSize:26},ghost:{position:'absolute',backgroundColor:colors.key,width:30},
+WEB:
+const s=StyleSheet.create({root:{gap:14},roundStrip:{alignSelf:'center',borderRadius:8,borderWidth:1.5,borderStyle:'dashed',borderColor:colors.ink,backgroundColor:colors.key,paddingVertical:8,paddingHorizontal:14},roundText:{fontSize:14,lineHeight:21,fontWeight:'700',color:colors.ink,textAlign:'center'},
+ board:{borderWidth:1.5,borderColor:colors.ink,borderRadius:14,overflow:'hidden',backgroundColor:colors.paper},boardHead:{padding:14,gap:5},boardTitle:{fontSize:23,fontWeight:'900',color:colors.ink},
+ race:{position:'relative'},
+ row:{height:ROW_H,flexDirection:'row',alignItems:'center',gap:10,paddingHorizontal:12,borderTopWidth:1,borderColor:colors.gridMajor,backgroundColor:colors.paper},
+ leader:{backgroundColor:'#FFF6CC'},me:{borderLeftWidth:4,borderLeftColor:colors.ink,paddingLeft:8},
+ rankCol:{width:30,alignItems:'center',justifyContent:'center'},rank:{fontSize:24,fontWeight:'900',color:colors.inkSoft,textAlign:'center',...num},crown:{color:'#C99A06',fontSize:26},ghost:{position:'absolute',backgroundColor:colors.paper,width:30},
+
+
+HUNK 5 APP:
+ challenge:{fontSize:17,lineHeight:25,fontWeight:'800',color:colors.ink,textAlign:'center',paddingVertical:10,paddingHorizontal:14,borderRadius:14,borderWidth:1.5,borderColor:colors.ink,backgroundColor:'#FFF6CC',overflow:'hidden'},secondary:{fontSize:14,lineHeight:21,fontWeight:'700',color:colors.ink},disclosure:{minHeight:48,paddingHorizontal:14,flexDirection:'row',alignItems:'center',justifyContent:'space-between',borderWidth:1.5,borderColor:colors.ink,borderRadius:14,backgroundColor:colors.key},detail:{gap:7,padding:14,backgroundColor:colors.key,borderRadius:14,borderWidth:1,borderColor:colors.gridMajor,marginTop:-6},empty:{padding:16,fontSize:14,color:colors.inkSoft},newcomer:{padding:12,borderTopWidth:1,borderColor:colors.gridMajor,flexDirection:'row',justifyContent:'space-between',gap:8},tiles:{flexDirection:'row',flexWrap:'wrap',gap:8},tile:{flexGrow:1,flexBasis:'22%',minWidth:66,paddingVertical:8,paddingHorizontal:6,borderRadius:10,borderWidth:1.5,borderColor:colors.ink,backgroundColor:colors.key,alignItems:'center'},tileValue:{fontSize:20,lineHeight:24,fontWeight:'900',color:colors.ink,...num},tileLabel:{fontSize:10,lineHeight:13,fontWeight:'800',color:colors.inkSoft,textAlign:'center'},
+WEB:
+ challenge:{fontSize:17,lineHeight:25,fontWeight:'800',color:colors.ink,textAlign:'center',paddingVertical:8,paddingHorizontal:12,borderRadius:10,backgroundColor:'rgba(255,228,92,0.55)'},secondary:{fontSize:14,lineHeight:21,fontWeight:'700',color:colors.ink},disclosure:{minHeight:44,paddingHorizontal:12,flexDirection:'row',alignItems:'center',justifyContent:'space-between',borderWidth:1,borderColor:colors.gridMajor,borderRadius:9},detail:{gap:7,padding:12,backgroundColor:'rgba(255,255,255,.55)',borderRadius:9},empty:{padding:16,fontSize:14,color:colors.inkSoft},newcomer:{padding:12,borderTopWidth:1,borderColor:colors.gridMajor,flexDirection:'row',justifyContent:'space-between',gap:8},tiles:{flexDirection:'row',flexWrap:'wrap',gap:8},tile:{flexGrow:1,flexBasis:'22%',minWidth:66,paddingVertical:8,paddingHorizontal:6,borderRadius:10,borderWidth:1.5,borderColor:colors.ink,backgroundColor:colors.key,alignItems:'center'},tileValue:{fontSize:20,lineHeight:24,fontWeight:'900',color:colors.ink,...num},tileLabel:{fontSize:10,lineHeight:13,fontWeight:'800',color:colors.inkSoft,textAlign:'center'},

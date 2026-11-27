@@ -1,0 +1,59 @@
+{
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "00008020-001103261104003A",
+      "--timeout",
+      "15",
+      "--terminate-existing",
+      "--json-output",
+      "../../outputs/release-1.0.1-2026-11-05/qa/ipad-qa-endpoint-launch.json",
+      "com.nhamnhanh.app"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "success",
+    "version" : "651.13.5"
+  },
+  "result" : {
+    "deviceIdentifier" : "0232BBDC-A30D-576B-A26D-DE49F235FE2E",
+    "launchOptions" : {
+      "activatedWhenStarted" : true,
+      "arguments" : [
+
+      ],
+      "environmentVariables" : {
+        "TERM" : "dumb"
+      },
+      "platformSpecificOptions" : {
+
+      },
+      "startStopped" : false,
+      "terminateExistingInstances" : true,
+      "user" : {
+        "active" : true
+      }
+    },
+    "process" : {
+      "auditToken" : [
+        4294967295,
+        501,
+        501,
+        501,
+        501,
+        2466,
+        0,
+        6693
+      ],
+      "executable" : "file:///private/var/containers/Bundle/Application/C6C95D0F-96E7-4399-9451-830D5E6AEBA6/NhamReleaseQA-device.app/NhmNhanh",
+      "processIdentifier" : 2466
+    }
+  }
+}

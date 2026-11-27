@@ -1,0 +1,210 @@
+{
+ "A_first_mode": {
+  "sprint": {
+   "n": 5766,
+   "D1": 10.3,
+   "van_dau_xong": 60.5,
+   "van_dau_giay_p25_p50_p75": [
+    46.8,
+    55.6,
+    68.8
+   ],
+   "bo_giua_van_dau_giay_trung_vi": 19.5,
+   "van_dau_co_loi": 92.2,
+   "choi_lai_cung_che_do_ge2_van_xong": 47.2,
+   "van_xong_ngay_dau_trung_vi": 2.0,
+   "ngay_dau_ge3_van_co_van_sau_tot_hon_van_dau": 83.2
+  },
+  "blitz": {
+   "n": 1676,
+   "D1": 17.8,
+   "van_dau_xong": 70.7,
+   "van_dau_giay_p25_p50_p75": [
+    60.0,
+    60.0,
+    60.0
+   ],
+   "bo_giua_van_dau_giay_trung_vi": 16.7,
+   "van_dau_co_loi": 92.2,
+   "choi_lai_cung_che_do_ge2_van_xong": 54.1,
+   "van_xong_ngay_dau_trung_vi": 3.0,
+   "ngay_dau_ge3_van_co_van_sau_tot_hon_van_dau": 89.2
+  },
+  "sprint_D1_theo_giay_van_dau": {
+   "45-60": {
+    "n": 1391,
+    "D1": 10.9
+   },
+   "60-90": {
+    "n": 1109,
+    "D1": 9.6
+   },
+   "90+": {
+    "n": 305,
+    "D1": 8.9
+   },
+   "<45": {
+    "n": 681,
+    "D1": 12.8
+   }
+  },
+  "blitz_D1_theo_diem_van_dau": {
+   "1000-1999": {
+    "n": 409,
+    "D1": 21.0
+   },
+   "2000+": {
+    "n": 139,
+    "D1": 15.1
+   },
+   "500-999": {
+    "n": 381,
+    "D1": 19.2
+   },
+   "<500": {
+    "n": 256,
+    "D1": 16.4
+   }
+  }
+ },
+ "B_second_session_day0": {
+  "n": 1135,
+  "pct_of_E1": 13.1,
+  "gio_tu_van_dau": {
+   "6h+": 266,
+   "<2h": 433,
+   "2-6h": 436
+  },
+  "van_dau_phien2_vao_tu": {
+   "menu": 57.3,
+   "None": 13.6,
+   "entry": 11.7,
+   "versus": 7.8,
+   "result": 4.8,
+   "group": 3.9
+  },
+  "cung_che_do_van_dau": 56.4,
+  "pha_ky_luc_trong_phien2": 39.7
+ },
+ "B_D1_by_first_hour": {
+  "0-6": {
+   "n": 878,
+   "D1": 6.3,
+   "ge2_phien": 13.6
+  },
+  "12-18": {
+   "n": 3299,
+   "D1": 10.5,
+   "ge2_phien": 13.5
+  },
+  "18-24": {
+   "n": 2351,
+   "D1": 17.8,
+   "ge2_phien": 7.4
+  },
+  "6-12": {
+   "n": 2125,
+   "D1": 9.5,
+   "ge2_phien": 18.7
+  }
+ },
+ "C_last_play_day0": {
+  "bo_khong_quay_lai": {
+   "n": 6981,
+   "xong_thuong": 34.1,
+   "xong_ky_luc": 27.0,
+   "bo_giua_dong_tab": 24.5,
+   "bo_giua_navigation": 9.0,
+   "xong_te_hon": 3.2,
+   "bo_giua_restart": 0.7,
+   "bo_giua_opponent_left": 0.4
+  },
+  "quay_lai_D1": {
+   "n": 1021,
+   "xong_thuong": 39.1,
+   "xong_ky_luc": 24.9,
+   "bo_giua_dong_tab": 18.3,
+   "bo_giua_navigation": 9.6,
+   "xong_te_hon": 5.2,
+   "bo_giua_background": 1.2,
+   "bo_giua_restart": 1.1
+  }
+ },
+ "D_headroom": {
+  "van_dau_blitz": {
+   "bo_chua_cham": 79.7,
+   "trung_thanh_da_cham": 42.6
+  },
+  "xong_ge2_che_do": {
+   "bo_chua_cham": 74.8,
+   "trung_thanh_da_cham": 68.2
+  },
+  "ge2_phien_trong_ngay": {
+   "bo_chua_cham": 92.4,
+   "trung_thanh_da_cham": 51.1
+  },
+  "co_tai_khoan": {
+   "bo_chua_cham": 94.7,
+   "trung_thanh_da_cham": 34.7
+  },
+  "xem_bang_xep_hang": {
+   "bo_chua_cham": 91.4,
+   "trung_thanh_da_cham": 28.4
+  },
+  "bam_choi_lai_ge1": {
+   "bo_chua_cham": 69.4,
+   "trung_thanh_da_cham": 56.8
+  },
+  "choi_ge5_phut": {
+   "bo_chua_cham": 78.2,
+   "trung_thanh_da_cham": 67.6
+  }
+ },
+ "D_touch_count": {
+  "0": {
+   "n": 2949,
+   "D1": 4.2,
+   "R7": 7.4
+  },
+  "1": {
+   "n": 2240,
+   "D1": 6.8,
+   "R7": 13.1
+  },
+  "2": {
+   "n": 1251,
+   "D1": 12.6,
+   "R7": 17.7
+  },
+  "3": {
+   "n": 1044,
+   "D1": 17.6,
+   "R7": 30.1
+  },
+  "4": {
+   "n": 640,
+   "D1": 28.1,
+   "R7": 42.0
+  },
+  "5": {
+   "n": 529,
+   "D1": 42.2,
+   "R7": 53.4
+  }
+ },
+ "D_sprint_first_then_try_blitz": {
+  "co": {
+   "n": 1618,
+   "D1": 18.5
+  },
+  "khong": {
+   "n": 4148,
+   "D1": 7.2
+  },
+  "MH": {
+   "OR": 1.43,
+   "lo": 1.17,
+   "hi": 1.75
+  }
+ }
+}

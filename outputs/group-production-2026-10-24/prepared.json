@@ -1,0 +1,28 @@
+{
+  "preparedAt": "2026-10-24T07:53:52.826715+00:00",
+  "sourceCommit": "a500a2f226b08cb1c18a7450f0e82ebe4dca6934",
+  "sourceBranch": "codex/group-entry-retry",
+  "previousMain": "bf9a7973619b85ea76c913d95a9fad66ee60ad5e",
+  "changedFiles": [
+    "CLAUDE.md",
+    "docs/GROUP_CONNECTION.md",
+    "server/groupconnectionclienttest.cjs",
+    "server/package.json",
+    "src/i18n/en.json",
+    "src/net/useGroup.ts",
+    "src/screens/GroupScreen.tsx"
+  ],
+  "productionUrl": "https://nham-nhanh.vercel.app/",
+  "productionServer": "https://nham-nhanh-giai-doan-1-production.up.railway.app",
+  "localBundle": "_expo/static/js/web/index-3ac07712e81d693ca544c1fe8b5340d2.js",
+  "pushedAt": "2026-10-24T07:55:14Z",
+  "phase": "live",
+  "suitesPassed": 78,
+  "railwayDeployment": "27df5ce5-efcc-4760-bfae-fc4603617279",
+  "vercelDeployment": "FjFLGoYRwiXDNe1tPMB6UXgzXF1a",
+  "vercelSuccessAt": "2026-10-24T07:55:37Z",
+  "railwaySuccessAt": "2026-10-24T07:55:50Z",
+  "httpVerifiedAt": "2026-10-24T07:59:53Z",
+  "browserQA": "partial: correct bundle and join enabled while connecting; blocked before clicking join",
+  "remainingFinding": "eventLoopMaxMs 38185 cumulative; health current 146\u2013231 ms, root cause unknown"
+}

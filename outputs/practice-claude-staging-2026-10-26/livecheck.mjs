@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import * as E from '../../work/tower-practice-staging/server/practiceLibrary/engine.js';
+const data=JSON.parse(await fs.readFile(new URL('../../work/tower-practice-staging/server/practiceLibrary/learning-library.json',import.meta.url),'utf8'));
+const base='https://nham-practice-web-staging.up.railway.app';
+const root=await fetch(base+'/');assert.equal(root.status,200);const html=await root.text();const bundle=html.match(/src="([^"]*index-[^"]+\.js)"/)?.[1];assert.ok(bundle);
+const body=await (await fetch(new URL(bundle,base))).text();assert.ok(body.includes('practice-library-v2'),'new library bundle missing');assert.ok(body.includes('serverCompletion'),'server completion adapter missing');
+const first=await fetch(base+'/api/training?hub=1');assert.equal(first.status,200);const cookie=first.headers.get('set-cookie')?.split(';')[0];assert.ok(cookie);const initial=await first.json();assert.equal(initial.environment,'staging');assert.equal(initial.libraryV2.contentVersion,'library-83-20261026-fcfefb55');assert.deepEqual(initial.libraryV2.completion,{});assert.deepEqual(initial.libraryHome.directions,[]);
+let record,seq=0;const id='M3';
+const req=async(body)=>{const r=await fetch(base+'/api/training'+(body?'':'?hub=1'),{method:body?'POST':'GET',headers:{cookie,origin:base,'x-nham-client':'1','content-type':'application/json'},...(body?{body:JSON.stringify(body)}:{})});assert.equal(r.status,200,'HTTP '+r.status);return r.json()};
+const act=async(action,more={})=>{const x=await req({policyVersion:'practice-library-v2',requestId:'release-e0062e7-'+(++seq),courseId:id,action,...(record?{revision:record.revision,epoch:record.epoch,token:record.state.runId}:{}),...more});record=x.libraryV2.sessions[id];return x};
+await act('OPEN');await act('START',{phase:'learn'});await act('SUBMIT',{answer:'999999999'});assert.equal(record.state.mistakes,1);assert.deepEqual(record.state.values,{});
+while(!record.state.solved){await act('SUBMIT',{answer:String(E.task(data,record.state).value)})}await act('NEXT');assert.equal(record.state.completion.M3.learn,true);
+await act('START',{phase:'exam'});for(let i=0;i<20;i++){await act('BEGIN');const q=E.question(data,record.state);await act('SUBMIT',{answer:String(i<2?q.answer+100000:q.answer),elapsed:1});await act('EXAM_NEXT')}
+assert.equal(record.state.view,'result');assert.equal(record.state.examRows.length,20);assert.equal(record.state.examRows.filter(x=>x.qualified).length,18);assert.equal(record.state.completion.M3.exam,true);
+const reload=await req();assert.equal(reload.libraryV2.completion.M3.exam,true);assert.deepEqual(reload.operationProgress,initial.operationProgress);assert.equal(reload.operationSession,initial.operationSession);
+const other=await (await fetch(base+'/api/training?hub=1')).json();assert.deepEqual(other.libraryV2.completion,{});
+const health=await fetch(base+'/health');assert.equal(health.status,200);
+const evidence={status:'PASS',timeUtc:new Date().toISOString(),timeVn:new Date().toLocaleString('sv-SE',{timeZone:'Asia/Ho_Chi_Minh'})+' VN',commit:'e0062e7d7eb96fd4c41b8411bc1689750da80d82',base,bundle,requests:seq,checks:['new Expo v2 bundle','health200','staging API/content version','actual empty selector','learn wrong/correct','server18/20 master','reload persists completion','guest owner isolation','legacy progress/session unchanged'],scope:'Dedicated synthetic staging guests only; no ranked runs, test fixture reset, production or native actions',limits:'HTTP only; browser disabled in Work settings; no new integrated phone/audio acceptance'};
+await fs.writeFile(new URL('./live.json',import.meta.url),JSON.stringify(evidence,null,2)+'\n');console.log(JSON.stringify(evidence));

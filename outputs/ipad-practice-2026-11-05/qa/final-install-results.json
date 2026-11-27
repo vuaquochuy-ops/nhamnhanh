@@ -1,0 +1,21 @@
+[
+  {
+    "action": "ipad-install32",
+    "exit": 0
+  },
+  {
+    "action": "ipad-launch32",
+    "exit": 1
+  },
+  {
+    "action": "ipad-version32",
+    "exit": 0,
+    "evidence": "ipad-version32.json"
+  },
+  {
+    "action": "ipad-launch32-retry",
+    "exit": 0,
+    "processIdentifier": 2364,
+    "evidence": "ipad-launch32-retry.json"
+  }
+]

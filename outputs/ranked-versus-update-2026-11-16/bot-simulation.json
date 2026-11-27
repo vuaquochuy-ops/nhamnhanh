@@ -1,0 +1,782 @@
+{
+  "snapshotAtVN": "2026-11-13T14:40:51.319000+07:00",
+  "lastReceivedAtVN": "2026-11-13T14:40:49.417000+07:00",
+  "method": "Skill-conditioned bootstrap replay of held-out human observations; SHA256(play) modulo 5 separates validation plays from skill profile fitting and speed calibration. Generated pools differ from historical questions; not a live fairness validation. Missing band/skill observations borrow the nearest band and are counted.",
+  "unit": "simulated matches / source plays",
+  "results": [
+    {
+      "band": 1100,
+      "pool": "Lớp 1–3",
+      "trainPlays": 50,
+      "validationPlays": 10,
+      "speedFactor": 0.9065,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.5333333333333333,
+        "durationP10": 81317.21467376873,
+        "durationP50": 101959,
+        "durationP90": 121748,
+        "borrowedSkillObservations": 8154,
+        "observations": 10429
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.30333333333333334,
+        "durationP10": 75173.03100159019,
+        "durationP50": 95062,
+        "durationP90": 117865,
+        "borrowedSkillObservations": 19718,
+        "observations": 19718
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.38666666666666666,
+        "durationP10": 75147,
+        "durationP50": 96279,
+        "durationP90": 115947,
+        "borrowedSkillObservations": 9918,
+        "observations": 9918
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.31,
+        "durationP10": 77350,
+        "durationP50": 96808,
+        "durationP90": 118106,
+        "borrowedSkillObservations": 9895,
+        "observations": 9895
+      }
+    },
+    {
+      "band": 1200,
+      "pool": "Lớp 1–3",
+      "trainPlays": 115,
+      "validationPlays": 25,
+      "speedFactor": 0.9276,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.51,
+        "durationP10": 78098,
+        "durationP50": 103733.12133578956,
+        "durationP90": 127417,
+        "borrowedSkillObservations": 5168,
+        "observations": 10086
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.38,
+        "durationP10": 75795,
+        "durationP50": 95642.7522682026,
+        "durationP90": 118375.51343633235,
+        "borrowedSkillObservations": 19856,
+        "observations": 19856
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.52,
+        "durationP10": 71381,
+        "durationP50": 93867.8580529876,
+        "durationP90": 112520.50364308432,
+        "borrowedSkillObservations": 9672,
+        "observations": 9672
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.3233333333333333,
+        "durationP10": 75864,
+        "durationP50": 96225,
+        "durationP90": 118155.80135210976,
+        "borrowedSkillObservations": 9871,
+        "observations": 9871
+      }
+    },
+    {
+      "band": 1250,
+      "pool": "Lớp 1–3",
+      "trainPlays": 97,
+      "validationPlays": 23,
+      "speedFactor": 0.9224,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.5066666666666667,
+        "durationP10": 74878.1379259266,
+        "durationP50": 94293.00379070267,
+        "durationP90": 116342.25023954362,
+        "borrowedSkillObservations": 5815,
+        "observations": 10111
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.365,
+        "durationP10": 73642.8539096564,
+        "durationP50": 91706,
+        "durationP90": 110132,
+        "borrowedSkillObservations": 20083,
+        "observations": 20083
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.5666666666666667,
+        "durationP10": 69192.28248948976,
+        "durationP50": 87373.74050790071,
+        "durationP90": 106287,
+        "borrowedSkillObservations": 9603,
+        "observations": 9603
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.24333333333333335,
+        "durationP10": 74661,
+        "durationP50": 94441,
+        "durationP90": 112168.03930506483,
+        "borrowedSkillObservations": 10214,
+        "observations": 10214
+      }
+    },
+    {
+      "band": 1300,
+      "pool": "Lớp 4–6",
+      "trainPlays": 125,
+      "validationPlays": 43,
+      "speedFactor": 0.9065,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.48333333333333334,
+        "durationP10": 85358,
+        "durationP50": 107592.45875392109,
+        "durationP90": 127740,
+        "borrowedSkillObservations": 7397,
+        "observations": 10062
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.47833333333333333,
+        "durationP10": 81348.41139324382,
+        "durationP50": 104836,
+        "durationP90": 128694.51391361281,
+        "borrowedSkillObservations": 18854,
+        "observations": 20053
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.71,
+        "durationP10": 73923.41139324382,
+        "durationP50": 96301.49209200591,
+        "durationP90": 120278,
+        "borrowedSkillObservations": 8757,
+        "observations": 9357
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.32666666666666666,
+        "durationP10": 83582.73418829218,
+        "durationP50": 104804.51282547414,
+        "durationP90": 127476,
+        "borrowedSkillObservations": 9537,
+        "observations": 10137
+      }
+    },
+    {
+      "band": 1350,
+      "pool": "Lớp 4–6",
+      "trainPlays": 432,
+      "validationPlays": 98,
+      "speedFactor": 0.896,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.53,
+        "durationP10": 78900.50695891306,
+        "durationP50": 99944,
+        "durationP90": 119603.26051007211,
+        "borrowedSkillObservations": 2051,
+        "observations": 10011
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.44166666666666665,
+        "durationP10": 77545,
+        "durationP50": 98092.17168245837,
+        "durationP90": 118307,
+        "borrowedSkillObservations": 14554,
+        "observations": 19783
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.7666666666666667,
+        "durationP10": 66175.86309204623,
+        "durationP50": 90182.4552456811,
+        "durationP90": 110269,
+        "borrowedSkillObservations": 6747,
+        "observations": 9176
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.33666666666666667,
+        "durationP10": 80650.13027435541,
+        "durationP50": 100159.83691788465,
+        "durationP90": 121790,
+        "borrowedSkillObservations": 7432,
+        "observations": 10130
+      }
+    },
+    {
+      "band": 1400,
+      "pool": "Lớp 4–6",
+      "trainPlays": 751,
+      "validationPlays": 197,
+      "speedFactor": 0.8854,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.52,
+        "durationP10": 74817,
+        "durationP50": 95328,
+        "durationP90": 115177,
+        "borrowedSkillObservations": 989,
+        "observations": 9629
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.585,
+        "durationP10": 74046.09560430795,
+        "durationP50": 92957.75642834604,
+        "durationP90": 112690,
+        "borrowedSkillObservations": 7216,
+        "observations": 19501
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.7133333333333334,
+        "durationP10": 67029.36496289447,
+        "durationP50": 87922,
+        "durationP90": 106402.80224783719,
+        "borrowedSkillObservations": 3382,
+        "observations": 9169
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.36,
+        "durationP10": 75977.85894871503,
+        "durationP50": 96617,
+        "durationP90": 117138,
+        "borrowedSkillObservations": 3733,
+        "observations": 10121
+      }
+    },
+    {
+      "band": 1450,
+      "pool": "Lớp 7–8",
+      "trainPlays": 1697,
+      "validationPlays": 445,
+      "speedFactor": 0.9909,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.5066666666666667,
+        "durationP10": 87776.24351830035,
+        "durationP50": 107848.78767616674,
+        "durationP90": 136418,
+        "borrowedSkillObservations": 1834,
+        "observations": 10097
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.61,
+        "durationP10": 87273.9616783075,
+        "durationP50": 112796,
+        "durationP90": 137570.7751947604,
+        "borrowedSkillObservations": 5375,
+        "observations": 19715
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.74,
+        "durationP10": 78500,
+        "durationP50": 109232.11654699966,
+        "durationP90": 131136.93115159124,
+        "borrowedSkillObservations": 2585,
+        "observations": 9506
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.24,
+        "durationP10": 93295,
+        "durationP50": 117341,
+        "durationP90": 142268,
+        "borrowedSkillObservations": 2867,
+        "observations": 10409
+      }
+    },
+    {
+      "band": 1500,
+      "pool": "Lớp 7–8",
+      "trainPlays": 2143,
+      "validationPlays": 506,
+      "speedFactor": 0.9276,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.47,
+        "durationP10": 87430,
+        "durationP50": 107237.32333814725,
+        "durationP90": 128895.00163123757,
+        "borrowedSkillObservations": 0,
+        "observations": 10300
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.4866666666666667,
+        "durationP10": 85105,
+        "durationP50": 107655.8921289891,
+        "durationP90": 128738.36320506409,
+        "borrowedSkillObservations": 3720,
+        "observations": 20296
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.7333333333333333,
+        "durationP10": 74790.35885250941,
+        "durationP50": 99078.24653889239,
+        "durationP90": 123935.51916189492,
+        "borrowedSkillObservations": 1696,
+        "observations": 9390
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.31,
+        "durationP10": 86424,
+        "durationP50": 109042,
+        "durationP90": 133246.6838238351,
+        "borrowedSkillObservations": 1904,
+        "observations": 10371
+      }
+    },
+    {
+      "band": 1550,
+      "pool": "Lớp 9–10",
+      "trainPlays": 2614,
+      "validationPlays": 600,
+      "speedFactor": 0.9329,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.4866666666666667,
+        "durationP10": 95690,
+        "durationP50": 122597,
+        "durationP90": 150894.64090172574,
+        "borrowedSkillObservations": 1906,
+        "observations": 10295
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.5016666666666667,
+        "durationP10": 96128.2674815841,
+        "durationP50": 121306,
+        "durationP90": 146488.56845502555,
+        "borrowedSkillObservations": 7513,
+        "observations": 20510
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.7833333333333333,
+        "durationP10": 81040.91415981948,
+        "durationP50": 109881,
+        "durationP90": 135458.26856972277,
+        "borrowedSkillObservations": 3377,
+        "observations": 9371
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.46,
+        "durationP10": 97051.19113537669,
+        "durationP50": 124195,
+        "durationP90": 148064.96868442,
+        "borrowedSkillObservations": 3789,
+        "observations": 10313
+      }
+    },
+    {
+      "band": 1600,
+      "pool": "Lớp 9–10",
+      "trainPlays": 4813,
+      "validationPlays": 1272,
+      "speedFactor": 0.9646,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.53,
+        "durationP10": 91961.79815591872,
+        "durationP50": 115541,
+        "durationP90": 139801,
+        "borrowedSkillObservations": 925,
+        "observations": 10201
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.4866666666666667,
+        "durationP10": 91445,
+        "durationP50": 115727.94271948189,
+        "durationP90": 138618,
+        "borrowedSkillObservations": 1895,
+        "observations": 20522
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.6566666666666666,
+        "durationP10": 81875,
+        "durationP50": 111246,
+        "durationP90": 134922.96345295012,
+        "borrowedSkillObservations": 901,
+        "observations": 9809
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.24333333333333335,
+        "durationP10": 96073,
+        "durationP50": 118545,
+        "durationP90": 144375.1499364972,
+        "borrowedSkillObservations": 954,
+        "observations": 10478
+      }
+    },
+    {
+      "band": 1650,
+      "pool": "Lớp 11–12",
+      "trainPlays": 3163,
+      "validationPlays": 741,
+      "speedFactor": 0.9224,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.5,
+        "durationP10": 95713.81256977841,
+        "durationP50": 119553,
+        "durationP90": 142543,
+        "borrowedSkillObservations": 0,
+        "observations": 10216
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.57,
+        "durationP10": 92563.00730538741,
+        "durationP50": 119862,
+        "durationP90": 140699.7739142105,
+        "borrowedSkillObservations": 6141,
+        "observations": 19939
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.7266666666666667,
+        "durationP10": 85342.09562112018,
+        "durationP50": 112466.14361688867,
+        "durationP90": 136574.28536908329,
+        "borrowedSkillObservations": 2869,
+        "observations": 9463
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.3,
+        "durationP10": 99841,
+        "durationP50": 125725,
+        "durationP90": 149018.65942431614,
+        "borrowedSkillObservations": 3257,
+        "observations": 10451
+      }
+    },
+    {
+      "band": 1700,
+      "pool": "Lớp 11–12",
+      "trainPlays": 2385,
+      "validationPlays": 628,
+      "speedFactor": 0.954,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.47333333333333333,
+        "durationP10": 97758,
+        "durationP50": 117160,
+        "durationP90": 140859.7833404243,
+        "borrowedSkillObservations": 0,
+        "observations": 10259
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.44333333333333336,
+        "durationP10": 93408.83850011602,
+        "durationP50": 116188,
+        "durationP90": 140819,
+        "borrowedSkillObservations": 6281,
+        "observations": 20338
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.8766666666666667,
+        "durationP10": 65935.1710884124,
+        "durationP50": 94045.27578505874,
+        "durationP90": 122648.70871744677,
+        "borrowedSkillObservations": 2475,
+        "observations": 8416
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.27,
+        "durationP10": 97230,
+        "durationP50": 119754,
+        "durationP90": 141452.08821337298,
+        "borrowedSkillObservations": 3185,
+        "observations": 10335
+      }
+    },
+    {
+      "band": 1750,
+      "pool": "Đại học",
+      "trainPlays": 2380,
+      "validationPlays": 580,
+      "speedFactor": 0.8854,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.53,
+        "durationP10": 96365,
+        "durationP50": 117050.23068667203,
+        "durationP90": 143845.96785691753,
+        "borrowedSkillObservations": 0,
+        "observations": 9813
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.5483333333333333,
+        "durationP10": 95306,
+        "durationP50": 121631.43956808373,
+        "durationP90": 145884.42868669704,
+        "borrowedSkillObservations": 9239,
+        "observations": 19614
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.8066666666666666,
+        "durationP10": 75884.0829819031,
+        "durationP50": 105138,
+        "durationP90": 130881.57043889165,
+        "borrowedSkillObservations": 3945,
+        "observations": 8511
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.29333333333333333,
+        "durationP10": 101860,
+        "durationP50": 122996,
+        "durationP90": 146385.86597163975,
+        "borrowedSkillObservations": 4695,
+        "observations": 10007
+      }
+    },
+    {
+      "band": 1800,
+      "pool": "Đại học",
+      "trainPlays": 1009,
+      "validationPlays": 258,
+      "speedFactor": 0.9171,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.48333333333333334,
+        "durationP10": 82320,
+        "durationP50": 104119,
+        "durationP90": 127654.44899429753,
+        "borrowedSkillObservations": 1014,
+        "observations": 9818
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.7216666666666667,
+        "durationP10": 77905.08210298792,
+        "durationP50": 107812.21841448918,
+        "durationP90": 130506,
+        "borrowedSkillObservations": 16133,
+        "observations": 18522
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.8133333333333334,
+        "durationP10": 72170.58920530602,
+        "durationP50": 97930.9076477997,
+        "durationP90": 123958.50741840526,
+        "borrowedSkillObservations": 7355,
+        "observations": 8546
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.28,
+        "durationP10": 94354,
+        "durationP50": 119531,
+        "durationP90": 145219.58811716735,
+        "borrowedSkillObservations": 9003,
+        "observations": 10203
+      }
+    },
+    {
+      "band": 1850,
+      "pool": "Học hàm + Thiên tài",
+      "trainPlays": 1100,
+      "validationPlays": 277,
+      "speedFactor": 0.9276,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.4633333333333333,
+        "durationP10": 93775.00974230096,
+        "durationP50": 115701,
+        "durationP90": 137712,
+        "borrowedSkillObservations": 5249,
+        "observations": 10206
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.5566666666666666,
+        "durationP10": 95566,
+        "durationP50": 119598,
+        "durationP90": 144585.52292040363,
+        "borrowedSkillObservations": 18834,
+        "observations": 20032
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.94,
+        "durationP10": 64614.4182237573,
+        "durationP50": 89832.57962128147,
+        "durationP90": 118547.3669635728,
+        "borrowedSkillObservations": 7182,
+        "observations": 7772
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.25666666666666665,
+        "durationP10": 103933,
+        "durationP50": 131807,
+        "durationP90": 154699,
+        "borrowedSkillObservations": 10165,
+        "observations": 10765
+      }
+    },
+    {
+      "band": 1900,
+      "pool": "Học hàm + Thiên tài",
+      "trainPlays": 676,
+      "validationPlays": 171,
+      "speedFactor": 0.9435,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.5066666666666667,
+        "durationP10": 82984.56504961103,
+        "durationP50": 108844,
+        "durationP90": 133139,
+        "borrowedSkillObservations": 3115,
+        "observations": 10112
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.55,
+        "durationP10": 87477.57221353427,
+        "durationP50": 109400.09237351641,
+        "durationP90": 131033.00841033831,
+        "borrowedSkillObservations": 17308,
+        "observations": 20597
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.8233333333333334,
+        "durationP10": 67219,
+        "durationP50": 90923.16871972382,
+        "durationP90": 116512,
+        "borrowedSkillObservations": 7459,
+        "observations": 8931
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.30666666666666664,
+        "durationP10": 92509,
+        "durationP50": 115028.84701281413,
+        "durationP90": 137565,
+        "borrowedSkillObservations": 9089,
+        "observations": 10799
+      }
+    },
+    {
+      "band": 1950,
+      "pool": "Học hàm + Thiên tài",
+      "trainPlays": 237,
+      "validationPlays": 69,
+      "speedFactor": 0.9276,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.48333333333333334,
+        "durationP10": 70834.3209862709,
+        "durationP50": 90198,
+        "durationP90": 110532,
+        "borrowedSkillObservations": 5107,
+        "observations": 9934
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.6866666666666666,
+        "durationP10": 70711.17436964065,
+        "durationP50": 95242,
+        "durationP90": 116429,
+        "borrowedSkillObservations": 17761,
+        "observations": 18959
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.6733333333333333,
+        "durationP10": 69722.48737144098,
+        "durationP50": 95271.4611972794,
+        "durationP90": 115220,
+        "borrowedSkillObservations": 8768,
+        "observations": 9368
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.12333333333333334,
+        "durationP10": 75934,
+        "durationP50": 100150,
+        "durationP90": 122690,
+        "borrowedSkillObservations": 9263,
+        "observations": 9863
+      }
+    },
+    {
+      "band": 2000,
+      "pool": "Học hàm + Thiên tài",
+      "trainPlays": 1124,
+      "validationPlays": 293,
+      "speedFactor": 0.8907,
+      "calibration": {
+        "n": 300,
+        "winRate": 0.51,
+        "durationP10": 68526,
+        "durationP50": 85485.2841399461,
+        "durationP90": 101426.66472401097,
+        "borrowedSkillObservations": 3061,
+        "observations": 9950
+      },
+      "same": {
+        "n": 600,
+        "winRate": 0.68,
+        "durationP10": 69328.2378674075,
+        "durationP50": 91096.59445358813,
+        "durationP90": 111931,
+        "borrowedSkillObservations": 9196,
+        "observations": 18303
+      },
+      "higherBotRating": {
+        "n": 300,
+        "winRate": 0.7,
+        "durationP10": 69342.09720335156,
+        "durationP50": 91947.88345750421,
+        "durationP90": 114890,
+        "borrowedSkillObservations": 4646,
+        "observations": 9227
+      },
+      "lowerBotRating": {
+        "n": 300,
+        "winRate": 0.3466666666666667,
+        "durationP10": 81814.8071112968,
+        "durationP50": 99749,
+        "durationP90": 117915,
+        "borrowedSkillObservations": 5128,
+        "observations": 9983
+      }
+    }
+  ]
+}

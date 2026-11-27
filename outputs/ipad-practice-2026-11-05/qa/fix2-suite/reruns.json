@@ -1,0 +1,100 @@
+[
+  {
+    "suite": "test",
+    "pass": true,
+    "code": 0,
+    "seconds": 5.76,
+    "log": "rerun-test.log"
+  },
+  {
+    "suite": "test:hardening",
+    "pass": false,
+    "code": 1,
+    "seconds": 3.74,
+    "log": "rerun-test-hardening.log"
+  },
+  {
+    "suite": "test:group",
+    "pass": true,
+    "code": 0,
+    "seconds": 39.35,
+    "log": "rerun-test-group.log"
+  },
+  {
+    "suite": "test:input-net",
+    "pass": true,
+    "code": 0,
+    "seconds": 4.3,
+    "log": "rerun-test-input-net.log"
+  },
+  {
+    "suite": "test:versus-results",
+    "pass": true,
+    "code": 0,
+    "seconds": 11.79,
+    "log": "rerun-test-versus-results.log"
+  },
+  {
+    "suite": "test:question-net",
+    "pass": true,
+    "code": 0,
+    "seconds": 2.27,
+    "log": "rerun-test-question-net.log"
+  },
+  {
+    "suite": "test:group-session-net",
+    "pass": true,
+    "code": 0,
+    "seconds": 19.47,
+    "log": "rerun-test-group-session-net.log"
+  },
+  {
+    "suite": "test:group-persistence",
+    "pass": false,
+    "code": 1,
+    "seconds": 13.5,
+    "log": "rerun-test-group-persistence.log"
+  },
+  {
+    "suite": "test:versus-combat-net",
+    "pass": true,
+    "code": 0,
+    "seconds": 3.24,
+    "log": "rerun-test-versus-combat-net.log"
+  },
+  {
+    "suite": "test:versus-pairs-net",
+    "pass": false,
+    "code": 1,
+    "seconds": 0.68,
+    "log": "rerun-test-versus-pairs-net.log"
+  },
+  {
+    "suite": "test:language-account",
+    "pass": true,
+    "code": 0,
+    "seconds": 1.69,
+    "log": "rerun-test-language-account.log"
+  },
+  {
+    "suite": "test:library-measure-net",
+    "pass": false,
+    "code": 1,
+    "seconds": 25.13,
+    "log": "rerun-test-library-measure-net.log"
+  },
+  {
+    "suite": "test:practice-history",
+    "pass": true,
+    "code": 0,
+    "seconds": 0.7,
+    "log": "rerun-test-practice-history.log"
+  },
+  {
+    "suite": "test:report-cache-net",
+    "pass": true,
+    "code": 0,
+    "seconds": 24.88,
+    "log": "rerun-test-report-cache-net.log"
+  }
+]

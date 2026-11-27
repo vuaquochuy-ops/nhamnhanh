@@ -1,0 +1,38 @@
+{
+  "checkedAtVN": "2026-11-02 17:48:56",
+  "environment": "staging",
+  "checks": {
+    "30_day_ttl": "PASS",
+    "old_unused_code_survives_new_code": "PASS",
+    "latest_snapshot_via_old_code": "PASS",
+    "one_use": "PASS",
+    "owner_only_refresh": "PASS",
+    "installed_status": "PASS",
+    "malformed_code_410": "PASS",
+    "icons_manifest_sw_200": "PASS"
+  },
+  "fixture": {
+    "before": {
+      "tier": 1,
+      "pb": {
+        "sprint": 42000,
+        "blitz": 300,
+        "zen": 90
+      },
+      "localHistory": 3
+    },
+    "after": {
+      "tier": 1,
+      "pb": {
+        "sprint": 39000,
+        "blitz": 300,
+        "zen": 90
+      },
+      "localHistory": 4
+    }
+  },
+  "limitations": [
+    "Synthetic guest snapshot fixture, not a real-device game.",
+    "No production calls or mail sends."
+  ]
+}

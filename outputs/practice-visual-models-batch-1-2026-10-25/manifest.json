@@ -1,0 +1,374 @@
+{
+  "version": "visual-batch1-v1",
+  "status": "local draft; visual QA blocked",
+  "updated": [
+    {
+      "id": "C2",
+      "title": "Cộng thêm số nhỏ, không qua chục",
+      "modelKind": "units",
+      "url": "http://127.0.0.1:65436/library.html#C2"
+    },
+    {
+      "id": "C5",
+      "title": "Cộng hai số không nhớ",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C5"
+    },
+    {
+      "id": "C5a",
+      "title": "Trừ hai số không mượn",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C5a"
+    },
+    {
+      "id": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C5b"
+    },
+    {
+      "id": "C6",
+      "title": "Cộng hai số có nhớ",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C6"
+    },
+    {
+      "id": "C7",
+      "title": "Trừ hai số có mượn",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C7"
+    },
+    {
+      "id": "C8",
+      "title": "Cộng số ba chữ số với số hai chữ số",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C8"
+    },
+    {
+      "id": "C9",
+      "title": "Trừ số hai chữ số khỏi số ba chữ số",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C9"
+    },
+    {
+      "id": "C9a",
+      "title": "Cộng có nhớ liên tiếp hai hàng",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C9a"
+    },
+    {
+      "id": "C10",
+      "title": "Cộng hai số ba chữ số",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C10"
+    },
+    {
+      "id": "C11",
+      "title": "Trừ hai số ba chữ số",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C11"
+    },
+    {
+      "id": "C12-add",
+      "title": "Cộng số bốn chữ số với số ba chữ số",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C12-add"
+    },
+    {
+      "id": "C13",
+      "title": "Cộng hai số bốn chữ số",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C13"
+    },
+    {
+      "id": "C14",
+      "title": "Trừ hai số bốn chữ số",
+      "modelKind": "accumulate",
+      "url": "http://127.0.0.1:65436/library.html#C14"
+    },
+    {
+      "id": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M3"
+    },
+    {
+      "id": "M4",
+      "title": "Nhân 11",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M4"
+    },
+    {
+      "id": "M4a",
+      "title": "Nhân số hai chữ số nhỏ có nhớ",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M4a"
+    },
+    {
+      "id": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M6"
+    },
+    {
+      "id": "M7",
+      "title": "Nhân các số từ 12 đến 19",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M7"
+    },
+    {
+      "id": "M9",
+      "title": "Nhân số ba chữ số với một chữ số",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M9"
+    },
+    {
+      "id": "M10",
+      "title": "Nhân hai số hai chữ số",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M10"
+    },
+    {
+      "id": "M11",
+      "title": "Nhân hai số hai chữ số lớn",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M11"
+    },
+    {
+      "id": "M12",
+      "title": "Nhân số ba chữ số với hai chữ số",
+      "modelKind": "products",
+      "url": "http://127.0.0.1:65436/library.html#M12"
+    }
+  ],
+  "existingDivision": [
+    "D4",
+    "D4a",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "pending": [
+    {
+      "id": "C1",
+      "title": "Cộng một chữ số"
+    },
+    {
+      "id": "C3",
+      "title": "Cộng qua hàng chục"
+    },
+    {
+      "id": "C4",
+      "title": "Trừ qua hàng chục"
+    },
+    {
+      "id": "C12-chain",
+      "title": "Cộng rồi trừ trong chuỗi ba số"
+    },
+    {
+      "id": "M1",
+      "title": "Bảng nhân 2–5"
+    },
+    {
+      "id": "M2",
+      "title": "Bảng nhân 6–9"
+    },
+    {
+      "id": "M5-25",
+      "title": "Nhân 25 bằng chia trước"
+    },
+    {
+      "id": "M5-5",
+      "title": "Nhân 5 bằng chia trước"
+    },
+    {
+      "id": "M8",
+      "title": "Nhân các số gần 100"
+    },
+    {
+      "id": "D1",
+      "title": "Chia hết theo bảng 2–5"
+    },
+    {
+      "id": "D2",
+      "title": "Chia hết theo bảng 6–9"
+    },
+    {
+      "id": "D3",
+      "title": "Tìm số dư"
+    },
+    {
+      "id": "P1-10",
+      "title": "Lấy một phần mười"
+    },
+    {
+      "id": "P1-50",
+      "title": "Lấy một nửa"
+    },
+    {
+      "id": "P2-25",
+      "title": "Lấy một phần tư"
+    },
+    {
+      "id": "P2-75",
+      "title": "Lấy ba phần tư"
+    },
+    {
+      "id": "P2-20",
+      "title": "Lấy một phần năm"
+    },
+    {
+      "id": "P4-5",
+      "title": "Tìm 5% từ 10%"
+    },
+    {
+      "id": "P4-15",
+      "title": "Ghép 10% và 5%"
+    },
+    {
+      "id": "P3",
+      "title": "Tìm phân số của một số"
+    },
+    {
+      "id": "P5",
+      "title": "Tìm phần trăm là bội của 5%"
+    },
+    {
+      "id": "P6-up",
+      "title": "Tìm giá trị sau khi tăng"
+    },
+    {
+      "id": "P6-down",
+      "title": "Tìm giá trị sau khi giảm"
+    },
+    {
+      "id": "P7",
+      "title": "Tìm số gốc khi biết một tỷ lệ"
+    },
+    {
+      "id": "S1",
+      "title": "Nhớ bình phương 3–12"
+    },
+    {
+      "id": "S3",
+      "title": "Nhớ lũy thừa của 2"
+    },
+    {
+      "id": "S5",
+      "title": "Nhớ lập phương 3–10"
+    },
+    {
+      "id": "SQ13-19",
+      "title": "Bình phương 13–19"
+    },
+    {
+      "id": "SQ20-29",
+      "title": "Bình phương 20–29"
+    },
+    {
+      "id": "SQ30-39",
+      "title": "Bình phương 30–39"
+    },
+    {
+      "id": "SQ40-50",
+      "title": "Bình phương 40–50"
+    },
+    {
+      "id": "S9-square",
+      "title": "Bình phương 51–99"
+    },
+    {
+      "id": "ROOT6-12",
+      "title": "Căn chính phương, căn 6–12"
+    },
+    {
+      "id": "ROOT13-19",
+      "title": "Căn chính phương, căn 13–19"
+    },
+    {
+      "id": "ROOT20-25",
+      "title": "Căn chính phương, căn 20–25"
+    },
+    {
+      "id": "ROOT26-35",
+      "title": "Căn chính phương, căn 26–35"
+    },
+    {
+      "id": "ROOT36-50",
+      "title": "Căn chính phương, căn 36–50"
+    },
+    {
+      "id": "S9-root",
+      "title": "Căn chính phương, căn 51–99"
+    },
+    {
+      "id": "X1",
+      "title": "Tìm số hạng còn thiếu một chữ số"
+    },
+    {
+      "id": "X3",
+      "title": "Tìm số hạng còn thiếu hai chữ số"
+    },
+    {
+      "id": "X4",
+      "title": "Tìm thừa số còn thiếu"
+    },
+    {
+      "id": "X2-add",
+      "title": "Nhân trước, cộng sau"
+    },
+    {
+      "id": "X2-sub",
+      "title": "Nhân trước, trừ sau"
+    },
+    {
+      "id": "X5-add",
+      "title": "Tính ngoặc cộng rồi nhân"
+    },
+    {
+      "id": "X5-sub",
+      "title": "Tính ngoặc trừ rồi nhân"
+    },
+    {
+      "id": "X5a-add",
+      "title": "Ngoặc, nhân, rồi cộng"
+    },
+    {
+      "id": "X5a-sub",
+      "title": "Ngoặc, nhân, rồi trừ"
+    },
+    {
+      "id": "X6-add",
+      "title": "Nhân và chia rồi cộng"
+    },
+    {
+      "id": "X6-sub",
+      "title": "Nhân và chia rồi trừ"
+    },
+    {
+      "id": "X7",
+      "title": "Nhân hai số cách đều một mốc"
+    },
+    {
+      "id": "X8-square-root",
+      "title": "Bình phương rồi trừ căn"
+    },
+    {
+      "id": "X8-root-square",
+      "title": "Căn cộng bình phương rồi trừ"
+    },
+    {
+      "id": "X9",
+      "title": "Căn trong ngoặc rồi nhân"
+    },
+    {
+      "id": "T1-times25-root",
+      "title": "Nhân 25 cộng căn lớn"
+    },
+    {
+      "id": "T1-square-product",
+      "title": "Bình phương lớn trừ một tích"
+    }
+  ],
+  "questionModelsVerified": 944
+}

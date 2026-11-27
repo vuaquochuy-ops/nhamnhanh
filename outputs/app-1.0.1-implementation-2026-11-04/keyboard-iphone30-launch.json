@@ -1,0 +1,74 @@
+{
+  "error" : {
+    "code" : 12040,
+    "domain" : "com.apple.dt.CoreDeviceError",
+    "userInfo" : {
+      "DeviceIdentifier" : {
+        "string" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6"
+      },
+      "NSLocalizedDescription" : {
+        "string" : "The developer disk image could not be mounted on this device."
+      },
+      "NSUnderlyingError" : {
+        "error" : {
+          "code" : 12044,
+          "domain" : "com.apple.dt.CoreDeviceError",
+          "userInfo" : {
+            "DeviceIdentifier" : {
+              "string" : "52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6"
+            },
+            "NSLocalizedDescription" : {
+              "string" : "Unable to retrieve DDI metadata from 52D4FF5E-3229-58BF-A9CD-CE0971E1E2B6 while trying to enable Core Device built-in services."
+            },
+            "NSUnderlyingError" : {
+              "error" : {
+                "code" : 12018,
+                "domain" : "com.apple.dt.CoreDeviceError",
+                "userInfo" : {
+                  "DeviceIdentifier" : {
+                    "string" : "A494B17D-1BC5-4BAE-B98C-EBD5110C28D6"
+                  },
+                  "NSLocalizedDescription" : {
+                    "string" : "Failed to read the metadata for the developer disk image mounted on this device."
+                  },
+                  "NSUnderlyingError" : {
+                    "error" : {
+                      "code" : -402653180,
+                      "domain" : "AMDErrorDomain",
+                      "userInfo" : {
+                        "NSLocalizedFailureReason" : {
+                          "string" : "AMDeviceRemoteCopyMountedDevicesList returned no mount information."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "errorSignature" : "(com.apple.dt.CoreDeviceError 12040 (com.apple.dt.CoreDeviceError 12044 (com.apple.dt.CoreDeviceError 12018 (AMDErrorDomain -402653180))))",
+  "info" : {
+    "arguments" : [
+      "devicectl",
+      "device",
+      "process",
+      "launch",
+      "--device",
+      "00008110-000E504201A0401E",
+      "com.nhamnhanh.app",
+      "--json-output",
+      "../../outputs/app-1.0.1-implementation-2026-11-04/keyboard-iphone30-launch.json"
+    ],
+    "commandType" : "devicectl.device.process.launch",
+    "environment" : {
+      "TERM" : "dumb"
+    },
+    "jsonVersion" : 5,
+    "outcome" : "failed",
+    "version" : "651.13.5"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "featureSHA": "f1f41e8",
+  "stagingSHA": "0a3413e01d46df88cd54bfea40b4d4cf7b801d25",
+  "railwayDeployment": "528cc282-0eff-4dd0-8204-1bcf3bd93fe2",
+  "expectedBundle": "/_expo/static/js/web/index-d85b3a196942f48e55b9509042974ecb.js",
+  "expectedBundleSHA256": "b8c5c4ac3583fbc3772ee6180172df1e266a37a1ad7c1d46e632b82f3a70c56e",
+  "configUnchangedFrom": "95084b3",
+  "stagingFullSuite": {
+    "pass": 175,
+    "fail": 0
+  },
+  "checkedAtVN": "2026-11-16T14:48:38.395663+07:00",
+  "railwayStatus": "SUCCESS (observed in dashboard)",
+  "environment": "staging",
+  "dbReady": true,
+  "dbWritable": true,
+  "dbError": null,
+  "bundle": "/_expo/static/js/web/index-d85b3a196942f48e55b9509042974ecb.js",
+  "bundleSHA256": "b8c5c4ac3583fbc3772ee6180172df1e266a37a1ad7c1d46e632b82f3a70c56e",
+  "bundleMatchesLocalExport": true,
+  "liveProtocol": "PASS",
+  "liveBotFallbackMs": 14361,
+  "liveBrowser": "IAB 390x844 / 1440x1100, hub and console",
+  "productionTouched": false,
+  "nativeTouched": false,
+  "finalHealthAtVN": "2026-11-16T14:54:01.450914+07:00"
+}

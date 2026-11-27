@@ -15,13 +15,13 @@ Spec: [hoc-hanh-spec.md](../product/hoc-hanh-spec.md) · Cấu hình: [hoc-hanh-
 8. ~~Chắc chắn trượt thì dừng ngay~~ → **Huy đổi cùng ngày 16/11: không dừng, không báo.** Khi đã trượt chắc (câu trượt thứ 5/20) thì nút Chơi lại trong trận đổi thành "Đã trượt · Chơi lại"; người chơi tự bấm hoặc làm nốt (kết quả Chưa đạt).
 9. **Màn kết quả các chế độ khác chưa thêm nút** sang Học Hành; đo 2 tuần rồi quyết.
 10. **Chỉnh mốc sau ra mắt: Huy duyệt từng đợt** (2 tuần một lần, tối đa ±15%/lần, mốc nằm trên server).
-11. **"Xem cách làm":** dạng cũ dùng lại nội dung bài luyện hiện có; 12 dạng mới Claude soạn ngắn, Huy duyệt trước production.
+11. **"Xem cách làm":** dạng cũ dùng lại nội dung bài luyện hiện có; 12 dạng mới Claude soạn 39 ví dụ tự điền, **Huy đã duyệt 16/11**.
 
 ## Huy duyệt trước khi giao Codex (16/11)
 - **Bản đồ 346 màn** (thứ tự 145 nấc, 25 chặng, hệ số nấc) duyệt để làm, chỉnh sau qua file cấu hình.
 - **Mẫu UI cho màn chơi, thẻ màn, kết quả, giấy khen, ô Home:** theo [UI chi tiết](https://claude.ai/artifact/MYk2AX81mWtZkSLk58HGtw) (`outputs/hoc-hanh-2026-11-16/ui.html`). Bản đồ theo hướng "bậc thang thẻ" đã duyệt.
 - **Đồng ý toàn bộ mặc định bên dưới.**
-- Còn chờ Huy trước **production** (không chặn Codex làm staging): nội dung "Xem cách làm" 12 dạng mới (Phụ lục A spec), số câu thật từng nấc (Codex báo), tên giấy khen/bằng từng chặng.
+- Còn chờ Huy trước **production** (không chặn Codex làm staging): ~~nội dung "Xem cách làm" 12 dạng mới~~ (Huy đã duyệt 16/11), số câu thật từng nấc (Codex báo), tên giấy khen/bằng từng chặng.
 
 ## Claude chọn mặc định (Huy đã đồng ý 16/11)
 - Mốc mỗi câu: Tốc độ/kiểm tra/thi giữ số đã tính 15/11 (`attempt_rate.json`); Thành thạo = max(mốc ~88% qua/lượt từ `mastery_rate.py`; 2 × Tốc độ), cùng snapshot `skill_stats` 13/11/2026 14:40:51 VN. Ví dụ màn 1: Thành thạo 3,0 s/câu, Tốc độ 1,5 s/câu.
@@ -30,7 +30,7 @@ Spec: [hoc-hanh-spec.md](../product/hoc-hanh-spec.md) · Cấu hình: [hoc-hanh-
 - **Huy chốt 16/11: các nấc chỉ có mốc ước được nới thêm 10% ở mọi loại màn cho bản ra mắt** (101/145 nấc: 62 dạng cũ chưa đủ số liệu + 39 nấc của 12 dạng mới; 44 nấc có số liệu thật giữ nguyên). Lý do: tránh chặn quá khắt nếu ước sai trong 2 tuần đầu; đợt chỉnh mốc đầu tiên xem lại các nấc này trước.
 - **Huy chốt 16/11: màn tối thiểu 8 câu.** Nấc có dưới 8 câu khác nhau (12 nấc: bình phương, căn, lập phương, lũy thừa của 2, bình phương tận cùng 5) chơi 8 câu và **được lặp câu** (đổi một phần luật 15/11 số 4 "không lặp câu"): hỏi hết kho rồi mới lặp, không hai câu giống nhau liền nhau; cần 7/8 để đạt. Lý do: màn 4 câu buộc đúng 4/4 mới đạt, quá khắt. Huy chọn lặp thay vì bù câu nấc trước hoặc gộp nấc.
 - **Huy 16/11: chưa dùng bản xếp màn hướng mastery** (thử: kéo nấc gần phần học trước, ôn nền trong cuối kỳ, tối đa 3 nấc cùng mạch/chặng — trung vị khoảng cách tới phần học trước 8 → 6 nấc, ôn được 72/104 chỗ nền học lâu, đổi lại 5 chặng hơi dễ hơn chặng trước). Ra mắt với thứ tự hiện tại, **đo rồi chỉnh sau** (chỉ số mastery ở spec §8.2). File thử: `outputs/hoc-hanh-2026-11-16/hoc-hanh-so-sanh-2-ban.xlsx`, `hoc-hanh-toan-bo-man-mastery-thu.xlsx`.
-- **Huy 16/11: "Xem cách làm" phải trực quan như "Hiểu cách làm"** → mọi dạng dùng ví dụ tự điền từng bước (định dạng learn của thư viện); 12 dạng mới soạn 39 ví dụ (`hoc-hanh-howto-moi.json`, Draft chờ duyệt). Tên giấy khen/bằng: Huy đã làm ở phiên giao diện.
+- **Huy 16/11: "Xem cách làm" phải trực quan như "Hiểu cách làm"** → mọi dạng dùng ví dụ tự điền từng bước (định dạng learn của thư viện); 12 dạng mới soạn 39 ví dụ (`hoc-hanh-howto-moi.json`; Huy xác nhận đã duyệt 16/11, đã có trong code Học Hành). Tên giấy khen/bằng: Huy đã làm ở phiên giao diện.
 - **Huy chọn 16/11: câu khoảng thời gian dùng phương án B** — nhãn nhỏ nói đủ câu "Từ 10:40 đến 12:15 là bao nhiêu phút?", dòng to "10:40 → 12:15" (ảnh so sánh 3 phương án: `outputs/hoc-hanh-2026-11-16/anh-khoang-thoi-gian/`).
 - Rà cỡ chữ 16/11 (quy tắc 06/11): 11 nấc dạng mới có chữ quá dài → viết gọn + dòng nhãn nhỏ trên câu; chia dùng ÷; 4 nấc co nhẹ như game hiện tại (spec §5.4).
 - Màn hình chơi: thanh đúng/trượt 20 ô có mốc 8 đạt · 9 · 10 (xanh từ trái, đỏ từ phải) + thanh tốc độ Thần đồng/Cấp 3/Cấp 2/NGU của câu đang làm. Mẫu [UI chi tiết](https://claude.ai/artifact/MYk2AX81mWtZkSLk58HGtw).

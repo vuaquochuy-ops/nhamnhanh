@@ -1,0 +1,5 @@
+{"event":"training_request","requestId":"s0e9cd56fdc660f9d","at":1793872527216,"status":200,"outcome":"finished","totalMs":34.78,"stages":{"session":0.56,"auth":2.06,"body":0.25,"serialize":29.46}}
+{"event":"training_request","requestId":"se7836a8f6acd917e","at":1793872527263,"status":200,"outcome":"finished","totalMs":19.16,"stages":{"session":0.18,"auth":0.13,"body":0.03,"serialize":9.37}}
+PASS Tower staging HTTP: ownership; replay-derived outcome/profile; immutable chunk metadata; partial accepted evidence; no duplicate at finish; partial abandon verification; isolated guests.
+(node:25959) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)

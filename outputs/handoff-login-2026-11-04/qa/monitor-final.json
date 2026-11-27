@@ -1,0 +1,39 @@
+{
+  "finished_vn": "2026-11-04T23:43:56+07:00",
+  "monitor_after_verified_seconds": 901,
+  "samples": 105,
+  "final": {
+    "checked_vn": "2026-11-04T23:43:55+07:00",
+    "deployments": [
+      {
+        "context": "Vercel",
+        "description": "Deployment has completed",
+        "state": "success",
+        "target_url": "https://vercel.com/huys-projects-aeb16828/nham-nhanh/PncoSpWChjA2My4kbcDgLoC4suJo"
+      },
+      {
+        "context": "remarkable-quietude - nham-nhanh-giai-doan-1",
+        "description": "Success - nham-nhanh-giai-doan-1-production.up.railway.app",
+        "state": "success",
+        "target_url": "https://railway.com/project/5421b64d-f4b2-4d31-b03a-1f8ddf87ea05/service/8ed91cc7-20d5-47a5-9285-aea52533b4b6?id=d05c6b48-cdcf-4cc0-baf0-e8c8c900672c&environmentId=0d13a721-4d3d-4474-be69-abc11739f754"
+      }
+    ],
+    "health": {
+      "ok": true,
+      "environment": "production",
+      "storageReady": true,
+      "rooms": 0,
+      "players": 0,
+      "ready": true,
+      "writable": true,
+      "error": null,
+      "backup": {
+        "lastSuccessAt": 1793809715194,
+        "bytes": 1125118353,
+        "file": "nham-backup-20261104T162555145Z.sqlite.gz"
+      },
+      "freeBytes": 8916688896
+    },
+    "bundle": "/_expo/static/js/web/index-ebd628fef86dbcf1a867d5b0561fa972.js"
+  }
+}

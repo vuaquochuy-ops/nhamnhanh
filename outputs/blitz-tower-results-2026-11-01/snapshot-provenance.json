@@ -1,0 +1,27 @@
+{
+  "snapshotAt": 1793469590378,
+  "lastReceivedAt": 1793469588012,
+  "testFlags": 0,
+  "fields": [
+    {
+      "mode": "blitz",
+      "rules": "b8",
+      "owners": 1418,
+      "accounts": 325,
+      "unclaimedGuests": 1093
+    },
+    {
+      "mode": "zen",
+      "rules": "t4",
+      "owners": 586,
+      "accounts": 192,
+      "unclaimedGuests": 394
+    }
+  ],
+  "parity": "PASS: SQL vs independent per-owner max",
+  "limits": [
+    "Owners are account IDs or guest browser IDs, not verified people.",
+    "No test flags exist in this snapshot; unflagged QA may be present.",
+    "Bundled quantiles have no identity list and cannot remove an offline player; live tickets exclude self."
+  ]
+}

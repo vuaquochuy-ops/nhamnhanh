@@ -1,0 +1,35 @@
+<!doctype html><title>Export approved F audio</title><button id="render">Render F WAV</button><pre id="status">Ready</pre><script>let ac;function A(){return ac;}
+function osc(type,f,t,dur,vol,opt={}){const a=A(),o=a.createOscillator(),g=a.createGain();o.type=type;const T=a.currentTime+t;o.frequency.setValueAtTime(f,T);if(opt.to)o.frequency.exponentialRampToValueAtTime(opt.to,T+dur);if(opt.vib){const l=a.createOscillator(),lg=a.createGain();l.frequency.value=opt.vib;lg.gain.value=f*.04;l.connect(lg).connect(o.frequency);l.start(T);l.stop(T+dur+.05);}
+  let node=o;if(opt.lp){const fl=a.createBiquadFilter();fl.type='lowpass';fl.frequency.setValueAtTime(opt.lp,T);if(opt.lpTo)fl.frequency.exponentialRampToValueAtTime(opt.lpTo,T+dur);o.connect(fl);node=fl;}
+  g.gain.setValueAtTime(0,T);g.gain.linearRampToValueAtTime(vol,T+.008);g.gain.exponentialRampToValueAtTime(.0001,T+dur);node.connect(g).connect(a.destination);o.start(T);o.stop(T+dur+.05);}
+function noise(t,dur,vol,hp=1500){const a=A(),n=a.sampleRate*dur,b=a.createBuffer(1,n,a.sampleRate),d=b.getChannelData(0);for(let k=0;k<n;k++)d[k]=(Math.random()*2-1)*Math.pow(1-k/n,3);const s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();f.type='highpass';f.frequency.value=hp;g.gain.value=vol;s.buffer=b;s.connect(f).connect(g).connect(a.destination);s.start(a.currentTime+t);}
+/* Nhịp chung với hình: bật 0 · nhún .18/.43/.68 · đập 67 .98 */
+const BEATS=[.18,.43,.68],SLAM=.98;
+const SOUNDS={
+  doot(){osc('square',196,.0,.12,.07,{lp:1400,lpTo:300});BEATS.forEach((t,k)=>osc('square',k%2?147:196,t,.2,.13,{to:k%2?110:150,lp:900,lpTo:200}));osc('square',98,SLAM,.35,.16,{lp:600,lpTo:120});noise(SLAM,.18,.25,800);[523,659,784].forEach(f=>osc('triangle',f,SLAM+.02,.45,.05));},
+  bell(){const notes=[784,988,1175];osc('sine',1568,0,.25,.05);BEATS.forEach((t,k)=>{osc('sine',notes[k],t,.5,.12);osc('sine',notes[k]*2.01,t,.25,.03);noise(t,.06,.12,3000);});[523,659,784,1047].forEach(f=>{osc('sine',f,SLAM,.9,.07);osc('sine',f*2,SLAM,.4,.02)});noise(SLAM,.12,.3,2500);noise(SLAM+.08,.12,.22,2500);},
+  horn(){BEATS.forEach((t,k)=>osc('sawtooth',k%2?330:392,t,.22,.07,{to:k%2?262:466,lp:1800,vib:9}));osc('sawtooth',294,SLAM-.08,.12,.06,{lp:1600});[392,494,587].forEach(f=>osc('sawtooth',f,SLAM+.04,.6,.045,{lp:2200,vib:6}));noise(SLAM,.1,.15,1200);},
+};
+/* Trap 808 tự tạo: bass 808 trượt, clap, hi-hat dồn, stab hai nốt tối — gợi chất beat meme, không chép giai điệu gốc. */
+let shaper=null;
+function dist(){const a=A();if(shaper)return shaper;shaper=a.createWaveShaper();const c=new Float32Array(1024);for(let k=0;k<1024;k++){const x=k/512-1;c[k]=Math.tanh(x*3)}shaper.curve=c;shaper.connect(a.destination);return shaper;}
+function k808(t,dur=.55,from=120,to=44,vol=.5){const a=A(),o=a.createOscillator(),g=a.createGain(),T=a.currentTime+t;o.type='sine';o.frequency.setValueAtTime(from,T);o.frequency.exponentialRampToValueAtTime(to,T+.09);o.frequency.exponentialRampToValueAtTime(to*.92,T+dur);g.gain.setValueAtTime(0,T);g.gain.linearRampToValueAtTime(vol,T+.005);g.gain.exponentialRampToValueAtTime(.0001,T+dur);o.connect(g).connect(dist());o.start(T);o.stop(T+dur+.05);}
+function glide808(t,dur,from,to,vol=.45){const a=A(),o=a.createOscillator(),g=a.createGain(),T=a.currentTime+t;o.type='sine';o.frequency.setValueAtTime(from,T);o.frequency.exponentialRampToValueAtTime(to,T+dur*.8);g.gain.setValueAtTime(0,T);g.gain.linearRampToValueAtTime(vol,T+.01);g.gain.setValueAtTime(vol,T+dur*.6);g.gain.exponentialRampToValueAtTime(.0001,T+dur);o.connect(g).connect(dist());o.start(T);o.stop(T+dur+.05);}
+function hat(t,vol=.09){noise(t,.035,vol,7000)}
+function clap(t,vol=.28){[0,.012,.024].forEach(d=>noise(t+d,.07,vol,1200))}
+/* “doot”: stab vuông qua lọc thấp, tắt nhanh, hai nốt cách nửa cung cho màu tối */
+function doot(t,f,vol=.11){osc('square',f,t,.17,vol,{lp:1100,lpTo:380});osc('square',f*1.005,t,.17,vol*.6,{lp:900,lpTo:300});}
+SOUNDS.trap=function(){
+  const D=311.1,C=293.7; // Eb4 → D4
+  doot(BEATS[0],D);doot(BEATS[0]+.12,C);k808(BEATS[0]-.02);
+  hat(BEATS[0]+.06);hat(BEATS[1]-.06);clap(BEATS[1]);
+  doot(BEATS[2],D);doot(BEATS[2]+.12,C);k808(BEATS[2]-.02,.4,110,46,.42);
+  [0,.04,.08,.12].forEach(d=>hat(SLAM-.18+d,.07+d*.3)); // dồn trước cú đập
+  k808(SLAM,.9,140,41,.6);clap(SLAM,.32);doot(SLAM+.01,D*.5,.09);};
+
+document.getElementById('render').onclick=async()=>{
+ ac=new OfflineAudioContext(1,Math.ceil(1.95*44100),44100);SOUNDS.trap();const result=await ac.startRendering();
+ const pcm=result.getChannelData(0),buf=new ArrayBuffer(44+pcm.length*2),v=new DataView(buf);
+ const txt=(at,s)=>{for(let i=0;i<s.length;i++)v.setUint8(at+i,s.charCodeAt(i));};txt(0,'RIFF');v.setUint32(4,36+pcm.length*2,true);txt(8,'WAVE');txt(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,44100,true);v.setUint32(28,88200,true);v.setUint16(32,2,true);v.setUint16(34,16,true);txt(36,'data');v.setUint32(40,pcm.length*2,true);for(let i=0;i<pcm.length;i++)v.setInt16(44+i*2,Math.max(-1,Math.min(1,pcm[i]))*32767,true);
+ const res=await fetch('/save-f-audio',{method:'POST',body:buf});document.getElementById('status').textContent='Saved '+buf.byteLength+' bytes ('+res.status+')';
+};</script>

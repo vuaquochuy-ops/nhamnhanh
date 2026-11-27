@@ -1,0 +1,489 @@
+{
+  "meta": {
+    "date": "03/11/2026",
+    "url": "https://nham-practice-web-staging.up.railway.app/",
+    "feature": "codex/homescreen-20261102 · 3f00aa2",
+    "staging": "587cf55",
+    "bundle": "index-3e286be8c75be6ace6d043b614e4d512.js",
+    "groups": [
+      "Luồng chính",
+      "Dữ liệu & nhắc lại",
+      "Android",
+      "Đăng nhập & khôi phục",
+      "Cần Codex hỗ trợ"
+    ]
+  },
+  "cases": [
+    {
+      "id": "A1",
+      "group": "Luồng chính",
+      "title": "Ghi dữ liệu trước khi chuyển",
+      "need": "iPhone + Threads + Safari. Dùng link STAGING; không dùng icon production.",
+      "steps": [
+        "Mở https://nham-practice-web-staging.up.railway.app/ trong Safari. Ghi bậc Nước Rút và PB của cả ba mode; chưa có thì ghi “—”.",
+        "Ghi các ván đang thấy trong lịch sử, nếu có màn hiển thị được. Không thấy số ván thì ghi “không xác minh được”, không suy ra từ PB.",
+        "Ghi model máy, iOS trong Cài đặt → Cài đặt chung → Giới thiệu, phiên bản Safari/Chrome và Threads. Ghi ngôn ngữ game và ngôn ngữ máy riêng."
+      ],
+      "expected": [
+        "Có bản ghi/ảnh trước khi test. PB là “kỷ lục tốt nhất”, không phải điểm ván cuối.",
+        "Không xóa cookie hoặc lịch sử Safari để bắt đầu lại. Dùng hồ sơ trình duyệt QA riêng nếu cần trạng thái mới."
+      ],
+      "evidence": "Ảnh Home và ghi bậc/PB/số ván có thể xác minh.",
+      "prior": "Chưa thử máy thật đầy đủ"
+    },
+    {
+      "id": "A2",
+      "group": "Luồng chính",
+      "title": "Threads: chơi ván solo đầu tiên",
+      "need": "Link phải đang ở trình duyệt bên trong Threads: có chữ Threads và nút ⋯, không phải thanh Safari.",
+      "steps": [
+        "Mở mới link staging từ Threads; chưa bấm mở ngoài app.",
+        "Chơi một ván solo đến màn kết quả, tạo ít nhất một đáp án đúng. Ghi PB sau ván.",
+        "Đợi lưu kết quả và hiệu ứng kỷ lục/bậc kết thúc."
+      ],
+      "expected": [
+        "Khi đang chơi không có bảng chuyển Safari hay thêm icon.",
+        "Sau ván solo đầu mới hiện “Chơi trên Safari để giữ kỷ lục {PB}”. Có hai lợi ích giữ kỷ lục/bậc và chơi mượt hơn.",
+        "Bảng không chồng lên hiệu ứng kỷ lục/67. Trong Threads không có thẻ “Lưu ra màn hình chính”."
+      ],
+      "evidence": "Quay từ vài giây cuối ván đến lúc bảng xuất hiện; chụp PB và bảng.",
+      "prior": "Đã pass iPhone 13 Pro Max / iOS 26.5 / Threads UA 450.0.0.31.61 ngày 02/11"
+    },
+    {
+      "id": "A3",
+      "group": "Luồng chính",
+      "title": "Threads → Safari: mang và gộp tiến độ",
+      "need": "Tiếp ngay A2, trong vòng 15 phút. Giữ game nguồn trong Threads.",
+      "steps": [
+        "Bấm ⋯ của Threads → mục mở trình duyệt ngoài. Trên máy dùng tiếng Anh đã thấy “Open in external browser”. Chụp menu để đối chiếu tên thật.",
+        "Đợi Safari mở. Ghi bậc/PB/số ván thấy được và so với cả Threads lẫn Safari trước đó.",
+        "Nếu đã có link kèm tham số như link/arrival, dùng lại link test đó và ghi xem có vào đúng nơi mong đợi không. Không gửi nguyên URL có mã khôi phục vào báo lỗi."
+      ],
+      "expected": [
+        "PB lấy kết quả tốt hơn: Nước Rút thời gian nhỏ hơn; hai mode điểm lấy điểm cao hơn. Bậc không giảm. PB của mode khác không biến mất.",
+        "Có thông báo đã chuyển khi chuyển thành công; câu phụ “Chơi tiếp ở đây nhé.” Không mời thêm icon ngay lúc vừa chuyển.",
+        "Nguồn Threads vẫn còn dữ liệu. Nếu không chuyển được phải có thông báo, không lặng lẽ bắt đầu trắng."
+      ],
+      "evidence": "Video mở menu → Safari; ảnh Home trước/sau. Ví dụ đã thử: blitz14 →29, giữ sprint2:35.40 và bậc1.",
+      "prior": "Đã pass PB/bậc trên iPhone; Huy bấm menu ngoài app trực tiếp"
+    },
+    {
+      "id": "A4",
+      "group": "Luồng chính",
+      "title": "Safari: bảng mời sau hai ván tại đây",
+      "need": "Cần hồ sơ Safari chưa cài icon, chưa bấm ✕ ở thẻ Home, chưa từ chối hai lần. Máy QA cũ có thể không đủ điều kiện.",
+      "steps": [
+        "Sau A3, chơi ván solo thứ nhất ở Safari. Ván vừa chơi trong Threads không được tính là ván Safari.",
+        "Chơi ván solo thứ hai ở Safari, đợi lưu và hết hiệu ứng.",
+        "Quan sát thẻ Home trước khi thêm icon: dưới tên game, trên các mode."
+      ],
+      "expected": [
+        "Ván Safari đầu không hiện bảng mời thêm icon; sau ván thứ hai mới đủ điều kiện. Nếu bị một bảng khác chiếm, ghi rõ rồi thử ván kế tiếp.",
+        "Bảng có “Lưu Nhẩm Nhanh ra màn hình chính”, icon, nút xem cách thêm và “Để sau”.",
+        "Thẻ Home có nút vàng “Thêm” và ✕; không che chế độ chơi. Nếu máy đã cài/đã ẩn thì việc không thấy thẻ là đúng, đánh dấu “Không áp dụng”."
+      ],
+      "evidence": "Video kết quả ván 1 và 2; ảnh thẻ Home. Đánh dấu không áp dụng nếu hồ sơ đã cài icon.",
+      "prior": "C3/C4 đã quan sát trên iPhone; cần lặp lại bằng hồ sơ sạch để kiểm đếm chính xác"
+    },
+    {
+      "id": "A5",
+      "group": "Luồng chính",
+      "title": "Chuẩn bị mã và thêm icon",
+      "need": "Safari thường, không dùng tab riêng tư. Có thể vào Tài khoản → Thêm vào màn hình chính nếu thẻ Home đã ẩn.",
+      "steps": [
+        "Bấm Thêm / Xem cách thêm, hoặc mở từ Tài khoản. Đợi “Đang chuẩn bị kỷ lục…” chuyển sang “Đã hiểu, làm ngay”.",
+        "Trên Safari, trang được tải lại đúng một lần, về Home và tự mở lại hướng dẫn. Không tự refresh giữa bước này.",
+        "Với Safari26, bước 1 phải có cả hình nút Chia sẻ ở giữa và hình ⋯. Bấm “Đã hiểu, làm ngay”, rồi làm theo nhãn chỉ nút.",
+        "Mở Chia sẻ → kéo xuống chọn Add to Home Screen/Thêm vào màn hình chính → Thêm. Nếu có “View More”, mở danh sách đầy đủ trước. Giữ “Open as Web App” bật nếu máy có mục này.",
+        "Đặt tên dễ phân biệt như “NN QA 03-11 A”. Không mở nhầm các icon QA cũ."
+      ],
+      "expected": [
+        "Nút chính khóa lúc chuẩn bị. Safari không tải lại lặp; PB/bậc vẫn nguyên. Android không được tải lại theo cơ chế này.",
+        "Hướng dẫn đủ hai bước, có hình tô vàng. Safari16–25 dùng hình Share giữa thanh; Safari≥26 dùng kiểu chung hai hình.",
+        "C6 ở mép dưới trên Safari, tự ẩn sau20giây hoặc khi mở Share/chạm game. Icon thêm ra là hình hai phím ×/+ của game."
+      ],
+      "evidence": "Quay liền từ bấm Thêm trong game đến khi icon được tạo; chụp C5/C6 và menu Share.",
+      "prior": "Đã pass Safari26.5: dùng tải lại một lần; chỉ bỏ start_url đã từng thất bại"
+    },
+    {
+      "id": "A6",
+      "group": "Luồng chính",
+      "title": "Mở icon: kỷ lục còn nguyên",
+      "need": "Mở đúng icon mới ở A5.",
+      "steps": [
+        "Mở icon lần đầu. Ghi lại bậc, PB ba mode và số ván có thể đối chiếu.",
+        "So với Safari ngay trước lúc tạo icon; kiểm tra cả mode không vừa chơi.",
+        "Bấm Home ra ngoài rồi mở lại đúng icon lần hai. Quay lại Safari nguồn để kiểm tra dữ liệu vẫn còn."
+      ],
+      "expected": [
+        "Lần đầu có thẻ xanh “Chào lại! Kỷ lục {PB} vẫn còn”; chưa có PB thì “Chào lại!”. Không có thanh địa chỉ Safari.",
+        "PB tốt nhất và bậc giữ đúng; không hiện thẻ/bảng mời thêm icon trong bản icon.",
+        "Lần mở thứ hai C8 ẩn, PB vẫn còn. Safari nguồn không bị xóa."
+      ],
+      "evidence": "Video lần mở icon đầu; ảnh trước/sau và lần mở thứ hai.",
+      "prior": "QA3/QA4/QA5 đã pass PB/bậc; số ván lịch sử trên UI còn thiếu"
+    },
+    {
+      "id": "A7",
+      "group": "Luồng chính",
+      "title": "Đổi VI/EN và kiểm tra chữ trên máy nhỏ",
+      "need": "Lặp ở Safari và icon; máy tính nếu có kiểm 375×812 và1280×900.",
+      "steps": [
+        "Vào Tài khoản → Ngôn ngữ/Language, lần lượt chọn VI và EN.",
+        "Đọc lại Home, hướng dẫn thêm icon, C8 và form đăng nhập; xoay màn hình nếu thường dùng.",
+        "Bật Giảm chuyển động trong cài đặt trợ năng rồi mở C6; ghi lại cài đặt để tự khôi phục sau test."
+      ],
+      "expected": [
+        "Chữ không tràn ngang hoặc che nút; nhấn được mọi nút. Tên người chơi không bị dịch.",
+        "Khi giảm chuyển động, nhãn C6 không nhấp nháy liên tục.",
+        "EN của thẻ Home tại375px hiện có câu phụ xuống3dòng; đây là điểm chờ duyệt copy, không tự coi mọi xuống dòng là lỗi."
+      ],
+      "evidence": "Ảnh VI/EN các chỗ khó đọc, ghi cỡ màn hình và trạng thái giảm chuyển động.",
+      "prior": "Đã có ảnh375/1280 VI/EN và fixture reduced; OS reduced trên máy thật còn cần thử"
+    },
+    {
+      "id": "B1",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "Chơi thêm sau khi chuẩn bị mã, rồi mới cài",
+      "need": "Hồ sơ khách Safari đã có PB; dùng icon QA mới cho ca này.",
+      "steps": [
+        "Ghi PB/bậc. Mở hướng dẫn để chuẩn bị mã thành công, rồi đóng hướng dẫn, chưa thêm icon.",
+        "Chơi thêm một ván đến kết quả; cố cải thiện PB hoặc tạo PB ở mode chưa có. Ghi số mới, đợi lưu.",
+        "Không mở lại C5 để tạo mã khác. Dùng Share của Safari để thêm icon từ trang hiện tại, đặt tên riêng rồi mở."
+      ],
+      "expected": [
+        "Icon nhận bản chụp mới sau ván, không chỉ bản trước khi chuẩn bị mã.",
+        "PB/bậc nguồn không bị xóa; nếu không tạo PB mới thì chỉ xác nhận dữ liệu không giảm, chưa chứng minh refresh."
+      ],
+      "evidence": "PB/bậc/số ván trước chuẩn bị, sau chơi thêm và trong icon.",
+      "prior": "Unit/HTTP đã thử; ca máy thật với PB mới còn thiếu"
+    },
+    {
+      "id": "B2",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "Hai mã/icon chưa dùng không vô hiệu nhau",
+      "need": "Safari khách; tạo hai icon QA A/B và chưa mở icon nào.",
+      "steps": [
+        "Chuẩn bị và thêm icon A, chưa mở.",
+        "Quay Safari → Tài khoản → Thêm vào màn hình chính; chuẩn bị mã mới và thêm icon B, chưa mở.",
+        "Mở A rồi B; ghi PB/bậc từng icon."
+      ],
+      "expected": [
+        "Tạo B không làm A hết hiệu lực. Hai icon đều nhận dữ liệu, không tự đăng nhập tài khoản.",
+        "Nếu không làm được do iOS gộp icon, ghi “bị chặn bởi thiết bị”, không xóa icon đang dùng."
+      ],
+      "evidence": "Tên icon A/B và ảnh kết quả từng icon.",
+      "prior": "Unit/HTTP đã pass; cần máy thật với hai mã còn chưa dùng"
+    },
+    {
+      "id": "B3",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "Để mã chờ rồi mở",
+      "need": "Tạo một icon QA nhưng chưa mở; ghi giờ tạo.",
+      "steps": [
+        "Đợi hơn15phút (có thể để qua ngày, trong30ngày), không mở icon trước.",
+        "Mở icon lần đầu và đối chiếu PB/bậc. Không đổi giờ máy để giả hết hạn."
+      ],
+      "expected": [
+        "Mã homescreen không hết sau15phút như mã Threads. Trong30ngày, mã chưa dùng vẫn có thể nhận dữ liệu."
+      ],
+      "evidence": "Giờ tạo/giờ mở và PB/bậc trước/sau.",
+      "prior": "Đã pass iPhone với mã chờ2giờ54phút; chưa chứng minh đủ30ngày bằng máy thật"
+    },
+    {
+      "id": "B4",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "C5 khi mất mạng và hồi mạng",
+      "need": "Trang staging đã tải; làm tại Home/Tài khoản, không trong ván đang chơi.",
+      "steps": [
+        "Ngắt mạng rồi mở mục Thêm vào màn hình chính.",
+        "Quan sát loading và lỗi trong khoảng5giây. Không thêm icon bằng menu Safari khi game chưa chuẩn bị xong.",
+        "Bật mạng lại và đợi tự thử; nếu còn lỗi, bấm Thử lại."
+      ],
+      "expected": [
+        "Nút chính khóa khi loading/lỗi. Có câu chưa chuẩn bị được và nút Thử lại; không có nút “Vẫn thêm”.",
+        "Khi mạng lại, thử tự động; thành công mới bật nút tiếp tục và chỉ tải lại một lần ở Safari."
+      ],
+      "evidence": "Video ngắt mạng → lỗi → hồi mạng. Ghi loại mạng và thời gian.",
+      "prior": "Unit/client và ảnh fixture có; cần máy thật"
+    },
+    {
+      "id": "B5",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "Hai lần Để sau ở bảng chuyển Safari",
+      "need": "Dùng hồ sơ Threads QA; chưa chọn Để sau hai lần trước đây.",
+      "steps": [
+        "Mở game mới trong Threads, chơi solo đầu rồi bấm Để sau ở bảng Safari.",
+        "Đóng/mở lại link và lặp một lần nữa.",
+        "Ở lần mở thứ ba, chơi solo đầu và quan sát."
+      ],
+      "expected": [
+        "Sau hai lần Để sau, không tự mở bảng lớn nữa; còn nút/chip vàng để chủ động chuyển.",
+        "Không nhầm với C3 thêm icon: hai bảng có quy tắc khác nhau."
+      ],
+      "evidence": "Ba lượt riêng, ghi lần mở và ảnh bảng/chip.",
+      "prior": "Unit đã pass; chưa thử đủ chuỗi trên máy thật"
+    },
+    {
+      "id": "B6",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "Hai lần Để sau ở bảng thêm icon",
+      "need": "Cần hồ sơ Safari/Chrome chưa cài, chưa bấm ✕; làm trước ca cài icon hoặc dùng hồ sơ QA khác.",
+      "steps": [
+        "Đủ hai ván solo trên trình duyệt; khi C3 hiện bấm Để sau.",
+        "Mở lại trang, chơi solo tiếp đến khi C3 hiện rồi bấm Để sau lần hai.",
+        "Mở lại và chơi tiếp; kiểm tra Home."
+      ],
+      "expected": [
+        "Từ lần thứ ba không tự hiện C3; thẻ Home vẫn còn nếu chưa cài/chưa bấm ✕.",
+        "Không cần chơi lại đúng hai ván ở mỗi lần mở: số ván trên trình duyệt được lưu cộng dồn."
+      ],
+      "evidence": "Ghi hai lần từ chối và ảnh Home lần tiếp.",
+      "prior": "Unit đã pass; cần chuỗi máy thật"
+    },
+    {
+      "id": "B7",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "Ẩn thẻ Home và lối vào từ Tài khoản",
+      "need": "Hồ sơ QA chưa cài; thực hiện sau khi thử C3 vì ✕ là ẩn lâu dài trên hồ sơ này.",
+      "steps": [
+        "Bấm ✕ ở thẻ “Lưu ra màn hình chính”. Tải lại, chơi solo tiếp.",
+        "Vào Tài khoản → Thêm vào màn hình chính."
+      ],
+      "expected": [
+        "Thẻ không trở lại và C3 không tự mời nữa.",
+        "Mục Tài khoản vẫn luôn có và mở hướng dẫn được."
+      ],
+      "evidence": "Ảnh sau tải lại và mục Tài khoản.",
+      "prior": "Lối vào Tài khoản đã dùng thành công trên iPhone có icon"
+    },
+    {
+      "id": "B8",
+      "group": "Dữ liệu & nhắc lại",
+      "title": "Icon báo lỗi phải có đường đi tiếp",
+      "need": "Dùng một icon QA cũ đã báo lỗi, hoặc nhờ Codex chuẩn bị mã lỗi; không xóa dữ liệu nguồn.",
+      "steps": [
+        "Mở icon lỗi, đọc đủ tiêu đề, hai bước thêm lại và nút Chơi tiếp.",
+        "Quay Safari xác nhận PB vẫn còn; dùng Tài khoản → Thêm vào màn hình chính để tạo icon mới.",
+        "Không xóa icon đang dùng có dữ liệu riêng chưa đối chiếu. Chỉ xóa icon QA được xác nhận bỏ được."
+      ],
+      "expected": [
+        "Hiện “Chưa mang được kỷ lục sang icon”, không im lặng cho hồ sơ trắng.",
+        "Có hướng dẫn thêm lại icon; người từng có tài khoản thấy thêm Đăng nhập.",
+        "Chơi tiếp dùng được, nhưng không được ghi ca khôi phục là pass."
+      ],
+      "evidence": "Ảnh lỗi đầy đủ, PB nguồn và kết quả icon mới.",
+      "prior": "Lỗi bản cũ có video; bản hiện hành có unit/fixture, cần ca lỗi có kiểm soát trên máy thật"
+    },
+    {
+      "id": "C1",
+      "group": "Android",
+      "title": "Threads tự mở Chrome",
+      "need": "Điện thoại Android có Chrome; mở link staging trong Threads, chưa thêm ac=1 vào link.",
+      "steps": [
+        "Chạm link và quan sát ngay khi vào.",
+        "Ghi Chrome có tự mở hay không; nếu mở, kiểm tra không lặp qua lại Threads/Chrome.",
+        "Trong Chrome chơi hai ván solo đến kết quả."
+      ],
+      "expected": [
+        "Khi được Android cho phép, tự chuyển Chrome ngay, không chờ xong ván. Không tạo vòng lặp.",
+        "C3 chỉ đủ điều kiện sau hai ván ở Chrome, không hiện ngay lúc chuyển."
+      ],
+      "evidence": "Video từ chạm link; phiên bản Android/Chrome/Threads.",
+      "prior": "Chưa có thiết bị Android để kiểm"
+    },
+    {
+      "id": "C2",
+      "group": "Android",
+      "title": "Android khi không tự chuyển được",
+      "need": "Nếu C1 bị trình duyệt chặn. Nếu không gặp, đánh dấu Không áp dụng, không cố phá cài đặt máy.",
+      "steps": [
+        "Ở lại trình duyệt trong app, chơi một ván solo đến kết quả.",
+        "Dùng bảng hướng dẫn để mở Chrome; so sánh PB nguồn/đích."
+      ],
+      "expected": [
+        "Có bảng Chrome sau ván đầu, không bỏ rơi người chơi.",
+        "PB/bậc gộp không giảm và không lặp tự chuyển."
+      ],
+      "evidence": "Video trường hợp bị chặn và dữ liệu trước/sau.",
+      "prior": "Chưa thử máy thật"
+    },
+    {
+      "id": "C3",
+      "group": "Android",
+      "title": "Chrome cài và mở icon",
+      "need": "Chrome thường; thử cả trường hợp có hộp cài và không có nếu máy cho phép.",
+      "steps": [
+        "Bấm Thêm trong game. Có hộp cài thì dùng hộp của Chrome; không có thì theo hướng dẫn ⋮ → thêm/cài.",
+        "Ghi tên mục menu thật; tạo icon QA rồi mở.",
+        "Thử hủy hộp cài một lần trước lượt cài thành công, nếu có."
+      ],
+      "expected": [
+        "Chỉ đánh dấu đã cài khi chấp nhận/cài xong, không phải lúc vừa mở hộp.",
+        "Icon giữ PB/bậc; không hiện bảng/thẻ mời cài trong icon. Android không tải lại trang theo cơ chế Safari."
+      ],
+      "evidence": "Ảnh menu ⋮, hộp cài, video mở icon và PB trước/sau.",
+      "prior": "Chưa thử máy thật; ảnh Android hiện có là fixture"
+    },
+    {
+      "id": "D1",
+      "group": "Đăng nhập & khôi phục",
+      "title": "Form mặc định và bàn phím tiếng Việt",
+      "need": "Tài khoản QA riêng và một email Huy kiểm tra được; không ghi mật khẩu vào báo cáo.",
+      "steps": [
+        "Trên hồ sơ chưa từng đăng nhập, mở Tài khoản: kiểm tra vào Tạo tài khoản.",
+        "Gõ tên hiển thị “Nguyễn Đặng Huy” bằng Telex/VNI chậm rồi nhanh; sửa giữa chữ. Không cần bấm đăng ký ngay.",
+        "Hoàn tất đăng ký với tên/email/mật khẩu bắt buộc; bỏ trống số điện thoại trong một lượt. Quan sát màn sau đăng ký.",
+        "Đăng xuất, mở lại Tài khoản: kiểm tra form Đăng nhập và tên cũ điền sẵn. Thử autofill mật khẩu iOS."
+      ],
+      "expected": [
+        "Chữ có dấu không nhảy/mất/lặp. Không yêu cầu đồng ý nhận góp ý trong form đăng ký.",
+        "Đăng ký không cần phone vẫn được; lựa chọn nhận email góp ý nằm sau tạo tài khoản.",
+        "Máy từng đăng nhập mở Đăng nhập và điền sẵn tên; autofill dùng được."
+      ],
+      "evidence": "Video gõ có dấu; ảnh form/màn sau đăng ký đã che email; không quay mật khẩu hiện rõ.",
+      "prior": "Browser/unit đã thử; IME/autofill máy thật còn thiếu"
+    },
+    {
+      "id": "D2",
+      "group": "Đăng nhập & khôi phục",
+      "title": "Email trùng, validation và sai mật khẩu",
+      "need": "Chỉ dùng email/tài khoản QA của Huy.",
+      "steps": [
+        "Tại đăng ký, nhập email của tài khoản QA đã có. Quan sát trước khi gửi rồi bấm gửi khi các trường hợp lệ.",
+        "Bấm Đăng nhập bằng email này: kiểm tra email được mang sang ô định danh.",
+        "Nhập sai mật khẩu hai lần. Thử nút Quên mật khẩu và đường sang Tạo tài khoản mới.",
+        "Thử một tên đăng nhập có dấu/khoảng trắng và email sai định dạng; rời ô rồi quan sát lỗi. Tên hiển thị đăng ký vẫn được có dấu."
+      ],
+      "expected": [
+        "Không báo email đã đăng ký ngay khi đang gõ; chỉ sau gửi.",
+        "401 giữ câu chung, không tách không có tài khoản và sai mật khẩu. Có lối ra quên mật khẩu/tạo mới.",
+        "Lỗi định dạng sau blur/gửi; gõ chưa xong không bị giật ô. Nút Hiện/Ẩn hoạt động."
+      ],
+      "evidence": "Ảnh lỗi đã che định danh; ghi bước làm, không gửi mật khẩu.",
+      "prior": "Unit/server/browser đã thử; cần máy thật"
+    },
+    {
+      "id": "D3",
+      "group": "Đăng nhập & khôi phục",
+      "title": "Email quên mật khẩu thực sự tới hộp thư",
+      "need": "Tài khoản QA có email Huy mở được. Đây là gửi thư staging, không thử trên production.",
+      "steps": [
+        "Gửi yêu cầu quên mật khẩu. Ghi giờ gửi; kiểm tra Inbox/Spam/Quảng cáo.",
+        "Quan sát email che bớt và nút gửi lại đếm60giây. Mở link trong thư và tự đặt mật khẩu QA mới.",
+        "Đăng nhập bằng mật khẩu mới; mở lại link đã dùng một lần nữa.",
+        "Nếu không có thư, ghi sau bao lâu chưa nhận và thông báo game; không tự suy ra thư đã tới chỉ vì game báo thành công."
+      ],
+      "expected": [
+        "Thư reset tới được hộp thư thật. Link dùng được trong30phút và chỉ dùng một lần.",
+        "Sau reset vẫn giữ PB/bậc tài khoản. Link dùng lại bị từ chối rõ."
+      ],
+      "evidence": "Giờ gửi/nhận, provider hộp thư và ảnh lỗi nếu có; không gửi link reset hay mã bí mật.",
+      "prior": "Resend test Delivered đã có; chưa xác nhận hộp thư thật của Huy"
+    },
+    {
+      "id": "D4",
+      "group": "Đăng nhập & khôi phục",
+      "title": "Quên cả tên/email, Zalo và số khôi phục",
+      "need": "Hồ sơ QA; dùng số liên hệ của Huy nếu thật sự gửi. Ghi note bắt đầu bằng “QA – không cần xử lý”.",
+      "steps": [
+        "Mở Quên cả tên đăng nhập. Để trống tên gần đúng, nhập số liên hệ và note QA; gửi một yêu cầu.",
+        "Kiểm tra có mã yêu cầu và đường Chơi tiếp trong lúc chờ.",
+        "Bấm Sao chép số hỗ trợ, dán vào Ghi chú để kiểm tra; không cần gửi tin Zalo.",
+        "Nếu đăng ký có phone, thử phone không hợp lệ rồi số hợp lệ trên tài khoản QA khác nếu cần."
+      ],
+      "expected": [
+        "Không bắt buộc tên gần đúng; note nhập được. Có mã yêu cầu.",
+        "Số hỗ trợ dán đúng 0868 637 997, ghi hỗ trợ24/7, không tự mở zalo://.",
+        "Phone khôi phục không bắt buộc; nếu nhập sai thì báo lỗi/khóa gửi."
+      ],
+      "evidence": "Mã yêu cầu QA, ảnh đã che số riêng; kết quả dán số hỗ trợ.",
+      "prior": "Server/browser đã thử; sao chép máy thật còn thiếu"
+    },
+    {
+      "id": "D5",
+      "group": "Đăng nhập & khôi phục",
+      "title": "Người đã đăng nhập Safari mở icon mới",
+      "need": "Tài khoản QA đã đồng bộ; tạo icon mới riêng cho ca này, không tái dùng icon đã có session.",
+      "steps": [
+        "Đăng nhập Safari, ghi tên và PB/bậc tài khoản; đợi đồng bộ.",
+        "Tài khoản → Thêm vào màn hình chính → tạo icon QA mới rồi mở.",
+        "Kiểm tra form điền sẵn tên. Tự đăng nhập vào icon; quan sát C8 và PB/bậc. Thử “Để sau, chơi khách” ở một lượt riêng nếu cần."
+      ],
+      "expected": [
+        "Icon không tự đăng nhập hoặc mang phiên Safari sang. Hiện “Đăng nhập để mở kỷ lục của bạn”, tên điền sẵn.",
+        "Có Để sau, chơi khách. Đăng nhập thành công mới tải dữ liệu tài khoản/hiện C8 thành công.",
+        "Không báo C8 lỗi chỉ vì cần đăng nhập lại."
+      ],
+      "evidence": "Video bước mở icon trước đăng nhập và kết quả sau đăng nhập; che mật khẩu.",
+      "prior": "R6 unit/HTTP + fixture đã thử; máy thật còn thiếu"
+    },
+    {
+      "id": "D6",
+      "group": "Đăng nhập & khôi phục",
+      "title": "Lời mời lưu kỷ lục vào tài khoản",
+      "need": "Khách chưa đăng nhập, ở icon hoặc Safari đã cài để tránh C3 tranh cùng lúc. Chưa nhận lời mời tài khoản hôm nay.",
+      "steps": [
+        "Chơi ít nhất hai ván solo trên hồ sơ này; cố lập kỷ lục mới ở ván thứ hai hoặc sau đó.",
+        "Đợi lưu kết quả và hết hiệu ứng; quan sát lời mời tạo tài khoản. Bấm Để sau rồi lập thêm kỷ lục mới trong cùng ngày.",
+        "Trong Threads, quan sát ván solo đầu: bảng Safari phải được ưu tiên, không chồng thêm lời mời tài khoản."
+      ],
+      "expected": [
+        "Lời mời tài khoản chỉ đủ điều kiện từ ván solo thứ hai và khi có PB mới; không che hiệu ứng/lưu kết quả.",
+        "Nội dung có PB và các ván đã chơi, nút Tạo tài khoản và Để sau; tối đa một lần mỗi ngày trên hồ sơ này.",
+        "Bấm Tạo tài khoản mở đúng form đăng ký; nếu bảng Safari được ưu tiên thì không chồng hai bảng."
+      ],
+      "evidence": "Video kết quả/PB mới, lời mời và lần tiếp theo cùng ngày; ghi đã nhận lời mời trong ngày chưa.",
+      "prior": "Unit/browser đã thử; chuỗi điều kiện trên máy thật còn cần kiểm"
+    },
+    {
+      "id": "E1",
+      "group": "Cần Codex hỗ trợ",
+      "title": "Mã hết hạn/dùng lại và server khởi động lại",
+      "need": "Không tự đổi giờ máy, restart backend hay xóa storage để ép ca lỗi.",
+      "steps": [
+        "Gửi Codex mã ca cần thử: mã hết hạn; mã đã dùng ở nơi khác; tạo mã rồi restart staging; xóa local của hồ sơ QA đã được sao lưu.",
+        "Codex chuẩn bị fixture riêng. Huy chỉ mở link/icon được bàn giao và ghi PB/bậc/số ván trước–sau."
+      ],
+      "expected": [
+        "Mã hết hạn/đã dùng không được cấp lại quyền khôi phục. Có C8 lỗi và lối thêm lại.",
+        "Mã homescreen hợp lệ sống qua restart; dữ liệu nguồn không bị xóa.",
+        "Không khẳng định giữ dữ liệu chỉ nằm local nếu chưa từng có snapshot hợp lệ."
+      ],
+      "evidence": "Mỗi ca một bộ trước/sau; không chia sẻ nguyên URL mã.",
+      "prior": "Đã kiểm unit/HTTP; cần fixture riêng cho máy thật"
+    },
+    {
+      "id": "E2",
+      "group": "Cần Codex hỗ trợ",
+      "title": "Dữ liệu quá1,2MB và refresh snapshot lỗi",
+      "need": "Không chơi hàng trăm ván hoặc thêm dữ liệu giả vào hồ sơ thật để ép vượt giới hạn.",
+      "steps": [
+        "Nhờ Codex cấp hồ sơ QA quá giới hạn và trạng thái refresh lỗi có kiểm soát.",
+        "Quan sát C5 overflow, đường đăng nhập; với refresh sau ván, kiểm tra không có popup lỗi và snapshot cũ còn dùng được."
+      ],
+      "expected": [
+        "Overflow có thông báo và Đăng nhập, không có Thử lại/Vẫn thêm.",
+        "Refresh sau ván lỗi không quấy rầy; giữ snapshot cũ, thử lại ở ván sau và có event phục vụ kiểm tra."
+      ],
+      "evidence": "Ảnh trạng thái và dữ liệu trước/sau; Codex đối chiếu event.",
+      "prior": "Unit/client và ảnh fixture đã có; máy thật chưa thử"
+    },
+    {
+      "id": "E3",
+      "group": "Cần Codex hỗ trợ",
+      "title": "Mail hỏng và tracking",
+      "need": "Không tắt key mail hoặc thay cấu hình staging đang dùng để tự gây lỗi.",
+      "steps": [
+        "Nhờ Codex dựng tình huống mail_unavailable trên fixture; gửi thử hai địa chỉ QA có/không có tài khoản.",
+        "Nhờ Codex đối chiếu escape_flow/homescreen_flow/auth_flow với giờ Huy vừa test."
+      ],
+      "expected": [
+        "Khi mail hỏng chung, cùng trả503/mail_unavailable, không lộ email có tài khoản. Có thông báo lỗi phía game và lối khôi phục thủ công.",
+        "Tracking phân biệt browser/standalone và các bước phễu; không chứa password/email/số người chơi gõ."
+      ],
+      "evidence": "Mã ca, giờ VN, màn hình lỗi; không cần Huy đọc database/log.",
+      "prior": "Unit/server đã kiểm; thao tác hạ tầng do Codex làm riêng"
+    }
+  ]
+}

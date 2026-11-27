@@ -1,0 +1,368 @@
+{
+  "snapshotAtVN": "2026-10-31T16:59:17.468000+07:00",
+  "lastReceivedAtVN": "2026-10-31T16:59:15.705000+07:00",
+  "windowStartVN": "2026-10-15T00:00:00+07:00",
+  "testFlags": 0,
+  "allHistory": {
+    "devices": 10208,
+    "inputDevices": 6921,
+    "versusInputDevices": 822,
+    "inputPlays": 64618,
+    "versusInputPlays": 3964,
+    "firstInputMode": {
+      "sprint": 4545,
+      "blitz": 1471,
+      "zen": 152,
+      "group": 329,
+      "versus": 424
+    }
+  },
+  "newDeviceCohort": {
+    "visitors": 6562,
+    "inputWithin24h": 4401,
+    "pendingFull24hVisitors": 245,
+    "firstInputMode": {
+      "sprint": 2708,
+      "versus": 325,
+      "blitz": 1006,
+      "group": 265,
+      "zen": 97
+    },
+    "versusFirst": {
+      "devices": 325,
+      "firstSource": {
+        "Thread": 99,
+        "1": 92,
+        "unattributed/direct": 102,
+        "zalo": 12,
+        "thread": 9,
+        "Personnal": 2,
+        "Facebook": 5,
+        "FB": 1,
+        "Huycuunao": 1,
+        "H4": 1,
+        "chatgpt.com": 1
+      },
+      "D1": {
+        "eligible": 267,
+        "returned": 26,
+        "rate": 0.09737827715355805
+      },
+      "D7": {
+        "eligible": 120,
+        "returned": 1,
+        "rate": 0.008333333333333333
+      },
+      "playedOtherModeEver": 121,
+      "repeat24h": {
+        "eligible": 300,
+        "has2InputPlays": 242
+      },
+      "finishedFirstPlay": 281
+    },
+    "soloFirst": {
+      "devices": 3811,
+      "firstSource": {
+        "Thread": 2044,
+        "1": 640,
+        "unattributed/direct": 516,
+        "thread": 526,
+        "Accmới": 23,
+        "friend": 3,
+        "Personnal": 3,
+        "zalo": 17,
+        "FB": 12,
+        "Facebook": 15,
+        "H4": 5,
+        "chatgpt.com": 1,
+        "Huycuunao": 5,
+        "Test": 1
+      },
+      "D1": {
+        "eligible": 3586,
+        "returned": 314,
+        "rate": 0.08756274400446179
+      },
+      "D7": {
+        "eligible": 885,
+        "returned": 23,
+        "rate": 0.02598870056497175
+      },
+      "playedOtherModeEver": 3811,
+      "repeat24h": {
+        "eligible": 3698,
+        "has2InputPlays": 2516
+      },
+      "finishedFirstPlay": 2450
+    },
+    "versusFirstExistingOwnerHistory": 18,
+    "versusFirstConservative": {
+      "devices": 307,
+      "firstSource": {
+        "Thread": 91,
+        "1": 89,
+        "unattributed/direct": 96,
+        "zalo": 12,
+        "thread": 8,
+        "Personnal": 2,
+        "Facebook": 5,
+        "FB": 1,
+        "Huycuunao": 1,
+        "H4": 1,
+        "chatgpt.com": 1
+      },
+      "D1": {
+        "eligible": 253,
+        "returned": 25,
+        "rate": 0.09881422924901186
+      },
+      "D7": {
+        "eligible": 115,
+        "returned": 1,
+        "rate": 0.008695652173913044
+      },
+      "playedOtherModeEver": 113,
+      "repeat24h": {
+        "eligible": 284,
+        "has2InputPlays": 229
+      },
+      "finishedFirstPlay": 269
+    }
+  },
+  "entryIntentFunnel": {
+    "mode_select": {
+      "attemptDevices": 948,
+      "eligible24h": 892,
+      "inputWithin24h": 586,
+      "newDeviceAttempt": 823
+    },
+    "room_create": {
+      "attemptDevices": 721,
+      "eligible24h": 681,
+      "inputWithin24h": 387,
+      "newDeviceAttempt": 603
+    },
+    "room_join": {
+      "attemptDevices": 484,
+      "eligible24h": 459,
+      "inputWithin24h": 398,
+      "newDeviceAttempt": 420
+    }
+  },
+  "daily": [
+    {
+      "day": "2026-10-15",
+      "newVisitors": 596,
+      "newInputDevices24h": 351,
+      "versusFirst": 43,
+      "versusActiveDevices": 90
+    },
+    {
+      "day": "2026-10-16",
+      "newVisitors": 274,
+      "newInputDevices24h": 139,
+      "versusFirst": 18,
+      "versusActiveDevices": 57
+    },
+    {
+      "day": "2026-10-17",
+      "newVisitors": 162,
+      "newInputDevices24h": 102,
+      "versusFirst": 20,
+      "versusActiveDevices": 33
+    },
+    {
+      "day": "2026-10-18",
+      "newVisitors": 85,
+      "newInputDevices24h": 38,
+      "versusFirst": 2,
+      "versusActiveDevices": 10
+    },
+    {
+      "day": "2026-10-19",
+      "newVisitors": 144,
+      "newInputDevices24h": 61,
+      "versusFirst": 8,
+      "versusActiveDevices": 18
+    },
+    {
+      "day": "2026-10-20",
+      "newVisitors": 118,
+      "newInputDevices24h": 63,
+      "versusFirst": 6,
+      "versusActiveDevices": 13
+    },
+    {
+      "day": "2026-10-21",
+      "newVisitors": 328,
+      "newInputDevices24h": 235,
+      "versusFirst": 11,
+      "versusActiveDevices": 27
+    },
+    {
+      "day": "2026-10-22",
+      "newVisitors": 127,
+      "newInputDevices24h": 72,
+      "versusFirst": 8,
+      "versusActiveDevices": 29
+    },
+    {
+      "day": "2026-10-23",
+      "newVisitors": 123,
+      "newInputDevices24h": 62,
+      "versusFirst": 4,
+      "versusActiveDevices": 24
+    },
+    {
+      "day": "2026-10-24",
+      "newVisitors": 120,
+      "newInputDevices24h": 61,
+      "versusFirst": 5,
+      "versusActiveDevices": 17
+    },
+    {
+      "day": "2026-10-25",
+      "newVisitors": 69,
+      "newInputDevices24h": 32,
+      "versusFirst": 4,
+      "versusActiveDevices": 7
+    },
+    {
+      "day": "2026-10-26",
+      "newVisitors": 57,
+      "newInputDevices24h": 29,
+      "versusFirst": 2,
+      "versusActiveDevices": 12
+    },
+    {
+      "day": "2026-10-27",
+      "newVisitors": 700,
+      "newInputDevices24h": 490,
+      "versusFirst": 13,
+      "versusActiveDevices": 28
+    },
+    {
+      "day": "2026-10-28",
+      "newVisitors": 2460,
+      "newInputDevices24h": 1845,
+      "versusFirst": 75,
+      "versusActiveDevices": 157
+    },
+    {
+      "day": "2026-10-29",
+      "newVisitors": 720,
+      "newInputDevices24h": 517,
+      "versusFirst": 49,
+      "versusActiveDevices": 98
+    },
+    {
+      "day": "2026-10-30",
+      "newVisitors": 347,
+      "newInputDevices24h": 222,
+      "versusFirst": 41,
+      "versusActiveDevices": 92
+    },
+    {
+      "day": "2026-10-31",
+      "newVisitors": 132,
+      "newInputDevices24h": 82,
+      "versusFirst": 16,
+      "versusActiveDevices": 30
+    }
+  ],
+  "serverGraph": {
+    "all": {
+      "matches": 1415,
+      "causes": {
+        "finish": 1316,
+        "disconnect": 66,
+        "leave": 29,
+        "cancelled": 4
+      },
+      "owners": 592,
+      "pairs": 354,
+      "pairs2plus": 247,
+      "owners2plusOpponents": 69,
+      "top5PairMatchShare": 0.11307420494699646,
+      "twoInputPlayers": 1145
+    },
+    "sinceOct15": {
+      "matches": 1372,
+      "causes": {
+        "finish": 1277,
+        "disconnect": 64,
+        "leave": 28,
+        "cancelled": 3
+      },
+      "owners": 566,
+      "pairs": 340,
+      "pairs2plus": 233,
+      "owners2plusOpponents": 67,
+      "top5PairMatchShare": 0.11661807580174927,
+      "twoInputPlayers": 1145
+    },
+    "observationMissingOwnerRows": 288
+  },
+  "invitationProxy": {
+    "classifications": {
+      "both_recent_or_unknown": 132,
+      "unlinked_first_match": 102,
+      "opponent_seen_1d_before_new_visit": 39,
+      "opponent_seen_1h_before_new_visit": 34
+    },
+    "candidates": {
+      "devices": 39,
+      "firstSource": {
+        "1": 17,
+        "unattributed/direct": 9,
+        "Thread": 11,
+        "FB": 1,
+        "H4": 1
+      },
+      "D1": {
+        "eligible": 25,
+        "returned": 1,
+        "rate": 0.04
+      },
+      "D7": {
+        "eligible": 19,
+        "returned": 0,
+        "rate": 0.0
+      },
+      "playedOtherModeEver": 11,
+      "repeat24h": {
+        "eligible": 32,
+        "has2InputPlays": 26
+      },
+      "finishedFirstPlay": 35
+    },
+    "distinctExistingOpponents": 30
+  },
+  "expansion": {
+    "versusFirst": {
+      "mappedOwners": 235,
+      "eligible7x24h": 48,
+      "finishedWithDifferentOpponent7d": 5,
+      "differentNewOpponentProxy7d": 1
+    },
+    "candidateInvited": {
+      "mappedOwners": 39,
+      "eligible7x24h": 19,
+      "finishedWithDifferentOpponent7d": 0,
+      "differentNewOpponentProxy7d": 0
+    }
+  },
+  "sourceEvidence": {
+    "versusFirstUnattributed": 96,
+    "versusFirstTaggedLink": 198,
+    "candidateUnattributed": 9,
+    "candidateTaggedLink": 30
+  },
+  "pair7d": {
+    "eligible": 110,
+    "finishedAny": 106,
+    "finished2plus": 78,
+    "returnedAnotherDay": 12,
+    "finishedAnotherDay": 12
+  }
+}

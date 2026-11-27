@@ -1,0 +1,30 @@
+{
+  "deployments": [
+    {
+      "id": "827d2a84-d11b-494c-9ffa-88f84707433d",
+      "status": "SUCCESS",
+      "createdAt": "2026-10-23T10:03:28.014Z",
+      "updatedAt": "2026-10-23T10:04:39.428Z",
+      "serviceId": "d5fd6add-332e-4b14-820c-c730121a0581",
+      "environmentId": "21495f15-dac7-418e-b4cf-dd67181500ce",
+      "url": null,
+      "snapshotId": "2cbe1c8d-2e5f-4678-9f6d-5c5489769329",
+      "creator": {
+        "id": "c1dd4d45-5bcb-48c2-b2a4-9481c5b77b1f",
+        "name": null,
+        "email": "vuaquochuy@gmail.com"
+      },
+      "canRollback": true,
+      "canRedeploy": true,
+      "regions": [
+        "sfo"
+      ],
+      "meta": {
+        "reason": "deploy",
+        "commitMessage": "Fix authored stage visibility and continuous practice journey",
+        "commitHash": "489b0a80c4da9d3d201c89f8f9c67a8a5c8927ea",
+        "branch": "codex/practice-staging-20261022"
+      }
+    }
+  ]
+}

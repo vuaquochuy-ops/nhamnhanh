@@ -1,0 +1,1996 @@
+{
+  "status": "design_fixture_not_production_question_pool",
+  "source": "User-approved free practice brief + question-generation content specification",
+  "types": [
+    {
+      "code": "C1",
+      "title": "Cộng trong 20",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "3 + 3",
+        "a": 6
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng hai số một chữ số",
+          "types": [
+            "C1-A1",
+            "C1-A2",
+            "C1-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "3 + 3",
+            "a": 6
+          },
+          "play": {
+            "q": "4 + 5",
+            "a": 9
+          },
+          "method": "Bù cho đủ 10, rồi cộng phần còn lại.",
+          "tasks": [
+            {
+              "q": "4 + 5",
+              "a": 9
+            },
+            {
+              "q": "5 + 5",
+              "a": 10
+            },
+            {
+              "q": "9 + 9",
+              "a": 18
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C2",
+      "title": "Cộng thêm số nhỏ",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "11 + 2",
+        "a": 13
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Giữ chục, cộng đơn vị",
+          "types": [
+            "C2-A1",
+            "C2-A2",
+            "C2-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "11 + 2",
+            "a": 13
+          },
+          "play": {
+            "q": "46 + 2",
+            "a": 48
+          },
+          "method": "Giữ hàng chục, cộng thêm phần đơn vị.",
+          "tasks": [
+            {
+              "q": "46 + 2",
+              "a": 48
+            },
+            {
+              "q": "96 + 2",
+              "a": 98
+            },
+            {
+              "q": "97 + 2",
+              "a": 99
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C3",
+      "title": "Cộng qua hàng chục",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "12 + 8",
+        "a": 20
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "types": [
+            "C3-A1",
+            "C3-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "12 + 8",
+            "a": 20
+          },
+          "play": {
+            "q": "88 + 2",
+            "a": 90
+          },
+          "method": "Cộng cho tròn chục, rồi cộng phần còn lại.",
+          "tasks": [
+            {
+              "q": "88 + 2",
+              "a": 90
+            },
+            {
+              "q": "89 + 9",
+              "a": 98
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "types": [
+            "C3-B1",
+            "C3-B2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "92 + 8",
+            "a": 100
+          },
+          "play": {
+            "q": "98 + 2",
+            "a": 100
+          },
+          "method": "Cộng cho tròn chục, rồi cộng phần còn lại.",
+          "tasks": [
+            {
+              "q": "98 + 2",
+              "a": 100
+            },
+            {
+              "q": "99 + 9",
+              "a": 108
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C4",
+      "title": "Trừ qua hàng chục",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "21 − 2",
+        "a": 19
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Bớt qua một chục",
+          "types": [
+            "C4-A1",
+            "C4-A2",
+            "C4-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "21 − 2",
+            "a": 19
+          },
+          "play": {
+            "q": "97 − 9",
+            "a": 88
+          },
+          "method": "Bớt cho tròn chục, rồi bớt phần còn lại.",
+          "tasks": [
+            {
+              "q": "97 − 9",
+              "a": 88
+            },
+            {
+              "q": "90 − 9",
+              "a": 81
+            },
+            {
+              "q": "17 − 9",
+              "a": 8
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C5",
+      "title": "Cộng hai số không nhớ",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "11 + 11",
+        "a": 22
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng chục và đơn vị",
+          "types": [
+            "C5-A1",
+            "C5-A2",
+            "C5-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "11 + 11",
+            "a": 22
+          },
+          "play": {
+            "q": "44 + 44",
+            "a": 88
+          },
+          "method": "Cộng hàng chục trước, rồi cộng đơn vị.",
+          "tasks": [
+            {
+              "q": "44 + 44",
+              "a": 88
+            },
+            {
+              "q": "48 + 51",
+              "a": 99
+            },
+            {
+              "q": "44 + 45",
+              "a": 89
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C5a",
+      "title": "Trừ hai số không mượn",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "32 − 11",
+        "a": 21
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Trừ chục và đơn vị",
+          "types": [
+            "C5a-A1",
+            "C5a-A2",
+            "C5a-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "32 − 11",
+            "a": 21
+          },
+          "play": {
+            "q": "99 − 78",
+            "a": 21
+          },
+          "method": "Trừ hàng chục trước, rồi trừ đơn vị.",
+          "tasks": [
+            {
+              "q": "99 − 78",
+              "a": 21
+            },
+            {
+              "q": "99 − 89",
+              "a": 10
+            },
+            {
+              "q": "99 − 88",
+              "a": 11
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C5b",
+      "title": "Cộng hai số nhỏ có nhớ",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "11 + 19",
+        "a": 30
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng có nhớ",
+          "types": [
+            "C5b-A1",
+            "C5b-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "11 + 19",
+            "a": 30
+          },
+          "play": {
+            "q": "49 + 31",
+            "a": 80
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "tasks": [
+            {
+              "q": "49 + 31",
+              "a": 80
+            },
+            {
+              "q": "49 + 39",
+              "a": 88
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C6",
+      "title": "Cộng hai số có nhớ",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "11 + 19",
+        "a": 30
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Kết quả dưới 100",
+          "types": [
+            "C6-A1",
+            "C6-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "11 + 19",
+            "a": 30
+          },
+          "play": {
+            "q": "45 + 45",
+            "a": 90
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "tasks": [
+            {
+              "q": "45 + 45",
+              "a": 90
+            },
+            {
+              "q": "49 + 49",
+              "a": 98
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Kết quả từ 100",
+          "types": [
+            "C6-B1",
+            "C6-B2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "11 + 89",
+            "a": 100
+          },
+          "play": {
+            "q": "49 + 51",
+            "a": 100
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "tasks": [
+            {
+              "q": "49 + 51",
+              "a": 100
+            },
+            {
+              "q": "99 + 99",
+              "a": 198
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C7",
+      "title": "Trừ hai số có mượn",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "31 − 12",
+        "a": 19
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Trừ có mượn",
+          "types": [
+            "C7-A1",
+            "C7-A2",
+            "C7-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "31 − 12",
+            "a": 19
+          },
+          "play": {
+            "q": "98 − 79",
+            "a": 19
+          },
+          "method": "Trừ phần chục, rồi bớt phần đơn vị.",
+          "tasks": [
+            {
+              "q": "98 − 79",
+              "a": 19
+            },
+            {
+              "q": "90 − 79",
+              "a": 11
+            },
+            {
+              "q": "98 − 89",
+              "a": 9
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C8",
+      "title": "Cộng qua hàng trăm",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "101 + 19",
+        "a": 120
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Cộng chưa qua trăm",
+          "types": [
+            "C8-A1",
+            "C8-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "101 + 19",
+            "a": 120
+          },
+          "play": {
+            "q": "879 + 11",
+            "a": 890
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "tasks": [
+            {
+              "q": "879 + 11",
+              "a": 890
+            },
+            {
+              "q": "879 + 19",
+              "a": 898
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Cộng qua trăm",
+          "types": [
+            "C8-B1",
+            "C8-B2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "268 + 57",
+            "a": 325
+          },
+          "play": {
+            "q": "101 + 99",
+            "a": 200
+          },
+          "method": "Cộng phần chục trước, rồi cộng phần đơn vị.",
+          "tasks": [
+            {
+              "q": "101 + 99",
+              "a": 200
+            },
+            {
+              "q": "111 + 99",
+              "a": 210
+            }
+          ]
+        }
+      ],
+      "benchmark": {
+        "seconds": 3.67,
+        "total": 8,
+        "minCorrect": 7,
+        "scope": "8 câu · Cộng có nhớ trong toàn dạng",
+        "temporary": true,
+        "source": "Nước Rút · C8 snapshot reference"
+      },
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "C9",
+      "title": "Trừ qua hàng trăm",
+      "group": "Cộng & trừ",
+      "example": {
+        "q": "121 − 12",
+        "a": 109
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Trừ chưa qua trăm",
+          "types": [
+            "C9-A1",
+            "C9-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "121 − 12",
+            "a": 109
+          },
+          "play": {
+            "q": "898 − 89",
+            "a": 809
+          },
+          "method": "Trừ phần chục trước, rồi trừ phần đơn vị.",
+          "tasks": [
+            {
+              "q": "898 − 89",
+              "a": 809
+            },
+            {
+              "q": "890 − 89",
+              "a": 801
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Trừ qua trăm",
+          "types": [
+            "C9-B1",
+            "C9-B2",
+            "C9-B3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "100 − 11",
+            "a": 89
+          },
+          "play": {
+            "q": "808 − 99",
+            "a": 709
+          },
+          "method": "Trừ phần chục trước, rồi trừ phần đơn vị.",
+          "tasks": [
+            {
+              "q": "808 − 99",
+              "a": 709
+            },
+            {
+              "q": "198 − 99",
+              "a": 99
+            },
+            {
+              "q": "898 − 99",
+              "a": 799
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "M1",
+      "title": "Bảng nhân 2–5",
+      "group": "Nhân",
+      "example": {
+        "q": "2 × 2",
+        "a": 4
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4, 5",
+          "types": [
+            "M1-A1",
+            "M1-A2",
+            "M1-A3",
+            "M1-A4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "2 × 2",
+            "a": 4
+          },
+          "play": {
+            "q": "2 × 9",
+            "a": 18
+          },
+          "method": "Từ phép nhân đã biết, cộng thêm từng nhóm.",
+          "tasks": [
+            {
+              "q": "2 × 9",
+              "a": 18
+            },
+            {
+              "q": "3 × 9",
+              "a": 27
+            },
+            {
+              "q": "4 × 9",
+              "a": 36
+            },
+            {
+              "q": "5 × 9",
+              "a": 45
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "M2",
+      "title": "Bảng nhân 6–9",
+      "group": "Nhân",
+      "example": {
+        "q": "3 × 6",
+        "a": 18
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 6, 7, 8, 9",
+          "types": [
+            "M2-A1",
+            "M2-A2",
+            "M2-A3",
+            "M2-A4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "3 × 6",
+            "a": 18
+          },
+          "play": {
+            "q": "6 × 9",
+            "a": 54
+          },
+          "method": "Từ phép nhân đã biết, cộng thêm từng nhóm.",
+          "tasks": [
+            {
+              "q": "6 × 9",
+              "a": 54
+            },
+            {
+              "q": "7 × 9",
+              "a": 63
+            },
+            {
+              "q": "8 × 9",
+              "a": 72
+            },
+            {
+              "q": "9 × 9",
+              "a": 81
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "M3",
+      "title": "Nhân hai chữ số không nhớ",
+      "group": "Nhân",
+      "example": {
+        "q": "11 × 2",
+        "a": 22
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 2, 3, 4",
+          "types": [
+            "M3-A1",
+            "M3-A2",
+            "M3-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "11 × 2",
+            "a": 22
+          },
+          "play": {
+            "q": "44 × 2",
+            "a": 88
+          },
+          "method": "Nhân hàng chục rồi hàng đơn vị, ghép kết quả.",
+          "tasks": [
+            {
+              "q": "44 × 2",
+              "a": 88
+            },
+            {
+              "q": "33 × 3",
+              "a": 99
+            },
+            {
+              "q": "22 × 4",
+              "a": 88
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "M4",
+      "title": "Nhân 11",
+      "group": "Nhân",
+      "example": {
+        "q": "23 × 11",
+        "a": 253
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân 11 không nhớ",
+          "types": [
+            "M4-A1",
+            "M4-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "23 × 11",
+            "a": 253
+          },
+          "play": {
+            "q": "34 × 11",
+            "a": 374
+          },
+          "method": "Nhân với 10, rồi cộng thêm chính số đó.",
+          "tasks": [
+            {
+              "q": "34 × 11",
+              "a": 374
+            },
+            {
+              "q": "90 × 11",
+              "a": 990
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Nhân 11 có nhớ",
+          "types": [
+            "M4-B1",
+            "M4-B2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "19 × 11",
+            "a": 209
+          },
+          "play": {
+            "q": "91 × 11",
+            "a": 1001
+          },
+          "method": "Nhân với 10, rồi cộng thêm chính số đó.",
+          "tasks": [
+            {
+              "q": "91 × 11",
+              "a": 1001
+            },
+            {
+              "q": "97 × 11",
+              "a": 1067
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "M4a",
+      "title": "Nhân số nhỏ với 3 hoặc 4",
+      "group": "Nhân",
+      "example": {
+        "q": "14 × 3",
+        "a": 42
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân với 3 hoặc 4",
+          "types": [
+            "M4a-A1",
+            "M4a-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "14 × 3",
+            "a": 42
+          },
+          "play": {
+            "q": "39 × 3",
+            "a": 117
+          },
+          "method": "Tách hàng chục và đơn vị để nhân.",
+          "tasks": [
+            {
+              "q": "39 × 3",
+              "a": 117
+            },
+            {
+              "q": "39 × 4",
+              "a": 156
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "M5",
+      "title": "Nhân 25 và nhân 5",
+      "group": "Nhân",
+      "example": {
+        "q": "40 × 25",
+        "a": 1000
+      },
+      "stages": [
+        {
+          "id": "25-A",
+          "title": "Nhân 25 thuận tính",
+          "types": [
+            "M5-25-A1",
+            "M5-25-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "40 × 25",
+            "a": 1000
+          },
+          "play": {
+            "q": "80 × 25",
+            "a": 2000
+          },
+          "method": "Nhân 25: nhân 100 rồi chia 4. Nhân 5: nhân 10 rồi chia 2.",
+          "tasks": [
+            {
+              "q": "80 × 25",
+              "a": 2000
+            },
+            {
+              "q": "60 × 25",
+              "a": 1500
+            }
+          ]
+        },
+        {
+          "id": "25-B",
+          "title": "Nhân 25 với số còn lại",
+          "types": [
+            "M5-25-B1",
+            "M5-25-B2",
+            "M5-25-B3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "44 × 25",
+            "a": 1100
+          },
+          "play": {
+            "q": "88 × 25",
+            "a": 2200
+          },
+          "method": "Nhân 25: nhân 100 rồi chia 4. Nhân 5: nhân 10 rồi chia 2.",
+          "tasks": [
+            {
+              "q": "88 × 25",
+              "a": 2200
+            },
+            {
+              "q": "96 × 25",
+              "a": 2400
+            },
+            {
+              "q": "76 × 25",
+              "a": 1900
+            }
+          ]
+        },
+        {
+          "id": "5-A",
+          "title": "Nhân 5 thuận tính",
+          "types": [
+            "M5-5-A1"
+          ],
+          "total": 1,
+          "example": {
+            "q": "200 × 5",
+            "a": 1000
+          },
+          "play": {
+            "q": "888 × 5",
+            "a": 4440
+          },
+          "method": "Nhân 25: nhân 100 rồi chia 4. Nhân 5: nhân 10 rồi chia 2.",
+          "tasks": [
+            {
+              "q": "888 × 5",
+              "a": 4440
+            }
+          ]
+        },
+        {
+          "id": "5-B",
+          "title": "Nhân 5 với số còn lại",
+          "types": [
+            "M5-5-B1",
+            "M5-5-B2",
+            "M5-5-B3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "102 × 5",
+            "a": 510
+          },
+          "play": {
+            "q": "198 × 5",
+            "a": 990
+          },
+          "method": "Nhân 25: nhân 100 rồi chia 4. Nhân 5: nhân 10 rồi chia 2.",
+          "tasks": [
+            {
+              "q": "198 × 5",
+              "a": 990
+            },
+            {
+              "q": "988 × 5",
+              "a": 4940
+            },
+            {
+              "q": "998 × 5",
+              "a": 4990
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "M6",
+      "title": "Nhân hai chữ số có nhớ",
+      "group": "Nhân",
+      "example": {
+        "q": "13 × 4",
+        "a": 52
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Nhân và giữ số nhớ",
+          "types": [
+            "M6-A1",
+            "M6-A2",
+            "M6-A3",
+            "M6-A4",
+            "M6-A5",
+            "M6-A6"
+          ],
+          "total": 6,
+          "example": {
+            "q": "13 × 4",
+            "a": 52
+          },
+          "play": {
+            "q": "96 × 3",
+            "a": 288
+          },
+          "method": "Nhân phần chục và phần đơn vị, rồi cộng lại.",
+          "tasks": [
+            {
+              "q": "96 × 3",
+              "a": 288
+            },
+            {
+              "q": "99 × 4",
+              "a": 396
+            },
+            {
+              "q": "93 × 6",
+              "a": 558
+            },
+            {
+              "q": "99 × 7",
+              "a": 693
+            },
+            {
+              "q": "92 × 9",
+              "a": 828
+            },
+            {
+              "q": "99 × 9",
+              "a": 891
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "D1",
+      "title": "Chia cho 2–5",
+      "group": "Chia",
+      "example": {
+        "q": "6 ÷ 2",
+        "a": 3
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 2–5",
+          "types": [
+            "D1-A1",
+            "D1-A2",
+            "D1-A3",
+            "D1-A4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "6 ÷ 2",
+            "a": 3
+          },
+          "play": {
+            "q": "18 ÷ 2",
+            "a": 9
+          },
+          "method": "Dùng phép nhân ngược để tìm thương.",
+          "tasks": [
+            {
+              "q": "18 ÷ 2",
+              "a": 9
+            },
+            {
+              "q": "27 ÷ 3",
+              "a": 9
+            },
+            {
+              "q": "36 ÷ 4",
+              "a": 9
+            },
+            {
+              "q": "45 ÷ 5",
+              "a": 9
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "D2",
+      "title": "Chia cho 6–9",
+      "group": "Chia",
+      "example": {
+        "q": "18 ÷ 6",
+        "a": 3
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Chia theo bảng 6–9",
+          "types": [
+            "D2-A1",
+            "D2-A2",
+            "D2-A3",
+            "D2-A4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "18 ÷ 6",
+            "a": 3
+          },
+          "play": {
+            "q": "54 ÷ 6",
+            "a": 9
+          },
+          "method": "Dùng phép nhân ngược để tìm thương.",
+          "tasks": [
+            {
+              "q": "54 ÷ 6",
+              "a": 9
+            },
+            {
+              "q": "63 ÷ 7",
+              "a": 9
+            },
+            {
+              "q": "72 ÷ 8",
+              "a": 9
+            },
+            {
+              "q": "81 ÷ 9",
+              "a": 9
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "P1",
+      "title": "10% và 50%",
+      "group": "% & phân số",
+      "example": {
+        "q": "10% của 30",
+        "a": 3
+      },
+      "stages": [
+        {
+          "id": "10-A",
+          "title": "Tìm 10%",
+          "types": [
+            "P1-10-A1",
+            "P1-10-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "10% của 30",
+            "a": 3
+          },
+          "play": {
+            "q": "10% của 90",
+            "a": 9
+          },
+          "method": "10%: chia 10. 50%: chia đôi.",
+          "tasks": [
+            {
+              "q": "10% của 90",
+              "a": 9
+            },
+            {
+              "q": "10% của 990",
+              "a": 99
+            }
+          ]
+        },
+        {
+          "id": "50-A",
+          "title": "50% thuận tính",
+          "types": [
+            "P1-50-A1",
+            "P1-50-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "50% của 20",
+            "a": 10
+          },
+          "play": {
+            "q": "50% của 88",
+            "a": 44
+          },
+          "method": "10%: chia 10. 50%: chia đôi.",
+          "tasks": [
+            {
+              "q": "50% của 88",
+              "a": 44
+            },
+            {
+              "q": "50% của 488",
+              "a": 244
+            }
+          ]
+        },
+        {
+          "id": "50-B",
+          "title": "50% với số còn lại",
+          "types": [
+            "P1-50-B1",
+            "P1-50-B2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "50% của 30",
+            "a": 15
+          },
+          "play": {
+            "q": "50% của 500",
+            "a": 250
+          },
+          "method": "10%: chia 10. 50%: chia đôi.",
+          "tasks": [
+            {
+              "q": "50% của 500",
+              "a": 250
+            },
+            {
+              "q": "50% của 398",
+              "a": 199
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "P2",
+      "title": "Phần trăm",
+      "group": "% & phân số",
+      "example": {
+        "q": "25% của 40",
+        "a": 10
+      },
+      "stages": [
+        {
+          "id": "S1",
+          "title": "25% thuận tính",
+          "types": [
+            "S1.1",
+            "S1.2",
+            "S1.3",
+            "S1.4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "25% của 40",
+            "a": 10
+          },
+          "play": {
+            "q": "25% của 80",
+            "a": 20
+          },
+          "method": "Chia số đó cho 4. Có thể chia đôi hai lần.",
+          "tasks": [
+            {
+              "q": "25% của 80",
+              "a": 20
+            },
+            {
+              "q": "25% của 400",
+              "a": 100
+            },
+            {
+              "q": "25% của 60",
+              "a": 15
+            },
+            {
+              "q": "25% của 380",
+              "a": 95
+            }
+          ]
+        },
+        {
+          "id": "S2",
+          "title": "25% với các số còn lại",
+          "types": [
+            "S2.1",
+            "S2.2",
+            "S2.3",
+            "S2.4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "25% của 44",
+            "a": 11
+          },
+          "play": {
+            "q": "25% của 88",
+            "a": 22
+          },
+          "method": "Chia đôi hai lần, giữ kết quả lần chia đầu.",
+          "tasks": [
+            {
+              "q": "25% của 88",
+              "a": 22
+            },
+            {
+              "q": "25% của 288",
+              "a": 72
+            },
+            {
+              "q": "25% của 368",
+              "a": 92
+            },
+            {
+              "q": "25% của 396",
+              "a": 99
+            }
+          ]
+        },
+        {
+          "id": "S3",
+          "title": "75% thuận tính",
+          "types": [
+            "S3.1",
+            "S3.2",
+            "S3.3",
+            "S3.4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "75% của 40",
+            "a": 30
+          },
+          "play": {
+            "q": "75% của 120",
+            "a": 90
+          },
+          "method": "Tìm 25% trước, rồi nhân kết quả với 3.",
+          "tasks": [
+            {
+              "q": "75% của 120",
+              "a": 90
+            },
+            {
+              "q": "75% của 400",
+              "a": 300
+            },
+            {
+              "q": "75% của 100",
+              "a": 75
+            },
+            {
+              "q": "75% của 380",
+              "a": 285
+            }
+          ]
+        },
+        {
+          "id": "S4",
+          "title": "75% với các số còn lại",
+          "types": [
+            "S4.1",
+            "S4.2",
+            "S4.3",
+            "S4.4",
+            "S4.5",
+            "S4.6"
+          ],
+          "total": 6,
+          "example": {
+            "q": "75% của 268",
+            "a": 201
+          },
+          "play": {
+            "q": "75% của 88",
+            "a": 66
+          },
+          "method": "Tìm 25% trước, rồi nhân kết quả với 3.",
+          "tasks": [
+            {
+              "q": "75% của 88",
+              "a": 66
+            },
+            {
+              "q": "75% của 288",
+              "a": 216
+            },
+            {
+              "q": "75% của 368",
+              "a": 276
+            },
+            {
+              "q": "75% của 332",
+              "a": 249
+            },
+            {
+              "q": "75% của 96",
+              "a": 72
+            },
+            {
+              "q": "75% của 396",
+              "a": 297
+            }
+          ]
+        },
+        {
+          "id": "S5",
+          "title": "20% số tận cùng 0",
+          "types": [
+            "S5.1",
+            "S5.2",
+            "S5.3",
+            "S5.4",
+            "S5.5",
+            "S5.6"
+          ],
+          "total": 6,
+          "example": {
+            "q": "20% của 20",
+            "a": 4
+          },
+          "play": {
+            "q": "20% của 40",
+            "a": 8
+          },
+          "method": "Tìm 10% rồi nhân kết quả với 2.",
+          "tasks": [
+            {
+              "q": "20% của 40",
+              "a": 8
+            },
+            {
+              "q": "20% của 90",
+              "a": 18
+            },
+            {
+              "q": "20% của 140",
+              "a": 28
+            },
+            {
+              "q": "20% của 400",
+              "a": 80
+            },
+            {
+              "q": "20% của 350",
+              "a": 70
+            },
+            {
+              "q": "20% của 390",
+              "a": 78
+            }
+          ]
+        },
+        {
+          "id": "S6",
+          "title": "20% số tận cùng 5",
+          "types": [
+            "S6.1",
+            "S6.2",
+            "S6.3",
+            "S6.4",
+            "S6.5",
+            "S6.6"
+          ],
+          "total": 6,
+          "example": {
+            "q": "20% của 25",
+            "a": 5
+          },
+          "play": {
+            "q": "20% của 45",
+            "a": 9
+          },
+          "method": "Gấp đôi số đó, rồi chia cho 10.",
+          "tasks": [
+            {
+              "q": "20% của 45",
+              "a": 9
+            },
+            {
+              "q": "20% của 95",
+              "a": 19
+            },
+            {
+              "q": "20% của 145",
+              "a": 29
+            },
+            {
+              "q": "20% của 345",
+              "a": 69
+            },
+            {
+              "q": "20% của 195",
+              "a": 39
+            },
+            {
+              "q": "20% của 395",
+              "a": 79
+            }
+          ]
+        },
+        {
+          "id": "mixed",
+          "title": "Trộn các tỷ lệ",
+          "types": [],
+          "total": 12,
+          "minCorrect": 11,
+          "example": {
+            "q": "25% · 75% · 20%",
+            "a": null
+          },
+          "play": {
+            "q": "25% của 132",
+            "a": 33
+          },
+          "method": "Trộn 25%, 75% và 20%. Tự nhẩm cả câu.",
+          "mixed": true
+        }
+      ],
+      "benchmark": {
+        "seconds": 3.34,
+        "total": 12,
+        "minCorrect": 11,
+        "scope": "12 câu · Trộn 25% · 75% · 20%",
+        "temporary": true,
+        "source": "Nước Rút · P2 snapshot reference"
+      },
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "P3",
+      "title": "Phân số của một số",
+      "group": "% & phân số",
+      "example": {
+        "q": "2/3 của 36",
+        "a": 24
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm phân số của một số",
+          "types": [
+            "P3-A1",
+            "P3-A2",
+            "P3-A3",
+            "P3-A4",
+            "P3-A5",
+            "P3-A6",
+            "P3-A7",
+            "P3-A8",
+            "P3-A9",
+            "P3-A10"
+          ],
+          "total": 10,
+          "example": {
+            "q": "2/3 của 36",
+            "a": 24
+          },
+          "play": {
+            "q": "2/3 của 180",
+            "a": 120
+          },
+          "method": "Chia cho mẫu số, rồi nhân với tử số.",
+          "tasks": [
+            {
+              "q": "2/3 của 180",
+              "a": 120
+            },
+            {
+              "q": "2/3 của 177",
+              "a": 118
+            },
+            {
+              "q": "3/4 của 240",
+              "a": 180
+            },
+            {
+              "q": "3/4 của 236",
+              "a": 177
+            },
+            {
+              "q": "2/5 của 300",
+              "a": 120
+            },
+            {
+              "q": "2/5 của 295",
+              "a": 118
+            },
+            {
+              "q": "3/5 của 300",
+              "a": 180
+            },
+            {
+              "q": "3/5 của 295",
+              "a": 177
+            },
+            {
+              "q": "4/5 của 300",
+              "a": 240
+            },
+            {
+              "q": "4/5 của 295",
+              "a": 236
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "S1",
+      "title": "Bình phương 3–12",
+      "group": "Dạng khác",
+      "example": {
+        "q": "3²",
+        "a": 9
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Bình phương từ 3 đến 12",
+          "types": [
+            "S1-A1",
+            "S1-A2",
+            "S1-A3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "3²",
+            "a": 9
+          },
+          "play": {
+            "q": "5²",
+            "a": 25
+          },
+          "method": "Nhân số đó với chính nó.",
+          "tasks": [
+            {
+              "q": "5²",
+              "a": 25
+            },
+            {
+              "q": "9²",
+              "a": 81
+            },
+            {
+              "q": "12²",
+              "a": 144
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "S2",
+      "title": "Căn bậc hai",
+      "group": "Dạng khác",
+      "example": {
+        "q": "√36",
+        "a": 6
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Căn bậc hai của số chính phương",
+          "types": [
+            "S2-A1",
+            "S2-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "√36",
+            "a": 6
+          },
+          "play": {
+            "q": "√81",
+            "a": 9
+          },
+          "method": "Tìm số nhân với chính nó ra số đã cho.",
+          "tasks": [
+            {
+              "q": "√81",
+              "a": 9
+            },
+            {
+              "q": "√144",
+              "a": 12
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "X1",
+      "title": "Tìm số thiếu trong phép cộng",
+      "group": "Dạng khác",
+      "example": {
+        "q": "? + 3 = 10",
+        "a": 7
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm số hạng còn thiếu",
+          "types": [
+            "X1-A1",
+            "X1-A2",
+            "X1-A3",
+            "X1-A4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "? + 3 = 10",
+            "a": 7
+          },
+          "play": {
+            "q": "? + 8 = 10",
+            "a": 2
+          },
+          "method": "Lấy tổng trừ đi số hạng đã biết.",
+          "tasks": [
+            {
+              "q": "? + 8 = 10",
+              "a": 2
+            },
+            {
+              "q": "8 + ? = 10",
+              "a": 2
+            },
+            {
+              "q": "? + 9 = 18",
+              "a": 9
+            },
+            {
+              "q": "9 + ? = 18",
+              "a": 9
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "X2",
+      "title": "Nhân trước, cộng trừ sau",
+      "group": "Dạng khác",
+      "example": {
+        "q": "5 + 3 × 4",
+        "a": 17
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Phép nhân rồi phép cộng",
+          "types": [
+            "X2-A1",
+            "X2-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "5 + 3 × 4",
+            "a": 17
+          },
+          "play": {
+            "q": "40 + 9 × 9",
+            "a": 121
+          },
+          "method": "Tính phép nhân trước, rồi cộng hoặc trừ.",
+          "tasks": [
+            {
+              "q": "40 + 9 × 9",
+              "a": 121
+            },
+            {
+              "q": "39 + 9 × 9",
+              "a": 120
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Phép nhân rồi phép trừ",
+          "types": [
+            "X2-B1",
+            "X2-B2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "13 − 3 × 4",
+            "a": 1
+          },
+          "play": {
+            "q": "121 − 9 × 9",
+            "a": 40
+          },
+          "method": "Tính phép nhân trước, rồi cộng hoặc trừ.",
+          "tasks": [
+            {
+              "q": "121 − 9 × 9",
+              "a": 40
+            },
+            {
+              "q": "120 − 9 × 9",
+              "a": 39
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "X3",
+      "title": "Tìm số thiếu với hai chữ số",
+      "group": "Dạng khác",
+      "example": {
+        "q": "11 + ? = 22",
+        "a": 11
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tìm số thiếu, không mượn",
+          "types": [
+            "X3-A1"
+          ],
+          "total": 1,
+          "example": {
+            "q": "11 + ? = 22",
+            "a": 11
+          },
+          "play": {
+            "q": "79 + ? = 99",
+            "a": 20
+          },
+          "method": "Lấy tổng trừ đi số hạng đã biết.",
+          "tasks": [
+            {
+              "q": "79 + ? = 99",
+              "a": 20
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Tìm số thiếu, có mượn",
+          "types": [
+            "X3-B1",
+            "X3-B2",
+            "X3-B3"
+          ],
+          "total": 3,
+          "example": {
+            "q": "11 + ? = 30",
+            "a": 19
+          },
+          "play": {
+            "q": "79 + ? = 98",
+            "a": 19
+          },
+          "method": "Lấy tổng trừ đi số hạng đã biết.",
+          "tasks": [
+            {
+              "q": "79 + ? = 98",
+              "a": 19
+            },
+            {
+              "q": "79 + ? = 149",
+              "a": 70
+            },
+            {
+              "q": "79 + ? = 158",
+              "a": 79
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    },
+    {
+      "code": "X5",
+      "title": "Biểu thức có ngoặc",
+      "group": "Dạng khác",
+      "example": {
+        "q": "(5 + 10) × 3",
+        "a": 45
+      },
+      "stages": [
+        {
+          "id": "A",
+          "title": "Tính trong ngoặc, không nhớ",
+          "types": [
+            "X5-A1",
+            "X5-A2"
+          ],
+          "total": 2,
+          "example": {
+            "q": "(5 + 10) × 3",
+            "a": 45
+          },
+          "play": {
+            "q": "(40 + 40) × 4",
+            "a": 320
+          },
+          "method": "Tính trong ngoặc trước, rồi nhân.",
+          "tasks": [
+            {
+              "q": "(40 + 40) × 4",
+              "a": 320
+            },
+            {
+              "q": "(60 − 50) × 4",
+              "a": 40
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "title": "Tính trong ngoặc và nhân",
+          "types": [
+            "X5-B1",
+            "X5-B2",
+            "X5-B3",
+            "X5-B4"
+          ],
+          "total": 4,
+          "example": {
+            "q": "(5 + 15) × 3",
+            "a": 60
+          },
+          "play": {
+            "q": "(39 + 39) × 4",
+            "a": 312
+          },
+          "method": "Tính trong ngoặc trước, rồi nhân.",
+          "tasks": [
+            {
+              "q": "(39 + 39) × 4",
+              "a": 312
+            },
+            {
+              "q": "(60 − 9) × 4",
+              "a": 204
+            },
+            {
+              "q": "(40 + 40) × 9",
+              "a": 720
+            },
+            {
+              "q": "(60 − 9) × 9",
+              "a": 459
+            }
+          ]
+        }
+      ],
+      "benchmark": null,
+      "source": "question-generation-spec-v1.0; latest free practice brief overrides personal log/probes/prerequisites"
+    }
+  ],
+  "integrationNotes": [
+    "Do not repeat tasks[] as the production pool. Engine must generate fresh questions by stable typeId.",
+    "Map versioned content, benchmark, and batch-blueprint IDs before enabling speed.",
+    "Only C8 and P2 have provisional speed values. Other 27 types must show speed unavailable.",
+    "X1 and X3 need missing_operand answer rendering (? =), not the result-equals display."
+  ]
+}

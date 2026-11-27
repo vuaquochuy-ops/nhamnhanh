@@ -1,0 +1,37 @@
+(node:9505) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"side":"before","case":"all","ms":22454,"bytes":4062072}
+{"side":"before","case":"latest-vn-day","ms":19622,"bytes":895945}
+{"side":"before","case":"closed-history","ms":16179,"bytes":3113142}
+{"side":"before","case":"after-distribution","ms":23018,"bytes":4062111}
+{"side":"before","case":"mode-zen","ms":17636,"bytes":3802740}
+{"side":"before","case":"mode-blitz","ms":16522,"bytes":3606864}
+{"side":"before","case":"mode-sprint","ms":22849,"bytes":3719759}
+{"side":"before","case":"mode-versus","ms":17523,"bytes":3518542}
+{"side":"before","case":"mode-group","ms":22035,"bytes":3517517}
+{"side":"before","case":"auth-guest","ms":22190,"bytes":3944348}
+{"side":"before","case":"auth-account","ms":18000,"bytes":3940205}
+{"side":"before","case":"browser-native","ms":23639,"bytes":3536021}
+{"side":"before","case":"layout-calculator","ms":36329,"bytes":4032857}
+{"side":"before","case":"source-distribution","ms":27369,"bytes":3898719}
+{"side":"before","case":"audience-returning","ms":23756,"bytes":3937766}
+{"side":"before","case":"combined-current-mobile","ms":17634,"bytes":707079}
+{"side":"before","case":"empty-upper-bound","ms":1383,"bytes":60832}
+{"side":"after","case":"all","ms":23532,"bytes":4062072}
+{"side":"after","case":"latest-vn-day","ms":22067,"bytes":895945}
+{"side":"after","case":"closed-history","ms":24819,"bytes":3113142}
+{"side":"after","case":"after-distribution","ms":33305,"bytes":4062111}
+{"side":"after","case":"mode-zen","ms":29037,"bytes":3802740}
+{"side":"after","case":"mode-blitz","ms":28553,"bytes":3606864}
+{"side":"after","case":"mode-sprint","ms":37375,"bytes":3719759}
+{"side":"after","case":"mode-versus","ms":16114,"bytes":3518542}
+{"side":"after","case":"mode-group","ms":15789,"bytes":3517517}
+{"side":"after","case":"auth-guest","ms":30615,"bytes":3944348}
+{"side":"after","case":"auth-account","ms":26119,"bytes":3940205}
+{"side":"after","case":"browser-native","ms":23371,"bytes":3536021}
+{"side":"after","case":"layout-calculator","ms":30584,"bytes":4032857}
+{"side":"after","case":"source-distribution","ms":18715,"bytes":3898719}
+{"side":"after","case":"audience-returning","ms":27559,"bytes":3937766}
+{"side":"after","case":"combined-current-mobile","ms":16965,"bytes":707079}
+{"side":"after","case":"empty-upper-bound","ms":437,"bytes":60832}
+{"pass":true,"cases":17,"databaseUnchanged":true}

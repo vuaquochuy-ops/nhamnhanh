@@ -1,0 +1,7 @@
+
+> test:training-operations
+> node --import tsx trainingoperationtest.ts
+
+(node:86200) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS operation v1: 130000 source questions; 65 skills; budgets; both mode journeys; strict18/20; no answer leak; small pools; help/pause/resume; legacy isolation; claim.

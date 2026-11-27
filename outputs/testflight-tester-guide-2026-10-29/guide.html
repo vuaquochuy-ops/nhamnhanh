@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Hướng dẫn TestFlight</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<style>
+  :root {
+    --ink: #1C2A4A;
+    --paper: #EEF2F7;
+    --grid: #C6D3E3;
+    --yellow: #FFE45C;
+    --red: #D6362F;
+    --green: #1E8C6E;
+    --muted: #5B6B8C;
+    --tf: #1A8CFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; }
+  body {
+    font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+    color: var(--ink);
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid) 2px, transparent 2px),
+      linear-gradient(90deg, var(--grid) 2px, transparent 2px);
+    background-size: 64px 64px;
+    background-position: -2px -2px;
+    padding: 64px 64px 52px;
+    display: flex; flex-direction: column;
+  }
+  .card {
+    background: #fff;
+    border: 5px solid var(--ink);
+    border-radius: 32px;
+    box-shadow: 0 8px 0 var(--ink);
+  }
+
+  /* Đầu trang */
+  header { display: flex; align-items: center; gap: 36px; }
+  header img {
+    width: 160px; height: 160px; border-radius: 40px;
+    border: 5px solid var(--ink); box-shadow: 0 8px 0 var(--ink);
+  }
+  .kicker {
+    display: inline-block; background: var(--yellow);
+    border: 4px solid var(--ink); border-radius: 999px;
+    padding: 6px 22px; font-weight: 800; font-size: 28px; letter-spacing: .5px;
+    transform: rotate(-2deg);
+  }
+  h1 { white-space: nowrap; font-size: 66px; line-height: 1.02; font-weight: 900; margin-top: 16px; letter-spacing: -1.5px; }
+  h1 em { font-style: normal; color: var(--tf); }
+  .sub { font-size: 31px; font-weight: 600; color: var(--muted); margin-top: 36px; }
+
+  /* Các bước */
+  .steps { display: flex; flex-direction: column; gap: 38px; margin-top: 44px; }
+  .step { display: flex; align-items: center; gap: 26px; padding: 26px 30px; }
+  .num {
+    flex: none; width: 92px; height: 92px; border-radius: 26px;
+    background: var(--yellow); border: 5px solid var(--ink);
+    box-shadow: 0 5px 0 var(--ink);
+    display: grid; place-items: center;
+    font-size: 54px; font-weight: 900;
+  }
+  .body { flex: 1; min-width: 0; }
+  .step h2 { font-size: 40px; font-weight: 800; line-height: 1.15; }
+  .step p { font-size: 27px; font-weight: 500; color: var(--muted); margin-top: 8px; line-height: 1.35; }
+  .step p b { color: var(--ink); font-weight: 700; }
+  .aside { flex: none; }
+
+  .tf-icon {
+    width: 104px; height: 104px; border-radius: 24px;
+    background: linear-gradient(160deg, #5CC2FF, #1466F0);
+    display: grid; place-items: center;
+    box-shadow: inset 0 0 0 3px rgba(255,255,255,.25);
+  }
+  .pill {
+    display: inline-block; border-radius: 999px; padding: 12px 30px;
+    font-size: 30px; font-weight: 800; color: #fff; background: var(--tf);
+    white-space: nowrap;
+  }
+  .pill.ghost { background: #E8F1FF; color: var(--tf); }
+  .pills { display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
+  .arrow { font-size: 28px; color: var(--muted); font-weight: 800; text-align: center; width: 100%; line-height: 1; }
+
+  /* Link + QR */
+  .link-step { align-items: stretch; }
+  .link-box {
+    margin-top: 16px; display: inline-block;
+    background: var(--paper); border: 4px dashed var(--ink); border-radius: 18px;
+    padding: 10px 16px; font-size: 24px; font-weight: 800; letter-spacing: -.3px; white-space: nowrap;
+  }
+  .qr {
+    flex: none; width: 196px; height: 196px; padding: 12px;
+    border: 5px solid var(--ink); border-radius: 22px; background: #fff;
+    display: grid; place-items: center; align-self: center;
+  }
+  .qr svg, .qr img { width: 100%; height: 100%; display: block; }
+
+  /* Cần thử gì */
+  .focus { margin-top: 48px; padding: 28px 32px 30px; background: var(--ink); color: #fff; box-shadow: 0 8px 0 #0E1730; }
+  .focus h3 { font-size: 36px; font-weight: 900; display: flex; align-items: center; gap: 16px; }
+  .focus h3 span { background: var(--yellow); color: var(--ink); border-radius: 12px; padding: 2px 14px; font-size: 30px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+  .chip {
+    background: rgba(255,255,255,.1); border: 3px solid rgba(255,255,255,.35);
+    border-radius: 999px; padding: 8px 22px; font-size: 26px; font-weight: 700;
+  }
+
+  footer {
+    margin-top: auto; display: flex; justify-content: space-between; align-items: center;
+    font-size: 24px; font-weight: 600; color: var(--muted); white-space: nowrap;
+  }
+  footer b { color: var(--ink); }
+  .dot { color: var(--red); }
+</style>
+</head>
+<body>
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <span class="kicker">BẢN THỬ iPhone · iPad</span>
+      <h1>Chơi thử Nhẩm Nhanh<br>trên <em>TestFlight</em></h1>
+    </div>
+  </header>
+  <p class="sub">4 bước, khoảng 2 phút. Miễn phí, không cần mật khẩu.</p>
+
+  <section class="steps">
+    <div class="step card">
+      <div class="num">1</div>
+      <div class="body">
+        <h2>Tải app TestFlight</h2>
+        <p>Mở <b>App Store</b>, tìm <b>“TestFlight”</b> (app của Apple) và bấm <b>Nhận</b>.</p>
+      </div>
+      <div class="aside">
+        <div class="tf-icon">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+            <circle cx="32" cy="32" r="22"/>
+            <path d="M32 10v44M10 32h44M17 17l30 30"/>
+            <circle cx="32" cy="32" r="7" fill="#fff"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="step card link-step">
+      <div class="num" style="align-self:center">2</div>
+      <div class="body" style="align-self:center">
+        <h2>Mở link mời</h2>
+        <p>Quét mã bằng <b>Camera</b>, hoặc bấm link này <b>trên chính iPhone/iPad</b>:</p>
+        <div class="link-box">testflight.apple.com/join/wSQ95nAs</div>
+      </div>
+      <div class="qr" id="qr"></div>
+    </div>
+
+    <div class="step card">
+      <div class="num">3</div>
+      <div class="body">
+        <h2>Chấp nhận → Cài đặt</h2>
+        <p>TestFlight mở trang Nhẩm Nhanh. Bấm <b>Chấp nhận</b> (Accept), rồi <b>Cài đặt</b> (Install).</p>
+      </div>
+      <div class="aside pills">
+        <span class="pill">Chấp nhận</span>
+        <span class="arrow">↓</span>
+        <span class="pill ghost">Cài đặt</span>
+      </div>
+    </div>
+
+    <div class="step card">
+      <div class="num">4</div>
+      <div class="body">
+        <h2>Chơi &amp; góp ý cho tụi mình</h2>
+        <p>Gặp lỗi? <b>Chụp màn hình</b> → bấm ảnh vừa chụp → <b>Chia sẻ</b> → <b>Gửi phản hồi bản beta</b>. Hoặc nhắn thẳng cho Huy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="focus card">
+    <h3><span>!</span> Thử kỹ giúp mình mấy chỗ này</h3>
+    <div class="chips">
+      <span class="chip">Luyện tập</span>
+      <span class="chip">Nhập đáp án có mượt không</span>
+      <span class="chip">Kết quả 1v1 / Đua nhóm</span>
+      <span class="chip">Bố cục trên iPad</span>
+      <span class="chip">Âm thanh &amp; rung</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>Có bản mới, TestFlight sẽ báo — bấm <b>Cập nhật</b>.</span>
+    <span><b>Nhẩm Nhanh</b> <span class="dot">●</span> bản 1.0.0 (19)</span>
+  </footer>
+
+<script>
+  var qr = qrcode(0, 'M');
+  qr.addData('https://testflight.apple.com/join/wSQ95nAs');
+  qr.make();
+  document.getElementById('qr').innerHTML = qr.createSvgTag({ cellSize: 6, margin: 0, scalable: true });
+</script>
+</body>
+</html>

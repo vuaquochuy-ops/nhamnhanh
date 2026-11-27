@@ -1,0 +1,191 @@
+[
+  {
+    "id": "db42fa05-8dc4-417b-9196-8f0d15e14a89",
+    "status": "CANCELED",
+    "platform": "IOS",
+    "app": {
+      "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+      "name": "nham-nhanh",
+      "slug": "nham-nhanh",
+      "ownerAccount": {
+        "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+        "name": "huyinin219s-team"
+      }
+    },
+    "iosConfig": {
+      "ascAppIdentifier": "6823474910"
+    },
+    "createdAt": "2026-11-05T17:23:27.286Z",
+    "completedAt": "2026-11-05T17:48:04.112Z",
+    "canRetry": true,
+    "maxRetryTimeMinutes": 1440,
+    "submittedBuild": {
+      "id": "daee7066-2b0d-4f3c-9294-be84296df450",
+      "status": "FINISHED",
+      "platform": "IOS",
+      "fingerprint": {
+        "id": "01a1acb5-6405-7295-88e7-5723341c3167",
+        "hash": "dd3d7b16306f09db57974670157747a337788f3b"
+      },
+      "initiatingActor": {
+        "id": "52dcb61b-29c1-4080-9913-0a0b8d40441f",
+        "displayName": "huyinin219"
+      },
+      "app": {
+        "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+        "name": "nham-nhanh",
+        "slug": "nham-nhanh",
+        "ownerAccount": {
+          "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+          "name": "huyinin219s-team"
+        }
+      },
+      "distribution": "STORE",
+      "buildProfile": "production",
+      "appIdentifier": "com.nhamnhanh.app",
+      "sdkVersion": "57.0.0",
+      "appVersion": "1.0.1",
+      "appBuildVersion": "33",
+      "gitCommitHash": "119cecef91ef71a9cb76e99cca348a29979f2bea",
+      "gitCommitMessage": "Align tablet portion choices to the shared column",
+      "priority": "NORMAL",
+      "createdAt": "2026-11-05T17:15:31.113Z",
+      "updatedAt": "2026-11-05T17:20:59.726Z",
+      "message": "iOS 1.0.1 TestFlight - QA source 119cece",
+      "completedAt": "2026-11-05T17:20:59.381Z",
+      "expirationDate": "2026-12-05T17:15:31.194Z",
+      "isForIosSimulator": false,
+      "metrics": {
+        "buildWaitTime": 1511,
+        "buildQueueTime": 7515,
+        "buildDuration": 319242
+      }
+    }
+  },
+  {
+    "id": "21b4c658-e5ee-4deb-9399-3c0477de9084",
+    "status": "FINISHED",
+    "platform": "IOS",
+    "app": {
+      "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+      "name": "nham-nhanh",
+      "slug": "nham-nhanh",
+      "ownerAccount": {
+        "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+        "name": "huyinin219s-team"
+      }
+    },
+    "iosConfig": {
+      "ascAppIdentifier": "6823474910"
+    },
+    "createdAt": "2026-10-29T10:16:32.750Z",
+    "completedAt": "2026-10-29T10:16:47.124Z",
+    "canRetry": false,
+    "maxRetryTimeMinutes": 1440,
+    "submittedBuild": {
+      "id": "7ea49d0c-4479-46b6-91d7-30a1898e4583",
+      "status": "FINISHED",
+      "platform": "IOS",
+      "fingerprint": {
+        "id": "01a186c0-46e3-7687-ae8b-bd64cdcffd97",
+        "hash": "c20e4b7575260223217b1fc8db4a95456495f170"
+      },
+      "initiatingActor": {
+        "id": "52dcb61b-29c1-4080-9913-0a0b8d40441f",
+        "displayName": "huyinin219"
+      },
+      "app": {
+        "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+        "name": "nham-nhanh",
+        "slug": "nham-nhanh",
+        "ownerAccount": {
+          "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+          "name": "huyinin219s-team"
+        }
+      },
+      "distribution": "STORE",
+      "buildProfile": "production",
+      "appIdentifier": "com.nhamnhanh.app",
+      "sdkVersion": "57.0.0",
+      "appVersion": "1.0.0",
+      "appBuildVersion": "21",
+      "gitCommitHash": "ea49fae2344c761cd8f820980b1995fdd6b5cd32",
+      "gitCommitMessage": "Fix solo new-record sound on result screen",
+      "priority": "NORMAL",
+      "createdAt": "2026-10-29T10:10:56.073Z",
+      "updatedAt": "2026-10-29T13:20:15.524Z",
+      "message": "TestFlight 21: isolated logout progress and solo record sound",
+      "completedAt": "2026-10-29T10:15:01.863Z",
+      "expirationDate": "2026-11-28T10:10:56.100Z",
+      "isForIosSimulator": false,
+      "metrics": {
+        "buildWaitTime": 2224,
+        "buildQueueTime": 7960,
+        "buildDuration": 235606
+      }
+    }
+  },
+  {
+    "id": "de753e69-ba10-4cd7-b74d-d54efcac6eee",
+    "status": "FINISHED",
+    "platform": "IOS",
+    "app": {
+      "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+      "name": "nham-nhanh",
+      "slug": "nham-nhanh",
+      "ownerAccount": {
+        "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+        "name": "huyinin219s-team"
+      }
+    },
+    "iosConfig": {
+      "ascAppIdentifier": "6823474910"
+    },
+    "createdAt": "2026-10-29T08:27:15.182Z",
+    "completedAt": "2026-10-29T08:27:31.938Z",
+    "canRetry": false,
+    "maxRetryTimeMinutes": 1440,
+    "submittedBuild": {
+      "id": "6ea50d47-3c4c-4141-869c-85f05d060807",
+      "status": "FINISHED",
+      "platform": "IOS",
+      "fingerprint": {
+        "id": "01a186c0-46e3-7687-ae8b-bd64cdcffd97",
+        "hash": "c20e4b7575260223217b1fc8db4a95456495f170"
+      },
+      "initiatingActor": {
+        "id": "52dcb61b-29c1-4080-9913-0a0b8d40441f",
+        "displayName": "huyinin219"
+      },
+      "app": {
+        "id": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+        "name": "nham-nhanh",
+        "slug": "nham-nhanh",
+        "ownerAccount": {
+          "id": "9748d829-1c2d-453d-aad7-7cd71fbaf5ee",
+          "name": "huyinin219s-team"
+        }
+      },
+      "distribution": "STORE",
+      "buildProfile": "production",
+      "appIdentifier": "com.nhamnhanh.app",
+      "sdkVersion": "57.0.0",
+      "appVersion": "1.0.0",
+      "appBuildVersion": "20",
+      "gitCommitHash": "1ac2527b1aeeffba9963fba4d1a1fc942b5276e9",
+      "gitCommitMessage": "Exclude local design audit from EAS archive",
+      "priority": "NORMAL",
+      "createdAt": "2026-10-29T08:21:50.383Z",
+      "updatedAt": "2026-10-29T11:30:16.675Z",
+      "message": "Solo background exit QA",
+      "completedAt": "2026-10-29T08:25:48.651Z",
+      "expirationDate": "2026-11-28T08:21:50.429Z",
+      "isForIosSimulator": false,
+      "metrics": {
+        "buildWaitTime": 2888,
+        "buildQueueTime": 6605,
+        "buildDuration": 228775
+      }
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "commit": "4c970687aca561257cc044234c1ba6e80ec83b66",
+  "typecheckApp": true,
+  "typecheckServer": true,
+  "expoWebExport": true,
+  "fullSuitePassed": 173,
+  "fullSuiteFailed": 0,
+  "targetedNewPathInviteCases": [
+    "/vs/123456",
+    "/vs/123456/",
+    "/vs/123456?utm_source=friend&fbclid=qa",
+    "/?vs=123456"
+  ],
+  "newPathExpectations": [
+    "home suppressed for direct invitation",
+    "new player A4 / web_versus",
+    "returning player B3 / web_versus"
+  ]
+}

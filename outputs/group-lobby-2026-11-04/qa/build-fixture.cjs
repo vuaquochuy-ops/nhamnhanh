@@ -1,0 +1,36 @@
+// Render actual RN Web screens against synthetic state. Never included in an Expo export.
+const fs=require('fs'),path=require('path'),esbuild=require(path.join(process.cwd(),'server/node_modules/esbuild'));
+const productionCss=fs.readFileSync(path.join(process.cwd(),'public/index.html'),'utf8').match(/<style id="expo-reset">([\s\S]*?)<\/style>/)[1];
+const repo=process.cwd(),dest='/tmp/nham-group-lobby-qa/fixture';fs.mkdirSync(dest,{recursive:true});
+const entry=`
+import React from 'react';import {createRoot} from 'react-dom/client';import {View} from 'react-native';import {SafeAreaProvider} from 'react-native-safe-area-context';import {GroupScreen} from '${repo}/src/screens/GroupScreen';import {RoomView} from '${repo}/src/screens/versus/RoomView';import {DesktopShell,useIsDesktop} from '${repo}/src/components/layout';import {chooseLanguage} from '${repo}/src/i18n/store';import {newGroupSession,completeGroupRound} from '${repo}/src/engine/groupSession';import {newRacer} from '${repo}/src/engine/group';
+const q=new URLSearchParams(location.search),c=q.get('case')||'five';
+window.qaCase=c;window.qaEvents=[];window.qaReduced=q.has('reduced');
+const ios='Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148 [FBIOS;FBAV/400]';
+if(q.has('inapp'))Object.defineProperty(navigator,'userAgent',{value:ios,configurable:true});
+if(q.has('share'))Object.defineProperty(navigator,'share',{value:async()=>{},configurable:true});
+if(q.has('reduced')){const original=window.matchMedia.bind(window);window.matchMedia=x=>x.includes('prefers-reduced-motion')?{...original(x),matches:true,addEventListener(){},removeEventListener(){}}:original(x);}
+const names=['Huy','Minh','Lan','Tùng','Vy','An','Bình','😀 Bạn'],members=names.slice(0,c==='alone'?1:c==='eight'?8:c==='joined'?2:5).map((name,i)=>({id:String(i),name,ready:i===1||i===2||i===4,connected:true,participating:true}));
+if(c==='waiting'||c==='reconnect')members[0].ready=true;if(c==='reconnect')members.slice(1).forEach(m=>{m.ready=true;m.connected=false});if(c==='watching')members[0].participating=false;
+let session=newGroupSession('a'.repeat(32));const racers=members.slice(0,2).map((m,i)=>{const r=newRacer(m.id,m.name,42,Date.now()-6000);r.correct=i?20:30;r.finishedAt=i?null:Date.now()-3000;return r});
+if(c.includes('result'))session=completeGroupRound(session,racers,[],'finish',Date.now()-6000,Date.now()-3000);
+window.qaRoom={t:'g_state',rules:'g3',code:'482913',status:c.includes('result')?'ended':'lobby',startAt:0,now:Date.now(),members,racers:[],session};
+window.qaEnd={t:'end',winner:'0',reason:'finish',cause:'finish',durationMs:12345,resultId:'qa-result',stats:[{id:'0',name:'Huy',correct:20,wrong:1,bestCombo:8,sent:3,received:2},{id:'1',name:'Minh',correct:15,wrong:2,bestCombo:5,sent:2,received:3}],history:{pairId:'a'.repeat(64),total:1,completed:1,startedAt:Date.now(),before:[0,0],players:[{id:'0',name:'Huy',wins:1},{id:'1',name:'Minh',wins:0}],rows:[],next:null}};
+chooseLanguage(q.get('lang')==='en'?'en':'vi');
+function App(){const desktop=useIsDesktop();return <SafeAreaProvider initialMetrics={{frame:{x:0,y:0,width:innerWidth,height:innerHeight},insets:{top:0,bottom:0,left:0,right:0}}}><DesktopShell enabled={desktop} active={c.startsWith('versus')?'versus':'group'} onNavigate={()=>{}}>{c.startsWith('versus')?<RoomView room={{t:'room',code:'615204',rules:'vs6',players:members.slice(0,2).map((m,i)=>({...m,wins:i?0:1}))}} myId="0" end={c==='versus-result'?window.qaEnd:null} onReady={()=>{}} onLeave={()=>{}}/>:<GroupScreen onExit={()=>{}} inviteCode={['landing','saved','closed'].includes(c)?'482913':undefined}/>}</DesktopShell></SafeAreaProvider>}
+createRoot(document.getElementById('root')).render(<App/>);`;
+const stubs={
+ '/net/useGroup':`import {useState,useEffect} from 'react';export function useGroup(){const c=window.qaCase;const [room,setRoom]=useState(['landing','saved','closed'].includes(c)?null:c==='joined'?{...window.qaRoom,members:window.qaRoom.members.slice(0,1)}:window.qaRoom);useEffect(()=>{if(c==='joined'){const t=setTimeout(()=>setRoom(window.qaRoom),250);return()=>clearTimeout(t)}},[]);return {room,myId:'0',status:'online',error:c==='closed'?'Phòng đã hết hạn hoặc không tồn tại. Hãy xin lời mời mới.':'',errorCode:c==='closed'?'not_found':undefined,joining:c==='saved',ready:ready=>setRoom({...room,members:room.members.map(m=>m.id==='0'?{...m,ready}:m)}),participate:playing=>setRoom({...room,members:room.members.map(m=>m.id==='0'?{...m,participating:playing,ready:false}:m)}),join(){},create(){},cancelJoin(){},leave(){},retry(){},reset(){},closeSession(){},press(){},skip(){},serverOffset:0};}`,
+ '/settings':`export const loadName=async()=>window.qaCase==='landing'?'':'Huy',saveName=async()=>{};`,
+ '/account/track':`export const trackEngagement=(...e)=>window.qaEvents.push(e),trackResultAction=()=>{},trackResultView=()=>{},visitorId=async()=> 'a'.repeat(32),trackingSession=()=> 'b'.repeat(32),flushTrackingForNavigation=async()=>{};`,
+ '/safety/PlayerSafety':`export const PlayerSafety=()=>null;`,
+ '/components/ResearchCard':`export const SurveyA=()=>null,Feedback=()=>null;`,
+ '/account/AccountProvider':`export const useAccount=()=>({user:null,sessionState:'ready'});`,
+ '/audio/sounds':`export const play=()=>{},isSoundOn=()=>false,setSoundOn=()=>{};`,
+ '/audio/music':`export const isMusicOn=()=>false,setMusicOn=()=>{},setMusicIntensity=()=>{},duckMusic=()=>{};`,
+ '/audio/useMusicScene':`export const useMusicScene=()=>{};`,
+ '/audio/useAudioSettings':`export const useSoundOn=()=>false,useMusicOn=()=>false;`,
+ '/audio/haptics':`export const haptic=()=>{};`,
+ '/group/copyLink':`export async function copyText(text){return window.qaCase!=='fallback';}`,
+};
+esbuild.build({stdin:{contents:entry,resolveDir:repo,loader:'tsx'},outfile:path.join(dest,'fixture.js'),resolveExtensions:['.web.tsx','.web.ts','.web.jsx','.web.js','.tsx','.ts','.jsx','.js','.json'],bundle:true,platform:'browser',format:'iife',jsx:'automatic',alias:{'react-native':'react-native-web'},define:{__DEV__:'false','process.env':'{}','process.env.NODE_ENV':'"production"','process.env.EXPO_PUBLIC_APP_ENV':'"staging"'},loader:{'.mp3':'dataurl','.wav':'dataurl','.ttf':'dataurl','.png':'dataurl'},plugins:[{name:'qa-host',setup(b){b.onResolve({filter:/.*/},a=>{if(!a.path.startsWith('.')&&!a.path.startsWith('/'))return;const resolved=a.path.startsWith('/')?a.path:path.resolve(path.dirname(a.importer),a.path);for(const [key,value]of Object.entries(stubs))if(resolved===repo+'/src'+key)return {path:key,namespace:'qa'};});b.onLoad({filter:/.*/,namespace:'qa'},a=>({contents:stubs[a.path],loader:'js',resolveDir:repo}));}}]}).then(()=>{fs.writeFileSync(path.join(dest,'index.html'),`<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><style>${productionCss}html,body,#root{margin:0;height:100%;width:100%}#root{display:flex}*{box-sizing:border-box}</style><div id="root"></div><script>setInterval(()=>document.documentElement.dataset.qaAnimations=String(document.getAnimations().filter(x=>x.playState==="running").length),200)</script><script src="/fixture/fixture.js"></script>`);console.log('QA fixture built');}).catch(e=>{console.error(e);process.exitCode=1});

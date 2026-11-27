@@ -1,0 +1,216 @@
+{
+  "source": "9755d0c",
+  "at": "2026-10-27T04:28:58.777Z",
+  "assertionsPassed": true,
+  "rows": [
+    {
+      "test": "clock-boundary",
+      "mode": "one_batch",
+      "elapsed": 1999,
+      "target": 3432,
+      "kind": "qualified"
+    },
+    {
+      "test": "clock-boundary",
+      "mode": "separate_committed_begin",
+      "elapsed": 1999,
+      "target": 3432,
+      "kind": "qualified"
+    },
+    {
+      "test": "clock-boundary",
+      "mode": "one_batch",
+      "elapsed": 2000,
+      "target": 3432,
+      "kind": "qualified"
+    },
+    {
+      "test": "clock-boundary",
+      "mode": "separate_committed_begin",
+      "elapsed": 2000,
+      "target": 3432,
+      "kind": "qualified"
+    },
+    {
+      "test": "clock-boundary",
+      "mode": "one_batch",
+      "elapsed": 2001,
+      "target": 3432,
+      "kind": "interrupted"
+    },
+    {
+      "test": "clock-boundary",
+      "mode": "separate_committed_begin",
+      "elapsed": 2001,
+      "target": 3432,
+      "kind": "qualified"
+    },
+    {
+      "test": "clock-boundary",
+      "mode": "one_batch",
+      "elapsed": 2300,
+      "target": 3432,
+      "kind": "interrupted"
+    },
+    {
+      "test": "clock-boundary",
+      "mode": "separate_committed_begin",
+      "elapsed": 2300,
+      "target": 3432,
+      "kind": "qualified"
+    },
+    {
+      "test": "receipt-gap",
+      "clientElapsed": 2300,
+      "serverReceiptGap": 0,
+      "kind": "interrupted"
+    },
+    {
+      "test": "receipt-gap",
+      "clientElapsed": 2300,
+      "serverReceiptGap": 299,
+      "kind": "interrupted"
+    },
+    {
+      "test": "receipt-gap",
+      "clientElapsed": 2300,
+      "serverReceiptGap": 300,
+      "kind": "qualified"
+    },
+    {
+      "test": "receipt-gap",
+      "clientElapsed": 2300,
+      "serverReceiptGap": 2300,
+      "kind": "qualified"
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "M3",
+      "budget": 5720,
+      "delayBeforeAttempt": 0,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "M3",
+      "budget": 5720,
+      "delayBeforeAttempt": 350,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "M3",
+      "budget": 5720,
+      "delayBeforeAttempt": 10000,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "M3",
+      "budget": 5720,
+      "delayBeforeAttempt": 86400000,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "standalone-timeout-control",
+      "course": "M3",
+      "budget": 5720,
+      "beginAlreadyCommitted": true,
+      "result": "timeout"
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "S1",
+      "budget": 3900,
+      "delayBeforeAttempt": 0,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "S1",
+      "budget": 3900,
+      "delayBeforeAttempt": 350,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "S1",
+      "budget": 3900,
+      "delayBeforeAttempt": 10000,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "S1",
+      "budget": 3900,
+      "delayBeforeAttempt": 86400000,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "standalone-timeout-control",
+      "course": "S1",
+      "budget": 3900,
+      "beginAlreadyCommitted": true,
+      "result": "timeout"
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "ROOT13-19",
+      "budget": 13000,
+      "delayBeforeAttempt": 0,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "ROOT13-19",
+      "budget": 13000,
+      "delayBeforeAttempt": 350,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "ROOT13-19",
+      "budget": 13000,
+      "delayBeforeAttempt": 10000,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "batch-timeout-rollback",
+      "course": "ROOT13-19",
+      "budget": 13000,
+      "delayBeforeAttempt": 86400000,
+      "status": 409,
+      "stateUnchanged": true,
+      "errorCached": false
+    },
+    {
+      "test": "standalone-timeout-control",
+      "course": "ROOT13-19",
+      "budget": 13000,
+      "beginAlreadyCommitted": true,
+      "result": "timeout"
+    }
+  ]
+}

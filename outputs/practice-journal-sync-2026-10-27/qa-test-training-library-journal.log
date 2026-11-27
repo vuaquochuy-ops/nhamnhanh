@@ -1,0 +1,9 @@
+(node:48097) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS all 83 courses: queued exams behind slow packets equal local grading
+PASS BEGIN + TIMEOUT in one packet commits once and continues
+PASS invalid identity, sequence, time, token and early timeout roll back a batch
+PASS integer timestamp quantization allows at most one millisecond at the timeout boundary
+PASS timeout after pause/resume uses remaining time
+PASS reload replaces the clock, pauses the question and rejects old events
+{"status":"PASS","checks":6,"courses":83,"scope":"production handler, temporary SQLite, no real player data"}

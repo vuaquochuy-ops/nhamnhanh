@@ -1,0 +1,695 @@
+{
+  "snapshotAtVN": "2026-10-31T14:22:59.734000+07:00",
+  "lastReceivedAtVN": "2026-10-31T14:22:58.703000+07:00",
+  "quality": {
+    "flags_rows": 0,
+    "excluded_devices": 0,
+    "v3_client_starts": 22572,
+    "v3_client_input": 20764,
+    "orphan_client_plays": 0,
+    "tickets_in_client": 21501,
+    "reused_tickets": 31,
+    "plays_reusing_tickets": 68,
+    "false_completion_if_ticket_join": 20,
+    "client_apps": {
+      "unknown": 4920,
+      "2026-10-14-engagement-layout": 394,
+      "2026-10-14-mobile-combo": 126,
+      "2026-10-14-gold-chime": 318,
+      "2026-10-14-color-tiers": 1155,
+      "2026-10-14-versus-results": 1683,
+      "2026-10-15-activation": 84,
+      "2026-10-15-manual-recovery": 51,
+      "2026-10-15-dual-recovery": 154,
+      "2026-10-15-keyboard-discovery": 728,
+      "2026-10-15-return-survey": 52,
+      "2026-10-16-sprint-mastery": 10,
+      "2026-10-16-solo-restart": 2,
+      "2026-10-16-mastery-v2": 6,
+      "2026-10-16-mastery-v3": 18,
+      "2026-10-16-unique-questions": 35,
+      "2026-10-16-mastery-measure": 473,
+      "2026-10-16-release-hardening": 515,
+      "2026-10-16-group-session": 485,
+      "2026-10-16-versus-combat": 172,
+      "2026-10-16-versus-feedback": 32,
+      "2026-10-16-versus-pairs": 28,
+      "2026-10-16-shared-question-size": 63,
+      "2026-10-16-group-throne": 208,
+      "2026-10-17-sprint-direct-entry": 1778,
+      "2026-10-19-tower-contract": 41,
+      "2026-10-19-tower-measure-v2": 721,
+      "2026-10-20-practice-v1": 83,
+      "2026-10-20-practice-measure-v1": 5247,
+      "2026-10-27-library-measure-v1": 12731
+    }
+  },
+  "client_first": {
+    "new_observed_devices": 3487,
+    "mature24_devices": 3391,
+    "first_play": [
+      {
+        "status": "finish",
+        "devices": 1758,
+        "with_input24": 1758,
+        "finish24": {
+          "n": 1758,
+          "den": 1758,
+          "pct": 100.0
+        },
+        "second_input24": {
+          "n": 1090,
+          "den": 1758,
+          "pct": 62.0
+        }
+      },
+      {
+        "status": "unresolved",
+        "devices": 498,
+        "with_input24": 498,
+        "finish24": {
+          "n": 124,
+          "den": 498,
+          "pct": 24.9
+        },
+        "second_input24": {
+          "n": 176,
+          "den": 498,
+          "pct": 35.34
+        }
+      },
+      {
+        "status": "restart",
+        "devices": 230,
+        "with_input24": 230,
+        "finish24": {
+          "n": 173,
+          "den": 230,
+          "pct": 75.22
+        },
+        "second_input24": {
+          "n": 222,
+          "den": 230,
+          "pct": 96.52
+        }
+      },
+      {
+        "status": "other_quit",
+        "devices": 229,
+        "with_input24": 229,
+        "finish24": {
+          "n": 84,
+          "den": 229,
+          "pct": 36.68
+        },
+        "second_input24": {
+          "n": 112,
+          "den": 229,
+          "pct": 48.91
+        }
+      },
+      {
+        "status": "no_input",
+        "devices": 676,
+        "with_input24": 190,
+        "finish24": {
+          "n": 142,
+          "den": 676,
+          "pct": 21.01
+        },
+        "second_input24": {
+          "n": 128,
+          "den": 676,
+          "pct": 18.93
+        }
+      }
+    ],
+    "30min": {
+      "devices": 3391,
+      "input": 2897,
+      "finished": 2247,
+      "two_input_plays": 1657,
+      "attempts_to_first_completion": {
+        "n": 2247,
+        "median": 1.0,
+        "p90": 2.0,
+        "mean": 1.426
+      },
+      "minutes_to_first_completion": {
+        "n": 2247,
+        "median": 0.992,
+        "p90": 2.013,
+        "mean": 1.451
+      }
+    },
+    "1440min": {
+      "devices": 3391,
+      "input": 2905,
+      "finished": 2281,
+      "two_input_plays": 1728,
+      "attempts_to_first_completion": {
+        "n": 2281,
+        "median": 1.0,
+        "p90": 2.0,
+        "mean": 1.448
+      },
+      "minutes_to_first_completion": {
+        "n": 2281,
+        "median": 0.998,
+        "p90": 2.136,
+        "mean": 8.244
+      }
+    }
+  },
+  "owner_windows": [
+    {
+      "days": 1,
+      "owners": 3475,
+      "milestones": {
+        "started1": 3475,
+        "finished1": 2424,
+        "passed1_once": 649,
+        "cleared1": 333,
+        "started2": 291,
+        "cleared2": 120,
+        "started3": 107,
+        "cleared3": 65,
+        "started4": 63,
+        "cleared4": 18,
+        "started5": 17,
+        "cleared5": 10
+      },
+      "exclusive_segments": {
+        "stopped_at_tier4": 46,
+        "stopped_at_tier3": 45,
+        "finish1_never_pass": 1775,
+        "pass1_once_no_promotion": 316,
+        "no_finish1": 1051,
+        "stopped_at_tier1": 42,
+        "stopped_at_tier2": 183,
+        "stopped_at_tier5": 7,
+        "complete5": 10
+      },
+      "never_pass_best1_seconds": {
+        "n": 1775,
+        "median": 59.609,
+        "p90": 88.068,
+        "mean": 65.121
+      },
+      "never_pass_best1_bands": {
+        "above60": 867,
+        "50_to_60": 604,
+        "45_to_50": 304
+      },
+      "first_completed1_seconds": {
+        "n": 2424,
+        "median": 60.014,
+        "p90": 93.133,
+        "mean": 65.068
+      },
+      "best_completed1_seconds": {
+        "n": 2424,
+        "median": 54.344,
+        "p90": 82.881,
+        "mean": 57.979
+      }
+    },
+    {
+      "days": 7,
+      "owners": 803,
+      "milestones": {
+        "started1": 803,
+        "finished1": 578,
+        "passed1_once": 219,
+        "cleared1": 139,
+        "started2": 128,
+        "cleared2": 65,
+        "started3": 57,
+        "cleared3": 31,
+        "started4": 32,
+        "cleared4": 10,
+        "started5": 10,
+        "cleared5": 5
+      },
+      "exclusive_segments": {
+        "stopped_at_tier4": 22,
+        "stopped_at_tier3": 25,
+        "finish1_never_pass": 359,
+        "pass1_once_no_promotion": 80,
+        "no_finish1": 225,
+        "stopped_at_tier2": 71,
+        "stopped_at_tier1": 11,
+        "stopped_at_tier5": 5,
+        "complete5": 5
+      },
+      "never_pass_best1_seconds": {
+        "n": 359,
+        "median": 58.217,
+        "p90": 88.088,
+        "mean": 64.391
+      },
+      "never_pass_best1_bands": {
+        "above60": 166,
+        "50_to_60": 123,
+        "45_to_50": 70
+      },
+      "first_completed1_seconds": {
+        "n": 578,
+        "median": 57.481,
+        "p90": 91.178,
+        "mean": 61.627
+      },
+      "best_completed1_seconds": {
+        "n": 578,
+        "median": 49.985,
+        "p90": 82.109,
+        "mean": 54.538
+      }
+    }
+  ],
+  "tier_segments": [
+    {
+      "tier": 1,
+      "owners": 803,
+      "segments": {
+        "cleared": 139,
+        "finished_never_pass": 359,
+        "passed_once_not_cleared": 80,
+        "never_finished": 225
+      },
+      "attempts_by_segment": {
+        "cleared": {
+          "n": 139,
+          "median": 3.0,
+          "p90": 15.8,
+          "mean": 8.158
+        },
+        "finished_never_pass": {
+          "n": 359,
+          "median": 2.0,
+          "p90": 9.0,
+          "mean": 4.635
+        },
+        "passed_once_not_cleared": {
+          "n": 80,
+          "median": 3.0,
+          "p90": 21.1,
+          "mean": 7.95
+        },
+        "never_finished": {
+          "n": 225,
+          "median": 1.0,
+          "p90": 2.0,
+          "mean": 1.373
+        }
+      },
+      "after_single_pass_not_cleared": {
+        "pass_once_not_cleared": 80,
+        "tried_again_after_pass": 40,
+        "observed_later_zero_passes_before_start": 20
+      }
+    },
+    {
+      "tier": 2,
+      "owners": 124,
+      "segments": {
+        "cleared": 66,
+        "finished_never_pass": 30,
+        "passed_once_not_cleared": 20,
+        "never_finished": 8
+      },
+      "attempts_by_segment": {
+        "cleared": {
+          "n": 66,
+          "median": 3.0,
+          "p90": 21.5,
+          "mean": 8.652
+        },
+        "finished_never_pass": {
+          "n": 30,
+          "median": 3.0,
+          "p90": 11.4,
+          "mean": 5.667
+        },
+        "passed_once_not_cleared": {
+          "n": 20,
+          "median": 4.5,
+          "p90": 20.9,
+          "mean": 12.25
+        },
+        "never_finished": {
+          "n": 8,
+          "median": 1.0,
+          "p90": 2.5,
+          "mean": 1.625
+        }
+      },
+      "after_single_pass_not_cleared": {
+        "pass_once_not_cleared": 20,
+        "tried_again_after_pass": 13,
+        "observed_later_zero_passes_before_start": 5
+      }
+    },
+    {
+      "tier": 3,
+      "owners": 55,
+      "segments": {
+        "passed_once_not_cleared": 13,
+        "cleared": 32,
+        "finished_never_pass": 10
+      },
+      "attempts_by_segment": {
+        "passed_once_not_cleared": {
+          "n": 13,
+          "median": 12.0,
+          "p90": 76.0,
+          "mean": 31.154
+        },
+        "cleared": {
+          "n": 32,
+          "median": 5.5,
+          "p90": 18.8,
+          "mean": 9.062
+        },
+        "finished_never_pass": {
+          "n": 10,
+          "median": 6.5,
+          "p90": 29.7,
+          "mean": 13.6
+        }
+      },
+      "after_single_pass_not_cleared": {
+        "pass_once_not_cleared": 13,
+        "tried_again_after_pass": 12,
+        "observed_later_zero_passes_before_start": 9
+      }
+    },
+    {
+      "tier": 4,
+      "owners": 32,
+      "segments": {
+        "finished_never_pass": 13,
+        "passed_once_not_cleared": 6,
+        "never_finished": 3,
+        "cleared": 10
+      },
+      "attempts_by_segment": {
+        "finished_never_pass": {
+          "n": 13,
+          "median": 8.0,
+          "p90": 22.6,
+          "mean": 11.462
+        },
+        "passed_once_not_cleared": {
+          "n": 6,
+          "median": 31.0,
+          "p90": 72.5,
+          "mean": 40.333
+        },
+        "never_finished": {
+          "n": 3,
+          "median": 2.0,
+          "p90": 16.4,
+          "mean": 7.667
+        },
+        "cleared": {
+          "n": 10,
+          "median": 9.0,
+          "p90": 66.8,
+          "mean": 30.2
+        }
+      },
+      "after_single_pass_not_cleared": {
+        "pass_once_not_cleared": 6,
+        "tried_again_after_pass": 6,
+        "observed_later_zero_passes_before_start": 5
+      }
+    },
+    {
+      "tier": 5,
+      "owners": 10,
+      "segments": {
+        "finished_never_pass": 4,
+        "cleared": 5,
+        "never_finished": 1
+      },
+      "attempts_by_segment": {
+        "finished_never_pass": {
+          "n": 4,
+          "median": 29.0,
+          "p90": 161.2,
+          "mean": 69.25
+        },
+        "cleared": {
+          "n": 5,
+          "median": 22.0,
+          "p90": 40.8,
+          "mean": 22.4
+        },
+        "never_finished": {
+          "n": 1,
+          "median": 21.0,
+          "p90": 21.0,
+          "mean": 21
+        }
+      },
+      "after_single_pass_not_cleared": {}
+    }
+  ],
+  "practice_recovery": {
+    "measurementSinceVN": "2026-10-27T17:07:23.413000+07:00",
+    "result_view_plays": 6166,
+    "result_view_devices": 1741,
+    "linked_open_result_plays": 114,
+    "linked_visits": 115,
+    "linked_devices": 107,
+    "visit_funnel": {
+      "visits": 115,
+      "selected": 51,
+      "client_input": 42,
+      "server_started": 42,
+      "server_answered": 42,
+      "server_terminal": 38,
+      "exam_passed": 12,
+      "eligible24": 108,
+      "sprint_input_within24": 56
+    },
+    "courses_started": {
+      "M4": 25,
+      "C5a": 2,
+      "C6": 7,
+      "C8": 1,
+      "C5": 21,
+      "C1": 78,
+      "P1-10": 1,
+      "C2": 16,
+      "C3": 12,
+      "M4a": 4,
+      "C4": 11,
+      "M6": 9,
+      "M8": 1,
+      "X2-sub": 2,
+      "P2-75": 7,
+      "D3": 4,
+      "M2": 3
+    },
+    "minutes_to_any_later_sprint_input": {
+      "n": 59,
+      "median": 0.942,
+      "p90": 368.84,
+      "mean": 130.676
+    },
+    "quality": {
+      "no_answer": {
+        "no_answer_visits": 73,
+        "with_error_or_retry": 3
+      },
+      "no_answer_lastpage": {
+        "hub": 47,
+        "catalog": 17,
+        "prep": 6,
+        "run": 1,
+        "loading": 2
+      },
+      "select_answer_cross": {
+        "no_select_no_answer": 63,
+        "selected_no_answer": 10,
+        "selected_answered": 41,
+        "no_select_answered": 1
+      },
+      "load_states": {
+        "start": 5868,
+        "success": 5852,
+        "error": 7,
+        "cancelled": 1
+      }
+    }
+  },
+  "leaderboard": [
+    {
+      "tier": 1,
+      "result_plays": 4920,
+      "board_seen_within30min": {
+        "n": 406,
+        "den": 4920,
+        "pct": 8.25
+      }
+    },
+    {
+      "tier": 2,
+      "result_plays": 614,
+      "board_seen_within30min": {
+        "n": 144,
+        "den": 614,
+        "pct": 23.45
+      }
+    },
+    {
+      "tier": 3,
+      "result_plays": 349,
+      "board_seen_within30min": {
+        "n": 48,
+        "den": 349,
+        "pct": 13.75
+      }
+    },
+    {
+      "tier": 4,
+      "result_plays": 214,
+      "board_seen_within30min": {
+        "n": 42,
+        "den": 214,
+        "pct": 19.63
+      }
+    },
+    {
+      "tier": 5,
+      "result_plays": 69,
+      "board_seen_within30min": {
+        "n": 14,
+        "den": 69,
+        "pct": 20.29
+      }
+    }
+  ],
+  "first30min_vs_D1": [
+    {
+      "first30min_segment": "finished_no_pass",
+      "devices": 1660,
+      "d1_sprint": {
+        "n": 81,
+        "den": 1660,
+        "pct": 4.88
+      },
+      "d1_game": {
+        "n": 120,
+        "den": 1660,
+        "pct": 7.23
+      }
+    },
+    {
+      "first30min_segment": "input_no_finish",
+      "devices": 623,
+      "d1_sprint": {
+        "n": 18,
+        "den": 623,
+        "pct": 2.89
+      },
+      "d1_game": {
+        "n": 30,
+        "den": 623,
+        "pct": 4.82
+      }
+    },
+    {
+      "first30min_segment": "one_pass_no_open2",
+      "devices": 265,
+      "d1_sprint": {
+        "n": 31,
+        "den": 265,
+        "pct": 11.7
+      },
+      "d1_game": {
+        "n": 41,
+        "den": 265,
+        "pct": 15.47
+      }
+    },
+    {
+      "first30min_segment": "opened2",
+      "devices": 201,
+      "d1_sprint": {
+        "n": 27,
+        "den": 201,
+        "pct": 13.43
+      },
+      "d1_game": {
+        "n": 34,
+        "den": 201,
+        "pct": 16.92
+      }
+    },
+    {
+      "first30min_segment": "no_input",
+      "devices": 470,
+      "d1_sprint": {
+        "n": 1,
+        "den": 470,
+        "pct": 0.21
+      },
+      "d1_game": {
+        "n": 6,
+        "den": 470,
+        "pct": 1.28
+      }
+    }
+  ],
+  "leaderboard_direct": [
+    {
+      "tier": 1,
+      "direct_result_leaderboard_click": {
+        "n": 23,
+        "den": 4920,
+        "pct": 0.47
+      }
+    },
+    {
+      "tier": 2,
+      "direct_result_leaderboard_click": {
+        "n": 10,
+        "den": 614,
+        "pct": 1.63
+      }
+    },
+    {
+      "tier": 3,
+      "direct_result_leaderboard_click": {
+        "n": 3,
+        "den": 349,
+        "pct": 0.86
+      }
+    },
+    {
+      "tier": 4,
+      "direct_result_leaderboard_click": {
+        "n": 8,
+        "den": 214,
+        "pct": 3.74
+      }
+    },
+    {
+      "tier": 5,
+      "direct_result_leaderboard_click": {
+        "n": 0,
+        "den": 69,
+        "pct": 0.0
+      }
+    }
+  ],
+  "checks": [
+    "exclusive owner segments sum to each mature cohort",
+    "first-play categories sum to 24h mature device cohort",
+    "server/client counts kept separate",
+    "practice sourcePlay exact join; no inference of improved game performance"
+  ]
+}

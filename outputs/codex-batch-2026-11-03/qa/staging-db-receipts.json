@@ -1,0 +1,259 @@
+[
+  {
+    "at": "2026-11-03T11:24:19.688270707Z",
+    "rows": [
+      {
+        "type": "room_view",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "0",
+        "pairTotal": "0",
+        "events": 1
+      },
+      {
+        "type": "versus_invite",
+        "action": "invite_shown",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "0",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:27:30.940979998Z",
+    "rows": [
+      {
+        "type": "versus_invite",
+        "action": "invite_shown",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      },
+      {
+        "type": "room_view",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "pairTotal": "0",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:29:43.898968505Z",
+    "rows": [
+      {
+        "type": "versus_invite",
+        "action": "invite_open",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "0",
+        "joinVia": "link",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:29:43.899060304Z",
+    "rows": [
+      {
+        "type": "room_join",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "0",
+        "joinVia": "link",
+        "events": 1
+      },
+      {
+        "type": "versus_invite",
+        "action": "invite_join_auto",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "0",
+        "joinVia": "link",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:29:43.899067824Z",
+    "rows": [
+      {
+        "type": "versus_invite",
+        "action": "invite_join_ok",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "0",
+        "joinVia": "link",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:29:43.899070833Z",
+    "rows": [
+      {
+        "type": "room_view",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "joinVia": "link",
+        "pairTotal": "1",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:29:43.899073573Z",
+    "rows": [
+      {
+        "type": "room_view",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "0",
+        "pairTotal": "1",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:33:14.466388403Z",
+    "rows": [
+      {
+        "type": "escape_flow",
+        "action": "handoff_expired",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      },
+      {
+        "type": "escape_flow",
+        "action": "arrival_error_shown",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:33:54.470568695Z",
+    "rows": [
+      {
+        "type": "escape_flow",
+        "action": "arrival_retry",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:34:34.683977809Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "account_entry_shown",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:35:45.125022545Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "guide_open",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:35:45.125025135Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "guide_ready",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:36:25.121688234Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "guide_close",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:36:25.121694204Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "guide_open",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:36:25.121698504Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "guide_ready",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:37:05.363821390Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "guide_done",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  },
+  {
+    "at": "2026-11-03T11:37:25.299394616Z",
+    "rows": [
+      {
+        "type": "homescreen_flow",
+        "action": "hint_hidden",
+        "fromApp": 0,
+        "browserContext": "chrome-android",
+        "hsRounds": "2",
+        "events": 1
+      }
+    ]
+  }
+]

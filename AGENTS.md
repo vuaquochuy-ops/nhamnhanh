@@ -31,7 +31,8 @@
 
 ## Dữ liệu
 - Áp dụng skill nham-nhanh-data khi phân tích dữ liệu người chơi.
-- Kéo snapshot mới mỗi yêu cầu phân tích; đọc read-only, công bố mốc giờ VN và đơn vị đếm.
+- **Không tự kéo dữ liệu mới.** Chỉ kéo khi Huy cho phép rõ ràng trong lượt đó (Huy chốt 26/11: kéo dữ liệu ảnh hưởng lớn tới server production). Mặc định dùng snapshot có sẵn trên máy; ghi rõ mốc giờ VN của snapshot và đơn vị đếm; cần số mới thì hỏi Huy trước.
+- Đọc read-only.
 - Kết nối chỉ đọc đã có; xem docs/analytics/README.md. Không xin ADMIN_TOKEN thay thế.
 - Không đưa credential, raw SQLite, danh bạ phỏng vấn hoặc raw player records vào tài liệu chung/Git.
 - Phân biệt thiết bị, tài khoản, người, play, ticket và cặp; áp cờ test và cửa sổ quan sát.

@@ -1,0 +1,466 @@
+PASS test:survival
+PASS test
+PASS test:accounts
+PASS test:hardening
+PASS test:group
+PASS test:skills
+PASS test:recovery
+PASS test:rating
+PASS test:research
+PASS test:input
+PASS test:feedback
+PASS test:input-net
+PASS test:queue
+FAIL test:analytics
+
+> test:analytics
+> tsx analyticstest.ts
+
+(node:52322) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:52326) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/analyticstest.ts:18:153) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:survey
+PASS test:survey-client
+PASS test:temple
+PASS test:feel
+PASS test:engagement
+PASS test:versus-history
+PASS test:guest
+PASS test:versus-results
+PASS test:password-reset
+PASS test:report-events
+PASS test:report-optimization
+PASS test:activation
+PASS test:activation-client
+PASS test:return-survey
+FAIL test:report-performance
+
+> test:report-performance
+> tsx reportperformancetest.ts
+
+(node:53285) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Báo cáo mất 56893 ms, vượt ngân sách 10000 ms cho 3600 người.
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/reportperformancetest.ts:55:1)
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:691:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:sprint-result
+PASS test:sprint-result-client
+PASS test:manual-recovery
+PASS test:mastery
+PASS test:question-net
+PASS test:mastery-tracking
+PASS test:mastery-tracking-client
+PASS test:question-tickets
+PASS test:questions
+PASS test:sprint-entry-client
+PASS test:native-client
+PASS test:native-audio
+PASS test:library-measure-client
+PASS test:delete-account
+PASS test:audio-preferences
+PASS test:throne-share-client
+PASS test:group-throne
+PASS test:group-session
+PASS test:library-measure
+PASS test:group-tracking-client
+FAIL test:library-measure-net
+
+> test:library-measure-net
+> tsx librarymeasurenettest.ts
+
+(node:54899) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:55126) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/librarymeasurenettest.ts:18:140) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:versus-combat
+FAIL test:group-persistence
+
+> test:group-persistence
+> tsx grouppersistencetest.ts
+
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/grouppersistencetest.ts:11
+async function boot(){child=spawn(process.execPath,['--import','tsx','index.ts'],{cwd:process.cwd(),env:{...process.env,DB_PATH:join(folder,'test.sqlite'),PORT:String(port),ADMIN_TOKEN:'restart-test-only'},stdio:'ignore'});for(let i=0;i<100;i++){try{const r=await fetch(`http://127.0.0.1:${port}/health`);if(r.ok)return;}catch{}await sleep(50);}throw Error('Không khởi động được server kiểm thử restart');}
+                                                                                                                                                                                                                                                                                                                                                               ^
+
+Error: Không khởi động được server kiểm thử restart
+    at boot (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/grouppersistencetest.ts:11:352)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/grouppersistencetest.ts:15:2)
+
+Node.js v24.10.0
+
+PASS test:versus-entry-client
+PASS test:versus-combat-net
+PASS test:versus-client
+PASS test:group-feedback-client
+PASS test:group-connection-client
+PASS test:duel-feedback
+PASS test:versus-pairs
+PASS test:group-session-net
+PASS test:versus-pairs-net
+FAIL test:versus-entry-net
+
+> test:versus-entry-net
+> tsx versusentrynettest.ts
+
+(node:55476) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Server must start on isolated ephemeral port
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/versusentrynettest.ts:33:47) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:tower-tracking
+PASS test:tower-client
+PASS test:tower-report-v2
+PASS test:tower
+PASS test:tower-report-performance
+PASS test:i18n
+PASS test:language-account
+FAIL test:tower-net
+
+> test:tower-net
+> tsx towernettest.ts
+
+(node:55936) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"event":"account_request","requestId":"s82d29461ac724035","at":1794589125558,"status":200,"outcome":"finished","totalMs":1.87,"stages":{"session":0.54,"preferences":0.29,"records":0.31,"rating":0.18,"serialize":0.04}}
+{"event":"account_request","requestId":"s53a3389df935cdee","at":1794589125562,"status":200,"outcome":"finished","totalMs":1.22,"stages":{"session":0.31,"preferences":0.18,"records":0.35,"rating":0.13,"serialize":0.03}}
+[report-cache] {"event":"discarded","reason":"control-revision","elapsedMs":8052}
+node:internal/deps/undici/undici:15845
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:15845:13
+    at async Browser.call (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/towernettest.ts:12:106)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/towernettest.ts:45:16) {
+  [cause]: Error: read ECONNRESET
+      at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -54,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+
+Node.js v24.10.0
+
+PASS test:copy
+PASS test:tower-screen-qa
+PASS test:link-entry
+PASS test:safety
+PASS test:safety-client
+PASS test:practice
+FAIL test:safety-net
+
+> test:safety-net
+> tsx safetynettest.ts
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: (node:56666) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/safetynettest.ts:29:151) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:practice-screen
+PASS test:practice-client
+PASS test:practice-history
+PASS test:practice-cache
+PASS test:practice-performance
+PASS test:account-session-client
+PASS test:auth-feedback-client
+FAIL test:server-package
+
+> test:server-package
+> node serverpackagetest.cjs
+
+Error: Packaged server did not start: (node:57003) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+    at Timeout.<anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/serverpackagetest.cjs:22:36)
+    at listOnTimeout (node:internal/timers:608:17)
+    at process.processTimers (node:internal/timers:543:7)
+
+PASS test:practice-tracking-client
+PASS test:practice-tracking
+PASS test:i18n-ui
+PASS test:connection-timing
+PASS test:training-net
+PASS test:training-explanations
+PASS test:training-fixtures
+PASS test:training
+PASS test:training-blitz
+PASS test:training-journey
+PASS test:training-tower-net
+PASS test:training-tower
+PASS test:training-library
+PASS test:training-blitz-net
+PASS test:training-library-target
+PASS test:training-library-evidence
+PASS test:training-library-context
+PASS test:training-library-policy
+PASS test:training-library-policy-ui
+PASS test:training-connection-client
+PASS test:training-library-context-net
+PASS test:training-library-policy-net
+PASS test:training-history
+PASS test:training-connection-net
+PASS test:training-feature-client
+PASS test:training-production
+PASS test:history-query-performance
+PASS test:training-operations-net
+PASS test:training-operation-hub
+PASS test:training-operation-presentation
+PASS test:training-operation-goals
+PASS test:training-operation-flow
+PASS test:training-operation-review
+FAIL test:training-library-v2
+
+> test:training-library-v2
+> node --import tsx traininglibraryv2test.ts
+
+(node:59537) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS immutable83/2932, timing and approved finite-domain thresholds
+PASS server and client use identical pure programs and question bank
+PASS actual selectors supply mapped directions and real mode tags
+PASS meaningful steps keep accepted work through wrong answers
+PASS 18of20 qualifies only after20; exact course master
+PASS 17of20 fails; failed replay preserves prior pass
+PASS all12 finite domains can earn current-policy master from a fresh complete assessment
+PASS help and reload interrupt clock but retain input/first results
+PASS preparation can resume the exact saved run without granting credit
+PASS reject stale revision, forged completion/JUMP and early timeout
+PASS invalid wall timing cannot qualify; equality at target is slow
+PASS home uses0..6 real directions and merges tags without filling examples
+PASS method/domain mapping separates percent, root/square ranges and expression signs
+PASS cutoffs retain mode/domain/profile boundaries and later observations
+PASS claim merges exact completion and invalidates active clocks
+PASS transactional API persistence, idempotency and owner isolation
+PASS legacy exact direct completion can count; group/ambiguous/pending credit cannot
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Missing expected exception.
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/traininglibraryv2test.ts:28:136)
+    at check (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/traininglibraryv2test.ts:5:84)
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/traininglibraryv2test.ts:28:1)
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:691:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: [Function (anonymous)],
+  operator: 'throws',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:training-library-logic-fixes
+PASS test:training-operation-retry
+PASS test:training-library-batch
+PASS test:training-library-journal
+PASS test:training-library-v2-net
+PASS test:training-journal-client
+PASS test:report-scope
+PASS test:training-operations
+PASS test:report-cache-client
+PASS test:report-cache
+PASS test:sixseven-audio
+PASS test:sixseven-visual
+PASS test:solo-result
+PASS test:solo-result-client
+PASS test:sprint-leaderboard
+PASS test:sprint-leaderboard-client
+PASS test:escape
+PASS test:escape-client
+PASS test:sixseven-client
+PASS test:auth-policy
+PASS test:auth-prompt
+PASS test:account-mail
+PASS test:homescreen
+PASS test:auth-flow
+PASS test:homescreen-client
+PASS test:homescreen-guide
+PASS test:report-cache-net
+PASS test:channel-tracking
+PASS test:versus-invite-pair
+PASS test:versus-invite-client
+PASS test:homescreen-http
+PASS test:result-prompt-budget
+PASS test:group-lobby
+PASS test:group-copy
+FAIL test:versus-invite-net
+
+> test:versus-invite-net
+> tsx versusinvitenettest.ts
+
+(node:61627) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:61662) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Server Nhẩm Nhanh đang chạy ở cổng 0
+  ws://192.168.102.38:0
+Để server chạy trong lúc chơi. Nhấn Ctrl + C để dừng.
+
+Kiểm thử ở cổng 62517
+17:03:59 Hà tạo phòng 221822
+17:03:59 Bình vào phòng 221822
+17:03:59 Bình vào phòng 221822
+17:03:59 phòng 221822: bắt đầu trận, seed 972159450
+17:04:02 phòng 221822: Hà thắng (finish)
+17:04:02 Tài khoản tạo phòng 263868
+17:04:03 phòng 221822: bắt đầu trận, seed 382415855
+17:04:03 phòng 221822: Bình thắng (opponent_left)
+17:04:03 Hà tạo phòng 131198
+17:04:03 versus_room_closed {"closeReason":"host_left","roomAgeSec":4,"hadGuest":true}
+17:04:04 versus_room_closed {"closeReason":"host_timeout","roomAgeSec":1,"hadGuest":false}
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'not_found'
+- 'expired'
+
+    at <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/versusinvitenettest.ts:107:9) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'not_found',
+  expected: 'expired',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.10.0
+
+PASS test:safari-note-client
+PASS test:backup-cache
+PASS test:group-handoff
+PASS test:analytics-lifecycle
+PASS test:site-base-client
+PASS test:site-origins
+PASS test:domain-move-client
+PASS test:staging-web
+PASS test:invite-url-client
+PASS test:standby-escape-client
+PASS test:domain-move
+PASS test:app-download
+PASS test:web-audio-resume
+PASS test:record-compare
+PASS test:ticket-prefetch
+PASS test:app-prompt-policy
+PASS test:app-prompt-lifecycle
+FAIL test:versus-seat-handoff
+
+> test:versus-seat-handoff
+> tsx versusseathandofftest.ts
+
+(node:62916) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:62930) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+Server Nhẩm Nhanh đang chạy ở cổng 0
+  ws://192.168.102.38:0
+Để server chạy trong lúc chơi. Nhấn Ctrl + C để dừng.
+
+Kiểm thử ở cổng 62593
+17:04:36 Huy QA tạo phòng 103743
+17:04:36 Huy QA vào phòng 103743
+17:04:36 Huy QA tạo phòng 114923
+17:04:36 Huy QA vào phòng 114923
+17:04:36 Huy QA tạo phòng 348777
+17:04:36 Huy QA vào phòng 348777
+
+/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/versusseathandofftest.ts:23
+ const wait=async(pred:(m:any)=>boolean)=>{for(let i=0;i<300;i++){const n=q.findIndex(pred);if(n>=0)return q.splice(n,1)[0];await sleep(10);}throw Error('Thiếu frame');};
+                                                                                                                                                   ^
+
+Error: Thiếu frame
+    at wait (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/versusseathandofftest.ts:23:148)
+    at async <anonymous> (/Users/danghuy/Documents/Codex/2026-10-22/hi-n/outputs/nham-nhanh/work/versus-join-staging-20261113/server/versusseathandofftest.ts:75:44)
+
+Node.js v24.10.0
+
+PASS test:practice-localization
+{"done":173,"pass":162,"fail":["test:analytics","test:report-performance","test:library-measure-net","test:group-persistence","test:versus-entry-net","test:tower-net","test:safety-net","test:server-package","test:training-library-v2","test:versus-invite-net","test:versus-seat-handoff"]}

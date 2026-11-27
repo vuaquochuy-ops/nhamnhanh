@@ -1,0 +1,42 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "FARB3T6LA6.com.nhamnhanh.app"
+        ],
+        "components": [
+          {
+            "#": "no_universal_links",
+            "exclude": true
+          },
+          {
+            "/": "/",
+            "?": {
+              "group": "??????"
+            }
+          },
+          {
+            "/": "/",
+            "?": {
+              "c": "?*"
+            }
+          },
+          {
+            "/": "/",
+            "?": {
+              "mode": "sprint"
+            }
+          },
+          {
+            "/": "/",
+            "#": "reset=*"
+          },
+          {
+            "/": "/r/*"
+          }
+        ]
+      }
+    ]
+  }
+}

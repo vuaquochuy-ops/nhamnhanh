@@ -1,0 +1,21 @@
+[
+  {
+    "step": "server hold exactly 600000 ms",
+    "pass": true,
+    "holdMs": 600000
+  },
+  {
+    "step": "still waiting after 125 seconds",
+    "pass": true
+  },
+  {
+    "step": "actual ten-minute wait reached named expired recovery",
+    "pass": true,
+    "captureGapMs": 599094,
+    "note": "Original wait completed and captured UI, then its obsolete room_closed assertion failed; current protocol is cancelled/lobby_closed. Fresh followup confirms expired and host_timeout."
+  },
+  {
+    "step": "reopened expired link retains name/reason and CTA creates new room",
+    "pass": true
+  }
+]

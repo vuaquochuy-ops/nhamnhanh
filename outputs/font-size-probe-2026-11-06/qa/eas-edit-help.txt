@@ -1,0 +1,21 @@
+edit all the updates in an update group
+
+USAGE
+  $ eas update:edit [GROUPID] [--rollout-percentage <value>] [--branch
+    <value>] [--json] [--non-interactive]
+
+ARGUMENTS
+  [GROUPID]  The ID of an update group to edit.
+
+FLAGS
+  --branch=<value>              Branch for which to list updates to select from
+  --json                        Enable JSON output, non-JSON messages will be
+                                printed to stderr. Implies --non-interactive.
+  --non-interactive             Run the command in non-interactive mode.
+  --rollout-percentage=<value>  Rollout percentage to set for a rollout update.
+                                The specified number must be an integer between
+                                1 and 100.
+
+DESCRIPTION
+  edit all the updates in an update group
+

@@ -1,0 +1,58 @@
+{
+  "snapshotAtVN": "2026-10-26T23:40:10.424000+07:00",
+  "lastReceivedAtVN": "2026-10-26T23:40:00.858000+07:00",
+  "historicalUpperBoundVN": "2026-10-26T23:20:00+07:00",
+  "scope": "Schema and availability investigation; aggregate records, not people or confirmed personal account diagnosis. No engagement conclusions or ranked writes.",
+  "researchFlagRows": 0,
+  "currentRulesAccountRunRecordsPrevious7Days": [
+    {
+      "mode": "blitz",
+      "rules": "b8",
+      "records": 1457
+    },
+    {
+      "mode": "sprint",
+      "rules": "s7",
+      "records": 1094
+    },
+    {
+      "mode": "zen",
+      "rules": "t4",
+      "records": 655
+    }
+  ],
+  "telemetryQuestionFields": {
+    "blitz": [
+      "n",
+      "ms",
+      "outcome",
+      "skill",
+      "level",
+      "d"
+    ],
+    "sprint": [
+      "n",
+      "ms",
+      "outcome",
+      "skill",
+      "level",
+      "d"
+    ],
+    "zen": [
+      "tower",
+      "observedAt",
+      "n",
+      "ms",
+      "outcome",
+      "skill",
+      "level",
+      "d"
+    ]
+  },
+  "exportDoesNotInclude": [
+    "training_game_evidence",
+    "training_owners",
+    "tower_chunks",
+    "account_credentials"
+  ]
+}

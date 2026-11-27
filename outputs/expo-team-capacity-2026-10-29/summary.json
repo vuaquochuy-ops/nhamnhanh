@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-10-28T19:30:29.887Z",
+  "checkedAtVN": "29/10/2026 02:30 VN",
+  "project": {
+    "owner": "huyinin219",
+    "projectId": "2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0",
+    "bundleIdentifier": "com.nhamnhanh.app",
+    "ascAppId": "6823474910"
+  },
+  "accounts": [
+    {
+      "name": "huyinin219",
+      "role": "Owner",
+      "plan": "Free",
+      "period": {
+        "start": "2026-10-01T00:00:00.000Z",
+        "end": "2026-11-01T00:00:00.000Z"
+      },
+      "platforms": {
+        "ios": {
+          "value": 15,
+          "limit": 15,
+          "__typename": "EstimatedUsagePlatformDetail"
+        },
+        "android": {
+          "value": 0,
+          "limit": 15,
+          "__typename": "EstimatedUsagePlatformDetail"
+        },
+        "__typename": "EstimatedUsagePlatformBreakdown"
+      }
+    },
+    {
+      "name": "huyinin219s-team",
+      "role": "Owner",
+      "plan": "Free",
+      "period": {
+        "start": "2026-10-01T00:00:00.000Z",
+        "end": "2026-11-01T00:00:00.000Z"
+      },
+      "platforms": {
+        "ios": {
+          "value": 0,
+          "limit": 15,
+          "__typename": "EstimatedUsagePlatformDetail"
+        },
+        "android": {
+          "value": 0,
+          "limit": 15,
+          "__typename": "EstimatedUsagePlatformDetail"
+        },
+        "__typename": "EstimatedUsagePlatformBreakdown"
+      }
+    }
+  ],
+  "mutations": "NONE: no transfer, build, billing change or Apple upload"
+}

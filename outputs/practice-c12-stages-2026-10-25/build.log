@@ -1,0 +1,21 @@
+
+> practice-four-prototype-2026-10-24@0.0.0 build
+> vite build && node scripts/prepare-sites-build.mjs
+
+vite v6.4.2 building for production...
+transforming...
+✓ 75 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/client/three-part.html                 0.54 kB │ gzip:  0.33 kB
+dist/client/index.html                      0.55 kB │ gzip:  0.34 kB
+dist/client/library.html                    0.67 kB │ gzip:  0.37 kB
+dist/client/assets/styles-CFh7oFFv.css     23.62 kB │ gzip:  5.38 kB
+dist/client/assets/library-DHwnw1VR.css    44.50 kB │ gzip:  8.38 kB
+dist/client/assets/styles-C_W50r8f.css     48.09 kB │ gzip:  9.39 kB
+dist/client/assets/library-U5XYtnYA.js     86.14 kB │ gzip: 26.70 kB
+dist/client/assets/threePart-CakSsbKb.js  129.32 kB │ gzip: 33.33 kB
+dist/client/assets/styles-LtqltAEd.js     194.55 kB │ gzip: 60.77 kB
+dist/client/assets/main-HDhHZNxM.js       234.21 kB │ gzip: 25.44 kB
+✓ built in 1.15s
+Prepared Sites build: dist/server/index.js and dist/.openai/hosting.json
