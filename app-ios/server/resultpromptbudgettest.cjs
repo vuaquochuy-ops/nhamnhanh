@@ -1,0 +1,31 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),path=require('node:path'),esbuild=require('esbuild');
+(async()=>{
+ const ctx={session:'source',events:[]};
+ const output=await esbuild.build({entryPoints:[path.resolve(__dirname,'../src/components/resultPromptBudget.ts')],bundle:true,write:false,platform:'node',format:'cjs',plugins:[{name:'boundaries',setup(b){
+  b.onResolve({filter:/\/account\/(track|browserEscape|homescreen)$/},a=>({path:a.path,namespace:'fixture'}));
+  b.onLoad({filter:/.*/,namespace:'fixture'},a=>({contents:a.path.endsWith('track')?'export const trackingSession=()=>ctx.session,trackEngagement=(...args)=>ctx.events.push(args);':a.path.endsWith('browserEscape')?'export const escapeArrivalSession="destination";':'export const standaloneFirstSession="icon";'}));
+ }}]});
+ const module={exports:{}};
+ vm.runInNewContext(output.outputFiles[0].text,{module,ctx});
+ const {chooseResultPrompt,popupShown,popupUsed,reserveResultPrompt,returnSuppression,promptSuppressed}=module.exports;
+ assert.equal(chooseResultPrompt(true,true),'escape_prompt');
+ assert.equal(chooseResultPrompt(false,true),'homescreen_sheet');
+ reserveResultPrompt('escape_prompt');
+ assert.equal(returnSuppression(),'invite_same_screen');
+ assert.equal(popupUsed(),false,'Reservation and failed link do not spend the slot');
+ reserveResultPrompt(null);
+ assert.equal(returnSuppression(),null);
+ popupShown();
+ assert.equal(chooseResultPrompt(true,true),null);
+ assert.equal(returnSuppression(),'budget');
+ ctx.session='destination';
+ assert.equal(returnSuppression(),'escape_arrival');
+ assert.equal(chooseResultPrompt(false,true),null);
+ ctx.session='icon';
+ assert.equal(returnSuppression(),'standalone_first');
+ ctx.session='next';
+ assert.equal(returnSuppression(),null);
+ promptSuppressed('survey_a','invite_same_screen','sprint');
+ assert.equal(JSON.stringify(ctx.events),'[["prompt_suppressed","sprint",{"promptSuppressed":"survey_a","suppressReason":"invite_same_screen"}]]');
+ console.log('PASS popup priority, failed reservation, spent budget, transferred session, first icon and new session');
+})().catch(error=>{console.error(error);process.exitCode=1});

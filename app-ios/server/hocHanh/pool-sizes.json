@@ -1,0 +1,1021 @@
+{
+  "configVersion": "hoc-hanh-draft-20261116g",
+  "nacCount": 145,
+  "sizes": [
+    {
+      "nacId": "C1.1",
+      "name": "Cộng 1 chữ số, tổng không quá 10",
+      "poolSize": 25,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M1.1",
+      "name": "Bảng nhân 2 và 3",
+      "poolSize": 15,
+      "N": 15,
+      "poolEstimate": 15
+    },
+    {
+      "nacId": "A_BU.1",
+      "name": "Bù 10",
+      "poolSize": 9,
+      "N": 9,
+      "poolEstimate": 9
+    },
+    {
+      "nacId": "A_TRON.1",
+      "name": "Cộng hai số tròn chục",
+      "poolSize": 25,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C1.2",
+      "name": "Cộng 1 chữ số qua 10",
+      "poolSize": 20,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M1.2",
+      "name": "Bảng nhân 4 và 5",
+      "poolSize": 15,
+      "N": 15,
+      "poolEstimate": 15
+    },
+    {
+      "nacId": "D1",
+      "name": "Chia bảng 2–5",
+      "poolSize": 32,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_TRON.2",
+      "name": "Trừ hai số tròn chục",
+      "poolSize": 36,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_10.1",
+      "name": "Nhân với 10, 100, 1000",
+      "poolSize": 294,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_BU.2",
+      "name": "Bù 100 với số tròn chục",
+      "poolSize": 9,
+      "N": 9,
+      "poolEstimate": 9
+    },
+    {
+      "nacId": "A_DOI.1",
+      "name": "Nhân đôi số 2 chữ số, không nhớ",
+      "poolSize": 20,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_TRON.3",
+      "name": "Cộng, trừ số tròn trăm",
+      "poolSize": 61,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_10.2",
+      "name": "Chia cho 10, 100, 1000",
+      "poolSize": 2994,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M2.1",
+      "name": "Bảng nhân 6 và 7",
+      "poolSize": 13,
+      "N": 13,
+      "poolEstimate": 13
+    },
+    {
+      "nacId": "X1",
+      "name": "Tìm số còn thiếu (1 chữ số)",
+      "poolSize": 43,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C2",
+      "name": "Cộng 2 chữ số với 1 chữ số, không nhớ",
+      "poolSize": 396,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M3",
+      "name": "Nhân 2 chữ số với 1 chữ số, không nhớ",
+      "poolSize": 35,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_SUM.1",
+      "name": "Cộng ba số 1 chữ số",
+      "poolSize": 120,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M2.2",
+      "name": "Bảng nhân 8 và 9",
+      "poolSize": 13,
+      "N": 13,
+      "poolEstimate": 13
+    },
+    {
+      "nacId": "D2.1",
+      "name": "Chia bảng 6 và 7",
+      "poolSize": 14,
+      "N": 14,
+      "poolEstimate": 14
+    },
+    {
+      "nacId": "S1.1",
+      "name": "Bình phương 3–8",
+      "poolSize": 6,
+      "N": 8,
+      "poolEstimate": 6
+    },
+    {
+      "nacId": "D2.2",
+      "name": "Chia bảng 8 và 9",
+      "poolSize": 14,
+      "N": 14,
+      "poolEstimate": 14
+    },
+    {
+      "nacId": "P1.1",
+      "name": "10% của số tròn",
+      "poolSize": 98,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "B_DV.1",
+      "name": "Đổi km–m, kg–g, m–cm",
+      "poolSize": 18873,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C3",
+      "name": "Cộng 2 chữ số với 1 chữ số, có nhớ",
+      "poolSize": 352,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_DOI.2",
+      "name": "Nhân đôi số 2 chữ số, có nhớ",
+      "poolSize": 70,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_DOI.3",
+      "name": "Chia đôi số 2 chữ số",
+      "poolSize": 45,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S1.2",
+      "name": "Bình phương 9–12",
+      "poolSize": 4,
+      "N": 8,
+      "poolEstimate": 4
+    },
+    {
+      "nacId": "S2",
+      "name": "Căn đến √144",
+      "poolSize": 7,
+      "N": 8,
+      "poolEstimate": 7
+    },
+    {
+      "nacId": "A_SUM.2",
+      "name": "Cộng bốn số, ghép cặp tròn chục",
+      "poolSize": 15,
+      "N": 15,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C4.1",
+      "name": "Trừ số tròn chục cho 1 chữ số",
+      "poolSize": 72,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_BU.3",
+      "name": "Bù 100 với số bất kỳ",
+      "poolSize": 81,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C5a",
+      "name": "Trừ hai số 2 chữ số, không mượn",
+      "poolSize": 1980,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "B_TG.1",
+      "name": "Khoảng thời gian trong cùng một giờ",
+      "poolSize": 1584,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C5",
+      "name": "Cộng hai số 2 chữ số, không nhớ",
+      "poolSize": 920,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_TBC.1",
+      "name": "Trung bình hai số",
+      "poolSize": 2070,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_TBC.2",
+      "name": "Trung bình ba số cách đều",
+      "poolSize": 1980,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C5b",
+      "name": "Cộng số 2 chữ số nhỏ, có nhớ",
+      "poolSize": 500,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_TRON.4",
+      "name": "Cộng, trừ tròn trăm với tròn chục",
+      "poolSize": 7209,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_SQ5.1",
+      "name": "Bình phương 15, 25, 35, 45",
+      "poolSize": 4,
+      "N": 8,
+      "poolEstimate": 4
+    },
+    {
+      "nacId": "P1.2",
+      "name": "50% (một nửa)",
+      "poolSize": 94,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_10.3",
+      "name": "Nhân với số tròn chục",
+      "poolSize": 692,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "B_DV.2",
+      "name": "Đổi giờ ra phút",
+      "poolSize": 60,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "B_DV.3",
+      "name": "Đổi phút ra giờ",
+      "poolSize": 10,
+      "N": 10,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M4.1",
+      "name": "Nhân 11, không nhớ",
+      "poolSize": 45,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C6.1",
+      "name": "Cộng hai số 2 chữ số có nhớ, tổng dưới 100",
+      "poolSize": 640,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C4.2",
+      "name": "Trừ 2 chữ số cho 1 chữ số, có mượn",
+      "poolSize": 288,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C7.1",
+      "name": "Trừ số tròn chục cho số 2 chữ số",
+      "poolSize": 315,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_BU.4",
+      "name": "Bù 1000",
+      "poolSize": 179,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_DOI.4",
+      "name": "Nhân đôi, chia đôi số 3 chữ số",
+      "poolSize": 849,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X2.1",
+      "name": "Nhân trước, cộng sau",
+      "poolSize": 2124,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C7.2",
+      "name": "Trừ hai số 2 chữ số, có mượn",
+      "poolSize": 1260,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M4a",
+      "name": "Nhân số nhỏ với 3 hoặc 4, có nhớ",
+      "poolSize": 26,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D3",
+      "name": "Tìm số dư",
+      "poolSize": 496,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_DU.1",
+      "name": "Số dư khi chia 9 (cộng các chữ số)",
+      "poolSize": 900,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_DU.2",
+      "name": "Số dư khi chia 3",
+      "poolSize": 900,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_SQ5.2",
+      "name": "Bình phương 55 đến 95",
+      "poolSize": 5,
+      "N": 8,
+      "poolEstimate": 5
+    },
+    {
+      "nacId": "B_DV.4",
+      "name": "Đổi số thập phân sang đơn vị nhỏ",
+      "poolSize": 2970,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "B_TG.2",
+      "name": "Khoảng thời gian qua giờ tròn",
+      "poolSize": 42090,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X2.2",
+      "name": "Nhân trước, trừ sau",
+      "poolSize": 1122,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D4.1",
+      "name": "Chia ra thương 2 chữ số, chia cho 3 hoặc 4",
+      "poolSize": 46,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C6.2",
+      "name": "Cộng hai số 2 chữ số có nhớ, tổng từ 100",
+      "poolSize": 1205,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C8.1",
+      "name": "Cộng trăm tròn với số 2 chữ số",
+      "poolSize": 810,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M6.1",
+      "name": "Nhân 2 chữ số với 2–5, có nhớ",
+      "poolSize": 234,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X3",
+      "name": "Tìm số hạng còn thiếu (2 chữ số)",
+      "poolSize": 3240,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_DU.3",
+      "name": "Số 4 chữ số chia 9 dư mấy",
+      "poolSize": 9000,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C8.2",
+      "name": "Cộng 3 chữ số với 2 chữ số, không nhớ",
+      "poolSize": 22275,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M4.2",
+      "name": "Nhân 11, có nhớ",
+      "poolSize": 45,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_SUM.3",
+      "name": "Cộng ba số 2 chữ số",
+      "poolSize": 34188,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P4.1",
+      "name": "5% (nửa của 10%)",
+      "poolSize": 40,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P2.1",
+      "name": "25% (một phần tư)",
+      "poolSize": 98,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X5.1",
+      "name": "Ngoặc cộng rồi nhân",
+      "poolSize": 776,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_TBC.3",
+      "name": "Trung bình ba số bất kỳ",
+      "poolSize": 4123,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D4.2",
+      "name": "Chia ra thương 2 chữ số, chia cho 6–9",
+      "poolSize": 80,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X4",
+      "name": "Tìm thừa số còn thiếu",
+      "poolSize": 203,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_TIMX.1",
+      "name": "Tìm số bị chia",
+      "poolSize": 160,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "B_TG.3",
+      "name": "Khoảng thời gian qua nhiều giờ",
+      "poolSize": 302280,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C_TIMX.2",
+      "name": "Tìm x hai bước, có cộng",
+      "poolSize": 1760,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M6.2",
+      "name": "Nhân 2 chữ số với 6–9, có nhớ",
+      "poolSize": 288,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S4.1",
+      "name": "Bình phương 13–19",
+      "poolSize": 7,
+      "N": 8,
+      "poolEstimate": 7
+    },
+    {
+      "nacId": "M7.1",
+      "name": "Nhân hai số 12–15",
+      "poolSize": 10,
+      "N": 10,
+      "poolEstimate": 10
+    },
+    {
+      "nacId": "M5.1",
+      "name": "Nhân 5 bằng chia đôi",
+      "poolSize": 450,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P2.2",
+      "name": "20% (một phần năm)",
+      "poolSize": 99,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X5.2",
+      "name": "Ngoặc trừ rồi nhân",
+      "poolSize": 4100,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C8.3",
+      "name": "Cộng 3 chữ số với 2 chữ số, có nhớ",
+      "poolSize": 14580,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C9.1",
+      "name": "Trừ 3 chữ số cho 2 chữ số, không mượn",
+      "poolSize": 22275,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P4.2",
+      "name": "15% (10% + 5%)",
+      "poolSize": 40,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S4.2",
+      "name": "Bình phương 20–25",
+      "poolSize": 6,
+      "N": 8,
+      "poolEstimate": 6
+    },
+    {
+      "nacId": "S3",
+      "name": "Lũy thừa của 2 (2⁷ đến 2¹¹)",
+      "poolSize": 5,
+      "N": 8,
+      "poolEstimate": 5
+    },
+    {
+      "nacId": "C_TIMX.3",
+      "name": "Tìm x hai bước, có trừ",
+      "poolSize": 1587,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C9.2",
+      "name": "Trừ 3 chữ số cho 2 chữ số, có mượn",
+      "poolSize": 36450,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_9.1",
+      "name": "Nhân 9 (= ×10 rồi trừ)",
+      "poolSize": 90,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "A_9.2",
+      "name": "Nhân 99 (= ×100 rồi trừ)",
+      "poolSize": 90,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C9a",
+      "name": "Cộng 3 chữ số với 2 chữ số, nhớ hai hàng",
+      "poolSize": 21870,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C10.1",
+      "name": "Cộng hai số 3 chữ số, không nhớ",
+      "poolSize": 54500,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D4a",
+      "name": "Chia 3 chữ số cho 1 chữ số, thương 31–79",
+      "poolSize": 370,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X5a",
+      "name": "Ngoặc, nhân, rồi cộng/trừ thêm",
+      "poolSize": 677499,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D5.1",
+      "name": "Chia 3 chữ số cho 3–5",
+      "poolSize": 484,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S6.1",
+      "name": "Căn 169 đến 361 (13–19)",
+      "poolSize": 7,
+      "N": 8,
+      "poolEstimate": 7
+    },
+    {
+      "nacId": "C_TBC.4",
+      "name": "Trung bình bốn số",
+      "poolSize": 34001,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P2.3",
+      "name": "75% (ba phần tư)",
+      "poolSize": 98,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P3.1",
+      "name": "Phân số phần năm của một số",
+      "poolSize": 156,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P3.2",
+      "name": "Phân số 2/3, 3/4 của một số",
+      "poolSize": 135,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M7.2",
+      "name": "Nhân hai số 12–19",
+      "poolSize": 26,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M9.1",
+      "name": "Nhân 3 chữ số với 2–5",
+      "poolSize": 3600,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M8",
+      "name": "Nhân hai số gần 100",
+      "poolSize": 45,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M5.2",
+      "name": "Nhân 25 bằng chia 4",
+      "poolSize": 22,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C10.2",
+      "name": "Cộng hai số 3 chữ số, có nhớ",
+      "poolSize": 105900,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C11.1",
+      "name": "Trừ hai số 3 chữ số, không mượn",
+      "poolSize": 108900,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P5.1",
+      "name": "Phần trăm chẵn chục",
+      "poolSize": 294,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D5.2",
+      "name": "Chia 3 chữ số cho 6–9",
+      "poolSize": 147,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S6.2",
+      "name": "Căn 400 đến 625 (20–25)",
+      "poolSize": 6,
+      "N": 8,
+      "poolEstimate": 6
+    },
+    {
+      "nacId": "C11.2",
+      "name": "Trừ hai số 3 chữ số, có mượn",
+      "poolSize": 142200,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X6",
+      "name": "Ba phép tính",
+      "poolSize": 3569,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M9.2",
+      "name": "Nhân 3 chữ số với 6–9",
+      "poolSize": 3600,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S5.1",
+      "name": "Lập phương 3–6",
+      "poolSize": 4,
+      "N": 8,
+      "poolEstimate": 4
+    },
+    {
+      "nacId": "M10.1",
+      "name": "Nhân hai số 2 chữ số nhỏ (23–49)",
+      "poolSize": 325,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S5.2",
+      "name": "Lập phương 7–10",
+      "poolSize": 4,
+      "N": 8,
+      "poolEstimate": 4
+    },
+    {
+      "nacId": "S7.1",
+      "name": "Bình phương 26–39",
+      "poolSize": 14,
+      "N": 14,
+      "poolEstimate": 14
+    },
+    {
+      "nacId": "X8.1",
+      "name": "Bình phương trừ căn",
+      "poolSize": 108,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C12.1",
+      "name": "Cộng 4 chữ số với 3 chữ số",
+      "poolSize": 7200000,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X7",
+      "name": "Nhân hai số cách đều một mốc",
+      "poolSize": 72,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C12.2",
+      "name": "Chuỗi ba số cộng rồi trừ",
+      "poolSize": 243202650,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P5.2",
+      "name": "Phần trăm lẻ 5",
+      "poolSize": 100,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P6.1",
+      "name": "Tăng phần trăm",
+      "poolSize": 161,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P6.2",
+      "name": "Giảm phần trăm",
+      "poolSize": 161,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C13",
+      "name": "Cộng hai số 4 chữ số, có nhớ",
+      "poolSize": 7192000,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M10.2",
+      "name": "Nhân hai số 2 chữ số bất kỳ",
+      "poolSize": 3096,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D6.1",
+      "name": "Chia 3 chữ số cho 11–19",
+      "poolSize": 523,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D6.2",
+      "name": "Chia 3 chữ số cho 20–29",
+      "poolSize": 308,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S7.2",
+      "name": "Bình phương 40–50",
+      "poolSize": 11,
+      "N": 11,
+      "poolEstimate": 11
+    },
+    {
+      "nacId": "S8.1",
+      "name": "Căn kết quả 26–39",
+      "poolSize": 14,
+      "N": 14,
+      "poolEstimate": 14
+    },
+    {
+      "nacId": "S8.2",
+      "name": "Căn kết quả 40–50",
+      "poolSize": 11,
+      "N": 11,
+      "poolEstimate": 11
+    },
+    {
+      "nacId": "X8.2",
+      "name": "Căn cộng bình phương rồi trừ",
+      "poolSize": 8520,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "C14",
+      "name": "Trừ hai số 4 chữ số, có mượn",
+      "poolSize": 18204750,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M11",
+      "name": "Nhân hai số 2 chữ số lớn",
+      "poolSize": 666,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "P7",
+      "name": "Tìm số gốc",
+      "poolSize": 538,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "D7",
+      "name": "Chia 4 chữ số cho 2 chữ số",
+      "poolSize": 19420,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S9.1",
+      "name": "Bình phương 51–99",
+      "poolSize": 49,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "S9.2",
+      "name": "Căn số chính phương 4 chữ số",
+      "poolSize": 68,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "X9",
+      "name": "Căn trong ngoặc rồi nhân",
+      "poolSize": 2079,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M12.1",
+      "name": "Nhân 3 chữ số với 12–25",
+      "poolSize": 12600,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "T1.1",
+      "name": "Nhân 25 cộng căn lớn",
+      "poolSize": 462,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "M12.2",
+      "name": "Nhân 3 chữ số với 26–49",
+      "poolSize": 21600,
+      "N": 20,
+      "poolEstimate": null
+    },
+    {
+      "nacId": "T1.2",
+      "name": "Bình phương lớn trừ một tích",
+      "poolSize": 2280,
+      "N": 20,
+      "poolEstimate": null
+    }
+  ]
+}

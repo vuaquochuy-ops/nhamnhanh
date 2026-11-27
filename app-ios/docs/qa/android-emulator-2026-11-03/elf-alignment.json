@@ -1,0 +1,715 @@
+{
+  "method": "ELF PT_LOAD p_align from every .so in APK",
+  "count": 64,
+  "passed": true,
+  "libraries": [
+    {
+      "file": "lib/arm64-v8a/libappmodules.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libc++_shared.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libexpo-modules-core.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libfbjni.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libgifimage.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libhermestooling.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libhermesvm.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libimagepipeline.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libjsi.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libnative-filters.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libnative-imagetranscoder.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libreact_codegen_rnsvg.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libreact_codegen_safeareacontext.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libreactnative.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libstatic-webp.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/arm64-v8a/libzstd-kmp.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libappmodules.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libc++_shared.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libexpo-modules-core.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libfbjni.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libgifimage.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libhermestooling.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libhermesvm.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libimagepipeline.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libjsi.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libnative-filters.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libnative-imagetranscoder.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libreact_codegen_rnsvg.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libreact_codegen_safeareacontext.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libreactnative.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libstatic-webp.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/armeabi-v7a/libzstd-kmp.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libappmodules.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libc++_shared.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libexpo-modules-core.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libfbjni.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libgifimage.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libhermestooling.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libhermesvm.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libimagepipeline.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libjsi.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libnative-filters.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libnative-imagetranscoder.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libreact_codegen_rnsvg.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libreact_codegen_safeareacontext.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libreactnative.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        4096,
+        4096,
+        4096
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libstatic-webp.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86/libzstd-kmp.so",
+      "elfClass": 32,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": false,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libappmodules.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libc++_shared.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libexpo-modules-core.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libfbjni.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libgifimage.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libhermestooling.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libhermesvm.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libimagepipeline.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libjsi.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libnative-filters.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libnative-imagetranscoder.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libreact_codegen_rnsvg.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libreact_codegen_safeareacontext.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libreactnative.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libstatic-webp.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    },
+    {
+      "file": "lib/x86_64/libzstd-kmp.so",
+      "elfClass": 64,
+      "loadSegmentAlignment": [
+        16384,
+        16384,
+        16384
+      ],
+      "requires16KB": true,
+      "pass": true
+    }
+  ]
+}

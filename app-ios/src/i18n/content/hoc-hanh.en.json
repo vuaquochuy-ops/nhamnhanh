@@ -1,0 +1,1032 @@
+{
+ "_about": "Học Hành content in English, keyed by stable data ids (nac id, level number, title/stage ids, grade number). Vietnamese stays in server/hocHanh/config.json. Add a language: copy this file to <locale>.json, translate the values, register it in src/i18n/content/index.ts.",
+ "title": {
+  "thanh_thao": "Skilled",
+  "toc_do": "Speed",
+  "kiem_tra_giua_ky": "Midterm test",
+  "kiem_tra_cuoi_ky": "Final test",
+  "thi_chuyen_cap": "Entrance exam",
+  "thi_tot_nghiep": "Graduation exam",
+  "bao_ve": "Defense"
+ },
+ "stage": {
+  "tieu_hoc": "Primary school",
+  "thcs": "Middle school",
+  "thpt": "High school",
+  "dai_hoc": "University",
+  "sau_dai_hoc": "Postgraduate",
+  "hoc_ham": "Academic titles",
+  "thien_tai": "Genius"
+ },
+ "stageShort": {
+  "sau_dai_hoc": "Postgrad",
+  "hoc_ham": "Titles",
+  "tieu_hoc": "Primary",
+  "thcs": "Middle",
+  "thpt": "High"
+ },
+ "grade": {
+  "1": "Grade 1",
+  "2": "Grade 2",
+  "3": "Grade 3",
+  "4": "Grade 4",
+  "5": "Grade 5",
+  "6": "Grade 6",
+  "7": "Grade 7",
+  "8": "Grade 8",
+  "9": "Grade 9",
+  "10": "Grade 10",
+  "11": "Grade 11",
+  "12": "Grade 12",
+  "13": "University year 1",
+  "14": "University year 2",
+  "15": "University year 3",
+  "16": "University year 4",
+  "17": "Master's year 1",
+  "18": "Master's year 2",
+  "19": "PhD year 1",
+  "20": "PhD year 2",
+  "21": "PhD year 3",
+  "22": "Doctor",
+  "23": "Associate professor",
+  "24": "Professor",
+  "25": "Genius"
+ },
+ "nac": {
+  "C1.1": {
+   "name": "Add 1-digit numbers, sum up to 10"
+  },
+  "M1.1": {
+   "name": "Times tables 2 and 3"
+  },
+  "A_BU.1": {
+   "name": "Make 10",
+   "example": "10 − 7 or 3 + ? = 10"
+  },
+  "A_TRON.1": {
+   "name": "Add two multiples of ten"
+  },
+  "C1.2": {
+   "name": "Add 1-digit numbers past 10"
+  },
+  "M1.2": {
+   "name": "Times tables 4 and 5"
+  },
+  "D1": {
+   "name": "Division, tables 2–5"
+  },
+  "A_TRON.2": {
+   "name": "Subtract two multiples of ten"
+  },
+  "A_10.1": {
+   "name": "Multiply by 10, 100, 1000"
+  },
+  "A_BU.2": {
+   "name": "Make 100 from a multiple of ten"
+  },
+  "A_DOI.1": {
+   "name": "Double a 2-digit number, no carry"
+  },
+  "A_TRON.3": {
+   "name": "Add, subtract multiples of 100",
+   "example": "300 + 500 or 800 − 300"
+  },
+  "A_10.2": {
+   "name": "Divide by 10, 100, 1000"
+  },
+  "M2.1": {
+   "name": "Times tables 6 and 7"
+  },
+  "X1": {
+   "name": "Find the missing number (1 digit)"
+  },
+  "C2": {
+   "name": "Add 2-digit and 1-digit, no carry"
+  },
+  "M3": {
+   "name": "Multiply 2-digit by 1-digit, no carry"
+  },
+  "A_SUM.1": {
+   "name": "Add three 1-digit numbers"
+  },
+  "M2.2": {
+   "name": "Times tables 8 and 9"
+  },
+  "D2.1": {
+   "name": "Division, tables 6 and 7"
+  },
+  "S1.1": {
+   "name": "Squares 3–8"
+  },
+  "D2.2": {
+   "name": "Division, tables 8 and 9"
+  },
+  "P1.1": {
+   "name": "10% of a round number",
+   "example": "10% of 80"
+  },
+  "B_DV.1": {
+   "name": "Convert km–m, kg–g, m–cm",
+   "example": "3 km 250 m",
+   "promptLabel": "Convert to meters"
+  },
+  "C3": {
+   "name": "Add 2-digit and 1-digit, with carry"
+  },
+  "A_DOI.2": {
+   "name": "Double a 2-digit number, with carry"
+  },
+  "A_DOI.3": {
+   "name": "Halve a 2-digit number"
+  },
+  "S1.2": {
+   "name": "Squares 9–12"
+  },
+  "S2": {
+   "name": "Square roots up to √144"
+  },
+  "A_SUM.2": {
+   "name": "Add four numbers, pair up tens"
+  },
+  "C4.1": {
+   "name": "Subtract 1-digit from a multiple of ten"
+  },
+  "A_BU.3": {
+   "name": "Make 100 from any number"
+  },
+  "C5a": {
+   "name": "Subtract two 2-digit numbers, no borrow"
+  },
+  "B_TG.1": {
+   "name": "Time gap within the same hour",
+   "promptLabel": "How many minutes from 8:15 to 8:50?"
+  },
+  "C5": {
+   "name": "Add two 2-digit numbers, no carry"
+  },
+  "C_TBC.1": {
+   "name": "Average of two numbers",
+   "example": "12 and 18",
+   "promptLabel": "Average"
+  },
+  "C_TBC.2": {
+   "name": "Average of three evenly spaced numbers",
+   "promptLabel": "Average"
+  },
+  "C5b": {
+   "name": "Add small 2-digit numbers, with carry"
+  },
+  "A_TRON.4": {
+   "name": "Add, subtract hundreds and tens",
+   "example": "700 − 250 or 350 + 470"
+  },
+  "A_SQ5.1": {
+   "name": "Squares of 15, 25, 35, 45"
+  },
+  "P1.2": {
+   "name": "50% (half)",
+   "example": "50% of 46"
+  },
+  "A_10.3": {
+   "name": "Multiply by a multiple of ten"
+  },
+  "B_DV.2": {
+   "name": "Convert hours to minutes",
+   "example": "2 h 15 min",
+   "promptLabel": "Convert to minutes"
+  },
+  "B_DV.3": {
+   "name": "Convert minutes to hours",
+   "example": "180 min",
+   "promptLabel": "Convert to hours"
+  },
+  "M4.1": {
+   "name": "Multiply by 11, no carry"
+  },
+  "C6.1": {
+   "name": "Add two 2-digit numbers with carry, sum under 100"
+  },
+  "C4.2": {
+   "name": "Subtract 1-digit from 2-digit, with borrow"
+  },
+  "C7.1": {
+   "name": "Subtract a 2-digit number from a multiple of ten"
+  },
+  "A_BU.4": {
+   "name": "Make 1000",
+   "example": "1000 − 370 or 1000 − 465"
+  },
+  "A_DOI.4": {
+   "name": "Double, halve a 3-digit number",
+   "example": "2 × 246 or 346 ÷ 2"
+  },
+  "X2.1": {
+   "name": "Multiply first, then add"
+  },
+  "C7.2": {
+   "name": "Subtract two 2-digit numbers, with borrow"
+  },
+  "M4a": {
+   "name": "Multiply small number by 3 or 4, with carry"
+  },
+  "D3": {
+   "name": "Find the remainder",
+   "example": "Remainder of 47 ÷ 6"
+  },
+  "C_DU.1": {
+   "name": "Remainder when dividing by 9 (add the digits)",
+   "example": "Remainder of 472 ÷ 9"
+  },
+  "C_DU.2": {
+   "name": "Remainder when dividing by 3",
+   "example": "Remainder of 583 ÷ 3"
+  },
+  "A_SQ5.2": {
+   "name": "Squares of 55 to 95"
+  },
+  "B_DV.4": {
+   "name": "Convert decimal to smaller unit",
+   "example": "3,5 km",
+   "promptLabel": "Convert to meters"
+  },
+  "B_TG.2": {
+   "name": "Time gap across the hour",
+   "promptLabel": "How many minutes from 8:40 to 9:15?"
+  },
+  "X2.2": {
+   "name": "Multiply first, then subtract"
+  },
+  "D4.1": {
+   "name": "Divide to a 2-digit answer, by 3 or 4"
+  },
+  "C6.2": {
+   "name": "Add two 2-digit numbers with carry, sum 100 or more"
+  },
+  "C8.1": {
+   "name": "Add a round hundred and a 2-digit number"
+  },
+  "M6.1": {
+   "name": "Multiply 2-digit by 2–5, with carry"
+  },
+  "X3": {
+   "name": "Find the missing addend (2 digits)"
+  },
+  "C_DU.3": {
+   "name": "Remainder of a 4-digit number divided by 9",
+   "example": "Remainder of 4782 ÷ 9"
+  },
+  "C8.2": {
+   "name": "Add 3-digit and 2-digit, no carry"
+  },
+  "M4.2": {
+   "name": "Multiply by 11, with carry"
+  },
+  "A_SUM.3": {
+   "name": "Add three 2-digit numbers"
+  },
+  "P4.1": {
+   "name": "5% (half of 10%)",
+   "example": "5% of 60"
+  },
+  "P2.1": {
+   "name": "25% (a quarter)",
+   "example": "25% of 48"
+  },
+  "X5.1": {
+   "name": "Add in brackets, then multiply"
+  },
+  "C_TBC.3": {
+   "name": "Average of any three numbers",
+   "promptLabel": "Average"
+  },
+  "D4.2": {
+   "name": "Divide to a 2-digit answer, by 6–9"
+  },
+  "X4": {
+   "name": "Find the missing factor"
+  },
+  "C_TIMX.1": {
+   "name": "Find the dividend"
+  },
+  "B_TG.3": {
+   "name": "Time gap across several hours",
+   "promptLabel": "How many minutes from 8:40 to 10:15?"
+  },
+  "C_TIMX.2": {
+   "name": "Find x in two steps, with add"
+  },
+  "M6.2": {
+   "name": "Multiply 2-digit by 6–9, with carry"
+  },
+  "S4.1": {
+   "name": "Squares 13–19"
+  },
+  "M7.1": {
+   "name": "Multiply two numbers 12–15"
+  },
+  "M5.1": {
+   "name": "Multiply by 5 using halving"
+  },
+  "P2.2": {
+   "name": "20% (a fifth)",
+   "example": "20% of 35"
+  },
+  "X5.2": {
+   "name": "Subtract in brackets, then multiply"
+  },
+  "C8.3": {
+   "name": "Add 3-digit and 2-digit, with carry"
+  },
+  "C9.1": {
+   "name": "Subtract 2-digit from 3-digit, no borrow"
+  },
+  "P4.2": {
+   "name": "15% (10% + 5%)",
+   "example": "15% of 60"
+  },
+  "S4.2": {
+   "name": "Squares 20–25"
+  },
+  "S3": {
+   "name": "Powers of 2 (2⁷ to 2¹¹)"
+  },
+  "C_TIMX.3": {
+   "name": "Find x in two steps, with subtract"
+  },
+  "C9.2": {
+   "name": "Subtract 2-digit from 3-digit, with borrow"
+  },
+  "A_9.1": {
+   "name": "Multiply by 9 (= ×10 then subtract)"
+  },
+  "A_9.2": {
+   "name": "Multiply by 99 (= ×100 then subtract)"
+  },
+  "C9a": {
+   "name": "Add 3-digit and 2-digit, carry twice"
+  },
+  "C10.1": {
+   "name": "Add two 3-digit numbers, no carry"
+  },
+  "D4a": {
+   "name": "Divide 3-digit by 1-digit, answer 31–79"
+  },
+  "X5a": {
+   "name": "Brackets, multiply, then add/subtract"
+  },
+  "D5.1": {
+   "name": "Divide 3-digit by 3–5"
+  },
+  "S6.1": {
+   "name": "Roots of 169 to 361 (13–19)"
+  },
+  "C_TBC.4": {
+   "name": "Average of four numbers",
+   "promptLabel": "Average"
+  },
+  "P2.3": {
+   "name": "75% (three quarters)",
+   "example": "75% of 48"
+  },
+  "P3.1": {
+   "name": "Fifths of a number",
+   "example": "3/5 of 40"
+  },
+  "P3.2": {
+   "name": "Fractions 2/3, 3/4 of a number",
+   "example": "3/4 of 36"
+  },
+  "M7.2": {
+   "name": "Multiply two numbers 12–19"
+  },
+  "M9.1": {
+   "name": "Multiply 3-digit by 2–5"
+  },
+  "M8": {
+   "name": "Multiply two numbers near 100"
+  },
+  "M5.2": {
+   "name": "Multiply by 25 using divide by 4"
+  },
+  "C10.2": {
+   "name": "Add two 3-digit numbers, with carry"
+  },
+  "C11.1": {
+   "name": "Subtract two 3-digit numbers, no borrow"
+  },
+  "P5.1": {
+   "name": "Percent in round tens",
+   "example": "30% of 240"
+  },
+  "D5.2": {
+   "name": "Divide 3-digit by 6–9"
+  },
+  "S6.2": {
+   "name": "Roots of 400 to 625 (20–25)"
+  },
+  "C11.2": {
+   "name": "Subtract two 3-digit numbers, with borrow"
+  },
+  "X6": {
+   "name": "Three operations"
+  },
+  "M9.2": {
+   "name": "Multiply 3-digit by 6–9"
+  },
+  "S5.1": {
+   "name": "Cubes 3–6"
+  },
+  "M10.1": {
+   "name": "Multiply two small 2-digit numbers (23–49)"
+  },
+  "S5.2": {
+   "name": "Cubes 7–10"
+  },
+  "S7.1": {
+   "name": "Squares 26–39"
+  },
+  "X8.1": {
+   "name": "Square minus root"
+  },
+  "C12.1": {
+   "name": "Add 4-digit and 3-digit"
+  },
+  "X7": {
+   "name": "Multiply two numbers equally spaced around a mark"
+  },
+  "C12.2": {
+   "name": "Chain of three numbers, add then subtract"
+  },
+  "P5.2": {
+   "name": "Percent ending in 5",
+   "example": "35% of 240"
+  },
+  "P6.1": {
+   "name": "Percent increase",
+   "example": "150 increased by 20%"
+  },
+  "P6.2": {
+   "name": "Percent decrease",
+   "example": "150 decreased by 20%"
+  },
+  "C13": {
+   "name": "Add two 4-digit numbers, with carry"
+  },
+  "M10.2": {
+   "name": "Multiply any two 2-digit numbers"
+  },
+  "D6.1": {
+   "name": "Divide 3-digit by 11–19"
+  },
+  "D6.2": {
+   "name": "Divide 3-digit by 20–29"
+  },
+  "S7.2": {
+   "name": "Squares 40–50"
+  },
+  "S8.1": {
+   "name": "Root of results 26–39"
+  },
+  "S8.2": {
+   "name": "Root of results 40–50"
+  },
+  "X8.2": {
+   "name": "Root plus square, then subtract"
+  },
+  "C14": {
+   "name": "Subtract two 4-digit numbers, with borrow"
+  },
+  "M11": {
+   "name": "Multiply two large 2-digit numbers"
+  },
+  "P7": {
+   "name": "Find the original number",
+   "example": "30% of what number is 45?"
+  },
+  "D7": {
+   "name": "Divide 4-digit by 2-digit"
+  },
+  "S9.1": {
+   "name": "Squares 51–99"
+  },
+  "S9.2": {
+   "name": "Root of a 4-digit perfect square"
+  },
+  "X9": {
+   "name": "Root in brackets, then multiply"
+  },
+  "M12.1": {
+   "name": "Multiply 3-digit by 12–25"
+  },
+  "T1.1": {
+   "name": "Multiply by 25 plus a big root"
+  },
+  "M12.2": {
+   "name": "Multiply 3-digit by 26–49"
+  },
+  "T1.2": {
+   "name": "Big square minus a product"
+  }
+ },
+ "level": {
+  "7": {
+   "name": "Midterm test · Grade 1 (3 skills)"
+  },
+  "14": {
+   "name": "Final test · Grade 1 (6 skills)"
+  },
+  "21": {
+   "name": "Midterm test · Grade 2 (3 skills)"
+  },
+  "28": {
+   "name": "Final test · Grade 2 (6 skills)"
+  },
+  "35": {
+   "name": "Midterm test · Grade 3 (3 skills)"
+  },
+  "42": {
+   "name": "Final test · Grade 3 (6 skills)"
+  },
+  "49": {
+   "name": "Midterm test · Grade 4 (3 skills)"
+  },
+  "56": {
+   "name": "Final test · Grade 4 (6 skills)"
+  },
+  "63": {
+   "name": "Midterm test · Grade 5 (3 skills)"
+  },
+  "70": {
+   "name": "Final test · Grade 5 (6 skills)"
+  },
+  "71": {
+   "name": "Middle school entrance exam (11 topics)"
+  },
+  "78": {
+   "name": "Midterm test · Grade 6 (3 skills)"
+  },
+  "85": {
+   "name": "Final test · Grade 6 (6 skills)"
+  },
+  "92": {
+   "name": "Midterm test · Grade 7 (3 skills)"
+  },
+  "99": {
+   "name": "Final test · Grade 7 (6 skills)"
+  },
+  "106": {
+   "name": "Midterm test · Grade 8 (3 skills)"
+  },
+  "113": {
+   "name": "Final test · Grade 8 (6 skills)"
+  },
+  "120": {
+   "name": "Midterm test · Grade 9 (3 skills)"
+  },
+  "127": {
+   "name": "Final test · Grade 9 (6 skills)"
+  },
+  "128": {
+   "name": "High school entrance exam (12 topics)"
+  },
+  "135": {
+   "name": "Midterm test · Grade 10 (3 skills)"
+  },
+  "142": {
+   "name": "Final test · Grade 10 (6 skills)"
+  },
+  "149": {
+   "name": "Midterm test · Grade 11 (3 skills)"
+  },
+  "156": {
+   "name": "Final test · Grade 11 (6 skills)"
+  },
+  "163": {
+   "name": "Midterm test · Grade 12 (3 skills)"
+  },
+  "170": {
+   "name": "Final test · Grade 12 (6 skills)"
+  },
+  "171": {
+   "name": "High school graduation exam (8 topics)"
+  },
+  "178": {
+   "name": "Midterm test · University year 1 (3 skills)"
+  },
+  "185": {
+   "name": "Final test · University year 1 (6 skills)"
+  },
+  "192": {
+   "name": "Midterm test · University year 2 (3 skills)"
+  },
+  "199": {
+   "name": "Final test · University year 2 (6 skills)"
+  },
+  "206": {
+   "name": "Midterm test · University year 3 (3 skills)"
+  },
+  "213": {
+   "name": "Final test · University year 3 (6 skills)"
+  },
+  "220": {
+   "name": "Midterm test · University year 4 (3 skills)"
+  },
+  "227": {
+   "name": "Final test · University year 4 (6 skills)"
+  },
+  "228": {
+   "name": "University graduation exam (14 topics)"
+  },
+  "235": {
+   "name": "Midterm test · Master's year 1 (3 skills)"
+  },
+  "242": {
+   "name": "Final test · Master's year 1 (6 skills)"
+  },
+  "249": {
+   "name": "Midterm test · Master's year 2 (3 skills)"
+  },
+  "256": {
+   "name": "Final test · Master's year 2 (6 skills)"
+  },
+  "257": {
+   "name": "Master's thesis defense (8 topics)"
+  },
+  "264": {
+   "name": "Midterm test · PhD year 1 (3 skills)"
+  },
+  "271": {
+   "name": "Final test · PhD year 1 (6 skills)"
+  },
+  "278": {
+   "name": "Midterm test · PhD year 2 (3 skills)"
+  },
+  "285": {
+   "name": "Final test · PhD year 2 (6 skills)"
+  },
+  "292": {
+   "name": "Midterm test · PhD year 3 (3 skills)"
+  },
+  "297": {
+   "name": "Final test · PhD year 3 (5 skills)"
+  },
+  "304": {
+   "name": "Midterm test · Doctor (3 skills)"
+  },
+  "309": {
+   "name": "Final test · Doctor (5 skills)"
+  },
+  "310": {
+   "name": "Doctoral dissertation defense (13 topics)"
+  },
+  "317": {
+   "name": "Midterm test · Associate professor (3 skills)"
+  },
+  "322": {
+   "name": "Final test · Associate professor (5 skills)"
+  },
+  "329": {
+   "name": "Midterm test · Professor (3 skills)"
+  },
+  "334": {
+   "name": "Final test · Professor (5 skills)"
+  },
+  "341": {
+   "name": "Midterm test · Genius (3 skills)"
+  },
+  "346": {
+   "name": "Final test · Genius (5 skills)"
+  }
+ },
+ "howto": {
+  "Làm đầy một chục trước. Trong 7, lấy 2 để 8 thành 10; còn 5 thì cộng tiếp.": "Make a ten first. Take 2 from 7 to turn 8 into 10; then add the remaining 5.",
+  "8 + 7: cộng hai lượng. Nếu qua 10, lấy 2 trong 7 để làm đầy 10 trước.": "8 + 7: add the two amounts. If you pass 10, take 2 from 7 to make 10 first.",
+  "4 × 7 là 4 nhóm, mỗi nhóm 7. Có thể lấy một nhóm quen thuộc trước rồi thêm các nhóm còn lại.": "4 × 7 is 4 groups of 7. Start with a group you know, then add the remaining groups.",
+  "4 × 6: có 4 phần, mỗi phần 6. Có thể dùng mốc bảng nhân bạn nhớ.": "4 × 6: there are 4 parts, each 6. Use a times-table fact you remember.",
+  "Hai số cộng lại bằng 10 là một cặp: 1–9, 2–8, 3–7, 4–6, 5–5.": "Two numbers that add up to 10 are a pair: 1–9, 2–8, 3–7, 4–6, 5–5.",
+  "7 đi cặp với số nào để thành 10?": "Which number pairs with 7 to make 10?",
+  "Lấy 10 trừ 7 cũng là tìm cặp của 7.": "10 minus 7 is also finding the pair of 7.",
+  "Bỏ số 0 đi, cộng số chục, rồi gắn số 0 lại.": "Drop the 0, add the tens, then put the 0 back.",
+  "Cộng số chục": "Add the tens",
+  "40 là 4 chục, 30 là 3 chục.": "40 is 4 tens, 30 is 3 tens.",
+  "Gắn lại số 0": "Put the 0 back",
+  "Có bao nhiêu chục thì nhân 10.": "However many tens there are, multiply by 10.",
+  "Tìm trong bảng 4: có bao nhiêu nhóm 4 ghép thành 28? Nhớ phép nhân ngược rồi lấy số nhóm.": "Look in the 4 times table: how many groups of 4 make 28? Recall the reverse multiplication, then take the number of groups.",
+  "28 ÷ 4: tìm một số nhân với 4 để được 28.": "28 ÷ 4: find a number that times 4 gives 28.",
+  "Bỏ số 0 đi, trừ số chục, rồi gắn số 0 lại.": "Drop the 0, subtract the tens, then put the 0 back.",
+  "Trừ số chục": "Subtract the tens",
+  "90 là 9 chục, 40 là 4 chục.": "90 is 9 tens, 40 is 4 tens.",
+  "Nhân 10, 100, 1000 là viết thêm 1, 2, 3 số 0 vào sau.": "Multiplying by 10, 100, 1000 means adding 1, 2, 3 zeros at the end.",
+  "Nhân 10: thêm một số 0": "Times 10: add one 0",
+  "Nhân 10 là thêm một số 0.": "Times 10 means adding one 0.",
+  "Nhân 10 lần nữa: thêm số 0 thứ hai": "Times 10 again: add a second 0",
+  "× 100 = × 10 hai lần.": "× 100 = × 10 twice.",
+  "Nghĩ theo chục: 100 là 10 chục.": "Think in tens: 100 is 10 tens.",
+  "3 chục đi cặp với mấy chục để thành 10 chục?": "3 tens pairs with how many tens to make 10 tens?",
+  "Cặp bù 10 của 3.": "The pair of 3 that makes 10.",
+  "7 chục là 70.": "7 tens is 70.",
+  "Nhân đôi phần chục và phần đơn vị riêng, rồi cộng lại.": "Double the tens part and the ones part separately, then add them up.",
+  "Nhân đôi phần chục": "Double the tens part",
+  "34 gồm 30 và 4.": "34 is made of 30 and 4.",
+  "Nhân đôi phần đơn vị": "Double the ones part",
+  "Cộng hai phần": "Add the two parts",
+  "Gộp đủ hai phần vừa tính.": "Combine the two parts you just worked out.",
+  "Bỏ hai số 0 đi, tính số trăm, rồi gắn lại.": "Drop the two 0s, work out the hundreds, then put them back.",
+  "Trừ số trăm": "Subtract the hundreds",
+  "800 là 8 trăm, 300 là 3 trăm.": "800 is 8 hundreds, 300 is 3 hundreds.",
+  "Gắn lại hai số 0": "Put the two 0s back",
+  "Có bao nhiêu trăm thì nhân 100.": "However many hundreds there are, multiply by 100.",
+  "Chia 10, 100, 1000 là bỏ bớt 1, 2, 3 số 0 ở cuối.": "Dividing by 10, 100, 1000 means removing 1, 2, 3 zeros from the end.",
+  "Chia 10: bỏ một số 0": "Divide by 10: remove one 0",
+  "Chia 10 là bỏ một số 0 ở cuối.": "Dividing by 10 means removing one 0 from the end.",
+  "Chia 10 lần nữa: bỏ số 0 thứ hai": "Divide by 10 again: remove the second 0",
+  "÷ 100 = ÷ 10 hai lần.": "÷ 100 = ÷ 10 twice.",
+  "7 × 8 là 7 nhóm, mỗi nhóm 8. Có thể lấy một nhóm quen thuộc trước rồi thêm các nhóm còn lại.": "7 × 8 is 7 groups of 8. Start with a group you know, then add the remaining groups.",
+  "3 × 8: có 3 phần, mỗi phần 8. Có thể dùng mốc bảng nhân bạn nhớ.": "3 × 8: there are 3 parts, each 8. Use a times-table fact you remember.",
+  "Toàn bộ 14 gồm phần đã biết 6 và phần ẩn. Bỏ phần đã biết để tìm phần còn lại.": "The whole 14 is made of the known part 6 and the hidden part. Take away the known part to find the rest.",
+  "Giữ nguyên 3 chục. Chỉ cộng 5 vào 2 đơn vị rồi ghép lại.": "Keep the 3 tens as they are. Just add 5 to the 2 ones, then put them together.",
+  "Tách 23 thành 20 và 3. Nhân từng phần với 3, rồi cộng các tích.": "Split 23 into 20 and 3. Multiply each part by 3, then add the products.",
+  "Nhân phần 20": "Multiply the 20 part",
+  "Nhân phần 3": "Multiply the 3 part",
+  "Tìm hai số cộng ra 10, cộng trước.": "Find two numbers that add up to 10 and add them first.",
+  "Cộng cặp ra 10 trước": "Add the pair that makes 10 first",
+  "7 và 3 là cặp bù 10.": "7 and 3 are a pair that makes 10.",
+  "Cộng số còn lại": "Add the remaining number",
+  "Cộng vào số tròn chục rất nhanh.": "Adding to a round ten is very quick.",
+  "Tìm trong bảng 8: có bao nhiêu nhóm 8 ghép thành 56? Nhớ phép nhân ngược rồi lấy số nhóm.": "Look in the 8 times table: how many groups of 8 make 56? Recall the reverse multiplication, then take the number of groups.",
+  "56 ÷ 8: tìm một số nhân với 8 để được 56.": "56 ÷ 8: find a number that times 8 gives 56.",
+  "7² là 7 × 7, nghĩa là hình vuông có 7 hàng và 7 cột. Không phải 7 × 2.": "7² is 7 × 7, a square with 7 rows and 7 columns. It is not 7 × 2.",
+  "7² = 7 × 7. Bình phương là số ấy nhân với chính nó.": "7² = 7 × 7. Squaring means multiplying a number by itself.",
+  "Chia thành 10 phần bằng nhau, lấy 1 phần.": "Split into 10 equal parts, take 1 part.",
+  "10% là một trong mười phần bằng nhau: chia số ban đầu cho 10.": "10% is one of ten equal parts: divide the original number by 10.",
+  "Đổi phần lớn sang đơn vị nhỏ, rồi cộng phần lẻ. 1 km = 1000 m, 1 kg = 1000 g, 1 m = 100 cm.": "Change the bigger unit to the smaller unit, then add the leftover part. 1 km = 1000 m, 1 kg = 1000 g, 1 m = 100 cm.",
+  "Đổi ra mét": "Change to meters",
+  "Đổi 3 km ra mét": "Change 3 km to meters",
+  "Cộng phần mét lẻ": "Add the leftover meters",
+  "Gộp đủ hai phần.": "Combine the two parts.",
+  "Lấy 4 trong 7 để đến 20, rồi cộng 3 còn lại.": "Take 4 from 7 to reach 20, then add the remaining 3.",
+  "Chục tiếp theo của 16 là 20.": "The next ten after 16 is 20.",
+  "68 gồm 60 và 8.": "68 is made of 60 and 8.",
+  "Chia đôi phần chục và phần đơn vị riêng, rồi cộng lại.": "Halve the tens part and the ones part separately, then add them up.",
+  "Chia đôi phần chục": "Halve the tens part",
+  "74 gồm 70 và 4.": "74 is made of 70 and 4.",
+  "Chia đôi phần đơn vị": "Halve the ones part",
+  "Cộng hai nửa": "Add the two halves",
+  "Tìm cạnh của hình vuông có 64 ô. Dùng mốc bình phương để khoanh vùng, lọc ứng viên theo đuôi, rồi tính bình phương để chọn. Khi đã quen sẽ nhớ cặp nhanh hơn.": "Find the side of a square with 64 cells. Use square landmarks to narrow the range, filter candidates by last digit, then square to pick. With practice you will remember the pair faster.",
+  "Tìm n giữa 1 và 10, sao cho n×n=64. Dùng các mốc bình phương để khoanh khoảng.": "Find n between 1 and 10 so that n×n=64. Use the square landmarks to narrow the range.",
+  "Ghép thành các cặp cộng ra 10.": "Group them into pairs that add up to 10.",
+  "Cặp thứ nhất ra 10": "First pair makes 10",
+  "Cặp thứ hai ra 10": "Second pair makes 10",
+  "8 và 2 là cặp bù 10.": "8 and 2 are a pair that makes 10.",
+  "Cộng hai cặp": "Add the two pairs",
+  "Lùi 2 để đến 30, rồi lùi thêm 5 còn lại của 7.": "Go back 2 to reach 30, then go back the other 5 of the 7.",
+  "Mốc chục dưới 32 là 30.": "The ten below 32 is 30.",
+  "Bù 100: hàng chục cộng lại ra 9, hàng đơn vị cộng lại ra 10.": "Complement to 100: the tens add up to 9, the ones add up to 10.",
+  "Hàng chục: 3 đi với mấy để ra 9?": "Tens: 3 goes with what to make 9?",
+  "Chỉ cần ra 9 vì hàng đơn vị sẽ góp thêm 1 chục.": "It only needs to make 9 because the ones will add one more ten.",
+  "Hàng đơn vị: 7 đi với mấy để ra 10?": "Ones: 7 goes with what to make 10?",
+  "Cặp bù 10 của 7.": "The pair of 7 that makes 10.",
+  "Ghép chục và đơn vị": "Put the tens and ones together",
+  "6 chục và 3 đơn vị.": "6 tens and 3 ones.",
+  "Tách 32 thành 30 và 2. Trừ lần lượt, luôn dùng kết quả vừa tìm được.": "Split 32 into 30 and 2. Subtract one at a time, always using the result you just found.",
+  "Bớt phần 10": "Subtract the 10 part",
+  "Tách 11 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 11 by place value, and keep the result you have to continue.",
+  "Bớt phần 1": "Subtract the 1 part",
+  "Cùng một giờ: lấy phút sau trừ phút trước.": "Same hour: subtract the earlier minutes from the later minutes.",
+  "Lấy phút sau trừ phút trước": "Subtract earlier minutes from later minutes",
+  "Cùng là 8 giờ nên chỉ trừ phút.": "It is 8 o'clock both times, so just subtract the minutes.",
+  "Tách 25 thành 20 và 5. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 25 into 20 and 5. Add one at a time, always using the result you just found.",
+  "Thêm phần 20": "Add the 20 part",
+  "Tách 24 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 24 by place value, and keep the result you have to continue.",
+  "Thêm phần 4": "Add the 4 part",
+  "Trung bình cộng: cộng hết lại rồi chia cho số các số.": "Average: add everything up, then divide by how many numbers there are.",
+  "Cộng hai số": "Add the two numbers",
+  "Gộp hết lại.": "Put everything together.",
+  "Có 2 số.": "There are 2 numbers.",
+  "Các số cách đều nhau thì trung bình là số ở giữa.": "When numbers are evenly spaced, the average is the middle number.",
+  "Cộng ba số": "Add the three numbers",
+  "Có 3 số. Kết quả đúng bằng số ở giữa.": "There are 3 numbers. The result is exactly the middle number.",
+  "Tách 18 thành 10 và 8. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 18 into 10 and 8. Add one at a time, always using the result you just found.",
+  "Thêm phần 10": "Add the 10 part",
+  "Tách 18 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 18 by place value, and keep the result you have to continue.",
+  "Thêm phần 8": "Add the 8 part",
+  "Đếm theo chục: bỏ số 0, cộng, rồi gắn số 0 lại.": "Count in tens: drop the 0, add, then put the 0 back.",
+  "350 là 35 chục, 470 là 47 chục.": "350 is 35 tens, 470 is 47 tens.",
+  "Số tận cùng 5: lấy chữ số đầu nhân số liền sau nó, rồi viết 25 vào sau.": "For numbers ending in 5: multiply the first digit by the next number up, then write 25 after it.",
+  "Chữ số đầu nhân số liền sau": "First digit times the next number up",
+  "Chữ số đầu là 3, số liền sau là 4.": "The first digit is 3, the next number up is 4.",
+  "Viết 25 vào sau": "Write 25 after it",
+  "Viết 25 vào sau = nhân 100 rồi cộng 25.": "Writing 25 after = multiply by 100 then add 25.",
+  "Chia thành 2 phần bằng nhau, lấy 1 phần.": "Split into 2 equal parts, take 1 part.",
+  "50% là một nửa: chia số ban đầu cho 2.": "50% is a half: divide the original number by 2.",
+  "Nhân số tròn chục: nhân phần không có số 0 trước, rồi thêm số 0.": "Multiplying a round ten: multiply the part without the 0 first, then add the 0.",
+  "Nhân với 3 trước": "Multiply by 3 first",
+  "30 là 3 chục.": "30 is 3 tens.",
+  "Thêm số 0": "Add the 0",
+  "Trả lại số 0 của 30.": "Give back the 0 of 30.",
+  "Đổi giờ ra phút rồi cộng phần phút lẻ. 1 giờ = 60 phút.": "Change hours to minutes, then add the leftover minutes. 1 hour = 60 minutes.",
+  "Đổi 2 giờ ra phút": "Change 2 hours to minutes",
+  "1 giờ = 60 phút.": "1 hour = 60 minutes.",
+  "Cộng phần phút lẻ": "Add the leftover minutes",
+  "Mỗi 60 phút là 1 giờ: đếm xem có mấy lần 60.": "Every 60 minutes is 1 hour: count how many 60s there are.",
+  "Mấy lần 60 phút thì được 180 phút?": "How many times 60 minutes make 180 minutes?",
+  "11 gồm 10 và 1: lấy 34 mười lần, rồi cộng thêm 34 một lần nữa.": "11 is made of 10 and 1: take 34 ten times, then add 34 one more time.",
+  "11 = 10 + 1. Lấy mười lần số ban đầu rồi thêm một lần nữa.": "11 = 10 + 1. Take the original number ten times, then add it one more time.",
+  "Lấy 10 lần số ban đầu": "Take the original number 10 times",
+  "Thêm một lần để đủ 11 lần": "Add one more time to make 11 times",
+  "Tách 57 thành 50 và 7. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 57 into 50 and 7. Add one at a time, always using the result you just found.",
+  "Thêm phần 40": "Add the 40 part",
+  "Tách 41 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 41 by place value, and keep the result you have to continue.",
+  "Thêm phần 1": "Add the 1 part",
+  "Tách 38 thành 30 và 8. Trừ lần lượt, luôn dùng kết quả vừa tìm được.": "Split 38 into 30 and 8. Subtract one at a time, always using the result you just found.",
+  "Bớt phần 60": "Subtract the 60 part",
+  "Tách 66 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 66 by place value, and keep the result you have to continue.",
+  "Bớt phần 6": "Subtract the 6 part",
+  "Bù 1000: hàng trăm và hàng chục ra 9, hàng đơn vị ra 10.": "Complement to 1000: hundreds and tens make 9, ones make 10.",
+  "Hàng trăm: 4 đi với mấy để ra 9?": "Hundreds: 4 goes with what to make 9?",
+  "Hai hàng đầu chỉ cần ra 9.": "The first two places only need to make 9.",
+  "Hàng chục: 6 đi với mấy để ra 9?": "Tens: 6 goes with what to make 9?",
+  "Hàng đơn vị: 5 đi với mấy để ra 10?": "Ones: 5 goes with what to make 10?",
+  "Hàng cuối ra 10.": "The last place makes 10.",
+  "Ghép lại": "Put it together",
+  "5 trăm, 3 chục, 5 đơn vị.": "5 hundreds, 3 tens, 5 ones.",
+  "Tách số thành phần trăm và phần còn lại, nhân đôi từng phần.": "Split the number into the hundreds part and the rest, then double each part.",
+  "Nhân đôi phần trăm": "Double the hundreds part",
+  "246 gồm 200 và 46.": "246 is made of 200 and 46.",
+  "Nhân đôi phần còn lại": "Double the rest",
+  "Nhân được ưu tiên trước cộng/trừ. Khoanh 3 × 4, thay phần đó bằng 12 rồi mới tính với số đứng trước.": "Multiplication comes before addition/subtraction. Circle 3 × 4, replace it with 12, then calculate with the number before it.",
+  "Tách 27 thành 20 và 7. Nhân từng phần với 3, rồi cộng các tích.": "Split 27 into 20 and 7. Multiply each part by 3, then add the products.",
+  "Nhân phần 7": "Multiply the 7 part",
+  "Lấy số nhóm 6 lớn nhất mà chưa vượt 47. Phần chưa đủ một nhóm nữa chính là số dư.": "Take the largest number of groups of 6 that does not go over 47. What is left over, less than one more group, is the remainder.",
+  "Tìm k sao cho 6×k ≤ 47 nhưng 6×(k+1) > 47.": "Find k so that 6×k ≤ 47 but 6×(k+1) > 47.",
+  "Cộng các chữ số; tổng chia 9 dư bao nhiêu thì số đó cũng dư bấy nhiêu.": "Add the digits; whatever remainder the sum leaves when divided by 9, the number leaves the same remainder.",
+  "Cộng các chữ số": "Add the digits",
+  "Số dư khi chia 9 không đổi.": "The remainder when dividing by 9 stays the same.",
+  "Tổng còn từ 9 trở lên thì bớt 9": "If the sum is 9 or more, subtract 9",
+  "13 bớt 9 còn 4, nhỏ hơn 9 là số dư.": "13 minus 9 leaves 4, which is less than 9, so it is the remainder.",
+  "Cộng các chữ số; tổng chia 3 dư bao nhiêu thì số đó cũng dư bấy nhiêu.": "Add the digits; the remainder of that sum divided by 3 is the remainder of the number too.",
+  "Số dư khi chia 3 không đổi.": "The remainder when dividing by 3 stays the same.",
+  "Bớt số chia hết cho 3 gần nhất (15)": "Subtract the nearest multiple of 3 (15)",
+  "16 bớt 15 còn 1.": "16 minus 15 leaves 1.",
+  "Chữ số đầu là 7, số liền sau là 8.": "The first digit is 7, and the next number is 8.",
+  "Đổi phần nguyên và phần sau dấu phẩy riêng rồi cộng. 0,5 km là một nửa của 1000 m.": "Convert the whole part and the part after the decimal comma separately, then add. 0,5 km is half of 1000 m.",
+  "Đổi phần nguyên 3 km": "Convert the whole part, 3 km",
+  "Đổi 0,5 km": "Convert 0,5 km",
+  "0,5 là một nửa.": "0,5 is a half.",
+  "Đi tới giờ tròn trước, rồi đi tiếp.": "Go to the round hour first, then continue.",
+  "Từ 8:40 tới 9:00 là mấy phút?": "How many minutes from 8:40 to 9:00?",
+  "Một giờ có 60 phút.": "One hour has 60 minutes.",
+  "Thêm 15 phút từ 9:00 tới 9:15": "Add 15 minutes from 9:00 to 9:15",
+  "Gộp hai đoạn.": "Combine the two parts.",
+  "Không cần đoán ngay 28. Tìm một số nhóm tròn dễ nhân mà chưa vượt 112; chia tiếp phần còn lại rồi cộng số nhóm.": "No need to guess 28 right away. Find an easy round number of groups that stays within 112; divide what is left, then add the groups.",
+  "Bội của 4 là kết quả 4 nhân một số tự nhiên.": "A multiple of 4 is 4 times a whole number.",
+  "Tách 47 thành 40 và 7. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 47 into 40 and 7. Add one at a time, always using the result you just found.",
+  "Thêm phần 30": "Add the 30 part",
+  "Tách 39 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 39 by place value, and keep the latest result to continue.",
+  "Thêm phần 9": "Add the 9 part",
+  "Tách 68 thành 60 và 8. Nhân từng phần với 7, rồi cộng các tích.": "Split 68 into 60 and 8. Multiply each part by 7, then add the products.",
+  "Nhân phần 60": "Multiply the 60 part",
+  "Nhân phần 8": "Multiply the 8 part",
+  "Toàn bộ 65 gồm phần đã biết 27 và phần ẩn. Bỏ phần đã biết để tìm phần còn lại.": "The whole 65 is the known part 27 plus a hidden part. Take away the known part to find the rest.",
+  "Bớt số chia hết cho 9 gần nhất (18)": "Subtract the nearest multiple of 9 (18)",
+  "21 bớt 18 còn 3.": "21 minus 18 leaves 3.",
+  "Tìm hai số cộng ra số tròn chục, cộng trước.": "Find two numbers that add up to a round ten, and add them first.",
+  "Cộng cặp ra số tròn chục": "Add the pair that makes a round ten",
+  "5 và 5 ghép thành 10.": "5 and 5 make 10.",
+  "Tìm 10% trước, lấy một nửa để được 5%.": "Find 10% first, then take half to get 5%.",
+  "5% là một nửa của 10%. Tìm 10% trước rồi chia đôi.": "5% is half of 10%. Find 10% first, then halve it.",
+  "Tìm 10%": "Find 10%",
+  "5% là nửa của 10%": "5% is half of 10%",
+  "25% là một phần tư. Chia đôi rồi chia đôi lần nữa.": "25% is a quarter. Halve, then halve again.",
+  "Có 3 số.": "There are 3 numbers.",
+  "Có 6 nhóm bằng nhau với tổng 84. Tìm mỗi nhóm bằng 84 ÷ 6; hoặc tìm số nhóm trong bảng 6.": "There are 6 equal groups with a sum of 84. Find each group with 84 ÷ 6, or look in the 6 times table.",
+  "Làm ngược: số bị chia = thương × số chia.": "Work backward: dividend = quotient × divisor.",
+  "Nhân ngược lại": "Multiply back",
+  "Chia 4 được 13 thì số ban đầu là 13 × 4.": "If dividing by 4 gives 13, the original number is 13 × 4.",
+  "Đi tới giờ tròn, rồi đi từng giờ, rồi đi tiếp.": "Go to the round hour, then hour by hour, then continue.",
+  "Thêm 1 giờ tới 10:00": "Add 1 hour to 10:00",
+  "Thêm 15 phút tới 10:15": "Add 15 minutes to 10:15",
+  "Gộp các đoạn.": "Combine the parts.",
+  "Làm ngược từ ngoài vào: bỏ phần cộng trước, rồi chia.": "Work backward from the outside in: remove the addition first, then divide.",
+  "Bỏ phần cộng 5": "Remove the added 5",
+  "3 × ? phải bằng 26 bớt 5.": "3 × ? must equal 26 minus 5.",
+  "Vẽ hình vuông cạnh 17. Tách mỗi cạnh thành 10+7; tổng diện tích gồm một ô lớn, hai dải bên cạnh và một ô vuông nhỏ. Không chỉ nhớ một công thức dài ký hiệu.": "Draw a square with side 17. Split each side into 10+7; the total area is one big block, two strips, and one small square. Don't just memorize a long formula.",
+  "Tách 18 thành 10 và 8. Nhân từng phần với 17, rồi cộng các tích.": "Split 18 into 10 and 8. Multiply each part by 17, then add the products.",
+  "Nhân phần 10": "Multiply the 10 part",
+  "Nhân phần 9": "Multiply the 9 part",
+  "Vì 5 là 10/2, chia 246 cho 2 trước rồi nhân 10.": "Since 5 is 10/2, divide 246 by 2 first, then multiply by 10.",
+  "5 = 10 ÷ 2. Chia đôi trước rồi nhân 10 sẽ cho cùng kết quả nhân 5.": "5 = 10 ÷ 2. Halving first and then multiplying by 10 gives the same result as multiplying by 5.",
+  "20% là 1/5. Có thể nhân 2 rồi chia 10 để đi qua phép tính quen thuộc.": "20% is 1/5. You can multiply by 2 and then divide by 10 to use a familiar calculation.",
+  "20% là hai phần mười. Nhân đôi rồi chia 10.": "20% is two tenths. Double it, then divide by 10.",
+  "Chia 10 để được 20%": "Divide by 10 to get 20%",
+  "Tách 57 thành 50 và 7. Trừ lần lượt, luôn dùng kết quả vừa tìm được.": "Split 57 into 50 and 7. Subtract one at a time, always using the result you just found.",
+  "Bớt phần 70": "Subtract the 70 part",
+  "Tách 78 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 78 by place value, and keep the latest result to continue.",
+  "Bớt phần 8": "Subtract the 8 part",
+  "Tìm 10%, chia đôi phần đó để có 5%, rồi cộng hai phần.": "Find 10%, halve it to get 5%, then add the two parts.",
+  "15% gồm 10% và 5%. Tìm hai phần ấy từ cùng số gốc rồi cộng lại.": "15% is 10% plus 5%. Find both parts from the same starting number, then add them.",
+  "Vẽ hình vuông cạnh 23. Tách mỗi cạnh thành 20+3; tổng diện tích gồm một ô lớn, hai dải bên cạnh và một ô vuông nhỏ. Không chỉ nhớ một công thức dài ký hiệu.": "Draw a square with side 23. Split each side into 20+3; the total area is one big block, two strips, and one small square. Don't just memorize a long formula.",
+  "Thêm 1 vào số mũ thì gấp đôi kết quả trước. Bắt đầu từ 2⁶=64 làm mốc học, rồi đi đến 2¹¹.": "Adding 1 to the exponent doubles the previous result. Start from 2⁶=64 as a landmark, then go up to 2¹¹.",
+  "2^11 gấp đôi 2^10. Mốc trước là 1024; tự gấp đôi để tìm kết quả.": "2^11 is double 2^10. The previous landmark is 1024; double it to find the result.",
+  "Làm ngược từ ngoài vào: trả lại phần đã trừ, rồi chia.": "Work backward from the outside in: add back what was subtracted, then divide.",
+  "Trả lại 7 đã trừ": "Add back the 7 that was subtracted",
+  "5 × ? phải bằng 38 thêm 7.": "5 × ? must equal 38 plus 7.",
+  "× 9 = × 10 rồi bớt đi một lần số đó.": "× 9 = × 10, then subtract the number once.",
+  "Nhân 10 trước": "Multiply by 10 first",
+  "Bớt đi một lần 37": "Subtract 37 once",
+  "Nhân 10 là thừa một lần 37.": "Multiplying by 10 gives one 37 too many.",
+  "× 99 = × 100 rồi bớt đi một lần số đó.": "× 99 = × 100, then subtract the number once.",
+  "Nhân 100 trước": "Multiply by 100 first",
+  "Bớt đi một lần 24": "Subtract 24 once",
+  "Nhân 100 là thừa một lần 24.": "Multiplying by 100 gives one 24 too many.",
+  "Tách 78 thành 70 và 8. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 78 into 70 and 8. Add one at a time, always using the result you just found.",
+  "Tách 25 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 25 by place value, and keep the latest result to continue.",
+  "Thêm phần 5": "Add the 5 part",
+  "Tách 157 thành 100 và 50 và 7. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 157 into 100, 50 and 7. Add one at a time, always using the result you just found.",
+  "Thêm phần 100": "Add the 100 part",
+  "Tách 157 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 157 by place value, and keep the latest result to continue.",
+  "Thêm phần 50": "Add the 50 part",
+  "Thêm phần 7": "Add the 7 part",
+  "Không cần đoán ngay 46. Tìm một số nhóm tròn dễ nhân mà chưa vượt 276; chia tiếp phần còn lại rồi cộng số nhóm.": "No need to guess 46 right away. Find an easy round number of groups that stays within 276; divide what is left, then add the groups.",
+  "Bội của 6 là kết quả 6 nhân một số tự nhiên.": "A multiple of 6 is 6 times a whole number.",
+  "Dùng 3 chặng: trong ngoặc→nhân→cộng/trừ phần cuối. Giữ một kết quả ở mỗi chặng.": "Use 3 stages: brackets → multiply → add/subtract at the end. Keep one result at each stage.",
+  "Không cần đoán ngay 312. Tìm một số nhóm tròn dễ nhân mà chưa vượt 936; chia tiếp phần còn lại rồi cộng số nhóm.": "No need to guess 312 right away. Find an easy round number of groups that stays within 936; divide what is left, then add the groups.",
+  "Bội của 9 là kết quả 9 nhân một số tự nhiên.": "A multiple of 9 is 9 times a whole number.",
+  "Tìm cạnh của hình vuông có 289 ô. Dùng mốc bình phương để khoanh vùng, lọc ứng viên theo đuôi, rồi tính bình phương để chọn. Khi đã quen sẽ nhớ cặp nhanh hơn.": "Find the side of a square with 289 cells. Use square landmarks to narrow the range, filter candidates by last digit, then square to choose. With practice you'll recall the pairs faster.",
+  "Tìm n giữa 10 và 20, sao cho n×n=289. Dùng các mốc bình phương để khoanh khoảng.": "Find n between 10 and 20 so that n×n=289. Use square landmarks to narrow the range.",
+  "Cộng bốn số": "Add four numbers",
+  "Có 4 số.": "There are 4 numbers.",
+  "Chia đôi hai lần để biết một phần tư, rồi lấy 3 phần như vậy.": "Halve twice to get a quarter, then take 3 of those parts.",
+  "75% là ba phần tư. Tìm một phần tư trước rồi lấy ba lần phần ấy.": "75% is three quarters. Find one quarter first, then take it three times.",
+  "Mẫu 4 cho biết chia 80 thành 4 phần bằng nhau. Tử 3 cho biết lấy 3 phần.": "The denominator 4 says to split 80 into 4 equal parts. The numerator 3 says to take 3 parts.",
+  "Tách 123 thành 100 và 20 và 3. Nhân từng phần với 4, rồi cộng các tích.": "Split 123 into 100, 20 and 3. Multiply each part by 4, then add the products.",
+  "Nhân phần 900": "Multiply the 900 part",
+  "Nhân phần 2": "Multiply the 2 part",
+  "96 ít hơn 100 là 4. Tính 97 × 100 rồi bớt 97 × 4. Nếu thừa số lớn hơn 100 thì cộng phần hơn.": "96 is 4 less than 100. Work out 97 × 100, then subtract 97 × 4. If a factor is more than 100, add the extra part.",
+  "Lấy tích ở mốc 100. Nếu thừa số nhỏ hơn 100, bớt phần thừa; nếu lớn hơn 100, cộng phần thiếu.": "Take the product at the 100 landmark. If a factor is under 100, subtract the extra; if it is over 100, add the missing part.",
+  "Tìm độ chênh với 100": "Find the gap from 100",
+  "Lấy tích ở mốc 100": "Take the product at 100",
+  "Vì 25 là 100/4, chia 36 cho 4 trước rồi nhân 100.": "Since 25 is 100/4, divide 36 by 4 first, then multiply by 100.",
+  "25 = 100 ÷ 4. Chia số ban đầu cho 4 bằng hai lần chia đôi, rồi nhân 100.": "25 = 100 ÷ 4. Divide the starting number by 4 by halving twice, then multiply by 100.",
+  "Tách 278 thành 200 và 70 và 8. Trừ lần lượt, luôn dùng kết quả vừa tìm được.": "Split 278 into 200, 70 and 8. Subtract one at a time, always using the result you just found.",
+  "Bớt phần 600": "Subtract the 600 part",
+  "Tách 612 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 612 by place value, and keep the latest result to continue.",
+  "Bớt phần 2": "Subtract the 2 part",
+  "Dùng một miếng 5% làm đơn vị.35% gồm 7 miếng 5%; tìm giá trị một miếng rồi nhân 7.": "Use one 5% piece as a unit. 35% is 7 pieces of 5%; find the value of one piece, then multiply by 7.",
+  "Chia tỷ lệ cần tìm thành các phần 5%. Tìm giá trị một phần rồi lấy đủ số phần.": "Split the percent you need into 5% parts. Find the value of one part, then take enough parts.",
+  "Tìm một phần 5%": "Find one 5% part",
+  "Cần bao nhiêu phần 5%?": "How many 5% parts are needed?",
+  "Tìm cạnh của hình vuông có 529 ô. Dùng mốc bình phương để khoanh vùng, lọc ứng viên theo đuôi, rồi tính bình phương để chọn. Khi đã quen sẽ nhớ cặp nhanh hơn.": "Find the side of a square with 529 cells. Use square landmarks to narrow the range, filter candidates by last digit, then square to choose. With practice you'll recall the pairs faster.",
+  "Tìm n giữa 20 và 30, sao cho n×n=529. Dùng các mốc bình phương để khoanh khoảng.": "Find n between 20 and 30 so that n×n=529. Use square landmarks to narrow the range.",
+  "Tính cả hai tích/thương trước rồi mới ghép. Hai tác vụ đầu độc lập; giữ cả 42 và 5 trên màn.": "Work out both products/quotients first, then combine. The first two tasks are independent; keep both 42 and 5 on screen.",
+  "4³ là 4 × 4 × 4: một tầng 4 × 4 có 16 ô, xếp 4 tầng được 64 khối.": "4³ is 4 × 4 × 4: one layer of 4 × 4 has 16 cells, and 4 layers make 64 blocks.",
+  "4³ = 4 × 4 × 4. Có ba thừa số giống nhau.": "4³ = 4 × 4 × 4. There are three identical factors.",
+  "Tách 24 thành 20 và 4. Nhân từng phần với 37, rồi cộng các tích.": "Split 24 into 20 and 4. Multiply each part by 37, then add the products.",
+  "Vẽ hình vuông cạnh 34. Tách mỗi cạnh thành 30+4; tổng diện tích gồm một ô lớn, hai dải bên cạnh và một ô vuông nhỏ. Không chỉ nhớ một công thức dài ký hiệu.": "Draw a square with side 34. Split each side into 30+4; the total area is one big block, two strips, and one small square. Don't just memorize a long formula.",
+  "Tách 576 thành 500 và 70 và 6. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 576 into 500, 70 and 6. Add one at a time, always using the result you just found.",
+  "Thêm phần 800": "Add the 800 part",
+  "Tách 889 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 889 by place value, and keep the latest result to continue.",
+  "Thêm phần 80": "Add the 80 part",
+  "37 và 23 cách mốc 30 cùng 7. Hình chữ nhật 37 × 23 có thể đổi thành hình vuông 30 × 30 bớt ô vuông 7 × 7.": "37 and 23 are both 7 away from the landmark 30. The 37 × 23 rectangle can become a 30 × 30 square minus a 7 × 7 square.",
+  "Cộng 37 và 23, rồi chia đôi để tìm mốc giữa.": "Add 37 and 23, then halve to find the middle landmark.",
+  "Tìm phần tăng trước; sau đó cộng vào 240 ban đầu.": "Find the increase first, then add it to the original 240.",
+  "Tìm 5% của số gốc": "Find 5% of the original number",
+  "Tìm phần giảm trước; sau đó bớt khỏi 240 ban đầu.": "Find the decrease first, then subtract it from the original 240.",
+  "Tách 2548 thành 2000 và 500 và 40 và 8. Cộng lần lượt, luôn dùng kết quả vừa tìm được.": "Split 2548 into 2000, 500, 40 and 8. Add one at a time, always using the result you just found.",
+  "Thêm phần 2000": "Add the 2000 part",
+  "Tách 2749 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 2749 by place value, and keep the latest result to continue.",
+  "Thêm phần 700": "Add the 700 part",
+  "Không cần đoán ngay 24. Tìm một số nhóm tròn dễ nhân mà chưa vượt 432; chia tiếp phần còn lại rồi cộng số nhóm.": "No need to guess 24 right away. Find an easy round number of groups that stays within 432; divide what is left, then add the groups.",
+  "Bội của 18 là kết quả 18 nhân một số tự nhiên.": "A multiple of 18 is 18 times a whole number.",
+  "Vẽ hình vuông cạnh 43. Tách mỗi cạnh thành 40+3; tổng diện tích gồm một ô lớn, hai dải bên cạnh và một ô vuông nhỏ. Không chỉ nhớ một công thức dài ký hiệu.": "Draw a square with side 43. Split each side into 40+3; the total area is one big block, two strips, and one small square. Don't just memorize a long formula.",
+  "Tìm cạnh của hình vuông có 784 ô. Dùng mốc bình phương để khoanh vùng, lọc ứng viên theo đuôi, rồi tính bình phương để chọn. Khi đã quen sẽ nhớ cặp nhanh hơn.": "Find the side of a square with 784 cells. Use square landmarks to narrow the range, filter candidates by last digit, then square to choose. With practice you'll recall the pairs faster.",
+  "Tìm n giữa 20 và 30, sao cho n×n=784. Dùng các mốc bình phương để khoanh khoảng.": "Find n between 20 and 30 so that n×n=784. Use square landmarks to narrow the range.",
+  "Tìm cạnh của hình vuông có 1849 ô. Dùng mốc bình phương để khoanh vùng, lọc ứng viên theo đuôi, rồi tính bình phương để chọn. Khi đã quen sẽ nhớ cặp nhanh hơn.": "Find the side of a square with 1849 cells. Use square landmarks to narrow the range, filter candidates by last digit, then square to choose. With practice you'll recall the pairs faster.",
+  "Tìm n giữa 40 và 50, sao cho n×n=1849. Dùng các mốc bình phương để khoanh khoảng.": "Find n between 40 and 50 so that n×n=1849. Use square landmarks to narrow the range.",
+  "Tách 2786 thành 2000 và 700 và 80 và 6. Trừ lần lượt, luôn dùng kết quả vừa tìm được.": "Split 2786 into 2000, 700, 80 and 6. Subtract one at a time, always using the result you just found.",
+  "Bớt phần 2000": "Subtract the 2000 part",
+  "Tách 2474 theo giá trị hàng, giữ kết quả vừa có để tính tiếp.": "Split 2474 by place value, and keep the latest result to continue.",
+  "Bớt phần 400": "Subtract the 400 part",
+  "Bớt phần 4": "Subtract the 4 part",
+  "Tách 67 thành 60 và 7. Nhân từng phần với 78, rồi cộng các tích.": "Split 67 into 60 and 7. Multiply each part by 78, then add the products.",
+  "25% là một phần tư. 60 chỉ là 1 trong 4 phần; muốn tìm toàn bộ thì lấy 4 lần 60.": "25% is a quarter. 60 is only 1 of 4 parts; to find the whole, take 4 times 60.",
+  "25% gồm bao nhiêu phần 25%?": "How many 25% parts make up the whole?",
+  "Chia 100% thành 4 phần bằng nhau, mỗi phần 25%.": "Split 100% into 4 equal parts, each 25%.",
+  "Tìm giá trị một phần 25%": "Find the value of one 25% part",
+  "Không cần đoán ngay 64. Tìm một số nhóm tròn dễ nhân mà chưa vượt 1728; chia tiếp phần còn lại rồi cộng số nhóm.": "No need to guess 64 right away. Find an easy round number of groups that stays within 1728; divide what is left, then add the groups.",
+  "Bội của 26 là kết quả 26 nhân một số tự nhiên.": "A multiple of 26 is 26 times a whole number.",
+  "Vẽ hình vuông cạnh 63. Tách mỗi cạnh thành 60+3; tổng diện tích gồm một ô lớn, hai dải bên cạnh và một ô vuông nhỏ. Không chỉ nhớ một công thức dài ký hiệu.": "Draw a square with side 63. Split each side into 60+3; the total area is one big block, two strips, and one small square. Don't just memorize a long formula.",
+  "Tìm cạnh của hình vuông có 3969 ô. Dùng mốc bình phương để khoanh vùng, lọc ứng viên theo đuôi, rồi tính bình phương để chọn. Khi đã quen sẽ nhớ cặp nhanh hơn.": "Find the side of a square with 3969 cells. Use square landmarks to narrow the range, filter candidates by last digit, then square to choose. With practice you'll recall the pairs faster.",
+  "Tìm n giữa 60 và 70, sao cho n×n=3969. Dùng các mốc bình phương để khoanh khoảng.": "Find n between 60 and 70 so that n×n=3969. Use square landmarks to narrow the range.",
+  "Tách 27 thành 20 và 7. Nhân từng phần với 234, rồi cộng các tích.": "Split 27 into 20 and 7. Multiply each part by 234, then add the products.",
+  "Nhân phần 30": "Multiply the 30 part",
+  "Nhân phần 4": "Multiply the 4 part",
+  "Tách hai cụm độc lập: nhân 25 bằng chia 4 rồi nhân 100; căn 1024 tìm qua bình phương 32; cuối cùng cộng.": "Split into two independent groups: multiply by 25 by dividing by 4 then multiplying by 100; find √1024 through the square of 32; finally add.",
+  "Chia 4 trước": "Divide by 4 first",
+  "Hoàn thành cụm nhân 25": "Finish the multiply-by-25 group",
+  "Tính bình phương và tích ở hai cột.34² dùng mốc 30; 12 × 13 tách 13 thành 10+3. Lấy hiệu ở cuối.": "Work out the square and the product in the two columns. 34² uses the landmark 30; for 12 × 13, split 13 into 10+3. Take the difference at the end.",
+  "Bắt đầu từ số lớn hơn rồi đếm thêm số nhỏ.": "Start from the bigger number and count on by the smaller one.",
+  "Đếm tiếp từ 5 thêm 4 bước": "Count on 4 steps from 5",
+  "5 → 6, 7, 8, 9.": "5 → 6, 7, 8, 9."
+ }
+}

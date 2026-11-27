@@ -1,0 +1,106 @@
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {spawn} from 'node:child_process';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {fixtureContext,fixtureTraining,fixtureAudit,fixtureImportAuthorized,importTrainingFixtures,selectTrainingFixture} from './trainingFixtures';
+
+process.env.APP_ENV='staging';
+const now=Date.now(), db=new DatabaseSync(':memory:');
+db.exec(`PRAGMA foreign_keys=ON;CREATE TABLE users(id TEXT PRIMARY KEY,username TEXT UNIQUE,name TEXT,salt TEXT,hash TEXT);
+CREATE TABLE recovery_emails(user_id TEXT REFERENCES users(id),email TEXT,created INTEGER);
+CREATE TABLE sprint_mastery_state(owner TEXT PRIMARY KEY,tier INTEGER,completed INTEGER);
+CREATE TABLE runs(id TEXT);CREATE TABLE ratings(id TEXT);`);
+const expected=(skill:string)=>({skill,mode:'speed',meanMs:6000,targetMs:skill==='P2'?3340:3670,milestones:skill==='P2'?[5120,4230,3340]:[5230,4450,3670],stage:null,credits:skill==='P2'?['S1.2','S1.1']:['A1'],evidenceQuality:'direct',budgetMeasured:false});
+const real=Array.from({length:10},(_,i)=>({id:'real-'+String(i+1).padStart(2,'0'),source:'real',tier:1,completed:false,expected:[],runs:[{created:now-1000,timing:false,result:{mode:'sprint',rules:'s7',sprintTier:1,masteryVersion:'sprint-mastery-v3',correct:1,durationMs:1000,penalty:0,log:[{q:'7 + 8',skill:'C1',correct:true,ms:1000}]}}]}));
+const controls=['P2','C8'].map(skill=>({id:'control-'+skill.toLowerCase(),source:'synthetic',tier:4,completed:false,expected:[expected(skill)],runs:[0,1].map(i=>({created:now-(i+1)*1000,timing:true,result:{mode:'sprint',rules:'s7',sprintTier:4,masteryVersion:'sprint-mastery-v3',correct:3,durationMs:18000,penalty:0,log:[0,1,2].map(j=>({q:skill==='P2'?`25% của ${(i*3+j+1)*40}`:`101 + ${(i*3+j+1)*10+9}`,skill,correct:true,ms:6000}))}}))}));
+const pack={id:'staging-test-pack',asOf:now,lastReceivedAt:now-1000,account:{username:'huy_test_abcdef',password:'Test-fixture-strong-password-123'},cases:[...real,...controls]};
+process.env.STAGING_FIXTURE_IMPORT_TOKEN='a'.repeat(64);
+assert.ok(fixtureImportAuthorized('Bearer '+'a'.repeat(64)));
+assert.equal(fixtureImportAuthorized('Bearer bad'),false);
+process.env.APP_ENV='production';assert.equal(fixtureImportAuthorized('Bearer '+'a'.repeat(64)),false);
+await assert.rejects(importTrainingFixtures(db,pack),/Không có/);process.env.APP_ENV='staging';
+const broken=structuredClone(pack);broken.cases[0].runs[0].timing=true;
+await assert.rejects(importTrainingFixtures(db,broken),/timing/);
+const mismatch=structuredClone(pack);mismatch.cases[0].expected=[expected('P2')] as any;
+await assert.rejects(importTrainingFixtures(db,mismatch),/khác bộ/);
+assert.equal(db.prepare('SELECT count(*) n FROM users').get()!.n,0,'failed import rolls back account and all histories');
+await importTrainingFixtures(db,pack);
+await assert.rejects(importTrainingFixtures(db,pack),/đã được nạp/);
+const user=String(db.prepare('SELECT id FROM users').get()!.id),actor='u:'+user;
+assert.equal(fixtureContext(db,'g:'+user),null);assert.equal(fixtureContext(db,'u:someone-else'),null);
+assert.throws(()=>fixtureAudit(db,'u:someone-else'),/Không có bộ/);
+assert.throws(()=>selectTrainingFixture(db,actor,{caseId:'control-p2',previousCase:'bad'}),/đã đổi/);
+assert.throws(()=>selectTrainingFixture(db,actor,{caseId:'arbitrary-owner',previousCase:'real-01'}),/không hợp lệ/);
+let data=selectTrainingFixture(db,actor,{caseId:'control-p2',previousCase:'real-01'});
+assert.equal(data.suggestions[0].meanMs,6000);
+// Replay clock remains fixed after seven days; command/timer clock stays real.
+const later=now+10*86400000;
+data=fixtureTraining(db,actor,{action:'start',source:'guided',skill:'P2',mode:'speed',fixtureCase:'control-p2',requestId:'fixture-start-123'},later,true);
+assert.equal(data.session!.benchmark!.targetMs,3340);assert.deepEqual(data.session!.milestones,[5120,4230,3340]);
+const session=data.session!;
+assert.equal(db.prepare('SELECT count(*) n FROM runs').get()!.n,0);assert.equal(db.prepare('SELECT count(*) n FROM ratings').get()!.n,0);
+selectTrainingFixture(db,actor,{caseId:'control-c8',previousCase:'control-p2'});
+assert.throws(()=>fixtureTraining(db,actor,{action:'help',fixtureCase:'control-p2',requestId:'fixture-stale-123'},later,false),/đã đổi/);
+data=selectTrainingFixture(db,actor,{caseId:'control-p2',previousCase:'control-c8'});
+assert.equal(data.saved[0].id,session.id,'switch preserves old case progress');
+assert.equal(fixtureTraining(db,'u:someone-else',null,later,true).fixture,undefined);
+assert.equal(fixtureAudit(db,actor).length,2);
+assert.ok(!JSON.stringify(fixtureContext(db,actor)!.fixture).includes('fixture:'+user),'API never exposes internal virtual owner');
+db.prepare('DELETE FROM recovery_emails WHERE user_id=?').run(user);
+db.prepare('DELETE FROM users WHERE id=?').run(user);
+assert.equal(db.prepare('SELECT count(*) n FROM training_fixture_cases').get()!.n,0);
+console.log('PASS staging-only bootstrap, rollback, import lock, case isolation, frozen recommendation clock, stale-case protection, saved progress and no ranked writes');
+db.close();
+
+const dir=mkdtempSync(join(tmpdir(),'nham-fixture-staging-')),path=join(dir,'staging.sqlite');
+const child=spawn(process.execPath,['--import','tsx','boot.ts'],{cwd:import.meta.dirname,env:{...process.env,NODE_ENV:'test',APP_ENV:'staging',DB_PATH:path,PORT:'0'},stdio:['ignore','pipe','pipe']});
+let output='';child.stderr.on('data',b=>output+=String(b));
+try {
+ const port=await new Promise<number>((resolve,reject)=>{
+  const timeout=setTimeout(()=>reject(Error('Fixture HTTP server timeout: '+output)),15000);
+  child.stdout.on('data',b=>{output+=String(b);const match=output.match(/Kiểm thử ở cổng (\d+)/);if(match){clearTimeout(timeout);resolve(Number(match[1]));}});
+  child.once('exit',code=>{clearTimeout(timeout);reject(Error('Fixture HTTP server exited '+code+': '+output));});
+ });
+ const base='http://127.0.0.1:'+port;
+ async function http(path:string,body?:unknown,cookie='',authorization='',origin=base){
+  const r=await fetch(base+'/api/'+path,{method:body?'POST':'GET',headers:{origin,cookie,authorization,'x-nham-client':'1','content-type':'application/json'},...(body?{body:JSON.stringify(body)}:{})});
+  return {status:r.status,data:await r.json() as any,cookie:r.headers.get('set-cookie')?.split(';')[0]??''};
+ }
+ assert.equal((await http('training-fixtures/import',pack)).status,404);
+ assert.equal((await http('training-fixtures/import',pack,'','Bearer '+'a'.repeat(64))).status,200);
+ const login=await http('login',pack.account);assert.equal(login.status,200);assert.ok(login.cookie.startsWith('nham_session='));
+ const cookie=login.cookie,hub=await http('training?hub=1',undefined,cookie);
+ assert.equal(hub.data.fixture.cases.length,12);assert.equal(hub.data.fixture.selected,'real-01');
+ assert.equal((await http('training?hub=1')).data.fixture,undefined);
+ assert.equal((await http('training-fixtures')).status,404);
+ assert.equal((await http('training-fixtures',{caseId:'control-p2',previousCase:'real-01'},cookie,'','https://other.example')).status,403);
+ assert.equal((await http('training-fixtures',{caseId:'control-p2',previousCase:'real-01'},cookie)).data.suggestions[0].targetMs,3340);
+ const explained=(await http('training?hub=1',undefined,cookie)).data.suggestions[0].explanation;
+ assert.equal(explained.validSpeedQuestions,6);assert.equal(explained.slowRuns,2);assert.equal(explained.rank,1);
+ assert.equal(explained.errors.length,0);assert.equal(explained.questions,6);
+ assert.equal((await http('training',{action:'start',requestId:'http-fixture-stale',fixtureCase:'real-01',skill:'P2',source:'guided',mode:'speed'},cookie)).status,409);
+ const started=await http('training',{action:'start',requestId:'http-fixture-start',fixtureCase:'control-p2',skill:'P2',source:'guided',mode:'speed'},cookie);
+ assert.equal(started.status,200);assert.equal(started.data.session.total,8);assert.equal(started.data.session.benchmark.minCorrect,7);assert.equal(started.data.session.minCorrect,7);
+ const reset=await http('training-fixtures',{caseId:'control-p2',previousCase:'control-p2',previousRevision:0,reset:true},cookie);
+ assert.equal(reset.status,200);assert.equal(reset.data.fixture.revision,1);assert.equal(reset.data.session,null);assert.deepEqual(reset.data.saved,[]);assert.deepEqual(reset.data.completions,{});
+ assert.equal(reset.data.suggestions[0].targetMs,3340);
+ assert.equal((await http('training',{action:'present',requestId:'http-after-reset-stale',fixtureCase:'control-p2',fixtureRevision:0,sessionId:started.data.session.id,revision:0},cookie)).status,409);
+ assert.equal((await http('training-fixtures',{caseId:'control-p2',previousCase:'control-p2',previousRevision:0,reset:true},cookie)).status,409);
+ const restarted=await http('training',{action:'start',flowVersion:2,requestId:'http-fixture-fresh-path',fixtureCase:'control-p2',fixtureRevision:1,skill:'P2',source:'guided',mode:'speed'},cookie);
+ assert.equal(restarted.status,200);assert.equal(restarted.data.session.phase,'stage_ready');assert.equal(restarted.data.session.path.goal,'speed');
+ assert.equal(restarted.data.session.benchmark.targetMs,3340);assert.equal(restarted.data.session.total,8);
+ const began=await http('training',{action:'begin_stage',flowVersion:2,requestId:'http-fixture-begin-step',fixtureCase:'control-p2',fixtureRevision:1,sessionId:restarted.data.session.id,revision:restarted.data.session.revision},cookie);
+ assert.equal(began.status,200);assert.equal(began.data.session.phase,'ready');
+ const check=new DatabaseSync(path);
+ assert.equal(check.prepare('SELECT count(*) n FROM training_fixture_resets').get()!.n,1);
+ assert.equal((await http('training-fixtures',undefined,cookie)).data.length,2);
+ assert.equal(check.prepare('SELECT count(*) n FROM runs').get()!.n,0);assert.equal(check.prepare('SELECT count(*) n FROM ratings').get()!.n,0);
+ assert.equal((await http('delete-account',{confirmation:'XOA TAI KHOAN',password:pack.account.password},cookie)).status,200);
+ for(const table of ['training_fixture_packs','training_fixture_cases','training_game_evidence','training_owners','sprint_mastery_state','training_fixture_generations','training_fixture_resets'])assert.equal(check.prepare(`SELECT count(*) n FROM ${table}`).get()!.n,0,'account deletion removes '+table);
+ check.close();
+ console.log('PASS HTTP import authentication, login cookie, private case access, CSRF, stale case, guided P2 8/7, no ranked writes and full account deletion');
+} finally {
+ child.kill();await new Promise<void>(resolve=>child.once('exit',()=>resolve()));rmSync(dir,{recursive:true,force:true});
+}

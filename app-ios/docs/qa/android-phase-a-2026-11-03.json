@@ -1,0 +1,559 @@
+{
+  "dateVN": "2026-11-03",
+  "implementationCommit": "6bba4ae082e23b4d095df0c520760615a5130dcb",
+  "base": "c6351d963439c6093b467066f7f9c4da82bda69b",
+  "branch": "codex/android-20261103",
+  "environment": "Mac host only; no emulator or Android hardware run",
+  "suiteCount": 122,
+  "suiteResults": [
+    {
+      "suite": "test",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:hardening",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:survival",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:accounts",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:recovery",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:feedback",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:skills",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:rating",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:research",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:analytics",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:input",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:input-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:guest",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:queue",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:survey",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:temple",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:password-reset",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:feel",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:engagement",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-history",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-results",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:report-performance",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:activation",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:activation-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:manual-recovery",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:return-survey",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:mastery",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:questions",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:question-tickets",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:question-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:mastery-tracking",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:mastery-tracking-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:delete-account",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:sprint-entry-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-audio",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-stability",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-pad",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-parity",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-effects",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-result-motion",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-ui-audit-fixes",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:throne-share-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group-throne",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group-session",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group-session-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group-tracking-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group-persistence",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-combat",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-combat-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group-feedback-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:duel-feedback",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-pairs",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-pairs-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:tower",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:tower-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:tower-tracking",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:tower-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:tower-report-v2",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:tower-report-performance",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:tower-screen-qa",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:pencil",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:i18n",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:language-account",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:copy",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:i18n-ui",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:app-links",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:link-entry",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:result-share",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:result-image-hook",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:analytics-consent",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:safety",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:safety-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:safety-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:buffered-feedback",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:audio-preferences",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:music-recovery",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:account-session-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:connection-timing",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:survey-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:account-api-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:group-connection-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-entry-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-entry-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:versus-entry-storage",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-practice-ui",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-practice-bridge",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-practice-screen",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-fixtures",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-explanations",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-journey",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-blitz",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-blitz-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-tower-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-tower",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-target",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-evidence",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-context",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-context-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-policy",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-policy-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-history",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-operation-goals",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-v2",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-logic-fixes",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-batch",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-v2-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-production",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-practice-flow-net",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-practice-flow-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:native-practice-flow-nav",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:practice-localization",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-library-journal",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:training-journal-client",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:practice-input-crash",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:android-phase-a",
+      "status": "PASS"
+    },
+    {
+      "suite": "test:game-background",
+      "status": "PASS"
+    }
+  ],
+  "checks": {
+    "typescriptApp": "PASS",
+    "typescriptServer": "PASS",
+    "androidExport": "PASS",
+    "androidDiagnosticExport": "PASS",
+    "cleanPrebuild": "PASS",
+    "generatedSourceVerification": "PASS",
+    "assembleRelease": "FAIL: Java runtime missing",
+    "runAndroidRelease": "FAIL: Android SDK/adb missing",
+    "emulatorJourneys": "Pending",
+    "realDevice": "Pending"
+  },
+  "androidGeneratedSource": {
+    "compileSdk": 36,
+    "targetSdk": 36,
+    "minSdk": 24,
+    "buildTools": "36.0.0",
+    "ndk": "27.1.12297006",
+    "cleartextTraffic": false,
+    "permissions": [
+      "INTERNET",
+      "MODIFY_AUDIO_SETTINGS",
+      "VIBRATE"
+    ],
+    "appleNativeModulesLinked": false,
+    "mergedApkVerified": false
+  },
+  "logs": {
+    "tests-final": {
+      "path": "/private/tmp/nham-android-tests-final.log",
+      "sha256": "2262b536b6643af41a76a149accf2d2f1080c2ddd9ffc6022cc3b97950817c20"
+    },
+    "tsc-app": {
+      "path": "/private/tmp/nham-android-tsc-app.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "tsc-server": {
+      "path": "/private/tmp/nham-android-tsc-server.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "export-final": {
+      "path": "/private/tmp/nham-android-export-final.log",
+      "sha256": "5c2cd9546719c1cba8798105bd2d794b7ee3035acf07f6fe7b8d85de15dab9b6"
+    },
+    "diagnostic-export": {
+      "path": "/private/tmp/nham-android-diagnostic-export.log",
+      "sha256": "ad8d69c7d5987b28382574861a3408b7b1754d5d0044db688ade7fb83facf2f4"
+    },
+    "prebuild-final": {
+      "path": "/private/tmp/nham-android-prebuild-final.log",
+      "sha256": "760dd8e5a0fb420ff91de4d7b27098ddea40c2b4c9f5fd72e1f30868d0058ee3"
+    },
+    "gradle-final": {
+      "path": "/private/tmp/nham-android-gradle-final.log",
+      "sha256": "23531437063d4675e9d6b7036fbf4e19978f0e25a90279babf75c40d496d637f"
+    },
+    "run": {
+      "path": "/private/tmp/nham-android-run.log",
+      "sha256": "a2696ca60a52d4818a51d6f43c2dcbf053837de93201b384a20fcd0baabfe4ef"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "dateVN": "2026-11-03",
+  "sourceCommit": "8ad858fe3e20d13aaa9616024fa92225161ff2b0",
+  "environment": {
+    "java": "Zulu JDK17.0.21.0.3",
+    "androidHome": "/Users/danghuy/Library/Android/sdk",
+    "emulator": "emulator-5554",
+    "avd": "Pixel_8",
+    "api": 36,
+    "realAndroidDevice": false
+  },
+  "checks": {
+    "cleanPrebuild": "PASS",
+    "generatedCngVerification": "PASS",
+    "typescriptApp": "PASS",
+    "typescriptServer": "PASS",
+    "androidPhaseAHostSuite": "PASS",
+    "gameBackgroundHostSuite": "PASS",
+    "assembleRelease": "STOPPED by explicit disk threshold; daemon stop confirmed",
+    "apkMetadata": "Pending: no APK",
+    "apkMergedManifest": "Pending: no APK",
+    "zipalign16KB": "Pending: no APK",
+    "elf16KB": "Pending: no APK",
+    "installAndEmulatorJourneys": "Pending: no APK",
+    "emulatorAudioLog": "Pending: no APK",
+    "realDeviceAcceptance": "Pending"
+  },
+  "diskGiB": {
+    "beforeBuild": 12,
+    "stopTriggered": 7.9,
+    "afterDaemonStopped": 7.1
+  },
+  "buildLog": {
+    "path": "work/android-acceptance-20261103/assemble-release.log",
+    "sha256": "d40701e5214d0bdba94ffe013e77ae05f882688ff0ccbc71f5066a0fd6b7717f"
+  },
+  "gradleCache": "work/android-acceptance-20261103/gradle-home",
+  "phaseCReady": false,
+  "phaseCStarted": false
+}

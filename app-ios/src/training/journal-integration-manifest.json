@@ -1,0 +1,448 @@
+{
+  "baseAppCommit": "9fb76300628f3b3fc057f4175c4797f34aeb813e",
+  "sourceWebCommit": "eb1989d3343e68e3e7d3f5b1bb46c01cfee44a6c",
+  "purpose": "Local native integration of the released journal fix; never deploy the app fixture backend over main. Original import manifests are unchanged historical provenance.",
+  "files": [
+    {
+      "path": "src/training/library/backend.jsx",
+      "baseAppSha256": "c8a0bcf7f6c1d90f272ed9112b3d56cf08fe187ef5ffc0033b5c45c0a0f6adeb",
+      "sourceWebCommit": "eb1989d3343e68e3e7d3f5b1bb46c01cfee44a6c",
+      "sourceWebSha256": "e2537ef7e90f1cf8bbb493e42250e046f7d42365e85ac0c0dca6deed4e8fa0c0",
+      "sha256": "2db31097e219cfe5b53d42e9110b330d82a4454b1829281624588027614d1374",
+      "adaptation": "Preserve native/localized ServerLibrary prefix; use web hook with native PREP afterCommit callback after reconciliation and fourth return function."
+    },
+    {
+      "path": "src/training/library/connection.js",
+      "baseAppSha256": "47f9f966ec6dfa780291dc47818f3623f9b30b2c2ba7c06efcd0f2c1a503084d",
+      "sourceWebCommit": "eb1989d3343e68e3e7d3f5b1bb46c01cfee44a6c",
+      "sourceWebSha256": "6fd22e5da6988f8742ad25e15d37934b708fcffbf73e7185411c47349c16b320",
+      "sha256": "0e262a39af1920eade0a95ed671fb0b9009d1e41cf29cc9713a76fffdceec472",
+      "adaptation": "Only API import points to native domRuntime."
+    },
+    {
+      "path": "server/trainingLibrary.ts",
+      "baseAppSha256": "4af02cc2ded2f8ec4ec563d6da0d3e0d7738164cea2676b1b377c14a148ce134",
+      "sourceWebCommit": "eb1989d3343e68e3e7d3f5b1bb46c01cfee44a6c",
+      "sourceWebSha256": "4da85207b92715fa842ffd9b9c58e5909b003dbd3f077d6855f74bcc9fcf8ede",
+      "sha256": "4da85207b92715fa842ffd9b9c58e5909b003dbd3f077d6855f74bcc9fcf8ede",
+      "adaptation": "Exact web production journal handler; local fixture only."
+    }
+  ],
+  "preservedCount": 103,
+  "preserved": [
+    {
+      "path": "assets/sounds/alarm.wav",
+      "sha256": "acb4657ff3787dc4b631e0f6fb6576dab7760689075d42a6166120d253309417"
+    },
+    {
+      "path": "assets/sounds/attack.wav",
+      "sha256": "ee77353c981709d48f3731e1ae3965ba20b9e3049151692de77c34488428620b"
+    },
+    {
+      "path": "assets/sounds/break.wav",
+      "sha256": "64087ee7d8685ae3ee1c4470e3eb30202dfb0cdeaad20e179bff6a2017d23891"
+    },
+    {
+      "path": "assets/sounds/combo-break.wav",
+      "sha256": "b7bdd9a29f1f1080e814eee1c2b62ad847ba1e1b076d0cc4518282d23c662a8b"
+    },
+    {
+      "path": "assets/sounds/combo-chime.wav",
+      "sha256": "cee9fbb0deb6fa90e4c9b5b5f7f91bff2de1b3dd99495f4f9f33d12757cc7204"
+    },
+    {
+      "path": "assets/sounds/combo-stage1.wav",
+      "sha256": "26be429cd2d1044ab35baafaa6ab656b6a48a764ee4c0a1f2e25fc32dbb3b595"
+    },
+    {
+      "path": "assets/sounds/combo-stage2.wav",
+      "sha256": "323d900240d4b39acefc6b78f4f0c56edc878d04102955a6b5ae378a00ad90fb"
+    },
+    {
+      "path": "assets/sounds/combo-stage3.wav",
+      "sha256": "ad2f3d9cb05bea6fef81817fb397e86242453464fc28db9b1b625f144c00a8bc"
+    },
+    {
+      "path": "assets/sounds/combo-stage4.wav",
+      "sha256": "99dccd9d195f36042cac1e762969a397d118390a683a288fff8b72e7755abc52"
+    },
+    {
+      "path": "assets/sounds/combo-stage5.wav",
+      "sha256": "2a0cc006bfde5b71e25731f377ea92f6c5916245de511b64b72372383c80c639"
+    },
+    {
+      "path": "assets/sounds/combo.wav",
+      "sha256": "e1c04d73b915cd897e29e2b2a1a22aca36b96a3b8d6db24040892894084970ce"
+    },
+    {
+      "path": "assets/sounds/correct0.wav",
+      "sha256": "30952353dc2df68f78d824a6620b448af2d8447d551841d8d2a2c4afabc20716"
+    },
+    {
+      "path": "assets/sounds/correct1.wav",
+      "sha256": "a06f8cd3832842c54453c231765ed1aaca3d1036f3c4390071a097fabb4a9c40"
+    },
+    {
+      "path": "assets/sounds/correct2.wav",
+      "sha256": "0bed8e3294d22fc18e18340c0b8060c5b991e6d769f3401d369561c9880cfb59"
+    },
+    {
+      "path": "assets/sounds/correct3.wav",
+      "sha256": "d1b13389b26cc7245ee2c861b767c7aa95384db77242de079c55eee6e8d732d8"
+    },
+    {
+      "path": "assets/sounds/correct4.wav",
+      "sha256": "28cf382ab4bdcdd2a2f088c1447f37cd19bbd9881308e21e7ef50bbd5b6ffaf8"
+    },
+    {
+      "path": "assets/sounds/correct5.wav",
+      "sha256": "5b2b9796079732930b6a430ece8a7da9ee3cc3c786110bdb8fccea38e3bc9db2"
+    },
+    {
+      "path": "assets/sounds/correct6.wav",
+      "sha256": "cb4b61123778cce3ceb1b92ef676b1d8c380440d23adbe6d11d4def2193b080c"
+    },
+    {
+      "path": "assets/sounds/correct7.wav",
+      "sha256": "845e2eeab0e37d87ef57c181c48f1149da731e717db3140a2d42fa11f7978042"
+    },
+    {
+      "path": "assets/sounds/count.wav",
+      "sha256": "9c829e93a427c99172b11665b8146de498f8e635524853711a37e31bab4cb5fe"
+    },
+    {
+      "path": "assets/sounds/duel-danger.wav",
+      "sha256": "4a0a1562fb08e929e1bab138e91bfdeaa0b1a1010473152cf0a7e79109e9f217"
+    },
+    {
+      "path": "assets/sounds/duel-heal.wav",
+      "sha256": "3671a401fb0c37b29418e7101a134d70cb62a027dfe428c30726e59989568bd0"
+    },
+    {
+      "path": "assets/sounds/duel-hit.wav",
+      "sha256": "6f078a2378816a38e460dadd9b52073d5f854e3e4e92b68a2a68ec8383497b3f"
+    },
+    {
+      "path": "assets/sounds/duel-shot1.wav",
+      "sha256": "d1356c78c05856e5da2758d0af1143c8a2706187e75a1da2e8e4ea38e178f254"
+    },
+    {
+      "path": "assets/sounds/duel-shot2.wav",
+      "sha256": "0051adef3cb1c434b53d94daad6da27269424acc82587479cfd41ee8ce4b9a29"
+    },
+    {
+      "path": "assets/sounds/duel-shot3.wav",
+      "sha256": "c93bb11e2798214a54eae1b27f69b8a769d11010e32b58ca06d62b8aecd327c6"
+    },
+    {
+      "path": "assets/sounds/duel-shot4.wav",
+      "sha256": "d7efbc672eb33ab341d1b771fc54ac4f14adeb947a3f916c2d4a145da4504e6d"
+    },
+    {
+      "path": "assets/sounds/duel-wrong.wav",
+      "sha256": "d9debd84bfb77b6f30619c76cb8a650f596ee9121540f4a8fc937a9a5de76ce0"
+    },
+    {
+      "path": "assets/sounds/go.wav",
+      "sha256": "c727808768b35d57b37d1f3b10d9ca069bdce6d2c97f2ca0d31994400539ca38"
+    },
+    {
+      "path": "assets/sounds/heat.wav",
+      "sha256": "cca1219d3100ec0bcd1275149349efbce1f2dc65e60bb0d2486f1ed969c3e669"
+    },
+    {
+      "path": "assets/sounds/hit.wav",
+      "sha256": "d29bfe3e8ed19f704d6cbb3d4030656034c1efef8dddab36192574783b2ec4d5"
+    },
+    {
+      "path": "assets/sounds/key.wav",
+      "sha256": "e3dedfd66c616c0c349aa576f63c73fb9814626e9912b6e52d54d31b4821fb14"
+    },
+    {
+      "path": "assets/sounds/levelup.wav",
+      "sha256": "a249e2250dee8dbe5ab6692c4f5ee86af2573fcd2f113fb4e38e54ca9c28c75c"
+    },
+    {
+      "path": "assets/sounds/lose.wav",
+      "sha256": "dc664a488f55d5287806273f0088b037017dff1ce16de726279bcdc870adeb9d"
+    },
+    {
+      "path": "assets/sounds/skip.wav",
+      "sha256": "9dd1be399134192ed34c50ec0679c7dc077cf1b7d4358fdfa573a33ea4dda36c"
+    },
+    {
+      "path": "assets/sounds/smash.wav",
+      "sha256": "e8e40890313fd9ca5d5765a7f7295cbb3174bcf1aef9ad4e219c7db99ca246eb"
+    },
+    {
+      "path": "assets/sounds/stamp.wav",
+      "sha256": "6830916b9b8e1f131714c7e04c31c2ccbc0896466a4acf1941818f72772074fb"
+    },
+    {
+      "path": "assets/sounds/tick.wav",
+      "sha256": "dda58e6a14e1896757eac1b0a8aff03755926b01430a19ab2cbfadbb2df2b614"
+    },
+    {
+      "path": "assets/sounds/vai.wav",
+      "sha256": "98bd0550f07fed43cd0a5ef67f4f31c0db2c0089d560ab6ca16529adfc7c9d2f"
+    },
+    {
+      "path": "assets/sounds/win.wav",
+      "sha256": "fc64d0ea7ed56bd363278e5cf37d96413625e80344b7b5c241e86834f44f79c7"
+    },
+    {
+      "path": "assets/sounds/wrong-clear.wav",
+      "sha256": "c64fa268041237c6bd9b41f80e50a1584d23bfeba413e81ba6c1779a7bd0722d"
+    },
+    {
+      "path": "assets/sounds/wrong.wav",
+      "sha256": "ff8f01ea8d695f1cd3971c769e10fc44df7c8847327add8aeac05eadc4cd38fa"
+    },
+    {
+      "path": "modules/nham-pencil/expo-module.config.json",
+      "sha256": "0c758c189f39397162b51d737498448b3ef067bafce462f4902b5dac38a44d4d"
+    },
+    {
+      "path": "modules/nham-pencil/ios/NhamPencil.podspec",
+      "sha256": "64fd8a8180f99e2285fd127437d7bc0fbc87a0412119b520d68c3e265c5336a8"
+    },
+    {
+      "path": "modules/nham-pencil/ios/NhamPencilModule.swift",
+      "sha256": "318e17ec1e94bda33b402ee3228d4874353eacbfde49df80b14d9319c749033b"
+    },
+    {
+      "path": "modules/nham-pencil/ios/PencilInkText.swift",
+      "sha256": "11fbb44e398c9e4ddebcc7f77ba96dc7d430e119bc54b5a3a24b7e6295b06385"
+    },
+    {
+      "path": "modules/nham-pencil/package.json",
+      "sha256": "657f028c572e1f92b330740b586586d3ad02605c70cd7665a7def3a17b667fe8"
+    },
+    {
+      "path": "modules/nham-pencil/tests/main.swift",
+      "sha256": "5265985d2210504345336605c5bed9a23fa15cef237443a8df5fa9e97ae4f759"
+    },
+    {
+      "path": "src/training/library/AddSubSequence.jsx",
+      "sha256": "0ea280488e351ad429859b0ce31209a583258241069d222803f728586ac67c57"
+    },
+    {
+      "path": "src/training/library/App.jsx",
+      "sha256": "7bc02c5f219b6f4a975f4161f9ebf25251f004f9f8a25bc108528358f103113c"
+    },
+    {
+      "path": "src/training/library/BatchTwoModels.jsx",
+      "sha256": "2929cd890eefb8d3fed3b78771de832d8ca1cb26ebcbc74b58a826f1458a5de7"
+    },
+    {
+      "path": "src/training/library/BridgeSequence.jsx",
+      "sha256": "7a1b7fa3e6febae3d1cf60ce3867982a82e16d2c9837c408ee97e00c757dc181"
+    },
+    {
+      "path": "src/training/library/C1Counters.jsx",
+      "sha256": "49ebde013c42ea201c191490ff095229552593b5714d6cc9da837b06c040dce7"
+    },
+    {
+      "path": "src/training/library/ChainStages.jsx",
+      "sha256": "595cae4e9bda6a6b17a745ca6d32b2518cb2b47f2191789fad0e235cc11540ca"
+    },
+    {
+      "path": "src/training/library/CoordinatedStages.jsx",
+      "sha256": "b33df5d4d6190505aef3fe08fd503d451bf906930a1262ee21bab59c236c1bf4"
+    },
+    {
+      "path": "src/training/library/DivisionGroups.jsx",
+      "sha256": "3dd1c85974d91fb781b211473773f12d0337e42f72207dc16d630d79c0e7381c"
+    },
+    {
+      "path": "src/training/library/ElevenModel.jsx",
+      "sha256": "7e8631c6c4c58f1de1c947bac2d38fc0c81a5f2195449628f2045249d92c5c43"
+    },
+    {
+      "path": "src/training/library/MultiplicationArray.jsx",
+      "sha256": "dacb7742b69d0f5c44ffe2342d5a30bfc0d0fbde95848034647ef8ca4dfc5d3e"
+    },
+    {
+      "path": "src/training/library/PowerModels.jsx",
+      "sha256": "85dd8f7f66cdb4bf4d29c2c01a1344760ba123398ded02aa2967b0484244e993"
+    },
+    {
+      "path": "src/training/library/ProductBranches.jsx",
+      "sha256": "eca5a611d105a9909cd532ab410eb167e7ff146fe006c25a9da7d82fbde820a0"
+    },
+    {
+      "path": "src/training/library/ProgressiveModels.jsx",
+      "sha256": "8413ab7bafe850857697c891e49a5775afd768dd295a74a510c402b492c8e232"
+    },
+    {
+      "path": "src/training/library/ReviewedModels.jsx",
+      "sha256": "1acc827c7c5578e76505f89e6bc65aa3e53ae3a89f416c6120fd7ac5ccfb2430"
+    },
+    {
+      "path": "src/training/library/Scale25Plan.jsx",
+      "sha256": "2efd2e86a332117cf7e3f5441f38f405ef66f0a814bd9fa19cb1875649516624"
+    },
+    {
+      "path": "src/training/library/SquareArea.jsx",
+      "sha256": "fd10b42ea440ee8a9f34cbf108ff67f2b542afc9514e2a456eac263b5bab27ac"
+    },
+    {
+      "path": "src/training/library/VisualModels.jsx",
+      "sha256": "c52e23b11cc7e4ccefe10d70460dcb24258a13ce536aa123ac3d582b5a70173c"
+    },
+    {
+      "path": "src/training/library/assessment-policy.d.ts",
+      "sha256": "1c3b3597a5c2794e76c900a6abced5915c2dd81474dc9e63be5e467849a8e12d"
+    },
+    {
+      "path": "src/training/library/assessment-policy.js",
+      "sha256": "61ecb4b13a9250efed301df452480ed374a4be7559e94cfbfe4126e7d5bfc020"
+    },
+    {
+      "path": "src/training/library/batch-two-models.js",
+      "sha256": "696ea50e5534e9abb1d4fff884704778cce24e9766a5c542a17b74a072a59778"
+    },
+    {
+      "path": "src/training/library/celebrate.jsx",
+      "sha256": "48a9a06ba0887696a5f29cfa37200d57368ea5cc702b87ba7f5dc4adfc37a8c8"
+    },
+    {
+      "path": "src/training/library/coordinated-program.js",
+      "sha256": "4be19748e4155236e6e27012a30ba6c7e0598cdfc509a5fe6a79301a74ab062f"
+    },
+    {
+      "path": "src/training/library/division-choices.js",
+      "sha256": "609b1837819281f17d1dd14cf637dc0a8821cd9f0bf22a8dea2cb2720dab6f2f"
+    },
+    {
+      "path": "src/training/library/engine.d.ts",
+      "sha256": "f51aad1d202966ce69069e546c5e26999b6271673542b2728f30dd3824ae0d97"
+    },
+    {
+      "path": "src/training/library/engine.js",
+      "sha256": "03466e31b851396ab345eb11dd25ea22e13695b4ffda2dca247140a47d8a66cb"
+    },
+    {
+      "path": "src/training/library/feedback-voice.js",
+      "sha256": "5a5f5b8874e0c03d2856818fb94422d578800e1b2676ec2c80730adf12497e84"
+    },
+    {
+      "path": "src/training/library/inherited-0.css",
+      "sha256": "4a6c7515f796a6e0818c49dc678d90b9f9b1a933a11d8eb1f74cc51304651c0e"
+    },
+    {
+      "path": "src/training/library/inherited-1.css",
+      "sha256": "1695fe1749e54a8e6da39e7abcd49ae913513e48042912bb2acea03748514796"
+    },
+    {
+      "path": "src/training/library/inherited-2.css",
+      "sha256": "9f83a7929c14f7cee47eafcee6471a22aea0c9198febbd8e60a85784620e898a"
+    },
+    {
+      "path": "src/training/library/learning-library.json",
+      "sha256": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32"
+    },
+    {
+      "path": "src/training/library/lesson-program.js",
+      "sha256": "2a9581315056621c439177f5a262877ad6e8b9c072e6bc54ca456cc6e7cd6f26"
+    },
+    {
+      "path": "src/training/library/meaningful-products.js",
+      "sha256": "8e391f7b7c8cb55d2b335472f123a80b5a5fb89da0915ca1575af52b31381c9a"
+    },
+    {
+      "path": "src/training/library/motion.js",
+      "sha256": "6b0be594dfcb898e905a69f9c8f2ff3c09c309c90d15382558b0425862ca1afb"
+    },
+    {
+      "path": "src/training/library/package.json",
+      "sha256": "a90fc33418afa2b9cbf4768524b021135b965ecdf993457505bfae3ac44a8428"
+    },
+    {
+      "path": "src/training/library/power-program.js",
+      "sha256": "5993184d1dd7ab47938e8dc7ef20845db8dcb78830ef39b4a22fbba78a61fb8c"
+    },
+    {
+      "path": "src/training/library/progressive-families.js",
+      "sha256": "873ef306a05dd235061c32e780418885fa18e3cc0b9967894364efc66f8a501e"
+    },
+    {
+      "path": "src/training/library/progressive-state.js",
+      "sha256": "66bf7d18eeb27969747886e0d33eb23c274539c3002f09d1cc0b8b63ffdfb5c0"
+    },
+    {
+      "path": "src/training/library/review-scope.js",
+      "sha256": "5acc4054819fbdec2904ebf106ad64517575b5eb4c09bf326ceda1d3c5fc8a03"
+    },
+    {
+      "path": "src/training/library/scoped.css",
+      "sha256": "a4da4a7624b0b0c74471784c69e499808892a948c7f79a6355fc1535725727cf"
+    },
+    {
+      "path": "src/training/library/sequence-scope.js",
+      "sha256": "ef63253d8de0417f8dc1214e12efec27e7631ee67ba2c624857cb5b6e4dc7734"
+    },
+    {
+      "path": "src/training/library/square-program.js",
+      "sha256": "640ee398a88c5637e1c4a86ad47ccbcda99afec2f1dd970658b173043a73578f"
+    },
+    {
+      "path": "src/training/library/styles.css",
+      "sha256": "a5e03ebbdb2639791668af5e9be9345f8f28e992c4e13308194850f295ec3df6"
+    },
+    {
+      "path": "src/training/library/visual-models.css",
+      "sha256": "1fb8ce37f7d8012b4116e70ddaff7e071e7a26b904d5630607b91662374c14a6"
+    },
+    {
+      "path": "src/training/library/visual-models.js",
+      "sha256": "56c6248cde08640f59bdbb156561c2cb230d9c2f2de74057ccfed30d9aa0bfde"
+    },
+    {
+      "path": "assets/music/music-a.wav",
+      "sha256": "4dbba5cee620e5e3d1ca100effd6d243fb2a4ab51e026510c7e50b6082f08362"
+    },
+    {
+      "path": "assets/music/music-b.wav",
+      "sha256": "0f0f374b5fc43a37630305f4f573fa40539dea4c728d547579ba177548a65a80"
+    },
+    {
+      "path": "assets/music/music-c.wav",
+      "sha256": "21d230e8f33e03b28faed638d995b456698cd15642434e8987aa83a217f35d93"
+    },
+    {
+      "path": "assets/music/music-d.wav",
+      "sha256": "71ce218666e2c71e5407d502b60713b3730fd52493bd0582249c4a048d09a91c"
+    },
+    {
+      "path": "src/pencil/PencilAnswer.tsx",
+      "sha256": "97791493f32991abbb4c002959c119bcde3888a01e49e86c06930c35b901f550"
+    },
+    {
+      "path": "src/pencil/PencilSettings.tsx",
+      "sha256": "f3ee8303214f0199facb23f9a76a093ff18ba6ab0bf1aa85ce431b79076b418b"
+    },
+    {
+      "path": "src/pencil/native.ios.tsx",
+      "sha256": "4328b393ce6ea7239124f0f19e18244fdfef20fbd5954cefa8569ff51f7356ed"
+    },
+    {
+      "path": "src/pencil/native.tsx",
+      "sha256": "4b0d5b066b6c14f605e3a52a4346c12f95842e4221e73435a65d1ad962436a80"
+    },
+    {
+      "path": "src/pencil/preference.ts",
+      "sha256": "467f9d4181ba6d31824718df0daeb73d1949394344c75f7df3c41ac0211bc8cc"
+    },
+    {
+      "path": "src/pencil/recognition.ts",
+      "sha256": "4dcb0e061fe84320ba4368110253032103ba86e583540b2f26fb9b092cedb90c"
+    },
+    {
+      "path": "src/pencil/types.ts",
+      "sha256": "fc9e10f83826918555e34df4de51f1617dc988d756b810fd9c7ae4d5cba2bd12"
+    }
+  ],
+  "pencilNative17": 13,
+  "wavNative17": 46
+}

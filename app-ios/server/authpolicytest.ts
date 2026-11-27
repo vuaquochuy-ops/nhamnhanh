@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {identifierIssue,emailIssue,passwordIssue,nameIssue,recoveryPhoneIssue,maskedEmail,parseRememberedLogin,initialAuthForm,accountPromptEligible} from '../src/engine/authPolicy';
+import {normalizeRecoveryRequest} from '../src/engine/accountRecovery';
+for(const value of ['huy_123','HUY_123',' HUY_123 ','ABC','a'.repeat(24),'huy@example.com',' HUY@EXAMPLE.COM '])assert.equal(identifierIssue(value),null,value);
+for(const[value,rule]of[['huy an','spaces'],['húy','diacritics'],['huy!','characters'],['aa','min_length'],['a'.repeat(25),'max_length'],['huy@','email_domain']] as const)assert.equal(identifierIssue(value)?.rule,rule);
+assert.equal(emailIssue('no-at.example.com')?.rule,'email_at');assert.equal(emailIssue('x@example')?.rule,'email_domain');assert.equal(emailIssue('x@example.com'),null);
+assert.equal(passwordIssue('1234567')?.message,'Còn thiếu 1 ký tự.');assert.equal(passwordIssue('12345678'),null);assert.equal(passwordIssue('x'.repeat(129))?.rule,'max_length');
+const composed='Nguyễn Hữu An';assert.equal(nameIssue(composed),null);assert.equal(composed,'Nguyễn Hữu An');assert.equal(nameIssue(' ')?.rule,'required');
+for(const p of ['','+84 912 345 678','0912-345-678','1'.repeat(9),'1'.repeat(15)])assert.equal(recoveryPhoneIssue(p),null);for(const p of ['1'.repeat(8),'1'.repeat(16),'abc0912345678','+84<script>'])assert(recoveryPhoneIssue(p));
+assert.equal(maskedEmail(' Huy@example.com '),'H•••@example.com');assert.equal(initialAuthForm(null).register,true);const remembered=parseRememberedLogin(JSON.stringify({username:'huy_123',at:Date.now(),password:'discarded'}))!;assert.deepEqual(Object.keys(remembered).sort(),['at','username']);assert.deepEqual(initialAuthForm(remembered),{register:false,username:'huy_123'});assert.equal(parseRememberedLogin('{broken'),null);assert.equal(parseRememberedLogin(JSON.stringify({username:'huy',at:Date.now()+1000000})),null);
+const eligible={guest:true,newRecord:true,plays:2,shownToday:false,safariPending:false,solo:true};assert(accountPromptEligible(eligible));for(const change of [{guest:false},{newRecord:false},{plays:1},{shownToday:true},{safariPending:true},{solo:false}])assert(!accountPromptEligible({...eligible,...change}));
+assert.deepEqual(normalizeRecoveryRequest({phone:'0912 345 678',note:'Kỷ lục 45s'}),{username:'',phone:'0912345678',note:'Kỷ lục 45s'});assert.throws(()=>normalizeRecoveryRequest({phone:'0912345678',note:'a'.repeat(201)}));assert.throws(()=>normalizeRecoveryRequest({phone:'0912345678',note:'a\nb'}));
+console.log('PASS auth policy: server-compatible fields, untouched Vietnamese name, remembered form, L5 eligibility and nameless/manual-note validation');

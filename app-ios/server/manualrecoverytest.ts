@@ -1,0 +1,53 @@
+import assert from 'node:assert/strict';
+import {createServer} from 'node:http';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {DatabaseSync} from 'node:sqlite';
+import {initManualRecovery} from './manualRecovery';
+import {APP_VERSION,ENGAGEMENT_VERSION} from '../src/engine/engagement';
+import {TRACKING_VERSION} from '../src/engine/research';
+import {normalizeRecoveryRequest} from '../src/engine/accountRecovery';
+const dir=mkdtempSync(join(tmpdir(),'nham-manual-'));process.env.DB_PATH=join(dir,'test.sqlite');process.env.ADMIN_TOKEN='admin-local-manual';
+const {accountApi}=await import('./accounts');const http=createServer((req,res)=>void accountApi(req,res));await new Promise<void>(r=>http.listen(0,'127.0.0.1',r));
+const base=`http://127.0.0.1:${(http.address() as {port:number}).port}/api/`,db=new DatabaseSync(process.env.DB_PATH),hex=(n:number)=>n.toString(16).padStart(32,'0');let serial=0;
+async function request(path:string,data?:unknown,options:{admin?:boolean;cookie?:string;ip?:string;origin?:string;client?:boolean}={}){
+ const r=await fetch(base+path,{method:data===undefined?'GET':'POST',headers:{'Content-Type':'application/json',...(options.client===false?{}:{'X-Nham-Client':'1'}),'X-Forwarded-For':options.ip??'manual-test-'+(++serial),...(options.admin?{Authorization:'Bearer '+process.env.ADMIN_TOKEN}:{}),...(options.cookie?{Cookie:options.cookie}:{}),...(options.origin?{Origin:options.origin}:{})},body:data===undefined?undefined:JSON.stringify(data)});
+ return {status:r.status,data:await r.json(),cookie:r.headers.get('set-cookie')?.split(';')[0]??''};
+}
+try{
+ const a=await request('register',{username:'test_recovery',name:'Người thử',email:'manual-a@example.com',password:'password-old-123'}),b=await request('register',{username:'test_other',name:'Khác',email:'manual-b@example.com',password:'password-other-123'});
+ assert.equal(a.status,200);assert.equal(b.status,200);const uid=a.data.user.id,other=b.data.user.id;
+ db.prepare('INSERT INTO runs(id,user_id,mode,value,score,correct,duration,floor,created,rules) VALUES(?,?,?,?,?,?,?,?,?,?)').run('record',uid,'blitz',1600,1600,20,60000,1,Date.now(),'b7');db.prepare('INSERT INTO ratings(user_id,rho,n,updated) VALUES(?,?,?,?)').run(uid,1.7,65,Date.now());
+ const before=(await request('me',undefined,{cookie:a.cookie})).data,oldHash=db.prepare('SELECT hash FROM users WHERE id=?').get(uid)!.hash,otherHash=db.prepare('SELECT hash FROM users WHERE id=?').get(other)!.hash;
+ assert.deepEqual(normalizeRecoveryRequest({username:' Tên còn nhớ ',phone:'+84 (912) 345-678'}),{username:'Tên còn nhớ',note:'',phone:'+84912345678'});
+ for(const v of [null,{}, {username:'a',phone:'123'},{username:'a\nb',phone:'0912345678'},{username:'a',phone:'<script>'},{username:'a'.repeat(81),phone:'0912345678'}])assert.throws(()=>normalizeRecoveryRequest(v));
+ const input={id:hex(1),username:'Tên gần đúng',phone:'0912 345 678'};
+ assert.equal((await request('account-recovery-request',input,{client:false})).status,403);assert.equal((await request('account-recovery-request',input,{origin:'https://other.example'})).status,403);assert.equal((await request('account-recovery-request',{...input,id:'bad'})).status,400);
+ const saved=await request('account-recovery-request',input);assert.equal(saved.status,200);assert.deepEqual(Object.keys(saved.data).sort(),['ok','receipt']);assert.equal(saved.cookie,'');assert.deepEqual((await request('account-recovery-request',input)).data,saved.data);
+ assert.equal((await request('account-recovery-request',{...input,phone:'0987654321'})).status,400);assert.equal((await request('account-recovery-request',{...input,id:hex(2)})).data.receipt,saved.data.receipt);assert.equal(db.prepare('SELECT COUNT(*) n FROM account_recovery_requests').get()!.n,1);
+ assert.equal(db.prepare('SELECT hash FROM users WHERE id=?').get(uid)!.hash,oldHash);assert.equal((await request('me',undefined,{cookie:a.cookie})).data.user.id,uid);
+ const unknown=await request('account-recovery-request',{id:hex(3),username:'khong_co_tai_khoan',phone:'0987654321'});assert.equal(unknown.status,200);assert.deepEqual(Object.keys(unknown.data).sort(),Object.keys(saved.data).sort());
+ for(const p of ['admin/account-recovery-requests','admin/account-recovery-lookup?query=test','account-recovery-request'])assert.equal((await request(p)).status,404);
+ const nameless=await request('account-recovery-request',{id:hex(4),phone:'0900000000',note:'Kỷ lục 45s, iPhone tháng 10'});assert.equal(nameless.status,200);assert.equal((await request('account-recovery-request',{id:hex(4),phone:'0900000000',note:'Khác'})).status,400);assert.equal((await request('account-recovery-request',{id:hex(5),phone:'0900000000',note:'x'.repeat(201)})).status,400);
+ const listing=await request('admin/account-recovery-requests',undefined,{admin:true});assert.equal(listing.data.requests.length,3);assert.equal(listing.data.requests.find((r:any)=>r.id===hex(1)).phone,'0912345678');
+ assert.equal(listing.data.requests.find((r:any)=>r.id===hex(4)).note,'Kỷ lục 45s, iPhone tháng 10');assert.equal(listing.data.requests.find((r:any)=>r.id===hex(4)).username,'');
+ const lookup=await request('admin/account-recovery-lookup?query=test_recovery',undefined,{admin:true});assert.equal(lookup.data.accounts.length,1);assert.equal(lookup.data.accounts[0].id,uid);assert.equal((await request('admin/account-recovery-lookup?query=te%25st',undefined,{admin:true})).data.accounts.length,0);
+ assert.equal((await request('admin/account-recovery-password',{id:hex(1),userId:uid,confirmed:true})).status,404);assert.equal((await request('admin/account-recovery-password',{id:hex(1),userId:uid},{admin:true})).status,400);assert.equal((await request('admin/account-recovery-password',{id:hex(1),userId:'missing',confirmed:true},{admin:true})).status,404);
+ const reset=await request('admin/password-reset',{username:'test_recovery'},{admin:true}),token=new URL(reset.data.url).hash.slice(7);
+ const races=await Promise.all([1,2].map(()=>request('admin/account-recovery-password',{id:hex(1),userId:uid,confirmed:true},{admin:true})));assert.deepEqual(races.map(x=>x.status).sort(),[200,409]);const credentials=races.find(x=>x.status===200)!.data;assert.match(credentials.password,/^NN-[A-Za-z0-9_-]{16}$/);
+ assert.equal((await request('password-reset-info',{token})).status,400);assert.equal((await request('me',undefined,{cookie:a.cookie})).data.user,null);assert.equal((await request('me',undefined,{cookie:b.cookie})).data.user.id,other);assert.equal(db.prepare('SELECT hash FROM users WHERE id=?').get(other)!.hash,otherHash);
+ assert.equal((await request('login',{username:'test_recovery',password:'password-old-123'})).status,401);const login=await request('login',{username:'test_recovery',password:credentials.password});assert.equal(login.status,200);assert.equal(login.data.user.id,uid);assert.deepEqual(login.data.records,before.records);assert.deepEqual(login.data.rating,before.rating);
+ const issued=db.prepare('SELECT * FROM account_recovery_requests WHERE id=?').get(hex(1))!;
+ assert.equal((await request('admin/account-recovery-password',{id:hex(1),userId:other,confirmed:true,replace:true,issuedAt:issued.issued},{admin:true})).status,409);
+ const again=await request('admin/account-recovery-password',{id:hex(1),userId:uid,confirmed:true,replace:true,issuedAt:issued.issued},{admin:true});assert.equal(again.status,200);assert.notEqual(again.data.password,credentials.password);assert.equal((await request('admin/account-recovery-password',{id:hex(1),userId:uid,confirmed:true,replace:true,issuedAt:issued.issued},{admin:true})).status,409);
+ assert.equal((await request('login',{username:'test_recovery',password:credentials.password})).status,401);assert.equal((await request('login',{username:'test_recovery',password:again.data.password})).status,200);assert(!JSON.stringify(db.prepare('SELECT * FROM account_recovery_requests').all()).includes(again.data.password));
+ assert.equal((await request('admin/account-recovery-done',{id:hex(1)},{admin:true})).status,200);assert.equal((await request('admin/account-recovery-done',{id:hex(1)},{admin:true})).status,200);assert.equal((await request('admin/account-recovery-password',{id:hex(1),userId:uid,confirmed:true},{admin:true})).status,409);
+ for(let n=0;n<11;n++)assert.equal((await request('account-recovery-request',{id:hex(100+n),username:'same',phone:'0901234567'},{ip:'limited-manual'})).status,n<10?200:429);
+ const insert=db.prepare('INSERT INTO account_recovery_requests(id,username,phone,created) VALUES(?,?,?,?)');for(let n=200;n<260;n++)insert.run(hex(n),'Giả lập','0901234567',Date.now());
+ const page1=(await request('admin/account-recovery-requests?status=all',undefined,{admin:true})).data;assert.equal(page1.requests.length,50);assert(page1.next);const page2=(await request('admin/account-recovery-requests?status=all&before='+page1.next,undefined,{admin:true})).data;assert(page2.requests.length>0);assert(!page2.requests.some((r:any)=>page1.requests.some((p:any)=>p.id===r.id)));
+ initManualRecovery(db);assert(db.prepare('SELECT * FROM account_recovery_requests WHERE id=?').get(hex(1)));
+ const tracking={event:hex(900),visitor:hex(901),session:hex(902),play:null,type:'auth_flow',mode:null,occurred:Date.now(),version:TRACKING_VERSION,source:{},device:'mobile',data:{schema:ENGAGEMENT_VERSION,app:APP_VERSION,action:'support',status:'received',username:input.username,phone:input.phone,password:again.data.password}};assert.equal((await request('research/events',{events:[tracking]})).status,200);
+ const measured=String(db.prepare('SELECT data FROM research_events WHERE event=?').get(hex(900))!.data);assert(measured.includes('support')&&measured.includes('received'));for(const v of [input.username,input.phone,again.data.password])assert(!measured.includes(v));
+ console.log('✓ Yêu cầu tên gần đúng/SĐT, chống trùng/retry, giới hạn, danh sách riêng tư có phân trang');console.log('✓ Chỉ quản trị đã xác nhận mới cấp; cấp đồng thời/cấp lại không chồng; mật khẩu băm, không tự gửi tin');console.log('✓ Mật khẩu mới đăng nhập đúng người; phiên/link cũ thu hồi; kỷ lục/NQ/người khác giữ nguyên; tracking không có thông tin riêng');
+}finally{await new Promise<void>(r=>http.close(()=>r()));db.close();rmSync(dir,{recursive:true,force:true});}

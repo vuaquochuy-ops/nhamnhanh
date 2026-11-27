@@ -1,0 +1,265 @@
+{
+  "sourceCommit": "9b251fa0c79ede7ccb8174f91dc3e32111406a9d",
+  "purpose": "Local training backend fixture and shared game evidence; not a backend release",
+  "files": [
+    {
+      "path": "server/training.ts",
+      "sourcePath": "server/training.ts",
+      "sourceSha256": "67f14e938569a5353933aeb5b2851f4ea4cf8074740f52ec7df992a36dd33826",
+      "sha256": "67f14e938569a5353933aeb5b2851f4ea4cf8074740f52ec7df992a36dd33826",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingArithmetic.ts",
+      "sourcePath": "server/trainingArithmetic.ts",
+      "sourceSha256": "9ca6a097156c0dd8af3f72bdc6fc85e5d669a1a24b4d15bdd88d6b08ebab98d4",
+      "sha256": "9ca6a097156c0dd8af3f72bdc6fc85e5d669a1a24b4d15bdd88d6b08ebab98d4",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingBlitz.ts",
+      "sourcePath": "server/trainingBlitz.ts",
+      "sourceSha256": "93d545f253fc39ac83d2fd73e7e452adb20a0a9e47c18bd81695ab9e62e2ba41",
+      "sha256": "93d545f253fc39ac83d2fd73e7e452adb20a0a9e47c18bd81695ab9e62e2ba41",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingEngine.ts",
+      "sourcePath": "server/trainingEngine.ts",
+      "sourceSha256": "b9f7dc1dfcb33e6524e34ecca1096a832f93e2877ada6458bd79047b284a031c",
+      "sha256": "03f988374561dde4467daac1cdbd487a01a9ce6e9d8482075a1c6a1829116df4",
+      "adaptation": "native checkout imports / integration; see handoff"
+    },
+    {
+      "path": "server/trainingExtended.ts",
+      "sourcePath": "server/trainingExtended.ts",
+      "sourceSha256": "bc9bea6fb94cfa855941ccd43f8f8ffd12554e53420bbf5f174a5821ace9018a",
+      "sha256": "c865ea06f9371e065c4515ec3d3119006805de6651c314d8b099d755bb229e40",
+      "adaptation": "native checkout imports / integration; see handoff"
+    },
+    {
+      "path": "server/trainingFeature.ts",
+      "sourcePath": "server/trainingFeature.ts",
+      "sourceSha256": "f4c77f101528f8dd2fe51e20761af4b52189031d536323a248f02c7f9b5ed434",
+      "sha256": "f4c77f101528f8dd2fe51e20761af4b52189031d536323a248f02c7f9b5ed434",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingFixtures.ts",
+      "sourcePath": "server/trainingFixtures.ts",
+      "sourceSha256": "2431d65827b9a57e11fd97a5e4dc309750c9259cf7232241375a829361541648",
+      "sha256": "2431d65827b9a57e11fd97a5e4dc309750c9259cf7232241375a829361541648",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingHistory.ts",
+      "sourcePath": "server/trainingHistory.ts",
+      "sourceSha256": "73a69dfa9672ee07e0fabcd406b9c668454f85178019c14044b3f5b1fe001059",
+      "sha256": "73a69dfa9672ee07e0fabcd406b9c668454f85178019c14044b3f5b1fe001059",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingLibrary.ts",
+      "sourcePath": "server/trainingLibrary.ts",
+      "sourceSha256": "4af02cc2ded2f8ec4ec563d6da0d3e0d7738164cea2676b1b377c14a148ce134",
+      "sha256": "4af02cc2ded2f8ec4ec563d6da0d3e0d7738164cea2676b1b377c14a148ce134",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingNeed.ts",
+      "sourcePath": "server/trainingNeed.ts",
+      "sourceSha256": "ac5888fadd2ae367ed6bb2851d03a08046b927906b1961d0df357bd3f8a327f1",
+      "sha256": "ac5888fadd2ae367ed6bb2851d03a08046b927906b1961d0df357bd3f8a327f1",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingOperationBlueprints.ts",
+      "sourcePath": "server/trainingOperationBlueprints.ts",
+      "sourceSha256": "da9b96cc210b68eedb6eff27b5b34a24556672309e623db97b838babd9692c32",
+      "sha256": "da9b96cc210b68eedb6eff27b5b34a24556672309e623db97b838babd9692c32",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingOperationGoals.ts",
+      "sourcePath": "server/trainingOperationGoals.ts",
+      "sourceSha256": "c8304397aac8f0a97543ea9446d54aa5db250804128425bc1fa20189eb0bec83",
+      "sha256": "c8304397aac8f0a97543ea9446d54aa5db250804128425bc1fa20189eb0bec83",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingOperations.ts",
+      "sourcePath": "server/trainingOperations.ts",
+      "sourceSha256": "6512ea233dc0222146b9cbc793699a83ca54be07bb095162b93e349bd418c4c6",
+      "sha256": "3c1750bc5fe1499d68d0ad5f4d3fbd84c89a1815246e2964194ea15c663a3d69",
+      "adaptation": "native checkout imports / integration; see handoff"
+    },
+    {
+      "path": "server/trainingOperationsContent.ts",
+      "sourcePath": "server/trainingOperationsContent.ts",
+      "sourceSha256": "f3888afd7e963b197b5d355e4ef9babb30e4bbf1e5ed3def72c877fc691dfc12",
+      "sha256": "f3888afd7e963b197b5d355e4ef9babb30e4bbf1e5ed3def72c877fc691dfc12",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingTower.ts",
+      "sourcePath": "server/trainingTower.ts",
+      "sourceSha256": "5a6c5845a23c656c3d2532ee2030590a71065bb83ec42d2331cfa3d8c7ebe64d",
+      "sha256": "5a6c5845a23c656c3d2532ee2030590a71065bb83ec42d2331cfa3d8c7ebe64d",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/assessment-policy.d.ts",
+      "sourcePath": "server/practiceLibrary/assessment-policy.d.ts",
+      "sourceSha256": "1c3b3597a5c2794e76c900a6abced5915c2dd81474dc9e63be5e467849a8e12d",
+      "sha256": "1c3b3597a5c2794e76c900a6abced5915c2dd81474dc9e63be5e467849a8e12d",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/assessment-policy.js",
+      "sourcePath": "server/practiceLibrary/assessment-policy.js",
+      "sourceSha256": "61ecb4b13a9250efed301df452480ed374a4be7559e94cfbfe4126e7d5bfc020",
+      "sha256": "61ecb4b13a9250efed301df452480ed374a4be7559e94cfbfe4126e7d5bfc020",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/coordinated-program.js",
+      "sourcePath": "server/practiceLibrary/coordinated-program.js",
+      "sourceSha256": "4be19748e4155236e6e27012a30ba6c7e0598cdfc509a5fe6a79301a74ab062f",
+      "sha256": "4be19748e4155236e6e27012a30ba6c7e0598cdfc509a5fe6a79301a74ab062f",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/division-choices.js",
+      "sourcePath": "server/practiceLibrary/division-choices.js",
+      "sourceSha256": "609b1837819281f17d1dd14cf637dc0a8821cd9f0bf22a8dea2cb2720dab6f2f",
+      "sha256": "609b1837819281f17d1dd14cf637dc0a8821cd9f0bf22a8dea2cb2720dab6f2f",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/engine.d.ts",
+      "sourcePath": "server/practiceLibrary/engine.d.ts",
+      "sourceSha256": "f51aad1d202966ce69069e546c5e26999b6271673542b2728f30dd3824ae0d97",
+      "sha256": "f51aad1d202966ce69069e546c5e26999b6271673542b2728f30dd3824ae0d97",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/engine.js",
+      "sourcePath": "server/practiceLibrary/engine.js",
+      "sourceSha256": "03466e31b851396ab345eb11dd25ea22e13695b4ffda2dca247140a47d8a66cb",
+      "sha256": "03466e31b851396ab345eb11dd25ea22e13695b4ffda2dca247140a47d8a66cb",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/learning-library.json",
+      "sourcePath": "server/practiceLibrary/learning-library.json",
+      "sourceSha256": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32",
+      "sha256": "fcfefb55a3b442381e51ee24ae94de69bdcc75a97c7433e92cffedba90b18f32",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/lesson-program.js",
+      "sourcePath": "server/practiceLibrary/lesson-program.js",
+      "sourceSha256": "2a9581315056621c439177f5a262877ad6e8b9c072e6bc54ca456cc6e7cd6f26",
+      "sha256": "2a9581315056621c439177f5a262877ad6e8b9c072e6bc54ca456cc6e7cd6f26",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/meaningful-products.js",
+      "sourcePath": "server/practiceLibrary/meaningful-products.js",
+      "sourceSha256": "8e391f7b7c8cb55d2b335472f123a80b5a5fb89da0915ca1575af52b31381c9a",
+      "sha256": "8e391f7b7c8cb55d2b335472f123a80b5a5fb89da0915ca1575af52b31381c9a",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/package.json",
+      "sourcePath": "server/practiceLibrary/package.json",
+      "sourceSha256": "a90fc33418afa2b9cbf4768524b021135b965ecdf993457505bfae3ac44a8428",
+      "sha256": "a90fc33418afa2b9cbf4768524b021135b965ecdf993457505bfae3ac44a8428",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/power-program.js",
+      "sourcePath": "server/practiceLibrary/power-program.js",
+      "sourceSha256": "5993184d1dd7ab47938e8dc7ef20845db8dcb78830ef39b4a22fbba78a61fb8c",
+      "sha256": "5993184d1dd7ab47938e8dc7ef20845db8dcb78830ef39b4a22fbba78a61fb8c",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/practiceLibrary/square-program.js",
+      "sourcePath": "server/practiceLibrary/square-program.js",
+      "sourceSha256": "640ee398a88c5637e1c4a86ad47ccbcda99afec2f1dd970658b173043a73578f",
+      "sha256": "640ee398a88c5637e1c4a86ad47ccbcda99afec2f1dd970658b173043a73578f",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/trainingSupport/extendedLibrary.ts",
+      "sourcePath": "src/training/extendedLibrary.ts",
+      "sourceSha256": "293d58b553be5f4ff43b5a0703c5ca674bdd7b04f292690722de49f575800487",
+      "sha256": "e1b66652c32f91cef6a776c53341b555a298087056369ca7c3e03bdbfb618c39",
+      "adaptation": "native checkout imports / integration; see handoff"
+    },
+    {
+      "path": "server/trainingSupport/operationFlow.ts",
+      "sourcePath": "src/training/operationFlow.ts",
+      "sourceSha256": "60363e1a6388792bfcb6c1b241483da8e0d284f6091be980ec6faa0f15fb0533",
+      "sha256": "ffaff89225be1343cb72bddac51f95e32903e38d040b91bfa0cc6caf9b0ba4ba",
+      "adaptation": "native checkout imports / integration; see handoff"
+    },
+    {
+      "path": "server/trainingSupport/pathFlow.ts",
+      "sourcePath": "src/training/pathFlow.ts",
+      "sourceSha256": "2437058c3f153c7f7a6a3e4e9a335261c9854625d73e6e0ae72c9f5ae83dde0e",
+      "sha256": "e7c75783b7d00489302db09973e14cc8141902733fa955200ba98cd6e63024b4",
+      "adaptation": "native checkout imports / integration; see handoff"
+    },
+    {
+      "path": "server/trainingSupport/speedGoals.ts",
+      "sourcePath": "src/training/speedGoals.ts",
+      "sourceSha256": "9db23f4d2d13837bac369bfaaf38ec27402f0cbaf2bfcf7d5e05840a55a26c96",
+      "sha256": "6e5c18ae4f96a49ffb1077dbd6c6398efacbcb769bb3d4e9c261afd5964e031d",
+      "adaptation": "native checkout imports / integration; see handoff"
+    },
+    {
+      "path": "server/practiceHistory.ts",
+      "sourcePath": "server/practiceHistory.ts",
+      "sourceSha256": "8d4f80034112d1919442c7d6ade9f300fc6f27cd4d03b329ef570e1d306617bb",
+      "sha256": "8d4f80034112d1919442c7d6ade9f300fc6f27cd4d03b329ef570e1d306617bb",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/runStorage.ts",
+      "sourcePath": "server/runStorage.ts",
+      "sourceSha256": "ff0f043ed632f34e04cb7577dad2a27206571eb1c3e986cd90f0a4d8ecda450e",
+      "sha256": "ff0f043ed632f34e04cb7577dad2a27206571eb1c3e986cd90f0a4d8ecda450e",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/verifyRun.ts",
+      "sourcePath": "server/verifyRun.ts",
+      "sourceSha256": "ee181785f1413e4a07405ab2406a18df264f993480562c4759e507c4439a6dfd",
+      "sha256": "ee181785f1413e4a07405ab2406a18df264f993480562c4759e507c4439a6dfd",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/accounts.ts",
+      "sourcePath": "server/accounts.ts",
+      "sourceSha256": "d815ea48c2df2387ba31c864d2bea6270c709f3b35f6b1e924d140a5154d2069",
+      "sha256": "d815ea48c2df2387ba31c864d2bea6270c709f3b35f6b1e924d140a5154d2069",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/connectionTiming.ts",
+      "sourcePath": "server/connectionTiming.ts",
+      "sourceSha256": "aaf72baac370e0a9105c6a86e7382ac2c748ea283781d9a7eeea29fcc9ef2862",
+      "sha256": "aaf72baac370e0a9105c6a86e7382ac2c748ea283781d9a7eeea29fcc9ef2862",
+      "adaptation": "none"
+    },
+    {
+      "path": "server/deleteAccount.ts",
+      "sourcePath": "server/deleteAccount.ts",
+      "sourceSha256": "51ec72e7e256ae2e6c8e40bbafc12cc3c48a85aef9a5d0dc9b2a6a0db7883c61",
+      "sha256": "51ec72e7e256ae2e6c8e40bbafc12cc3c48a85aef9a5d0dc9b2a6a0db7883c61",
+      "adaptation": "none"
+    }
+  ]
+}

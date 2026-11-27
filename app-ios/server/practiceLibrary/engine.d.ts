@@ -1,0 +1,12 @@
+export const VERSION:string;
+export function initial(id?:string):any;
+export function reduce(data:any,state:any,action:any):any;
+export function restore(data:any,raw:any,id:string):any;
+export function question(data:any,state:any):any;
+export function course(data:any,state:any):any;
+export function timing(data:any,state:any):any;
+export function task(data:any,state:any):any;
+export function program(data:any,state:any,level?:number):any[];
+export function level(data:any,state:any):number;
+export function answerDigits(question:any,task:any,exam?:boolean):number;
+export function solutionLine(task:any,values?:any):string;

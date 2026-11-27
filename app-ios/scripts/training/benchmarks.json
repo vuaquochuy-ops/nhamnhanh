@@ -1,0 +1,39 @@
+{
+  "status": "evidence_snapshot_not_global_runtime_config",
+  "benchmarks": [
+    {
+      "skill": "P2",
+      "tier": 4,
+      "rules_version": "sprint-mastery-v3",
+      "snapshot_at_vn": "2026-10-21T12:45:19+07:00",
+      "status": "provisional_historical_snapshot",
+      "profiles": 9,
+      "correct_questions": 36,
+      "B_sec_raw": 3.3375000000000004,
+      "T_sec_execution": 3.34,
+      "T_ms_execution": 3340,
+      "definition": "Median across profiles of each profile mean valid correct-answer time",
+      "training_blueprint": "P2 S7/S8 12 questions; >=11 independently correct",
+      "scope_limit": "Not a universal benchmark; training blueprint/timing transfer still provisional",
+      "source": "percentage-practice-benchmark-check-2026-10-21.json",
+      "source_sha256": "8a832f3c1c35e82837e8e0694e249710c89bd4f534966162f8d9be50a12321a9"
+    },
+    {
+      "skill": "C8",
+      "tier": 4,
+      "rules_version": "sprint-mastery-v3",
+      "snapshot_at_vn": "2026-10-21T00:46:18+07:00",
+      "status": "provisional_historical_snapshot",
+      "profiles": 9,
+      "correct_questions": 36,
+      "B_sec_raw": 3.66725,
+      "T_sec_execution": 3.67,
+      "T_ms_execution": 3670,
+      "definition": "Median across profiles of each profile mean valid correct-answer time",
+      "training_blueprint": "8 questions; >=7 independently correct; A1/A2/B1/B2 = 1/2/1/4",
+      "scope_limit": "Not a universal benchmark; training blueprint/timing transfer still provisional",
+      "source": "sprint-benchmark-validation-2026-10-21.json",
+      "source_sha256": "e3be3360790ae963c4403dbc42fba9c7ed6b2abaf7aebf54471f5955ff38e3a9"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+html,body,#root{margin:0;width:100%;min-height:100%;background:#eef2f7}
+html{-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{overflow-x:hidden}
+.practice-library-v2{min-height:100dvh;padding-top:0;padding-bottom:0}
+.practice-library-v2 button,.practice-library-v2 a{touch-action:manipulation}
+.practice-library-v2 .keypad{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+/* Host SafeAreaView supplies device insets; the document owns only the approved player viewport. */
+.practice-library-v2 .lp-countdown{pointer-events:none}
+
+/* ===== Vật liệu app (Home/Cùng bạn/Tài khoản) cho các màn ngoài lúc làm bài =====
+   Chỉ đổi trình bày theo quy tắc P1: giấy kẻ ô, thanh trên 44pt trong suốt có mũi tên,
+   thẻ trắng viền mực bóng lệch 3, chọn vàng nhạt, nút vàng có đế. Màn làm bài giữ nguyên. */
+.practice-library-v2{--edge:#1c2a4a;--paper:#eef2f7;--grid:#dce4ee;--grid-major:#c6d3e3;--pick:#fff6c7;--pass:#e3f4ec;
+ background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.practice-library-v2 .lp-home,.practice-library-v2 .lib-catalog,.practice-library-v2 .lib-player:has(>.tp-prep),.practice-library-v2 .lib-player:has(>.tp-transition){background:transparent;border-left:0;border-right:0}
+
+/* Thanh trên: trong suốt, không viền dưới kiểu web, mũi tên 44pt bên trái, tên màn ở giữa. */
+.practice-library-v2 .lp-home>header,.practice-library-v2 .lib-catalog>header,.practice-library-v2 .lib-player:has(>.tp-prep)>header{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:8px;min-height:44px;height:auto;padding:0 12px;background:var(--paper);border-bottom:1px solid var(--grid-major);position:sticky;top:0;z-index:4}
+.practice-library-v2 .lib-catalog>header>.lp-header-spacer,.practice-library-v2 .lib-player:has(>.tp-prep)>header>.lp-header-spacer{width:44px}
+.practice-library-v2 .lp-home>header>strong,.practice-library-v2 .lib-catalog>header>strong,.practice-library-v2 .lib-player:has(>.tp-prep)>header>strong{font-size:16px;font-weight:800;text-align:center;max-width:none;color:var(--ink)}
+.practice-library-v2 .lp-home-back,.practice-library-v2 header button.text-button.lp-back-arrow{width:44px;height:44px;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1;font-weight:500;color:var(--ink);text-decoration:none;max-width:none!important;padding:0}
+.practice-library-v2 .lp-home>header .text-button{font-size:13px;font-weight:700;color:var(--soft)}
+
+/* Thẻ: viền mực 1.5px, bóng lệch 3 phẳng, bo 16. */
+.practice-library-v2 .lp-home-card,.practice-library-v2 .course-card,.practice-library-v2 .sp-app .sp-overview,.practice-library-v2 .tp-route>section,.practice-library-v2 .result-hero{border:1.5px solid var(--edge);border-radius:16px;background:#fff;box-shadow:3px 3px 0 var(--edge)}
+.practice-library-v2 .lp-home-card.is-top{background:var(--pick);border-bottom-width:1.5px}
+.practice-library-v2 .sp-app .sp-overview{background:#fff}
+.practice-library-v2 .course-card:active,.practice-library-v2 .tp-route>section:active{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--edge)}
+
+/* Lộ trình ba bước (phương án B): bước tới lượt tô vàng nhạt + nhãn, bước đã đạt xanh nhạt ✓,
+   bước khác có link Làm lại/Làm thử; nút ghim đáy luôn là bước tới lượt. */
+.practice-library-v2 .lp-steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.practice-library-v2 .lp-step{border:1.5px solid var(--edge);border-radius:16px;background:#fff;box-shadow:3px 3px 0 var(--edge);padding:16px;display:grid;gap:8px}
+.practice-library-v2 .lp-step h2{display:flex;align-items:center;gap:10px;margin:0;font-size:18px}
+.practice-library-v2 .lp-step p{margin:0}
+.practice-library-v2 .lp-step-mark{flex:none;width:28px;height:28px;border-radius:14px;border:1.5px solid var(--edge);background:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}
+.practice-library-v2 .lp-step.is-current{background:var(--pick);outline:2px solid var(--edge);outline-offset:-1px}
+.practice-library-v2 .lp-step.is-current .lp-step-mark{background:var(--yellow)}
+.practice-library-v2 .lp-step.is-passed:not(.is-current){background:var(--pass)}
+.practice-library-v2 .lp-step.is-passed .lp-step-mark{background:#1e8c6e;border-color:#1e8c6e;color:#fff}
+.practice-library-v2 .lp-step-now{background:var(--yellow);color:var(--ink);border:1px solid var(--edge)}
+.practice-library-v2 .lp-step-link{justify-self:start;min-height:40px;padding:0;font-size:14px;font-weight:800;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+
+/* Nút: vàng viền mực có đế như NativeButton; nút phụ nền trắng. */
+.practice-library-v2 .button,.practice-library-v2 .lp-home-card .lp-home-cta,.practice-library-v2 .lp-home-card.is-top .lp-home-cta{min-height:52px;border:1.5px solid var(--edge);border-radius:14px;box-shadow:0 3px 0 var(--edge);font-size:17px;font-weight:800;color:var(--ink)}
+.practice-library-v2 .button:active,.practice-library-v2 .lp-home-cta:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge);border-bottom-width:1.5px}
+
+/* Đáy màn hình: tài liệu chạy tới mép dưới, --app-bottom (vùng home indicator do app truyền vào)
+   được chừa bên trong để nền giấy liền mạch, bàn phím làm bài vẫn nằm trên vạch home. */
+html,body{background-color:#eef2f7}
+.practice-library-v2 .tp-grow-app{box-sizing:border-box;padding-bottom:var(--app-bottom,0px)}
+.practice-library-v2 .lp-home,.practice-library-v2 .lib-catalog{padding-bottom:calc(16px + var(--app-bottom,0px))}
+
+/* Nút bước tới lượt luôn hiện, kể cả màn rộng (iPad ngang): thẻ bước không còn nút riêng từ P1. */
+.practice-library-v2 .tp-prep .lp-prep-cta{display:block;position:sticky;bottom:0;z-index:3}
+/* Nút ghim đáy màn chuẩn bị: sát mép dưới, nền giấy đặc kéo qua vùng home indicator,
+   không để lộ mép thẻ phía sau hay khoảng trống bên dưới nút. */
+.practice-library-v2 .tp-grow-app:has(>.tp-prep){padding-bottom:0}
+@media(max-width:899px){
+ /* Ghi đè padding 22px của .tp-grow-app>.page; nếu không, sticky dock bị nhấc khỏi đáy. */
+ .practice-library-v2:where(:not(.lp-tablet-library)) .tp-grow-app>.page.tp-prep{display:flex;flex-direction:column;padding-bottom:0}
+ .practice-library-v2:where(:not(.lp-tablet-library)) .tp-prep>*{flex-shrink:0}
+ .practice-library-v2:where(:not(.lp-tablet-library)) .tp-prep>.tp-route{margin-bottom:12px}
+ .practice-library-v2:where(:not(.lp-tablet-library)) .tp-prep .lp-prep-cta{background:var(--paper);border-top:1px solid var(--grid-major);margin:auto -17px 0;padding:12px 17px calc(12px + var(--app-bottom,0px))}
+ .practice-library-v2:where(:not(.lp-tablet-library)) .tp-prep .lp-prep-cta .button{box-shadow:0 3px 0 var(--edge)}
+}
+
+/* Hình mẫu đã có các bước đánh số thì không lặp lại cùng các phép tính trong mục mở rộng. */
+.practice-library-v2 .sp-overview:has(.as-step-number,.as-worked-step) .lib-model-reference{display:none}
+
+/* Đang tải / mất kết nối: thẻ có hai nút như app, không dùng nút HTML trần. */
+.practice-library-v2 .lp-server-loading{margin:24px 20px;padding:18px;display:grid;gap:12px;border:1.5px solid var(--edge);border-radius:16px;background:#fff;box-shadow:3px 3px 0 var(--edge);font-size:15px;line-height:1.45;color:var(--soft)}
+.practice-library-v2 .lp-server-loading button,.practice-library-v2 .lp-server-error button{min-height:48px;border:1.5px solid var(--edge);border-radius:14px;background:#fff;font:inherit;font-weight:800;color:var(--ink);box-shadow:0 3px 0 var(--edge)}
+.practice-library-v2 .lp-server-loading button:first-of-type{background:var(--yellow)}
+.practice-library-v2 .lp-server-loading button:disabled{opacity:.5}
+
+/* Ô tìm dạng: cùng kiểu ô nhập của app (viền mực 1.5, bo 12). */
+.practice-library-v2 .lib-catalog input{min-height:48px;border:1.5px solid var(--edge);border-radius:12px;background:#fff;font-size:16px}
+
+/* Native follows the same one-column budget as Safari. */
+.practice-library-v2.lp-tablet-library :is(.lp-home,.lib-catalog,.lib-player)>header{min-height:60px;height:60px;padding-inline:0}
+.practice-library-v2.lp-tablet-library :is(.lp-home,.lib-catalog,.lib-player)>header>strong{font-size:calc(18px * var(--lp-tablet-k))}
+.practice-library-v2.lp-tablet-library .tp-prep .lp-prep-cta{margin-inline:0;padding-inline:0}

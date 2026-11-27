@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {initVersusHistory,recordVersusMatch,claimVersusGuest,roomPair,type HistoryPlayer} from './versusHistory';
+import {LEGACY_VERSUS_RULESET,VERSUS_RULESET} from '../src/engine/modes';
+const db=new DatabaseSync(':memory:');initVersusHistory(db);
+const ps:[HistoryPlayer,HistoryPlayer]=[{id:'left',name:'Private A',owner:'g:owner-a'},{id:'right',name:'Private B',owner:'g:owner-b'}];
+assert.equal(roomPair(db,ps,LEGACY_VERSUS_RULESET),undefined);
+const add=(id:string,winner:string,cause:'finish'|'leave'|'cancelled'='finish',rules=LEGACY_VERSUS_RULESET)=>recordVersusMatch(db,{id,players:ps,winner,cause,durationMs:5000,rules,created:Number(id)*1000});
+add('1','left');add('2','','finish',VERSUS_RULESET);add('3','right','cancelled');add('4','right');add('5','left','leave');
+const legacy=roomPair(db,ps,LEGACY_VERSUS_RULESET)!;assert.equal(legacy.total,3);assert.equal(legacy.since,1000);assert.deepEqual(legacy.wins,{left:1,right:1});assert.deepEqual(legacy.recent.left,['win','loss','win']);assert.deepEqual(legacy.recent.right,['loss','win','loss']);assert.equal(legacy.last?.winner,'left');
+const modern=roomPair(db,ps,VERSUS_RULESET)!;assert.equal(modern.total,4);assert.deepEqual(modern.recent.left,['win','loss','draw','win']);
+claimVersusGuest(db,'owner-a','account-a');const current:[HistoryPlayer,HistoryPlayer]=[{id:'new-a',name:'A',owner:'u:account-a'},{id:'new-b',name:'B',owner:'g:owner-b'}];
+const aliased=roomPair(db,current,LEGACY_VERSUS_RULESET)!;assert.deepEqual(aliased.wins,{'new-a':1,'new-b':1});assert(!/owner-|account-|Private|pairId|alias/.test(JSON.stringify(aliased)));assert.deepEqual(Object.keys(aliased.recent),['new-a','new-b']);
+recordVersusMatch(db,{id:'6',players:current,winner:'new-b',cause:'finish',durationMs:10000,rules:LEGACY_VERSUS_RULESET,created:6000});
+assert.equal(roomPair(db,current,LEGACY_VERSUS_RULESET)!.total,4);assert.equal(roomPair(db,current,LEGACY_VERSUS_RULESET)!.wins['new-b'],2);db.close();console.log('PASS pre-match pair: no-history omission, cancelled/draw filters, existing win policy, two perspectives, guest/account aliases, no identity leak, refreshed after match');

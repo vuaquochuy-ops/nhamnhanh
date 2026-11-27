@@ -1,0 +1,73 @@
+import {bindStudyDevice,startStudyMatch,inputStudyMatch} from './versusPairStudy';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {createServer,request as httpRequest} from 'node:http';
+import {DatabaseSync} from 'node:sqlite';
+import {recordVersusMatch,readVersusHistory} from './versusHistory';
+import {reserveMastery} from './sprintMastery';
+import {deleteAccount} from './deleteAccount';
+import {onIdentityDeleted} from './identityEvents';
+import {recordVersusObservation} from './versusExperiment';
+const dir=mkdtempSync(join(tmpdir(),'nham-delete-test-'));process.env.DB_PATH=join(dir,'test.sqlite');
+const {accountApi,closeStorage}=await import('./accounts');
+const server=createServer((req,res)=>{void accountApi(req,res);});await new Promise<void>(r=>server.listen(0,'127.0.0.1',r));
+const base=`http://127.0.0.1:${(server.address() as any).port}/api/`,password='test-password-123';
+const request=async(path:string,body:unknown,cookie='')=>{const r=await fetch(base+path,{method:'POST',headers:{'Content-Type':'application/json','X-Nham-Client':'1',Cookie:cookie},body:JSON.stringify(body)});return {status:r.status,data:await r.json(),cookie:r.headers.getSetCookie().map(x=>x.split(';')[0]).join('; ')};};
+const db=new DatabaseSync(process.env.DB_PATH);db.exec('PRAGMA foreign_keys=ON');let notified:string[]=[];const stop=onIdentityDeleted(x=>{notified=x;});
+try{
+ const a=await request('register',{username:'delete_me',name:'Delete Me',password,email:'delete@example.com',phone:'0900000000',feedbackConsent:true});
+ const b=await request('register',{username:'keep_me',name:'Keep Me',password,email:'keep@example.com'});
+ assert.equal(a.status,200);assert.equal(b.status,200);const owner=String(a.data.user.id),other=String(b.data.user.id);
+ await request('start',{mode:'sprint'},a.cookie);await request('start',{mode:'sprint'},b.cookie);
+ const addEvent=db.prepare('INSERT INTO research_events VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)');
+ for(const [event,visitor,user] of [['own','exclusive',owner],['guest-own','exclusive',null],['shared-own','shared',owner],['shared-other','shared',other],['shared-guest','shared',null]])addEvent.run(event,visitor,user,'session',null,'visit',null,Date.now(),Date.now(),'distribution-v1','{}','mobile','{}');
+ db.prepare('INSERT INTO runs(id,user_id,mode,value,score,correct,duration,created,rules) VALUES(?,?,?,?,?,?,?,?,?)').run('owned-run',owner,'sprint',10000,0,20,10000,Date.now(),'s7');
+ db.prepare('INSERT INTO ratings VALUES(?,?,?,?)').run(owner,1,100,Date.now());
+ db.prepare('INSERT INTO rating_history(user_id,rho,n,version,created) VALUES(?,?,?,?,?)').run(owner,1,100,'test',Date.now());
+ db.prepare('INSERT INTO account_recovery_requests(id,username,phone,created,user_id) VALUES(?,?,?,?,?)').run('request',a.data.user.username,'0900000000',Date.now(),owner);
+ db.prepare('INSERT INTO versus_aliases VALUES(?,?)').run('g:claimed','u:'+owner);reserveMastery(db,'g:claimed','guest-mastery',Date.now());
+ const match=recordVersusMatch(db,{id:'match',players:[{id:'a',name:'Delete Me',owner:'u:'+owner},{id:'b',name:'Keep Me',owner:'u:'+other}],winner:'a',cause:'finish',durationMs:10000,rules:'vs6'});assert(match);
+ recordVersusObservation(db,{id:'combat-match',started:Date.now(),rules:'vs7',arm:'combat',cause:'finish',duration:10000,players:[{name:'Delete Me',owner:'u:'+owner,combat:{damage:80}},{name:'Guest Me',owner:'g:claimed',combat:{damage:8}},{name:'Keep Me',owner:'u:'+other,combat:{damage:40}}]});
+ bindStudyDevice(db,'g:claimed','e'.repeat(32));
+ // Pre-retirement fixture: new enrollment is intentionally blocked now.
+ const measured={id:'historical-delete-assignment'};
+ const historicalAt=Number(db.prepare("SELECT value FROM versus_study_meta WHERE key='stopped-at'").get()!.value)-1000;
+ const snapshot={owners:['g:claimed','u:'+other],visitors:[['e'.repeat(32)],[]],missingDevice:true,priorVs7:[false,false],priorMatches:[0,0],pairHistory:'new',priorPairMatches:0,reasons:[]};
+ db.prepare('INSERT INTO versus_study_assignments VALUES(?,?,?,?,?,?,?,?,?)').run(measured.id,'pilot','historical-delete-pair','u:'+owner,'u:'+other,'combat','vs7',historicalAt,JSON.stringify(snapshot));
+ db.prepare('INSERT INTO versus_study_encounters VALUES(?,?,?,?,?)').run('delete-encounter',measured.id,historicalAt,null,null);
+ startStudyMatch(db,'delete-study',measured.id,'delete-encounter',Date.now());inputStudyMatch(db,'delete-study','g:claimed');
+ const otherBefore=db.prepare('SELECT * FROM users WHERE id=?').get(other),otherTicket=db.prepare('SELECT * FROM tickets WHERE user_id=?').all(other);
+ assert.equal((await request('delete-account',{password,confirmation:'XOA TAI KHOAN'})).status,401);
+ assert.equal((await request('delete-account',{password:'wrong-password',confirmation:'XOA TAI KHOAN'},a.cookie)).status,400);
+ assert.equal((await request('delete-account',{password,confirmation:'no'},a.cookie)).status,400);
+ assert(db.prepare('SELECT 1 FROM users WHERE id=?').get(owner));
+ const lateBody=JSON.stringify({events:[{event:'f'.repeat(32),visitor:'e'.repeat(32),session:'d'.repeat(32),play:null,type:'visit',mode:null,occurred:Date.now(),version:'distribution-v1',account:owner,source:{},device:'mobile',data:{}}]});
+ let lateStatus!:Promise<number>;
+ const late=httpRequest(base+'research/events',{method:'POST',headers:{'Content-Type':'application/json','Content-Length':Buffer.byteLength(lateBody),'X-Nham-Client':'1',Cookie:a.cookie}});
+ lateStatus=new Promise((resolve,reject)=>{late.on('response',res=>{res.resume();resolve(res.statusCode!);});late.on('error',reject);});late.write(lateBody.slice(0,1));await new Promise(r=>setTimeout(r,30));
+ const result=await request('delete-account',{password,confirmation:'XOA TAI KHOAN'},a.cookie);assert.equal(result.status,200,JSON.stringify(result.data));
+ late.end(lateBody.slice(1));assert.equal(await lateStatus,401,'HTTP body tới chậm không ghi lại danh tính đã xóa');
+ assert.equal(db.prepare('SELECT 1 FROM users WHERE id=?').get(owner),undefined);
+ for(const {name} of db.prepare("SELECT name FROM sqlite_master WHERE type='table'").all()){
+  if(!db.prepare(`PRAGMA table_info(${name})`).all().some(x=>x.name==='user_id'))continue;
+  assert.equal(db.prepare(`SELECT COUNT(*) n FROM ${name} WHERE user_id=?`).get(owner)?.n,0,String(name));
+ }
+ assert.equal(db.prepare("SELECT COUNT(*) n FROM research_events WHERE visitor='exclusive'").get()?.n,0);
+ assert.deepEqual(db.prepare("SELECT event FROM research_events ORDER BY event").all().map(x=>x.event),['shared-guest','shared-other']);
+ assert.deepEqual(db.prepare('SELECT * FROM users WHERE id=?').get(other),otherBefore);assert.deepEqual(db.prepare('SELECT * FROM tickets WHERE user_id=?').all(other),otherTicket);
+ assert.equal(db.prepare("SELECT COUNT(*) n FROM sprint_mastery_attempts WHERE owner='g:claimed'").get()?.n,0);
+ const history=readVersusHistory(db,match.history.pairId,'u:'+other);assert.equal(history.total,1);assert(history.rows[0].names.includes('Người chơi đã xóa'));assert(!JSON.stringify(history).includes('Delete Me'));
+ const observation=String(db.prepare("SELECT players FROM versus_observations WHERE id='combat-match'").get()?.players),observed=JSON.parse(observation);
+ assert(!observation.includes('Delete Me')&&!observation.includes('Guest Me')&&!observation.includes('g:claimed'));
+ assert.equal(observed[0].name,'Người chơi đã xóa');assert.equal(observed[1].owner,observed[0].owner);assert.deepEqual(observed[0].combat,{damage:80});assert.deepEqual(observed[2],{name:'Keep Me',owner:'u:'+other,combat:{damage:40}});
+ const study=JSON.stringify(db.prepare('SELECT * FROM versus_study_assignments').all());assert(!study.includes('g:claimed')&&!study.includes('u:'+owner));assert(study.includes('u:'+other));
+ assert(!JSON.stringify(db.prepare('SELECT * FROM versus_study_devices').all()).includes('g:claimed'));
+ assert(notified.includes('u:'+owner)&&notified.includes('g:claimed'));assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);assert.equal(db.prepare('PRAGMA integrity_check').get()?.integrity_check,'ok');
+ // Thu hồi session khi scrypt đang chạy phải chặn xóa sau đó.
+ const hash=String(db.prepare('SELECT token FROM sessions WHERE user_id=?').get(other)?.token);
+ const pending=deleteAccount(db,other,hash,{password,confirmation:'XOA TAI KHOAN'});db.prepare('DELETE FROM sessions WHERE user_id=?').run(other);
+ await assert.rejects(pending,(e:any)=>e.status===401);assert(db.prepare('SELECT 1 FROM users WHERE id=?').get(other));
+ console.log('PASS: xóa cần đúng phiên/mật khẩu/xác nhận; dọn dữ liệu riêng, ẩn danh trận, giữ người khác và tính toàn vẹn.');
+}finally{stop();server.closeAllConnections();await new Promise<void>(r=>server.close(()=>r()));db.close();closeStorage();rmSync(dir,{recursive:true,force:true});}

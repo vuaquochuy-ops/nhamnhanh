@@ -1,0 +1,54 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "channel": "preview"
+    },
+    "production": {
+      "autoIncrement": true,
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "EXPO_PUBLIC_SERVER_URL": "wss://nham-nhanh-giai-doan-1-production.up.railway.app",
+        "EXPO_PUBLIC_SITE_URL": "https://nhamnhanh.com",
+        "EXPO_PUBLIC_HOC_HANH_ENABLED": "1",
+        "EXPO_PUBLIC_ADMOB_INTERSTITIAL_IOS": "ca-app-pub-8390596358456039/3238333899"
+      },
+      "channel": "production"
+    },
+    "testflight-staging": {
+      "extends": "production",
+      "env": {
+        "EXPO_PUBLIC_SERVER_URL": "wss://nham-practice-web-staging.up.railway.app",
+        "EXPO_PUBLIC_SITE_URL": "https://staging.nhamnhanh.com",
+        "EXPO_PUBLIC_APP_ENV": "staging",
+        "EXPO_PUBLIC_HOC_HANH_ENABLED": "1",
+        "EXPO_PUBLIC_ADMOB_INTERSTITIAL_IOS": "test"
+      },
+      "channel": "testflight-staging"
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6823474910"
+      },
+      "android": {
+        "serviceAccountKeyPath": "./secrets/play-service-account.json",
+        "track": "internal",
+        "releaseStatus": "draft"
+      }
+    }
+  }
+}

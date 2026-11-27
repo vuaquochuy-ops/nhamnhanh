@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'),path=require('node:path'),vm=require('node:vm'),esbuild=require('esbuild');
+(async()=>{const build=await esbuild.build({entryPoints:[path.join(__dirname,'../src/account/sprintLeaderboard.ts')],bundle:true,write:false,platform:'node',format:'cjs',plugins:[{name:'api',setup(b){b.onResolve({filter:/^\.\/api$/},()=>({path:'api',namespace:'mock'}));b.onLoad({filter:/.*/,namespace:'mock'},()=>({contents:'export const api=(...args)=>globalThis.request(...args);'}));}}]});
+ const data=new Map(),pending=[];let broken=false;
+ const window={localStorage:{getItem:k=>{if(broken)throw Error('disabled');return data.get(k)??null},setItem:(k,v)=>{if(broken)throw Error('full');data.set(k,v)}}};
+ function load(){const ctx={module:{exports:{}},window,request:(...args)=>new Promise((resolve,reject)=>pending.push({args,resolve,reject})),console};ctx.globalThis=ctx;vm.runInNewContext(build.outputFiles[0].text,ctx);return ctx.module.exports;}
+ const board=(id='a',tier=3)=>({rules:'sprint-mastery-v3',tier,rows:[],counts:{all:1,3:1},total:1,viewer:id?{id,currentTier:3,rankedTier:3,record:null}:null,me:{value:50000,plays:1,rank:59,tier:3,goal:null,near:[]}});
+ const api=load();assert.equal(api.readSprintBoardNow('a',3),null);api.cacheSprintBoard('a',board());assert.equal(api.readSprintBoardNow('a',3).me.rank,59,'synchronous rank before network');assert.equal(api.readSprintBoardNow('b',3),null);assert.equal(api.readSprintBoardNow(null,3),null);assert.equal(api.readSprintBoardNow('a',2),null);
+ const reloaded=load();assert.equal(reloaded.readSprintBoardNow('a',3).me.rank,59,'browser reload retains the correct owner and tier');
+ data.set('sprint-board:sprint-mastery-v3:b:3',JSON.stringify(board('a')));assert.equal(reloaded.readSprintBoardNow('b',3),null,'mismatched owner cache ignored');
+ let one=api.loadSprintBoard('a',3),two=api.loadSprintBoard('a',3);assert.equal(one,two);assert.equal(pending.length,1);pending.shift().resolve(board());await one;
+ let late=api.loadSprintBoard('a',3);pending.shift().resolve(board('b'));await assert.rejects(late,/Phiên đã thay đổi/);assert.equal(api.readSprintBoardNow('a',3).viewer.id,'a');
+ let wrong=api.loadSprintBoard('a',3);pending.shift().resolve({...board(),rules:'old'});await assert.rejects(wrong,/Bảng đang cập nhật/);
+ let stale=api.loadSprintBoard('a',3),fresh=api.loadSprintBoard('a',3,true);const oldRequest=pending.shift(),newRequest=pending.shift();newRequest.resolve({...board(),me:{...board().me,rank:20}});await fresh;oldRequest.resolve(board());await stale;assert.equal(api.readSprintBoardNow('a',3).me.rank,20,'pre-finish request cannot overwrite refreshed PB rank');
+ broken=true;const noStore=load();assert.equal(noStore.readSprintBoardNow('a',3),null);noStore.cacheSprintBoard('a',board());assert.equal(noStore.readSprintBoardNow('a',3).me.rank,59,'storage failure retains in-memory cache');
+ const src=require('node:fs').readFileSync(path.join(__dirname,'../App.tsx'),'utf8');assert(src.includes("void loadSprintBoard(account.user?.id??null,templeTier).catch"),'prefetch before entering the temple');
+ console.log('PASS synchronous/reload rank cache, owner/tier/version isolation, deduplicated background request, late account change, broken storage fallback, App preload');})().catch(e=>{console.error(e);process.exitCode=1});

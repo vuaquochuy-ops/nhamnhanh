@@ -1,0 +1,15 @@
+# TestFlight1.0.0(19) ·29October2026
+
+Huy explicitly requested a new TestFlight containing all latest app changes and then instructed continuation. Scope is internal TestFlight for existing app6823474910; no App Review, external invitations or production server deployment.
+
+Frozen source `ec40b74db29da084d7c3e42deb12671b050bac88`, branch `codex/testflight-20261029`, checkout `work/app-practice-key-fix-20261029`. Merged latest accepted UI througha491c3e: new icon, practice roadmap, native account/settings/feedback and result UI, temple font/music. Preserves feedback-picker crash fix, flush preparation footer, native Pencil timing and feedback/audio. Expo owner is huyinin219s-team, original projectId2f1fb67a-2ffb-4863-a9b3-3919b9f3a6d0.
+
+EASbuild80c40e7d-49ca-4580-b505-1bdc61e53581 finished03:12:54VN29October, production/store distribution. EASremote18 incremented to19; Apple before upload had latest17. This IPA19 is a newly cloud-built release, distinct from earlier Development-signed/local archives also numbered19.
+
+119/119 regression suites on temporary SQLite/localhost, app/server TypeScript, Swift Pencil24+1000selection/13timing and native feedback20000stress pass. ExpoDoctor inherited two patch-version mismatches; local CocoaPods version lookup also fails current PATH. CloudPods/native archive/signing passed; do not call all Doctor checks clean.
+
+Downloaded IPA SHA256 `0831d7a4d43722b1b05dbfde18911d5d37209e89cf47b44aec8300132094b17b`. Verified codesign deep/strict, AppStoreprofile/teamFARB3T6LA6/bundlecom.nhamnhanh.app/build19/iPhone+iPad, UniversalLinks, Pencil/Feedback module markers,47source WAV hashes, production endpoints/no developer fixtures and active DOM HTML→JS/CSS containing roadmap/crash/footer fixes. Source archive matches src/assets/modules, new1024RGB icon, excludes DB/keys/ignored native/work dirs.
+
+EASsubmission `5e22bcfb-704b-4df6-8098-b989c6e52f67` scheduled03:17VN remained queued for about18minutes. After Apple altool validation passed, it was explicitly canceled and independently confirmedCANCELED before direct upload. Xcode altool upload-package of the exact same verified IPA then succeeded (delivery1e72c374-fa63-4c4c-adde-e099b2963a89). No duplicate binary was sent. Existing EAS-managed ASC key was used from an isolated temporary key directory and deleted after each command; no key material entered repo/reports. Apple independently confirmed03:39VN: build19 VALID, expired=false, internalBuildState IN_BETA_TESTING and present in existing internal group Team(Expo). Apple build/deliveryID1e72c374-fa63-4c4c-adde-e099b2963a89. External state READY_FOR_BETA_SUBMISSION; no external beta review or App Review was submitted. Internal testers can update through TestFlight now.
+
+Hub live evidence: `outputs/testflight-latest-2026-10-29/README.md`, `submission-state.json`, `apple-build19-readiness.json`, `ipa-verification.json` and `test-summary.json`. Physical iPhone/iPad/Pencil acceptance remains separate; the finished upload is for that testing.

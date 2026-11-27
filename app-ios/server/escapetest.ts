@@ -1,0 +1,63 @@
+import assert from 'node:assert/strict';
+import {createHash,randomBytes} from 'node:crypto';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {createServer} from 'node:http';
+import {DatabaseSync} from 'node:sqlite';
+import {EscapeVisit,inAppBrowser,autoEligible,chromeIntent,escapeUrl,shouldPrompt,cleanSnapshot,mergeSnapshot,MAX_ESCAPE_BYTES} from '../src/engine/escapeFlow';
+import {EscapeHandoffs,HANDOFF_TTL} from './escapeHandoff';
+import {emptyOwner} from './trainingEngine';
+import {masteryState} from './sprintMastery';
+import {TRACKING_VERSION} from '../src/engine/research';
+import {APP_VERSION,ENGAGEMENT_VERSION} from '../src/engine/engagement';
+const visit=new EscapeVisit();assert.equal(visit.complete('one'),1);assert.equal(visit.complete('one'),1);assert.equal(visit.complete('two'),2);assert(visit.defer());assert(!visit.defer());assert(new EscapeVisit().defer());
+const ios='Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 Mobile/15E148';
+const android='Mozilla/5.0 (Linux; Android 15; Pixel 8; wv) AppleWebKit/537.36 Version/4.0 Chrome/139.0.0.0 Mobile Safari/537.36';
+for(const [ua,expected] of [[ios+' Barcelona 400','threads'],[ios+' Instagram 400','instagram'],[ios+' [FBIOS;FBAV/400]','facebook'],[ios+' Zalo/20','zalo'],[ios+' musical_ly','tiktok'],[ios+' BytedanceWebview','tiktok'],[ios+' Line/15','line'],[android,'android-webview'],[ios,'ios-webview'],[ios+' Version/18.6 Safari/604.1',null],[ios+' CriOS/139.0',null],[ios+' FxiOS/139.0',null],[android.replace('; wv',''),null]] as const)assert.equal(inAppBrowser(ua),expected);
+assert.equal(inAppBrowser('Mozilla AppleWebKit','MacIntel',5),'ios-webview');
+assert.equal(inAppBrowser('Mozilla AppleWebKit Safari/605','MacIntel',0),null);
+const url='https://game.example/path?ref=threads&link=hello&arrival=123&entry=automatic&mode=sprint&challenge=abc%3D&repeat=1&repeat=2#anchor';
+const patched=escapeUrl(url,{h:'one_time',from:'inapp'}),u=new URL(patched);
+assert.equal(u.searchParams.get('entry'),'automatic');assert.deepEqual(u.searchParams.getAll('repeat'),['1','2']);assert.equal(u.hash,'#anchor');
+assert.equal(escapeUrl(patched,{h:null}),escapeUrl(url,{from:'inapp'}));
+assert(autoEligible(android,'threads',url));assert(!autoEligible(android,'threads',escapeUrl(url,{ac:'1'})));assert(!autoEligible(ios,'threads',url));assert(!autoEligible(android,null,url));
+const intent=chromeIntent(patched);assert(intent.startsWith('intent://game.example/path?'));assert(intent.includes('h=one_time'));
+const fallback=decodeURIComponent(intent.match(/S.browser_fallback_url=(.+);end$/)![1]);assert.equal(new URL(fallback).searchParams.get('ac'),'1');assert.equal(new URL(fallback).searchParams.get('arrival'),'123');assert(!autoEligible(android,'threads',fallback));
+for(const [round,dismiss,expected] of [[1,0,true],[1,1,false],[1,2,false],[2,0,false],[3,1,false]] as const)assert.equal(shouldPrompt(round,dismiss),expected);
+assert.throws(()=>cleanSnapshot({'visitor:v1':'private'}));assert.throws(()=>cleanSnapshot({'pending-run:v2:abc':JSON.stringify({userId:'account',result:{}})}));assert.throws(()=>cleanSnapshot({'pb:s7:sprint':'x'.repeat(MAX_ESCAPE_BYTES)}));
+const source={'ghost:s7:sprint':'source-ghost','pb:s7:sprint':'40000','pb:b8:blitz':'200','mastery-best:v3:guest:4':'44000','practice:v1:guest':JSON.stringify({version:1,attempts:[{id:'a'},{id:'b'}],matches:[{id:'m'}]}),'sprint-history:v1:guest':JSON.stringify({plays:4,last:{1:40000},stale:{1:0},bestTitle:4})};
+const target={'ghost:s7:sprint':'target-ghost','pb:s7:sprint':'50000','pb:b8:blitz':'300','mastery-best:v3:guest:4':'42000','practice:v1:guest':JSON.stringify({version:1,attempts:[{id:'b'},{id:'c'}],matches:[{id:'n'}]})};
+const merged=mergeSnapshot(target,source);assert.equal(merged['pb:s7:sprint'],'40000');assert.equal(merged['ghost:s7:sprint'],'source-ghost');assert.equal(merged['pb:b8:blitz'],'300');assert.equal(merged['mastery-best:v3:guest:4'],'42000');assert.equal(JSON.parse(merged['practice:v1:guest']).attempts.length,3);assert.equal(JSON.parse(merged['practice:v1:guest']).matches.length,2);assert.deepEqual(mergeSnapshot(merged,source),merged);
+console.log('PASS escape primitives: UA/query/entry/hash, Android guard, 2 dismissals, payload boundaries, PB/ghost/history merge, idempotency');
+const folder=mkdtempSync(join(tmpdir(),'nham-escape-'));process.env.DB_PATH=join(folder,'test.sqlite');process.env.TRAINING_LIBRARY_ENABLED='1';
+const {accountApi,storageReady,closeStorage}=await import('./accounts');await storageReady;
+const http=createServer((req,res)=>{void accountApi(req,res);});await new Promise<void>(r=>http.listen(0,'127.0.0.1',r));
+const base=`http://127.0.0.1:${(http.address() as {port:number}).port}/api/`;
+class Browser {
+  cookies=new Map<string,string>();
+  async post(path:string,data:unknown){const res=await fetch(base+path,{method:'POST',headers:{'Content-Type':'application/json','X-Nham-Client':'1',Cookie:[...this.cookies].map(([k,v])=>`${k}=${v}`).join('; ')},body:JSON.stringify(data)});for(const c of res.headers.getSetCookie()){const [k,v]=c.split(';')[0].split('=');this.cookies.set(k,v);}return {status:res.status,data:await res.json()};}
+}
+const hash=(s:string)=>createHash('sha256').update(s).digest('hex');let db:DatabaseSync|undefined;
+try{
+ const a=new Browser(),b=new Browser(),visitor=randomBytes(16).toString('hex'),destVisitor=randomBytes(16).toString('hex');
+ const first=await a.post('escape/create',{inApp:'threads',visitor,snapshot:source,mode:'sprint',pb:40000,completed:1});assert.equal(first.status,200);assert.match(first.data.code,/^[\w-]{32}$/);assert(first.data.expires>Date.now());assert(!JSON.stringify(first.data).includes(a.cookies.get('nham_guest')!));
+ await b.post('start',{mode:'sprint',masteryVersion:'sprint-mastery-v3'});
+ const sourceToken=a.cookies.get('nham_guest')!,sourceOwner='g:'+hash(sourceToken),destOwner='g:'+hash(b.cookies.get('nham_guest')!);
+ db=new DatabaseSync(process.env.DB_PATH);
+ db.prepare('INSERT INTO sprint_mastery_state(owner,tier,completed) VALUES(?,3,0)').run(sourceOwner);db.prepare('UPDATE sprint_mastery_state SET tier=5 WHERE owner=?').run(destOwner);
+ db.prepare('INSERT INTO training_owners(owner,state) VALUES(?,?)').run(sourceOwner,JSON.stringify({...emptyOwner(),exposures:{source:100}}));db.prepare('INSERT INTO training_owners(owner,state) VALUES(?,?)').run(destOwner,JSON.stringify({...emptyOwner(),exposures:{destination:200}}));
+ const redeemed=await b.post('escape/redeem',{code:first.data.code,visitor:destVisitor});assert.equal(redeemed.status,200);assert.equal(redeemed.data.sourceInApp,'threads');assert.deepEqual(redeemed.data.snapshot,source);assert.equal(b.cookies.get('nham_guest'),sourceToken);assert.equal(masteryState(db,sourceOwner).tier,5);
+ const progress=JSON.parse(String(db.prepare('SELECT state FROM training_owners WHERE owner=?').get(sourceOwner)!.state));assert.deepEqual(progress.exposures,{source:100,destination:200});assert.equal(db.prepare('SELECT COUNT(*) AS n FROM guest_tickets WHERE owner=?').get(hash(sourceToken))!.n,1);
+ assert.equal((await a.post('escape/redeem',{code:first.data.code,visitor})).status,410);
+ const receipt=db.prepare('SELECT * FROM escape_redemptions').get()!;assert.equal(receipt.source_visitor,visitor);assert.equal(receipt.destination_visitor,destVisitor);assert(!JSON.stringify(receipt).includes(sourceToken));
+ const eventId=randomBytes(16).toString('hex');
+ const telemetry=await b.post('research/events',{events:[{event:eventId,visitor:destVisitor,session:randomBytes(16).toString('hex'),play:null,type:'escape_flow',mode:'sprint',occurred:Date.now(),version:TRACKING_VERSION,source:{},device:'mobile',data:{schema:ENGAGEMENT_VERSION,app:APP_VERSION,inApp:null,sourceInApp:'threads',action:'handoff_redeemed',escapePb:40000,escapeCompleted:1,escapeElapsedMs:1000}}]});
+ assert.equal(telemetry.status,200);const measured=JSON.parse(String(db.prepare('SELECT data FROM research_events WHERE event=?').get(eventId)!.data));assert.equal(measured.inApp,null);assert.equal(measured.action,'handoff_redeemed');assert.equal(measured.sourceInApp,'threads');assert.equal(measured.escapeCompleted,1);assert.equal(measured.escapeElapsedMs,1000);
+ const store=new EscapeHandoffs(),now=100000,payload={inApp:'threads',snapshot:{},visitor};
+ const expired=store.create(payload,sourceToken,now);assert.throws(()=>store.redeem(db!,expired.code,null,null,visitor,now+HANDOFF_TTL),/handoff_expired/);assert.throws(()=>store.redeem(db!,'wrong',null,null,visitor),/handoff_expired/);
+ const signed=new Browser(),registration=await signed.post('register',{username:'escape_test',email:'escape@example.com',password:'Pass123456!',name:'Escape QA'});assert.equal(registration.status,200);
+ const second=await a.post('escape/create',{inApp:'threads',snapshot:{},visitor});assert.equal(second.status,200);
+ const session=signed.cookies.get('nham_session'),claimed=await signed.post('escape/redeem',{code:second.data.code,visitor:destVisitor});assert.equal(claimed.status,200);assert.equal(signed.cookies.get('nham_session'),session);assert.equal(masteryState(db,'u:'+registration.data.user.id).tier,5);
+ console.log('PASS escape HTTP/SQLite: guest cookie, owner/tier/history merge, one use/expiry, durable visitor link, authenticated destination claim');
+}finally{db?.close();await new Promise<void>(r=>http.close(()=>r()));closeStorage();rmSync(folder,{recursive:true,force:true});}

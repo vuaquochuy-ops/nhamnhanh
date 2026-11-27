@@ -1,0 +1,29 @@
+name: Kiểm tra Nhẩm Nhanh
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            server/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
+        working-directory: server
+      - run: npx --yes expo-doctor
+      - run: npx tsc --noEmit
+      - run: npx tsc --noEmit -p server/tsconfig.json
+      - run: python3 scripts/test-all.py
+      - run: npx expo export --platform web
+      - run: npx expo export --platform ios --output-dir ios-export

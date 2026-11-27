@@ -1,0 +1,12 @@
+{
+  "version": "nq-curve-1",
+  "note": "Điểm Đấu hạng khởi đầu từ NQ. Độ dốc đo từ mô phỏng người–người trên 7 rổ đề (snapshot 13/11/2026 14:40:51 VN): chênh bao nhiêu NQ thì thắng bao nhiêu, quy ra điểm Glicko. Dưới NQ 85 dữ liệu thưa nên giữ độ dốc tại 85; trên NQ 150 giữ độ dốc tại 150. Điểm khởi đầu dừng ở NQ 155 (chưa có dữ liệu cao hơn).",
+  "anchorNq": 100,
+  "anchorRating": 1500,
+  "slopeAtAnchor": 14,
+  "curvature": 0.2,
+  "floorBelowNq": 85,
+  "capAboveNq": 150,
+  "minNq": 40,
+  "maxNq": 155
+}

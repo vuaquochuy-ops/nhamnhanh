@@ -1,0 +1,35 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "EXPO_PUBLIC_TRAINING_LIBRARY_ENABLED=1 npx expo export --platform web --clear",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "https://nham-nhanh-giai-doan-1-production.up.railway.app/admin"
+    },
+    {
+      "source": "/r/:code",
+      "destination": "https://nham-nhanh-giai-doan-1-production.up.railway.app/r/:code"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://nham-nhanh-giai-doan-1-production.up.railway.app/api/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    }
+  ]
+}
